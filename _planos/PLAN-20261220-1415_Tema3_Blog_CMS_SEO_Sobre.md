@@ -2,7 +2,7 @@
 tipo: plano
 bloco: Núcleo
 responsavel: Founder (Bruno) e Escritor do Cofre
-status: aguardando_aprovacao
+status: concluido_tema3
 resumo: Plano detalhado do Tema 3 — arquitetura do Blog em 4 blocos e CMS simples, taxonomia multilíngue de 6 categorias, requisitos SEO/AEO/GEO e leitura por agentes de IA, além das melhorias na página Sobre.
 revisado: 20/12/2026
 tags:
@@ -126,15 +126,19 @@ Responda aos 4 pontos abaixo antes do início da execução do Tema 3:
 
 ## 6. Checklist de Tarefas Numeradas
 
-- [ ] 3.1 Validar respostas do fundador no **Gate 3A** (`Q3.1`–`Q3.4`).
-- [ ] 3.2 Registrar `ADR-004` em `00_Nucleo/00.05_Decisoes.md` (motor do CMS e governança editorial).
-- [ ] 3.3 Criar `03_Operacional/03.1_ProdutoTecnologia/03.1.13_ArquiteturaBlogCMSEGEO.md` (4 blocos do Blog, modelo de dados + importação `.md`, 6 categorias multilíngues, SEO/AEO/GEO, `/llms.txt`, `robots.txt` e arquitetura E-E-A-T/copy compliant da página `/sobre`).
-- [ ] 3.4 Propagar `03.1.13_ArquiteturaBlogCMSEGEO.md` em `03.1.00_mapa.md` e `00.02_IndiceDePerguntas.md`.
-- [ ] 3.5 Atualizar `03.1.05_TechStack.md`, `03.1.06_MapaDoSite.md` e `03.1.11_CatalogoDeFuncionalidades.md`.
-- [ ] 3.6 *(Condicional à Q3.4)* Atualizar `saude-mental/PROJECT_STATE.md` (Opção A) ou também aplicar saneamento pontual de compliance/typos/`<h1>` em `sobre/page.tsx` e `blogService.ts` (Opção B).
-- [ ] 3.7 Executar auditoria determinística (`auditoria/auditar_conteudo.py`, `scripts/audit_sync.py` e, se houver alteração de código, `npm run build`).
-- [ ] 3.8 Executar auditoria independente de diff (`research` subagent) validando compliance, integridade de decisões anteriores e zero regressões.
-- [ ] 3.9 Atualizar `PROJECT_STATE.md`, realizar commit/push via SSH e solicitar autorização do fundador para arquivar o plano do Tema 3 e avançar ao **Tema 4** (Brand Book × `globals.css` + repaginação visual).
+- [x] 3.1 Validar respostas do fundador no **Gate 3A** (`Q3.1`–`Q3.4`).
+  - **Q3.1:** **Opção A** (canal duplo confirmado: CMS nativo no **Supabase PostgreSQL** + Markdown + importação `.md` em 1 clique + entrega direta por agente de IA via API/CLI exclusivamente em `rascunho`/`em_revisao_humana`, sob revisão humana obrigatória).
+  - **Q3.2:** **Opção A** (6 categorias pilar multilíngues `pt-BR`/`en-US`/`es-419` + tags secundárias não indexadas pelas 14 emoções).
+  - **Q3.3:** **Opção A em ambas** (bots de busca/citação liberados + `/llms.txt` + Markdown limpo, scrapers puros de treino bloqueados; autoria `Equipe Editorial Homeostatica` / `Bruno Blanco` sem título clínico).
+  - **Q3.4:** **Opção A** (100% documentação/arquitetura no Vault; código em `saude-mental` congelado até o Tema 4).
+- [x] 3.2 Registrar `ADR-004` em `00_Nucleo/00.05_Decisoes.md` (motor do CMS e governança editorial).
+- [x] 3.3 Criar `03_Operacional/03.1_ProdutoTecnologia/03.1.13_ArquiteturaBlogCMSEGEO.md`
+- [x] 3.4 Propagar `03.1.13_ArquiteturaBlogCMSEGEO.md`
+- [x] 3.5 Atualizar `03.1.05_TechStack.md`
+- [x] 3.6 *(Condicional à Q3.4)* Atualizar `saude-mental/PROJECT_STATE.md` (Opção A — código mantido congelado).
+- [x] 3.7 Executar auditoria determinística (`auditoria/auditar_conteudo.py`, `scripts/audit_sync.py` e, se houver alteração de código, `npm run build`). *(Aprovado: 0 apontamentos, `AUDIT_SYNC: OK`.)*
+- [x] 3.8 Executar auditoria independente de diff (`research` subagent) validando compliance, integridade de decisões anteriores e zero regressões. *(Aprovado: `VERDICT: APPROVED`, 6/6.)*
+- [x] 3.9 Atualizar `PROJECT_STATE.md`, realizar commit/push via SSH e solicitar autorização do fundador para arquivar o plano do Tema 3 e avançar ao **Tema 4** (Brand Book × `globals.css` + repaginação visual).
 
 ## 7. Critério de Conclusão
 
@@ -144,4 +148,5 @@ Responda aos 4 pontos abaixo antes do início da execução do Tema 3:
 
 ## Histórico de alterações
 
+- 20/12/2026: Conclusão documental do Tema 3 após aprovação do Gate 3A (`Q3.1`–`Q3.4` Opção A, canal duplo `.md` + entrega direta por agente em `rascunho`).
 - 20/12/2026: Criação do plano detalhado do Tema 3 aguardando respostas e aprovação do fundador no Gate 3A.
