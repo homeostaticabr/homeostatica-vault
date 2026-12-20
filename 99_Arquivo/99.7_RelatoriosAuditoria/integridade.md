@@ -1,28 +1,28 @@
 # Integridade estrutural
 
-Total: 1709
+Total: 84
 
 ## Achados
 
-- [ALTO] LINK_QUEBRADO: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@tootallnate/quickjs-emscripten/README.md:274 "example.txt", "Example file content"
-- [ALTO] LINK_QUEBRADO: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/callsites/readme.md:32 Class
-- [ALTO] LINK_QUEBRADO: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/ext/docs/object/entries.md:10 "foo", "bar"
-- [ALTO] LINK_QUEBRADO: 99_Arquivo/99.1_PesquisasDeMercado/99.1.1_Pesquisas/99.1.1.00_mapa.md:87 Pesquisa ...
-- [ALTO] LINK_QUEBRADO: 99_Arquivo/99.5_BackupEstrategiaMercado/01.2.01_PanoramaBackup.md:301 01.2.06_Concorrencia
-- [ALTO] LINK_QUEBRADO: 99_Arquivo/99.5_BackupEstrategiaMercado/01.2.01_PanoramaBackup.md:304 01.2.03_ValueChain
-- [ALTO] LINK_QUEBRADO: 99_Arquivo/99.5_BackupEstrategiaMercado/01.2.01_PanoramaBackup.md:304 01.2.02_Clientes
-- [ALTO] LINK_QUEBRADO: 99_Arquivo/99.5_BackupEstrategiaMercado/01.2.02_ProfitPoolBackup.md:221 01.2.03_ValueChain
-- [ALTO] LINK_QUEBRADO: 99_Arquivo/99.5_BackupEstrategiaMercado/01.2.02_ProfitPoolBackup.md:221 01.2.07_TamanhoDeMercado
-- [ALTO] LINK_QUEBRADO: 99_Arquivo/99.5_BackupEstrategiaMercado/01.2.02_ProfitPoolBackup.md:221 01.3.04_Portfolio
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/code-frame/README.md:1 tipo
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/code-frame/README.md:1 bloco
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/code-frame/README.md:1 resumo
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/code-frame/README.md:1 revisado
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/helper-validator-identifier/README.md:1 tipo
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/helper-validator-identifier/README.md:1 bloco
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/helper-validator-identifier/README.md:1 resumo
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/helper-validator-identifier/README.md:1 revisado
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/polyfill/README.md:1 tipo
-- [MEDIO] CAMPO_AUSENTE: 02_Tatico/02.1_DiretrizesEDesign/ativos/editorial/node_modules/@babel/polyfill/README.md:1 bloco
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:11 antigo
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:11 novo
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:26 01.3.04_Identidade
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:27 01.2.02_TamanhoDeMercado
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:32 01.2.01_Panorama
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:34 02.1.03_Engajamento
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:35 01.2.04_ValueChain
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:36 01.2.03_ValueChainBackup
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:38 01.6.02_Riscos
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:40 01.4.03_Retencao
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:41 01.4.04_Analytics
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:45 02.1.02_IdentidadeVisualEDesignSystem
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:47 02.5_CiclosPDCA
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:50 01.4.05_Roadmap
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:52 01.1.03_ExperimentosEValidacao
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:52 01.2.06_ProfitPool
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:52 01.5.01_MakeOrBuy
+- [ALTO] LINK_QUEBRADO: 03_Operacional/03.8_PlanosDeExecucao/03.8.02_PROJ-01_TabelaMestraLinks.md:52 01.6.01_Cenarios
+- [ALTO] LINK_QUEBRADO: AGENTS.md:38 NomeDoArquivo
+- [MEDIO] CAMPO_AUSENTE: 03_Operacional/03.2_ProdutoConteudo/03.2.03_TextosDasEmocoes/03.2.03.01_Ameaca/03.2.03.01.01_Medo.md:1 resumo
 
-Mais 1689 itens em detalhes.csv.
+Mais 64 itens em detalhes.csv.

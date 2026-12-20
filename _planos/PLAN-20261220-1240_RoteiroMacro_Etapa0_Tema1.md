@@ -1,7 +1,7 @@
 ---
 titulo: Roteiro Macro e Plano Detalhado — Etapa 0 e Tema 1
 camada: _planos
-status: etapa0_concluida_pronto_tema1
+status: concluido_etapa0_tema1
 criado_em: 2026-12-20
 escopo: Roteiro macro leve do ciclo completo + plano detalhado executável apenas da Etapa 0 e Tema 1
 ---
@@ -159,8 +159,8 @@ Decidir com base factual se os ambientes ficam separados ou unificados, mapear t
   - `src/lib/blogService.ts`, `src/lib/auth.ts`, `src/lib/emotions.ts`, `src/data/questionarios/` (apenas estrutura/cabeçalhos)
 
 ### Tarefas do Tema 1
-- [ ] **1.1 [Script determinístico local — 0 tokens]:** Gerar um inventário estruturado comparando automaticamente rotas existentes em `src/app/`, cenários em `_bmad-output/C-UX-Scenarios/`, páginas previstas em `03.1.06_MapaDoSite.md`, dependências de `package.json` vs. `03.1.05_TechStack.md` e arquivos legados/duplicados em `saude-mental` (`temp-prototype/`, `original-code-imports/`, `Gamificação.md`, diretórios vazios em `design-artifacts/`).
-- [ ] **1.2 [Agente — leitura cirúrgica]:** Produzir a **Matriz Completa de Divergências (Vault × `saude-mental`)** organizada em 6 eixos:
+- [x] **1.1 [Script determinístico local — 0 tokens]:** Gerar um inventário estruturado comparando automaticamente rotas existentes em `src/app/`, cenários em `_bmad-output/C-UX-Scenarios/`, páginas previstas em `03.1.06_MapaDoSite.md`, dependências de `package.json` vs. `03.1.05_TechStack.md` e arquivos legados/duplicados em `saude-mental` (`temp-prototype/`, `original-code-imports/`, `Gamificação.md`, diretórios vazios em `design-artifacts/`).
+- [x] **1.2 [Agente — leitura cirúrgica]:** Produzir a **Matriz Completa de Divergências (Vault × `saude-mental`)** organizada em 6 eixos:
   1. **Produto, Escopo e Funcionalidades** (ex.: Marketplace de Consultas vs. Transferência Externa; Comunidade única vs. B2C/B2H; Blog público ausente; Questionários/Resultados e áreas logadas).
   2. **Stack Técnica e Dependências** (`03.1.05_TechStack.md` vs. `package.json` vs. `saude-mental/PROJECT_STATE.md`).
   3. **Personas, Públicos e Jornadas** (`01.05_Publicos` / `01.08_Jornada` vs. `B-Trigger-Map` / `C-UX-Scenarios`).
@@ -168,18 +168,19 @@ Decidir com base factual se os ambientes ficam separados ou unificados, mapear t
   5. **Compliance, Conteúdo e Dados** (`01.12_Regulatorio.md` / `02.04_DiretrizDeComunicacao.md` vs. mocks em `blogService.ts`, autoria fictícia, avisos `18+` e crise).
   6. **Governança e Higiene de Contexto** (dois `AGENTS.md`, `PROJECT_STATE.md` de 53 KB, `.obsidian/` em `saude-mental`, artefatos legados).
   - *Regra obrigatória da matriz:* Para cada divergência, explicitar **ID (`DIV-01`...)**, **Fonte A (arquivo no Vault)**, **Fonte B (arquivo em `saude-mental`)**, **Impacto no BMAD** e **Recomendação**, sem inferir nenhuma decisão.
-- [ ] **1.3 [PARADA OBRIGATÓRIA — Gate 1A (Decisões de Arquitetura e Divergências)]:** Apresentar ao fundador:
+- [x] **1.3 [PARADA OBRIGATÓRIA — Gate 1A (Decisões de Arquitetura e Divergências)]:** Apresentar ao fundador:
   - Decisão **Separar vs. Unificar** os dois ambientes;
   - Definição da **Fonte Única de Funcionalidades**;
   - A **Matriz de Divergências (`DIV-01`...)** para deliberação explícita item a item.
-- [ ] **1.4 [Agente — após Gate 1A]:** Desenhar o **Plano Cirúrgico de Convergência BMAD**, mapeando exatamente quais artefatos WDS (`A-Product-Brief`, `B-Trigger-Map`, `C-UX-Scenarios`, `00-design-log.md`) precisam de atualização (seguindo o fluxo seguro de correção de curso do BMAD, preservando integridade entre fases e mantendo `planning-artifacts/` limpo para o Tema 5) e quais arquivos legados serão arquivados ou removidos.
-- [ ] **1.5 [PARADA OBRIGATÓRIA — Gate 1B (Autorização Pré-Edição BMAD)]:** Apresentar a lista fechada *"O que entra/altera"* vs. *"O que sai/é arquivado"* (incluindo impacto em cada arquivo BMAD) e aguardar autorização expressa antes de aplicar qualquer edição.
-- [ ] **1.6 [Agente — somente após Gate 1B]:** Executar as atualizações convergentes aprovadas:
+  *(Aprovado pelo fundador em 20/12/2026: `ARQ-01/02` aprovados; `DIV-01` remover Cenário `05` inteiro; `DIV-03` incluir 4 blocos do Blog [home, categorias, artigos e CMS]; `DIV-04` trazer branch `backup/pre-alinhamento-2026-12-20` para `main`; `DIV-08` retroalimentar `03.1.05` + `PROJECT_STATE.md` com observabilidade e libs atuais; demais `DIV-*` conforme recomendação.)*
+- [x] **1.4 [Agente — após Gate 1A]:** Desenhar o **Plano Cirúrgico de Convergência BMAD**, mapeando exatamente quais artefatos WDS (`A-Product-Brief`, `B-Trigger-Map`, `C-UX-Scenarios`, `00-design-log.md`) precisam de atualização (seguindo o fluxo seguro de correção de curso do BMAD, preservando integridade entre fases e mantendo `planning-artifacts/` limpo para o Tema 5) e quais arquivos legados serão arquivados ou removidos.
+- [x] **1.5 [PARADA OBRIGATÓRIA — Gate 1B (Autorização Pré-Edição BMAD)]:** Apresentar a lista fechada *"O que entra/altera"* vs. *"O que sai/é arquivado"* (incluindo impacto em cada arquivo BMAD) e aguardar autorização expressa antes de aplicar qualquer edição. *(Aprovado integralmente pelo fundador em 20/12/2026, incluindo Better Stack/UptimeRobot, Vercel Speed Insights e Resend em `03.1.05_TechStack.md`.)*
+- [x] **1.6 [Agente — somente após Gate 1B]:** Executar as atualizações convergentes aprovadas:
   - Atualizar artefatos BMAD aprovados e registrar o ajuste em `_bmad-output/_progress/00-design-log.md` (e em `00_Nucleo/00.05_Decisoes.md` no Vault, se houver ADR nova);
   - Publicar a **Fonte Única de Funcionalidades** e o contrato de fronteira entre `02_Homeostatica` e `saude-mental`;
   - Enxugar `saude-mental/PROJECT_STATE.md` de 53 KB para ≤ 6 KB e harmonizar os `AGENTS.md` (sem conflito entre si);
   - Aplicar a limpeza/arquivamento de arquivos legados aprovados (sem quebrar `npm run build`).
-- [ ] **1.7 [Auditoria e Fechamento do Tema 1]:** Executar verificações determinísticas (`python3 auditoria/audit.py` no Vault; `npm run audit:ui` e `npm run build` em `saude-mental`), acionar **Subagente Auditor sem contexto** para conferir o `git diff` contra cada decisão aprovada em `Gate 1A` e `Gate 1B`, atualizar `PROJECT_STATE.md` em ambos os ambientes e sinalizar prontidão para o plano detalhado do **Tema 2 (i18n + Domínios + Checkout Único)**.
+- [x] **1.7 [Auditoria e Fechamento do Tema 1]:** Executar verificações determinísticas (`python3 auditoria/audit.py` no Vault; `npm run audit:ui` e `npm run build` em `saude-mental`), acionar **Subagente Auditor sem contexto** para conferir o `git diff` contra cada decisão aprovada em `Gate 1A` e `Gate 1B`, atualizar `PROJECT_STATE.md` em ambos os ambientes e sinalizar prontidão para o plano detalhado do **Tema 2 (i18n + Domínios + Checkout Único)**.
 
 ### Critério de Conclusão do Tema 1
 - Decisão separar vs. unificar formalizada; 100% das divergências `DIV-*` resolvidas por decisão explícita do fundador; artefatos BMAD `A–C` coerentes com o Vault e sem dependências quebradas; Fonte Única de Funcionalidades publicada; `saude-mental/PROJECT_STATE.md` ≤ 6 KB; `audit.py`, `npm run audit:ui` e `npm run build` passando sem erros novos; auditoria independente concluída.
