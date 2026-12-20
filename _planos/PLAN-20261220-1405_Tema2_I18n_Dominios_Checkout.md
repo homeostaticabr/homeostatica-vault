@@ -2,7 +2,7 @@
 tipo: plano
 bloco: Núcleo
 responsavel: Founder (Bruno) e Escritor do Cofre
-status: aguardando_aprovacao
+status: concluido_tema2
 resumo: Plano detalhado do Tema 2 — arquitetura de internacionalização PT/EN/ES extensível, desacoplamento entre idioma e checkout único BR, domínios GoDaddy via Cloudflare DNS Free e atualizações internas 4.1 no Vault.
 revisado: 20/12/2026
 tags:
@@ -94,15 +94,19 @@ Responda aos 4 pontos abaixo antes do início das alterações do Tema 2:
 
 ## 5. Checklist de Tarefas Numeradas
 
-- [ ] 2.1 Validar respostas do fundador no **Gate 2A** (`Q2.1`–`Q2.4`).
-- [ ] 2.2 Registrar `ADR-003` em `00_Nucleo/00.05_Decisoes.md`.
-- [ ] 2.3 Atualizar `01_Estrategia/01.12_Regulatorio.md` (visitantes internacionais, cookies `.com`, aviso comercial BR, linhas de crise parametrizadas e `⚖️`).
-- [ ] 2.4 Atualizar `03_Operacional/03.7_AtendimentoEComunidade/03.7.02_ProtocoloDeCrise.md` com tabela parametrizada de crise por país/idioma e requisito de palavras-chave `pt/en/es`.
-- [ ] 2.5 Criar `03_Operacional/03.1_ProdutoTecnologia/03.1.12_ArquiteturaI18nEDominios.md` (contrato `next-intl`, namespaces, `hreflang`, fallback e guia passo a passo GoDaddy → Cloudflare DNS Free → Vercel) e propagar `03.1.00_mapa.md` e `00_Nucleo/00.02_IndiceDePerguntas.md`.
-- [ ] 2.6 Atualizar `03.1.05_TechStack.md`, `03.1.06_MapaDoSite.md`, `03.1.09_ArquiteturaBancoECompliance.md` e `03.1.11_CatalogoDeFuncionalidades.md` mantendo intactas as decisões de gateways e expansão comercial.
-- [ ] 2.7 *(Condicional à Q2.4)* Atualizar `saude-mental/PROJECT_STATE.md` (Opção A) ou implementar *scaffolding* `next-intl` + seletor de idioma + `layout.tsx` (Opção B).
-- [ ] 2.8 Executar auditoria determinística (`auditoria/auditar_conteudo.py`, `scripts/audit_sync.py` e, se houver alteração de código, `npm run build`) mais revisão independente de diff.
-- [ ] 2.9 Atualizar `PROJECT_STATE.md`, realizar commit/push via SSH e solicitar autorização do fundador para arquivar o plano do Tema 2 e avançar ao **Tema 3** (Blog/CMS + SEO/AEO/GEO + Sobre).
+- [x] 2.1 Validar respostas do fundador no **Gate 2A** (`Q2.1`–`Q2.4`).
+  - **Q2.1:** `homeostatica.com.br` e `homeostatica.com` — **Opção A** (`.com.br` com `pt-BR` na raiz aceitando `/es` e `/en`; `.com` com prefixos `/en`, `/es`, `/pt` e `hreflang` cruzado).
+  - **Q2.2:** **Opção A** (`es-419` neutro LATAM e `en-US` internacional).
+  - **Q2.3:** **Opção A refinada** — **sem travar venda**: exibe aviso transparente de cobrança em **BRL (checkout Brasil)** e de que os **conteúdos em áudio e vídeo ainda estão em português**; quem quiser segue normalmente para a compra e quem preferir aguardar entra opcionalmente na **Lista de Espera Internacional**.
+  - **Q2.4:** **Opção A** — documentação e arquitetura completas no Vault, mantendo o código do protótipo em `saude-mental` congelado até concluir Blog (Tema 3) e Design System (Tema 4).
+- [x] 2.2 Registrar `ADR-003` em `00_Nucleo/00.05_Decisoes.md`.
+- [x] 2.3 Atualizar `01_Estrategia/01.12_Regulatorio.md` (visitantes internacionais, cookies `.com`, aviso comercial BR, linhas de crise parametrizadas e `⚖️`).
+- [x] 2.4 Atualizar `03_Operacional/03.7_AtendimentoEComunidade/03.7.02_ProtocoloDeCrise.md` com tabela parametrizada de crise por país/idioma e requisito de palavras-chave `pt/en/es`.
+- [x] 2.5 Criar `03_Operacional/03.1_ProdutoTecnologia/03.1.12_ArquiteturaI18nEDominios.md` (contrato `next-intl`, namespaces, `hreflang`, fallback e guia passo a passo GoDaddy → Cloudflare DNS Free → Vercel) e propagar `03.1.00_mapa.md` e `00_Nucleo/00.02_IndiceDePerguntas.md`.
+- [x] 2.6 Atualizar `03.1.05_TechStack.md`, `03.1.06_MapaDoSite.md`, `03.1.09_ArquiteturaBancoECompliance.md` e `03.1.11_CatalogoDeFuncionalidades.md` mantendo intactas as decisões de gateways e expansão comercial.
+- [x] 2.7 *(Condicional à Q2.4)* Atualizar `saude-mental/PROJECT_STATE.md` (Opção A — código mantido congelado).
+- [x] 2.8 Executar auditoria determinística (`auditoria/auditar_conteudo.py`, `scripts/audit_sync.py` e, se houver alteração de código, `npm run build`) mais revisão independente de diff. *(Aprovado: 0 apontamentos, `AUDIT_SYNC: OK`, auditor independente `VERDICT: APPROVED`.)*
+- [x] 2.9 Atualizar `PROJECT_STATE.md`, realizar commit/push via SSH e solicitar autorização do fundador para arquivar o plano do Tema 2 e avançar ao **Tema 3** (Blog/CMS + SEO/AEO/GEO + Sobre).
 
 ## 6. Critério de Conclusão
 
@@ -113,4 +117,5 @@ Responda aos 4 pontos abaixo antes do início das alterações do Tema 2:
 
 ## Histórico de alterações
 
+- 20/12/2026: Execução documental completa do Tema 2 após aprovação do Gate 2A (`Q2.1`–`Q2.4`, Opção A + aviso transparente de áudio/vídeo em português sem travar venda).
 - 20/12/2026: Criação do plano detalhado do Tema 2 aguardando respostas e aprovação do fundador no Gate 2A.
