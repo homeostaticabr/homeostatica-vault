@@ -24,11 +24,11 @@ Padronizar todo o ecossistema visual da marca (`site público`, `área logada`, 
 
 ---
 
-## Nota cromática (Brand Book vs. referências anteriores)
+## Regra cromática: Par Tom-sobre-Tom (Superfície × Ícone)
 
-A tabela abaixo preserva ambos os códigos enviados pelo fundador. O padrão visual oficial adotado pela marca segue os tokens de [[02.03_DesignSystem]] (`02_Tatico/02.09_Brand/ativos/design-tokens.css`):
+As cores emocionais do Brand Book (`#6F8FA6`, `#D49A73`, `#8A7A9B`, `#A24444`, `#7F9F88`) atuam como **base de superfície suave (tint), bordas e badges claros**. Quando aplicadas com baixa opacidade ou traço fino sobre fundo claro, perdem leitura. Por isso, **os ícones, traços e elementos de destaque em primeiro plano** adotam o **tom escurecido/saturado de alto contraste** correspondente da tabela abaixo, garantindo contraste legível em desktop e mobile no estilo tom sobre tom:
 
-| Grupo Emocional | Cor Oficial (Brand Book) | Referência anterior vibrante | Emoções vinculadas |
+| Grupo Emocional | Superfície / tint (Brand Book) | Ícone / traço tom-sobre-tom | Emoções vinculadas |
 | :--- | :--- | :--- | :--- |
 | **Ameaça** | `#6F8FA6` (`--color-emotion-threat`) | `#036FBC` | Medo, Ansiedade, Rejeição, Abandono |
 | **Autoimagem** | `#D49A73` (`--color-emotion-self`) | `#D25400` | Culpa, Vergonha, Humilhação, Injustiça |
@@ -145,4 +145,5 @@ A tabela abaixo preserva ambos os códigos enviados pelo fundador. O padrão vis
 
 ## Histórico de alterações
 
+- 20/12/2026: Formalizada a regra de Par Cromático Tom-sobre-Tom (superfícies/tints do Brand Book × ícones/traços escurecidos de alto contraste `#036FBC`, `#D25400`, `#490096`, `#A20000`, `#009B2C`).
 - 20/12/2026: Criação do backlog completo de ícones autorais, PDFs de resultados, práticas bônus, badges de nível e 16 etapas de conquista da gamificação, organizado em 3 ondas e conciliado com os tokens oficiais de [[02.03_DesignSystem]].

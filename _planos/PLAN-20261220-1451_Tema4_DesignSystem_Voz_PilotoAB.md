@@ -1,7 +1,7 @@
 ---
 tipo: plano
 bloco: Planos
-status: em_execucao_etapa4a_copy_lab
+status: pronto_para_duelo_ab_4b
 resumo: "Plano mestre do Tema 4: reconciliação Brand Book vs. código, espectro de voz por momento da jornada, arquitetura de páginas (Institucional, Vendas e LPs de Tráfego), spec de ícones únicos e protocolo do Duelo A/B (design-web-e-produto vs. impeccable) em Home e Dashboard."
 revisado: 20/12/2026
 tags:
@@ -114,8 +114,8 @@ Linguagem vetorial única derivada das curvas orgânicas e simetria da Flor de L
 
 - [x] 4A.1 Obter aprovação explícita do fundador para as 4 decisões do Gate 4A (`Q4A.1=Sim`, `Q4A.2=A`, `Q4A.3=Sim`, `Q4A.4=Traço fino orgânico / Sem Swipe File`).
 - [x] 4A.2 Registrar a pendência de **Landing Pages de Campanhas de Tráfego Pago** (`/lp/[campanha]`) em [[03.1.06_MapaDoSite]] e [[03.1.11_CatalogoDeFuncionalidades]], e formalizar o **Espectro de Voz em 3 Registros** em [[02.04_DiretrizDeComunicacao]] (mediante aprovação).
-- [ ] 4A.3 Conduzir o **Laboratório Interativo de Copy** dos 2 pilotos aqui no Hub: redigir e iterar com o fundador a copy completa seção por seção da **Home (`/`)** (Registro A: Verdade Sóbria) e a microcopy/estrutura da **Dashboard (`/dashboard`)** (Registro C: Guia Delicado), travando 100% do texto `verbatim`.
-- [ ] 4A.4 Gerar o **Pacote de Contexto Único** em `saude-mental/.agents/context/` (`PRODUCT.md` e `DESIGN.md`), fechar o spec dos Ícones Únicos SVG e entregar os **2 briefs prontos para copiar e colar** (Chat A: `design-web-e-produto`; Chat B: `impeccable`), exigindo Preview HTML Isolado sem tocar na `main`.
+- [x] 4A.3 Conduzir o **Laboratório Interativo de Copy** dos 2 pilotos aqui no Hub: copy travada `verbatim` em `_planos/COPYLAB-Tema4_Pilotos_Home_Dashboard.md` (`46% sintomas depressivos`, Manifesto focado no `Algoritmo Emocional®`, 7 pilares incluindo Gamificação/Jornada, Bloco 8B comparativo B2H de [[01.04_Concorrencia]], 5 etapas MAPRI, Bônus 14 Dossiês B2H, Dashboard delicada).
+- [x] 4A.4 Gerar o **Pacote de Contexto Único** em `saude-mental/.agents/context/` (`PRODUCT.md` e `DESIGN.md`), fechar o Par Cromático Tom-sobre-Tom em `_planos/BACKLOG-IconesAutorais_Homeostatica.md` e entregar os **2 briefs prontos para copiar e colar** (`_planos/BRIEF-Chat1_DesignWebEProduto_PilotoAB.md` e `_planos/BRIEF-Chat2_Impeccable_PilotoAB.md`), exigindo Preview HTML Isolado sem tocar em `src/`.
 
 ### Etapa 4B — Duelo A/B paralelo (Home `/` e Dashboard `/dashboard`)
 
@@ -151,6 +151,7 @@ Linguagem vetorial única derivada das curvas orgânicas e simetria da Flor de L
 
 ## Histórico de alterações
 
+- 20/12/2026: Etapa 4A 100% concluída (`COPYLAB` travado `verbatim`, regra de Par Cromático Tom-sobre-Tom no backlog de ícones, criação de `saude-mental/.agents/context/PRODUCT.md` e `DESIGN.md`, e entrega dos 2 briefs de alto raciocínio com Cláusula de Ruptura Estrutural para o Duelo A/B em `4B`).
 - 20/12/2026: Atualização da estratégia do Piloto A/B (`4B` com agentes de alto raciocínio em 2 cenários estéticos e visão sistêmica de ~26 rotas; `4C` em agentes isolados econômicos) e vínculo ao backlog completo de ícones autorais (`_planos/BACKLOG-IconesAutorais_Homeostatica.md`).
 - 20/12/2026: Gate 4A aprovado pelo fundador (Q4A.1=Sim, Q4A.2=A, Q4A.3=Sim, Q4A.4=Sem Swipe File), tarefa 4A.2 concluída no Vault e abertura do Laboratório de Copy (COPYLAB-Tema4_Pilotos_Home_Dashboard.md).
 - 20/12/2026: Criação do plano mestre do Tema 4 após conclusão e arquivamento do Tema 3, consolidando a auditoria real Brand Book vs. código (`DS-01` a `DS-12`), o espectro de voz em 3 registros, a pendência de LPs de tráfego pago e o protocolo do Duelo A/B (`design-web-e-produto` vs. `impeccable`).

@@ -1,7 +1,7 @@
 ---
 tipo: plano
 bloco: Planos
-status: rodada2_validacao_final
+status: travado_verbatim
 resumo: "Laboratório interativo de copy (rodada 1) dos 2 pilotos do Duelo A/B do Tema 4: Home Institucional B2H (Registro A: Verdade Sóbria) e Dashboard Logada (Registro C: Guia Delicado)."
 revisado: 20/12/2026
 tags:
@@ -48,7 +48,7 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
   - `81%` relatam alto nível de estresse
   - `75%` relatam alta demanda emocional
   - `86%` relatam sinais de esgotamento
-  - `35%` relatam ansiedade cotidiana
+  - `46%` relatam sintomas depressivos
 - **Referência exibida:** `DOI: 10.3390/healthcare10102096` *(Nota: validar via NotebookLM antes do lançamento caso deseje auditoria linha a linha da fonte).*
 
 ---
@@ -84,7 +84,7 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 >
 > Você tem direito a cuidar do que sente sem que isso pareça fragilidade profissional. Cuidar da própria regulação emocional sustenta a clareza de quem atende e protege a vida que existe depois do jaleco.
 >
-> A homeostatica nasceu nessa fronteira exata: oferecer rigor fisiológico, privacidade e prática objetiva para quem passa o dia cuidando dos outros.
+> O Algoritmo Emocional® preenche essa lacuna e facilita o acesso a práticas objetivas de regulação emocional que ajudam profissionais de saúde a recuperar o bem-estar e a homeostase na prática do cuidado.
 
 ---
 
@@ -100,7 +100,7 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 
 ---
 
-### Bloco 6: Por dentro do Algoritmo Emocional® (6 módulos canônicos)
+### Bloco 6: Por dentro do Algoritmo Emocional® (7 pilares da experiência)
 
 - **Mapeamento Completo (140 perguntas):** Identifique quais grupos emocionais concentram sua maior carga atual e receba uma Trilha Personalizada em ordem de prioridade.
 - **Videoaulas com Prática Guiada:** 14 videoaulas curtas com bases fisiológicas e comportamentais de cada emoção, sempre encerradas com uma prática guiada de 10 minutos.
@@ -108,6 +108,7 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 - **Diário Emocional Privado:** Espaço protegido e individual para registrar percepções após as práticas e acompanhar a mudança dos seus padrões ao longo das semanas.
 - **Comunidade B2H:** Ambiente reservado a profissionais de saúde para troca horizontal sem métricas de vaidade, sem julgamento e com regras rígidas de privacidade.
 - **14 Dossiês Científicos:** Curadoria científica completa em PDF com referências rastreáveis sobre as associações fisiológicas e comportamentais de cada emoção, disponível para consulta vitalícia no Plano Completo B2H.
+- **Jornada, Desafios e Conquistas:** Etapas práticas, desafios, níveis e selos desenhados para sustentar a constância diária e consolidar novos padrões de regulação emocional, sem rankings competitivos nem métricas de vaidade.
 
 ---
 
@@ -126,6 +127,26 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 - **Mais clareza sob pressão:** Práticas de regulação emocional apoiam o foco, a lucidez e a sustentabilidade da tomada de decisão em dias intensos.
 - **Descompressão real depois do expediente:** Reduzir estados prolongados de alerta ajuda o organismo a retomar sua capacidade natural de recuperação e contribui para uma rotina de sono mais equilibrada.
 - **Leitura precoce dos sinais do corpo:** Você passa a reconhecer padrões de sobrecarga cedo, com autonomia prática no seu tempo, em complemento ao acompanhamento médico e psicológico.
+
+---
+
+### Bloco 8B: Como o Algoritmo Emocional® se diferencia das alternativas
+
+- **Eyebrow:** `Comparativo direto`
+- **H2:** `Por que soluções isoladas deixam lacunas na rotina de quem cuida`
+- **Subtítulo:** `Veja como o ecossistema integrado do Algoritmo Emocional® atua em paralelo ao cuidado clínico tradicional e supera bibliotecas genéricas de áudios.`
+
+| Critério decisivo | Algoritmo Emocional® | Apps de Meditação | Agentes de IA | Terapia Tradicional |
+| :--- | :---: | :---: | :---: | :---: |
+| Mapeamento estruturado das 14 emoções e Estresse Clínico | Sim | Ausente | Ausente | Parcial |
+| Protocolos de 10 minutos específicos por emoção | Sim | Ausente | Ausente | Parcial |
+| Curadoria científica fisiológica com 14 Dossiês em PDF (B2H) | Sim | Parcial | Parcial | Sim |
+| Regulação prática sem precisar reviver traumas | Sim | Sim | Parcial | Ausente |
+| Privacidade integral e uso 24/7 entre atendimentos | Sim | Sim | Parcial | Ausente |
+| Diário criptografado, Relatórios e Gamificação de constância | Sim | Parcial | Ausente | Ausente |
+| Comunidade B2H moderada entre pares e custo anual previsível | Sim | Ausente | Ausente | Ausente |
+
+- **Nota abaixo da tabela:** *"O Algoritmo Emocional® atua como complemento prático no dia a dia e porta de entrada privada; ele não substitui psicoterapia ou acompanhamento médico."*
 
 ---
 
@@ -250,5 +271,6 @@ Foco 100% visual nesta rodada (conforme decisão do fundador: manter layout limp
 
 ## Histórico de alterações
 
+- 20/12/2026 (Trava Verbatim): Travada a copy dos pilotos com `46% sintomas depressivos`, fechamento do Manifesto focado no `Algoritmo Emocional®`, inclusão de `Jornada, Desafios e Conquistas` no Bloco 6 e inclusão do Bloco 8B (Comparativo competitivo B2H baseado em [[01.04_Concorrencia]]).
 - 20/12/2026 (Rodada 2): Hero travado conforme escolha do fundador, 4 pilares atualizados (`Regulação Emocional` e `Psicologia evolucionista`), bloco "Como funciona na prática" expandido para as 5 etapas do Framework MAPRI (sem sigla interna na copy pública), destaque explícito de bônus para os 14 Dossiês Científicos no Plano Completo B2H, referência técnica `supershrimp.io` na Carta do Futuro e foco 100% visual nos blocos de Relatos e Prévia do Blog.
 - 20/12/2026: Criação da Rodada 1 do Laboratório de Copy dos pilotos Home (`/`) e Dashboard (`/dashboard`) com base no Gate 4A aprovado.
