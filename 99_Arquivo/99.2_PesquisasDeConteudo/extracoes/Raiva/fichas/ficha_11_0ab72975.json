@@ -1,0 +1,452 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Cai D, Fu Y, Song Y, Lin H, Ba Y, Lian J [1, 2].\n- **Exact Full Title:** A causal relationship between irritability and cardiovascular diseases: a Mendelian randomization study [1, 2].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Frontiers in Cardiovascular Medicine* (*Front. Cardiovasc. Med.*), 2023, Volume 10 (Issue: `[Not reported in source]`):1174329 (Pages: `[Not reported in source]`), doi: 10.3389/fcvm.2023.1174329 / https://doi.org/10.3389/fcvm.2023.1174329 (URL: https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2023.1174329/full) [1-3].\n- **Study Design:** Two-sample Mendelian randomization (MR) analysis and two-step mediation MR analysis using summary-level genome-wide association study (GWAS) data [4-6].\n- **Population / Sample:** European-ancestry summary-level GWAS cohorts [7-9]. Exposure (irritability, UK Biobank `ukb-a-47`): 90,282 cases and 232,386 controls [4, 6, 7]. Outcomes (15 cardiovascular disease [CVD] phenotypes from UK Biobank + CARDIoGRAMplusC4D, FinnGen, Shah S. et al., and Malik R. et al.): coronary artery disease (122,733 cases / 424,528 controls), myocardial infarction (14,825 / 44,000), coronary angioplasty (7,920 / 187,840), coronary artery bypass grafting (5,779 / 187,840), coronary revascularization (12,271 / 187,840), heart failure (47,309 / 930,014), non-ischemic cardiomyopathy (11,400 / 175,752), atrial fibrillation (22,068 / 116,926), hypertension (55,917 / 162,837), hypertensive heart disease (3,938 / 162,837), stroke (40,585 / 406,111), ischemic stroke (34,217 / 406,111), ischemic stroke of large-artery atherosclerosis (4,373 / 406,111), ischemic stroke of small-vessel (5,386 / 406,111), and cardioembolic ischemic stroke (7,193 / 406,111) [6, 7]. Mediators: smoking initiation (GSCAN `ieu-b-4877`, 311,629 / 321,173), insomnia complaints (Hammerschlag AR. et al., `ebi-a-GCST004695`, 12,863 / 19,521), and depressed affect (Nagel M. et al., `ebi-a-GCST006475`, N = 357,957) [8].\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Genetic Instruments:** Irritability was indexed in the UK Biobank by the question \"Are you an irritable person?\" (`ukb-a-47`) [6, 7]. Single-nucleotide polymorphisms (SNPs) were selected as instrumental variables (IVs) at genome-wide significance (\\\\(p < 5 \\times 10^{-8}\\\\)), clumped for independence (\\\\(r^2 < 0.001\\\\), genetic distance 10,000 kb), and screened in PhenoScanner to exclude SNPs strongly associated (\\\\(p < 5 \\times 10^{-8}\\\\)) with potential confounders (BMI, hypertension, smoking, insomnia, and depressed affect) [8]. All retained SNPs had \\\\(F\\\\)-statistics \\\\(> 10\\\\), avoiding weak instrument bias (20–21 SNPs per CVD outcome) [8, 10, 11].\n- **Statistical Methods:** Inverse-variance weighted (IVW) served as the primary estimator (fixed-effects model, or multiplicative random-effects model when Cochran's \\\\(Q\\\\) indicated heterogeneity at \\\\(p < 0.05\\\\)), supplemented by weighted median, MR-Egger, and MR-PRESSO (outlier detection and correction) [12, 13]. Horizontal pleiotropy was evaluated via the MR-Egger intercept [12, 13].\n- **Significant Unidirectional Causal Effects (Irritability on CVDs via IVW):**\n  - Coronary artery disease (CAD): OR = 2.989 (95% CI: 1.521–5.874, \\\\(p = 0.001\\\\)) [10, 14].\n  - Myocardial infarction (MI): OR = 2.329 (95% CI: 1.145–4.737, \\\\(p = 0.020\\\\)) [10, 14].\n  - Coronary angioplasty (CA): OR = 5.989 (95% CI: 1.696–21.153, \\\\(p = 0.005\\\\)) [10, 14].\n  - Atrial fibrillation (AF): OR = 4.646 (95% CI: 1.268–17.026, \\\\(p = 0.02\\\\)) [10, 14].\n  - Hypertensive heart disease (HHD): OR = 8.203 (95% CI: 1.614–41.698, \\\\(p = 0.011\\\\)) [10, 14].\n  - Non-ischemic cardiomyopathy (NIC): OR = 5.186 (95% CI: 1.994–13.487, \\\\(p = 0.001\\\\)) [10, 14].\n  - Heart failure (HF): OR = 2.253 (95% CI: 1.327–3.828, \\\\(p = 0.003\\\\)) [10, 14].\n  - Stroke: OR = 2.334 (95% CI: 1.270–4.292, \\\\(p = 0.006\\\\)) [10, 14].\n  - Ischemic stroke (IS): OR = 2.249 (95% CI: 1.156–4.374, \\\\(p = 0.017\\\\)) [10, 14].\n  - Ischemic stroke of large-artery atherosclerosis (ISla): OR = 14.326 (95% CI: 2.750–74.540, \\\\(p = 0.002\\\\)) [10, 14].\n- **Non-Significant / Null Causal Effects:** Insufficient evidence was found for a causal effect of genetically predicted irritability on coronary artery bypass grafting (CABG), coronary revascularization (CR), hypertension (HTN), small-vessel ischemic stroke (ISsv), or cardioembolic ischemic stroke (ISce) [10].\n- **Sensitivity & Pleiotropy Results:** Significant SNP heterogeneity (Cochran's \\\\(Q\\\\) \\\\(p < 0.05\\\\)) was observed for CAD (\\\\(p = 0.001\\\\)), MI (\\\\(p = 0.003\\\\)), CA (\\\\(p < 0.001\\\\)), CABG (\\\\(p = 0.002\\\\)), CR (\\\\(p = 0.012\\\\)), AF (\\\\(p = 0.015\\\\)), and HTN (\\\\(p < 0.001\\\\)) [11, 13]. MR-Egger intercepts did not deviate significantly from zero (\\\\(p > 0.05\\\\)) for any outcome except HTN (\\\\(p = 0.024\\\\)), indicating absence of directional horizontal pleiotropy in those analyses [11, 13]. Weighted median, MR-Egger, and MR-PRESSO estimates were generally directionally consistent with IVW [13].\n- **Two-Step Mediation MR Findings:**\n  - *Step 1 (Irritability on Mediators):* Genetically predicted irritability causally increased smoking initiation (21 SNPs; OR = 1.919 in Table 3 / 1.911 in text, 95% CI: 1.276–2.886, \\\\(p = 0.002\\\\)), insomnia (21 SNPs; OR = 4.324, 95% CI: 2.359–7.929, \\\\(p < 0.001\\\\)), and depressed affect (20 SNPs; OR = 3.327, 95% CI: 2.682–4.127, \\\\(p < 0.001\\\\)) [15, 16].\n  - *Step 2 (Mediators on CVDs) & Mediated Proportions:* Smoking causally increased CAD (OR = 1.218, \\\\(p < 0.001\\\\); mediated proportion = 12%, mediation OR = 1.137), CA (OR = 1.443, \\\\(p < 0.001\\\\); 13%, OR = 1.270), NIC (OR = 1.164, \\\\(p = 0.044\\\\); 6%, OR = 1.104), HF (OR = 1.197, \\\\(p < 0.001\\\\); 14%, OR = 1.125), and ISla (OR = 1.302, \\\\(p = 0.038\\\\); 6%, OR = 1.188), with null effects on AF (\\\\(p = 0.119\\\\)) and HHD (\\\\(p = 0.795\\\\)) [16-18]. Insomnia causally increased CAD (OR = 1.082, \\\\(p = 0.015\\\\); 10%, OR = 1.122) and NIC (OR = 1.180, \\\\(p = 0.014\\\\); 15%, OR = 1.274), with null effects on CA (\\\\(p = 0.934\\\\)), AF (\\\\(p = 0.898\\\\)), HHD (\\\\(p = 0.975\\\\)), HF (\\\\(p = 0.310\\\\)), and ISla (\\\\(p = 0.496\\\\)) [17-19]. Depressed affect causally increased CAD (OR = 1.279, \\\\(p = 0.002\\\\); 27%, OR = 1.344), HHD (OR = 1.950, \\\\(p = 0.028\\\\); 38%, OR = 2.232), and HF (OR = 1.260, \\\\(p = 0.011\\\\); 34%, OR = 1.320), with null Step-2 \\\\(p\\\\)-values for AF (\\\\(p = 0.173\\\\)), NIC (\\\\(p = 0.306\\\\)), ISla (\\\\(p = 0.873\\\\)), and CA (\\\\(p = 0.091\\\\); Table 4 nevertheless reports a mediation calculation for CA of 26%, OR = 1.602) [17-19].\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Conceptualization of Irritability:** Cited as characterized by impulsiveness, anger, and hostility, representing a tendency to overreact to aversive stimuli with negative affect (Suarez et al.) [20-22].\n- **Observational & Meta-Analytic Cardiovascular Associations:**\n  - *CAD:* A cohort of 225 patients with suspected CAD linked high irritability scores to significant luminal stenosis (Vecsey-Nagy et al.) [20-22]; a cohort of 506 women with suspected CAD linked hostile affect and aggressive responses to poorer event-free survival and adverse events (Olson et al.) [21, 23]; and prospective Normative Aging Study analyses reported a dose–response relationship between anger and CAD over 10.9 years of follow-up (Kawachi et al.; Kubzansky et al.) [20-22].\n  - *Hypertension & Cardiac Remodeling:* In 6,292 Japanese participants, men with higher \"anger-in\" scores had a 50% higher hypertension risk, whereas no association appeared in women (Ohira) [23, 24]; affective temperaments were also associated with arterial stiffness (Kőrösi et al.) [20, 22] and left ventricular hypertrophy in chronic hypertensive patients (Vecsey-Nagy et al.) [23, 24].\n  - *Atrial Fibrillation:* A meta-analysis reported a 15% increased AF incidence with anger (Wu et al.) [20, 22, 25] and a Swedish cohort linked anger to higher AF risk (Titova et al.) [23, 25], whereas MESA found no significant association between anger, anxiety, chronic stress, and AF (Garg et al.) [25, 26].\n  - *Heart Failure:* A Swedish cohort reported increased HF risk with anger (HR = 1.19; Titova et al.) [23, 25], and the prospective ARIC study (N = 13,171) found higher HF incidence with high trait anger (HR = 1.44, attenuated to 1.26 in men after adjusting for comorbidities and depressive symptoms; Kucharska-Newton et al.) [20, 22, 25]. Anger was also associated with worse resting left ventricular diastolic pressure in HF patients (Harris et al.) [25, 26].\n  - *Stroke:* A narrative review highlighted anger as both a trigger and consequence of stroke (Choi-Kwon & Kim) [26, 27]; a Finnish cohort found men with the highest expressed anger had twice the stroke risk (Everson et al.) [20, 22, 27]; and ARIC (N = 13,851, 6.4 years follow-up) reported 2.82-fold higher risk for combined strokes and 2.93-fold higher risk for ischemic stroke in high trait anger (Williams et al.) [26, 27].\n- **Psychophysiological & Behavioral Mechanisms Cited:**\n  - *Neuroendocrine Activation:* Highly hostile individuals exhibit persistently elevated catecholamine and cortisol secretion in response to anger-provoking stimuli (Suarez et al.) [22, 28] and increased daytime cortisol excretion alongside hypothalamic–hypophyseal axis activation (Pope & Smith; Moons et al.) [26, 28].\n  - *Vascular, Inflammatory & Prothrombotic Pathways:* Neuroendocrine activation is cited as causing endothelial injury, increased vascular rigidity, and disruption of vulnerable plaques [28]. An angry temperament is also cited as augmenting platelet aggregation, decreasing fibrinolytic potential, and increasing plasma viscosity via enhanced inflammatory and prothrombotic responses (Girard et al.) [26, 28], while catecholamine surges may induce transient left ventricular dysfunction [25].\n  - *Behavioral & Affective Correlates:* Irritable populations show higher propensities for cigarette smoking (Bisol et al.) [23, 29], insomnia symptoms (Oniszczenko et al.) [23, 29], and depressed affect (Eyre et al.; Carter Leno et al.) [23, 29].\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Irritability is defined in the source as being best described by impulsiveness, anger, and hostility, constituting a tendency to overreact to aversive stimuli with negative affect [20, 21]. In the primary GWAS dataset (UK Biobank), it was operationalized via the self-report item \"Are you an irritable person?\" [6].\n- **2. Associated or Derived Emotions:** Irritability is conceptually linked with anger and hostility [20, 21], and primary two-step MR results demonstrate that genetic susceptibility to irritability causally increases depressed affect (OR = 3.327, 95% CI: 2.682–4.127, \\\\(p < 0.001\\\\)) [15, 16].\n- **7. Compensatory Behavioral Patterns:** Primary MR analyses establish that genetically predicted irritability causally increases smoking initiation (OR = 1.919, 95% CI: 1.276–2.886, \\\\(p = 0.002\\\\)) [15, 16]. Cited observational literature also references \"anger-in\" (suppressed anger) versus expressed anger [24, 27], aggressive responses [21], and irritability-related unhealthy behaviors [24].\n- **10. Main Triggers:** The source characterizes irritability as an overreaction to \"aversive stimuli\" [20, 21] and cites that \"anger-provoking stimuli\" elicit elevated catecholamine and cortisol responses in highly hostile individuals [28].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** In the Discussion, the authors cite that an angry temperament can elevate **catecholamine** levels [25], and that highly hostile individuals exhibit persistently high **catecholamine** and **cortisol** secretion in response to anger-provoking stimuli as well as increased daytime cortisol excretion [28].\n- **14. Systemic Physiological Responses:**\n  - *Cardiovascular & Vascular:* Primary MR findings establish causal links from irritability to CAD, MI, CA, AF, HHD, NIC, HF, stroke, IS, and ISla [10, 14]. Cited mechanisms include endothelial injury, increased vascular rigidity, disruption of vulnerable plaques, transient left ventricular dysfunction, worse resting left ventricular diastolic pressure, left ventricular hypertrophy, and significant luminal stenosis [21, 24, 25, 28].\n  - *Hematological & Immune/Prothrombotic:* Cited literature links an angry temperament to augmented platelet aggregation, decreased fibrinolytic potential, increased plasma viscosity, and enhanced inflammatory and prothrombotic responses [28].\n  - *Sleep:* Primary MR analyses demonstrate that irritability causally increases insomnia complaints (OR = 4.324, 95% CI: 2.359–7.929, \\\\(p < 0.001\\\\)), which mediate 10% of CAD risk and 15% of NIC risk [15-18].\n- **15. Stress Axes Activation (HPA & SAM):** The Discussion cites activation of the **hypothalamic–hypophyseal axis** (HPA axis), evidenced by increased daytime cortisol excretion and elevated cortisol and catecholamine (SAM-related) secretion during anger-provoking stimuli in hostile individuals [28].\n- **16. Associated Functional Complaints:** Insomnia complaints are identified as a causally downstream functional complaint of irritability (OR = 4.324, \\\\(p < 0.001\\\\)) [15, 16].\n- **19. Protective & Regulation Strategies:** The authors conclude that early active interventions to manage anger and correct unhealthy lifestyle habits (specifically controlling smoking, insomnia, and depressed affect) in irritable individuals are warranted to prevent adverse cardiovascular events [28, 30, 31].\n- **20. Integrative Psychophysiological Loop:** The two-step MR model and Discussion integrate a pathway in which genetic predisposition to irritability drives behavioral and affective risk factors (smoking initiation, insomnia, and depressed affect) [15, 17] alongside neuroendocrine (catecholamines, cortisol, hypothalamic–hypophyseal axis), vascular (endothelial injury, arterial rigidity, plaque disruption), and inflammatory/prothrombotic (platelet aggregation, plasma viscosity) mechanisms to promote cardiovascular disease [28, 31].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated genetic associations show causal links between irritability and 10 CVD outcomes (CAD, MI, CA, AF, HHD, NIC, HF, stroke, IS, ISla) as well as smoking initiation, insomnia, and depressed affect, with null associations for CABG, CR, HTN, ISsv, and ISce [10, 14-16]. Cited physiological biomarkers include catecholamines, cortisol, platelet aggregation, fibrinolytic potential, plasma viscosity, and inflammatory/prothrombotic markers [25, 28].\n\n### D. Author-Stated Methodological Limitations\n1. **European-Ancestry Restriction:** All included GWAS participants were of European ancestry; because cardiovascular risk factors, prevalence, and mortality vary across ethnicities, the causal estimates may not generalize to non-European populations [9].\n2. **Partial Sample Overlap:** Despite efforts to minimize overlap, the CAD and MI outcome datasets were partly derived from UK Biobank data (the same cohort used for irritability), which may introduce slight bias into the MR estimates; the authors used coronary angioplasty from FinnGen to corroborate the findings [7, 9].\n3. **MR-PRESSO Outliers:** MR-PRESSO detected outliers in the analyses for AF, MI, and CABG; although MR-Egger regression indicated no horizontal pleiotropy, the authors state that the MR results should be interpreted with caution [9]. (Additionally, Cochran's \\\\(Q\\\\) indicated heterogeneity for CAD, MI, CA, CABG, CR, AF, and HTN, and MR-Egger intercept \\\\(p = 0.024\\\\) for HTN [11, 13].)\n\n### E. Items Not Covered in This Source\n`0, 3, 4, 5, 6, 8, 9, 11, 12, 17, 18` [6, 20, 28].",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Anger\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "e69de410-11fc-4ee5-a5e3-3bce367002ec",
+  "sources_used": [
+    "0ab72975-10ca-4fe1-bec2-b33922029335"
+  ],
+  "citations": {
+    "1": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "2": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "3": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "4": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "5": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "6": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "7": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "8": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "9": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "10": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "11": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "12": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "13": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "14": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "15": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "16": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "17": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "18": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "19": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "20": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "21": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "22": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "23": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "24": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "25": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "26": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "27": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "28": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "29": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "30": "0ab72975-10ca-4fe1-bec2-b33922029335",
+    "31": "0ab72975-10ca-4fe1-bec2-b33922029335"
+  },
+  "references": [
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 1,
+      "chunk_id": "a69eefb0-5657-4000-9ea4-b4f4bf258b02",
+      "cited_text": "Volume 10 - 2023 | https://doi.org/10.3389/fcvm.2023.1174329 ORIGINAL RESEARCH article Front. Cardiovasc. Med., 29 May 2023 Sec. Cardiovascular Epidemiology and Prevention Volume 10 - 2023 | https://doi.org/10.3389/fcvm.2023.1174329 A causal relationship between irritability and cardiovascular diseases: a Mendelian randomization study D C Dihui Cai † Y F Yin Fu † Y S Yongfei Song H L Hui Lin Y B Yanna Ba J L Jiangfang Lian * Department of Cardiology, Lihuili Hospital Affiliated to Ningbo University, Ningbo University, Ningbo Institute of Innovation for Combined Medicine and Engineering, Ningbo, China"
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 2,
+      "chunk_id": "66cb164b-534a-4912-bbd2-0a202abfbbf8",
+      "cited_text": "Copy to clipboard Citation Cai D, Fu Y, Song Y, Lin H, Ba Y and Lian J (2023) A causal relationship between irritability and cardiovascular diseases: a Mendelian randomization study. Front. Cardiovasc. Med. 10:1174329. doi: 10.3389/fcvm.2023.1174329 Copy citation Export citation file BibTex EndNote Reference Manager Simple Text file Facebook X LinkedIn [](mailto:?subject=Interesting science article: A causal relationship between irritability and cardiovascular diseases: a Mendelian randomization study&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"A causal relationship between irritability and cardiovascular diseases: a Mendelian randomization study\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2023.1174329/full)[Email](mailto:?subject=Interesting science article: A causal relationship between irritability and cardiovascular diseases: a Mendelian randomization study&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"A causal relationship between irritability and cardiovascular diseases: a Mendelian randomization study\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2023.1174329/full) WeChat Data Sheet 1.DOCX Guidelines Author guidelines Services for authors Policies and publication ethics Editor guidelines Fee policy Explore Articles Research Topics Journals How we publish Outreach Frontiers Forum Frontiers Policy Labs Frontiers for Young Minds Frontiers Planet Prize Connect Help center Emails and alerts Contact us Submit Career opportunities"
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 3,
+      "chunk_id": "9408cd4a-378f-4e39-a5ba-bfc7dd155e71",
+      "cited_text": "All journals All articles Submit your research Search Login Frontiers in Cardiovascular Medicine Sections Sections Aortic Surgery and Endovascular Repair Archive Atherosclerosis and Vascular Medicine Cardiac Rhythmology Cardio-Oncology Cardioneurology Cardiovascular Biologics and Regenerative Medicine Cardiovascular Epidemiology and Prevention Cardiovascular Genetics and Systems Medicine Cardiovascular Imaging Cardiovascular Metabolism Cardiovascular Nursing Cardiovascular Pharmacology and Drug Discovery Cardiovascular Surgery Clinical and Translational Cardiovascular Medicine Coronary Artery Disease General Cardiovascular Medicine Heart Failure and Transplantation Heart Valve Disease Hypertension Intensive Care Cardiovascular Medicine Lipids in Cardiovascular Disease Pediatric Cardiology Precision Cardiology Sex and Gender in Cardiovascular Medicine Structural Interventional Cardiology Thrombosis and Haemostasis"
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 4,
+      "chunk_id": "0aa5979a-b75d-4d50-bfd3-2813b2ec5ee7",
+      "cited_text": "Article metrics View details Abstract Background: Observational studies have suggested that irritability is associated with a higher risk of cardiovascular disease (CVD). However, the potential causal association is not clear. Therefore, we used Mendelian randomization (MR) analysis to assess the causal association of irritability with CVD risk. Methods: A two-sample MR analysis was performed to confirm the causal association of irritability with the risk of several common CVDs. The exposure data were derived from the UK biobank involving 90,282 cases and 232,386 controls, and outcome data were collected from the published genome-wide association studies (GWAS) and FinnGen database. Inverse-variance weighted (IVW), MR-Egger, and weighted median methods were performed to assess the causal association. Furthermore, the mediating effect of smoking, insomnia, and depressed affect was explored by using a two-step MR."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 5,
+      "chunk_id": "14acaad8-e44f-4e15-8ade-0595b858f935",
+      "cited_text": "Nevertheless, so far, no MR studies have focused on the causal inference between irritability and CVDs. In this study, the objective is to assess the potential causal association between irritability and various CVDs by implementing a two-sample MR analysis and a two-step MR analysis. 2. Methods 2.1. Study design and data sources A summary of the study design is presented in Figure 1 . Two-sample MR analyses were performed to evaluate the causality between genetic susceptibility to irritability and the risk of several CVDs. Moreover, we used a two-step MR to estimate whether the causal relationship is mediated by CVD risk factors such as smoking, insomnia, and depressed affect."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 6,
+      "chunk_id": "8600699c-c77d-474e-8a17-52a35f3d6b78",
+      "cited_text": "Figure 1 Overview of the study design. MR-PRESSO, MR pleiotropy residual sum and outlier test; IVW, inverse variance weighted. Genetic variants (single-nucleotide polymorphisms (SNPs)) were applied as instrumental variables (IVs) to explore the causal relationship. The whole process followed the three main assumptions in MR analysis: (a) IVs are robustly related to exposure factors; (b) IVs are not associated with confounding factors; and (c) IVs influence the risk of the outcomes only via exposure ( 10 ). Summary-level data for irritability were obtained from the UK Biobank (UKB) involving 90,282 cases and 232,386 controls. The question “Are you an irritable person?” was used to reflect irritability in the data sources. The data for various CVDs were derived from recently publicly available genome-wide association studies (GWASs) and the FinnGen GWAS database, including coronary artery disease (CAD), myocardial infarction (MI), coronary angioplasty (CA), coronary artery bypass grafting (CABG), coronary revascularization (CR), atrial fibrillation (AF), hypertension (HTN), hypertensive heart disease (HHD), non-ischemic cardiomyopathy (NIC), stroke, ischemic stroke (IS), ischemic stroke of large-artery atherosclerosis (ISla), ischemic stroke of small-vessel (ISsv), and cardioembolic ischemic stroke (ISce). All summary statistics associated with irritability and CVDs in the present study were retrieved from the IEU OpenGWAS Project ( https://gwas.mrcieu.ac.uk/ ), and a detailed description is listed in Table 1 ."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 7,
+      "chunk_id": "b671b68c-7f7f-4495-9eaf-e2d908d3e250",
+      "cited_text": "Table 1 Phenotypes Data source Phenotypic code Cases/controls Ancestry <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Exposures",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Irritability",
+            "UK Biobank",
+            "ukb-a-47",
+            "90,282/232,386",
+            "European"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 8,
+      "chunk_id": "d74d1a54-f001-4c0f-baa5-f41a50bc6f36",
+      "cited_text": "<cited_table> Data sources. 2.2. Selection of instrumental variables SNPs were identified as IVs at the genome-wide significance threshold ( p < 5 × 10 −8 ). To ensure independence between the included SNPs as IVs, we set the linkage disequilibrium (LD) threshold for grouping to r 2 < 0.001 and a genetic distance of 10,000 kb. PhenoScanner ( 16 ) was used to search for each included SNP to estimate the associations with potential confounders (BMI, hypertension, smoking, insomnia, and depressed affect) and exclude those strongly associated with the confounders ( p < 5 × 10 −8 ). The details of the used SNPs between exposure (irritability, smoking, insomnia, and depressed affect) and outcomes (CVDs) are given in Supplementary Table S1 – S43 . F -statistics were used to eliminate the weak instrument bias of the used SNPs. An F -statistic >10 indicated the correlation between the IVs, and exposure was considered sufficiently strong and avoided a weak instrument bias ( 17 ).",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Mediator",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Smoking initiation",
+            "GSCAN",
+            "ieu-b-4877",
+            "311,629/321,173",
+            "European"
+          ],
+          [
+            "Insomnia complaints",
+            "Hammerschlag AR. et al",
+            "ebi-a-GCST004695",
+            "12,863/19,521",
+            "European"
+          ],
+          [
+            "Depressed affect",
+            "Nagel M. et al",
+            "ebi-a-GCST006475",
+            "357,957",
+            "European"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 9,
+      "chunk_id": "2accb260-4eac-4c1b-9f93-074c9a764ee5",
+      "cited_text": "Inevitably, certain limitations should be acknowledged. First, all participants involved in our study were Europeans. However, risk factors, prevalence, and mortality are different in different ethnicities. Therefore, in other ethnicities and populations, our findings possibly cannot explain the potential causality of irritability and CVDs. In addition, we tried our best to avoid sample overlap, but the datasets of CAD and MI were partly prepared from UKB data, which may cause slightly biased MR estimates. Therefore, we further confirmed the causality of irritability by highlighting the necessity of angioplasty intervention, because coronary angioplasty is the main diagnosis and treatment method for patients with coronary heart disease. Finally, a part MR-PRESSO analysis method detected outliers (AF, MI, and CABG), but the result of the MR-Egger regression analysis showed that there was no horizontal pleiotropy. Therefore, the results of the MR analysis should be interpreted with caution."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 10,
+      "chunk_id": "3bfb7181-668a-42f1-b5f7-e6874ea97dfd",
+      "cited_text": "3. Results 3.1. Selection of instrumental variables Detailed characteristics of SNPs selected to predict irritability are displayed in Supplementary Table S1 . All SNPs satisfied established screening criteria in Methods. There was no weak tool bias in the IV strength test since the F -statistic of all SNPs >10. 3.2. Causal estimates of genetic susceptibility to irritability and CVD risk The genetically predicted results between irritability and various CVDs are presented in Figure 3 . The IVW analyses as the main analysis method indicated that genetically predicted irritability was positively associated with the risk of several CVDs, including CAD (OR: 2.989, 95% CI: 1.521–5.874, p = 0.001), MI (OR: 2.329, 95% CI: 1.145–4.737, p = 0.020), CA (OR: 5.989, 95% CI: 1.696–21.153, p = 0.005), AF (OR: 4.646, 95% CI: 1.268–17.026, p 0.02), HHD (OR: 8.203, 95% CI: 1.614–41.698, p = 0.011), NIC (OR: 5.186, 95% CI: 1.994–13.487, p = 0.001), HF (OR: 2.253, 95% CI: 1.327–3.828, p = 0.003), stroke (OR: 2.334, 95% CI: 1.270–4.292, p = 0.006), IS (OR: 2.249, 95% CI: 1.156–4.374, p = 0.017), and ISla (OR: 14.326, 95% CI: 2.750–74.540, p = 0.002). Nevertheless, insufficient evidence indicated that genetically predicted irritability had a remarkable causal relationship with the prevalence of other CVDs such as CABG, CR, HTN, ISsv, and ISce ( Figure 3 )."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 11,
+      "chunk_id": "db53d5e3-33e7-4bbb-8779-2bae389da717",
+      "cited_text": "Table 2 | MR analysis | SNP ( n ) | Heterogeneity test ||| Pleiotropy test ||| | ^^ | ^^ | Q | Q_df | Q -pval | Egger_intercept | SE | p | | --- | --- | --- | --- | --- | --- | --- | --- | | IRR–CAD | 21 | 44.620 | 20 | 0.001 | 0.013 | 0.015 | 0.398 | | IRR–MI | 21 | 42.320 | 20 | 0.003 | 0.028 | 0.015 | 0.075 | | IRR–CA | 21 | 58.657 | 19 | <0.001 | 0.009 | 0.018 | 0.640 | | IRR–CABG | 21 | 43.676 | 20 | 0.002 | 0.071 | 0.046 | 0.141 | | IRR–CR | 21 | 36.865 | 20 | 0.012 | 0.052 | 0.031 | 0.112 | | IRR–AF | 21 | 36.197 | 20 | 0.015 | 0.040 | 0.028 | 0.137 | | IRR–HTN | 21 | 47.566 | 20 | <0.001 | 0.045 | 0.018 | 0.024 | | IRR–HHD | 21 | 16.039 | 20 | 0.714 | 0.017 | 0.036 | 0.651 | | IRR–NIC | 21 | 22.291 | 20 | 0.325 | 0.008 | 0.023 | 0.744 | | IRR–HF | 20 | 27.517 | 19 | 0.093 | 0.016 | 0.014 | 0.255 | | IRR–stroke | 21 | 19.323 | 20 | 0.501 | 0.012 | 0.014 | 0.402 | | IRR–IS | 21 | 22.568 | 20 | 0.310 | 0.012 | 0.016 | 0.447 | | IRR–Isla | 21 | 24.162 | 20 | 0.235 | 0.016 | 0.042 | 0.697 | | IRR–ISsv | 21 | 20.989 | 20 | 0.398 | −0.013 | 0.036 | 0.726 | | IRR–Isce | 21 | 17.111 | 20 | 0.646 | −0.051 | 0.029 | 0.091 |"
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 12,
+      "chunk_id": "2c18d3ff-1b6e-41b5-954f-d5a1ca762d80",
+      "cited_text": "2.3. Statistical analyses R packages (TwoSampleMR and MR-PRESSO) and R software (version 4.2.0) were performed for the statistical analysis. Multiple MR methods were employed to assess the causal association between irritability and CVDs. Each method has different assumptions for achieving effective IVs. Inverse-variance weighted (IVW) was used as the main method in MR analyses, as the results of the IVW method are generally most reliable when the total IVs are valid ( 13 ). MR-pleiotropy residual sum and outlier (MR-PRESSO) were used to discover outliers in IVW linear regression and correct MR estimates after removing outliers when they exist ( 18 ). In addition, weighted median ( 19 ) and MR-Egger ( 20 ) methods were applied as secondary supplements. Several methods were implemented for sensitivity analysis to confirm the validity and robustness of the results. The heterogeneity of the used SNPs was assessed through Cochrane's Q test; if heterogeneity existed ( p < 0.05), the multiplicative random effects IVW was considered as the main method to obtain a robust and conservative result. Moreover, MR-Egger regression analysis was performed to assess whether a directional pleiotropy of the used IVs existed by its intercept."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 13,
+      "chunk_id": "541e1bb3-1d6b-46f4-95f9-433394f17ad9",
+      "cited_text": "The effect estimator of most statistical analysis models remained generally directionally consistent with IVW analysis, such as weighted median, MR-Egger, and MR-PRESSO. In all the causal analyses, most MR-PRESSO analysis methods did not detect outliers, demonstrating the reliability of the causal relationship estimates in this study ( Figure 3 ). Moreover, scatter plots showed the associations between irritability and various CVD risks ( Supplementary Figure S1 ). 3.3. MR sensitivity analysis In Cochran's Q test, we found that there was heterogeneity between the used SNPs in part analyses of causal effects ( p -values of Cochran's Q statistics <0.05) such as CAD, MI, CA, CABG, CR, AF, and HTN. Consequently, multiplicative random effects IVW was used in these causal effect analyses, and IVW analysis was implemented with a fixed-effects model in other effect analyses ( Table 2 ). In addition, apart from HTN, we did not observe that the intercepts of the MR-Egger analysis deviated from zero in all studies, demonstrating that there was no horizontal pleiotropy ( Table 2 and Supplementary Figure S1 )."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 14,
+      "chunk_id": "b06c8d6e-e1cd-4ba5-b961-fcff312cf6f9",
+      "cited_text": "Results: The MR analysis indicated that genetically predicted irritability increased the risk of CVD, including coronary artery disease (CAD) (Odds ratio, OR: 2.989; 95% confidence interval, CI: 1.521–5.874, p = 0.001), myocardial infarction (MI) (OR: 2.329, 95% CI: 1.145–4.737, p = 0.020), coronary angioplasty (OR: 5.989, 95% CI: 1.696–21.153, p = 0.005), atrial fibrillation (AF) (OR: 4.646, 95% CI: 1.268–17.026, p = 0.02), hypertensive heart disease (HHD) (OR: 8.203; 95% CI: 1.614–41.698, p = 0.011), non-ischemic cardiomyopathy (NIC) (OR: 5.186; 95% CI: 1.994–13.487, p = 0.001), heart failure (HF) (OR: 2.253; 95% CI: 1.327–3.828, p = 0.003), stroke (OR: 2.334; 95% CI: 1.270–4.292, p = 0.006), ischemic stroke (IS) (OR: 2.249; 95% CI: 1.156–4.374, p = 0.017), and ischemic stroke of large-artery atherosclerosis ISla (OR: 14.326; 95% CI: 2.750–74.540, p = 0.002). The analysis also indicated that smoking, insomnia, and depressed affect play an important role in the process of irritability leading to cardiovascular disease."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 15,
+      "chunk_id": "b12740a6-05a9-4843-8ad5-38c475cc9707",
+      "cited_text": "3.4. Mediation MR analysis results Considering the higher propensity for smoking, insomnia, and depressed affect in the irritable population, these factors may be mediators causing the adverse effect of irritability on various CVDs. We assessed the mediating pathways of smoking initiation, insomnia, and depressed affect in irritability on the risk of several CVDs by performing a two-step MR analysis ( Figure 2 ). In the first step, we investigated the causal effect of irritability on smoking initiation (IVW: OR: 1.911, 95% CI: 1.276–2.886, p = 0.002), irritability on insomnia (IVW: OR: 4.324, 95% CI: 2.359–7.929, p < 0.001), and irritability on depressed affect (IVW: OR: 3.327, 95% CI: 2.682–4.127, p < 0.001) ( Table 3 and Supplementary Table S44 )."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 16,
+      "chunk_id": "b86df402-5a90-46f8-85ae-0c47ac9d43ca",
+      "cited_text": "Table 3 Number of SNPs OR (95% CI) p <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Irritability on mediators (smoking, insomnia, depressed affect)",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Smoking",
+            "21",
+            "1.919 (1.276,2.886)",
+            "0"
+          ],
+          [
+            "Insomnia",
+            "21",
+            "4.324 (2.359,7.929)",
+            "<0"
+          ],
+          [
+            "Depressed affect",
+            "20",
+            "3.327 (2.682,4.127)",
+            "<0"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 17,
+      "chunk_id": "7094ba62-074b-4a77-b216-ec44d14fce8e",
+      "cited_text": "Finally, we assessed the causal effect of irritability on several CVDs through the mediating effect of smoking (irritability on CAD: mediated proportion = 12%, OR = 1.137; irritability on CA: mediated proportion = 13%, OR = 1.270; irritability on NIC: mediated proportion = 6%, OR = 1.104; irritability on HF: mediated proportion = 14%, OR = 1.125; irritability on ISla: mediated proportion = 6%, OR = 1.188), insomnia (irritability on CAD: mediated proportion = 10%, OR = 1.122; irritability on NIC: mediated proportion = 15%, OR = 1.274), and depressed affect (irritability on CAD: mediated proportion = 27%, OR = 1.344; irritability on CA: mediated proportion = 26%, OR = 1.602; irritability on HHD: mediated proportion = 38%, OR = 2.232; irritability on HF: mediated proportion = 34%, OR = 1.320) ( Table 4 )."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 18,
+      "chunk_id": "acdfeb51-d506-4e89-ba64-6064ea2712e6",
+      "cited_text": "Table 4 <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Trait",
+            "Total effect (OR)",
+            "Direct effect (OR)",
+            "Mediation effect (OR)",
+            "Proportion mediated (%)"
+          ],
+          [
+            "Smoking (IRR on CAD)",
+            "2.989",
+            "2.629",
+            "1.137",
+            "12"
+          ],
+          [
+            "Smoking (IRR on CA)",
+            "5.989",
+            "4.715",
+            "1.270",
+            "13"
+          ],
+          [
+            "Smoking (IRR on NIC)",
+            "5.186",
+            "4.698",
+            "1.104",
+            "6"
+          ],
+          [
+            "Smoking (IRR on HF)",
+            "2.253",
+            "2.004",
+            "1.125",
+            "14"
+          ],
+          [
+            "Smoking (IRR on ISla)",
+            "14.326",
+            "12.060",
+            "1.188",
+            "6"
+          ],
+          [
+            "Insomnia (IRR on CAD)",
+            "2.989",
+            "2.665",
+            "1.122",
+            "10"
+          ],
+          [
+            "Insomnia (IRR on NIC)",
+            "5.186",
+            "4.070",
+            "1.274",
+            "15"
+          ],
+          [
+            "Depressed affect (IRR on CAD)",
+            "2.989",
+            "2.224",
+            "1.344",
+            "27"
+          ],
+          [
+            "Depressed affect (IRR on CA)",
+            "5.989",
+            "3.738",
+            "1.602",
+            "26"
+          ],
+          [
+            "Depressed affect (IRR on HHD)",
+            "8.203",
+            "3.676",
+            "2.232",
+            "38"
+          ],
+          [
+            "Depressed affect (IRR on HF)",
+            "2.253",
+            "1.707",
+            "1.320",
+            "34"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 19,
+      "chunk_id": "eba8e577-9b35-444f-b554-7d157c2b262c",
+      "cited_text": "<cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Insomnia on cardiovascular diseases",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Coronary artery disease",
+            "22",
+            "1.082 (1.015,1.152)",
+            "0"
+          ],
+          [
+            "Coronary angioplasty",
+            "22",
+            "1.007 (0.849,1.195)",
+            "0.934"
+          ],
+          [
+            "Atrial fibrillation",
+            "22",
+            "1.011 (0.854,1.198)",
+            "0.898"
+          ],
+          [
+            "Hypertensive heart disease",
+            "22",
+            "1.004 (0.802,1.255)",
+            "0.975"
+          ],
+          [
+            "Non-ischemic cardiomyopathy",
+            "22",
+            "1.180 (1.034,1.347)",
+            "0"
+          ],
+          [
+            "Heart failure",
+            "22",
+            "1.038 (0.966,1.116)",
+            "0.310"
+          ],
+          [
+            "Ischemic stroke (large-artery atherosclerosis)",
+            "23",
+            "1.125 (0.801,1.580)",
+            "0.496"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 20,
+      "chunk_id": "cb6de5ac-85da-481a-bca6-5eced0f2f207",
+      "cited_text": "Irritability is best described by impulsiveness, anger, and hostility and is a tendency to overreact to aversive stimuli with negative affect ( 5 ). Some observational studies have shown that irritability is significantly related to various CVDs. A recent cohort study showed that irritability is independently associated with severe CAD ( 6 ). In addition, some prospective studies suggested that the level of anger had a dose–response relationship with CAD ( 7 , 8 ). Meanwhile, irritability also increased the risk of AF ( 9 ), HF ( 10 ), hypertension ( 11 ), and stroke ( 12 )."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 21,
+      "chunk_id": "6a17116b-a21e-4ded-a324-fa1fcf6dc0f7",
+      "cited_text": "Recently, increasing attention has been focused on the role of psychosocial factors in CVDs. Irritability is generally best described by impulsiveness, anger, and hostility and is a tendency to overreact to aversive stimuli with negative affect. Observational studies have shown that irritability is significantly related to an increased risk of various CVDs, which was supported by the present MR analysis. In specific CVDs, our estimates were consistent with the findings of previous studies. A cohort study of 225 patients with suspected CAD found that high irritable scores had a direct relationship with the presence of significant luminal stenosis ( 6 ). Another cohort study, including 506 women with suspected CAD, reported that hostile affect and aggressive responses were associated with poorer event-free survival and a higher risk of adverse events ( 25 ). In addition, a prospective study indicated that anger increased the risk of CAD during an average of 10.9 years of follow-up ( 8 ). We used MR analysis to further prove their relevance. Irritability increased the risk of CAD and MI; also, irritable people are more likely to accept to undergo coronary angioplasty. Moreover, we found that smoking, insomnia, and depressed affect mediated the occurrence of CAD."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 22,
+      "chunk_id": "714430d3-154f-4036-b501-0cccf2391617",
+      "cited_text": "Supplementary material The Supplementary Material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fcvm.2023.1174329/full#supplementary-material References Roth GA Mensah GA Fuster V. The global burden of cardiovascular diseases and risks: a compass for global action. J Am Coll Cardiol . ( 2020) 76( 25): 2980– 1. 10.1016/j.jacc.2020.11.021 Pubmed Abstract CrossRef Google Scholar Arnett DK Blumenthal RS Albert MA Buroker AB Goldberger ZD Hahn EJ et al 2019 Acc/AHA guideline on the primary prevention of cardiovascular disease: a report of the American College of Cardiology/American Heart Association Task Force on clinical practice guidelines. Circulation . ( 2019) 140( 11): e596– e646. 10.1161/cir.0000000000000678 Pubmed Abstract CrossRef Google Scholar Tsao CW Aday AW Almarzooq ZI Alonso A Beaton AZ Bittencourt MS et al Heart disease and stroke statistics – 2022 update: a report from the American Heart Association. Circulation . ( 2022) 145( 8): e153– e639. 10.1161/cir.0000000000001052 Pubmed Abstract CrossRef Google Scholar Roger VL Sidney S Fairchild AL Howard VJ Labarthe DR Shay CM et al Recommendations for cardiovascular health and disease surveillance for 2030 and beyond: a policy statement from the American Heart Association. Circulation . ( 2020) 141( 9): e104– 19. 10.1161/cir.0000000000000756 Pubmed Abstract CrossRef Google Scholar Suarez EC Kuhn CM Schanberg SM Williams RB Jr Zimmermann EA. Neuroendocrine, cardiovascular, and emotional responses of hostile men: the role of interpersonal challenge. Psychosom Med . ( 1998) 60( 1): 78– 88. 10.1097/00006842-199801000-00017 Pubmed Abstract CrossRef Google Scholar Vecsey-Nagy M Szilveszter B Kolossváry M Boussoussou M Vattay B Gonda X et al Association between affective temperaments and severe coronary artery disease. J Affect Disord . ( 2021) 295: 914– 9. 10.1016/j.jad.2021.08.063 Pubmed Abstract CrossRef Google Scholar Kawachi I Sparrow D Spiro A 3rd Vokonas P Weiss ST. A prospective study of anger and coronary heart disease. The normative aging study. Circulation . ( 1996) 94( 9): 2090– 5. 10.1161/01.cir.94.9.2090 Pubmed Abstract CrossRef Google Scholar Kubzansky LD Cole SR Kawachi I Vokonas P Sparrow D. Shared and unique contributions of anger, anxiety, and depression to coronary heart disease: a prospective study in the normative aging study. Ann Behav Med . ( 2006) 31( 1): 21– 9. 10.1207/s15324796abm3101_5 Pubmed Abstract CrossRef Google Scholar Wu H Li C Li B Zheng T Feng K Wu Y. Psychological factors and risk of atrial fibrillation: a meta-analysis and systematic review. Int J Cardiol . ( 2022) 362: 85– 92. 10.1016/j.ijcard.2022.05.048 Pubmed Abstract CrossRef Google Scholar Kucharska-Newton AM Williams JE Chang PP Stearns SC Sueta CA Blecker SB et al Anger proneness, gender, and the risk of heart failure. J Card Fail . ( 2014) 20( 12): 1020– 6. 10.1016/j.cardfail.2014.09.010 Pubmed Abstract CrossRef Google Scholar Kőrösi B Gyöngyösi H Batta D László A Kovács I Tislér A et al Evaluation of affective temperaments and arterial stiffness in different hypertension phenotypes. Hypertens Res . ( 2021) 44( 1): 47– 54. 10.1038/s41440-020-0513-2 CrossRef Google Scholar Everson SA Kaplan GA Goldberg DE Lakka TA Sivenius J Salonen JT. Anger expression and incident stroke: prospective evidence from the Kuopio ischemic heart disease study. Stroke . ( 1999) 30( 3): 523– 8. 10.1161/01.str.30.3.523 Pubmed Abstract CrossRef Google Scholar Lawlor DA Harbord RM Sterne JA Timpson N Davey Smith G. Mendelian randomization: using genes as instruments for making causal inferences in epidemiology. Stat Med . ( 2008) 27( 8): 1133– 63. 10.1002/sim.3034 Pubmed Abstract CrossRef Google Scholar Smith GD Ebrahim S. 'Mendelian randomization': can genetic epidemiology contribute to understanding environmental determinants of disease? Int J Epidemiol . ( 2003) 32( 1): 1– 22. 10.1093/ije/dyg070 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 23,
+      "chunk_id": "53b142dd-7e26-4f27-982a-06527e04af40",
+      "cited_text": "Hemani G Zheng J Elsworth B Wade KH Haberland V Baird D et al The MR-base platform supports systematic causal inference across the human phenome. Elife . ( 2018) 7: e34408. 10.7554/eLife.34408 Pubmed Abstract CrossRef Google Scholar Kamat MA Blackshaw JA Young R Surendran P Burgess S Danesh J et al Phenoscanner V2: an expanded tool for searching human genotype–phenotype associations. Bioinformatics . ( 2019) 35( 22): 4851– 3. 10.1093/bioinformatics/btz469 Pubmed Abstract CrossRef Google Scholar Burgess S Thompson SG. Avoiding bias from weak instruments in Mendelian randomization studies. Int J Epidemiol . ( 2011) 40( 3): 755– 64. 10.1093/ije/dyr036 Pubmed Abstract CrossRef Google Scholar Verbanck M Chen CY Neale B Do R. Detection of widespread horizontal pleiotropy in causal relationships inferred from Mendelian randomization between complex traits and diseases. Nat Genet . ( 2018) 50( 5): 693– 8. 10.1038/s41588-018-0099-7 Pubmed Abstract CrossRef Google Scholar Bowden J Davey Smith G Haycock PC Burgess S. Consistent estimation in Mendelian randomization with some invalid instruments using a weighted median estimator. Genet Epidemiol . ( 2016) 40( 4): 304– 14. 10.1002/gepi.21965 Pubmed Abstract CrossRef Google Scholar Bowden J Davey Smith G Burgess S. Mendelian randomization with invalid instruments: effect estimation and bias detection through Egger regression. Int J Epidemiol . ( 2015) 44( 2): 512– 25. 10.1093/ije/dyv080 Pubmed Abstract CrossRef Google Scholar Bisol LW Soldado F Albuquerque C Lorenzi TM Lara DR. Emotional and affective temperaments and cigarette smoking in a large sample. J Affect Disord . ( 2010) 127( 1–3): 89– 95. 10.1016/j.jad.2010.04.016 Pubmed Abstract CrossRef Google Scholar Oniszczenko W Rzeszutek M Stanisławiak E. Affective temperaments, mood, and insomnia symptoms in a nonclinical sample. Behav Sleep Med . ( 2019) 17( 3): 355– 63. 10.1080/15402002.2017.1357121 Pubmed Abstract CrossRef Google Scholar Eyre O Hughes RA Thapar AK Leibenluft E Stringaris A Davey Smith G et al Childhood neurodevelopmental difficulties and risk of adolescent depression: the role of irritability. J Child Psychol Psychiatry . ( 2019) 60( 8): 866– 74. 10.1111/jcpp.13053 Pubmed Abstract CrossRef Google Scholar Carter Leno V Wright N Pickles A Bedford R Zaidman-Zait A Kerns C et al Longitudinal associations between early childhood irritability and adolescent depression symptoms in autistic children are mediated by peer relationships but not educational engagement. Dev Psychopathol . ( 2023): 1– 11. 10.1017/s0954579422001316 Pubmed Abstract CrossRef Google Scholar Olson MB Krantz DS Kelsey SF Pepine CJ Sopko G Handberg E et al Hostility scores are associated with increased risk of cardiovascular events in women undergoing coronary angiography: a report from the NHLBI-sponsored WISE study. Psychosom Med . ( 2005) 67( 4): 546– 52. 10.1097/01.psy.0000170830.99263.4e Pubmed Abstract CrossRef Google Scholar Ohira T. Psychological distress and cardiovascular disease: the circulatory risk in communities study (CIRCS). J Epidemiol . ( 2010) 20( 3): 185– 91. 10.2188/jea.je20100011 Pubmed Abstract CrossRef Google Scholar Gavrilova L Zawadzki MJ. Testing the associations between state and trait anxiety, anger, sadness, and ambulatory blood pressure and whether race impacts these relationships. Ann Behav Med . ( 2023) 57( 1): 38– 49. 10.1093/abm/kaab098 Pubmed Abstract CrossRef Google Scholar Vecsey-Nagy M Szilveszter B Kolossváry M Boussoussou M Vattay B Gonda X et al Cyclothymic affective temperament is independently associated with left ventricular hypertrophy in chronic hypertensive patients. J Psychosom Res . ( 2022) 160: 110988. 10.1016/j.jpsychores.2022.110988 Pubmed Abstract CrossRef Google Scholar Titova OE Baron JA Michaëlsson K Larsson SC. Anger frequency and risk of cardiovascular morbidity and mortality. Eur Heart J Open . ( 2022) 2( 4): oeac050. 10.1093/ehjopen/oeac050 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 24,
+      "chunk_id": "82d6b21e-ada2-4751-98a9-ef629554e9ae",
+      "cited_text": "In a study involving 6,292 Japanese people, it was found that men with higher “anger-in” scores had a 50% increased risk of hypertension compared with those with lower scores, but no such association was found in women ( 26 ). A recent study suggested that there should be focused attention on anger as a potential risk factor for hypertension ( 27 ). We did not find any association between irritability and hypertension in our MR study, but we found that irritable people had a tendency to smoke. Men are more inclined to smoke and smoking is a risk factor for hypertension. This may partly explain why the association of anger with hypertension is significant only in men. Moreover, a study confirmed that anger may cause left ventricular hypertrophy in hypertensive patients ( 28 ). We confirmed the causal relationship between irritability and hypertensive heart disease. Although irritability is not directly related to hypertension, irritability-related bad behaviors are risk factors for hypertension. They may play a significant mediatory role in the development of hypertension."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 25,
+      "chunk_id": "806b5bcd-2cb7-4f1f-93ac-a5998371a2f1",
+      "cited_text": "A meta-analysis demonstrated that the incidence of AF was increased by 15% for patients with anger ( 9 ). A Swedish cohort study also found that anger increased the risk of AF ( 29 ). In contrast, another study showed that no significant associations were observed between anger, anxiety, and chronic stress and the development of AF ( 30 ). Our results of MR analysis provided evidence that genetically predicted irritability increased the incidence of AF. A Swedish cohort study found that anger increased the risk of HF (HR = 1.19) ( 29 ). A prospective study containing 13,171 black and white participants found that the incidence of HF was greater among participants with high trait anger (HR: 1.44) compared with those with low or moderate trait anger. Adjustment for comorbidities and depressive symptoms attenuated the estimated relative hazard in men to 1.26 ( 10 ). An angry temperament may cause a rise in the levels of catecholamine, resulting in transient left ventricular dysfunction. Recently, anger has been found associated with worse resting left ventricular diastolic pressure ( 31 ). These findings are consistent with our findings. Our results indicated that irritability increased the risk of NIC and HF. The potential association of irritability with HF was partly mediated by depressed affect (34%)."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 26,
+      "chunk_id": "a16aa140-e0ee-4b0b-a994-5e09d5a735af",
+      "cited_text": "Garg PK O'Neal WT Diez-Roux AV Alonso A Soliman EZ Heckbert S. Negative affect and risk of atrial fibrillation: MESA. J Am Heart Assoc . ( 2019) 8( 1): e010603. 10.1161/jaha.118.010603 Pubmed Abstract CrossRef Google Scholar Harris KM Gottdiener JS Gottlieb SS Burg MM Li S Krantz DS. Impact of mental stress and anger on indices of diastolic function in patients with heart failure. J Card Fail . ( 2020) 26( 11): 1006– 10. 10.1016/j.cardfail.2020.07.008 Pubmed Abstract CrossRef Google Scholar Choi-Kwon S Kim JS. Anger, a result and cause of stroke: a narrative review. J Stroke . ( 2022) 24( 3): 311– 22. 10.5853/jos.2022.02516 Pubmed Abstract CrossRef Google Scholar Williams JE Nieto FJ Sanford CP Couper DJ Tyroler HA. The association between trait anger and incident stroke risk: the atherosclerosis risk in communities (ARIC) study. Stroke . ( 2002) 33( 1): 13– 9. 10.1161/hs0102.101625 Pubmed Abstract CrossRef Google Scholar Pope MK Smith TW. Cortisol excretion in high and low cynically hostile men. Psychosom Med . ( 1991) 53( 4): 386– 92. 10.1097/00006842-199107000-00004 Pubmed Abstract CrossRef Google Scholar Moons WG Eisenberger NI Taylor SE. Anger and fear responses to stress have different biological profiles. Brain Behav Immun . ( 2010) 24( 2): 215– 9. 10.1016/j.bbi.2009.08.009 Pubmed Abstract CrossRef Google Scholar Girard D Tardif JC Boisclair Demarble J D'Antono B. Trait hostility and acute inflammatory responses to stress in the laboratory. PLoS One . ( 2016) 11( 6): e0156329. 10.1371/journal.pone.0156329 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 27,
+      "chunk_id": "df8a428d-f29b-4516-9aa7-28c55414351f",
+      "cited_text": "Anger has been suggested as a triggering factor for stroke ( 32 ). A study reported that Finnish male patients with the highest level of expressed anger were at twice the risk of stroke of men who reported the lowest level of anger, after adjustments for risk factors ( 12 ). Another study including 13,851 black and white participants obtained similar results that participants with high trait anger had a 2.82 times greater risk for hemorrhagic and ischemic strokes combined and a 2.93 times greater risk for ischemic strokes alone than their counterparts with low trait anger during an average of 6.4 years follow-up ( 33 ). Our results demonstrated that irritability increased the risk of total stroke, IS, and ISla. Smoking plays a part of the intermediary role in the process of disease formation occurrence of ISla."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 28,
+      "chunk_id": "1fffcecf-73ef-413b-8298-dc8e981b55b8",
+      "cited_text": "Several hypotheses have explained the association between an angry temperament and CVD. Highly hostile individuals constantly have a high level of catecholamine and cortisol secretion in response to anger-provoking stimuli ( 5 ) and they display increased cortisol excretion during daytime hours along with an activation of the hypothalamic–hypophyseal axis ( 34 , 35 ). This causes endothelial injury, increased vascular rigidity, and the disruption of vulnerable plaques. In addition, an angry temperament may lead to augmented platelet aggregation, decreased fibrinolytic potential, and increased plasma viscosity by enhancing inflammatory and prothrombotic responses ( 36 ). Moreover, behavioral factors may also have a significant impact on the relationship between irritability and CVD risk. Our two-step MR analysis revealed that irritability is significantly linked to an increased risk of smoking, insomnia, and depressed affect, which have all been identified as major risk factors for CVD. Controlling these behavioral factors in irritable individuals could be an effective measure to reduce the incidence of CVD in this population. These mechanisms theoretically can help us explain our observed association between irritability and various CVDs, but more comprehensive and reliable studies are needed to confirm these hypotheses."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 29,
+      "chunk_id": "b097aa01-3703-413a-bec4-f170dbf6c241",
+      "cited_text": "The mediation effect of irritability on cardiovascular diseases via smoking, insomnia, and depressed affect. Total effect = β1; mediation effect = β2 β3; direct effect = β1–β2 β3; proportion mediated = (β2*β3)/β1. IRR, irritability; CAD, coronary artery disease; CA, coronary angioplasty; AF, atrial fibrillation; HHF, hypertensive heart disease; INC, non-ischemic cardiomyopathy; HF, heart failure; ISla, ischemic stroke (large-artery atherosclerosis); OR, odds ratio. 4. Discussion To our knowledge, many observational studies have found evidence of a relationship between irritability and CVD risk. With the various MR analyses, we systematically confirmed the potential causal relationships between irritability susceptibility and a broad range of CVD risks for the first time. The MR evidence of our study indicates that genetic predisposition to irritability has adverse causal associations with many CVD risks, including CAD, AF, HHD, NIC, HF, and ISla. In addition, insufficient MR evidence supports a potential causal association between genetic predisposition to irritability and the risk of HTN, ISsv, and ISce. Given the fact that the irritable population has a high propensity for smoking ( 21 ), insomnia ( 22 ), and depressed affect ( 23 , 24 ), the results of the mediation MR analysis in our study show that these factors play an important role in the process of irritability leading to cardiovascular disease. The MR results are robust due to the use of different MR analysis methods and strong instruments."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 30,
+      "chunk_id": "ea73e671-02fd-4aae-a263-13681e0c4872",
+      "cited_text": "Conclusion: Our findings support the first genetic evidence of the causality of genetically predicted irritability with the risk of developing into CVDs. Our results deliver a viewpoint that more early active interventions to manage an individual's anger and related unhealthy lifestyle habits are needed to prevent the occurrence of adverse cardiovascular events. 1. Introduction Cardiovascular disease (CVD) is a general term for cardiac and vascular diseases such as coronary artery disease (CAD), hypertension, atrial fibrillation (AF), heart failure (HF), and stroke ( 1 , 2 ). CVDs are the main cause of morbidity, disability, and mortality worldwide, causing a substantial burden on the economy, society, and healthcare. CVDs caused approximately 19 million deaths globally in 2020, with an increase of 18.7% in 10 years ( 3 ). The identification of risk factors is expected to mitigate the occurrence and development of CVDs through early prevention and intervention ( 4 )."
+    },
+    {
+      "source_id": "0ab72975-10ca-4fe1-bec2-b33922029335",
+      "citation_number": 31,
+      "chunk_id": "cc257578-ff63-4ab2-95f3-cead2182cb3f",
+      "cited_text": "5. Conclusions This MR study supports the first genetic evidence that genetically predicted irritability may be implicated in the development of CVD. We found the existence of adverse associations between irritability and the risk of CAD, AF, HF, HHD, NIC, and ISla, and these associations may partly be driven by smoking, insomnia, and depressed affect. Our results deliver a viewpoint that the identification of irritability as a risk factor or trigger of CVD is important because more early active interventions to manage an individual's anger may prevent the occurrence of cardiovascular adverse events. Moreover, correcting the unhealthy lifestyle habits of irritable individuals is an effective clinical intervention for reducing the risk of CVD."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Davidson KW, Mostofsky E [1, 2].\n- **Exact Full Title:** Anger Expression and Risk of Coronary Heart Disease: Evidence From the Nova Scotia Health Survey [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Am Heart J*, 2010, 159(2):199–206, doi: 10.1016/j.ahj.2009.11.007 (PMCID: PMC2831051; PMID: 20152217; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC2831051/) [1, 3, 4].\n- **Study Design:** Population-based, observational prospective cohort study [5-7].\n- **Population / Sample:** 785 randomly selected non-institutionalized Canadian adult men and women (50% each; 392 men) aged 46 to 92 years (>45 years) from the 1995 Nova Scotia Health Survey, free of known coronary heart disease (CHD) at baseline (no hospital discharge diagnoses of CHD in the 5 years prior to baseline), excluding pregnant women [5, 6, 8-10].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Anger Expression Task & Psychometric Tool:**\n  - **Expanded Structured Interview:** A 12-minute stressful interview conducted by trained public health nurses at the health clinic visit and videotaped, asking participants about their characteristic responses to various situations [8, 11].\n  - **Anger Behavior Scale (3 subscales, 23 items total):** Rated by 20 reliable trained coders (inter-rater reliability among coder pairs = 0.67; 3 unreliable coders were removed and reanalyzed) on a 4-point Likert scale from 1 (almost never) to 4 (almost always) [11-13]:\n    - *Constructive Anger Expression* (12 items; score range 12–46; mean = 26.38, SD = 7.58; Cronbach α = 0.93) [14, 15].\n    - *Destructive Anger Justification* (6 items; score range 6–23; mean = 11.32, SD = 3.86; Cronbach α = 0.87) [14, 15].\n    - *Destructive Anger Rumination* (5 items; score range 5–20; mean = 7.32, SD = 2.49; Cronbach α = 0.82) [14, 15].\n- **Other Negative Emotions (Self-Report):**\n  - *Depressive Symptoms:* Centers for Epidemiological Studies–Depressive symptom Scale (CES-D, 20 items; score range 0–60; mean = 6.53, SD = 7.96; Cronbach α = 0.89) [15, 16].\n  - *Anxiety:* Trait Subscale of the State-Trait Anxiety Scale (20 items, 4-point Likert scale; score range 20–64; mean = 35.30, SD = 8.53; Cronbach α = 0.89) [15, 16].\n  - *Hostility:* Cook-Medley Hostility Scale (50 items; score range 2–50; mean = 18.44, SD = 8.13; Cronbach α = 0.87) [15, 16].\n- **Cardiovascular Covariates & Outcome Ascertainment:**\n  - Framingham risk components assessed at baseline: age, sex, active smoking (smoking actively or within the past year vs. nonsmokers), physician-diagnosed diabetes mellitus, body mass index (BMI, kg/m²), resting systolic and diastolic blood pressure (mm Hg, averaged across home and clinic visits via manual random-zero sphygmomanometer; 73 missing values imputed via Markov chain Monte Carlo multiple imputations), and fasting plasma total cholesterol, HDL cholesterol, and calculated LDL cholesterol (mmol/L) [10, 17-21].\n  - Incident fatal and nonfatal CHD over up to 10 years of follow-up (range <1 to 10.0 years; median = 9.7 years; mean = 8.4 years; 6,584 person-years) was tracked via provincial hospital discharge codes (ICD-9: 410.x, 411.x, 413.x, 414.x; ICD-10: I21.x, I23.x, I24.x, I25.x) and Statistics Canada mortality records, yielding 115 incident CHD events (108 nonfatal, 7 fatal; 14.6%; 17.5 events per 1,000 person-years) [19, 22-24].\n- **Direction of Significant vs. Non-Significant Effects:**\n  - *Correlations:* Self-reported depression, hostility, and anxiety were strongly intercorrelated (\\\\(r = 0.38\\\\) to \\\\(0.66\\\\), \\\\(P \\le .01\\\\)), but correlated only weakly to moderately with the 3 anger expression subscales (\\\\(r = -0.07\\\\) to \\\\(0.18\\\\)) [13, 15, 24]. Constructive anger correlated positively with destructive anger justification (\\\\(r = 0.28\\\\), \\\\(P \\le .01\\\\); 8% shared variance) and negatively with destructive anger rumination (\\\\(r = -0.10\\\\), \\\\(P \\le .01\\\\)), while destructive anger justification and rumination correlated positively (\\\\(r = 0.44\\\\), \\\\(P \\le .01\\\\)) [15, 25].\n  - *Baseline Characteristics:* Lower constructive anger was significantly associated with higher depressive symptoms (\\\\(P = 0.04\\\\)), higher destructive anger rumination (\\\\(P = 0.04\\\\)), lower destructive anger justification (\\\\(P < .0001\\\\)), and higher active smoking (\\\\(P = 0.01\\\\)) [9, 10]. Higher destructive anger justification was significantly associated with younger age (\\\\(P = 0.01\\\\)), higher hostility (\\\\(P = 0.05\\\\)), higher constructive anger (\\\\(P < .0001\\\\)), higher destructive anger rumination (\\\\(P < .0001\\\\)), higher active smoking (\\\\(P = 0.05\\\\)), and higher diabetes mellitus prevalence (\\\\(P = 0.02\\\\)) [9, 10].\n  - *Constructive Anger & Incident CHD (per 1-SD increase):* A significant gender interaction was observed (\\\\(P\\text{ for interaction} = 0.02\\\\)) [24, 26]. In **men**, higher constructive anger was significantly associated with a **lower** risk of incident CHD in both Model 1 (cardiovascular covariates: HR = 0.70, 95% CI 0.54–0.93) and Model 2 (further adjusted for all 6 psychosocial predictors: HR = 0.59, 95% CI 0.43–0.80 in Results/Table 4, reported as HR = 0.58, \\\\(P < .001\\\\) in Abstract; 41% lower rate) [24, 26, 27]. In **women**, constructive anger showed **no statistically significant association** with incident CHD (Model 1: HR = 1.18, 95% CI 0.85–1.63; Model 2: HR = 1.18, 95% CI 0.83–1.68) [24, 27].\n  - *Destructive Anger Justification & Incident CHD (per 1-SD increase):* Non-significant in Model 1 (HR = 1.16, 95% CI 0.95–1.41), but in fully adjusted Model 2 it significantly predicted a **31% increased risk** of incident CHD in both sexes (HR = 1.31, 95% CI 1.03–1.67, \\\\(P = .03\\\\)) [24, 26, 27].\n  - *Destructive Anger Rumination & Incident CHD (per 1-SD increase):* **No statistically significant association** in either Model 1 (HR = 0.97, 95% CI 0.81–1.17) or Model 2 (HR = 0.82, 95% CI 0.66–1.02) [27].\n  - *Other Psychosocial Predictors (Model 2):* Depressive symptoms remained a significant independent predictor of incident CHD (Model 1: HR = 1.26, 95% CI 1.05–1.50; Model 2: HR = 1.39, 95% CI 1.09–1.78), whereas hostility (Model 2: HR = 1.09, 95% CI 0.88–1.35) and anxiety (Model 2: HR = 0.79, 95% CI 0.60–1.04) were non-significant [24, 27].\n  - *Sensitivity Analyses (Gender Interactions):* Significant gender interactions were found between constructive anger and depression (\\\\(P = 0.03\\\\)), hostility (\\\\(P < .001\\\\)), and anxiety (\\\\(P = 0.03\\\\)): the inverse association between constructive anger and hostility was stronger in men, whereas the inverse associations between constructive anger and anxiety and depression were stronger in women [28].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Prior Conflicting Epidemiological Findings:** Earlier literature on anger and CHD reported inconsistent results, with some concluding anger expression is not clinically relevant (Suls & Bunde; Myrtek; Schulman & Stromberg; Chida & Steptoe) [29-31].\n- **Protective vs. Harmful Anger Findings in Men:** Moderate anger expression appeared protective against incident myocardial infarction and stroke in male health professionals (Eng et al.), whereas angry reactions to stress (expressed or concealed anger, gripe sessions, irritability) predicted premature CHD and myocardial infarction in men in the Precursors study (Chang et al.) [29, 32]. Self-reported anger expression showed no significant association with incident CHD in the Framingham Offspring Study (Eaker et al.) [29, 30].\n- **Structured-Interview Hostility & Cardiovascular Mortality:** In the Multiple Risk Factor Intervention Trial, destructive expressions of hostility coded from structured interviews predicted increased cardiovascular mortality in men (Matthews et al.) [32]. Similarly, in the ARIC cohort, trait anger predicted incident CHD in high-risk men but not in women (Player et al.) [33].\n- **Measurement Discrepancies & Typology:** Existing self-report measures often conflate protective and harmful anger expression subtypes and suffer from reporting bias—for example, friends, family, and observers may rate an individual's anger as destructive justification and rumination while the individual self-reports it as primarily constructive (Davidson et al.; Gidron et al.; McFadyen et al.) [30, 34].\n- **Gender Socialization & Affective Overlap:** Gender-specific CHD associations may reflect different ways men and women express anger and hostility: men's anger involves cynicism, whereas women's anger and hostility involve aspects of neuroticism (Davidson & Hall), a construct not associated with increased CHD risk (Watson & Pennebaker) [28, 33].\n- **Modifiability & Blood Pressure Reduction:** Preliminary intervention studies indicate that constructive anger expression can be increased in male CHD patients (Gidron et al.) and that such increases are associated with decreased resting blood pressure in men and women with hypertension (Davidson et al.; Trudeau et al.) [35].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Anger expression is differentiated into three distinct types based on underlying motivation and observed behavior [14, 30]:\n  - *Constructive Anger Expression:* A goal-oriented, problem-solving method of dealing directly and assertively with the person with whom one is angry, discussing why one feels upset, seeking to understand the other person's point of view, and consulting others to achieve a new way of perceiving and resolving the anger situation [14].\n  - *Destructive Anger Justification:* Expressing anger to self-justify, vindicate oneself, defend one's opinion, excuse oneself from blame, and attribute blame elsewhere [14, 30].\n  - *Destructive Anger Rumination:* Brooding when angry, holding grudges, and perseveratively discussing anger so that angry feelings increase over time and reinforce animosity toward the source of anger [14, 30].\n- **2. Associated or Derived Emotions:** Anger expression co-occurs modestly with self-reported depressive symptoms, trait anxiety, and hostility [15, 16, 36]. Destructive anger rumination correlated positively with depressive symptoms (\\\\(r = 0.18\\\\)), hostility (\\\\(r = 0.12\\\\)), and anxiety (\\\\(r = 0.16\\\\)), while destructive anger justification correlated positively with hostility (\\\\(r = 0.10\\\\)) [15]. Constructive anger showed gender-divergent inverse associations with hostility (stronger in men) and with anxiety and depression (stronger in women) [28].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Destructive anger justification centers on externalizing blame, self-vindication, and defending one's own opinion while excusing oneself from fault [14]. Destructive anger rumination involves perseverative brooding and grudge-holding that intensify animosity over time [14]. Additionally, the authors note a self-perception bias in which individuals typically self-report their anger as constructive even when external observers, friends, and family perceive destructive justification and rumination [34].\n- **7. Compensatory Behavioral Patterns:** Behavioral responses to anger include assertive problem-solving and perspective-taking (constructive), verbal self-justification and blame-shifting (destructive justification), and brooding/perseverative discussion (destructive rumination) [14]. At baseline, both lower constructive anger and higher destructive anger justification were associated with higher rates of active cigarette smoking [9, 10].\n- **10. Main Triggers:** In the study protocol, anger expression was elicited and observed using the **Expanded Structured Interview**, a 12-minute stressful interview asking participants about their characteristic responses to anger-provoking situations [11, 12].\n- **11. Possible Systemic Origins:** The authors propose that the gender-specific association between constructive anger and CHD may reflect different socialization of anger expression for men and women (with men's anger involving cynicism and women's involving neuroticism) [28, 33].\n- **14. Systemic Physiological Responses:** The primary physiological/clinical endpoint is incident coronary heart disease (fatal and nonfatal acute myocardial infarction, other acute ischemic heart disease, angina pectoris, and chronic ischemic heart disease) [6, 22, 37]. Baseline resting systolic and diastolic blood pressure were measured, and cited literature notes that increasing constructive anger expression is associated with decreased resting blood pressure in hypertensive men and women, while destructive hostility is linked to cardiovascular mortality [17, 32, 35].\n- **17. Typical Relational Consequences:** Constructive anger involves direct, assertive engagement with the target of anger, perspective-taking, and seeking supportive discussion with others to reframe the situation [14]. Conversely, destructive justification attributes blame to others, and destructive rumination involves holding grudges and reinforcing animosity toward the source of anger [14]. Self-reports of anger expression frequently diverge from how friends, family, and observers perceive the individual's anger behavior [34].\n- **19. Protective & Regulation Strategies:** Constructive anger expression (assertive, problem-solving discussion aimed at resolution and perspective-taking) was associated with a 41% lower rate of incident CHD per 1-SD increase in men [14, 24, 26]. Because constructive anger and destructive justification share only 8% variance, the authors suggest shifting the motivation behind anger discussion—increasing constructive anger in men and decreasing destructive anger justification in both sexes—noting preliminary evidence that constructive anger can be taught and lowers resting blood pressure in hypertensive patients [25, 35].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Evaluated cardiovascular risk markers included resting systolic/diastolic blood pressure, BMI, fasting total cholesterol, HDL, LDL, and diabetes mellitus [10, 17, 18]. Higher destructive anger justification was associated with higher baseline diabetes mellitus prevalence (\\\\(P = 0.02\\\\)) and independently predicted a 31% higher 10-year risk of incident CHD [9, 10, 24, 26]. Lower constructive anger was associated with higher baseline depressive symptoms (\\\\(P = 0.04\\\\)), and depressive symptoms independently predicted incident CHD (HR = 1.39) [9, 10, 24, 27].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. Anger expression was assessed only at baseline, preventing examination of whether changes in anger expression over time influence cardiovascular health [7].\n2. All covariates were measured only at baseline and could not be modeled as time-varying covariates [7].\n3. Due to the observational prospective design, residual and unmeasured confounding cannot be ruled out [7].\n4. Hospital discharge coding may not have captured CHD diagnoses made exclusively in outpatient clinics either prior to baseline or during the 10-year follow-up, though the authors note this is unlikely because most incident ischemic heart disease requires inpatient treatment [7].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 3, 4, 6, 8, 9, 12, 13, 15, 16, 18, 20`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Anger\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "6cf4f66e-ff51-44f8-9b26-6538346c8842",
+  "sources_used": [
+    "4e3ca604-9e2b-4ef0-9dd4-29259722452d"
+  ],
+  "citations": {
+    "1": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "2": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "3": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "4": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "5": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "6": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "7": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "8": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "9": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "10": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "11": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "12": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "13": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "14": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "15": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "16": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "17": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "18": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "19": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "20": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "21": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "22": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "23": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "24": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "25": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "26": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "27": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "28": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "29": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "30": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "31": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "32": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "33": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "34": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "35": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "36": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+    "37": "4e3ca604-9e2b-4ef0-9dd4-29259722452d"
+  },
+  "references": [
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 1,
+      "chunk_id": "f0223e17-84ca-4a56-bc55-efb736a7530a",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Am Heart J . Author manuscript; available in PMC: 2011 Feb 1. Published in final edited form as: Am Heart J. 2010 Feb;159(2):199–206. doi: 10.1016/j.ahj.2009.11.007 Search in PMC Search in PubMed View in NLM Catalog Add to search Anger Expression and Risk of Coronary Heart Disease: Evidence From the Nova Scotia Health Survey Karina W Davidson Karina W Davidson, PhD 1 Department of Medicine, Columbia University Medical Center, New York, NY Find articles by Karina W Davidson 1"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 2,
+      "chunk_id": "c0b9e0c7-6655-400e-a58c-82951d38240b",
+      "cited_text": ", Elizabeth Mostofsky Elizabeth Mostofsky, MPH 2 Cardiovascular Epidemiology Research Unit, Department of Medicine, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA; Department of Epidemiology, Harvard School of Public Health, Boston, MA. Find articles by Elizabeth Mostofsky 2 Author information Copyright and License information 1 Department of Medicine, Columbia University Medical Center, New York, NY 2 Cardiovascular Epidemiology Research Unit, Department of Medicine, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA; Department of Epidemiology, Harvard School of Public Health, Boston, MA. ✉"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 3,
+      "chunk_id": "324f5e5f-b7c2-4c9e-88e9-38a1df215c12",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC2831051/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 4,
+      "chunk_id": "6e657139-3e10-4dbc-9d1a-a3d2f72f4576",
+      "cited_text": "Correspondence: Karina W. Davidson, PhD, Department of Medicine, Columbia University College of Physicians and Surgeons, Room 948, PH9 Center, 622 W 168th St, New York, NY 10032 ( kd2124@columbia.edu); phone: 212-342-4493; fax: 212-342-3431. © 2009 Mosby, Inc. All rights reserved. PMC Copyright notice PMCID: PMC2831051 NIHMSID: NIHMS180149 PMID: 20152217 The publisher's version of this article is available at Am Heart J Abstract Background While some studies have found that anger increases the risk of incident coronary heart disease (CHD), others found anger protective. Prior studies did not account for different types of anger expression, which may be associated with opposing levels of cardiovascular risk. This study examines whether distinct types of anger expression differentially predict incident CHD."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 5,
+      "chunk_id": "f4c42788-ff6c-40fa-8f51-e35ad0965422",
+      "cited_text": "Methods We conducted a population-based, observational prospective study of 785 randomly selected Canadian men and women (50% each) aged 46 to 92 years and free of CHD in 1995. Using videotaped interviews, trained coders rated 3 types of anger expression: constructive anger (discussing anger to resolve the situation), destructive anger justification (blaming others for one's anger), and destructive anger rumination (brooding over an anger-inducing incident). The association between anger expression type per standard deviation and incident CHD was estimated using Cox proportional hazards models adjusted for sex, age cardiovascular risk factors, depressive symptoms, hostility, and anxiety. Interactions of anger expression type and gender were also tested."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 6,
+      "chunk_id": "aa9081eb-a118-4f8e-8aa7-8118add347df",
+      "cited_text": "1 This analysis examines the independent role of 3 types of anger expression that were clinically assessed and examined in multivariable analyses accounting for other psychosocial factors in a randomly selected, population-based sample of adult men and women enrolled in the 1995 Nova Scotia Health Survey. METHODS STUDY POPULATION The 1995 Nova Scotia Health Survey 10 is a population-based survey implemented by Heart Health Nova Scotia, part of the Canadian Heart Health Initiative cardiovascular disease prevention program, in partnership with the Nova Scotia Department of Health. Statistics Canada, the national statistical agency and census bureau, designed the population-based sampling scheme so that it would be representative of the Nova Scotian population by age, sex, and geographic location. The original targeted population, enrolled from March through November 1995, consisted of all non-institutionalized Nova Scotians aged 18 years and older whose names were listed in the Medical Service Insurance register, the government-sponsored universal health insurance plan. We restricted our sample to those older than 45 years, We restricted our sample to those older than 45 years, as incident CHD at earlier ages likely has different pathophysiologic mechanisms than occur in those over 45 years of age. Additionally, we restricted our sample to those who had attended the clinic session, and those participants without hospital discharge diagnoses of CHD in the 5 years prior to the baseline survey, determined by International Classification of Diseases, Ninth Revision,"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 7,
+      "chunk_id": "048e8bba-19ae-4e11-b545-ac0f33d86fad",
+      "cited_text": "There are limitations to our study that warrant discussion. Anger expression was measured at baseline, so we cannot examine whether changes in anger expression influence cardiovascular health. Since all covariates were assessed only at baseline, we cannot examine these as time-varying covariates. Because this is a prospective study, residual and unmeasured confounding cannot be ruled out as an alternative explanation of our findings. Finally, it is technically possible that someone received a CHD diagnosis, either before the baseline visit or during the 10 years of surveillance, in an outpatient clinic, and our hospital discharge coding would not have captured this outpatient diagnosis. However, this remains an unlikely possibility, as most incident ischemic heart disease requires in-hospital treatment. This study has many strengths, including a large sample size, comprehensive follow-up, statistical adjustment for other psychosocial measures and an objective, standardized, replicable assessment of different types of anger expression."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 8,
+      "chunk_id": "fa4a9c6f-e969-495e-92c9-fcfd29d21ffa",
+      "cited_text": "The overall recruitment rate (72%) is comparable to those of other large health surveys, and weights applied from propensity analyses to test for response bias revealed no meaningful biases. 13 Pregnant women were excluded from the survey, as their CHD risk factors (eg, weight, blood pressure, diabetes, etc) were not considered stable at entry. NOVA SCOTIA HEALTH SURVEY A group of 29 public health nurses attended a 5-day training session to learn how to contact participants and conduct the survey in a standardized manner. The nurses contacted the identified residents from March through November 1995, and immediately interviewed those who agreed to participate The survey questionnaire included questions about medical history, lifestyle factors, and standard psychosocial instruments, requiring on average 1.5 hours to complete. Participants were asked to attend a health care clinic for assessment of height and weight and to provide a fasting blood sample for lipid determination. During the clinic visit, the trained interviewers conducted the Expanded Structured Interview,"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 9,
+      "chunk_id": "0f3299d1-e7e4-4543-8d98-8e4b7d981784",
+      "cited_text": "RESULTS Table 1 shows the baseline characteristics of the 785 adults over the age of 45 years, with no known cardiovascular disease at baseline who completed the survey and structured interview, by levels of constructive anger and destructive anger justification. Those with low constructive anger scores reported more depressive symptoms and were more likely to smoke. Those with high destructive anger justification were younger, more likely to have diabetes mellitus and to smoke and they had higher levels of hostility."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 10,
+      "chunk_id": "ebe9ae13-dac3-4006-b4fc-32249bedafb3",
+      "cited_text": "Table 1. Baseline Characteristics of 785 Participants by Levels of Constructive Anger Expression and Destructive Anger Justification Expression <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 9,
+        "rows": [
+          [
+            "",
+            "Constructive Anger Expression",
+            "",
+            "",
+            "",
+            "Destructive Anger Verbal Justification",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "−1 SD or Lower",
+            "Middle",
+            "+1 SD or Higher",
+            "P- Value",
+            "−1 SD or Lower",
+            "Middle",
+            "+1 SD or Higher",
+            "P-Value"
+          ],
+          [
+            "",
+            "(n=152)",
+            "(n=507)",
+            "(n=126)",
+            "",
+            "(n=128)",
+            "(n=527)",
+            "(n=129)",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 11,
+      "chunk_id": "23f4db6a-7353-4e5d-bde7-11877cc28df7",
+      "cited_text": "ANGER EXPRESSION The Expanded Structured Interview is a 12-minute stressful interview designed to assess anger expression by asking participants about their characteristic responses to a variety of different situations. 14 This measure has been previously validated. 8 Trained nurses conducted the videotaped interviews at the health clinic visit. Trained reviewers coded whether the interview was conducted in compliance with the study protocol, and those interviews that met the quality assurance requirements were scored for the 3 scales of anger expression. To ensure high levels if inter-rater reliability, each coder rated 30 sample tapes that were interspersed among the participants' videos. The results were compared for all coders and three coders were found to have results that were not reliable with the other raters, so their results for participant videos were removed and reanalyzed by one of the 20 coders found to provide reliable results."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 12,
+      "chunk_id": "025d4277-d008-4694-8aed-7b51ea065f9c",
+      "cited_text": "8 The trained anger expression coders watched the recorded interviews to complete the 3 subscales of the Anger Behavior Scale. 8 , 24 This measure includes 23 items rated on a 4-point Likert rating scale ranging from 1 (almost never) to 4 (almost always). Coders listen to the participant's descriptions of the ways that person typically responds to anger-provoking situations, and they observe the participant's interpersonal behavior during the interview. The items form 3 subscales that were developed and tested extensively"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 13,
+      "chunk_id": "759c38eb-d710-4f8e-b264-2ebba1a4dc5b",
+      "cited_text": "Open in a new tab The Cronbach α values and other characteristics of the emotion scales are reported for this population-based sample ( Table 2 ). The pairwise correlations between the emotion measures ( Table 3 ) indicate that the self-reported emotions are strongly intercorrelated, but were correlated only moderately with the 3 anger expression measures, which in turn were moderately correlated with each other. The coder reliability among pairs of coders was .67. No single coder appeared to be an outlier when examining the corrected item-total correlations."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 14,
+      "chunk_id": "93298007-68a4-4079-9606-20588951a71d",
+      "cited_text": "8 to reflect differing forms of anger expression. Constructive Anger Expression: Twelve items assess an individual's use of a constructive, goal-oriented, problem-solving method of anger expression. High scores of constructive anger expression reflect the subjects' ability to deal directly and assertively with the person with whom they are angry, discuss why they feel upset, and resolve the anger situation, in part, by understanding the other person's point of view. People with high scores on constructive anger expression also seek other persons with whom to discuss their anger as they strive to achieve a new way of perceiving and dealing with the anger situation. 25 , 26 Destructive Anger Justification: Six items are used to assess an individual's self-justification or vindication and attribution of blame elsewhere in an anger-eliciting situation. High scores reflect subjects' need to express anger to defend their opinion and excuse themselves from blame. Destructive Anger Rumination: Five items assess the tendency to brood when angry. High scores indicate that subjects hold grudges and discuss anger perseveratively and that their feelings of anger increase over time, reinforcing and intensifying animosity toward the source of the anger. 27"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 15,
+      "chunk_id": "adc47cc7-5777-4c12-bcf8-e82a4b0c0f00",
+      "cited_text": "Table 2. Characteristics of the NSHS95 Measures <cited_table> Open in a new tab Table 3. Correlation Coefficients for the NSHS95 Measures <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Construct",
+            "No. of Items",
+            "Score Range",
+            "Mean (SD) Score",
+            "Cronbach α"
+          ],
+          [
+            "Depressive Symptoms",
+            "20",
+            "0-60",
+            "6.53 (7.96)",
+            ".89"
+          ],
+          [
+            "Hostility",
+            "50",
+            "2-50",
+            "18.44 (8.13)",
+            ".87"
+          ],
+          [
+            "Anxiety",
+            "20",
+            "20-64",
+            "35.30 (8.53)",
+            ".89"
+          ],
+          [
+            "Constructive anger",
+            "12",
+            "12-46",
+            "26.38 (7.58)",
+            ".93"
+          ],
+          [
+            "Destructive anger justification",
+            "6",
+            "6-23",
+            "11.32 (3.86)",
+            ".87"
+          ],
+          [
+            "Destructive anger rumination",
+            "5",
+            "5-20",
+            "7.32 (2.49)",
+            ".82"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 16,
+      "chunk_id": "f9e885db-178b-41e8-a586-581e0a2a1789",
+      "cited_text": "Centers for Epidemiological Studies–Depressive symptom Scale: This 20-item self-report instrument was designed for use in epidemiological studies as a measure of current level of depressive symptoms. 19 Trait Subscale of the State-Trait Anxiety Scale: This 20-item self-report measure assesses symptoms of anxiety (eg, “I worry too much over something that really doesn't matter”). Respondents indicate how they typically experience anxiety symptoms using a 4-point Likert scale. 20 Cook-Medley Hostility Scale: This 50-item measure is commonly used to assess self-reported hostility 21 , 22 and has been shown to have convergent and discriminant validity and to predict health outcomes. 23"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 17,
+      "chunk_id": "0d0c331e-f95b-4449-b5b3-ac8e38ec29df",
+      "cited_text": "COVARIATES We selected the Framingham risk components 16 as covariates to estimate the 10-year risk of CHD. Participants reported their age and sex. Nurses measured weight and height twice and reported the average of the 2 measurements for each. The averaged values were used to calculate body mass index (calculated as weight in kilograms divided by height in meters squared). Participants also reported if a physician had ever diagnosed them as having diabetes mellitus. Registered nurses measured resting systolic and diastolic blood pressure using a manual random-zero sphygmomanometer. A registered nurse measured systolic and diastolic blood pressure twice during the home visit and twice during the clinic visit. The details and reliability of this measurement has been published previously"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 18,
+      "chunk_id": "7d14db6a-4521-44fe-af54-45f310763570",
+      "cited_text": "28 Total cholesterol and high-density lipoprotein cholesterol levels were assayed from plasma samples by the Lipid Research Laboratory, University of Toronto, Toronto, Ontario. 17 Low-density lipoprotein cholesterol levels were calculated using the formula reported by Friedewald et al. 18 Those who reported smoking in the last year or smoking at the time of the survey were categorized as smokers; the remaining participants were categorized as nonsmokers. NEGATIVE EMOTIONS Levels of depressive and anxious symptoms and hostility were examined with the following self-report measures."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 19,
+      "chunk_id": "65b48f9a-82b5-42ad-b0eb-64fc3a8c93ce",
+      "cited_text": "Participants were observed for up to ten years, (range 0-10 years, median=9.7 years) from the date of their initial visit in 1995 until the earliest of the following: 10-year anniversary of their initial visit date, or March, 2005, or date of emigration, death from causes other than CHD, or documented incident CHD. STATISTICAL ANALYSIS The primary aim was to examine the association between each of the 3 types of anger expression and the risk of incident CHD. Baseline characteristics are presented for the sample, with frequencies and proportions for categorical variables and with means and standard deviations for continuous variables for 3 levels of constructive anger and destructive anger justification. Values for the 73 participants with missing values of systolic and diastolic blood pressure were imputed using Markov chain Monte Carlo multiple imputations."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 20,
+      "chunk_id": "f48d85d1-ea35-4a31-bafa-b0e77750db47",
+      "cited_text": "The first model included covariates for sex, age, systolic blood pressure, ratio of total cholesterol to high-density lipoprotein cholesterol, cigarette smoking in the past year, and diabetes mellitus status at baseline. A second model was further adjusted for other psychosocial predictors. We tested the significance of quadratic terms included in the multivariate model to examine whether there was a nonlinear association. Based on previous research, we decided a priori to test for statistical interaction between each of the three types of anger expression and between each anger expression type and gender by testing the statistical significance of the appropriate interaction terms. For any measure with a significant interaction, we tested whether the association between the anger construct and the other negative emotions was present using linear regression models with interaction terms. We verified the proportional hazards assumption by including product terms of the predictors and the log of survival time, and we found no significant violations. All analyses were performed using SAS statistical software (version 9.2; SAS Institute Inc, Cary, NC)."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 21,
+      "chunk_id": "b82b6781-ae73-4032-8b55-0b73e32061d7",
+      "cited_text": "Open in a new tab Abbreviation: CHD indicates coronary heart disease; CI, confidence interval. a In model 1, we adjusted for age at baseline (continuous), sex, smoking (smoking actively or within the past year vs. all others), history of diabetes mellitus (yes/no), body mass index (kg/m 2 ), total cholesterol (mmol/L), low-density lipoprotein (mmol/L), systolic blood pressure (mm Hg), and diastolic blood pressure (mm Hg), measured as continuous terms. Model 2 is further adjusted for the 6 psychosocial predictors listed (continuous variables). Baseline rates were allowed to vary by region. Ellipses indicate not applicable. Bold indicates significant at P < .05 ."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 22,
+      "chunk_id": "fd7c611a-743e-4473-a81e-873e3efc5b39",
+      "cited_text": "FOLLOW-UP FOR INCIDENT CHD EVENTS The main outcome variable was discharge documentation of incidence of nonfatal or fatal CHD determined by hospital discharge codes (ICD-9, 11 codes 410.x,411.x, 413.x, and 414.x) and ICD-10 , 12 codes I21.x, I23.x, I24.x, and I25.x). Because of the universal health care insurance system in Nova Scotia, data from the provincial health care database provide accurate documentation for hospitalizations and outpatient visits of all residents, regardless of event or treatment location."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 23,
+      "chunk_id": "85f174c5-a5c9-4b84-8499-35357b4d072b",
+      "cited_text": "28 Physicians submit ICD 11 12 codes immediately upon discharge, and then a data quality committee from the Department of Health of Nova Scotia meets regularly with health records personnel to ensure accuracy, conduct random chart reviews, and to adjudicate discrepancies in data entry. All deaths are reported to provincial offices, which in turn notify the national census bureau, Statistics Canada, which applies a nationally consistent process of determining the underlying cause of death. Specifically, these data were converted to the ICD codes by staff at Statistics Canada, and only those codes listed above qualified as fatal CHD. Data was extracted by Population Health Unit of Dalhousie University."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 24,
+      "chunk_id": "cfead454-8815-413a-ac2b-8f38d4cc910b",
+      "cited_text": "Open in a new tab a Correlation is significant ( P ≤.01; 2-tailed). There were 115 incident CHD events (108 nonfatal and 7 fatal; 14.6%) during the 6584 person-years of observation (17.5 events/1000 person-years). Follow-up ranged from less than 1 to 10.0 years, with an average of 8.4 years. Demographic and predictor variables did not predict length of observed follow-up, but did predict time to events. There was a 31% increased risk of CHD with each increase of one standard deviation in Destructive anger justification ( P =.03; Table 4 ). The association between Constructive anger and CHD varied by gender (p for interaction =0.02). Among men, an increase of one standard deviation in scores for constructive anger was associated with a 41% lower rate of CHD (adjusted hazard ratio =0.59 (95%CI 0.43-0.80), but there was no statistically significant association between constructive anger and CHD in women. Figure 1 compares the direction and magnitude of our findings with the results of previous studies. Unlike previous studies, our analyses suggest that depressive symptoms remained an independent predictor of incident CHD, adjusting for cardiovascular risk factors, anxiety and hostility."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 25,
+      "chunk_id": "a7b2503e-29a4-40c6-a074-b7b8180e560c",
+      "cited_text": "It might be advantageous to teach men to use constructive anger and to teach men and women to decrease discussions of anger that are motivated by the desire to justify or rationalize their emotions. These two types of anger expression are slightly correlated (8% shared variance), suggesting that discussing anger may be a general tendency, and that those who discuss with constructive motivation may have a slight tendency to also discuss their anger for destructive reasons. It is possible that shifting motivation for anger discussion should be the target of any intervention."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 26,
+      "chunk_id": "ed299109-b8aa-4c48-af80-5616f1448607",
+      "cited_text": "Results There were 115 incident CHD events (14.6%) during 6,584 person-years of follow-up. The association between clinically-assessed constructive anger expression and CHD varied by gender (p for interaction =0.02); higher levels were associated with a lower risk of incident CHD in men only (hazard ratio[HR], 0.58; 95% confidence interval [CI], 0.43-0.80; P <.001) whereas higher levels of destructive anger justification was associated with a 31% increased risk of CHD in both sexes (HR 1.31; 95%CI, 1.03-1.67; P =.03) predicted CHD incidence independent of covariates and depressive symptoms, hostility, and anxiety."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 27,
+      "chunk_id": "a1c68bc2-df86-41dc-83a3-0e83a18d044f",
+      "cited_text": "Table 4. Hazard Ratios (and 95% Confidence Intervals) of Incident CHD Events for One Standard Deviation Increase in Exposure | Predictor | Score Associated With a 1-SD Increase in Exposure | Hazard Rate (95% CI) || | ^^ | ^^ | Model 1 | Model 2 | | --- | --- | --- | --- | | Depressive Symptoms | 7.96 | 1.26 (1.05-1.50) | 1.39 (1.09-1.78) | | Hostility | 8.13 | 1.14 (0.95-1.37) | 1.09 (0.88-1.35) | | Anxiety | 8.53 | 1.05 (0.86-1.27) | 0.79 (0.60-1.04) | | Constructive anger | 7.58 | … | … | | Men | … | 0.70 (054-0.93) | 0.59 (0.43-0.80) | | Women | … | 1.18 (0.85-1.63) | 1.18 (0.83-1.68) | | Destructive anger justification | 3.86 | 1.16 (0.95-1.41) | 1.31 (1.03-1.67) | | Destructive anger rumination | 2.49 | 0.97 (0.81-1.17) | 0.82 (0.66-1.02) |"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 28,
+      "chunk_id": "3ba327e3-d799-44a2-bc33-b1e332cc0716",
+      "cited_text": "34 Therefore, constructive anger may reflect different socialization of anger expression for men and women. For instance, in our sensitivity analyses, there were gender differences in the association between Constructive anger and depression, hostility and anxiety (p for interaction=0.03, <0.001, 0.03 respectively). The inverse association between Constructive anger and hostility was stronger for men, whereas the inverse association between Constructive anger and anxiety and Constructive anger and depression was stronger in women (data not shown). These speculations would need to be tested in future studies, where the reinforcement patterns and personality correlates of these anger expression dimensions can be examined in greater detail."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 29,
+      "chunk_id": "98c02e49-dc15-4402-85e3-c62738672f86",
+      "cited_text": "Conclusion Decreased constructive anger in men and increased destructive anger justification in men and women are associated with increased risk of 10-year incident CHD. Studies on anger expression and incident coronary heart disease (CHD) have not been consistent. 1 For instance, Eng et al 2 found that moderate anger expression seemed to protect against incident myocardial infarction and stroke in men participating in the Health Professionals Study, while Chang et al 3 found that increased levels of angry reactions to stress (expressed or concealed anger, gripe sessions, and irritability) were strongly associated with premature CHD and premature myocardial infarction in men, and there was no significant association between self-reported measures of anger expression and incident CHD in the Framingham Offspring Study."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 30,
+      "chunk_id": "c20caae9-9641-4cf1-8ed7-b8587aa0a21f",
+      "cited_text": "4 Based on these discrepant findings, some researchers have concluded that anger expression is not a clinically relevant risk factor for CHD. 1 , 5 - 7 However, we hypothesized that the conflicting findings may be due to differences in measures of anger expression. There are at least 3 distinct types of anger expression. 8 Whereas one type of anger expression can be motivated by constructive reasons—to solve the problem—other types can be motivated by destructive reasons—to justify one's current feelings or to intensify one's anger."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 31,
+      "chunk_id": "a36ce2b6-756f-4686-af5d-763487ea1c2c",
+      "cited_text": "Figure 1. Open in a new tab Protective and Harmful Aspects of Anger Expression Dashed line indicates null value Size of square indicates the inverse variance weight COMMENT In our randomly selected, population-based sample, constructive anger expression was associated with a lower rate of incident CHD, statistically significantly in men only, whereas destructive anger justification was associated with an increased rate of incident CHD over 10 years of follow-up. Many studies have examined the association between anger and cardiovascular disease incidence and progression. However, studies have reported conflicting findings, leading to conclusions that the association between anger or hostility and CHD is difficult to identify or is clinically irrelevant."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 32,
+      "chunk_id": "3197f730-fca6-408c-8aa4-32c0a015c049",
+      "cited_text": "Our finding that constructive anger is only protective in men is consistent with the results of a recent meta-analysis 7 and various studies of anger and CHD. Eng and others 2 found that compared to those with low anger expression, men who reported moderately increased levels of anger expression were protected from both incident CHD and stroke. In the Multiple Risk Factor Intervention Trial, Matthews and others 31 conducted a structured interview and used a coded measure similar to the one reported herein and also found that destructive expressions of hostility was associated with an increased risk of cardiovascular mortality. Finally, Chang and others"
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 33,
+      "chunk_id": "53695065-30dc-427f-9333-6e3490571ffe",
+      "cited_text": "3 found that men who expressed destructive anger were at risk for premature CHD. However, these studies only enrolled men. Player and others conducted a secondary analysis of the Atherosclerosis Risk in Communities (ARIC) cohort of men and women 32 and also found that trait anger predicted incident CHD in men, but not women, at high risk for CHD. This gender-specific association may be due to the fact that men and women have different ways of expressing anger and hostility. 33 While men express anger involving cynicism, women's anger and hostility involve aspects of neuroticism, a construct that has been found to have no increased risk of incident CHD."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 34,
+      "chunk_id": "239db41f-07fd-4996-b6f2-6359d968650f",
+      "cited_text": "9 Current self-report measures do not differentiate these types of anger expression. Furthermore, most measures rely on self-reported anger expression rather than a clinical assessment that may provide a more accurate portrayal of the motivation underlying the anger expression. For instance, one study has shown that while a friend, family, and observer may report that an individual expresses destructive anger justification and rumination, that individual usually reports that their anger is primarily constructive."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 35,
+      "chunk_id": "4060a483-26a4-4ee6-aba9-4d08aee354d8",
+      "cited_text": "Preliminary evidence has shown that it is possible to increase constructive anger expression in male patients with CHD 9 and that these increases are associated with decreased blood pressure in men and women with hypertension. 35 , 36 However, further studies are needed to confirm these findings and to test the efficacy of prevention programs designed to improve protective types of anger expression. AKNOWLEDGEMENTS We gratefully acknowledge the coders of these videotapes. Dr. Davidson had full access to all of the data in the study and takes responsibility for the integrity of the data and the accuracy of the data analysis. NHLBI had no role in the design and conduct of the study; collection, management, analysis, and interpretation of the data; and preparation, review, or approval of the manuscript."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 36,
+      "chunk_id": "a2bc89ce-4b38-4b5b-afe6-911211a987ab",
+      "cited_text": "24 As a result, the findings on the association between self-reported anger expression and CHD have been inconsistent, 1 , 7 with relative risks ranging from insignificant to 6.40 for fatal and nonfatal myocardial infarction, 1 possibly due to combining measures of harmful and protective aspects of anger expression. Anger expression is also likely to be correlated with other negative emotions, so it is important to examine their simultaneous impact in multivariate analyses, yet such data are rarely available."
+    },
+    {
+      "source_id": "4e3ca604-9e2b-4ef0-9dd4-29259722452d",
+      "citation_number": 37,
+      "chunk_id": "7f57288c-91ca-4045-8cd1-fcfa343f9d3a",
+      "cited_text": "11 (ICD-9) codes 410.x (acute myocardial infarction), 411.x (Other acute forms of ischemic heart disease),413.x (angina pectoris), 414.x (other forms of chronic ischemic disease) or International Statistical Classification of Diseases, 10th Revision, 12 (ICD-10) codes I21 (acute myocardial infarction), I23 (complications following acute ischemic disease), I24 (other acute ischemic heart diseases), and I25 (chronic ischemic heart disease) in the electronic databases described below. Those with other forms of cardiovascular disease (eg peripheral vascular disease) remained in the sample."
+    }
+  ]
+}

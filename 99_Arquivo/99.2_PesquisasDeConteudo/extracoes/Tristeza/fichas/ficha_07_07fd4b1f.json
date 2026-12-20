@@ -1,0 +1,633 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Homagain A, Ehgoetz Martens KA [1, 2].\n- **Exact Full Title:** Emotional states affect steady state walking performance [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *PLoS One*, 2023 Sep 14; 18(9):e0284308. doi: 10.1371/journal.pone.0284308 (PMCID: PMC10501668; PMID: 37708145; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10501668/) [1, 3, 4].\n- **Study Design:** Human experimental within-subject repeated-measures laboratory study using virtual reality (VR) 360-degree video emotion induction in a pseudorandomized blocked design (neutral baseline followed by happiness, excitement, sadness, fear, and anger conditions) [4-7].\n- **Population / Sample:** 36 healthy young adults recruited from the University of Waterloo (23 female, 13 male in the abstract) [4, 8], with a final analyzed subset of *n* = 23 participants (16 female [69.5%], 7 male [30.5%]; mean age 24 years, range 20–32 years; mean height 166 cm) who explicitly reported experiencing each targeted emotion [8-10]. Participants had no acting experience and were excluded for prior VR sickness/difficulty, gait-impacting physical injuries within the previous 6 months, assistive walking device use, clinical mood disorder diagnosis, or emotion-altering medications [8, 11].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Baseline & Simulator Sickness Measures:**\n  - **Modified Differential Emotions Scale (mDES):** Screened baseline emotional state, showing moderate positive (mean 2.77, SD 0.88) and negative (mean 1.21, SD 0.97) emotion scores prior to collection [9, 12].\n  - **Virtual Reality Simulator Sickness Questionnaire (VRSQ):** Administered pre-collection (mean 3.73, SD 5.45) and post-collection (mean 5.10, SD 6.36), with no statistically significant pre-to-post difference [8, 9, 12].\n- **Emotion Induction & Subjective Affective Ratings:**\n  - **Protocol:** Participants viewed two 360-degree immersive videos (from the Li et al. repository) per emotional block while seated wearing an HTC Vive head-mounted display (HMD), completed a pre-walk Self-Assessment Manikin (SAM; arousal, valence/pleasure, dominance), walked 6 passes of 8 m (48 m total; ~40–60 steps, without HMD) at a self-selected pace while reflecting on the video, and completed a post-walk SAM [5, 6, 9, 13]. Positive blocks (happiness, excitement) always preceded negative blocks (sadness, anger, fear), with 5-minute breaks between blocks [6, 14].\n  - **Sadness SAM Ratings (*n* = 23):** Pleasure mean 1.61 ± 1.37 (lowest across all conditions); Arousal mean 4.96 ± 2.74 [15].\n  - **Pairwise Pleasure Comparisons (Wilcoxon tests, Bonferroni-corrected):** Sadness yielded significantly lower pleasure than Neutral (6.35 ± 1.3, *p* < 0.001), Happiness (8 ± 1.68, *p* < 0.001), Excitement (7.48 ± 1.95, *p* < 0.01), and Anger (3.04 ± 1.87, *p* < 0.01), but did not differ significantly from Fear (2.52 ± 1.78, *p* = 0.102) [12, 15, 16].\n  - **Pairwise Arousal Comparisons (Wilcoxon tests, Bonferroni-corrected):** Sadness arousal (4.96 ± 2.74) did not differ significantly from Neutral (3.39 ± 2.13, *p* = 0.297), Excitement (7 ± 1.83, *p* = 0.080), Happiness (5.57 ± 1.93, *p* = 1.000), or Anger (5.3 ± 2.29, *p* = 1.000), and was significantly lower than Fear (6.7 ± 2.14, *p* = 0.027) [15-17].\n- **Spatiotemporal Gait Measurements (Zeno TM Walkway & PKMAS software):**\n  - Evaluated 11 parameters across 4 domains (Pace, Rhythm, Variability, Postural Control), excluding first and last steps to control for acceleration/deceleration [18, 19]. Non-parametric Friedman's ANOVA with Durbin-Conover post hoc tests (Bonferroni-corrected) was used for all parameters except mean step width (parametric one-way ANOVA) [7].\n  - **Pace Domain (Significant Effects):**\n    - *Mean Step Length (cm):* Significant main effect of emotion (χ²_Friedman(*df* = 5) = 28.39, *p* < 0.001 [exact *p* = 3.05e-5], Kendall's *W* = 0.25, small effect) [20, 21]. Sadness (61.68 ± 6.64 cm) significantly reduced step length compared to Anger (65.48 ± 5.78 cm, *p* < 0.001), Excitement (66.09 ± 6.22 cm, *p* < 0.001), and Neutral (64.58 ± 6.40 cm, *p* = 0.02) [20, 22].\n    - *Mean Step Velocity (cm/s):* Significant main effect of emotion (χ²_Friedman(*df* = 5) = 35.47, *p* < 0.001 [exact *p* = 1.21e-6], Kendall's *W* = 0.31, moderate effect) [21, 23]. Sadness (113.91 ± 17.35 cm/s) significantly reduced gait velocity compared to Excitement (128.13 ± 16.99 cm/s, *p* < 0.001), Anger (126.72 ± 15.09 cm/s, *p* < 0.001), Fear (123.33 ± 15.88 cm/s, *p* < 0.001), Neutral (122.11 ± 17.99 cm/s, *p* = 0.00493), and Happiness (121.95 ± 15.59 cm/s, *p* = 0.0128), with no significant differences among the remaining conditions [21, 22].\n  - **Rhythm Domain (Significant Effects):**\n    - *Mean Step Time (s):* Significant main effect (χ²_Friedman(*df* = 5) = 37.75, *p* < 0.001 [exact *p* = 4.23e-7], Kendall's *W* = 0.33, moderate effect) [23, 24]. Sadness (0.55 ± 0.04 s) had significantly greater step time than Fear (0.52 ± 0.02 s, *p* < 0.001), Anger (0.52 ± 0.02 s, *p* < 0.001), and Excitement (0.52 ± 0.03 s, *p* = 0.04), but did not differ significantly from Neutral (0.53 ± 0.04 s) [22, 23, 25]. (Excitement and Fear had significantly decreased step time compared to Neutral and Happiness [23].)\n    - *Mean Stance Time (s):* Significant main effect (χ²_Friedman(*df* = 5) = 38.74, *p* < 0.001 [exact *p* = 2.88e-7], Kendall's *W* = 0.34, moderate effect) [24, 26]. Sadness (0.68 ± 0.06 s) had significantly higher stance time than Fear (0.64 ± 0.04 s, *p* < 0.001), Anger (0.64 ± 0.04 s, *p* < 0.001), and Excitement (0.64 ± 0.05 s, *p* < 0.001), but did not differ from Neutral (0.66 ± 0.06 s) [22, 25, 26].\n    - *Mean Swing Time (s):* Significant main effect (χ²_Friedman(*df* = 5) = 23.77, *p* < 0.001 [exact *p* = 2.41e-4], Kendall's *W* = 0.21, small effect) [24, 26]. Sadness (0.41 ± 0.02 s) showed longer swing times than Fear (0.40 ± 0.02 s, *p* < 0.001), Anger (0.40 ± 0.02 s, *p* = 0.01), and Excitement (0.41 ± 0.02 s, *p* = 0.01), with no emotional condition differing from Neutral (0.41 ± 0.02 s) [22, 26].\n  - **Null Findings (Variability & Postural Control):** No significant main effects were found for Mean Step Width (*p* = 0.67) or any gait variability (%CV) metric: Step Length %CV (*p* = 0.09), Step Time %CV (*p* = 0.52), Velocity %CV (*p* = 0.32), Step Width %CV (*p* = 0.32), and Swing Time %CV (*p* = 0.56) [22, 27].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Motor-Emotional Neural Coupling:** Human gait relies on bidirectional interactions between the brain's motor system and cortical and sub-cortical structures involved in cognitive-emotional functions (Deligianni et al.; Takakusaki) [28].\n- **Mood Disorders and Gait:** Individuals with depression demonstrate reduced gait velocity (~0.23 m/s lower than healthy controls in Lemke et al.), reduced stride length, increased double limb support, and increased gait variability (Radovanović et al.; Sanders & Gillig; Michalak et al.; Lemke et al.) [28, 29]. Dysphoric mood and sadness are associated with reduced walking speed, arm swing, and vertical head movements (Michalak et al.), and sadness is described as an integral component of depression (Mouchet-Mages & Baylé) [29]. Depression also alters swing time variability in Parkinson's disease (PD) (Dragašević-Mišković et al.), while high anxiety in PD reduces gait speed and step length and increases step length/time variability (Ehgoetz Martens et al.) [28, 30].\n- **Gait Initiation (GI) and Emotion:** GI involves anticipatory postural adjustments over 3–5 steps to transition from static stance to steady-state gait (Cau et al.; Mann et al.) [31]. Pleasant pictures increase first-step velocity and center of pressure (COP) velocity during GI compared to unpleasant pictures (Naugle et al.; Stins & Beek; Gélat et al.), and pleasant images yield faster GI and longer steps than unpleasant images (Stins et al.) [31]. Autobiographical recall of happy and angry memories increases anterior COP velocity compared to sad memories (Fawver et al.) [31].\n- **Steady-State Gait and Emotion:** Past recall-based studies (using actors or mixed actor/non-actor samples) reported that happiness and anger increase walking speed, stride length, and step count, whereas sadness and fear reduce speed, stride length, and step count (Roether et al.; Halovic & Kroos; Barliya et al.) [32]. Specifically, sadness produced the slowest gait speed and lower % swing phase / larger % stance phase duration (Barliya et al.) and shorter stride length than anger, happiness, and neutral (Halovic & Kroos) [25, 29]. Pleasant music also increases velocity, cadence, stride time, and stride length relative to unpleasant music (Park et al.) [32]. Professional actors may exaggerate stereotyped gait expressions or differ in movement smoothness and elevation angles from non-actors (Roether et al.; Barliya et al.; Halovic & Kroos) [33].\n- **Gait Variability, Cognitive Load, and Automaticity:** Gait variability (structured under Lord et al.'s 5-factor model) is a sensitive predictor of fall risk (Hausdorff) and neurological disease precursors such as PD (Mirelman et al.) [18, 32]. Dual-task cognitive load destabilizes gait variability in older adults (Hollman et al.) but not in young adults who retain high gait automaticity (Yogev-Seligmann et al.) [30]. Older adults and depressed patients may experience increased rumination during walking, elevating cognitive load and distractors (Thomsen; Iqbal & Dar) [34].\n- **VR Emotion Induction:** Immersive VR environments and 360-degree videos elicit psychological and physiological responses comparable to real-life scenarios and traditional affective picture sets like IAPS (Marín-Morales et al.; Higuera-Trujillo et al.; Li et al.; Kim et al.) [13].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** The study examines sadness as an experimentally induced, transient emotional state in healthy young adults, distinguishing it from clinical mood disorders such as major depression while noting cited evidence that sadness is an integral component of depression (Mouchet-Mages & Baylé) and produces partially parallel gait reductions [29].\n- **2. Associated or Derived Emotions:** Sadness is categorized alongside anger and fear as a negative/unpleasant emotional condition [12, 14]. In pairwise subjective ratings, sadness pleasure scores did not differ significantly from fear (*p* = 0.102) [12, 16], and pilot testing indicated that negative emotional blocks impaired subsequent induction of positive emotions (happiness, excitement), though not vice versa [14].\n- **3. Phenomenology & Subjective Pain:** Subjective emotional experience was captured via SAM ratings of pleasure, arousal, and dominance alongside verbal emotion descriptions [6]. Sadness elicited the lowest pleasure rating of all tested states (1.61 ± 1.37) and moderate arousal (4.96 ± 2.74) that did not differ significantly from neutral (3.39 ± 2.13, *p* = 0.297) and was significantly lower than fear (6.7 ± 2.14, *p* = 0.027) [15-17].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** In discussing clinical and older populations, the authors cite literature indicating that patients with depression and older adults may walk with increased rumination, generating higher cognitive load and internal distractors that interact with negative affective states like sadness to modify gait patterns (Thomsen; Iqbal & Dar) [34].\n- **10. Main Triggers:** Laboratory emotion elicitation in this study used immersive 360-degree videos (Li et al. repository) delivered via an HTC Vive VR HMD [9, 13]. Cited studies also induced sadness or related affective states via autobiographical memory recall (Fawver et al.; Roether et al.; Halovic & Kroos; Barliya et al.), affective pictures/IAPS (Naugle et al.; Stins et al.), and music listening (Park et al.) [13, 31, 32].\n- **12. Neurobiology (Circuits & Brain Regions):** The source notes at a general level (citing Deligianni et al. and Takakusaki) that human gait is controlled through bidirectional interactions between the brain's motor system and cortical and sub-cortical structures subserving cognitive-emotional functions [28]. No specific brain regions or circuits were directly measured.\n- **14. Systemic Physiological Responses:** Locomotor/musculoskeletal gait output is the primary physiological response documented:\n  - *Pace domain:* Sadness significantly decreases mean step length (61.68 ± 6.64 cm vs. neutral 64.58 ± 6.40 cm, anger 65.48 ± 5.78 cm, excitement 66.09 ± 6.22 cm) and mean gait velocity (113.91 ± 17.35 cm/s vs. neutral 122.11 ± 17.99 cm/s and all other emotions) [20-22].\n  - *Rhythm domain:* Sadness increases step time (0.55 ± 0.04 s), stance time (0.68 ± 0.06 s), and swing time (0.41 ± 0.02 s) relative to fear, anger, and excitement, without differing significantly from neutral [22, 23, 25, 26].\n  - *Variability and postural control:* Unchanged across all emotional states in healthy young adults [27, 30].\n  - *Cited kinematic/GI correlates:* Reduced anterior COP velocity during gait initiation after sad memories (Fawver et al.) [31], reduced % swing phase / increased % stance phase duration (Barliya et al.) [25], and reduced arm swing and vertical head movements in sadness/dysphoric mood (Michalak et al.) [29].\n- **18. Subtle or Latent Signs:** Transient sadness in healthy young adults produces measurable reductions in gait speed and step length (~0.08 m/s slower than neutral and ~0.15 m/s slower than excitement), leading the authors to highlight sadness as a potential subclinical confounder in experimental and clinical gait assessments [4, 29, 33, 35].\n- **20. Integrative Psychophysiological Loop:** The source outlines a cognitive-motor interaction in which bidirectional links between motor systems and cortical/sub-cortical cognitive-emotional structures [28] allow negative affective states (such as sadness) and accompanying rumination to increase cognitive load during locomotion; while young healthy adults buffer step-to-step variability via high gait automaticity, older adults or clinical populations with reduced automaticity may experience amplified gait disruption [30, 34].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Spatiotemporal gait parameters (velocity, step length, rhythm timing, and gait variability) are examined as behavioral markers of health, fall risk, and neuropsychiatric conditions [4, 28, 32]. The authors compare the ~0.08–0.15 m/s gait velocity reduction observed during induced sadness to the ~0.23 m/s reduction reported in major clinical depression (Lemke et al.) and note shared gait characteristics between sadness and depression (Michalak et al.) [29].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Subjectivity and Attrition in Emotion Elicitation:** Although VR 360-degree videos were effective overall, video interpretation remained subjective, causing inter-participant discrepancies in SAM and self-reported emotions; 13 of 36 recruited participants were excluded (leaving *n* = 23) because they did not report feeling each targeted emotion or opted out of uncomfortable blocks (primarily fear) [10, 36].\n- **Absence of Physiological Arousal Measures:** The study relied solely on self-reported SAM ratings and did not collect physiological measures of arousal such as electrodermal skin conductance (EDA) to verify emotion elicitation effectiveness [36].\n- **Sample Generalizability (Healthy Young Adults):** Findings—particularly the lack of changes in gait variability and postural control—may not generalize to older adults or clinical populations (e.g., depression or Parkinson's disease), who experience greater cognitive load, rumination, and reduced gait automaticity [30, 34].\n- **Emotional Intensity / Cognitive Demand:** The intensity of emotions induced by the VR videos may not have been sufficient to impose the cognitive demand required to perturb gait variability in healthy young adults [30].\n- **Block Ordering Constraint:** Because pilot participants reported difficulty experiencing positive emotions after negative emotions, positive emotional blocks always preceded negative emotional blocks rather than being fully randomized [14].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 4, 6, 7, 8, 9, 11, 13, 15, 16, 17, 19`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Sadness\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "3dbc7020-cd7e-4f6a-b9ea-9ddf309bd6de",
+  "sources_used": [
+    "07fd4b1f-d3c7-4322-863e-d930dc625b94"
+  ],
+  "citations": {
+    "1": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "2": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "3": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "4": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "5": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "6": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "7": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "8": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "9": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "10": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "11": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "12": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "13": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "14": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "15": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "16": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "17": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "18": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "19": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "20": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "21": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "22": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "23": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "24": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "25": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "26": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "27": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "28": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "29": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "30": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "31": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "32": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "33": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "34": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "35": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+    "36": "07fd4b1f-d3c7-4322-863e-d930dc625b94"
+  },
+  "references": [
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 1,
+      "chunk_id": "c4e97527-cf92-47f4-b526-13750a6c434b",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice PLoS One . 2023 Sep 14;18(9):e0284308. doi: 10.1371/journal.pone.0284308 Search in PMC Search in PubMed View in NLM Catalog Add to search Emotional states affect steady state walking performance Abhishesh Homagain Abhishesh Homagain 1 Faculty of Health, Department of Kinesiology and Health Sciences, University of Waterloo, Waterloo, Ontario, Canada Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Resources, Software, Validation, Visualization, Writing – original draft, Writing – review & editing"
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 2,
+      "chunk_id": "8e977a91-b4a1-4356-aeaa-a98f0e7c7783",
+      "cited_text": "Find articles by Abhishesh Homagain 1 , Kaylena A Ehgoetz Martens Kaylena A Ehgoetz Martens 1 Faculty of Health, Department of Kinesiology and Health Sciences, University of Waterloo, Waterloo, Ontario, Canada Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing – original draft, Writing – review & editing Find articles by Kaylena A Ehgoetz Martens 1, * Editor: Ryan T Roemmich 2"
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 3,
+      "chunk_id": "7e5cb741-e9e4-4268-9453-33e79d9bcd56",
+      "cited_text": "Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC10501668/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 4,
+      "chunk_id": "229a899c-fa7d-47f2-bd60-b57a33bb1510",
+      "cited_text": "PMC Copyright notice PMCID: PMC10501668 PMID: 37708145 Abstract Gait is a large component and indicator of health. Many factors affect gait including age, disease, and even mood disorders. Few studies have looked at the influence of emotional states on gait. This study aimed to investigate the influence of emotional states on walking performance to understand whether an emotional state may be an important factor to consider when evaluating gait. Thirty-six young adults were recruited (23F, 13M) and performed a neutral baseline condition of walking which included six passes of walking across an 8m walkway (a total of 48m of walking). Participants then completed 6 pseudo-randomized emotional state induction conditions while immersive 360-degree videos were used to induce the following emotional conditions: happiness, excitement, sadness, fear, and anger. Participants viewed the emotion elicitation videos using a virtual reality head-mounted display (HMD), then rated their emotional state using self-assessment manikins and walked (without the HMD) over a pressure sensor walkway. One-way repeated measures ANOVA and pairwise comparisons were used to examine differences in gait parameters across the emotional conditions. Participants walked with significantly reduced step length and speed during the sadness condition compared to the other emotional conditions and the neutral condition. Furthermore, participants adjusted the timing of their walking during the sadness condition and walked with significantly increased step, stance, and swing times compared to other emotional conditions, but not the neutral condition. Step time was significantly reduced during the conditions of excitement and fear compared to the neutral condition. Emotions may impact variety of gait parameters involving pace and rhythm, however have little influence on gait variability and postural control. These results indicate that perhaps the emotions of sadness and excitement should be taken into account as potential confounds for future gait analysis."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 5,
+      "chunk_id": "7d0ac021-8435-4da0-8452-1bf145b80c99",
+      "cited_text": "Participants were given time to explore and navigate the virtual environment to familiarize themselves with the novel stimuli prior to collection. After familiarization was completed, participants performed three neutral walking trials. Walking trials involved 6 passes of walking across the 6m gait carpet resulting in approximately 40–60 total steps captured. To account for gait acceleration, participants started their walks 1m before the carpet and walked an additional 1m past the edge of the carpet on each pass, resulting in a total walk distance of 8m per pass (48m total). These number of passes was chosen to ensure that enough steps would be recorded to get valid measurements gait parameters [ 31 ]. All walking trials occurred in the real-world while the VR was used only for emotion elicitation. The emotional blocks were always completed after the neutral walking trials. Video of the participants on each walking trial was recorded during collection but was only used to confirm results from the pressure sensor carpet and was not used in any subsequent analysis."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 6,
+      "chunk_id": "c118d786-37b1-4eaf-856c-5eebe2496a3f",
+      "cited_text": "Five emotional states of happiness, excitement, sadness, fear, and anger were elicited in a pseudorandomized blocked design. The blocks started with watching a video, then completing a pre-walk self-assessment manikin (SAM–which evaluated arousal, valence and dominance), followed by the walking trial, and culminating in the post-walk SAM. This sequence was repeated for a second video (eliciting the same emotion). Thus, each emotional state block consisted of 2 emotional induction videos and 2 walking trials. The videos were played inside the virtual environment and the participants were seated during viewing. Participants were asked to describe what emotions they were feeling after each video to validate the emotion elicitation protocol. For walking, participants were instructed to walk using their own self-selected pace and reflect upon the video as they were walking. The SAM was used to collect self-reported data on participant's current emotional state. This was further used to validate whether the protocol was successful in eliciting the proper emotions alongside their self-reported emotional state. Given the heterogeneity of emotional states induced with the videos, the emotional response on the SAM in combination with the self-reported emotion state was used to confirm correct emotional elicitation in order to include the trial for gait analysis. Small breaks of 5 mins were offered between each block (but not between the video watching to walking portion) to reduce carryover effects of a certain emotion."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 7,
+      "chunk_id": "9d1bded8-8a0a-43df-8b6f-af695c678892",
+      "cited_text": "Statistical analysis A one-way repeated measures ANOVA was conducted with the six emotional states representing the within-condition factor for each of the gait parameters listed in Table 2 . The assumptions of normality were violated (measured via Shapiro-Wilks test) in at least one condition in all of the gait parameters with the exception of mean step width. Thus, a non-parametric Friedman's ANOVA was used when assessing differences in gait parameters within all conditions except for mean step width where a parametric one-way ANOVA was used. Durbin-Conover pairwise comparisons or the Student's t-test were also conducted with Bonferroni's corrections upon reaching significant result (p<0.05) with the Friedman's ANOVA or the parametric equivalent, respectively. A Kendall's (w) value was calculated for effect size estimates and the values between 0.1–0.3, 0.3–0.5, and >0.5 were interpreted as small, medium, and large effect sizes respectively. All statistical test were performed in R Studio with R version 4.2.2. The ggstatsplot package was also used to perform the pairwise comparisons and generate the box plots [ 32 ]."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 8,
+      "chunk_id": "a8e3f042-f315-47b6-b294-e1abcaf57649",
+      "cited_text": "Methods Participants Thirty-six (n = 36) healthy young adult participants from the University of Waterloo were recruited for this study, however only a subset of twenty-three (n = 23) were used for further analysis ( Table 1 ). Exclusion criteria included any previous difficulty experienced with virtual reality (VR) such as nausea, lightheadedness, fatigue etc. Recent history (6 months prior) of physical injuries that impacted gait, use of assistive devices for walking, or clinical diagnosis of mood disorders were also part of the exclusion criteria. Any participants taking medication that may induce or attenuate emotions were also excluded from the study. G Power3 (Version33.1, Universitat Dusseldorf, Dusseldorf, Germany) was used to determine sample size [ 17]. Effect size from gait speed was used as the key dependent variable as it is a reoccurring parameter measured across many of the studies. As previous studies investigating emotion and gait have reported large effect size in gait speed, (η 2 = 0.64 & η 2 = 0.395 by Halovic & Kroos [ 17] and Park et al. [ 19] respectively) our sample size estimation used the threshold η 2 = 0.14 for a large effect size to calculate the required sample size. Using an alpha error probability of 0.05, power of 0.8, and the effect size of 0.14, a sample size of 18 was calculated in G Power3 [ 17 ]. The study was approved by the University of Waterloo Research Ethics Board. All participants provided written informed consent to participate in the study prior to collection. A virtual reality simulator sickness questionnaire (VRSQ) was used pre and post collection to account for possible motion sickness due to the VR environment."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 9,
+      "chunk_id": "e4557dfd-1e82-4b69-b56c-c2192eb0b00d",
+      "cited_text": "Table 1. Demographic information. <cited_table> Open in a new tab Demographic information of the n = 36 sample of recruited participants. Experimental procedure After initial demographic, eligibility and consent information was collected, a modified differential emotional questionnaire (mDES) was used to screen initial emotional states of participants. Participants were then outfitted with an HTC Vive head mounted display (HTC, USA). VR content was generated using Unity (Unity Technologies, SF, CA, USA) and immersive videos were embedded inside the VR environment to induce an array of emotional states using Unity.",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Demographic Information",
+            "N = 23"
+          ],
+          [
+            "Sex, N (%)",
+            "16F (69.5%) | 7M (30.5%)"
+          ],
+          [
+            "Age (Mean, Range)",
+            "24(20–32) yrs"
+          ],
+          [
+            "Height (Mean, Range)",
+            "166(9.32)) cm"
+          ],
+          [
+            "mDES -Positive Emotions (Mean, SD)",
+            "2.77 (0.88)"
+          ],
+          [
+            "mDES-Negative Emotions (Mean, SD)",
+            "1.21 (0.97)"
+          ],
+          [
+            "Pre VRSQ-Score (Mean, SD)",
+            "3.73 (5.45)"
+          ],
+          [
+            "Post VRSQ-Score (Mean, SD)",
+            "5.10 (6.36)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 10,
+      "chunk_id": "d55e372c-d4b1-4eca-8763-749b48a30317",
+      "cited_text": "Whilst all 36 participants watched almost every video and completed all walking trials, not all participants reported feeling the emotion that was intended. In addition, some participants (13 in total) reported that they were uncomfortable with certain videos and opted out of participating in certain emotional blocks (mainly fear). This resulted in a mismatch between emotional conditions and walking trials assessed across participants, making pairwise and repeated measures analysis a challenge. To account for these individual differences in emotional responses, a sample greater than the formally calculated sample size was recruited and a subset of 23 out of the 36 participants (13 participants removed) that explicitly reported they felt each of the targeted emotions was used for analysis."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 11,
+      "chunk_id": "19d66f21-fbcd-4538-a336-ec2de0a8de5b",
+      "cited_text": "The main objective of this study is to measure the effect of emotional states on steady state gait characteristics in healthy young adults with no acting experience using a broader set of gait parameters. It was hypothesized that emotions such as happiness, excitement and anger would result in increased gait speed and step length compared to the neutral control emotion [ 16 – 18 ]. Consequently, emotions such as fear and sadness were expected to result in the opposite, showing decreased gait speed [ 1 , 16 ]. Finally, based on past work in clinical populations anxiety has shown to increase gait variability in PD patients [ 24 ]. Although fear and anxiety are separate conditions, they share similarities in the sense that fear is a key component of anxiety disorders and both are experienced in a response to a near or future threat [ 25 , 26 ]. Thus, it was hypothesized that fear would also lead to an increase in gait variability."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 12,
+      "chunk_id": "3e80f743-ae45-41c4-aa58-7d5b9f770b68",
+      "cited_text": "Results Table 1 shows that participants generally did not report feeling extremely positive or extremely negative emotions prior to collection as shown by the moderate positive and negative mDES emotion scores. No statistical difference was also found in the pre and post VRSQ scores. Emotion elicitation The self-reported scores of pleasure and arousal after watching each video were analyzed to validate whether the VR environment and immersive videos did indeed elicit expected emotional responses. Table 3 shows the mean and SD values of the self-reported pleasure and arousal scores and Table 4 shows the results of the pairwise comparisons of the pleasure and arousal scores across all emotional conditions. Generally, positive emotions of happy, excitement had higher mean pleasure scores than the negative emotions of anger, fear, and sadness. In terms of pleasure scores, the only pairwise comparisons that showed no statistical difference were the pairs of neutral-excitement, excitement-happy, anger-fear and fear-sad (p>0.05). From the view of pleasure ratings, the results confirmed that positive emotional conditions did show high ratings in pleasure as was expected."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 13,
+      "chunk_id": "78b7ea32-4593-46fd-8917-978ed5da5f5c",
+      "cited_text": "Work by Marin-Morales et al. [ 27 ] and Higuera-Trujillo et al. [ 28 ] have shown that VR environments can elicit similar physiological and psychological responses to real-life scenarios and support the use of VR in emotional elicitation paradigms; as this medium can take advantage of increased presence and immersion compared to traditional emotion elicitation methods such as pictures [ 27 , 28 ]. Similar studies as conducted by Li et al. [ 29 ] have used 360° videos (immersive videos) for emotion elicitation whilst recording self-reported measures of pleasure and arousal. Their results showed that the use of 360° video had similar pleasure and arousal scores to traditional emotion elicitation methods such as the International Affective Picture System (IAPS). This study used videos from the repository of videos created by Li et al. [ 29 ] as it had been previously used in VR scenarios, specifically for emotional elicitation [ 30 ]."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 14,
+      "chunk_id": "8f06488f-e3ea-4eee-975d-958839dfa5c1",
+      "cited_text": "Each block was pseudo-randomized for each participant, with the positive emotions of happiness and excitement always being shown before the negative emotions of sadness, anger, and fear. This was due to feedback from a pilot study where participants reported difficulty experiencing positive emotions after having felt negative emotions. Notably, this effect was not reported in the opposite direction (participants did not report issues feeling negative emotions following feeling positive emotions). Five emotional state blocks in total were completed and a post-collection simulator sickness questionnaire was completed to account for any issues with motion sickness caused by the VR environment."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 15,
+      "chunk_id": "ca736fcb-faaa-49cf-bf5e-fd5220831180",
+      "cited_text": "Table 3. Summary results of pleasure and arousal scores across emotional conditions. <cited_table> Open in a new tab Shows the mean ± SD of self-reported pleasure and arousal scores across the emotion. Table 4. Wilcoxon test results of each pairwise emotional condition across pleasure and arousal ratings.",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Emotion",
+            "n",
+            "Pleasure (mean ± SD)",
+            "Arousal (mean ± SD)"
+          ],
+          [
+            "Anger",
+            "23",
+            "3.04 ± 1.87",
+            "5.3 ± 2.29"
+          ],
+          [
+            "Excitement",
+            "23",
+            "7.48 ± 1.95",
+            "7 ± 1.83"
+          ],
+          [
+            "Fear",
+            "23",
+            "2.52 ± 1.78",
+            "6.7 ± 2.14"
+          ],
+          [
+            "Happy",
+            "23",
+            "8 ± 1.68",
+            "5.57 ± 1.93"
+          ],
+          [
+            "Neutral",
+            "23",
+            "6.35 ± 1.3",
+            "3.39 ± 2.13"
+          ],
+          [
+            "Sad",
+            "23",
+            "1.61 ± 1.37",
+            "4.96 ± 2.74"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 16,
+      "chunk_id": "166e3e77-e061-4083-b25b-747df4406134",
+      "cited_text": "<cited_table> Open in a new tab Shows the results of the pairwise comparisons of pleasure and arousal scores across all emotional conditions and their respective p-values. Pairwise comparison was done using a Wilcoxon rank test with Bonferroni corrections, values bolded to indicate significance.",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "",
+            "",
+            "Pleasure",
+            "Arousal"
+          ],
+          [
+            "group1",
+            "group2",
+            "p.value",
+            "p.value"
+          ],
+          [
+            "Neutral",
+            "Excitement",
+            "0.140",
+            "p<0.001"
+          ],
+          [
+            "Neutral",
+            "Happy",
+            "0.011",
+            "p<0.01"
+          ],
+          [
+            "Neutral",
+            "Anger",
+            "p<0.01",
+            "0.109"
+          ],
+          [
+            "Neutral",
+            "Fear",
+            "p<0.01",
+            "p<0.01"
+          ],
+          [
+            "Neutral",
+            "Sad",
+            "p<0.001",
+            "0.297"
+          ],
+          [
+            "Excitement",
+            "Happy",
+            "0.908",
+            "0.026"
+          ],
+          [
+            "Excitement",
+            "Anger",
+            "p<0.01",
+            "0.042"
+          ],
+          [
+            "Excitement",
+            "Fear",
+            "p<0.01",
+            "1.000"
+          ],
+          [
+            "Excitement",
+            "Sad",
+            "p<0.01",
+            "0.080"
+          ],
+          [
+            "Happy",
+            "Anger",
+            "p<0.01",
+            "1.000"
+          ],
+          [
+            "Happy",
+            "Fear",
+            "p<0.01",
+            "0.191"
+          ],
+          [
+            "Happy",
+            "Sad",
+            "p<0.001",
+            "1.000"
+          ],
+          [
+            "Anger",
+            "Fear",
+            "1.000",
+            "0.035"
+          ],
+          [
+            "Anger",
+            "Sad",
+            "p<0.01",
+            "1.000"
+          ],
+          [
+            "Fear",
+            "Sad",
+            "0.102",
+            "0.027"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 17,
+      "chunk_id": "39358092-bda0-485d-b706-53693411ff95",
+      "cited_text": "All emotional conditions except anger and sadness showed an increased arousal score compared to the neutral condition (p<0.05) ( Table 4 ). The excitement condition showed the highest arousal scores, and was statistically greater than the happy (p = 0.026) and anger (p = 0.042) conditions but not the fear and sadness conditions (p > 0.05). Finally, statistical differences in arousal scores were only observed in the pairwise comparisons of anger-fear (p = 0.035) and fear-sad (0.027). Although arousal scores between emotional conditions were not as distinct as seen in the pleasure scores, generally emotion induction trials did show an increase in arousal scores compared to the neutral condition. Taking into account results from both pleasure and arousal scores, we see expected scores of high pleasure scores for pleasurable emotional conditions and high arousal scores for emotions that were intended to be more arousing (excitement, fear) which were confirmed with these results."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 18,
+      "chunk_id": "ce722a65-8484-40b0-b71d-5d36f96cb7a2",
+      "cited_text": "Gait parameters Spatiotemporal parameters of gait were measured using the Zeno TM Walkway (ProtoKinetics, LLC, Havertown, USA) gait carpet. The PKMAS software (ProtoKinetics, LLC, Havertown, USA) was used to process and export gait data. During data export, the first and last step made by the participant was excluded to control for the effects of acceleration and deceleration. The 5-factor model of gait, created by Lord et al. [ 20 ] was used for gait analysis as it contains clinically relevant parameters which have been largely unexplored in studies investigating emotion and gait (specifically gait variability). All measures of gait variability were calculated using the coefficient of variation (% CV). Table 2 shows the list of all examined gait parameters."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 19,
+      "chunk_id": "59f493b3-c756-4ce1-8dc2-28fd97079da0",
+      "cited_text": "Table 2. Gait domains and parameters. <cited_table> Open in a new tab Shows the list of specific proposed gait parameters intended to be examined. All measures of variability were determined using % coefficient of variation, calculated by the ratio of standard deviation divided by the sample mean.",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Gait Domain",
+            "Gait Parameters"
+          ],
+          [
+            "Pace",
+            "Mean Step Velocity (cm/s)"
+          ],
+          [
+            "^^",
+            "Mean Step Length (cm)"
+          ],
+          [
+            "^^",
+            "Step Time Variability (%CV)"
+          ],
+          [
+            "^^",
+            "Swing Time Variability (%CV)"
+          ],
+          [
+            "Rhythm",
+            "Mean Step Time (s)"
+          ],
+          [
+            "^^",
+            "Mean Swing Time (s)"
+          ],
+          [
+            "^^",
+            "Mean Stance Time (s)"
+          ],
+          [
+            "Variability",
+            "Step Velocity Variability (%CV)"
+          ],
+          [
+            "^^",
+            "Step Length Variability (%CV)"
+          ],
+          [
+            "^^",
+            "Step Width Variability (%CV)"
+          ],
+          [
+            "Postural Control",
+            "Mean Step Width (cm)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 20,
+      "chunk_id": "d842b312-af7e-4c1e-a9d4-d5c92b15c8c6",
+      "cited_text": "Open in a new tab Shows the mean (SD) of each gait parameter across the emotional conditions alongside the respective p-value of the one way repeated measures ANOVA. P-values are bolded to indicate significance. Pace domain A main effect of emotional condition was found for step length (χ 2 Friedman ( df = 5 ) = 28.39, p<0.001, W Kendall = 0.25) with a small effect size ( Fig 1 ). Post hoc analyses showed that step length was significantly reduced during the sadness condition compared to the emotions of anger (p<0.001), excitement (p<0.001), and the neutral emotion (p = 0.02). No other significant differences were observed between the other emotional conditions."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 21,
+      "chunk_id": "0a8777d3-1c80-4780-aede-d6c8bec9bf1d",
+      "cited_text": "Fig 1. Step length and emotion. Open in a new tab Displays the boxplot of each emotional condition and mean step length (cm) for each emotion alongside significant pairwise results. Main effect of emotional condition was found (χ 2 Friedman (df = 5) = 28.39, p = 3.05e -5 , W Kendall = 0.25) with a small effect size. Adjusted p values are simplified as *, **, *** for p values <0.05, 0.01, 0.001 respectively. A main effect of emotional condition was also found for gait velocity, (χ 2 Friedman (df = 5) = 35.47, p<0.001, W Kendall = 0.31) with a moderate effect size ( Fig 2 ). Post hoc analysis showed that gait velocity was significantly reduced during the sadness condition compared to the emotional conditions of excitement (p<0.001), anger (p<0.001), fear (p<0.001), neutral (p = 0.00493), and happiness (p = 0.0128). No significant differences in gait velocity were observed when comparing the remaining emotional conditions."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 22,
+      "chunk_id": "5d79c943-b420-4d35-90e0-62b894505bea",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 8,
+        "rows": [
+          [
+            "Gait Parameters",
+            "Neutral",
+            "Excitement",
+            "Happy",
+            "Anger",
+            "Fear",
+            "Sad",
+            "Main Effect of Emotional condition (p.value)"
+          ],
+          [
+            "Step Length",
+            "64.58(6.40)",
+            "66.09(6.22)",
+            "64.40(5.56)",
+            "65.48(5.78)",
+            "63.92(6.23)",
+            "61.68(6.64)",
+            "p<0.001"
+          ],
+          [
+            "Velocity",
+            "122.11(17.99)",
+            "128.13(16.99)",
+            "121.95(15.59)",
+            "126.72(15.09)",
+            "123.33(15.88)",
+            "113.91(17.35)",
+            "p<0.001"
+          ],
+          [
+            "Step Time",
+            "0.53(0.04)",
+            "0.52(0.03)",
+            "0.53(0.03)",
+            "0.52(0.02)",
+            "0.52(0.02)",
+            "0.55(0.04)",
+            "p<0.001"
+          ],
+          [
+            "Stance Time",
+            "0.66(0.06)",
+            "0.64(0.05)",
+            "0.66(0.05)",
+            "0.64(0.04)",
+            "0.64(0.04)",
+            "0.68(0.06)",
+            "p<0.001"
+          ],
+          [
+            "Swing Time",
+            "0.41(0.02)",
+            "0.41(0.02)",
+            "0.41(0.03)",
+            "0.40(0.02)",
+            "0.40(0.02)",
+            "0.41(0.02)",
+            "p<0.001"
+          ],
+          [
+            "Step Width",
+            "9.62(3.44)",
+            "9.34(3.03)",
+            "9.49(3.27)",
+            "9.56(3.40)",
+            "9.59(3.36)",
+            "9.39(3.59)",
+            "0.67"
+          ],
+          [
+            "Step Length (%CV)",
+            "3.46(0.86)",
+            "3.41(0.97)",
+            "3.33(1.14)",
+            "3.40(0.82)",
+            "3.75(1.60)",
+            "3.60(1.32)",
+            "0.09"
+          ],
+          [
+            "Step Time (%CV)",
+            "3.17(0.85)",
+            "2.93(0.89)",
+            "3.01(0.97)",
+            "2.77(0.58)",
+            "3.20(1.68)",
+            "2.96(0.99)",
+            "0.52"
+          ],
+          [
+            "Velocity (%CV)",
+            "4.14(1.38)",
+            "3.69(1.18)",
+            "3.89(1.32)",
+            "3.64(1.10)",
+            "3.90(1.74)",
+            "3.88(1.47)",
+            "0.32"
+          ],
+          [
+            "Step Width (%CV)",
+            "21.12(9.38)",
+            "24.40(11.29)",
+            "21.63(8.80)",
+            "22.54(10.67)",
+            "20.98(8.56)",
+            "22.36(9.50)",
+            "0.32"
+          ],
+          [
+            "Swing Time (%CV)",
+            "3.44(1.10)",
+            "3.26(1.17)",
+            "3.47(1.06)",
+            "3.29(0.71)",
+            "3.67(1.88)",
+            "3.39(1.26)",
+            "0.56"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 23,
+      "chunk_id": "107aa6bf-acfe-42a5-8574-a25442131c55",
+      "cited_text": "Fig 2. Gait velocity and emotion. Open in a new tab Displays the boxplot of each emotional condition and velocity (cm/s) for each emotion alongside significant pairwise results. Main effect of emotional condition was found (χ 2 Friedman (df = 5) = 35.47, p = 1.21e -6 , W Kendall = 0.31) with a moderate effect size. Adjusted p values are simplified as *, **, *** for p values <0.05, 0.01, 0.001 respectively. Rhythm domain Within the rhythm domain, all three gait outcomes (i.e., step time, stance time, and swing time) showed significant results. Fig 3(A) shows a main effect of emotional condition was found for step time (χ 2 Friedman (df = 5) = 37.75, p<0.001, W Kendall = 0.33) with a moderate effect size ( Fig 3 ). Post hoc analysis revealed that participants had greater step time during the sadness condition compared to conditions of fear (p<0.001), anger (p<0.001), and excitement (p = 0.04). Participants walked with decreased step time during the excitement condition when compared to the neutral (p<0.001) and happiness (p = 0.01) conditions. Finally, participants also walked with decreased step time during the fear condition compared to the conditions of happiness (p = 0.04) and excitement (p = 0.04)."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 24,
+      "chunk_id": "da36dbc5-2605-4bf2-b3f3-feddd6c3affe",
+      "cited_text": "Fig 3. Step time, stance time, swing time, and emotion. Open in a new tab Displays the boxplots of each emotional condition and the parameters of step time (A), stance time (B), and swing time (C). Main effects of emotional condition were found in all three parameters of step time χ 2 Friedman (df = 5) = 37.75, p = 4.23e-7, W Kendall = 0.33, stance time χ 2 Friedman (df = 5) = 38.74, p = 2.88e-7, W Kendall = 0.34, and swing time χ 2 Friedman (df = 5) = 23.77, p = 2.41e-4, W Kendall = 0.21. Adjusted p values are simplified as *, **, *** for p values <0.05, 0.01, 0.001 respectively."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 25,
+      "chunk_id": "c31b4bbd-3207-4a29-b524-8a9762bea254",
+      "cited_text": "In the rhythm domain, the sadness condition was also different from other emotional conditions (higher stance time and step time compared to excitement, anger, fear) however none of the variables showed a difference between the neutral condition and sadness. These results also are supported by previous literature, as Barliya et al. [ 18 ] showed that the sadness condition occupied a lower % swing phase duration and thus the inverse is true where a larger % stance phase duration is observed. Differences in gait between the neutral condition and the conditions of excitement and fear were observed in step time (both excitement and fear conditions showed decreased step times compared to neutral) and stance time (excitement condition lower than neutral). Thus, with these results it is important to highlight that the impact of emotional states on gait may not just be a general modulator of pace and overall gait speed. Compared to the neutral condition, the conditions of fear and excitement, did not show changes in the pace domain but did show changes in the rhythm domain (Figs 1 – 3 ), implying that some emotions may only show effect in one domain but not necessarily another From the work of Lord et al. [ 20 ] these domains were created to be independent of one another which again may explain why one particular domain is affected by certain emotional conditions but others remain unperturbed. It could be possible that emotional states, especially those of fear and excitement may impact stepping characteristics and the rhythm of gait, independent of pace/speed. Future work could possibly investigate this discrepancy between the two domains and emotions further to understand how one domain may be affected but not the other."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 26,
+      "chunk_id": "43e0e953-5351-423f-bd21-a5c1541002ba",
+      "cited_text": "A main effect of emotional condition was found for stance times (s) (χ 2 Friedman (df = 5) = 38.74, p<0.001, W Kendall = 0.34), with a moderate effect size ( Fig 3B ). Post hoc analysis revealed the sadness condition had higher stance times than fear (p<0.001), anger (p<0.001), and excitement (p<0.001) conditions. The excitement condition also had lower stance time than that of neutral (p = 0.0083) and happy (p = 0.02) conditions. A main effect of emotional condition was found for swing time (s) (χ 2 Friedman (df = 5) = 23.77, p<0.001, W Kendall = 0.21) with a small effect size ( Fig 3C ). Post hoc analysis revealed the sadness condition displayed longer swing times compared to fear (p<0.001), anger (p = 0.01), and excitement (p = 0.01) conditions. No emotional condition showed any differences to the neutral condition when comparing swing time. The fear condition also showed smaller swing time values compared to the happy condition (p = 0.01)."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 27,
+      "chunk_id": "30cb6f47-10d8-48c0-9d18-e714cc0f06e9",
+      "cited_text": "Gait analysis Significant differences in gait were only found in the domains of pace and rhythm while gait outcomes from the domains of variability and postural control showed no significant results. Table 5 shows the summary of the mean (SD) of each gait parameter examined across each emotional condition alongside the resultant p value of the Friedman's tests (with the exception of step width where a one-way parametric ANOVA was used). Table 5. Summary results of gait parameters across emotional conditions."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 28,
+      "chunk_id": "77471b1e-b535-439f-b8bb-5d2cd8881e92",
+      "cited_text": "Introduction Human gait is a complex behaviour that is both dynamic and adaptable. It is achieved through bidirectional interactions between the motor system of the brain and other cortical and sub-cortical structures related to cognitive-emotional functions [ 1 , 2 ]. A growing body of research has focused on understanding the influence of emotion on gait. For example, several studies have found that depressed individuals demonstrate marked changes to spatiotemporal gait parameters including reduced velocity, stride length, and increased double limb support, and gait variability compared to controls [ 3 – 6 ]. Likewise, similar reductions to gait speed and step length as well as increases in step length variability and step time variability were also noted in highly anxious Parkinson's patients compared to low anxiety Parkinson's patients and age matched controls [ 7 ]. Whilst evidence suggests that mood disorders may give rise to discriminative changes in gait, less work has examined whether similar changes to gait can be induced by alterations in emotional state."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 29,
+      "chunk_id": "3ef381d5-b8b6-4769-b516-487399f3a9b4",
+      "cited_text": "In the pace domain, sadness, above all other emotional conditions showed a large discrepancy in gait parameters such as reductions in step length and gait velocity which is in concordance with previous literature. Barliya et al. showed that, the sadness condition resulted in the slowest gait speed and that fear, happy, and anger conditions showed faster gait compared to sadness, which is reflected in the results of this study [ 18 ]. Results also show the condition of sadness had the shortest average step length compared to the other conditions, and effect which is generally supported by previous literature [ 17 ] as their results also show sadness having decreased stride length compared to angry, happy and neutral conditions. Current results show that decrease in parameters of gait speed in sadness were similar to decreases in gait speed when comparing healthy controls and patients with major clinical depression. Lemke et al. [ 6 ] showed that patients with major depression had a reduction of ~0.23m/s in gait velocity compared to healthy controls. This study showed that sadness condition resulted in difference of ~0.08m/s when compared to the neutral condition. This difference is greater when comparing excitement's velocity of 1.28 m/s to sadness' 1.13 m/s which results in a difference of ~0.15 m/s which is closer to the gait speed reduction seen in healthy controls vs patients with clinical depression. Related work that investigated sadness and depression has also shown that there are gait patterns associated with both sadness and depression such as reduced walking speed, arm swing, and vertical head movements and that there are specific gait patterns that are characterized by individuals with a dysphoric mood [ 5 ]. While it is not accurate to attempt to equate sadness with major depression, research has shown that sadness is an integral part of depression [ 33 ] and thus may be associated with similar gait behaviour. Therefore, the emotion of sadness (as it pertains to gait speed and step length) perhaps could be considered a potential confounder for future gait analysis and research in healthy and clinical populations."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 30,
+      "chunk_id": "03e318a0-bf47-4156-9024-5913509dc2d4",
+      "cited_text": "Based on findings from the current study, emotional states did not influence gait variability, nor postural control. Previous research showed that different mood disorders, namely increased anxiety in older adults with PD showed greater step-to-step variability [ 24 ] and depression was shown to impact swing time variability (although this exists in the pace domain according to the 5-factor model of gait) [ 21 ]. The sample in this study involved young healthy adults. Studies that have investigated dual tasking have shown that an increased cognitive load and cognitive demand consistently have a destabilizing effect on gait on older adults and thus impacting gait variability [ 34 ], but the same results are not seen in young adults [ 35 ] who demonstrated no change in gait variability in dual task conditions. In concordance with findings from Yogev-Seligmann et al. [ 35 ], it is possible that young healthy adults maintain a high degree of automaticity over their gait regardless of emotional conditions leading to fewer changes in their step-to-step variability. It is also possible that perhaps the intensity of emotions elicited in this study were not sufficient enough of a cognitive demand to cause changes in gait variability in young healthy adults."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 31,
+      "chunk_id": "ef85a89c-bf5f-441e-b924-b256ea65c475",
+      "cited_text": "Previous work has investigated the influence of emotion on gait initiation (GI), which is the transient phase between a static position and locomotion [ 8 ]. GI encompasses the initial phase of gait, where anticipatory postural movements are performed in order to propel the body's mass forward towards steady-state gait (which is achieved over a period of 3–5 steps) [ 8 , 9 ]. Studies have shown that emotional states can influence this initial phase of gait. Studies have shown evidence of increased velocity of the first step of walking when looking at pleasant pictures with high and low arousal compared to unpleasant pictures with low arousal [ 10 ]. Pleasant stimuli also showed increase in velocity of the center of pressure (COP) movement during the anticipatory postural adjustment phase compared to unpleasant stimuli which implicates emotional states and its modulation of motor action in whole-body movements [ 10 – 12 ]. Stins et al. [ 13 ] show that gait was initiated faster when initially seeing pleasant images and participants showed a reduction in step length when looking at unpleasant images compared to pleasant images. Using memory recall to elicit emotional states, Fawver et al. [ 14 ] showed evidence that happy and angry memories resulted in increased anterior velocity of the COP compared with sad memories."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 32,
+      "chunk_id": "63c9bc1c-5856-4573-81d3-ddaba70a76fb",
+      "cited_text": "Beyond (GI), steady state gait also has shown to be influenced by emotional states. Steady state gait is important to differentiate from GI as this state of walking is often used to report the general gait ability of an individual [ 15 ]. Previous work has shown that emotional states such as happiness and anger feature faster walking with an increased stride length, and increased step count—whereas other emotional states such as sadness and fear feature a reduction in speed, stride length, and step count [ 16 – 18 ]. These studies all used some form of the recall method to elicit emotions (where participants recall a time when they felt certain emotions). They also used a sample of exclusively professional actors [ 17 ], mix of professional actors and naïve subjects [ 18 ], and a mix of naïve subjects and non-professional actors [ 16 ]. Using music to elicit emotional changes, Park et al. [ 19 ] showed that pleasant music resulted in increased velocity, cadence, stride time and length compared to unpleasant music. Much of this past work has focused on quantifying aspects of pace but has done little work in measuring variability of gait even though recent research has emphasized the clinical relevance of gait variability [ 20 , 21 ]. Gait variability is an important determinant in evaluating risk factors such as fall risk and can even be a more sensitive predictor of falls than gait speed [ 22 ] and can even help with the detection of precursors to neurological diseases such as Parkinson's Disease (PD) [ 23 ]."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 33,
+      "chunk_id": "8f36108f-8b75-4040-acc1-f4944ec02279",
+      "cited_text": "Furthermore, it is also important to note that previous research in this area [ 16 – 18 ] has used a sample of professional actors to quantify emotional differences in walking. This has been argued as a source of bias which could exaggerate gait results given that skilled actors are highly trained to produce stereotyped expressions [ 16 ]. Roether et al. [ 16 ] argued against using professional actors due to this reason and thus used non-professional actors instead in their study. Barliya et al. [ 18 ] also show that there is a difference in the smoothness of movements, thigh elevation angle and foot elevation angle between the professional-actor and non-actor groups. Although it was not reported as a significant difference, there was a difference in gait speed between the professional actor and non-actor groups reported by in the emotional states of anger and fear [ 18 ], however this was not further discussed by the authors. There were also differences in variability of gait speed across the two groups but again, this was not explained in detail by the authors. Finally, Halovic & Kroos [ 17 ] also highlight that some actors were better than others at portraying specific emotions and these differences were not uniform across emotions, leading again to the question of validity in the similarity of an actor's movements compared to a non-actor subject. Thus, there remains a gap in understanding the influence of emotional states on steady state gait behaviour in non-actor populations across a wider range of gait parameters. It is imperative to understand the changes in gait characteristics that arise from fluctuations in emotional states; as these changes can possibly confound the gait characteristics observed in both healthy and non-healthy populations, leading to potential false characterizations of gait."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 34,
+      "chunk_id": "e006da77-9b0a-4bdc-9b2a-654170d6bdda",
+      "cited_text": "It remains unclear whether the results of this study regarding emotional states and unchanging gait variability parameters would be the same for older adults or a clinical population. Older adults, and patients with depression may walk with increased rumination, resulting in increased cognitive load, and increased distractors as they walk—all which culminates in a modified gait pattern [ 36 , 37 ]. This could potentially introduce more avenues for affective, particularly negative affective states like sadness to further alter gait behavior in this population. The increased cognitive load and fluctuating emotional states (especially negative emotional states) may have a larger impact on gait—similar to that of anxiety and how it affects gait in those with PD. Emotional states such as anxiety can further compromise gait behaviour in older adults with PD given their loss of automaticity and increased requirements for higher order control [ 24 ]. We recommend future research be directed towards studying how emotional states affects older adults and those in clinical populations and its similarities to anxiety and other mood disorders."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 35,
+      "chunk_id": "a809a8d2-d43d-40df-8fa9-a5bc2c24ffbd",
+      "cited_text": "Conclusion The results from this current study show that the emotions of sadness and excitement affect gait in young healthy adults. The main findings show that sadness resulted in smaller steps, reduced gait speed, increased step time and stance times whilst the opposite was observed during excitement. Emotions mainly impacted gait parameters within the pace and rhythm domain, but less so for aspects of gait variability and postural control. It is recommended that future research in both clinical and experimental settings should possibly consider evaluating the emotional state of an individual, particularly the emotions of sadness and excitement as it has shown to influence gait in young healthy adults."
+    },
+    {
+      "source_id": "07fd4b1f-d3c7-4322-863e-d930dc625b94",
+      "citation_number": 36,
+      "chunk_id": "3dc7996c-3490-467d-b5dd-7a3ec1c70d63",
+      "cited_text": "Limitations, and future directions In terms of emotion elicitation, while VR and video was a valid way to elicit emotions, the videos remain still somewhat subjective and are prone to resulting in different interpretations causing inter-participant discrepancy in the SAM reporting and their own self-reported emotions. The usage of the 23-person emotional dataset was an attempt to address this discrepancy in emotional response and reduce the inter-participant variability in report of SAMs and emotional reports. Future studies should consider including a physiological measure of some of these dimensions such as electrodermal skin conductance (EDA) to measure arousal levels, which could give a better indication of the effectiveness of emotion elicitation."
+    }
+  ]
+}

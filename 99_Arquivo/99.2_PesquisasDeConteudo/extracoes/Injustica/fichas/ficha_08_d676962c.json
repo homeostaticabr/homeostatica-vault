@@ -1,0 +1,642 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Busch LY [1, 2]\n- **Exact Full Title:** Meta-analyses of cardiovascular responses to rumination: exploring mechanisms linking depression and hostility to cardiovascular disease [1-3] *(Note: misspelled as \"CARDIOVASCUAR\" on the dissertation title/abstract pages [3-5], and spelled \"Cardiovascular\" in the repository citation [1].)*\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** University of Louisville Electronic Theses and Dissertations (ThinkIR), 2015, Paper 2304:1–109, https://doi.org/10.18297/etd/2304 (also https://ir.library.louisville.edu/cgi/viewcontent.cgi?article=3321&context=etd) [1, 4, 6, 7]\n- **Study Design:** Systematic literature review and random-effects meta-analyses (including subgroup moderator analyses, meta-regressions, and Duval and Tweedie trim-and-fill publication bias analyses) of experimental human studies [8-13]\n- **Population / Sample:** 48 empirical studies (42 published, 6 unpublished; average sample size = 76) comprising 3,647 healthy adult participants (age range 18–96 years; 53% female; 31% ethnic or racial minority) [10, 14-16]. For studies that also included clinical groups, only healthy control group data were extracted [17].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Physiological Parameters, & Experimental Tasks Extracted:**\n  - **Rumination subtypes:** Angry rumination, sadness rumination, and rumination on positive emotion [9, 15].\n  - **Experimental paradigms:** 44 recall studies (verbal/interview or imagery recall of a prior personal emotional event) and 10 angering-task studies comparing angry rumination vs. distraction conditions (reading, listening to an audiobook, viewing magazines/toys, lengthy questionnaire, visuospatial tracking, or non-evaluative distraction) [65, 99, 100, 116–119, 291].\n  - **Cardiovascular parameters:** Heart rate (HR), diastolic blood pressure (DBP), systolic blood pressure (SBP), and high-frequency heart rate variability (HF-HRV; 4 studies) measured during reactivity (during rumination relative to baseline) and recovery (post-rumination relative to baseline) [9, 15, 18, 19].\n  - **Moderators coded:** Biological sex (% female), race/ethnicity (% minority), rumination induction method (vocal vs. imagery recall), rumination duration (<3 min vs. 3–6 min), presence of an anxiety-provoking/stressful lab procedure (e.g., blood draw, recorded/evaluated recall, cold-pressor/pain), study design (within- vs. between-subjects), age (>60 vs. ≤60 years), and publication status [13, 83–84, 95, 141–142].\n\n- **Significant vs. Non-Significant Empirical Findings (Random-Effects Models):**\n  - **Sadness Rumination:**\n    - *Reactivity:* Large, significant increases from baseline for HR (\\\\(d = 0.843\\\\), \\\\(p < .01\\\\)), DBP (\\\\(d = 1.213\\\\), \\\\(p < .01\\\\)), and SBP (\\\\(d = 1.057\\\\), \\\\(p < .01\\\\)) [20, 21]. No significant differences among HR, DBP, and SBP reactivity (\\\\(p = .062\\\\) to \\\\(.380\\\\)) [22], and no significant categorical moderators [20, 23].\n    - *Recovery (k = 2):* Small, significant elevation for SBP (\\\\(d = 0.168\\\\), \\\\(p < .01\\\\)); non-significant for HR (\\\\(d = -0.026\\\\)) and DBP (\\\\(d = -0.110\\\\)) [21, 23].\n  - **Rumination on Positive Emotion:**\n    - *Reactivity:* Large, significant increases for HR (\\\\(d = 0.903\\\\), \\\\(p < .001\\\\)), DBP (\\\\(d = 1.147\\\\), \\\\(p < .001\\\\)), and SBP (\\\\(d = 1.249\\\\), \\\\(p < .001\\\\)), with no significant differences between variables (\\\\(p = .278\\\\) to \\\\(.840\\\\)) [24-26]. DBP reactivity was significantly moderated by recall condition (\\\\(Q(1) = 43.733\\\\), \\\\(p < .001\\\\)) and recall time (\\\\(Q(1) = 43.733\\\\), \\\\(p < .001\\\\)): vocal recall and 3–6 min duration yielded a large positive effect (\\\\(d = 1.545\\\\), \\\\(p < .001\\\\)), whereas imagery recall and <3 min yielded a negative effect (\\\\(d = -0.570\\\\), \\\\(p < .05\\\\)) [26, 27]. No studies assessed recovery [24].\n  - **Angry Rumination:**\n    - *Reactivity:* Significant increases for HR (\\\\(d = 0.893\\\\), \\\\(p < .001\\\\)), DBP (\\\\(d = 1.420\\\\), \\\\(p < .001\\\\)), and SBP (\\\\(d = 1.371\\\\), \\\\(p < .001\\\\)), and a significant decrease in HRV (\\\\(d = -1.181\\\\), \\\\(p < .01\\\\)) [28, 29]. DBP and SBP reactivity were both significantly greater than HR reactivity (\\\\(Q(1) = 18.146\\\\), \\\\(p < .001\\\\) and \\\\(Q(1) = 16.856\\\\), \\\\(p < .001\\\\), respectively) [30].\n    - *Reactivity Moderators:* Vocal recall produced significantly larger reactivity than imagery recall across HR (\\\\(d = 1.057\\\\) vs. \\\\(0.399\\\\)), DBP (\\\\(d = 1.653\\\\) vs. \\\\(0.504\\\\)), and SBP (\\\\(d = 1.525\\\\) vs. \\\\(0.740\\\\); all \\\\(p < .001\\\\)) [31, 32]. Rumination lasting 3–6 min produced significantly larger reactivity than <3 min across HR (\\\\(d = 1.018\\\\) vs. \\\\(0.489\\\\)), DBP (\\\\(d = 1.632\\\\) vs. \\\\(0.482\\\\)), and SBP (\\\\(d = 1.531\\\\) vs. \\\\(0.802\\\\); \\\\(p < .01\\\\) to \\\\(< .001\\\\)) [31, 32]. Stressful lab procedures significantly increased HR reactivity (\\\\(d = 1.275\\\\) vs. \\\\(0.818\\\\), \\\\(p < .05\\\\)) [33, 34].\n    - *Recovery:* Significant elevation for SBP (\\\\(d = 0.639\\\\), \\\\(p < .001\\\\)); non-significant for HR (\\\\(d = 0.220\\\\)), DBP (\\\\(d = 0.200\\\\)), and HRV (\\\\(d = -0.562\\\\)) [28, 29, 31]. Participants >60 years showed lower recovery effects than those ≤60 for DBP (\\\\(d = -0.430\\\\) vs. \\\\(0.244\\\\), \\\\(p < .001\\\\)) and SBP (\\\\(d = 0.070\\\\) vs. \\\\(0.649\\\\), \\\\(p < .01\\\\)); published studies reported higher SBP recovery than unpublished studies (\\\\(d = 0.732\\\\) vs. \\\\(0.226\\\\), \\\\(p < .05\\\\)) [33-35].\n  - **Comparisons Across Rumination Types:**\n    - *Reactivity:* No significant differences across angry, sadness, and positive rumination for HR (\\\\(p = .934\\\\)), DBP (\\\\(p = .453\\\\)), or SBP (\\\\(p = .095\\\\)) [36].\n    - *Recovery:* Angry rumination yielded significantly greater recovery effect sizes than sadness rumination for DBP (\\\\(Q(1) = 4.052\\\\), \\\\(p < .05\\\\)) and SBP (\\\\(Q(1) = 7.493\\\\), \\\\(p < .05\\\\)), but not HR (\\\\(p = .073\\\\)) [36].\n  - **Angry Rumination vs. Distraction (k = 10):**\n    - Angry rumination produced significantly higher reactivity than distraction for DBP only (\\\\(g = 0.300\\\\), \\\\(p < .05\\\\) in Table 15; note forest plot Figure 28 lists \\\\(0.155\\\\), \\\\(p = .043\\\\)), with no significant differences for HR (\\\\(g = 0.048\\\\)) or SBP (\\\\(g = 0.079\\\\)) [37-39]. However, Duval and Tweedie trim-and-fill for DBP trimmed 5 studies, reducing the adjusted effect size to non-significance (\\\\(g = 0.034\\\\), 95% CI \\\\([-0.215, 0.302]\\\\)), indicating potential publication bias [40, 41]. HR differences were moderated by publication status (\\\\(p < .01\\\\)) and within- vs. between-subjects design (\\\\(p < .05\\\\)) [42].\n  - **Biological Sex & Race/Ethnicity (Meta-Regression):** Neither biological sex nor race/ethnicity significantly moderated any reactivity, recovery, or rumination-vs.-distraction effect sizes (\\\\(p = .211\\\\) to \\\\(.931\\\\); \\\\(R^2 = 0.0\\\\) for rumination vs. distraction) [43-45].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Depression, Hostility, Injustice Appraisal, & CVD:** Classic risk factors explain <50% of CVD onset variance (Futterman & Lemberg, 1998) [46]. Both depression (Van der Kooy et al., 2007) and hostility (Miller, Smith et al., 1996; Chida & Steptoe, 2009) are independent, dose-responsive risk factors for CVD/CHD [47-49]. Hostile individuals are prone to perceive situations as unjust and others as antagonistic (Miller, Dolgoy, Friese, & Sita, 1996), interpreting events as threatening and experiencing frequent, prolonged anger [49, 50]. Anger has been documented to precede sudden cardiovascular-related deaths (Adler, Macritchie, & Engle, 1971) [51].\n- **Perseverative Cognition Hypothesis & Reactivation:** Rumination maintains distressing mental representations in the absence of external stimuli (Martin & Tesser, 1996), sustaining sympathetic arousal immediately post-stressor and reactivating physiological stress responses hours, days, weeks, or months later (Brosschot, Gerin, & Thayer, 2006; Neumann & Waldstein, 2001; Gerin et al., 2006) [42, 53–56].\n- **Cardiovascular Reactivity & Polyvagal Theory:** Exaggerated stress reactivity increases hypertension risk by 23% (Chida & Steptoe, 2010) and drives tissue damage and system deregulation (Lovallo, 2010) [52]. Under Polyvagal Theory (Porges, 2009), the myelinated vagus nerve inhibits primitive sympathetic-inducing unmyelinated nerves at the sinoatrial node; impaired parasympathetic return sustains sympathetic arousal and allostatic load (McEwen, 1998) [50–52].\n- **Autonomic, Endocrine, & Immune Pathways:** The autonomic nervous system reacts faster than the HPA axis (Isowa, Ohira, & Murashima, 2004), whereas endocrine cortisol elevations can persist for hours to days (e.g., elevated awakening cortisol after evening work rumination; Cropley et al., 2015) [217–218]. Rumination is also linked to increased cortisol and inflammatory markers such as C-reactive protein (Zoccola et al., 2014), and low vagal tone/HRV impairs post-stress recovery of cardiovascular, endocrine, and immune markers (Thayer & Sternberg, 2006; Weber et al., 2010) [208–209, 216, 288, 290]. Angering tasks tend to elicit a vascular resistance hemodynamic pattern (Davis, Matthews, & McGrath, 2000; Sinha, Lovallo, & Parsons, 1992) [53].\n- **Sex, Race/Ethnicity, & Alternative Regulation:** Men tend to ruminate more on anger and women on sadness (Rusting & Nolen-Hoeksema, 1998; Nolen-Hoeksema & Jackson, 2001) [66–67]. Racial/ethnic minorities experience heightened sympathetic/DBP reactivity and delayed recovery (Huisman et al., 2013; Anderson et al., 1989) and may ruminate more due to discriminatory experiences (Borders & Liang, 2011; Hatzenbuehler et al., 2009) [70–71, 204–205]. Self-distancing and forgiveness (Ayduk & Kross, 2008), impartial observer reappraisal (Ray, Wilhelm, & Gross, 2008), social connectedness (Ong & Allaire, 2005), and mindfulness (Labelle, Campbell, & Carlson, 2010) are cited as alternatives to distraction [190–193].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Healthy autonomic functioning relies on parasympathetic control following a stressor to return the body to baseline homeostasis [54, 55]. When perseverative cognition (rumination) prevents parasympathetic recovery, the sympathetic nervous system remains aroused, sustaining physiological activation beyond homeostasis—a state termed *allostatic load* (McEwen, 1998) [55]. Repeated acute spikes and prolonged recovery (especially sustained SBP and DBP elevations) drive system deregulation, tissue damage, and long-term cardiac vulnerability [52, 56-58].\n- **1. Operational Definition:** Rumination is defined as repetitively thinking about the causes and consequences of negative events and feelings (Rusting & Nolen-Hoeksema, 1998) in the absence of environmental stimuli requiring those thoughts (Martin & Tesser, 1996), experienced from a first-person perspective (Kross, Ayduk, & Mischel, 2005) [59]. *Angry rumination* (provocation-focused rumination) involves difficulty letting go of anger-inducing stimuli and extends reactions well beyond a perceived transgression [60]. *Hostility* is characterized by persistent negative attitudes toward others and a propensity to perceive situations as unjust and others as antagonistic [49, 50].\n- **2. Associated or Derived Emotions:** Anger (including trait anger), sadness/dysphoric mood, hostility, anxiety (in stressful lab procedures/anxiety-provoking conditions), and positive emotion/joy (when ruminating on happy personal experiences) [32, 50, 60-64].\n- **3. Phenomenology & Subjective Pain:** Rumination is experienced in a first-person perspective [59] and involves mentally re-living or re-experiencing distressing cognitive representations of prior events [65, 66]. Anger is described as a negative feeling state paired with specific cognitive appraisals, physiological arousal, and behavioral inclinations [49].\n- **4. Phases / Temporal Progression:**\n  1. *Acute Trigger & Reactivity:* Immediate cardiovascular activation during anger provocation or emotional recall, with angry rumination lasting 3–6 min producing significantly greater HR, DBP, and SBP reactivity than <3 min [63, 141, 196–197].\n  2. *Prolonged Immediate Recovery:* Sustained post-rumination elevations—particularly SBP after angry and sadness rumination, and significantly longer DBP/SBP recovery after angry vs. sadness rumination [21, 29, 36, 58].\n  3. *Delayed Reactivation:* Mentally re-experiencing an event hours, days, weeks, or months later reactivates physiological arousal at levels comparable to immediate post-stress reactions [55–56, 223].\n  4. *Chronicity:* Repeated acute and prolonged activation over time leads to vascular/system deregulation and CVD [52, 57, 58].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Hostile individuals exhibit a cognitive propensity to perceive situations as unjust and others as antagonistic, interpreting events as threatening [50]. Angry rumination frequently includes thoughts of revenge [60], whereas sadness rumination involves self-critical, self-blaming, and depressogenic cognitions [61].\n- **7. Compensatory Behavioral Patterns:** Angry rumination increases aggression and thoughts of revenge [60]. Sadness rumination is associated with behavioral withdrawal [61]. Distraction is commonly used to suppress unpleasant thoughts out of awareness, though it showed limited efficacy in reducing cardiovascular arousal compared to angry rumination [37, 43, 67, 68]. Overt maladaptive behaviors (smoking, sedentary lifestyle) do not fully explain the depression–CHD link [47].\n- **10. Main Triggers:**\n  - *Laboratory paradigms:* Anger Recall Interview, verbal or imagery recall of personally relevant emotional events, angering tasks/harassment, serial subtraction, mental arithmetic, speech tasks, handgrip, mirror tracing, computer tasks, pain/cold-pressor anticipation, blood draws, and social-evaluative ratings [61–62, 103–115, 198–199].\n  - *Real-world triggers:* Perceived transgressions [60], personally relevant interpersonal stressors [69], and discriminatory practices / racism [70-72].\n- **11. Possible Systemic Origins:** Socioeconomic factors (e.g., low education) [73], racial/ethnic minority status coupled with exposure to discriminatory practices that increase events to ruminate about [204–205], and sex-linked socialization/coping tendencies (men tending toward angry rumination, women toward sadness rumination) [66–68, 202–203].\n- **12. Neurobiology (Circuits & Brain Regions):** The dissertation details the autonomic neural pathway via Polyvagal Theory: the myelinated vagus nerve (originating in the brain as one of the twelve cranial nerves) exerts inhibitory control over primitive sympathetic-inducing unmyelinated nerves to slow the heart's sinoatrial node [51–52]. Vagal tone also reflects neural inhibitory regulation of immune and inflammatory pathways [208–209]. *(Specific cortical/subcortical brain regions are not detailed in the text.)*\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - *Cortisol:* Negative-emotion stress and rumination elevate circulating cortisol (mobilizing glucose) and evening/awakening salivary cortisol [182–183, 216, 218].\n  - *Catecholamines:* Adrenergic responses and catecholamines are referenced in relation to stress and exclusion criteria [74, 75].\n  - *Oxytocin:* Positive emotion/joy can prompt oxytocin release, promoting social-seeking behaviors and potentially lowering inflammatory markers [76].\n  - *Inflammatory markers:* Rumination is linked to elevated inflammatory markers, including C-reactive protein [77, 78].\n- **14. Systemic Physiological Responses:**\n  - *Cardiovascular & Hemodynamic:* Large increases in HR, DBP, and SBP during rumination, with angry rumination showing significantly greater DBP and SBP reactivity than HR, prolonged SBP recovery, and potential vascular resistance hemodynamic patterns [29, 30, 53, 79].\n  - *Autonomic:* Significant decrease in HF-HRV during angry rumination (\\\\(d = -1.181\\\\)), indicating a shift toward sympathetic dominance and reduced vagal tone [29, 80, 81].\n  - *Immune/Inflammatory:* Low vagal tone/HRV is linked to impaired regulation of immune and inflammatory pathways [208–209, 216].\n- **15. Stress Axes Activation (HPA & SAM):** The autonomic nervous system (SAM/sympathetic) reacts rapidly, producing immediate HR, DBP, and SBP spikes that may return to baseline relatively quickly; in contrast, the HPA axis endocrine response acts more slowly, sustaining elevated cortisol for hours to days following perseverative cognition (e.g., higher awakening cortisol the morning after evening rumination) [217–218].\n- **18. Subtle or Latent Signs:** Elevated resting HR, DBP, and SBP [82], subclinical depressive symptoms [83], low vagal tone / decreased HRV associated with trait rumination [52, 208–209], and delayed physiological reactivation occurring hours to weeks after the original stressor [55–56].\n- **19. Protective & Regulation Strategies:** Self-distancing and forgiveness [84]; cognitive reappraisal from an impartial observer's perspective [190–191]; social connectedness, acceptance, and compassion [191–192]; mindfulness (decreasing perseveration while maintaining internal awareness) [192–193]; physical fitness/exercise (attenuating stress-induced BP reactivity) [212–213]; and age-related emotion self-regulation strategies in adults >60 years [85]. Distraction showed limited cardiovascular benefit over angry rumination [37, 43, 67].\n- **20. Integrative Psychophysiological Loop:** Dispositional hostility (perceiving situations as unjust and others as antagonistic) and depression predispose individuals to rumination [38–39, 41]. Rumination keeps distressing first-person mental representations active, driving immediate sympathetic dominance (reduced HF-HRV, elevated BP/HR) and slower HPA cortisol elevations [42, 54, 206, 217–218]. Because distraction often fails to curtail blood pressure reactivity and mental recall reactivates arousal weeks or months later, impaired recovery accumulates into chronic allostatic load, arterial pressure elevation, and CVD vulnerability [8–9, 51, 55–56, 186, 221].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - *Biomarkers:* HR, SBP, DBP, HF-HRV, salivary/circulating cortisol, catecholamines, and inflammatory markers (e.g., C-reactive protein) [19, 54, 74, 77, 78, 86, 87].\n  - *Conditions:* CVD, coronary heart disease (CHD), hypertension, myocardial infarction, ischemic stroke, clinical and subclinical depression, bipolar disorder, and PTSD (cited in exclusion criteria/sample studies) [35–37, 40, 44, 49, 103, 185].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Small sample sizes for sadness and positive rumination:** Fewer than 10 studies were available for sadness rumination and rumination on positive emotion, precluding several moderator analyses and meta-regressions for biological sex and race/ethnicity [20, 88].\n2. **Lack of procedural standardization:** Wide inconsistencies in rumination induction methods and distraction protocols (e.g., seven different distraction tasks across 10 studies) prevented subgroup comparisons of distraction types [210–211].\n3. **Restricted subgroup cell sizes:** Coding and subdividing studies by design factors reduced sample sizes within specific moderator categories [89].\n4. **Missing data & publication bias:** Despite including 6 unpublished studies (13.6% of total), important data may still be missing, and publication bias was detected in the angry rumination vs. distraction DBP analysis [15, 40, 90].\n5. **Inconsistent exclusion criteria & unmeasured confounds:** Primary studies varied widely in exclusion criteria or failed to report them, and no study assessed or controlled for participant physical fitness/exercise levels despite evidence that exercise attenuates cardiovascular stress reactivity [212–213].\n\n---\n\n### E. Items Not Covered in This Source\n`6, 8, 9, 16, 17` [1–309]",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Injustice\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "d45601d9-224d-4959-a7e1-4ec1ecd90a70",
+  "sources_used": [
+    "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2"
+  ],
+  "citations": {
+    "1": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "2": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "3": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "4": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "5": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "6": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "7": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "8": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "9": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "10": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "11": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "12": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "13": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "14": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "15": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "16": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "17": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "18": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "19": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "20": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "21": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "22": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "23": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "24": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "25": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "26": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "27": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "28": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "29": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "30": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "31": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "32": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "33": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "34": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "35": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "36": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "37": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "38": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "39": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "40": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "41": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "42": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "43": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "44": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "45": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "46": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "47": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "48": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "49": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "50": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "51": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "52": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "53": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "54": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "55": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "56": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "57": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "58": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "59": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "60": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "61": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "62": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "63": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "64": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "65": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "66": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "67": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "68": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "69": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "70": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "71": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "72": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "73": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "74": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "75": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "76": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "77": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "78": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "79": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "80": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "81": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "82": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "83": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "84": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "85": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "86": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "87": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "88": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "89": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+    "90": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2"
+  },
+  "references": [
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 1,
+      "chunk_id": "0f034fd3-fb54-4aa4-a124-297fd15bef14",
+      "cited_text": "University of Louisville ThinkIR: The University of Louisville's Institutional Repository Electronic Theses and Dissertations 12-2015 Meta-analyses of cardiovascular responses to rumination : exploring mechanisms linking depression and hostility to cardiovascular disease. Lorna Y. Busch University of Louisville Follow this and additional works at: https://ir.library.louisville.edu/etd Part of the Student Counseling and Personnel Services Commons Recommended Citation Busch, Lorna Y., \"Meta-analyses of cardiovascular responses to rumination : exploring mechanisms linking depression and hostility to cardiovascular disease.\" (2015). Electronic Theses and Dissertations. Paper 2304. https://doi.org/10.18297/etd/2304"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 2,
+      "chunk_id": "8fae2605-15fa-4844-ae1c-2fbfc284e652",
+      "cited_text": "EXPLORING MECHANISMS LINKING DEPRESSION AND HOSTILITY TO CARDIOVASCULAR DISEASE By Lorna Y. Busch B.A., State University of New York at Buffalo, 1995 M.S., University of Baltimore, 2002 M.Ed., University of Louisville, 2011 A Dissertation Submitted to the Faculty of the College of Education and Human Development of the University of Louisville in Partial Fulfillment of the Requirements for the Degree of Doctor of Philosophy in Counseling and Personnel Services Department of Educational and Counseling Psychology"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 3,
+      "chunk_id": "27332f1d-86e1-42d0-991a-e429ec4e5fce",
+      "cited_text": "This Doctoral Dissertation is brought to you for free and open access by ThinkIR: The University of Louisville's Institutional Repository. It has been accepted for inclusion in Electronic Theses and Dissertations by an authorized administrator of ThinkIR: The University of Louisville's Institutional Repository. This title appears here courtesy of the author, who has retained all other copyrights. For more information, please contact thinkir@louisville.edu. i META-ANALYSES OF CARDIOVASCUAR RESPONSES TO RUMINATION:"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 4,
+      "chunk_id": "6383732a-33f3-4d8a-a7ed-01201600a737",
+      "cited_text": "University of Louisville Louisville, Kentucky December 2015 Copyright © 2015 by Lorna Y. Busch All rights reserved ii META-ANALYSES OF CARDIOVASCUAR RESPONSES TO RUMINATION: EXPLORING MECHANISMS LINKING DEPRESSION AND HOSTILITY TO CARDIOVASCULAR DISEASE By Lorna Y. Busch B.A., State University of New York at Buffalo, 1995 M.S., University of Baltimore, 2002 M.Ed., University of Louisville, 2011 A Dissertation Approved on November 30, 2015 by the following Dissertation Committee"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 5,
+      "chunk_id": "476ad21c-c177-44e1-b874-3f177ec68aaf",
+      "cited_text": "_____________________________________________ Dissertation Director Patrick Pössel, Dr. rer. soc. University of Louisville _____________________________________________ Jeffrey C. Valentine, Ph.D. University of Louisville _____________________________________________ Patrick Hardesty, Ph.D. University of Louisville _____________________________________________ Amelia Aldao, Ph.D. Ohio State University iii ABSTRACT META-ANALYSES OF CARDIOVASCUAR RESPONSES TO RUMINATION: EXPLORING MECHANISMS LINKING DEPRESSION AND HOSTILITY TO"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 6,
+      "chunk_id": "22e5f6a8-e3c0-4553-af71-9a890e3f4aca",
+      "cited_text": "Summary ........................................................................................................................... 76 REFERENCES .............................................................................................................................. 78 APPENDIX: CODING MANUAL .............................................................................................. 102 CURRICULUM VITA ................................................................................................................ 104"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 7,
+      "chunk_id": "fb49b166-1b85-40e2-bc22-1a3cda648d52",
+      "cited_text": "Women’s Forum, University System of Maryland (2001-2004) National Academic Advising Association (2001-2004; 2008-2011) Association for Women in Psychology (1998-2000) Partners in Continuing Education, University System of Maryland (1998-2000) National Association for College Admissions Counseling (1997-2000)"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 8,
+      "chunk_id": "ec7419e9-d206-4411-b371-74dbadc2275c",
+      "cited_text": "CARDIOVASCULAR DISEASE Lorna Y. Busch November 30, 2015 Rumination intensifies and prolongs cardiovascular responses to stress. This emotion regulation strategy is characteristic of depression and hostility and may be a mechanism linking these dispositions to cardiovascular disease (CVD).  The current meta-analyses investigate the magnitude of cardiovascular responses to rumination and the effectiveness of distraction in curtailing these responses.  A literature search identified studies with rumination conditions and corresponding cardiovascular measures."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 9,
+      "chunk_id": "23ab096f-06b9-4aa0-a38b-ebd258e058a2",
+      "cited_text": "A random effects model was applied to calculate heart rate (HR), diastolic blood pressure (DBP), and systolic blood pressure (SBP) weighted effect sizes for reactivity and recovery to angry rumination, sadness rumination, and rumination on positive emotion; heart rate variability (HRV) responses to angry rumination; as well as differences in cardiovascular reactivity to rumination vs. distraction conditions.  Large and significant reactivity effect sizes were found for all cardiovascular variables to all rumination"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 10,
+      "chunk_id": "c2f1c778-5d53-45d0-b7eb-2de89e93c07c",
+      "cited_text": "screened for the following inclusion criteria: (a) an empirical study, (b) written in the English language, (c) on humans, (d) who are adults (i.e., over the age of 17), (e) conducted on at least one group of healthy participants (i.e., no self-reported current or past physical or psychiatric clinical diagnosis, which could affect cardiovascular function), (f) a rumination condition or recall of a personal emotional event, (g) a cardiovascular measure (HR, SBP, DBP, or HRV) taken during or after rumination or"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 11,
+      "chunk_id": "0f066508-153e-4f71-bba7-b90ffb8d88f0",
+      "cited_text": "size, is being estimated, a random effects model was used.  Tau squared (τ2) was calculated to determine the estimate of between-study variance in addition to the within- studies variance: τ2   =   Q – (k-1)/[Σw1 – (Σ w1 2/ Σ w1)] While this computation provides an approximation of between-study variance, it is generally considered to be an acceptable method for analysis (Lipsey & Wilson, 2001). A new set of weights that are a function of sampling error were created by adding τ2 to the effect size variance in the denominator of the fixed effects weight computation."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 12,
+      "chunk_id": "64b23c16-e2e0-4de7-ae0f-db99737bacfc",
+      "cited_text": "reactivity and recovery effect sizes for HR, SBP, and DBP in response to rumination vs. distraction conditions were also compared using this method. Moderator Analysis A regression model was used to determine if the continuous moderator variables (percentage of female and minority participants) explain a significant amount of variance in each analysis.  Categorical moderator variables (e.g., type of rumination induction) 21 were examined using an analysis of group comparisons, which analogous to an analysis"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 13,
+      "chunk_id": "54cc5c61-32f6-440b-8604-1cfc1032fa1a",
+      "cited_text": "depicted on top, are expected to have less sampling error and hence, greater accuracy and less asymmetry.  The resulting image is an inverted funnel, with smaller studies that have a wider array of effect sizes on the bottom.  A trim and fill procedure (Taylor & Tweedie, 2000) was used to remove the most extreme smallest studies until symmetry was attained, and then replace these studies along with their mirror images.  A corrected effect size was then calculated based on the symmetrical funnel that includes estimated results of missing"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 14,
+      "chunk_id": "14d980fc-e3a1-4218-a74b-2bc893784a9b",
+      "cited_text": "studies.  Since this procedure could be thrown off by one or two atypical studies, it is important to have enough studies to compensate for this effect. 22 RESULTS Literature Search and Study Characteristics The literature search revealed 2,170 studies for consideration after deletion of duplicates.  Figure 1 outlines the screening process.  Forward citation searches (a total of 865 citations), emails to key authors, and reference harvesting from key review articles did not yield additional studies for inclusion. A total of 48 studies (average sample size ="
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 15,
+      "chunk_id": "662565f1-430c-4ed7-927d-8b0e67b2726a",
+      "cited_text": "76) were included in the analyses; six of which are unpublished studies.  Forty-four were recall study designs (i.e., participants prompted to ruminate about a prior personal emotional event), which were used to calculate cardiovascular reactivity and recovery effect sizes for sadness, angry, and positive rumination.  Four studies included HRV as an outcome variable.  Ten studies included distraction vs. rumination components in which participants underwent an angering condition and then assigned to a rumination and/or"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 16,
+      "chunk_id": "100d525e-be8f-41ed-be2d-a9ef7bd1f663",
+      "cited_text": "distraction condition.  These latter studies were used to calculate cardiovascular reactivity effect sizes for the difference in angry rumination and distraction conditions.  Studies consisted of 3,647 participants (age range 18 – 96 years).  Thirty-one percent of participants were reported as ethnic or racial minority and 53 percent were reported as female.  Table 1 displays the included recall studies (in which participants are prompted to recall an emotional event) and Table 2 displays the included rumination vs. distraction"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 17,
+      "chunk_id": "2c5a78c6-9dea-47cd-9360-434f6de124d0",
+      "cited_text": "recall, and (h) inclusion of baseline cardiovascular data or cardiovascular change scores from baseline.  For studies that appeared to be eligible, full text articles were retrieved and further evaluated to ensure the inclusion criteria were met.  Among studies that investigated populations with mental health or physical diagnoses, only the data from healthy control groups were included. Coding During the pilot testing phase, a coding manual was created to allow for the identification of experiment characteristics that could potentially moderate study"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 18,
+      "chunk_id": "67073fc2-7568-44f4-96fb-d87802f6261d",
+      "cited_text": "The rumination research also incorporates different conceptualizations of reactivity and recovery.  In the current analysis, reactivity refers to cardiovascular responses during rumination, and recovery corresponds to cardiovascular responses post- rumination. Effects of Distraction on Rumination Research shows that distraction from rumination is an effective method of lowering maladaptive affective, cognitive, and behavioral reactions following a stressor (Lyubomirsky Caldwell, & Nolen-Hoeksema, 1998; Bushman, 2002).  However, limited"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 19,
+      "chunk_id": "e2a921ca-acb2-4a37-8cab-f8be4e043103",
+      "cited_text": "found for sadness or positive recall.  These findings support the notion that angry rumination in particular may be associated with greater autonomic arousal. The studies included in the current analyses measure HRV using high frequency (HF) domain measures, which is one of a number of ways in which this construct is indirectly measured.  Others include time domain methods, statistical methods, and geometric methods; of which comparability is controversial.  Even within the frequency domain methods, comparability of measurements in low and high frequency (HF), as well"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 20,
+      "chunk_id": "2fc63035-df49-4e6a-a9fc-86b1a24348fc",
+      "cited_text": "Blood Pressure; SBP= Systolic Blood Pressure; BMI= Body Mass Index; B = Between; W = Within 3 1 32 Sadness Rumination Sadness Rumination Reactivity and Recovery.  Meta-analyses of cardiovascular reactivity to sadness rumination revealed statistically significant and large effects sizes for HR, DBP, and SBP (see Table 3) that were not moderated by any variables (see Table 4).  Meta-regression to determine the variability in effect sizes accounted for by biological sex and race/ethnicity was not possible due to the small number of studies in"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 21,
+      "chunk_id": "1f47a322-1023-47ce-9d8b-0cc1993ba42e",
+      "cited_text": "these analyses.  Only two studies examined cardiovascular recovery following a sadness rumination task, which revealed a small, yet significant effect size for SBP (see Table 3). Table 3 Sadness Rumination Reactivity and Recovery Effect Sizes REACTIVITY Variable Effect Size CI Q Statistic HR .843** .580-1.105 Q(6) = 14.048* DBP 1.213** .924-1.502 Q (5) = 12.385* SBP 1.057** .816-1.299 Q (5) = 9.300 RECOVERY Variable Effect Size CI Q Statistic HR -.026 -.116 to .114 Q (1) = .028* DBP -.110 -.250 to .030 Q (1) = .703"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 22,
+      "chunk_id": "e281e1e9-6f35-4fbc-b12c-980b40620fe6",
+      "cited_text": "and DBP: Q (1) = 3.492, p = .062; HR and SBP: Q (1) = 1.302, p = .254; or DBP and SBP: Q (1) = .769, p = .380.  Forest plots of weighted effect sizes for individual reactivity studies are shown in Figures 2, 3, and 4. Figure 2. Forest plot of seven weighted effect sizes for HR reactivity during sadness rumination. Study name Std diff in means and 95% CI Std diff Standard in means error Brummett et al. (2009) 0.850 0.080 Burns (2006) 0.940 0.170 Burns et al. (2003) 0.290 0.300 Foster et al. (1997) 0.000 0.350"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 23,
+      "chunk_id": "f453f3ff-db91-4182-a7f2-b0c9c9be9697",
+      "cited_text": "SBP .168** .028 to .308 Q (1) = .003 Note. *p< .05; **p< .01; ***p< .001 33 Table 4 Sadness Rumination Reactivity Moderator Analyses Variable HR DBP SBP Published N/A N/A N/A Age over 60 N/A N/A N/A Recall Condition Q (1) = .345 Q (1) = .369 Q (1) = .206 Recall Time Q (1) = .345 Q (1) = .369 Q (1) = .206 Within vs Between Q (1) = 3.68 Q (1) = 1.835 Q (1) = .747 Stressful Condition Q (1) = .742 Q (1) = .066 Q (1) = 5.297 Note. *p< .05; **p< .01; ***p< .001 Sadness rumination reactivity effect sizes did not differ significantly between HR"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 24,
+      "chunk_id": "7ae7627b-77c9-4284-9ba3-833fdbe7c5b6",
+      "cited_text": "36 Figure 7. Funnel plot and Duval and Tweedie’s trim and fill for SBP sadness rumination reactivity.  Three studies trimmed with an adjusted effect size of d = .861 (95% CI: .738 to .983). Rumination on Positive Emotion Rumination on Positive Emotion Reactivity.  Meta-analyses of cardiovascular reactivity to rumination on positive emotion revealed significant and large effect sizes for HR, DBP, and SBP (see Table 5).  DBP reactivity was moderated by type and duration of recall (see Tables 5 and 6).  No studies examined recovery to rumination on positive"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 25,
+      "chunk_id": "10d4d287-03ad-4384-bf3b-7527776b27fe",
+      "cited_text": "emotion. Table 5 Rumination on Positive Emotion Reactivity Effect Sizes REACTIVITY Variable Effect Size CI Q Statistic HR .903 *** .400 to 1.394 Q (5) = 21.840** DBP 1.147 *** .271 to 2.023 Q (4) = 50.554*** SBP 1.249 *** .971 to 1.527 Q (4) = 3.627 Note. *p< .05; **p< .01; ***p< .001 -2.0 -1.5 -1.0 -0.5 0.0 0.5 1.0 1.5 2.0 0.0 0.1 0.2 0.3 0.4 S ta n d a rd E rr o r Std diff in means Funnel Plot of Standard Error by Std diff in means 37 Table 6 Rumination on Positive Emotion Reactivity Effect Size Moderator Analyses"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 26,
+      "chunk_id": "2592c585-2614-435f-a2f8-617bfbd761b1",
+      "cited_text": "DBP 1.545*** 1.242 to 1.847 -.570* -1.119 to -.021 Recall 3 – 6 Minutes Recall < 3 Minutes Effect Size CI Effect Size CI DBP 1.545*** 1.242 to 1.847 -.570* -1.119 to -.021 Note. *p< .05; **p< .01; ***p< .001 Overall effect sizes for each the cardiovascular outcome variables did not differ significantly for HR and DBP: Q (1) = .173, p = .677; HR and SBP: Q (1) = 1.178, p = .278; or DBP and SBP: Q (1) = .041, p = .840.  Forest plots for the analyses of each cardiovascular variable are displayed in Figures 8, 9, and 10."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 27,
+      "chunk_id": "522864e3-fca8-4eca-b84e-dad4569f91d7",
+      "cited_text": "Variable HR DBP SBP Published N/A N/A N/A Age over 60 N/A N/A N/A Recall Cond Q (1) = .256 Q (1) = 43.733*** Q (1) = .206 Recall Time Q (1) = .256 Q (1) = 43.733*** Q (1) = .025 With vs Btwn Q (1) = 3.68 Q (1) = 1.835 Q (1) = .747 Stressful Cond Q (1) = .742 Q (1) = .890 Q (1) = 5.297 Note. Cond = Condition; With = Within; Btwn = Between; *p< .05; **p< .01; ***p< .001 Table 7 Moderators of Rumination on Positive Emotion Reactivity Effect Sizes Vocal Recall Imagery Recall Effect Size CI Effect Size CI"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 28,
+      "chunk_id": "723f58bd-81e3-4cd0-83f9-704d9e997ccc",
+      "cited_text": "reactivity to angry rumination revealed significant overall effect sizes for all cardiovascular variables; while angry rumination recovery effect sizes were only significant for SBP (See Table 8).  Some reactivity effect sizes were moderated by recall condition, recall time, and an anxiety evoking task in the study design; whereas some recovery effect sizes were moderated by publication status and age of sample (See Tables 9, 10, and 11). Table 8 Angry Rumination Reactivity and Recovery Effect Sizes"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 29,
+      "chunk_id": "bb7f37cd-7e30-4b25-b35c-5d728d65fa7c",
+      "cited_text": "REACTIVITY Variable Effect Size CI Q Statistic HR .893*** .737 to 1.050 Q (40) = 303.033 *** DBP 1.420 *** 1.213 to 1.628 Q (39) = 483.213*** -2.0 -1.5 -1.0 -0.5 0.0 0.5 1.0 1.5 2.0 0.0 0.1 0.2 0.3 0.4 S ta n d a rd E rr o r Std diff in means Funnel Plot of Standard Error by Std diff in means 42 REACTIVITY Variable Effect Size CI Q Statistic SBP 1.371 *** 1.185 to 1.558 Q (40) = 417.690*** HRV -1.181** -2.044 to -.318 Q (3) = 79.608*** RECOVERY Variable Effect Size CI Q Statistic HR .220 -.009 to .449 Q (14) = 115.882***"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 30,
+      "chunk_id": "eb9a20f7-d421-4a51-b68c-02d6e9ae6570",
+      "cited_text": "-2.0 -1.5 -1.0 -0.5 0.0 0.5 1.0 1.5 2.0 0.0 0.1 0.2 0.3 0.4 S ta n d a rd E rr o r Std diff in means Funnel Plot of Standard Error by Std diff in means -3 -2 -1 0 1 2 3 0.0 0.1 0.2 0.3 0.4 S ta n d a rd E rr o r Std diff in means Funnel Plot of Standard Error by Std diff in means 55 reactivity effect sizes were significantly greater than HR reactivity overall effect size, Q (1) = 18.146 (p < .001) and Q (1) = 16.856 (p < .001), respectively. There were no significant differences in cardiovascular reactivity to angry,"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 31,
+      "chunk_id": "e2cf7045-8c6d-4a58-8574-66e2c8a325a3",
+      "cited_text": "DBP .200 -.077 to .477 Q (16) = 216.314*** SBP .639 *** .347 to .931 Q (17) = 264.964*** HRV -.562 -1.425 to .300 Q (1) = 13.215*** Note. *p< .05; **p< .01; ***p< .001 Table 9 Angry Rumination Reactivity and Recovery Moderator Analyses REACTIVITY Moderator Variable HR DBP SBP Published Q (1) = .002 Q (1) = .001 Q (1) = 1.284 Age over 60 Q (1) = .008 Q (1) = 1.344 Q (1) = .998 Recall Condition Q (1) = 13.84*** Q (1) = 46.399*** Q (1) = 10.166*** Recall Time Q (1) = 9.395*** Q (1) = 42.533*** Q (1) = 7.773**"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 32,
+      "chunk_id": "29849208-4b38-4bcd-9c09-10da8a24178b",
+      "cited_text": "Note. *p< .05; **p< .01; ***p< .001 Table 10 Moderators for angry rumination reactivity effect sizes Vocal Recall Imagery Recall Effect Size CI Effect Size CI HR 1.057*** .918 to 1.196 .399* .082 to .717 DBP 1.653*** 1.495 to 1.811 .504*** .214 to .795 SBP 1.525*** 1.347 to 1.743 .740*** .290 to 1.189 Recall < 3 Minutes Recall 3 – 6 Minutes Effect Size CI Effect Size CI HR .489** .185 to .793 1.018*** .870 to 1.166 DBP .482*** .175 to .790 1.632*** 1.475 to 1.790 SBP .802*** .336 to 1.268 1.531*** 1.333 to 1.693"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 33,
+      "chunk_id": "8027d55f-a29d-4087-8fd6-e75fd5904799",
+      "cited_text": "Within vs Between Q (1) = .362 Q (1) = 3.011 Q (1) = 1.151 Stressful Condition Q (1) = 9.519* Q (1) = 3.589 Q (1) = 2.709 RECOVERY Moderator Variable HR DBP SBP Published Q (1) = .901 Q (1) = .455 Q (1) = 4.657* Age over 60 Q (1) = 2.051 Q (1) = 11.522*** Q (1) = 7.780** Recall Condition Q (1) = 3.260 Q (1) = .001 Q (1) = .162 Recall Time Q (1) = 2.727 Q (1) = .338 Q (1) = 1.233 Within vs Between Q (1) = 2.188 Q (1) = 2.570 Q (1) = .178 43 RECOVERY Moderator Variable HR DBP SBP Stressful Condition Q (1) = .823 Q (1) = .570 Q (1) = 2.064"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 34,
+      "chunk_id": "cc94f4cf-7817-47e0-b946-add167f5bad4",
+      "cited_text": "Stressful Lab Procedure No Stressful Lab Procedure Effect Size CI Effect Size CI HR 1.275*** 1.039 to 1.512 .818*** .650 to .986 Note. *p< .05; **p< .01; ***p< .001 Table 11 Moderators of angry rumination recovery effect sizes Participants > age 60 Participants 60 and younger Variable Effect Size CI Effect Size CI DBP -.430** -.704 to -.156 .244 -.032 to .519 SBP .070 -.204 to .344 .649*** .349 to .949 44 Published Not Published Variable Effect Size CI Effect Size CI SBP .732*** .378 to 1.086 .226 -.067 to .519"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 35,
+      "chunk_id": "d0a27a33-36f4-4fbb-b2c2-db13918eacd3",
+      "cited_text": "HR Reactivity Angry Rumination Covariate β Biological Sex .305 Race/Ethnicity -.004 DBP Reactivity Angry Rumination Covariate β Biological Sex .372 Race/Ethnicity .004 DBP Reactivity Angry Rumination Covariate β Biological Sex .228 Race/Ethnicity .530 Note. *p< .05; **p< .01; ***p< .001 45 Table 13 Angry Rumination Cardiovascular Recovery Beta Weights HR Recovery Angry Rumination Covariate β Biological Sex -.357 Race/Ethnicity -.201 DBP Recovery Angry Rumination Covariate β Biological Sex -.979"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 36,
+      "chunk_id": "b04d50ae-8d5f-4c9a-822f-a0fd8668e6ef",
+      "cited_text": "sadness, and positive rumination for HR: Q (1) = .137, p = .934; DBP: Q (1) = 1.584, p = .453; or SBP: Q (1) = 4.70, p = .095.  There was also no significant difference between cardiovascular recovery to angry and sadness rumination for HR: Q (1) = 3.219, p = .073; whereas there was a significant difference for DBP: Q (1) = 4.052, p < .05; and SBP: Q (1) = 7.493, p < .05.  The overall cardiovascular reactivity and recovery effect sizes for each of the emotion-focused rumination subtypes are shown in Table 14."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 37,
+      "chunk_id": "97e6cfee-50aa-49ef-9137-59888455bc50",
+      "cited_text": "56 HR Recovery Rumination Type Effect Size 95% CI Angry .219 -.009 to .447 Sadness .026 -.116 to .114 DBP Recovery Rumination Type Effect Size 95% CI Angry .203 -.068 to .473 Sadness -.110 -.250 to .030 SBP Recovery Rumination Type Effect Size 95% CI Angry .615*** .327 to .904 Sadness .168* .028 to .308 Note. *p< .05; **p< .01; ***p< .001 Cardiovascular Reactivity for Angry Rumination vs. Distraction.  Cardiovascular effect size differences between angry rumination and distraction conditions were"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 38,
+      "chunk_id": "6c1e3442-a7be-4d73-b8f9-e2d5096ade8c",
+      "cited_text": "significant for DBP only (see Table 15), which was not moderated when analyzed by subgroup (see Table 16).  However, publication status and within vs. between study design moderated HR effect sizes (see Table 17). Table 15 Rumination vs. Distraction Effect Sizes Variable Effect Size CI Q Statistic HR .048 -.135 to .232 Q (9) = 17.744 DBP .300* .053 to .547 Q (9) = 12.468 SBP .079 -.060 to .219 Q (9) = 10.429 Note. *p< .05; **p< .01; ***p< .001 57 Table 16 Rumination vs. Distraction Reactivity Subgroup Moderator Analyses"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 39,
+      "chunk_id": "fdc7001e-d8a0-4f67-bc02-69a5253f03e8",
+      "cited_text": "McLain (2009) 0.210 0.340 McLelland et al. (2008) -0.020 0.894 Neumann et al. (2004) 0.160 0.467 Raadstak et al. (2014) 0.180 0.453 Routledge et al. (2015) 0.560 0.020 Vaughn (2008) -0.250 0.141 0.155 0.043 -2.00 -1.00 0.00 1.00 2.00 Distraction Greater Rumination Greater DBP Angry Rumination vs. Distraction 61 Figure 29. Forest plot of 10 effect sizes for difference in SBP reactivity between angry rumination and distraction conditions. Angry Rumination vs. Distraction Publication Bias.  Funnel plots with the Duval"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 40,
+      "chunk_id": "3a215559-e1e7-4198-94f7-b22e02227d8b",
+      "cited_text": "and Tweedie trim and fill procedure were performed for each analysis (see Figures 27, 28, and 29), and resulted in an adjusted effect size for DBP reactivity that went from significant to insignificant, indicating that the file drawer effect may exist for this analysis. Study name Hedges's g and 95% CI Hedges's g p-Value Cohen (2010) 0.140 0.484 Gerin et al. (2006) 0.220 0.222 Glynn et al. (2002) 0.750 0.118 McLelland et al. (2008) -0.020 0.894 Vaughn (2008) -0.260 0.126 McLain (2009) 0.240 0.297"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 41,
+      "chunk_id": "ab4fd51d-b00b-4f6c-8353-b29cc0e7adcb",
+      "cited_text": "Neuman et al. (2004) 0.140 0.525 Larsen et al. (2012) 0.320 0.075 Raadstak et al. (2014) -0.120 0.657 Routledge et al. (2015) -0.110 0.694 0.079 0.264 -2.00 -1.00 0.00 1.00 2.00 Distraction Greater Rumination Greater SBP Angry Rumination vs. Distraction 62 Figure 30. Funnel plot and Duval and Tweedie’s trim and fill for HR angry rumination vs. distraction.  No studies were trimmed. Figure 31. Funnel plot and Duval and Tweedie’s trim and fill for DBP angry rumination vs distraction.  Five studies were trimmed with an adjusted effect size of Hedges g = .034 (95% CI: -"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 42,
+      "chunk_id": "d24b5fc0-cf96-4f09-a15e-112d50c2eada",
+      "cited_text": "Moderator Variable HR DBP SBP Published Q (1) = 7.460** Q (1) = 1.438 Q (1) = .349 Recall Time Q (1) = .387 Q (1) = 1.594 Q (1) = 0.00 Within vs Between Q (1) = 5.292* Q (1) = .503 Q (1) = 0.00 Note. *p< .05; **p< .01; ***p< .001 Table 17 Rumination vs. Distraction HR Subgroup Moderators Published Unpublished Variable Effect Size CI Effect Size CI HR .181 .028 to .335 -.221 -.440 to -.003 Within Between Variable Effect Size CI Effect Size CI HR .302 .076 to .528 -.046 -.239 to .147 Note. *p< .05; **p< .01; ***p< .001"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 43,
+      "chunk_id": "f39588f5-c480-4de0-9083-9a638f203f30",
+      "cited_text": "subtypes.  For angry rumination, DBP and SBP reactivity were significantly greater than HR reactivity.  Recovery to sadness and angry rumination yielded significant effect sizes for SBP.  There was a significant DBP effect size difference between angry rumination iv and distraction conditions.  Sex and race/ethnicity did not moderate any calculated effect sizes; while a few study factors did.  Results suggest that rumination contributes to CVD vulnerability and that distraction is not particularly effective at decreasing the magnitude"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 44,
+      "chunk_id": "12b7f5cf-2a99-4c42-b2ed-4a82629d4146",
+      "cited_text": "Note. *p< .05; **p< .01; ***p< .001 Meta-regression revealed that biological sex and race/ethnicity did not explain a significant amount of variability in effect sizes to angry rumination for reactivity: HR: Q (1) = .900, p = .6088; DBP: Q (1) = .140, p = .931; or SBP: Q (1) = .45, p = .798; or recovery: HR: Q (1) = .69, p = .708; DBP: Q (1) = 3.11, p = .211, or SBP: Q (1) = .45, p = .798.  Beta values for the regression models are displayed in Tables 12 and 13. Table 12 Angry Rumination Cardiovascular Reactivity Beta Weights"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 45,
+      "chunk_id": "d18ea6e7-af60-4f42-ae2a-698e82ffaa0e",
+      "cited_text": "These analyses revealed that biological sex and race did not predict significant variability in cardiovascular effect size for HR: Q (2) = 2.32, p = .312; DBP: Q (2) = 1.65, p = .438; or SBP: Q (2) = 2.55, p = .279.  R2 for each of the HR, DBP, and SBP models was 0.0. Beta weights are provided in Table 19. Table 19 Angry Rumination vs. Distraction vs. Beta Weights HR Effect Size Covariate β Biological Sex -.891 Race/Ethnicity .280 DBP Effect Size Covariate β Biological Sex -.804 Race/Ethnicity .610"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 46,
+      "chunk_id": "1d9bde4e-a52b-44a2-81c4-6d9c60d51c91",
+      "cited_text": "variance in the onset of CVD (Futterman & Lemberg, 1998).  To explain the missing etiological variance, researchers are turning their attention to psychological constructs, with growing evidence supporting a link between cognitive and emotional factors, such as depressive and hostile dispositions, to cardiovascular health outcomes (Barefoot & Schroll, 1996; Chida & Steptoe, 2009).  These associations have similar effect sizes to those of traditional risk factors, including smoking or obesity (Yusuf et al., 2004)."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 47,
+      "chunk_id": "e28b0a72-53ec-4cfd-a02f-662f3d79f476",
+      "cited_text": "despite controlling for the abovementioned classic risk variables (Barefoot & Schroll, 1996; Pössel et al., 2013).  Therefore, depressed individuals’ susceptibility to CHD appears not to be merely through overt maladaptive coping behaviors characteristic of traditional CVD risk (e.g., sedentary lifestyle or smoking), but exists via some other mechanism.  Furthermore, the association appears to be dose-responsive, supporting the notion of a causal relationship (Rugulies, 2002).  Consequently, depression is now"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 48,
+      "chunk_id": "71e11282-cae5-456b-b25a-a6dd601f6b34",
+      "cited_text": "considered an independent risk-factor for CVD (Van der Kooy et al., 2007). Furthermore, depression rates are on the rise and this mental health issues has been considered an epidemic (Hidaka, 2012).  As the fourth leading cause of disease burden in the world (Meyer, 2004), the prevalence and dire health implications of depression warrants an urgency to understand its link to fatal CVD. Hostility and CVD Hostility has also been implicated as an independent risk factor for CVD (Miller, Smith, Turner, Guijarro, & Hallet, 1996) with a dose responsive relationship to CHD"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 49,
+      "chunk_id": "2b3a5983-cec3-4e45-b256-77fed7710131",
+      "cited_text": "3 (Kawachi, Sparrow, Spiro, Vokonas, & Weiss, 1996).  Hostility is characterized by persistent negative attitudes towards others that lead to intense and prolonged anger (Chida & Steptoe, 2009), which is a negative feeling state associated with specific cognitive appraisals, physiological arousal, and behavioral inclinations (Kassinove & Sukhodolsky, 1995).  The intensity of anger depends on how an event is mentally processed (Mauss, Cook, Cheng, & Gross, 2007).  Due in part to the propensity to"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 50,
+      "chunk_id": "3f530e03-9525-4f15-bb93-995baee48554",
+      "cited_text": "perceive situations as unjust and others as antagonistic (Miller, Dolgoy, Friese, & Sita, 1996), hostile individuals are more inclined to interpret events as threatening.  This tendency to experience anger frequently and in a wide range of situations, referred to as trait anger, is associated with certain cognitive processes (Wilkowski & Robinson, 2010) and has been consistently linked to CVD (Chida & Steptoe, 2009).  Therefore, it is largely recognized that physiological arousal from repeated and prolonged anger is likely"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 51,
+      "chunk_id": "4d950693-63a9-4b27-bfcd-88981547e954",
+      "cited_text": "responsible for the increased cardiovascular risk for hostile individuals, especially since anger has been found to precede sudden cardiovascular-related deaths (Adler, Macritchie, & Engle, 1971).  Despite this well-established association, as well as the nationwide prevalence of anger in presenting clinical concerns (Eckhardt, Norlander, & Deffenbacher, 2004), research investigating specific pathways of this relationship is lacking.  One possible venue to understand this connection is to identify cognitive"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 52,
+      "chunk_id": "5665a32b-6b42-478c-a8a4-ba13c20cabc7",
+      "cited_text": "Treiber et al., 2003).  For example, a recent meta-analysis by Chida and Steptoe (2010) revealed that heightened reactivity increased one’s risk of developing hypertension by 23%.  These findings support the cardiovascular reactivity hypothesis, in which exaggerated heart rate and blood pressure responses to stress over time lead to system deregulation, tissue damage, and disease (Lovallo, 2010).  This over-reactivity becomes particularly problematic when it continues long after the source of a stressor is no longer"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 53,
+      "chunk_id": "7f4cd2c2-931e-4f91-bdfe-791a943a0a0a",
+      "cited_text": "whether particular hemodynamic responses are associated with different types of rumination.  However, some studies suggest that angering tasks tend to elicit a vascular resistance response pattern (e.g., Davis, Matthews, & McGrath, 2000; Sinha, Lovallo, & Parsons, 1992), raising the question of whether vascular responses may be associated with angry rumination.  Hemodynamic patterns that comprise greater arterial pressure are associated with CVD risk (Chrysant & Chrysant, 2014).  Future research could explore"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 54,
+      "chunk_id": "6ae7ac3a-39f9-4406-a7fb-5f068eebb2ff",
+      "cited_text": "present (Pieper, Brosschot, van der Leeden, & Thayer, 2010). Heart rate variability (HRV) is a comparatively new cardiovascular measure and represents variations in the interval between heart beats.  Although an indication of cardiac activity, HRV provides a window into autonomic nervous system (ANS) functioning, which is critical to physical health by adjusting the body’s level of homeostasis.  The ANS consists of two branches:  the sympathetic (“fight or flight”) and parasympathetic (“rest and relax”).  Healthy functioning allows parasympathetic control"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 55,
+      "chunk_id": "19fc6fa4-f450-4202-854e-c3c849a760b0",
+      "cited_text": "following a stressor, returning the body to baseline homeostatic functioning.  Otherwise, the sympathetic system would remain aroused, sustaining a high level of physiological activation beyond homeostasis; a condition termed allostatic load (McEwen, 1998). Return to pre-stress functioning according to the Polyvagal Theory (Porges, 2009), an emerging model explaining the psychological-physical health relationship, is accomplished by slowing down the heart’s pacemaker (the sinoatrial node) through the"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 56,
+      "chunk_id": "9f68b91c-4a19-48e7-8094-df5803d95640",
+      "cited_text": "of cardiovascular responses to induced rumination.  Additionally, blood pressure may be of greater concern than HR when considering the cardiovascular implications of rumination, with angry rumination exerting the largest increases in blood pressure. v TABLE OF CONTENTS ABSTRACT .................................................................................................................................... iii LIST OF TABLES ......................................................................................................................... vii"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 57,
+      "chunk_id": "64276c0d-4736-46d5-b393-e4bfcd82f1a7",
+      "cited_text": "small effect size) during recovery. These results indicate that the tendency to engage in sadness rumination could generate repeated acute and prolonged stress responses that may contribute to CVD susceptibility over time, and raise the question of whether extended elevated SBP plays a particularly salient role. Rumination on Positive Emotion.  Results revealed large and significant overall cardiovascular effect sizes during induced rumination on positive emotion, indicating that cognitively reconstructing positive events elicit substantial physiological arousal.  While"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 58,
+      "chunk_id": "fe79bdcf-3e28-4531-bf1a-75366bdddf09",
+      "cited_text": "is important to consider psychological factors contributing to high blood pressure.  The current results suggest a possible role for angry rumination in this process via repeated acute and prolonged cardiovascular stress responses. Cardiovascular Response Comparisons across Rumination Types Reactivity effect sizes did not differ significantly across rumination types for each of the cardiovascular variables.  However, DBP and SBP recovery effect sizes were significantly greater for angry than sadness rumination; indicating that it may take longer"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 59,
+      "chunk_id": "976ce9ca-68fb-4753-80fb-e3bb876297e2",
+      "cited_text": "environmental stimuli requiring the recurrent thoughts (Martin & Tesser, 1996), and is experienced in a first-person perspective (Kross, Ayduk, & Mischel, 2005).  It is now understood that there are subtypes of rumination that have unique emotional, cognitive, and behavioral components (Peled & Moretti, 2010) Sadness Rumination Initially, rumination was extensively studied in relation to depression, providing substantial evidence for Nolen-Hoeksema’s Response Styles Theory (RST, 1991); in which rumination intensifies and prolongs dysphoric mood (Denton, Rieckmann,"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 60,
+      "chunk_id": "3a4e2e6a-e8fd-4d1b-9d49-2236f399312f",
+      "cited_text": "within a few minutes (Averill, 1983).  However, some individuals (such as those with hostile dispositions) have difficulty letting go of anger-inducing stimuli, extending psychological and physiological reactions well beyond a perceived transgression.  Such angry rumination (also known as provocation-focused rumination) increases aggression and often includes thoughts of revenge (Bushman, 2002; Pedersen et al., 2011). Cardiovascular Biomarkers Cardiovascular biomarkers are measurable aspects of cardiovascular health that"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 61,
+      "chunk_id": "ed3e3547-29c3-4db1-bf89-3e0538e2583d",
+      "cited_text": "Davidson, & Chaplin, 2012) and plays a role in the development of clinical depression (Abela & Hankin, 2011).  This type of rumination (known as sadness or depressive rumination) is associated with withdrawn behaviors (Dickson, Ciesla, & Reilly, 2012), self-critical and self-blaming thoughts (Rimes & Watkins, 2005), and other depressogenic cognitions (Winkeljohn Black & Pössel, 2013). Rumination on Positive Emotion While rumination has traditionally been conceptualized in terms of negative emotion, some researchers have recently applied this emotion regulation strategy to"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 62,
+      "chunk_id": "f8ae8dde-1fc5-4702-a98e-c6b2e2b24d2a",
+      "cited_text": "positive affect (e.g., Feldman, Joormann, & Johnson, 2008; Raes, Daems, Feldman, Johnson, & Van Gucht, 2009).  Gruber, Eidelman, Johnson, Smith, and Harvey (2011), who coined the phrase ruminating on positive emotion, had individuals ruminate about a happy personal experience.  Results revealed that extensive rumination on positive events was a distinguishing feature of individuals diagnosed with bipolar disorder; a mental 5 health condition characterized by difficulty regulating both positive and negative"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 63,
+      "chunk_id": "7c09121a-8e5d-4929-940f-2e5a4dd66586",
+      "cited_text": "9 However, studies directly examining physiological responses to different types of emotion-focused rumination are scarce.  In one study by Prkachin, Williams-Avery, Zwaal, & Mills (1999), negative emotions (e.g., sadness and anger) elicited via emotional imagery of personally relevant events (a technique used in rumination research) resulted in greater SBP, DBP, and HR reactions than that of positive (happiness) imagery. Therefore, it seems that reliving negative events results in more extensive cardiovascular"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 64,
+      "chunk_id": "bba05fe7-c5d6-4d3d-b936-8dbd7d3353d2",
+      "cited_text": "studies have assessed the physiological implications of distracting from rumination. Evidence reveals that distraction following angry rumination or an angering situation can accelerate return to baseline cardiovascular levels (Gerin et al., 2006; Ottaviani, Shapiro, & Fitzgerald, 2011).  This effect was not found in the limited experimental studies involving cardiovascular implications of rumination following other types of emotion induction, such as sadness or anxiety (Cui & Huang, 2007; Key, 2011; Vaughn, 2008)."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 65,
+      "chunk_id": "99c5538a-092b-4cef-b2f1-318dad5628bc",
+      "cited_text": "rumination and other thought processes involving repetitive cognitions maintain sympathetic activation.  Specifically, rumination serves to keep distressing mental representations of an event active in one’s mind, prolonging stress-related affective and physiological responses.  Research suggests that such ongoing biological activation is more damaging than normal short-lived spikes in response to stress (Glynn, Christenfeld, & Gerin, 2002), and therefore poor recovery associated with rumination may be a"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 66,
+      "chunk_id": "df709bbb-35c0-4a9a-a845-394660219ad3",
+      "cited_text": "stronger indicator of disease risk than acute stress reactivity. A key aspect of the perseveratory cognition model is the recognition that physiological activation associated with rumination comprises both a prolonged recovery 8 immediately following stressors and a tendency to re-experience these events at a later time.  This re-experiencing entails re-living an event through cognitive representations that activate corresponding physiological stress responses (Neumann & Waldsein, 2001). These delayed reactivated responses are rarely examined in rumination research, which"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 67,
+      "chunk_id": "1e9654f5-f57a-480f-a034-3babbb1f6aa3",
+      "cited_text": "associated with rumination was performed in the context of angry rumination due to lack of such studies incorporating other types of rumination.  There was a small significant effect size for DBP only, in which those in angry rumination conditions had higher DBP reactivity than those in distraction conditions.  However, the likelihood of publication bias was revealed in this particular analysis, with a trim and fill procedure providing an adjusted effect size that was not significant.  This finding, and the lack of significant"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 68,
+      "chunk_id": "a0082192-d400-4306-b2fe-d4005fb0f807",
+      "cited_text": "68 actual, as well as mentally recreated, stressors.  These emotion regulation strategies may not only serve as viable options to distraction; but also provide greater benefits given that seeking social-support and perspective-taking are considered adaptive stress responses. Both distraction and rumination have been thought of as forms of resistance (keeping unpleasant thoughts out of awareness and not letting go of the past, respectively; Key, 2011). Thus, some researchers are investigating the physiological benefits of"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 69,
+      "chunk_id": "3246ebac-c707-41ac-b993-4ba89cee069e",
+      "cited_text": "2002).  Personally-relevant events (those prone to ruminative thoughts) lead to increased physiological arousal compared to non-emotional stressors (Glynn et al., 2002; Waldstein et al., 2000).  Additionally, some studies have shown cardiovascular responses to be greater for negative than positive emotions (Brosschot & Thayer, 2003; James, Yee, Harshfield, Blank, & Pickering, 1986), and that negative affect in particular prolongs cardiovascular recovery from stress (Brosschot & Thayer, 2003; Chida & Hamer, 2008)."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 70,
+      "chunk_id": "be72a5e6-45a1-4736-915c-c37dcf38d16e",
+      "cited_text": "ruminate over stressful events than non-minorities (e.g., Hatzenbuehler, Nolen- Hoeksema, & Dovidio, 2009; Borders & Liang, 2011).  Thus, racial/ethnic minority individuals may simply experience more events to ruminate about (e.g., discriminatory practices) and hence engage in rumination more frequently than non-racial/ethnic minorities.  This tendency may translate into a high level of trait rumination that could correspond with accruing cardiovascular health implications from repeated cardiovascular stress-responses associated with chronic rumination."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 71,
+      "chunk_id": "4683ce7d-4365-49b6-8729-43bd96ed5b56",
+      "cited_text": "Cohen, O. (2010). The effects of sociotropy and cognitive rumination on blood pressure recovery. Dissertation Abstracts International, 70, 5224. Cooney, M. T., Vartiainen, E., Laatikainen, T., Juolevi, A., Dudina, A., & Graham, I. M. (2010). Elevated resting heart rate is an independent risk factor for cardiovascular disease in healthy men and women. American Heart Journal,159, 612-619. Cooper, D. C., Thayer, J. F., & Waldstein, S. R. (2014). Coping with racism: The impact of prayer on cardiovascular reactivity and post-stress recovery in African"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 72,
+      "chunk_id": "0d7f5a17-2ed4-41fb-a2ad-dcabced8e023",
+      "cited_text": "associated with distinct patterns of cardiorespiratory activity. International Journal of Psychophysiology, 61, 5-18. Ratnasingam, P., & Bishop, G. D. (2007). Social support schemas, trait anger, and cardiovascular responses. International Journal of Psychophysiology, 63, 308- 316. Ray, R. D., Wilhelm, F. H., & Gross, J. J. (2008). All in the mind's eye? Anger rumination and reappraisal. Journal of Personality and Social Psychology, 94, 133-145. Richman, L. S., Bennett, G. G., Pek, J., Siegler, I., & Williams, R. J. (2007)."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 73,
+      "chunk_id": "456db36d-ce44-4f07-be03-524a5ad457ec",
+      "cited_text": "cause of death in the United States (Lloyd-Jones et al., 2010), and is one of the main causes of disability (Zhang & Hayward, 2006), costing the nation billions of dollars annually (American Heart Association, 2013).  Certain variables predispose individuals to CVD, including health behaviors (e.g., smoking), genetics (e.g., family history of disease), and socioeconomic factors (e.g., low levels of education; Eaton, 2005; Kaplan & Keil, 1993).  However, these classic risk factors account for less than 50 percent of the"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 74,
+      "chunk_id": "4b12699d-480c-4564-8842-7c1d31ec3c34",
+      "cited_text": "REA (F) Blood Draw A Suarez et al. (2004) 179 18-49 Yes V 5 N/A Hx of CVD, hypertension, or other chronic conditions that could affect outcome measures;  medication known to affect BP and catecholamine’s HR DBP SBP REA (F)  Neutral  Reading Task Blood  Draw A Synowski (2008) 24 20.81  (2.32) No V 3 10 None stated HR DBP SBP REA  (F) Speech  Task No A Vaughn (2008) 68 18-48 (23.2) No V 10 10 Hypertension, CV prescription medication use, hx of chronic disease with a CV component (e.g., diabetes), and/or recent hx of psychological disorder"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 75,
+      "chunk_id": "c65f9f1e-b0e1-4805-8ca9-ae8a79005b31",
+      "cited_text": "C. (2009). Stress-induced changes in the expression of monocytic β₂-integrins: The impact of arousal of negative affect and adrenergic responses to the Anger Recall Interview. Brain, Behavior, and Immunity, 23, 251-256. Gruber, J., Eidelman, P., Johnson, S., Smith, B., & Harvey, A. (2011). Hooked on a feeling: rumination about positive and negative emotion in inter-episode bipolar disorder. Journal of Abnormal Psychology, 120, 956-961. Haas, D., Davidson, K., Schwartz, D., Rieckmann, N., Roman, M., Pickering, T., Gerin,"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 76,
+      "chunk_id": "4df277a8-fe0c-48d7-9b8f-8d9895261cf4",
+      "cited_text": "turn impacts various biological processes (e.g., making glucose readily available) and behaviors.  While this cortisol response is not triggered by positive emotion, joy can prompt the release of oxytocin that promotes social-seeking behaviors and may contribute to lowering of inflammatory markers (Ahmed & Elosaily, 2011).  Thus, while both negative and positive emotions are associated with cardiovascular arousal, interconnected bodily systems likely react to these emotions in specified manners that"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 77,
+      "chunk_id": "f345392f-7964-406d-9b2a-093166d1c615",
+      "cited_text": "understanding of the physiological implications of rumination.  Increases in both cortisol and inflammatory markers have been linked to rumination (Zoccola et al., 2014); and are 75 considered important components in the development of CVD (Amar et al., 2006). Furthermore, these biomarkers have been linked to depression (Burke, Davis, Otte, & Mohr, 2005) and hostility (Izawa, Hirata, Kodama, & Nomura, 2007), revealing the possibility of their role in linking these dispositions to CVD.  Since HRV reflects"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 78,
+      "chunk_id": "764d6bb4-8d0b-4a6f-b51c-2a4bc1c54965",
+      "cited_text": "infarction in 52 countries (the INTERHEART study): case-control study. Lancet, 364, 937-952. Zhang, Z., & Hayward, M. D. (2006). Gender, the marital life course, and cardiovascular disease in late midlife. Journal of Marriage and Family, 68, 639-657. 101 Zoccola, P. M., Figueroa, W. S., Rabideau, E. M., Woody, A., & Benencia, F. (2014). Differential effects of poststressor rumination and distraction on cortisol and C- reactive protein. Health Psychology, 33, 1606-1609. 102 APPENDIX: CODING MANUAL"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 79,
+      "chunk_id": "4883394f-ac22-4776-b46d-d571b63ab780",
+      "cited_text": "should be examined in concert with cardiovascular variables in order to fully understand the health implications associated with the different types of rumination. Angry Rumination.  Results revealed large and significant overall HR, DBP, and SBP reactivity effect sizes during angry rumination.  Unlike the other rumination types, the magnitude of angry rumination reactivity was significantly larger for both DBP and SBP compared to HR.  There was also a significant and moderate SBP recovery effect"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 80,
+      "chunk_id": "665fdfb1-6067-47fb-96a1-14da42452f1d",
+      "cited_text": "72 Heart Rate Variability Limited studies examine the effects of induced rumination in relation to HRV, which constricted the current HRV analyses to angry rumination.  Results revealed a large and significant reactivity effect size and indicate a shift in sympathetic dominance of the autonomic system in response to angry rumination.  This pattern was also found in a study by Marci et al. (2007) comparing HRV across different emotional recall conditions, in which angry recall resulted in a significant decrease in HRV that was not"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 81,
+      "chunk_id": "c809ff43-d34f-422c-8e13-9a32afbf819a",
+      "cited_text": "as HF/LF ratio (in which HF is thought to correspond to parasympathetic activity and LF to sympathetic activity) is still being examined (Quintana & Heathers, 2014).  Thus, the finding that HF HRV decreased significantly during angry rumination needs to be considered within this context. Despite issues related to the measurement and understanding of HRV, this construct is promising as an ideal comprehensive biomarker of overall health.  As an indicator of autonomic nervous system functioning, HRV represents inhibitory functions"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 82,
+      "chunk_id": "5f0dd3d1-51a4-407f-bda4-774cbbd53129",
+      "cited_text": "blood pressure (SBP) refers to pressure on the arteries caused by the contraction of the heart muscle, while diastolic blood pressure (DBP) represents pressure on the arteries 6 between beats.  While elevated resting HR, DBP, and SBP are considered important predictors of CVD (Palatini, 2011; Lewington & MacMahon, 1999), empirical evidence reveals that exaggerated responses (i.e., intense reactivity and prolonged recovery) to stress may be better indicators of poor cardiovascular outcomes (Carroll et al., 2012;"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 83,
+      "chunk_id": "2a841c18-d9e6-425e-b8b8-f0ddf8ac692d",
+      "cited_text": "Smith, & Talajic, 1996).  This startling prevalence cannot be attributed solely to factors pertaining to patients’ medical conditions since research shows that depression often precedes the onset of CVD; those who are depressed are at a significantly higher risk for developing poor cardiovascular outcomes (Glassman & Shapiro; 1998; Strike & Steptoe, 2004).  Even subclinical levels of depression pose a risk for CVD, particularly coronary heart disease (CHD; Haas et al., 2005; Pratt et al., 1996).  This relationship persists"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 84,
+      "chunk_id": "c61a17a9-6c62-4271-947a-c5b3f2076ee3",
+      "cited_text": "differences in SBP and HR between angry rumination and distraction conditions, reveals the importance of considering alternate methods for counteracting  cardiovascular reactivity and recovery to angry rumination. Potential alternatives to distraction continue to be identified and show promise in their potential to counteract physiological stress-responses.  For example, Ayduk and Kross (2008) demonstrated that forgiving and self-distancing serve as effective alternates to distraction in reducing physiological arousal to anger.  Ray, Wilhelm, & Gross (2008)"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 85,
+      "chunk_id": "922ab75e-b942-4ab4-bbc9-7ba4f75898b4",
+      "cited_text": "the significance of angry rumination recovery for SBP and may merely reflect the tendency for significant SBP results to get published; as well as participants of advanced age (over 60 years old), which impacted the significance of angry rumination recovery for DBP and SBP.  These findings align with the research revealing that as people age, they potentially develop emotion-self-regulation strategies that allow improved adaptation and resiliency (e.g., less reactivity) to stressors (Schilling & Diehl, 2015)."
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 86,
+      "chunk_id": "54cf991b-42ce-4e26-b6f9-0d4986f707d1",
+      "cited_text": "are known risk factors for CVD.  These variables are sometimes observed in response to laboratory tasks, revealing important information about reactivity (increases in cardiac activity from baseline during a task) and recovery (cardiac activity relative to baseline following a task) to stimuli that elicit particular cognitive functions or affective states. Common cardiovascular measures include heart rate (HR), or beats per minute, and blood pressure, which is comprised of two readings: systolic and diastolic.  Systolic"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 87,
+      "chunk_id": "28be6eee-fa88-4959-8e4f-9f0397408255",
+      "cited_text": "processes that promote acute vs. prolonged activation is important given that the latter may be a better predictor of poor health outcomes (Brosschot, Gerin, & Thayer, 2006). Physiological arousal associated with rumination on positive emotion may also differ from other types of rumination through distinct emotion-specific activation of various biological systems.  For example, stress (usually associated with negative emotions) is known to elicit an endocrine reaction that increases levels of circulating cortisol; which in"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 88,
+      "chunk_id": "d3febcfb-7f48-4626-9930-71ca6099c043",
+      "cited_text": "Limitations of the current study include small sample sizes for sadness rumination and rumination on positive emotion due to the few studies investigating cardiovascular responses to these rumination types.  Each of the corresponding analyses entailed fewer than 10 studies, which precluded the analyses of some moderator variables. The research included in the current analyses revealed many inconsistencies in study procedures, including a lack of standardization by which rumination is induced and"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 89,
+      "chunk_id": "f7c5a34e-9026-476f-af4b-149ab66002f8",
+      "cited_text": "methods of creating distraction conditions.  For example, there were seven different types of distraction conditions in the 10 rumination vs. distraction studies analyzed, which limits the possibility of subgroup analyses to investigate whether certain types of distraction are associated with greater effect sizes than others.  Although coding allowed for the identification and sorting of studies based upon various study variables, this subdivision of studies restricted the sample sizes corresponding to certain study design"
+    },
+    {
+      "source_id": "d676962c-a7fe-4a74-b710-c6e2bdf0dfd2",
+      "citation_number": 90,
+      "chunk_id": "8de6a051-14a7-4ef8-9a16-546e2f49ee46",
+      "cited_text": "factors.  The current meta-analyses may also be missing important data.  Despite attempts to identify unpublished studies, 13.6% of the studies are from unpublished sources, and publication bias was detected in one analysis. Another limitation of the current analyses corresponds to variations and inconsistencies in exclusion criteria across included studies.  Some studies failed to indicate exclusion criteria; and some were more restrictive than others in their exclusion 74 criteria.  For example, level of fitness can affect cardiovascular reactivity since research"
+    }
+  ]
+}

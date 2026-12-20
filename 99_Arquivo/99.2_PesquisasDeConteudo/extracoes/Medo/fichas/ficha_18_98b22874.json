@@ -1,0 +1,558 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Dong, W., Ferraro, S., Liu, D., Zhang, Y., Han, M., Mi, Y., Wang, J., Fu, K., Zhao, Z., Kendrick, K. M., Yao, D., Yao, S., Becker, B. [1, 2]\n- **Exact Full Title:** Real-time functional connectivity-based neurofeedback of the DLPFC-amygdala pathway during threat-exposure attenuates anxiety [1]\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** Journal/Source: `[Not reported in source]`; Year: `[Not reported in source]`; Volume(Issue): `[Not reported in source]`; Pages: `[Not reported in source]` (internal manuscript pagination 1–21); DOI: `[Not reported in source]`; Pre-registration URL: `https://ichgcp.net/zh/clinical-trials-registry/NCT06033053` [1, 3, 4]\n- **Study Design:** Pre-registered, randomized, double-blind, sham-controlled human real-time functional magnetic resonance imaging neurofeedback (rt-fMRI-NF) experiment [3, 5-7].\n- **Population / Sample:** Fifty healthy human adults (25 males; mean age = 22.2 years, SD = 1.74) were recruited from the University of Electronic Science and Technology of China (UESTC), with 25 (13 males) randomized to the experimental (EXP) group and 25 (13 males) to the sham control (SHAM) group [6, 8, 9]. Individuals with any previous or current psychiatric, neurological, or major health disorders were excluded via pre-enrollment interview [8]. Following exclusions for incomplete participation (n = 2) and excessive head movement (n = 3), the final analyzed sample comprised N = 45 healthy adults: EXP group n = 22 (10 males; mean age ± SD = 22.2 ± 2.02 years) and SHAM group n = 23 (11 males; mean age ± SD = 22.3 ± 1.48 years) [3, 5, 9, 10].\n\n---\n\n### A. Empirical Measurements & Own Findings\n**Psychometric Instruments, Behavioral Tasks, and Imaging Parameters:**\n- **Psychometrics & Self-Report:** State-Trait Anxiety Inventory (STAI-State [STAI-S] and STAI-Trait [STAI-T]), Beck Depression Inventory (BDI-II / BDI), and Emotion Regulation Questionnaire (ERQ) were administered pre-MRI, with STAI-S re-administered post-MRI [10-13]. After each neurofeedback training (NFT) run and the transfer (TransT) run, participants rated perceived emotion regulation strategy effectiveness (\"strategy validity ratings,\" 1–9 scale, 4s window) and reported effective strategies in a post-scan mini-interview [11, 14, 15].\n- **Experimental Paradigm (3T GE Discovery MR750 scanner; ~120 min single session):**\n  - *Functional Localizer Task (LocT):* Six 30s blocks of passive viewing (no regulation) of 4 threatening pictures per block (7.5s each, expanding from half to full size to incrementally increase perceived threat; valence M ± SD = 3.03 ± 0.77, arousal M ± SD = 6.04 ± 0.65), interleaved with 23s fixation crosses [16, 17].\n  - *Neurofeedback Training Task (NFT):* Four runs matching LocT (threatening pictures: valence M ± SD = 3.06 ± 0.84, arousal M ± SD = 6.03 ± 0.61) paired with bilateral thermometer bars updated every 2s (~8s technical delay) displaying real-time partial-correlation functional connectivity (FC; 20-time-point window, white matter signal regressed out, head motion corrected) [14, 17-19]. Participants explored and applied self-selected non-physical regulation strategies without altering breathing or body movements [20, 21].\n  - *Transfer Task (TransT):* One run identical to NFT but with fixed thermometer bars (no feedback) to test maintenance of self-regulation [14, 15]. Resting-state fMRI data (Rest1, Rest2) were also acquired but not reported [22].\n- **Regions of Interest (ROIs; 6-mm spheres):**\n  - *EXP Target Circuit:* Functionally localized right dorsolateral prefrontal cortex (rDLPFC; peak within Harvard-Oxford right frontal pole/middle frontal gyrus mask during LocT; offline gPPI seed at MNI [11, 13, 21]) and bilateral amygdala (bilatAMY: rAMY MNI [22, -3, -18], lAMY MNI [-23, -4, -18]) [23-25].\n  - *SHAM Control Circuit:* Right Heschl's gyrus (rHES; MNI [48, -14, 4]) and bilateral primary motor cortex (bilatM1; MNI [±38, -22, 56]) [26].\n  - *Nuisance ROI:* White matter (MNI [21, -32, -36]) [26].\n\n**Direction of Significant, Marginal, and Non-Significant Effects:**\n- **Baseline Comparability:** No significant between-group differences were found in age, STAI-T, BDI, ERQ (all p ≥ 0.1), or pre-training STAI-S (p = 0.207) [10, 27, 28].\n- **State Anxiety (STAI-S):** Repeated-measures ANOVA revealed a marginal main effect of GROUP (F(1,43) = 3.918, p = 0.054, ηp² = 0.084), with higher state anxiety in SHAM than EXP [29]. Neither the main effect of TIMEPOINT (F(1,43) = 1.282, p = 0.264, ηp² = 0.029) nor the GROUP × TIMEPOINT interaction (F(1,43) = 1.370, p = 0.248, ηp² = 0.031) was significant [29]. Post-training pairwise comparison showed marginally higher STAI-S in SHAM (41.65 ± 7.39) than EXP (36.5 ± 7.77; t = 2.001, p = 0.052), indicating that threat exposure during NFT tended to increase anxiety in SHAM, whereas EXP prevented this increase [10, 28, 30].\n- **Strategy Validity Ratings:** Repeated-measures ANOVA showed a significant main effect of RUN (F(3,129) = 7.772, p < 0.001, ηp² = 0.153), with ratings increasing from run 1 to run 3 (p < 0.001) and run 4 (p = 0.005) across both groups [31]. No significant GROUP effect (F(1,43) = 0.016, p = 0.900), GROUP × RUN interaction (F(3,129) = 0.206, p = 0.892), or TransT group difference (t(1,43) = 0.091, p = 0.928, Cohen's d = 0.027) was observed [10, 31].\n- **Target Pathway FC (rDLPFC-bilatAMY):**\n  - *LocT:* No significant baseline group difference (t(1,43) = 0.581, p = 0.565, Cohen's d = 0.175) [32].\n  - *NFT:* Significant main effect of GROUP (F(1,43) = 5.578, p = 0.023, ηp² = 0.115), reflecting stronger rDLPFC-bilatAMY FC in EXP than SHAM [33]. Main effect of RUN (F(3,129) = 0.936, p = 0.424) and GROUP × RUN interaction (F(3,129) = 0.841, p = 0.474) were non-significant; exploratory post-hoc tests showed stronger FC in EXP vs. SHAM in run 2 (p = 0.036) and run 4 (p = 0.019) [33, 34].\n  - *TransT:* EXP exhibited significantly greater rDLPFC-bilatAMY FC than SHAM without feedback (t(1,43) = 2.689, p = 0.01, Cohen's d = 0.802) [34]. Within EXP, mean NFT FC did not differ significantly from TransT FC (t(21) = 0.248, p = 0.807, Cohen's d = 0.132), demonstrating maintenance of regulatory control [34, 35].\n- **Whole-Brain rDLPFC-Seeded gPPI FC (p < 0.01, FDR-corrected):**\n  - *Shared NFT Patterns:* Both groups showed enhanced rDLPFC FC with bilateral DLPFC, bilateral inferior frontal gyrus (IFG), bilateral insula (INS), bilateral hippocampus, parahippocampal gyrus (PHG), bilateral lingual gyrus (LING), inferior/middle/superior occipital gyri (IOG/MOG/SOG), and bilateral inferior temporal gyrus (ITG) [36, 37].\n  - *EXP > SHAM:* Stronger rDLPFC FC in EXP with left DLPFC (BA 47/9/46), left putamen (PUT), amygdala, hippocampus, PHG, left middle cingulate cortex (MCC), left LING, right superior temporal gyrus (STG), right INS, right MOG, precentral/postcentral gyri, superior frontal gyrus, superior parietal gyrus, cuneus, calcarine, fusiform, and cerebellum [37-40].\n  - *SHAM > EXP:* Stronger rDLPFC FC in SHAM with bilateral ventrolateral prefrontal cortex (VLPFC; BA 10), right dorsomedial prefrontal cortex (DMPFC), dorsal anterior cingulate cortex (dACC), right IFG (BA 47/9), right superior frontal gyrus, medial orbitofrontal cortex, putamen, right angular/supramarginal gyrus, and bilateral ITG [41-43].\n- **Task-Evoked Activation:** Between-group differences in task-evoked activation were non-significant; descriptively, amygdala (and INS) reactivity was present in SHAM but absent in EXP during TransT [44-47].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Emotion Dysregulation & Clinical Burden:** Adaptive emotion regulation supports mental health and well-being (Côté et al., 2010; Koole, 2009), whereas deficient regulation is a transdiagnostic risk factor across depression, anxiety, trauma-related disorders, addiction, and borderline personality disorder (Johnstone & Walter, 2014; Erk et al., 2010; Schulze et al., 2010; Zimmermann et al., 2017; Zilverstand et al., 2017; Jiang et al., 2025) [48-50]. Approximately one-third of patients fail to respond adequately to first-line pharmacotherapy or behavioral interventions (Misaki et al., 2024) [51].\n- **Prefrontal-Amygdala Top-Down Regulation & Lateralization:** Cognitive emotion regulation depends on cognitive control (Egner, 2008) [48], with lateral frontal regions downregulating subcortical threat-reactivity circuits centered on the amygdala (Etkin et al., 2015; Li et al., 2020; Zhou et al., 2019; Mihov et al., 2013; Gross & John, 2003; Ochsner et al., 2012) [52]. Whereas the VLPFC supports implicit emotion regulation via response selection and inhibition (Braunstein et al., 2017; Zhuang et al., 2021) [53], the DLPFC mediates explicit regulation—specifically cognitive reappraisal (reframing/detachment) and distraction (selective attention re-orientation) (Zhao et al., 2021; Kohn et al., 2014; Kanske et al., 2011; Cheng et al., 2024; White et al., 2023; Liu et al., 2022; Dörfel et al., 2014)—by orchestrating the amygdala, striatum, cingulate cortex, and middle temporal gyrus (Northoff et al., 2000; Wager et al., 2008; Zimmermann et al., 2017) [53, 54]. The amygdala detects threats and mediates high-arousing emotions (Frank et al., 2014; Zhang et al., 2025a; Liu et al., 2021), with lateralized functional effects (Ocklenburg & Mundorf, 2022) [49, 54]. Increased DLPFC-amygdala FC correlates positively with regulation success during reappraisal and distraction (Erk et al., 2010; Morawetz et al., 2017; Kanske et al., 2011) [49, 55].\n- **Pharmacological, Behavioral, and Neurofeedback Modulation:** PFC-amygdala connectivity modulation is associated with anxiety reduction following behavioral training (Berboth & Morawetz, 2021), rt-fMRI-NF (Zhao et al., 2019), and pharmacological agents such as oxytocin in generalized social anxiety disorder (Dodhia et al., 2014; Gorka et al., 2015) [56-58]. Region-based rt-fMRI-NF downregulates amygdala reactivity (Brühl et al., 2014; Herwig et al., 2019; Watve et al., 2024), increases DLPFC/VLPFC activation and amygdala-PFC connectivity in PTSD (Nicholson et al., 2017; Zweerings et al., 2020), and enhances anterior insula activity and interoceptive accuracy (Yao et al., 2016; Zhang et al., 2023, 2025b), with voluntary control maintainable without feedback (Robineau et al., 2017; Watanabe et al., 2017) [30, 50, 59-61]. FC-based rt-fMRI-NF targeting DLPFC-ACC (Morgenroth et al., 2020) and rVLPFC-amygdala (Zhao et al., 2019) reduced anxiety in high trait-anxious individuals [62, 63].\n- **Reinforcement Learning, Conflict Monitoring, and Visual/Memory Networks:** Neurofeedback is conceptualized as a specialized form of reinforcement learning (Lubianiker et al., 2022) [64], engaging striatal/hippocampal learning systems (Horga et al., 2015; Murty et al., 2010; Patterson & Knowlton, 2018; Tricomi et al., 2009; Seger, 2006) and visual integration regions (Yang et al., 2015; Gholam & Daliri, 2025; Kang et al., 2011) [44, 65, 66]. Conversely, VLPFC, DMPFC, and dACC are implicated in cognitive control and conflict monitoring (Vermeylen et al., 2020; Oehrn et al., 2014; Kim et al., 2013) [64, 67].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **2. Associated or Derived Emotions:** Within this study's threat-exposure framework, threat processing and deficient emotion regulation are directly linked to **state anxiety** (measured via STAI-S), **trait anxiety** (STAI-T), **depression** (measured via BDI-II and cited in clinical literature), and broader **negative emotional states** and high-arousing emotions [2, 10, 11, 29, 49, 68].\n- **10. Main Triggers:** Threatening visual stimuli (affective pictures; LocT valence 3.03 ± 0.77, arousal 6.04 ± 0.65; NFT valence 3.06 ± 0.84, arousal 6.03 ± 0.61) presented for 7.5s each while gradually expanding from half to full size to incrementally intensify perceived threat [16, 17]. Daily-life negative emotional events and stressors are also referenced as real-world targets for improved coping [20].\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - *Primary Top-Down Threat-Regulation Circuit:* Right DLPFC (rDLPFC) and bilateral amygdala (bilatAMY), where rDLPFC orchestrates top-down downregulation of amygdala threat detection and negative emotional reactivity [23, 52, 54, 69].\n  - *Explicit vs. Implicit Prefrontal Control:* DLPFC supports explicit regulation (reappraisal, distraction), whereas VLPFC supports implicit regulation (response selection/inhibition) and, alongside DMPFC and dACC, conflict monitoring when regulation effort conflicts with incongruent sham feedback [53, 54, 64, 67].\n  - *Extended Regulation, Learning, and Sensory Networks:* Enhanced rDLPFC connectivity in EXP vs. SHAM encompassed left DLPFC, IFG, insula (INS; emotional processing/interoception), hippocampus and PHG (emotional memory/associative learning), putamen and globus pallidus (PUT/GP; habit/reinforcement learning), MCC, STG, and visual regions (LING, MOG, IOG, SOG, ITG) [36, 37, 44, 64-66].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** No biochemical or hormonal assays were conducted in the authors' experiment. Cited secondary literature notes that PFC-amygdala connectivity and threat-related amygdala sensitization can be modulated by **oxytocin** (mediated by **serotonergic** mechanisms; Dodhia et al., 2014; Gorka et al., 2015; Liu et al., 2021) [56-58, 70], **angiotensin** receptor antagonism accelerating extinction via vmPFC-basolateral amygdala pathways (Zhou et al., 2019) [52, 71], **modafinil** in cognitive conflict (Li et al., 2020) [72], and **dopaminergic** midbrain neurofeedback (Gu et al., 2025) [73].\n- **19. Protective & Regulation Strategies:**\n  - *Cognitive Strategies:* Cognitive reappraisal (reframing emotional meaning or detachment) and distraction (re-orienting selective attention) [53-55], alongside cited expressive suppression and interoceptive awareness strategies [57, 60].\n  - *Neuromodulatory Self-Regulation:* Voluntary upregulation of rDLPFC-bilatAMY functional connectivity via rt-fMRI-NF during threat exposure, which remained maintainable in a subsequent transfer run without feedback and buffered against threat-induced state anxiety increases [5, 30, 34, 35, 68].\n- **20. Integrative Psychophysiological Loop:** Threatening stimuli activate amygdala-centered reactivity and elevate state anxiety [28, 54, 74]. Providing real-time rDLPFC-bilatAMY connectivity feedback enables reinforcement-based learning across prefrontal regulatory (rDLPFC, lDLPFC, IFG, INS), memory/habit (hippocampus, PHG, putamen), and visual integration networks [64, 66], strengthening top-down connectivity, attenuating amygdala reactivity during subsequent unassisted threat exposure, and preventing anxiety escalation [28, 34, 46]. Conversely, incongruent sham feedback recruits conflict-monitoring regions (VLPFC, DMPFC, dACC) without strengthening target circuit control, resulting in persistent amygdala reactivity and a trend toward increased post-task anxiety [28, 45, 64, 67].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated neural biomarker: real-time fMRI FC of the rDLPFC-bilatAMY pathway (and whole-brain rDLPFC gPPI connectivity) [5, 33, 75]. Cited literature descriptively associates emotion dysregulation and altered amygdala-prefrontal engagement with anxiety disorders (including generalized social anxiety disorder), major depression, posttraumatic stress disorder (PTSD), addiction, and borderline personality disorder [48-50, 57, 60].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Healthy Population & Outcome Measure Sensitivity:** The study recruited healthy participants and relied solely on the STAI-S to assess NF-induced anxiety changes, which may lack sensitivity to detect subtle anxiety shifts in non-clinical cohorts [47].\n2. **Marginal Behavioral Effect from Single-Visit Protocol:** Despite significant neural modulation, only a marginal behavioral effect on anxiety was observed after a single NF visit; multi-session training across separate visits may be required for robust, enduring symptomatic and behavioral changes [47, 76, 77].\n3. **Uninstructed (Free) Strategy Selection:** Participants were not given predefined regulation strategies, which required trial-and-error learning and may have blunted between-group differences in subjective strategy validity ratings; explicit strategies (e.g., reappraisal or distraction) might more effectively engage the rDLPFC-bilatAMY explicit regulation pathway [7, 77, 78].\n4. **Non-Significant Task-Evoked Activation Differences:** Descriptive differences in task-evoked amygdala and insula reactivity during the transfer run did not reach statistical significance between groups and serve only as supplementary support [46, 47]. *(Additionally, pre- and post-training resting-state fMRI scans were acquired but not reported [22].)*\n\n---\n\n### E. Items Not Covered in This Source\n`0, 1, 3, 4, 5, 6, 7, 8, 9, 11, 14, 15, 16, 17, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Fear\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "572cb99e-984c-411b-9461-5ea2f614edad",
+  "sources_used": [
+    "98b22874-523c-4ed9-a830-9580056637bc"
+  ],
+  "citations": {
+    "1": "98b22874-523c-4ed9-a830-9580056637bc",
+    "2": "98b22874-523c-4ed9-a830-9580056637bc",
+    "3": "98b22874-523c-4ed9-a830-9580056637bc",
+    "4": "98b22874-523c-4ed9-a830-9580056637bc",
+    "5": "98b22874-523c-4ed9-a830-9580056637bc",
+    "6": "98b22874-523c-4ed9-a830-9580056637bc",
+    "7": "98b22874-523c-4ed9-a830-9580056637bc",
+    "8": "98b22874-523c-4ed9-a830-9580056637bc",
+    "9": "98b22874-523c-4ed9-a830-9580056637bc",
+    "10": "98b22874-523c-4ed9-a830-9580056637bc",
+    "11": "98b22874-523c-4ed9-a830-9580056637bc",
+    "12": "98b22874-523c-4ed9-a830-9580056637bc",
+    "13": "98b22874-523c-4ed9-a830-9580056637bc",
+    "14": "98b22874-523c-4ed9-a830-9580056637bc",
+    "15": "98b22874-523c-4ed9-a830-9580056637bc",
+    "16": "98b22874-523c-4ed9-a830-9580056637bc",
+    "17": "98b22874-523c-4ed9-a830-9580056637bc",
+    "18": "98b22874-523c-4ed9-a830-9580056637bc",
+    "19": "98b22874-523c-4ed9-a830-9580056637bc",
+    "20": "98b22874-523c-4ed9-a830-9580056637bc",
+    "21": "98b22874-523c-4ed9-a830-9580056637bc",
+    "22": "98b22874-523c-4ed9-a830-9580056637bc",
+    "23": "98b22874-523c-4ed9-a830-9580056637bc",
+    "24": "98b22874-523c-4ed9-a830-9580056637bc",
+    "25": "98b22874-523c-4ed9-a830-9580056637bc",
+    "26": "98b22874-523c-4ed9-a830-9580056637bc",
+    "27": "98b22874-523c-4ed9-a830-9580056637bc",
+    "28": "98b22874-523c-4ed9-a830-9580056637bc",
+    "29": "98b22874-523c-4ed9-a830-9580056637bc",
+    "30": "98b22874-523c-4ed9-a830-9580056637bc",
+    "31": "98b22874-523c-4ed9-a830-9580056637bc",
+    "32": "98b22874-523c-4ed9-a830-9580056637bc",
+    "33": "98b22874-523c-4ed9-a830-9580056637bc",
+    "34": "98b22874-523c-4ed9-a830-9580056637bc",
+    "35": "98b22874-523c-4ed9-a830-9580056637bc",
+    "36": "98b22874-523c-4ed9-a830-9580056637bc",
+    "37": "98b22874-523c-4ed9-a830-9580056637bc",
+    "38": "98b22874-523c-4ed9-a830-9580056637bc",
+    "39": "98b22874-523c-4ed9-a830-9580056637bc",
+    "40": "98b22874-523c-4ed9-a830-9580056637bc",
+    "41": "98b22874-523c-4ed9-a830-9580056637bc",
+    "42": "98b22874-523c-4ed9-a830-9580056637bc",
+    "43": "98b22874-523c-4ed9-a830-9580056637bc",
+    "44": "98b22874-523c-4ed9-a830-9580056637bc",
+    "45": "98b22874-523c-4ed9-a830-9580056637bc",
+    "46": "98b22874-523c-4ed9-a830-9580056637bc",
+    "47": "98b22874-523c-4ed9-a830-9580056637bc",
+    "48": "98b22874-523c-4ed9-a830-9580056637bc",
+    "49": "98b22874-523c-4ed9-a830-9580056637bc",
+    "50": "98b22874-523c-4ed9-a830-9580056637bc",
+    "51": "98b22874-523c-4ed9-a830-9580056637bc",
+    "52": "98b22874-523c-4ed9-a830-9580056637bc",
+    "53": "98b22874-523c-4ed9-a830-9580056637bc",
+    "54": "98b22874-523c-4ed9-a830-9580056637bc",
+    "55": "98b22874-523c-4ed9-a830-9580056637bc",
+    "56": "98b22874-523c-4ed9-a830-9580056637bc",
+    "57": "98b22874-523c-4ed9-a830-9580056637bc",
+    "58": "98b22874-523c-4ed9-a830-9580056637bc",
+    "59": "98b22874-523c-4ed9-a830-9580056637bc",
+    "60": "98b22874-523c-4ed9-a830-9580056637bc",
+    "61": "98b22874-523c-4ed9-a830-9580056637bc",
+    "62": "98b22874-523c-4ed9-a830-9580056637bc",
+    "63": "98b22874-523c-4ed9-a830-9580056637bc",
+    "64": "98b22874-523c-4ed9-a830-9580056637bc",
+    "65": "98b22874-523c-4ed9-a830-9580056637bc",
+    "66": "98b22874-523c-4ed9-a830-9580056637bc",
+    "67": "98b22874-523c-4ed9-a830-9580056637bc",
+    "68": "98b22874-523c-4ed9-a830-9580056637bc",
+    "69": "98b22874-523c-4ed9-a830-9580056637bc",
+    "70": "98b22874-523c-4ed9-a830-9580056637bc",
+    "71": "98b22874-523c-4ed9-a830-9580056637bc",
+    "72": "98b22874-523c-4ed9-a830-9580056637bc",
+    "73": "98b22874-523c-4ed9-a830-9580056637bc",
+    "74": "98b22874-523c-4ed9-a830-9580056637bc",
+    "75": "98b22874-523c-4ed9-a830-9580056637bc",
+    "76": "98b22874-523c-4ed9-a830-9580056637bc",
+    "77": "98b22874-523c-4ed9-a830-9580056637bc",
+    "78": "98b22874-523c-4ed9-a830-9580056637bc"
+  },
+  "references": [
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 1,
+      "chunk_id": "f7f89b2a-43fa-4449-a032-58cf8cf65107",
+      "cited_text": "1 Real-time functional connectivity-based neurofeedback of the DLPFC-amygdala pathway during threat-exposure attenuates anxiety Wenyi Dong1,2, Stefania Ferraro1,2, Dan Liu1,2, Yuan Zhang1,2, Mengfan Han1,2, Yiqi Mi1,2, Junjie Wang1,2, Kun Fu1,2, Zhiying Zhao4, Keith M Kendrick1,2, Dezhong Yao1,2, Shuxia Yao1,2*, Benjamin Becker1,3* Affiliations 1 The Center of Psychosomatic Medicine, Sichuan Provincial Center for Mental Health, Sichuan Provincial People’s Hospital, University of Electronic Science and Technology of China"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 2,
+      "chunk_id": "8da59e65-e000-4c82-af8a-dde2a9de95ae",
+      "cited_text": "2 MOE Key Laboratory for Neuroinformation, School of Life Science and Technology, University of Electronic Science and Technology of China, Chengdu, China 3 Department of Psychology, The University of Hong Kong, Hong Kong, China 4 Centre for Cognitive and Brain Sciences, University of Macau, Macau SAR, China * Corresponding authors E-mail: yaoshuxia@uestc.edu.cn (SY), ben_becker@gmx.de (BB) 2 Abstract Background: Adaptive regulation of negative emotion is vital for mental health and dysregulations in this domain"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 3,
+      "chunk_id": "0f0721bd-3e65-45e6-aca6-625bb7897260",
+      "cited_text": "5 or excessive head movement (n = 3). Consequently, the final sample included 22 participants (10 males; age, M ± SD = 22.2 ± 2.02 years) in the EXP group, and 23 participants (11 males; age, M ± SD = 22.3 ± 1.48 years) in the SHAM group. All procedures of the current study were approved by the local ethical committee at UESTC and followed the latest version of the Declaration of Helsinki. All participants provided informed consent. This study was preregistered on clinicaltrials.gov (https://ichgcp.net/zh/clinical-trials-registry/NCT06033053). Participants"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 4,
+      "chunk_id": "d13cb3ce-ffcf-457d-8746-6e4a590ca52c",
+      "cited_text": "task state. Neural regeneration research, 10(2), 298–307. https://doi.org/10.4103/1673-5374.152386 Yao, S., Becker, B., Geng, Y., Zhao, Z., Xu, X., Zhao, W., Ren, P., & Kendrick, K. M. (2016). Voluntary control of anterior insula and its functional connections is feedback-independent and increases pain empathy. 21 NeuroImage, 130, 230–240. https://doi.org/10.1016/j.neuroimage.2016.02.035 Zhang, R., Gan, X., Xu, T., Yu, F., Wang, L., Song, X., Jiao, G., Liu, X., Zhou, F., & Becker, B. (2025a). A"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 5,
+      "chunk_id": "0f03f641-4eeb-4cf1-b84d-88e87ab25097",
+      "cited_text": "during exposure to threatening stimuli. Methods: The study employed a pre-registered, randomized, sham-controlled design with the experimental group (n = 22) receiving real-time NF information on connectivity between the right DLPFC and the amygdala during threat exposure and the sham control group (n = 23) receiving connectivity NF from a circuit not related to emotion regulation. The ability to maintain regulatory control in the absence of feedback was assessed after four NF runs. Primary outcomes included functional connectivity of the target pathway, as well as anxiety scores."
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 6,
+      "chunk_id": "1dd3cb40-8ef5-4420-b96c-1c1c8688104d",
+      "cited_text": "about 120 minutes. (B) Representation of the functional localizer task. (C) Representation of the neurofeedback training task. EXP: experiment, SHAM: sham control Materials and methods 2.1. Participants For this randomized double-blind study, 50 healthy participants (25 males, mean age = 22.2 years, SD = 1.74) were recruited from the University of Electronic Science and Technology of China (UESTC). This sample size was determined using the G*Power v3.7 toolbox to detect effects in a mixed ANOVA design, with a statistical"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 7,
+      "chunk_id": "a450b990-7eaf-4921-ada4-366974225be5",
+      "cited_text": "regulation, may be more effective using specific strategies (e.g., reappraisal or distraction). Future studies are also needed in this context. In conclusion, the present randomized, double-blind, sham-controlled study provides evidence for the efficacy of rt-fMRI NF training in modulating FC of the DLPFC-amygdala pathway involved in explicit emotion regulation. Successful regulation of this pathway can be maintained in a TransT run without NF information and induces a trend of decreased anxiety in participants receiving real-time NF of the DLPFC-amygdala connectivity"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 8,
+      "chunk_id": "4d5ec614-69ba-4371-a070-49240f235a61",
+      "cited_text": "power greater than 0.80 (effect size = 0.25, α = 0.05). The estimated sample size was consistent with previous rt-fMRI-NF studies (Linhartova et al., 2019; Zhang et al., 2023) and adequate to identify reliable effects of neurofeedback training at both behavioral and neural levels. Prior to the enrollment of the experiment, a short interview was conducted to exclude any previous or current psychiatric, neurological or major health disorders. A total of 25 participants (13 males) were assigned to the experimental (EXP) group who received NF based on the"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 9,
+      "chunk_id": "3c0b739e-8695-41a0-ae47-b5c62c2e00de",
+      "cited_text": "FC between the bilatAMY and the right DLPFC (rDLPFC). In contrast, 25 participants (13 males) were assigned to the sham control (SHAM) group, receiving sham NF derived from the FC between the bilateral primary motor cortex (bilatM1) and right Heschl's gyrus (rHES). This sham condition has been shown to effectively control for major confounding factors such as motivation, placebo effects, and non-specific global activations (Zhao et al., 2019; Wang et al., 2010). Five participants were excluded from the analysis due to incomplete participation (n = 2)"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 10,
+      "chunk_id": "b9b6bcce-be13-46bb-990c-b4efe0fa14ee",
+      "cited_text": "SHAM groups. In the TransT, the group difference was not significant (t 1,43 = 0.091, p = 0.928, Cohen’s d = 0.027; Fig. 2C). Table1. Demographic and questionnaires statistics in the EXP and SHAM groups before and after the MRI scan (M ± SD). Measurements EXP SHAM t-value p-value Age (year) 22.2 ± 2.02 22.30 ± 1.48 0.133 0.895 STAI-State_pre 36.6 ± 7.37 38.9 ± 4.81 1.281 0.207 STAI-State_post 36.5 ± 7.77 41.65 ± 7.39 2.001 0.052 STAI-Trait 39.1 ± 6.82 39.4 ± 6.79 0.192 0.849 BDI 26.3 ± 5.01 26.9 ± 5.98 0.334 0.740"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 11,
+      "chunk_id": "252b9371-e08f-4f94-9a4f-204115eea87e",
+      "cited_text": "any reason. 2.2. Experimental protocol 2.2.1 Behavioral assessment and statistics To ensure the comparability of the two groups in terms of personality and emotional functioning, all participants completed the State-Trait Anxiety Inventory (STAI) (Spielberger et al., 1971), the Beck Depression Inventory (BDI) (Beck et al., 1996), the Emotion Regulation Questionnaire (ERQ) (Gross & John, 2003) before the MRI scan. After each NFT run, participants reported the strategies they had found effective (see Table S2 for"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 12,
+      "chunk_id": "f249dd42-6346-4632-9aed-d9fa8c83e954",
+      "cited_text": "details). Following the entire MRI scanning, the STAI-S was retested. Group differences for demographic variables and questionnaire scores were tested using independent t-tests. While differences between pre- and post-NFT tests of STAI-S scores were computed with a repeated-measures ANOVA, in which the TIMEPOINT (pre, post) was used as the within-subject factor and the GROUP (EXP and SHAM) was used as the between-subject factor. A repeated measures ANOVA was carried out on the self-reported effectiveness of the emotion regulation strategy (hereafter, strategy validity ratings) obtained after each of the NFT"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 13,
+      "chunk_id": "306ebab7-2dfe-4b11-9fe2-e26c014d4408",
+      "cited_text": "ERQ 45.2 ± 6.17 47.6 ± 6.52 1.258 0.215 _pre: pre-test;_post, post-test.STAI: State-Trait Anxiety Inventory; BDI: Beck Depression inventory; ERQ: Emotion Regulation Questionnaire. Fig.2 Behavioral results (A) STAI-S scores for the EXP and SHAM groups in pre- and post-test (# p = 0.052). (B) Validity ratings of emotion regulation strategies following each NFT run in the EXP and SHAM groups. (C) Validity ratings of emotion regulation strategies following the TransT run in EXP and SHAM groups. Error bars represent standard"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 14,
+      "chunk_id": "44eed0bf-75d3-470f-af5d-7839eaf066e1",
+      "cited_text": "threatening pictures, participants were asked to downregulate the level of the thermometer using the discovered strategy (please see the rt-fMRI-NF instructions paragraph). After each NFT run, participants were asked to rate their perceived effectiveness of the strategy on a 1-9 scale (strategy validity ratings; 1 = not effective at all; 9 = very effective) in changing the bar level of the thermometer within 4s (see Fig.1). The thermometer representing the FC values was updated every 2s. Transfer task (TransT)"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 15,
+      "chunk_id": "a4a41b2d-6a48-4ff4-ad3b-8dbfdf0daa9c",
+      "cited_text": "Following the 4 NFT runs, a TransT run was conducted to assess whether participants could maintain their ability to regulate the FC of the selected circuit without NF. This TransT run mirrored the NFT runs, with the only difference being that participants were provided with no real-time NF information but instead a thermometer with 7 fixed bars. Participants were instructed to continuously use the regulation strategy they found most effective during the NFT and also to provide their ratings on the strategy effectiveness at the end of the transfer run."
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 16,
+      "chunk_id": "6d4b73ca-93ad-439b-8bfa-aa5705019a30",
+      "cited_text": "were created as spheres of 6-mm radius. 2.2.4 rt-fMRI-NF experiment Localizer task (LocT) During the LocT, participants were asked to view carefully the presented images and not use any strategies to control their emotions. This task consisted of 6 blocks and each block lasted 30 seconds. During each block, 4 threatening picture stimuli (valence: M ± SD = 3.03 ± 0.77; arousal: M ± SD = 6.04 ± 0.65) were presented. Consistent with Zhao et al. (2019), each stimulus was displayed for 7.5s, gradually increasing in size from half to"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 17,
+      "chunk_id": "fa3909d7-7282-456f-8dc6-c5b673322c54",
+      "cited_text": "full size, to incrementally increase the perceived threat. A 23s fixation cross interval was used between regulation blocks. Neurofeedback training task (NFT) The 4 NFT runs followed the same protocol to the LocT run except that threatening pictures (valence: M ± SD = 3.06 ± 0.84; arousal: M ± SD = 6.03 ± 0.61) were presented alongside with a real-time NF visualized as a thermometer on either side of the screen (see Fig.1) reflecting the real-time FC of the selected training circuit (rDLPFC-bilatAMY for the EXP group or rHES-bilatM1 for the SHAM group). During the presentation of the"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 18,
+      "chunk_id": "3e353013-d7df-44d9-9a4e-edd69723763e",
+      "cited_text": "breathing or body movements to influence the bar level. Participants were told that although the feedback (i.e., the level of the thermometer bar) was computed in real-time, it would represent brain connectivity with an approximate delay of about 8 seconds for technical reasons. They were also told that, at the end of each NFT run, they would be asked (through a rating scale) whether they had identified an effective strategy for raising the level of the thermometer bar (see Table S1) and that, once such a strategy had been identified, they would have to apply"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 19,
+      "chunk_id": "ef36d089-0572-42e5-9000-ff5c1ef0288f",
+      "cited_text": "normalization process. Real-time FC for the selected target circuit (rDLPFC-bilatAMY for the EXP condition or rHES-bilatM1 for the SHAM condition) was computed as the partial correlation between time series of the selected ROIs with a default window length of 20 time points by including time series from the white matter ROI as a covariate, while correcting for head movements. 2.4.2. Offline task-evoked activation analyses The SPM12 software (Wellcome Department of Cognitive Neurology, London, UK;"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 20,
+      "chunk_id": "8bd4ff28-4824-45c3-bfc1-3973d8a2c0dc",
+      "cited_text": "run (see the next section), in which the RUN (run1, run 2, run3, run 4) was used as the within-subject factor and GROUP (EXP and SHAM) was used as the between-subject factor. 2.2.2 rt-fMRI-NF instructions Participants were informed that the rt-fMRI-NF task was designed to improve their emotion regulation skills, enabling them to improve their ability to cope with negative emotional events in daily life and reducing stress. The two groups (i.e., EXP and SHAM) were identically instructed to explore and identify effective strategies for"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 21,
+      "chunk_id": "270710d0-7fa7-4dbe-82c3-b9fdf5c6a37c",
+      "cited_text": "emotion regulation during NFT when threatening picture stimuli were displayed, with the aim of increasing the thermometer bars. As no specific strategy is required for successful NF training (Thibault et al., 2018; Sepulveda et al., 2016; Zhao et al., 2019), participants were not provided with predefined strategies to regulate their negative emotions. Thus, they were encouraged to find their own effective approaches to manage the negative emotions and to regulate the level of the feedback bars (see Fig.1B) without using of physical means such as changing their"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 22,
+      "chunk_id": "22719455-4465-4c1b-b13f-e08d969dee26",
+      "cited_text": "64; 32 slices; slice thickness = 3.4 mm; gap = 0.6 mm). Pre- and post-training resting-state fMRI data were also collected but not reported in this study. 2.4. fMRI data analyses 2.4.1. Real-time NF analyses The Turbo-BrainVoyager version 4.2 toolbox (Brain Innovation, Maastricht, The Netherlands) was used during the MRI acquisition to process both the T1-weighted structural image and the real-time functional data (LocT and NFT runs). The rt-fMRI-NF setup employed in the present study was in line with procedures used in"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 23,
+      "chunk_id": "ecca12c5-cf40-40ad-952c-fe7002cd5271",
+      "cited_text": "it consistently in the remaining NFT and TransT runs. After the experimental overview, a shorter version of the 6 LocT was practiced outside the scanner to ensure proper understanding of the task before proceeding with the MRI acquisition. 2.2.3 Definition of regions of interest (ROIs) The training circuit for the EXP group was defined individually for each subject and was based on regions of interest (ROIs) localized in the rDLPFC (functionally defined) and bilatAMY. Based on the contrast between"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 24,
+      "chunk_id": "23336561-20a5-4588-ad05-48e86a72dafa",
+      "cited_text": "threatening stimuli and fixation cross during the LocT, we identified, in an online manner, the peak activity within a mask comprising the right frontal pole and right middle frontal gyrus , as defined by the Harvard-Oxford atlas (see Fig. S1A). At this peak, we created a 6-mm spherical ROI for the rDLPFC (see Table S1). The bilatAMY ROI was created by combining 2 masks located in the right (rAMY, MNI coordinate at [22_-3_-18]) and left amygdala (lAMY, MNI coordinate at: [-23_-4_-18]). The rDLPFC mask and the bilatAMY ROI were derived from the"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 25,
+      "chunk_id": "f51eca66-b459-45e2-8e12-915ab96ad5d5",
+      "cited_text": "(Nieto et al., 2020). The seed region was defined as a 6-mm sphere centered on the peak activation (MNI coordinates: 54, 26, 29) within the rDLPFC mask in the LocT of both the EXP and SHAM groups. Second-level analyses were then performed in SPM12 to characterize the seed-based whole-brain FC patterns within each group (p < 0.01, voxel-level FDR-corrected) and between-group comparisons for NFT runs (p < 0.01, FDR-corrected). To specifically test FC differences between the EXP and SHAM groups in the rDLPFC-bilatAMY circuit in"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 26,
+      "chunk_id": "b51b1391-d4e0-416c-b5d6-13e21a232d69",
+      "cited_text": "Harvard-Oxford atlas. The training circuit for the SHAM group was constituted by a ROI defined in the rHES (MNI coordinate at [48_-14_4] obtained from the anatomy toolbox's TE1.0 region) and by a ROI defined by 2 masks located in the bilateral M1 (bilatM1, MNI coordinate at [± 38_-22_56]) (Wang et al., 2010) (See Fig. S1B for two training circuits). For both groups, a white matter ROI (MNI coordinate at [21_-32_-36]) (Zhao et al. 2019) was used to regress out the white matter signal during the real-time calculation of the FC (i.e., NFT). All the ROIs"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 27,
+      "chunk_id": "5f7ae62a-028e-44b8-ac35-564364015050",
+      "cited_text": "repeated-measures ANOVA with RUN (run1, run 2, run3, run 4) as the within-subject factor and GROUP (EXP and SHAM) as the between-subject factor. In addition, the FC values from the TransT run were compared with the mean of four NFT runs to further assess the maintenance of training success in both the EXP and SHAM groups. Results 3.1. Demographics and behavioural results Two-sample t-tests on demographics (age) and questionnaire scores (i.e., BDI, STAI-T, and ERQ) revealed no significant differences between the EXP group and SHAM group (all ps ≥ 0.1; see Table 1). For pre–post"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 28,
+      "chunk_id": "28cae94d-8153-4745-b0c2-559bdf5a0a89",
+      "cited_text": "conducted: pre-training STAI-S (p = 0.207; Table1 and Fig. 2A) did not show any significance difference between the two groups, while there was a marginally higher level of state anxiety in the SHAM than the EXP group at post-training (p = 0.052). These results suggest that the marginal main effect of group was mainly driven by an increase of anxiety following the NFT task in the SHAM group, which was not observed in the EXP group. 9 A repeated-measures ANOVA was conducted on effectiveness rating scores of the emotion regulation"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 29,
+      "chunk_id": "5c9550df-7f27-4b59-8a17-c323b02f4bf5",
+      "cited_text": "comparisons of state anxiety changes between the two groups, a repeated-measures ANOVA on STAI-S scores showed a marginal main effect of GROUP (F 1,43 = 3.918, p = 0.054, Ƞ p 2 = 0.084), with a higher level of state anxiety in the SHAM compared with the EXP group. However, no significant main effect of TIMEPOINT (F 1,43 = 1.282, p = 0.264, Ƞ p 2 = 0.029) or GROUP × TIMEPOINT interaction (F 1,43= 1.370, p = 0.248, Ƞ p 2 = 0.031) were found. To exclude the possibility of significant group difference at pre-training, pairwise comparisons were"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 30,
+      "chunk_id": "56baecad-6fd7-4da3-be8b-9834946438be",
+      "cited_text": "group. These findings align with previous research (e.g., Zhao et al., 2019; Yao et al., 2016; Robineau et al., 2017) reporting that individuals can learn volitional control over brain function by means of regional activity- or connectivity-informed NF. Furthermore, the EXP group maintained their regulation ability in a TransT run without NF assistance. Behaviorally, NF training prevented an increase of anxiety levels evoked by threatening stimuli during NF training runs, as reflected by a trend of anxiety increase following the NFT in the SHAM relative to the"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 31,
+      "chunk_id": "ba00ff51-1562-4fbc-89b4-80afb8b127ab",
+      "cited_text": "strategy (i.e., strategy validity ratings) during NFT runs and revealed a significant main effect of RUN (F 3,129 = 7.772, p < 0.001, Ƞ p 2 = 0.153). Post-hoc analyses showed a significant increase from run 1 to run 3 (p < 0.001) and run 4 (p = 0.005; Fig. 2B). However, there were no significant main effect of GROUP (F 1,43 = 0.016, p = 0.900, Ƞ p 2 = 0.000) or GROUP × RUN interaction (F 3,129= 0.206, p = 0.892, Ƞ p 2 = 0.005). These results suggest a general increase in the feelings of effectiveness of using regulation strategies over NFT runs in both the EXP and"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 32,
+      "chunk_id": "c9398b86-2046-4a01-86a7-c43d4c4c6577",
+      "cited_text": "error and gray rectangular represents the mean value (*: p < 0.05, # p < 0.1) 3.2 Neurofeedback training (NFT) effects on changes in functional connectivity Changes in FC of the target circuit over runs in different tasks were presented in Fig. 3A. In the LocT, the two 10 groups did not show significant differences in the extracted FC strengths of the rDLPFC-bilatAMY pathway (t 1,43 = 0.581, p = 0.565, Cohen’s d = 0.175; two-tailed), suggesting no significant difference between the two groups before NFT."
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 33,
+      "chunk_id": "95ce635d-5b88-4629-9f3c-61a0b315fd62",
+      "cited_text": "During the 4 NFT runs, the repeated-measures ANOVA on the extracted FC values from the rDLPFC-bilatAMY circuit showed a significant main effect of GROUP (F 1,43 = 5.578, p = 0.023, Ƞ p 2 = 0.115) indicating of stronger rDLPFC-bilatAMY FC in the EXP compared with the SHAM group. Neither the main effect of RUN (F 3,129 = 0.936, p = 0.424, Ƞ p 2 = 0.021) nor the GROUP × RUN interaction effect reached significance (F 3,129 = 0.841, p = 0.474, Ƞ p 2 = 0.019). Exploratory post-hoc tests showed that the EXP group exhibited"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 34,
+      "chunk_id": "419fa765-d70e-465b-9866-c2c4b5f2f192",
+      "cited_text": "significantly stronger FC of the rDLPFC-bilatAMY circuit compared to the SHAM group in run 2 (p = 0.036) and run 4 (p = 0.019) NFT runs. In the TransT, an independent t-test on FC values of the rDLPFC-bilatAMY circuit revealed a significant group difference between the two groups (t1,43 = 2,689, p = 0.01, Cohen’s d = 0.802; two-tailed), as reflected by greater connectivity in the target pathway in the EXP group as compared to the SHAM group in the absence of feedback. To further examine the maintenance of training efficacy, we also compared the mean of"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 35,
+      "chunk_id": "4e62a1b9-63db-40a7-ba53-535e823b418f",
+      "cited_text": "rDLPFC-bilatAMY FC values across the 4 NFT runs with FC values in the TransT run in the EXP group. A paired-t test revealed no significant differences in this comparison within the EXP group (t 21 = 0.248, p = 0.807, Cohen’s d = 0.132; two-tailed). These findings suggest that successful regulation of the target pathway via NF training can be maintained even without feedback. To provide a more complete view of NF-induced FC changes beyond the target pathway, we reported the whole-brain level FC pattern of the seed rDLPFC and found similar patterns between the two groups in the NFT."
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 36,
+      "chunk_id": "0920c9c2-3d81-4488-8958-081950cf29db",
+      "cited_text": "More specifically, both groups showed enhanced FC of the rDLPFC with brain regions in (i) the cognitive control and emotional regulation networks including the bilateral DLPFC, bilateral inferior prefrontal gyrus (IFG) and bilateral insula (INS), (ii) the learning and memory regions including the bilateral hippocampus (Hippo) and parahippocampal gyrus (PHG), (iii) the visual information processing and integration regions including the bilateral lingual gyrus (LING), bilateral inferior occipital gyrus (IOG) extending to the bilateral middle occipital"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 37,
+      "chunk_id": "6ff6998c-71db-4a94-96af-28d7ab33e71e",
+      "cited_text": "gyrus (MOG) the bilateral superior occipital gyrus (SOG), and the bilateral inferior temporal gyrus (ITG) (p < 0.01, FDR-corrected; Fig. 3B). Furthermore, the EXP group demonstrated FC additionally with the bilatAMY and PUT extending to the GP (p < 0.01, FDR-corrected). Importantly, further between-group comparisons of the rDLPFC-seeded whole-brain FC showed that the EXP group exhibited stronger connectivity with the left DLPFC (lDLPFC), PUT, amygdala, hippocampus, PHG, middle cingulate gyrus (MCC), LING and the right STG, INS and"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 38,
+      "chunk_id": "4cb8b1e8-2cff-4dd3-86a5-568d27c6560d",
+      "cited_text": "a) Brain region BA No. Voxels Peak t-value X Y Z EXP > SHAM L. Dorsolateral Prefrontal Cortex 47/9/46 1830 6.69 -28 30 28 Dorsolateral Prefrontal Cortex 6.42 -26 40 16 Inferior Frontal Gyrus 5.42 -38 26 8 R. Superior Temporal Gyrus 22/6/21 1233 6.37 48 0 -10 Superior Temporal Gyrus 5.99 54 -2 0 Insula 5.83 46 2 0 R. Precentral Gyrus 6/3/4 731 6.22 58 -6 48 Precentral Gyrus 5.9 52 -14 60 Postcentral Gyrus 4.26 48 -14 24 L. Superior Parietal Gyrus 7 255 5.69 -18 -80 48 Superior Parietal Gyrus 4.89 -24 -74 46"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 39,
+      "chunk_id": "33998402-392c-46a6-af44-e1135799875e",
+      "cited_text": "12 R. Inferior Frontal Operculum 9/45 90 5.65 60 16 28 Superior Temporal Gyrus 3.96 66 0 8 Inferior Frontal Gyrus 3.74 58 26 22 L. Superior Frontal Gyrus 6 402 5.63 -26 -10 68 Precentral Gyrus 5.10 -26 -10 56 Precentral Gyrus 4.47 -26 -20 70 R. Superior Frontal Gyrus 6 207 5.53 32 -10 70 Precentral Gyrus 4.6 24 -16 78 R. Cuneus 7/19 166 5.46 12 -86 46 Superior Parietal Gyrus 5.39 20 -84 50 Superior Parietal Gyrus 4.45 18 -74 62 R. Calcarine 18 158 5.11 14 -102 -4 Middle Occipital Gyrus 4.25 22 -102 -2"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 40,
+      "chunk_id": "4556805c-d6fd-4140-85c6-acfa810be57b",
+      "cited_text": "L. ParaHippocampal 36/20 156 4.84 -30 -20 -22 Hippocampal 4.39 -28 -18 -20 Fusiform 3.86 -30 -36 -20 L. Precentral Gyrus 43 171 4.82 -46 -2 22 Postcentral Gyrus 4.68 -52 -14 18 Rolandic Operculum 4.08 -46 -8 14 L. Lingual Gyrus 19/29 99 4.63 -12 -50 -4 Posterior Cingulate 3.77 -12 -52 6 R. Fusiform 20 60 4.51 30 -10 -34 ParaHippocampal 3.92 28 -2 -32 L. Putamen 127 4.33 -26 -2 -10 Amygdala 4.29 -24 -2 -12 Putamen 3.91 -22 0 2 Putamen 3.82 -32 6 0 L. Middle Cingulate Cortex 31 24 4.02 -2 -14 46 R. Superior Temporal Pole 38 30 4.29 38 14 -26 R. Cerebellum Anterior Lobe 33 4.39 8 -48 -22 L. Cerebellum Anterior Lobe 31 4.08 -24 -42 -32 R. Cerebellum Posterior Lobe 50 4.57 26 -46 -48 L. Cerebellum Posterior Lobe 545 5.08 -18 -48 -50 Cerebellum Posterior Lobe 4.94 -26 -52 -52"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 41,
+      "chunk_id": "44481d38-a0c4-464c-8761-e3c2aacc6116",
+      "cited_text": "MOG (EXP > SHAM; Fig. 3C and Table 2), but decreased connectivity with the bilateral VLPFC and the right dorsomedial prefrontal cortex (DMPFC), dorsal ACC (dACC), and IFG (EXP < SHAM; Fig. 3D and Table 2). For report completeness, we also examined task-evoked activation at the whole brain level in the three tasks, see supplementary materials (Fig. S2) for details. 11 Fig.3 Functional connectivity results (A) Violin plot of FC values in the rDLPFC-bilatAMY circuit for the EXP and SHAM groups in the LocT, NFT"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 42,
+      "chunk_id": "1ce0e03d-dc7d-4bc7-8b9e-1fc09d4cff80",
+      "cited_text": "b) Brain region BA No. Voxels Peak t-value X Y Z SHAM > EXP R. Angular 7/40 361 6.82 34 -58 38 R. Superior Frontal Gyrus 6/8/9 138 5.75 8 34 44 Superior Frontal Gyrus 4.28 4 38 54 Dorsal Anterior Cingulate Cortex 4.23 6 36 30 L. Ventrolateral Prefrontal Cortex 10 272 5.66 -46 52 -6 13 Ventrolateral Prefrontal Cortex 5.57 -40 58 -4 Superior Frontal Gyrus 5.11 -18 60 -14 R. Inferior Frontal Operculum 9 298 5.62 36 12 28 Dorsomedial Prefrontal Cortex 5.02 36 16 38 R. Lateral Ventricle 40 113 5.53 4 18 4 S. Dorsomedial Prefrontal Cortex 10 118 5.46 8 58 36 Superior Frontal Gyrus 4.59 28 56 30 Superior Frontal Gyrus 4.39 20 60 30"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 43,
+      "chunk_id": "4c523e4d-b316-49ea-9ed6-4410fa25f471",
+      "cited_text": "R. Superior Frontal Gyrus 10 185 5.38 36 64 0 Ventrolateral Prefrontal Cortex 4.89 46 56 -8 Ventrolateral Prefrontal Cortex 4.61 38 60 -10 R. Superior Frontal Gyrus 8 221 5.36 38 22 58 Superior Frontal Gyrus 5.08 28 26 60 Superior Frontal Gyrus 4.46 24 32 54 R. Inferior Frontal Gyrus 47 256 5.23 28 34 -8 Putamen 5.07 22 22 -2 Medial Orbitofrontal Cortex 4.74 22 40 -14 R. Supramarginal Gyrus 40/2 328 5.08 50 -42 44 Inferior Parietal Gyrus 4.57 44 -52 52 Supramarginal Gyrus 4.17 54 -32 38 L. Inferior Temporal Gyrus 45 5.01 -44 -26 -26 R. Inferior Temporal Gyrus 89 4.78 54 -34 -18 Inferior Temporal Gyrus 4.09 48 -28 -22"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 44,
+      "chunk_id": "895196a0-c5b2-46c0-8a35-9ca8b139e018",
+      "cited_text": "in the LocT, including brain regions from distributive networks engaged in emotional regulation (e.g., DLPFC, IFG and bilatAMY; Etkin et al., 2015; Frank et al., 2014; Kanske et al., 2011), learning and memory (e.g., hippocampus, PUT, and GP; Patterson & Knowlton., 2018; Tricomi et al., 2009; Seger., 2006), and visual information processing and integration (e.g., IOG, MOG and MTG;Yang et al., 2015; Nasaruddin et al., 2014; Park et al., 2010). These results suggest similar neural processes between the two groups when applying strategies"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 45,
+      "chunk_id": "cca7ee30-2132-4b91-a487-669ffcbf4539",
+      "cited_text": "for emotion regulation in response to threatening stimuli prior to receiving NF training. In the NFT, while the two groups showed generally similar brain response patterns ,except in the TransT, where significant activity in the amygdala was only found in the SHAM group. This is in line with the finding of more effective regulation of the rDLPFC-bilatAMY connectivity in the EXP group during NFT and previous findings of decreased amygdala activity but increased FC of amygdala with the DLPFC during emotion regulation when exposed to threatening"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 46,
+      "chunk_id": "ec73726c-813d-4d00-8b00-c76d42fba62f",
+      "cited_text": "stimuli (Erk et al., 2010; Kanske et al., 2011; Morawetz et al., 2017). The absence of significant amygdala (and the INS) reactivity in the EXP group during the TransT, suggesting a maintenance effect of NF training on inhibiting negative emotional reactivity to threatening stimuli. Of note, although these effects align with significant group differences of NF-induced FC changes of the target circuit, we did not observe significant group differences for these task-evoked brain responses. They are therefore more at the descriptive level and should be regarded as"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 47,
+      "chunk_id": "4eb0a3cf-4cda-4d18-8ee7-59c51e910ed0",
+      "cited_text": "supplementary support for the significant NF effect on the target circuit. Findings of the present study need to be discussed in the context of limitations. Firstly, the present study recruited healthy subjects and we only used the STAI-S to measure NF-induced changes in anxiety. Although the STAI is one of the most commonly used questionnaires for anxiety, it may not be sensitive enough to measure NF-induced changes in anxiety particularly in healthy population. Secondly, we only found a marginal NF effect"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 48,
+      "chunk_id": "e4ed7d00-344e-4600-a4cf-df43a8d39582",
+      "cited_text": "Introduction Emotion regulation is important to facilitate adaptive functioning and mental health in our daily life (Côté et al., 2010; Koole, 2009). Deficient emotion regulation represents a risk factor across the major mental disorders (Johnstone and Walter, 2014; Erk et al., 2010; Schulze et al., 2010; Zimmerman et al., 2017; Jiang et al.,2025). Cognitive emotion regulation is one of the most efficient means to regulate negative emotional states and depends on a set of cognitive control functions that enable the selection, implementation, and adjustment of regulation"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 49,
+      "chunk_id": "2a8d2ece-b0ad-4ae6-ac3c-4975654943e7",
+      "cited_text": "threats and mediating high-arousing emotions (Frank et al., 2014; Zhang et al., 2025a; Liu et al., 2021), although the effects are to a certain extent depending on functional lateralization (Ocklenburg & Mundorf, 2022). Research has repeatedly shown altered amygdala engagement during cognitive emotion regulation in patients with mental disorders, including patients with depression or addiction (Erk et al., 2010; Zimmerman et al., 2017; Zilverstand et al., 2017). In healthy subjects, increases in functional connectivity (FC) between the amygdala and DLPFC have"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 50,
+      "chunk_id": "f6c23601-cb9d-456f-96f7-569ee712a426",
+      "cited_text": "addiction, anxiety, and trauma-related disorders (Gu et al.,2025; Taebi et al.,2024; Misaki et al., 2024; Pindi et al., 2022; Dudek & Dodell-Feder, 2021; Zweerings et al,2020). These findings suggest that rt-fMRI NF may serve as an effective complement to traditional psychotherapeutic approaches. The majority of previous studies have concentrated on region-based rt-fMRI-NF, particularly involving the amygdala, prefrontal cortex (PFC), insula (INS), and have shown that the regulatory control can be maintained in"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 51,
+      "chunk_id": "59dc68c8-32ab-45ef-bbf5-a36ac4e58ef3",
+      "cited_text": "enhance our understanding of the mechanisms underlying emotion regulation but also bring new possibilities for improving clinical symptoms associated with emotion regulation impairments. Data from the World Health Organization (WHO) delineates the tremendous personal and socio-economic costs of mental disorders and that approximately one-third of the patients do not adequately respond to first-line treatments, including pharmacotherapy like antidepressants or behavioral interventions (Misaki et al., 2024). This underscores the"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 52,
+      "chunk_id": "748138c8-3d39-409a-a419-b88b6b85dbf5",
+      "cited_text": "strategies (Egner, 2008). Previous neuroimaging studies point to a key role of the prefrontal cortex (PFC), especially the lateral frontal cortex in cognitive control and emotion regulation (Etkin et al.,2015; Li et al., 2020, Zhou et al., 2019), with the lateral frontal cortex involved in the successful down-regulation of subcortical systems involved in negative emotion reactivity such as the amygdala-centered circuits (Mihov et al., 2013; Gross & John, 2003; Ochsner et al., 2012). In line with this conceptualization studies have reported that the PFC-amygdala"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 53,
+      "chunk_id": "f0caae03-0aae-4847-8bbe-7a890242ae99",
+      "cited_text": "Two efficient and extensively studied strategies to attenuate negative emotions are cognitive reappraisal and distraction (Zhao et al., 2021; Kohn et al., 2014; Kanske et al., 2011), which are mainly underpinned by the PFC, particularly the dorsolateral prefrontal cortex (DLPFC) (Cheng et al., 2024; White et al., 2023). In contrast to the ventrolateral prefrontal cortex (VLPFC) consistently engaged in implicit emotion regulation, for instance via its 3 function in selecting goal-appropriate responses and inhibiting inappropriate ones (Braunstein et al., 2017; Zhuang"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 54,
+      "chunk_id": "2be72e6f-9c19-4395-94ad-caeaf14b802d",
+      "cited_text": "et al., 2021), the DLPFC plays in particular a role in explicit emotional regulation, in particular via orchestrating and regulating other brain regions during this process, including the amygdala, the striatum, the cingulate cortex, and the middle temporal gyrus (MTG) (Northoff et al., 2000; Wager et al., 2008; Zimmermann et al., 2017). Via this function, it may support the reframing of emotional information during reappraisal and re-orienting selective attention during distraction (Liu et al., 2022; Dörfel et al., 2014). The amygdala plays a pivotal role for detecting"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 55,
+      "chunk_id": "79c105bc-ded8-44f7-a405-0c22e02c93b1",
+      "cited_text": "been reported during successful regulation of emotional responses to threatening stimuli using reappraisal strategies (e.g., detachment) (Erk et al., 2010; Morawetz et al., 2017) or distraction strategies (Kanske et al., 2011), with the strength of DLPFC-amygdala FC being positively correlated with emotion regulation success (Morawetz et al., 2017). Given the essential role of the DLPFC and the bilateral amygdala, and particularly their dynamic interplay, in emotion regulation, developing modulation approaches targeting the DLPFC-amygdala circuit may not only"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 56,
+      "chunk_id": "1c7da1d4-77fe-4b76-8ea2-c7e7b78a46f1",
+      "cited_text": "pathway plays an important role in emotion regulation (Zhao et al., 2019; Banks et al., 2007; Paret et al., 2016). Modulation of this pathway has been associated with reductions in anxiety symptoms following behavioural emotion regulation training (Berboth & Morawetz, 2021), real-time functional magnetic resonance imaging neurofeedback (rt-fMRI-NF) training (Zhao et al., 2019), and the anxiolytic effects of pharmacological agents (Dodhia et al., 2014; Gorka et al., 2015) in individuals with heightened anxiety."
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 57,
+      "chunk_id": "3f6c91e0-a4b2-46af-ac7f-523c3ed7dd3b",
+      "cited_text": "Dodhia S, Hosanagar A, Fitzgerald DA, Labuschagne I, Wood AG, Nathan PJ, Phan KL (2014): Modulation of 17 resting-state amygdala-frontal functional connectivity by oxytocin in generalized social anxiety disorder. Neuropsychopharmacology. 39: 20612069. Dörfel, D., Lamke, J. P., Hummel, F., Wagner, U., Erk, S., & Walter, H. (2014). Common and differential neural networks of emotion regulation by Detachment, Reinterpretation, Distraction, and Expressive Suppression: a comparative fMRI investigation. NeuroImage, 101, 298–309."
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 58,
+      "chunk_id": "02979d80-ba72-43cd-9148-6309d441c6c5",
+      "cited_text": "(2015). Oxytocin modulation of amygdala functional connectivity to fearful faces in generalized social anxiety disorder. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology, 40(2), 278–286. https://doi.org/10.1038/npp.2014.168 Gross JJ, John OP (2003): Individual Differences in Two Emotion Regulation Processes: Implications for Affect, Relationships, and Well-Being. J Pers Soc Psychol. 85: 348–362. Gu, A., Chen, Z., Xu, X., Dexter, J. P., Becker, B., & Zhao, Z. (2025). Real-time fMRI neurofeedback"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 59,
+      "chunk_id": "8d21d5c7-d142-4125-bfc1-ad0bc288085c",
+      "cited_text": "the absence of feedback (Yao et al., 2016; Zhang et al., 2023). More specifically, rt-fMRI-NF research demonstrated that neurofeedback training effectively downregulates amygdala activity in response to negative stimuli, compared to training without feedback (Brühl et al., 2014; Herwig et al., 2019; Watve et al., 2024). Furthermore, it was shown that participants were able to enhance anterior insula (AI) activity, accompanied by increased empathic responses to painful stimuli (Yao et al., 2016). Rt-fMRI-NF induced greater AI activity"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 60,
+      "chunk_id": "f94e4720-08d4-4b0a-b310-5a1c14a69c2c",
+      "cited_text": "positively correlated with increased interoceptive accuracy after training (Zhang et al., 2023), thereby aiding participants in regulating emotions through interoceptive strategies. In posttraumatic stress disorder, successful downregulation of bilateral amygdala activity via rt-fMRI NF was accompanied by increased activation in both the DLPFC and VLPFC and increased connectivity of the amygdala-PFC pathway (Nicholson et al., 2017). Collectively, these findings indicate that rt-fMRI NF, based on these regional signals, is a promising therapeutic"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 61,
+      "chunk_id": "6da0548f-34d6-4692-bfc1-2f046c254024",
+      "cited_text": "VLPFC-amygdala pathway (Zhao et al., 2019). The strongest FC values of the circuit observed in the fourth run 14 may suggest a cumulative learning process with the progress of the four NFT runs (Watanabe et al., 2017; Zhao et al., 2019). Consistent with previous studies based on either regional activity or FC-based NF (Yao et al., 2016; Zhang et al., 2023, 2025; Zhao et al., 2019), we also found that subjects in the EXP group could maintain their ability in increasing FC of the target pathway, as supported by a significantly stronger FC in the EXP than the"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 62,
+      "chunk_id": "faf522ca-6e5c-4830-8d3b-f35aa34dcc49",
+      "cited_text": "potential in facilitating emotion regulation. However, there is still a lack of evidence whether direct modulation of the DLPFC-amygdala pathway based on rt-fMRI NF training can also improving emotion regulation. 4 Initial studies have employed rt-fMRI NF training based on FC during which participants learn to regulate the functional interaction (connectivity) between two brain regions. For instance, participants receiving rt-fMRI-NF focused on the DLPFC-anterior cingulate cortex (ACC) circuit demonstrated increased FC within this"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 63,
+      "chunk_id": "79a289a3-9f30-46ac-ac35-32c6c819a5aa",
+      "cited_text": "circuit, which was associated with reduced anxiety levels (Morgenroth et al., 2020). Additionally, a study by Zhao et al. (2019) found that participants who engaged in active neurofeedback training were able to enhance FC between the right VLPFC (rVLPFC) and the amygdala, leading to decreased anxiety levels in participants with high trait anxiety. These studies highlighted the potential of FC-based neurofeedback training to guide enhanced emotion regulation. Although the DLPFC is crucial for emotion regulation, the degree to which FC between the DLPFC and the"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 64,
+      "chunk_id": "326774f2-1193-4e69-848d-1e81d198ad75",
+      "cited_text": "emotional responses in the EXP group. For increased FC with regions in the learning/memory and visual processing systems, they may reflect better learned associations between regulation strategy application and NF, consistent with the perspective that NF training is a special form of reinforcement learning (Lubianiker et al., 2022), and enhanced visual input of NF information matching regulation effort in the EXP group. By contrast, the SHAM group exhibited stronger FC with the VLPFC, DMPFC, dACC, and IFG, a set of regions mainly engaged"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 65,
+      "chunk_id": "a1113d6e-229a-4838-b023-c41fa3632186",
+      "cited_text": "For FC changes beyond the target pathway, the EXP and SHAM groups showed similar FC patterns between the rDLPFC and brain regions in the emotional regulation (e.g., DLPFC, IFG and INS; Banks et al., 2007; Berboth et al., 2021; Dörfel et al., 2014), learning and memory (e.g., hippocampus and parahippocampal gyrus; Horga et al., 2015; Murty et al., 2010), and visual information processing and integration systems (e.g., IOG, SOG, LING and ITG; Gholam & Daliri., 2025; Yang et al., 2015; Kang et al., 2011). Given the difference of whether receiving real"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 66,
+      "chunk_id": "2f2a0008-9e32-4dce-a097-2195929b8d3d",
+      "cited_text": "Berboth et al., 2021; Dörfel et al., 2014), learning and memory (Horga et al., 2015; Murty et al., 2010), and visual processing (Gholam & Daliri., 2025; Yang et al., 2015; Kang et al., 2011). While enhanced connectivity with the lDLPFC and IFG may reflect congenerous emotion regulation processing with the seed rDLPFC, increased connectivity with emotional processing regions (i.e., amygdala and INS) further confirmed findings based on analysis of extracted FC values of the target pathway and may indicate a better regulatory effect on negative"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 67,
+      "chunk_id": "b318a28d-3fe3-415c-bcde-338def816f3b",
+      "cited_text": "in cognitive control and conflict monitoring (Vermeylen et al., 2020; Oehrn et al., 2014; Kim et al., 2013) and therefore suggest that subjects in the SHAM group may experience conflict between regulation effort and incongruent NF, which also requires a higher level of cognitive control during such less effective regulation. In addition to the NF-induced changes in FC, we also examined task-evoked brain responses. Similar to the 15 comparable FC patterns of the target pathway, comparable patterns of task-evoked brain responses were also found"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 68,
+      "chunk_id": "4510c7fa-af7a-4ec6-ac96-3fc027617c81",
+      "cited_text": "Results: The results demonstrate that successful acquisition of self-regulation of the rDLPFC-amygdala top-down regulatory circuit in the experimental NF group facilitated attenuation of anxiety. Conclusion: In summary, our findings suggest that real-time fMRI neurofeedback (rtfMRI-NF) allows to volitionally enhance rDLPFC-amygdala connectivity, and in turn reduces negative emotional states, rendering the training a promising neurotechnology intervention for mental disorders. Keywords: Real-time fMRI Neurofeedback; Emotion regulation; Functional Connectivity; DLPFC; amygdala"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 69,
+      "chunk_id": "daee3003-dbf0-40b2-a9a2-c72e83c81fb0",
+      "cited_text": "contribute to the major mental disorders, including anxiety and depression. On the neural level, efficient emotion regulation has been linked to functional communication between the dorsolateral prefrontal cortex (DLPFC) and the amygdala. Gaining voluntary control over this pathway may present an effective strategy for potentiating emotion regulation. Objective: Against this background, we developed a novel connectivity-based real-time fMRI (rt-fMRI) neurofeedback (NF) training that enables individuals to gain volitional control over the DLPFC-amygdala pathway"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 70,
+      "chunk_id": "c59dbe44-4d94-4b3f-a2e3-7df8e7f8af83",
+      "cited_text": "45, 1026–1033. https://doi.org/10.1038/s41386-020-0626-3 Linhartova, P., Latalova, A., Kosa, B., Kasparek, T., Schmahl, C., Paret, C., 2019. fMRI neurofeedback in emotion regulation: a literature review. Neuroimage 193, 75–92. https://doi.org/10.1016/j.neuroimage.2019.03.011. Liu, C., Lan, C., Li, K., Zhou, F., Yao, S., Xu, L., Yang, N., Zhou, X., Yang, J., Yong, X., Ma, Y., Scheele, D., Kendrick, K. M., & Becker, B. (2021). Oxytocinergic Modulation of Threat-Specific Amygdala Sensitization in Humans Is Critically Mediated by Serotonergic Mechanisms. Biological psychiatry."
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 71,
+      "chunk_id": "66273cf9-931d-4c56-a56c-9661fb73e361",
+      "cited_text": "https://doi.org/10.1523/JNEUROSCI.1906-20.2020 Zhao, Z., Yao, S., Li, K., Sindermann, C., Zhou, F., Zhao, W., Li, J., Lührs, M., Goebel, R., Kendrick, K. M., & Becker, B. (2019). Real-Time Functional Connectivity-Informed Neurofeedback of amygdala-Frontal Pathways Reduces Anxiety. Psychotherapy and psychosomatics, 88(1), 5–15. https://doi.org/10.1159/000496057 Zhou, F., Geng, Y., Xin, F., Li, J., Feng, P., Liu, C., Zhao, W., Feng, T., Guastella, A. J., Ebstein, R. P., Kendrick, K. M., & Becker, B. (2019). Human Extinction Learning Is Accelerated by an Angiotensin"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 72,
+      "chunk_id": "11d2ac61-462f-4541-84fe-ae5739b9d49a",
+      "cited_text": "Lang, P. J., Bradley, M. M., & Cuthbert, B. N. (2008). International affective picture system (IAPS): Affective ratings of pictures and instruction manual (Technical Report A-8). University of Florida, Center for the Study of Emotion and Attention. Li, J., Xi, Y., Zhou, F., Liu, C., Wei, Z., Xin, F., Daumann, B., Daumann, J., Kendrick, K. M., & Becker, B. C. A. (2020). Modafinil enhances cognitive, but not emotional conflict processing via enhanced inferior frontal gyrusactivation and its communication with the dorsomedial prefrontal cortex. Neuropsychopharmacology,"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 73,
+      "chunk_id": "a3c3d710-2a18-4f7c-bf4d-962cd80f93b4",
+      "cited_text": "modulation of dopaminergic midbrain activity in young adults with elevated internet gaming disorder risk: A randomized controlled trial. Journal of Medical Internet Research, 27, e64687. https://doi.org/10.2196/64687 Herwig, U., Lutz, J., Scherpiet, S., Scheerer, H., Kohlberg, J., Opialla, S., Preuss, A., Steiger, V. R., Sulzer, J., Weidt, S., Stämpfli, P., Rufer, M., Seifritz, E., Jäncke, L., & Brühl, A. B. (2019). Training emotion regulation through real-time fMRI neurofeedback of amygdala activity. NeuroImage, 184, 687–696."
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 74,
+      "chunk_id": "9dd71504-413f-41c9-9031-56348acaadf7",
+      "cited_text": "compared with the EXP group, which could be induced by exposure to threatening stimuli during NFT in the SHAM group and be eliminated by successful up-regulation of the rDLPFC-bilatAMY connectivity in the EXP group. However, although the EXP group exhibited superior performance in regulating the target pathway, the two groups showed comparable feelings of effectiveness of using regulation strategies (i.e., validity ratings) in the NFT. Given that successful regulation was accompanied by higher validity ratings when a specific strategy was provided"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 75,
+      "chunk_id": "3a988224-2a52-4a9e-a4b9-3ebbfbd0b86d",
+      "cited_text": "containing the scans identified as outliers for each subject/session; ‘QC_timeseries’ containing the timeseries of the global signal changes and framewise displacement; ‘realignment’ containing six rigid-body parameters representing subject motion). Then, in the experimental set-up, the regulation condition was explicitly modeled by entering block onset times and duration. Whole-brain seed-based gPPI analyses were then performed for different tasks (i.e., the LocT, NFT and TranT) by computing bivariate correlations between the rDLPFC seed and all brain voxels during regulation"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 76,
+      "chunk_id": "1ac0f428-7269-4913-b8dd-7b47cbbe6e89",
+      "cited_text": "on anxiety, although we obtained a significant effect on the neural level via one visit of NF training. While there is ample evidence for rapid acquirement of volitional control over brain activity or connectivity after brief NF training (e.g., Yao et al., 2016; Zhang et al., 2023, 2025b; Zhao et al., 2019), more robust and long-lasting effects on behavioral or symptomatic improvement are of greater significance for translational application. Future studies are needed to optimize NF training protocol such as dividing multiple training sessions in different visits for most"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 77,
+      "chunk_id": "7a782e4c-51ee-427d-91d8-d2e9ffbe2e36",
+      "cited_text": "robust training effects at both the behavioral and neural levels. Finally, given that no specific strategy is required for successful NF training (Thibault et al., 2018; Sepulveda et al., 2016; Zhao et al., 2019) and to keep consistent with our previous study (Zhao et al., 2019), we did not provide instructed strategies to subjects for regulating the target pathway. Although the relative superiority of specific vs. free strategies remains controversial, it is possible that neural modulation of the rDLPFC-bilatAMY pathway, which is engaged in explicit top-down emotion"
+    },
+    {
+      "source_id": "98b22874-523c-4ed9-a830-9580056637bc",
+      "citation_number": 78,
+      "chunk_id": "c1d0efdc-e67d-4ce0-845c-70e483b8fb59",
+      "cited_text": "(Zhang et al., 2023), we speculated that the use of free strategies in the present study – requiring trial and error to identify the optimal strategy – may have blunted group differences in subjective ratings of strategy effectiveness. This progressive increased confidence of applying strategies over training runs did not necessarily translate to enhanced neuromodulation, which highlights the critical role of real-time NF in acquiring self-regulation ability and validates the blinding procedure to participants."
+    }
+  ]
+}

@@ -1,0 +1,996 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Boylan JM, Ryff CD [1, 2].\n- **Exact Full Title:** Varieties of Anger and the Inverse Link between Education and Inflammation: Toward an Integrative Framework [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychosom Med*, 2013 (published in final edited form 2013 Jun 13; issue date Jul 2013; available in PMC 2014 Jul 1);75(6):566–574 [1, 3]. doi: 10.1097/PSY.0b013e31829683bd; PMCID: PMC3702653; PMID: 23766379; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC3702653/ [1, 3, 4].\n- **Study Design:** Cross-sectional observational analysis of biological and survey data collected within a national U.S. cohort (MIDUS II, Midlife in the U.S.) [5, 6].\n- **Population / Sample:** *N* = 1,054 non-institutionalized U.S. adults (477 men, 577 women) from the MIDUS II biological subsample (including 37% twins and siblings) who completed an overnight General Clinical Research Center (GCRC) visit [5, 7, 8]. Mean age was 58.0 years (SD = 11.62; men: 58.7 [11.87], women: 57.5 [11.40]), 7.2% were non-White, and educational attainment comprised 24.2% high school or less, 29.2% some college, and 46.6% college degree or higher [7]. Mean BMI was 29.18 kg/m² (SD = 6.01), and mean chronic conditions count was 2.59 (SD = 2.11) [7]. Individuals with CRP > 10 μg/mL (*N* = 27; <3%) were excluded from biomarker analyses [8].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Psychometric Tools, Biomarkers, and Covariates:**\n  - **Socioeconomic Status (Education):** Self-reported highest grade of school or year of college completed via telephone interview across 12 categories (no schooling to professional degree) [9].\n  - **Anger Dimensions:** Spielberger's State-Trait Anger Expression Inventory (STAXI) administered at the GCRC (internal consistency = .69–.84), comprising **Trait Anger** (15 items, 4-point scale; e.g., \"I have a fiery temper\"), **Anger-Out** (8 items; e.g., \"I strike out at whatever infuriates me\"), **Anger-In** (8 items; e.g., \"I boil inside, but don't show it\"), and **Anger-Control** (4 items; e.g., \"I control my temper\") [9].\n  - **Inflammatory & Coagulation Biomarkers (fasting blood sample):** Plasma **C-reactive protein (CRP)** (BNII nephelometer particle-enhanced immunonephelometric assay), serum **interleukin-6 (IL-6)** (Quantikine® high-sensitivity ELISA), and **fibrinogen** antigen (BNII nephelometer), all with intra- and inter-assay CVs < 12% [3, 10]. Biomarkers were winsorized to ±3 SD, and IL-6, CRP, and BMI were log-transformed [8].\n  - **Covariates & Statistical Models:** Generalized estimating equations (GEE) with random intercepts for family clusters (exchangeable covariance structure) were run sequentially: **Model 1** (age, race, gender, and education in main-effects models), **Model 2** (Model 1 + GCRC-measured BMI, sum of self-reported physician-diagnosed inflammatory chronic conditions, and dummy-coded antihypertensive, cholesterol, corticosteroid, and antidepressant medications), and **Model 3** (Model 2 + smoking status, monthly alcohol drinks, and weekly moderate/vigorous physical activity) [8, 11-14]. Additional sensitivity models controlled for depressive and anxious symptoms [15].\n\n- **Own Empirical Findings (Exact Directions & Significance):**\n  - **Education & Gender Predicting Anger (adjusted for age and race):** A significant education × gender interaction emerged for anger-control (Wald = 4.14, *p* = .042) [16]. Higher education predicted higher anger-control in men (B = .14, Wald = 10.43, *p* = .001) but not in women (B = .02, Wald = 0.28, *p* = .596) [16]. No educational or gender differences were found for trait anger, anger-in, or anger-out [16].\n  - **Bivariate Correlations:** Education correlated inversely with IL-6 (*r* = -.09, *p* < .05), CRP (*r* = -.11, *p* < .05), and fibrinogen (*r* = -.10, *p* < .05), and positively with anger-control (*r* = .09, *p* < .05) [17]. Anger-control correlated inversely with IL-6 (*r* = -.07, *p* < .05) and CRP (*r* = -.07, *p* < .05), but not fibrinogen (*r* = -.03) [17]. Anger-in correlated inversely with fibrinogen (*r* = -.08, *p* < .05) [17]. Trait anger and anger-out showed non-significant bivariate correlations with all three markers (*r* = -.04 to .05) [17, 18].\n  - **Multivariate Main Effects:** In Model 1, education inversely predicted Log-IL-6 (B = -.008, *p* = .042), Log-CRP (B = -.015, *p* = .012), and fibrinogen (B = -2.15, *p* = .035), while anger-out positively predicted Log-IL-6 (B = .007, *p* = .028) and Log-CRP (B = .011, *p* = .019) [19]. All education and anger-out main effects attenuated to non-significance after adjusting for health status covariates in Model 2 (*p* ≥ .093) [19, 20]. In Model 2, only anger-in significantly predicted fibrinogen, in the inverse direction (B = -1.27, *p* = .031 in Table 3; text also reports B = -0.63, Wald = 4.68, *p* = .031), persisting in Model 3 (B = -1.19, *p* = .040) [19, 20].\n  - **Moderation / Interaction Effects (Education × Anger):**\n    - *Three-Way Interaction:* Gender × Education × Anger-Control significantly predicted Log-IL-6 in Model 2 (B = -.007, Wald = 4.52, *p* = .033), prompting gender-stratified analyses for this interaction [21].\n    - *Exacerbation Pathway (Low Education + High Anger):* Significant or borderline interactions emerged for Education × Trait Anger predicting fibrinogen (Model 2: B = -.395, Wald = 5.17, *p* = .023; Model 3: B = -.376, Wald = 4.75, *p* = .029), Education × Anger-Out predicting Log-IL-6 (Model 1: B = -.003, *p* = .022; Model 2: B = -.002, Wald = 3.76, *p* = .053; Model 3: B = -.002, Wald = 3.51, *p* = .061), and Education × Anger-Out predicting fibrinogen (Model 1: B = -.636, *p* = .042; Model 2: B = -.599, Wald = 3.71, *p* = .054; Model 3: B = -.567, Wald = 3.33, *p* = .068) [19, 21, 22]. Simple slopes (Model 2) showed anger-out predicted higher IL-6 in individuals with ≤ high school education (B = .01, Wald = 3.79, *p* = .051) [23].\n    - *Unexpected Direction in College-Educated Adults:* Among college graduates, higher trait anger (B = -1.57, Wald = 8.24, *p* = .004) and higher anger-out (B = -2.19, Wald = 4.78, *p* = .029) predicted *lower* fibrinogen [23].\n    - *Mitigation Pathway (Anger-Control in Women):* Education × Anger-Control predicted Log-IL-6 in women (Model 1: B = .006, *p* = .010; Model 2: B = .005, Wald = 4.94, *p* = .026; Model 3: B = .005, Wald = 4.87, *p* = .027) but not in men (Model 2: B = -.002, *p* = .336) [19, 21, 22]. Simple slopes confirmed higher anger-control predicted lower IL-6 among women with ≤ high school education (B = -.02, Wald = 4.80, *p* = .028) [23].\n    - *Null Findings:* No interactions predicting Log-CRP reached significance (*p* ≥ .061) [19, 24]. Education × Anger-In interactions were non-significant across all markers (*p* ≥ .128) [19]. Joint interactions between trait anger and anger expression scales were non-significant, and controlling for depressive and anxious symptoms did not alter any interaction effects [15].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Anger Taxonomy:** Anger is conceptualized as varying from mild frustration to fury/rage and divided into transient state anger, frequent trait anger, outward expression (anger-out), suppression (anger-in), and regulatory management (anger-control) (Spielberger; Spielberger & Sydeman) [25, 26].\n- **Psychosocial-to-Biological Pathways:** Systemic inflammation (IL-6, CRP, fibrinogen) is cited as a central mechanism through which psychosocial adversity and low SES \"get under the skin\" to drive chronic disease, including cardiovascular disease and type II diabetes (Everson-Rose & Lewis; Miller et al.; Handschin & Spiegelman) [26-28].\n- **SES Gradients in Inflammation:** Lower SES is consistently linked to higher morbidity, mortality, and elevated IL-6, CRP, and fibrinogen across epidemiological cohorts (Adler & Rehkopf; Kawachi et al.; Koster et al.; Petersen et al.; Pollitt et al.; Ranjit et al.), with prior MIDUS work showing income mediates education–inflammation gradients (Friedman & Herd; Morozink et al.) [6, 26, 28].\n- **Anger/Hostility and Immune/Cardiovascular Dysregulation:** Cross-sectional and experimental studies link anger, hostility, and antagonism to elevated circulating inflammatory/clotting markers (Ranjit et al.; Carroll et al.; Elovainio et al.; Graham et al.; Marsland et al.; Shivpuri et al.; Suarez) and heightened *in vitro* monocyte/lymphocyte cytokine production (e.g., TNF-α, chemokines, Th1/Th2 cytokines) upon lipopolysaccharide stimulation (Janicki-Deverts et al.; Suarez et al.) [26, 29, 30]. Prospective studies and meta-analyses link anger/hostility to coronary heart disease, stroke, atrial fibrillation in men, and elevated ambulatory blood pressure (Chida & Steptoe; Everson et al.; Haukkala et al.; Schum et al.; Eaker et al.; Davidson & Mostofsky) [29-33].\n- **SES × Anger Moderation in Prior Studies:** Anger predicted subclinical atherosclerosis only in young adults from low-SES backgrounds (Merjonen et al.), and trait anger-in interacted with unfair treatment to predict nighttime ambulatory blood pressure most strongly in low-SES African-American adolescents (Beatty & Matthews) [32, 34].\n- **Triggers, Control, and Status:** Perceived injustices, goal blockages, economic hardship, and larger household size elicit anger (Aristotle; Mikula et al.; Ross & Van Willigen; Schieman) [32, 35]. High education combined with a strong sense of control fosters cognitive flexibility, target communication, and active problem solving (Schieman; Lachman & Weaver; Marmot et al.), whereas anger expression in high-status contexts can confer social status via perceived competence (Tiedens) [32, 33, 36, 37].\n- **Protective Coping & Affective Confounds:** Anger-control is linked to fewer cardiovascular events, faster wound healing, and higher quality of life (Haukkala et al.; Gouin et al.; Julkunen & Ahlström), though it was unrelated to local wound-site cytokine production (Gouin et al.) [29, 30]. Health behaviors (smoking, alcohol, physical activity; O'Connor & Irwin; Matthews & Gallo), adipose IL-6 release (Mohamed-Ali et al.), statins/antidepressants (Jain & Ridker; Kenis & Maes), and overlapping depression/anxiety (Suls & Bunde; Brummett et al.; Stewart et al.; Miller et al.) are cited as key covariates and mechanisms [11-13, 15, 30, 33, 38].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Anger is defined as a primal human emotion ranging in intensity from mild frustration to extreme fury and rage [25]. It is differentiated into **state anger** (transient bouts following a precipitating event) and **trait anger** (a stable affective style characterized by frequent anger experiences), alongside expression styles: **anger-out** (verbal or behavioral expression), **anger-in** (suppressing expression / boiling inside without showing it), and **anger-control** (efforts to settle down, cool off, and manage expression) [9, 25].\n- **2. Associated or Derived Emotions:** The source discusses **hostility** (including cynical distrust), **depressive symptoms**, and **anxious symptoms** as correlated affective dispositions that often overlap with anger under a broader negative affectivity construct, though sensitivity analyses showed the study's anger × education interactions were independent of depressive and anxious symptoms [15, 29, 35].\n- **3. Phenomenology & Subjective Pain:** Subjective experiences captured by the STAXI items include feeling a \"fiery temper\" (trait anger) and \"boil[ing] inside, but don't show it\" (anger-in) [9]. Cited Framingham Offspring Study findings also note physical symptoms of anger such as getting a headache [35].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Primary cognitive appraisals eliciting anger include **perceived injustices**, **goal blockages**, and **being disregarded by others** [35]. Related cognitive styles cited include **cynical distrust**, **sense of control** (personal mastery and lower perceived constraints), and **cognitive flexibility** (the ability to view an anger-provoking situation from a different perspective) [35-37].\n- **7. Compensatory Behavioral Patterns:** Behavioral responses encompass outward verbal or physical retaliation (\"strike out at whatever infuriates me\" / anger-out), internal suppression (anger-in), active problem solving and direct communication with the target of anger, support-seeking and anger diffusion (noted as more common in women), and health-compromising behaviors (smoking, alcohol consumption, and low physical activity) that partially account for inflammatory variance [9, 12, 36, 39, 40].\n- **10. Main Triggers:** Real-world triggers cited include **perceived injustices**, **goal blockages**, **unfair treatment**, **economic hardship**, **larger household size**, and **disregard associated with poverty** [34, 35]. Laboratory paradigms referenced in cited literature include a **speech task** and **emotion recall** [26, 38].\n- **11. Possible Systemic Origins:** **Socioeconomic status (SES)**—operationalized via educational attainment as an individual-level precursor to income and occupational status—is central [35]. Economic hardship, household size, age, race/ethnicity, and gender-linked coping socialization are also identified as systemic factors shaping anger and its biological correlates [6, 35, 36, 39].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** The study directly measured circulating **IL-6** (pro-inflammatory cytokine), **CRP** (acute-phase protein), and **fibrinogen** (clotting factor), while citing **TNF-α**, **Th1/Th2 cytokines**, and **chemokines** from stimulated monocyte/lymphocyte studies [10, 28, 30]. Pharmacological modulators controlled as covariates included **corticosteroids**, **antidepressants**, **statins/cholesterol-lowering agents**, and **antihypertensives** [11].\n- **14. Systemic Physiological Responses:** Chronic **immune/inflammatory and coagulation activation** (elevated IL-6, CRP, and fibrinogen; stimulated pro-inflammatory cytokine production) is the primary physiological system examined [10, 28, 29]. Cited literature also links anger to **cardiovascular reactivity and pathology** (elevated ambulatory and nighttime blood pressure, subclinical atherosclerosis, coronary/aortic calcification, atrial fibrillation) and **delayed wound healing** [29-32, 34].\n- **16. Associated Functional Complaints:** Cited literature links anger and hostility to **pain** in older adults, **headaches** as a physical symptom of anger, **slower wound healing**, and **lower health-related quality of life** [29, 30, 35].\n- **17. Typical Relational Consequences:** Relational dynamics cited include **communicating directly with the target of anger**, **support-seeking** during anger episodes, **interpersonal antagonism / unfair treatment**, and **social status conferral** (where expressing anger in advantaged contexts creates impressions of competence) [30, 34, 36, 37, 39].\n- **18. Subtle or Latent Signs:** Subclinical resting **IL-6, CRP, and fibrinogen** levels in community-dwelling adults without acute infection (CRP ≤ 10 μg/mL) represent latent biological wear, alongside cited **subclinical atherosclerosis** and **coronary/aortic calcification** [8, 32, 34].\n- **19. Protective & Regulation Strategies:** **Anger-control** (settling down and cooling off) buffered women with ≤ high school education against elevated IL-6 [23, 25, 39]. Cited regulatory strategies include **cognitive flexibility** (perspective-taking), **active problem solving**, **target communication**, **support-seeking**, **anger diffusion**, and broader **psychological well-being** [36, 39]. **Physical activity** also correlated inversely with IL-6, CRP, and fibrinogen [17].\n- **20. Integrative Psychophysiological Loop:** The authors' integrative framework demonstrates that socioeconomic disadvantage and anger jointly shape inflammatory load via two pathways [41, 42]. In the **exacerbation pathway**, low educational attainment combined with high anger-out or trait anger amplifies IL-6 and fibrinogen—partially mediated (2–6% attenuation) by smoking, alcohol use, and physical inactivity [22, 23, 40]. In the **mitigation pathway**, high anger-control buffers low-education women from elevated IL-6 [23, 39]. Conversely, among college-educated individuals, higher trait anger and anger-out predicted lower fibrinogen, suggesting that high personal mastery and social power alter the physiological concomitants of anger [23, 37].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers were **IL-6, CRP, and fibrinogen** [10, 28]. Descriptive associations in the sample and cited literature link these pathways to **cardiovascular disease, coronary heart disease, stroke, atrial fibrillation, hypertension, subclinical atherosclerosis, type II diabetes, chronic inflammatory conditions, higher BMI, and depressive/anxious symptoms** [7, 11, 15, 27, 29, 30, 32].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Sample Representativeness:** The MIDUS II biological subsample was significantly better educated and less likely to smoke than nonparticipants, and only 7.2% of participants were non-White; limited representation of low-education respondents may partially explain the lack of educational differences in trait anger, anger-in, and anger-out [5, 6].\n2. **Cross-Sectional Design:** Precludes causal inferences regarding education, anger, and inflammation, although using educational attainment reduces reverse-causation concerns [6].\n3. **Restricted SES Measurement:** Education does not capture educational quality and omits earnings and socioeconomic capital, which vary by age, gender, and race/ethnicity (and income previously mediated the education–inflammation link in this sample) [6].\n4. **Single Blood Draw & CRP Range Restriction:** Blood was collected only once during the GCRC visit, preventing retesting to distinguish acute infection from chronic inflammation; excluding CRP > 10 μg/mL (*N* = 27) may have restricted range and contributed to null CRP results [8, 24].\n5. **Multiple Interaction Testing:** Numerous interactions were tested across multiple anger dimensions and inflammatory markers, warranting future replication [6].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 4, 6, 8, 9, 12, 15`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Anger\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "6ee598bd-7f1f-4151-bd64-7f2bebcd70e1",
+  "sources_used": [
+    "7467d4bf-cfad-4e62-a50e-4e87e78ed617"
+  ],
+  "citations": {
+    "1": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "2": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "3": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "4": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "5": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "6": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "7": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "8": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "9": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "10": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "11": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "12": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "13": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "14": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "15": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "16": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "17": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "18": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "19": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "20": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "21": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "22": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "23": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "24": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "25": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "26": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "27": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "28": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "29": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "30": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "31": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "32": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "33": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "34": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "35": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "36": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "37": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "38": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "39": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "40": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "41": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+    "42": "7467d4bf-cfad-4e62-a50e-4e87e78ed617"
+  },
+  "references": [
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 1,
+      "chunk_id": "154255d1-7d66-4949-95cf-fee231b5712e",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Psychosom Med . Author manuscript; available in PMC: 2014 Jul 1. Published in final edited form as: Psychosom Med. 2013 Jun 13;75(6):566–574. doi: 10.1097/PSY.0b013e31829683bd Search in PMC Search in PubMed View in NLM Catalog Add to search Varieties of Anger and the Inverse Link between Education and Inflammation: Toward an Integrative Framework Jennifer Morozink Boylan Jennifer Morozink Boylan, MS 1 Department of Psychology, University of Wisconsin, Madison"
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 2,
+      "chunk_id": "49da5286-c028-40e0-afec-1bb3f17d5786",
+      "cited_text": "Find articles by Jennifer Morozink Boylan 1 , Carol D Ryff Carol D Ryff, PhD 1 Department of Psychology, University of Wisconsin, Madison 2 Institute on Aging, University of Wisconsin, Madison Find articles by Carol D Ryff 1, 2 Author information Article notes Copyright and License information 1 Department of Psychology, University of Wisconsin, Madison 2 Institute on Aging, University of Wisconsin, Madison ✉ CORRESPONDING AUTHOR: Jennifer Morozink Boylan Department of Psychology University of Wisconsin, Madison 1202 West Johnson Street Madison, WI 53706 Phone: (608) 262-6744 Fax: (608) 263-6211 morozink@wisc.edu"
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 3,
+      "chunk_id": "d7c8c913-63ec-4352-93ad-b915051614f9",
+      "cited_text": "Issue date 2013 Jul. PMC Copyright notice PMCID: PMC3702653 NIHMSID: NIHMS479005 PMID: 23766379 The publisher's version of this article is available at Psychosom Med Abstract Objective To examine multiple aspects of anger experience and expression (frequency, outward expression, suppression, control) as moderators of the association of social inequality as measured by educational status with inflammation and coagulation markers. Methods Following survey assessments via telephone and mail, MIDUS (Midlife in the U.S.) respondents ( N = 1,054) participated in an overnight clinic visit, where they completed anger questionnaires and provided a fasting blood sample to measure IL-6, C-reactive protein (CRP), and fibrinogen."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 4,
+      "chunk_id": "757d3da3-880d-4959-85f7-d2a6fbe50813",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC3702653/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 5,
+      "chunk_id": "76b853b3-e2c0-4fba-ae03-2535a8780e5d",
+      "cited_text": "Method Sample Participants were from the MIDUS survey, which began in 1995 with over 7,000 non-institutionalized adults, recruited via random digit dialing (RDD) from the 48 contiguous states, siblings of the RDD sample, and a large sample of twins ( 49 - 50 ). The second wave (MIDUS II) began in 2004, with 75% of surviving respondents participating. Biological data were collected from a subset of respondents (N = 1,054) who agreed to travel to one of three General Clinical Research Centers (GCRC) for an overnight visit. The response rate was 43% among those eligible (adjusted for those who could not be reached). This rate is somewhat lower than other epidemiological studies involving a clinic visit (e.g., 57% in the Cardiovascular Health Study; 51). However, the protocol is quite demanding and required extensive travel for many participants, in addition to two full days of assessment ( 52 ). This study was approved by Institutional Review boards at Georgetown University, University of California, Los Angeles, and University of Wisconsin, Madison. All participants provided informed consent. The biological sample was comparable to the MIDUS II sample on most sociodemographic and health characteristics, though was significantly better educated and less likely to smoke than nonparticipants ( 52 ). Descriptive statistics are provided in Table 1 ."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 6,
+      "chunk_id": "95a2cd7f-bfe9-4225-a8b3-c6fb840a41e6",
+      "cited_text": "Several limitations warrant mention. First, study participants were better educated than the pool from which they were recruited, though more than half of the sample did not complete college ( 52 ), and only 7.2% of the sample was non-White. Limited representation of low education respondents may partially account for the lack of educational differences in reported anger. Second, the cross-sectional design makes causal claims regarding education, anger, and inflammation untenable, although use of education as an SES indicator reduces concerns of reverse causation (i.e., that poor health causes lower SES). Education is a limited measure of SES that does not address quality of education and also ignores earnings and socioeconomic capital, which may vary by age, gender, or race/ethnicity ( 37 ). Other indices of SES, especially income, would valuably extend the current inquiry, particularly given that income was previously shown to mediate the association between education and inflammation in this sample ( 12 ). Finally, numerous interactions were tested, given our interest in several dimensions of anger and multiple inflammatory markers. This allowed for testing specific hypotheses regarding the moderating role of anger in the relationship between education and inflammation. The pattern of findings underscored that not all anger dimensions are detrimental for all individuals. While future replication is needed, our confidence is strengthened by finding similar patterns of effects for several dimensions of anger and for two inflammatory outcomes."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 7,
+      "chunk_id": "a1f3cc77-5b0b-41a6-b010-e1983cb1adae",
+      "cited_text": "Table 1. Sample Characteristics <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "",
+            "Mean (SD) or %",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Total",
+            "Men",
+            "Women"
+          ],
+          [
+            "Trait Anger",
+            "23.75 (5.21)",
+            "23.60 (5.03)",
+            "23.88 (5.35)"
+          ],
+          [
+            "Anger-In",
+            "14.60 (4.07)",
+            "14.77 (4.04)",
+            "14.47 (4.09)"
+          ],
+          [
+            "Anger-Out",
+            "12.79 (3.13)",
+            "12.79 (3.14)",
+            "12.79 (3.13)"
+          ],
+          [
+            "Anger-Control",
+            "10.09 (2.22)",
+            "10.24 (2.18)",
+            "9.96 (2.24)"
+          ],
+          [
+            "IL-6 (pg/mL)",
+            "2.66 (2.17)",
+            "2.58 (2.03)",
+            "2.73 (2.28)"
+          ],
+          [
+            "CRP (μg/mL)",
+            "2.11 (2.08)",
+            "1.80 (1.86)",
+            "2.37 (2.23)"
+          ],
+          [
+            "Fibrinogen (mg/dL)",
+            "340.5 (82.0)",
+            "327.9 (79.2)",
+            "351.1 (82.8)"
+          ],
+          [
+            "Age",
+            "58.0 (11.62)",
+            "58.7 (11.87)",
+            "57.5 (11.40)"
+          ],
+          [
+            "Race (% non-White)",
+            "7.2",
+            "6.9",
+            "7.5"
+          ],
+          [
+            "Education",
+            "",
+            "",
+            ""
+          ],
+          [
+            "≤ High School",
+            "24.2",
+            "20.1",
+            "27.5"
+          ],
+          [
+            "Some College",
+            "29.2",
+            "28.7",
+            "29.6"
+          ],
+          [
+            "≥ College Degree",
+            "46.6",
+            "51.2",
+            "42.9"
+          ],
+          [
+            "Chronic Conditions",
+            "2.59 (2.11)",
+            "2.33 (1.96)",
+            "2.80 (2.19)"
+          ],
+          [
+            "BMI",
+            "29.18 (6.01)",
+            "29.58 (5.21)",
+            "28.85 (6.60)"
+          ],
+          [
+            "Medication (% yes)",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Anti-hypertensive",
+            "34.8",
+            "34.0",
+            "35.5"
+          ],
+          [
+            "Cholesterol",
+            "29.4",
+            "37.3",
+            "22.9"
+          ],
+          [
+            "Corticosteroid",
+            "12.5",
+            "3.8",
+            "19.8"
+          ],
+          [
+            "Anti-depressant",
+            "15.3",
+            "11.5",
+            "18.4"
+          ],
+          [
+            "Smoking Status",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Never Smokers",
+            "55.4",
+            "50.3",
+            "59.4"
+          ],
+          [
+            "Former Smokers",
+            "33.2",
+            "37.5",
+            "29.6"
+          ],
+          [
+            "Current Smokers",
+            "11.4",
+            "11.9",
+            "10.9"
+          ],
+          [
+            "Alcohol (drinks/month)",
+            "13.29 (23.7)",
+            "19.33 (29.9)",
+            "8.31 (15.3)"
+          ],
+          [
+            "Physical Activity (minutes/week)",
+            "335.2 (549)",
+            "423.69 (670)",
+            "262.12 (412)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 8,
+      "chunk_id": "c0bf4e6a-a8db-4b8a-b8e9-de68b5201ed8",
+      "cited_text": "Statistical Analyses Biomarkers were winsorized to three standard deviations from the mean in both directions to reduce the influence of outliers without omitting data. IL-6, CRP, and BMI were log-transformed to achieve normal distributions. Individuals with CRP values over 10 μg/mL ( N = 27; < 3%) were excluded as such values may indicate the presence of an acute infection ( 58 ). Generalized estimating equations (GEE) models with random intercepts for family clusters were used to address dependencies in the data from the considerable number of twins and siblings (37%) in the sample. The within-cluster covariance structure was specified as exchangeable. B values should be interpreted as unstandardized (i.e., in raw scale units)."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 9,
+      "chunk_id": "0c6cd37e-9537-491f-9a40-3f11bc2c3971",
+      "cited_text": "Open in a new tab Note. * Gender difference p < .05. Measures Education During the telephone interviews, respondents reported the highest grade of school or year of college they had completed. Twelve response categories ranged from no schooling to completion of a professional degree. Anger Spielberger's State-Trait Anger Expression Inventory was completed at the GCRC ( 1 ). The Trait Anger scale contains 15 items (e.g., “I have a fiery temper”). Respondents indicated how often they generally felt the given statements on a four point scale. The anger-out (e.g., “I strike out at whatever infuriates me”) and anger-in (e.g., “I boil inside, but don't show it”) scales reflected how often respondents had such experiences when they felt angry or furious. The anger-control scale (e.g., “I control my temper”) assessed how often an individual attempts to manage the expression of their anger. The anger-out and anger-in scales contained eight items, and the anger-control scale contained four items. Internal consistency ranged from .69 - .84."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 10,
+      "chunk_id": "7c0474a6-8259-4b6f-bdb4-12d5616b197b",
+      "cited_text": "Inflammatory Markers Plasma CRP levels were measured using the BNII nephelometer (Dade Behring; Deerfield, IL) utilizing a particle enhanced immunonepholometric assay. Serum IL-6 levels were measured with the Quantikine® high-sensitivity enzyme linked immunosorbent assay (ELISA) kit (R & D Systems, Minneapolis, MN). Fibrinogen antigen was measured using the BNII nephelometer (Dade Behring Inc., Deerfield, IL). All assays were completed according to manufacturer's instructions. The intra-assay and inter-assay coefficients of variance were all in an acceptable range (<12% variance)."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 11,
+      "chunk_id": "29a5a367-c9a9-49ca-beed-5e082ce2285a",
+      "cited_text": "Health Covariates Health status covariates included body mass index (BMI), medication usage, and chronic health conditions. BMI was based on measurements taken by GCRC staff. Body composition is a key predictor of inflammatory markers ( 53 ). Medication usage, including antidepressants, anti-hypertensives, cholesterol, and steroid usage was accounted for as four dummy-coded variables to indicate current use or non-use. These medications have modulatory effects on IL-6, CRP, and fibrinogen ( 54 - 55 ). The chronic health conditions variable was a sum score of self-reported physician diagnosed diseases in which inflammation is an important pathological mechanism ( 56 )."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 12,
+      "chunk_id": "08887958-209f-4487-b646-0cb8be5cfa38",
+      "cited_text": "Additional exploratory analyses adjusted for health behaviors, including alcohol consumption, smoking, and physical activity. Alcohol consumption was measured as the total number of drinks consumed in the past month. Smoking status was dummy coded as never-smokers (referent category), former-smokers, and current-smokers. Physical activity was quantified as the average number of minutes of moderate or vigorous physical activity per week. These health behaviors have been linked to fluctuations in inflammatory markers ( 57 )."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 13,
+      "chunk_id": "86098656-6ffb-44b9-a8c9-db20387f78bc",
+      "cited_text": "First, gender and educational differences in anger were assessed controlling for age and race. Second, main effects of anger on the inflammatory markers were examined in models controlling for ( 1 ) sociodemographic factors and ( 2 ) health status covariates (BMI, chronic conditions, medications). An exploratory third model included health behaviors (smoking status, alcohol consumption, physical activity). We expected the relationships to be attenuated with health behaviors included because they constitute a likely mediating pathway linking combinations of education and anger to inflammation ( 37 ). To assess gender differences in the hypothesized exacerbation and mitigation pathways, three-way interactions between gender, education, and anger predicting IL-6, CRP, and fibrinogen were run in fully adjusted models. If significant, the interaction between education and anger was then analyzed in gender-stratified models. Key analyses focused on interactions between education and anger predicting inflammation. Separate models were run for each anger scale and each biomarker. The alpha level was set to .05."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 14,
+      "chunk_id": "db7f4758-71dd-43ff-b404-bc4f0a7552c1",
+      "cited_text": "Open in a new tab Note. a This interaction was tested in gender-stratified models due to a significant 3-way interaction between gender, education, and anger-control predicting IL-6. Model 1 adjusted for age, race, gender, and education (education is a covariate in main effects models only). Model 2 included Model 1 and BMI, chronic health conditions, and medication usage. Model 3 included Model 2 and smoking status, alcohol consumption, and physical activity as an exploratory examination of health behavior pathways."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 15,
+      "chunk_id": "96a52307-5a6d-4018-9ce7-29f0315c3a40",
+      "cited_text": "Another future direction involves the interplay among related psychosocial constructs. Several studies have examined interactions between depression and hostility in predicting inflammatory outcomes. Most support joint effects, with the combination of high depression and high hostility predicting the highest inflammatory profile ( 64 - 65 ), but another showed that hostility predicted higher inflammation only among those with low depression ( 66 ). Further, measures of anger, anxiety, and depression can be highly correlated making it difficult to disentangle whether there are affect-specific effects that confer cardiovascular risk, or whether there is an underlying negative affectivity construct driving reported effects ( 27 ). We explored these possibilities by controlling for both depressive and anxious symptoms in fully adjusted models (data not shown). All interactions were unchanged, indicating that the obtained effects were independent and not driven primarily by a global negative affectivity factor. We also examined potential joint effects among the anger dimensions by testing interactions between trait anger and the anger expression scales, but none emerged as significant."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 16,
+      "chunk_id": "c2be8c6e-6d98-40ba-93f9-e4baf5f6efd5",
+      "cited_text": "Results The first analysis examined gender and educational differences in each anger dimension, adjusting for age and race. There was a significant interaction between education and gender in predicting anger-control, Wald = 4.14, p = .042. To examine the interaction, effects of education predicting anger-control were assessed separately by gender. Education was positively related to anger-control in men (B = .14, Wald = 10.43, p = .001), but the relationship was much weaker and not significant in women (B = .02, Wald = 0.28, p = .596). No gender or educational differences emerged for trait anger, anger-in, or anger-out."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 17,
+      "chunk_id": "b6cb01bc-d606-491f-961f-46457eb4f7a8",
+      "cited_text": "Table 2. Bivariate correlations among anger scales, inflammatory markers, and covariates <cited_table>",
+      "cited_table": {
+        "num_columns": 8,
+        "rows": [
+          [
+            "Variable",
+            "1.",
+            "2.",
+            "3.",
+            "4.",
+            "5.",
+            "6.",
+            "7."
+          ],
+          [
+            "1. Trait Anger",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Anger-In",
+            ".49",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Anger-Out",
+            ".53",
+            ".20",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "4. Anger-Control",
+            "-.28",
+            "-.16",
+            "-.30",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "5. IL-6 (pg/mL)",
+            "-.00",
+            "-.04",
+            ".01",
+            "-.07",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "6. CRP (μg/mL)",
+            ".02",
+            "-.02",
+            ".05",
+            "-.07",
+            ".46",
+            "—",
+            "—"
+          ],
+          [
+            "7. FBG",
+            "-.04",
+            "-.08",
+            "-.04",
+            "-.03",
+            ".41",
+            ".45",
+            "—"
+          ],
+          [
+            "8. Education",
+            "-.01",
+            ".03",
+            ".04",
+            ".09",
+            "-.09",
+            "-.11",
+            "-.10"
+          ],
+          [
+            "9. Age (years)",
+            "-.11",
+            "-.25",
+            "-.22",
+            ".04",
+            ".24",
+            ".03",
+            ".16"
+          ],
+          [
+            "10. Gender (% Women)",
+            ".03",
+            "-.04",
+            ".00",
+            "-.06",
+            ".02",
+            ".13",
+            ".14"
+          ],
+          [
+            "11. Race (% non-White)",
+            "-.00",
+            ".04",
+            "-.00",
+            "-.07",
+            ".00",
+            ".03",
+            ".07"
+          ],
+          [
+            "12. Chronic Conditions",
+            ".12",
+            "-.02",
+            ".03",
+            "-.10",
+            ".28",
+            ".18",
+            ".19"
+          ],
+          [
+            "13. BMI",
+            ".06",
+            ".05",
+            ".10",
+            "-.00",
+            ".33",
+            ".42",
+            ".25"
+          ],
+          [
+            "14. Hypertension Medication",
+            ".04",
+            "-.08",
+            "-.05",
+            "-.03",
+            ".26",
+            ".14",
+            ".11"
+          ],
+          [
+            "15. Cholesterol Medication",
+            "-.01",
+            "-.05",
+            ".00",
+            "-.04",
+            ".16",
+            "-.01",
+            ".10"
+          ],
+          [
+            "16. Corticosteroid Medication",
+            ".06",
+            ".01",
+            ".01",
+            "-.02",
+            ".02",
+            ".13",
+            "-.03"
+          ],
+          [
+            "17. Anti-depressant Medication",
+            ".09",
+            ".03",
+            ".06",
+            "-.09",
+            ".12",
+            ".09",
+            ".06"
+          ],
+          [
+            "18. Smoking Status",
+            ".02",
+            ".08",
+            ".03",
+            "-.03",
+            ".04",
+            ".06",
+            ".04"
+          ],
+          [
+            "19. Alcohol (drinks/month)",
+            ".01",
+            ".05",
+            ".00",
+            "-.02",
+            "-.04",
+            "-.06",
+            "-.13"
+          ],
+          [
+            "20. Physical Activity (min/wk)",
+            ".01",
+            ".01",
+            ".01",
+            "-.02",
+            "-.14",
+            "-.16",
+            "-.12"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 18,
+      "chunk_id": "e3803315-7e31-4c95-9de1-0c51c7da1029",
+      "cited_text": "Independent relationships between education and anger with inflammation and covariates were examined next ( Table 2 ). Relationships between education and the inflammatory markers in this sample have been previously reported ( 12 - 13 ). Briefly, as predicted, education inversely predicted IL-6, CRP, and fibrinogen in bivariate models. Higher IL-6, CRP, and fibrinogen were correlated with greater number of chronic conditions, higher BMI, the usage of hypertension and anti-depressant medication and less frequent physical activity. Anger-control was inversely correlated with IL-6 and CRP. Relationships between trait anger and anger-out with inflammatory markers were all non-significant."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 19,
+      "chunk_id": "ea52be5f-4499-4cb6-ba29-61da29eb49cf",
+      "cited_text": "Table 3. Unstandardized parameter estimates from GEE models of education, varieties of anger, and their interactions predicting inflammatory markers (N = 1,054) <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "Model 1",
+            "",
+            "Model 2",
+            "",
+            "Model 3",
+            ""
+          ],
+          [
+            "Variable",
+            "B",
+            "p",
+            "B",
+            "p",
+            "B",
+            "p"
+          ],
+          [
+            "Log-IL-6",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Education",
+            "-.008",
+            ".042",
+            "-.005",
+            ".207",
+            "-.003",
+            ".349"
+          ],
+          [
+            "Trait Anger",
+            ".001",
+            ".441",
+            "-.001",
+            ".505",
+            "-.001",
+            ".576"
+          ],
+          [
+            "Anger-In",
+            ".001",
+            ".621",
+            ".000",
+            ".853",
+            "-.001",
+            ".780"
+          ],
+          [
+            "Anger-Out",
+            ".007",
+            ".028",
+            ".002",
+            ".425",
+            ".003",
+            ".401"
+          ],
+          [
+            "Anger-Control",
+            "-.008",
+            ".058",
+            "-.006",
+            ".117",
+            "-.007",
+            ".086"
+          ],
+          [
+            "Education × Trait Anger",
+            "-.001",
+            ".057",
+            "-.001",
+            ".135",
+            "-.001",
+            ".156"
+          ],
+          [
+            "Education × Anger-In",
+            "-.001",
+            ".185",
+            "-.001",
+            ".205",
+            "-.001",
+            ".345"
+          ],
+          [
+            "Education × Anger-Out",
+            "-.003",
+            ".022",
+            "-.002",
+            ".053",
+            "-.002",
+            ".061"
+          ],
+          [
+            "Education × Anger-Control (M)",
+            ".000",
+            ".969",
+            "-.002",
+            ".336",
+            "-.002",
+            ".423"
+          ],
+          [
+            "Education × Anger-Control (W)",
+            ".006",
+            ".010",
+            ".005",
+            ".026",
+            ".005",
+            ".027"
+          ],
+          [
+            "Log-CRP",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Education",
+            "-.015",
+            ".012",
+            "-.009",
+            ".093",
+            "-.007",
+            ".206"
+          ],
+          [
+            "Trait Anger",
+            ".002",
+            ".385",
+            "-.002",
+            ".417",
+            "-.002",
+            ".515"
+          ],
+          [
+            "Anger-In",
+            "-.002",
+            ".593",
+            "-.005",
+            ".098",
+            "-.005",
+            ".087"
+          ],
+          [
+            "Anger-Out",
+            ".011",
+            ".019",
+            ".002",
+            ".548",
+            ".003",
+            ".521"
+          ],
+          [
+            "Anger-Control",
+            "-.011",
+            ".090",
+            "-.009",
+            ".118",
+            "-.010",
+            ".070"
+          ],
+          [
+            "Education × Trait Anger",
+            "-.002",
+            ".061",
+            "-.001",
+            ".221",
+            "-.001",
+            ".268"
+          ],
+          [
+            "Education × Anger-In",
+            "-.002",
+            ".195",
+            "-.002",
+            ".176",
+            "-.001",
+            ".334"
+          ],
+          [
+            "Education × Anger-Out",
+            "-.002",
+            ".339",
+            ".000",
+            ".944",
+            ".000",
+            ".940"
+          ],
+          [
+            "Education × Anger-Control",
+            "-.001",
+            ".792",
+            "-.003",
+            ".135",
+            "-.003",
+            ".131"
+          ],
+          [
+            "Fibrinogen",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Education",
+            "-2.15",
+            ".035",
+            "-1.54",
+            ".125",
+            "-1.38",
+            ".165"
+          ],
+          [
+            "Trait Anger",
+            "-.347",
+            ".431",
+            "-.669",
+            ".126",
+            "-.581",
+            ".183"
+          ],
+          [
+            "Anger-In",
+            "-.875",
+            ".144",
+            "-1.27",
+            ".031",
+            "-1.19",
+            ".040"
+          ],
+          [
+            "Anger-Out",
+            "-.001",
+            ".998",
+            "-.860",
+            ".254",
+            "-.767",
+            ".318"
+          ],
+          [
+            "Anger-Control",
+            "-.220",
+            ".848",
+            ".151",
+            ".890",
+            "-.130",
+            ".905"
+          ],
+          [
+            "Education × Trait Anger",
+            "-.421",
+            ".016",
+            "-.395",
+            ".023",
+            "-.376",
+            ".029"
+          ],
+          [
+            "Education × Anger-In",
+            "-.356",
+            ".128",
+            "-.301",
+            ".178",
+            "-.252",
+            ".250"
+          ],
+          [
+            "Education × Anger-Out",
+            "-.636",
+            ".042",
+            "-.599",
+            ".054",
+            "-.567",
+            ".068"
+          ],
+          [
+            "Education × Anger-Control",
+            "-.081",
+            ".851",
+            "-.218",
+            ".606",
+            "-.216",
+            ".606"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 20,
+      "chunk_id": "3e4a809a-8543-49f6-bd78-8c4a295a2c05",
+      "cited_text": "Open in a new tab Note. * p < .05. a Fibrinogen b Smoking was dichotomized as current smoker versus not. Table 3 displays multivariate-adjusted main effect and interaction results. The relationships between education and the inflammatory markers were attenuated to non-significance after adjusting for health covariates (Model 2). The only significant relationship between anger and the inflammatory markers in fully adjusted models was between anger-in and fibrinogen, in the opposite direction of predictions: greater anger-in predicted lower fibrinogen, B = -0.63, Wald = 4.68, p = .031."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 21,
+      "chunk_id": "10d8412a-6b92-4ff0-8d99-704fa011fffc",
+      "cited_text": "The key analyses assessed interactions between education and anger predicting the inflammatory markers. A three-way interaction between gender, education, and anger-control predicting IL-6 was significant in fully adjusted models (B = -.007, Wald = 4.52, p = .033). As such, the interaction between education and anger-control predicting IL-6 was analyzed in gender-stratified models. Men and women were combined for all other interaction models. Adjusting for demographic and health status variables ( Table 3 , Model 2), several significant interactions emerged, including between education and trait anger in predicting fibrinogen (Wald = 5.17, p = .023), education and anger-out in predicting both IL-6 and fibrinogen (IL-6: Wald = 3.76, p = .053; fibrinogen: Wald = 3.71, p = .054), and education and anger-control in predicting IL-6 in women only (Wald = 4.94, p = .026). These four interactions are displayed in Figure 1 ."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 22,
+      "chunk_id": "fc6377f7-46f1-4585-a763-72eddba5dd7a",
+      "cited_text": "Additional analyses explored the role of health behaviors (smoking status, alcohol consumption, physical activity) in the aforementioned moderation effects. As a group, health behaviors accounted for 3% of variance in IL-6 and fibrinogen, respectively. With health behaviors added ( Table 3 , Model 3), two interactions became marginally significant: between education and anger-out predicting both IL-6 and fibrinogen (IL-6: Wald = 3.51, p = .061; fibrinogen: Wald = 3.33, p = .068). The decrease in coefficients for these interactions with the inclusion of health behaviors ranged from 2-6%. The interactions between education and anger-control predicting IL-6 (women only; Wald = 4.87, p = .027) and education and trait anger predicting fibrinogen (Wald = 4.75, p = .029) remained significant in fully-adjusted models, and all simple slopes were unchanged."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 23,
+      "chunk_id": "f2aea65a-85b7-4c84-9a45-f8bc5744d5a7",
+      "cited_text": "Figure 1. Open in a new tab Multiple aspects of anger moderated the effect of education on IL-6. Lines represent the simple effects of anger on IL-6 and fibrinogen for different levels of educational attainment. Education was modeled continuously and has been categorized for illustrative purposes only. Effects were adjusted for age, gender, medication usage, chronic health conditions, and BMI. To assess the nature of the obtained significant interactions and whether they fit the hypothesized exacerbation and mitigation pathways, graphic displays of the results were generated. Because educational status affords meaningful subgroups (college degree earners, individuals who completed some college without earning a degree, and individuals with a high school education or less), we chose to use these groupings in displaying how education and anger interact in predicting inflammatory outcomes. We note that methodological guidelines permit graphical presentation with either the moderator or focal independent variable on the x-axis (Jaccard & Turrisi, 2003). Thus, simple slopes were obtained to reflect the relationships between anger and IL-6 and fibrinogen, respectively, for individuals grouped according to educational status. Fitting the exacerbation pathway, anger-out predicted greater IL-6 in individuals with a high school degree or less (B = .01, Wald = 3.79, p = .051). Contrary to prediction, trait anger and anger-out were related to lower fibrinogen in individuals with a college education (trait anger: B = -1.57, Wald = 8.24, p = .004; anger-out: B = -2.19, Wald = 4.78, p = .029). In line with the mitigation pathway, higher levels of anger-control were linked to lower levels of IL-6 in women with a high school education or less (B = -.02, Wald = 4.80, p = .028)."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 24,
+      "chunk_id": "f57b5a47-bd2b-4ddd-91b0-583d80bb969e",
+      "cited_text": "No significant effects were evident in the prediction of CRP, despite prior work linking anger and cynical distrust to elevated CRP ( 11 , 15 - 17 , 19 ). Restriction of range may have thwarted our efforts, as those with CRP values over 10 μg/mL were excluded from analyses, per recommendations of the Centers for Disease Control and Prevention and the American Heart Association ( 58 ). Blood samples were collected only once during the GCRC visit, precluding retesting of CRP to determine if elevated levels were due to an acute infection or inflammation. Only one of the aforementioned studies ( 17 ) excluded individuals on this basis. Nonetheless, one strength of the current study was the inclusion of three related outcomes, allowing us to test the generalization of our findings across multiple outcomes."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 25,
+      "chunk_id": "7a954db5-e33c-48e5-bc47-76c3011a0e2a",
+      "cited_text": "Conclusion Varieties of anger moderated educational gradients in inflammation: The inverse relationships between education and inflammation markers were strongest among individuals with high anger, and were attenuated among those with high anger control. Keywords: socioeconomic status, anger, inflammation, gender differences Anger is a primal emotion in the human repertoire. Described as varying in intensity from mild frustration to extreme fury and rage, anger has been differentiated into state (transient bouts of anger after a precipitating event) and trait components (stable affective styles characterized by frequent experiences of anger) ( 1 ). Styles of anger expression can be delineated as well, including verbal or behavioral expressions of anger (anger-out) or suppressing the expression of anger (anger-in). The management of anger (anger-control), referring to efforts to settle down and cool off, is considered a more salubrious expression style ( 2 )."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 26,
+      "chunk_id": "d3432299-a5c7-4a3a-a13c-205677346d23",
+      "cited_text": "References Spielberger CD. State-trait anger expression inventory: professional manual. Psychological Assessment Resources; Odessa FL: 1996. [ Google Scholar ] Spielberger CD, Sydeman SJ. State-trait anger inventory and state-trait anger expression inventory. In: Maruish ME, editor. The use of psychological testing for treatment planning and outcome assessment. Lawrence Erlbaum; Hillsdale NJ: 1994. pp. 292–321. [ Google Scholar ] Handschin C, Spiegelman BM. The role of exercise and PGC1α in inflammation and chronic disease. Nature. 2008;454:463–69. doi: 10.1038/nature07206. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Everson-Rose SA, Lewis TT. Psychosocial factors and cardiovascular diseases. Annu Rev Public Health. 2005;26:469–500. doi: 10.1146/annurev.publhealth.26.021304.144542. [ DOI ] [ PubMed ] [ Google Scholar ] Miller G, Chen E, Cole SW. Health psychology: developing biologically plausible models linking the social world and physical health. Annu Rev Psychol. 2009;60:501–24. doi: 10.1146/annurev.psych.60.110707.163551. [ DOI ] [ PubMed ] [ Google Scholar ] Adler NE, Rehkopf DH. US disparities in health: descriptions, causes, and mechanisms. Annu Rev Public Health. 2009;29:235–52. doi: 10.1146/annurev.publhealth.29.020907.090852. [ DOI ] [ PubMed ] [ Google Scholar ] Kawachi I, Adler NE, Dow WH. Money, schooling, and health: mechanisms and causal evidence. Ann N Y Acad Sci. 2010;1186:56–68. doi: 10.1111/j.1749-6632.2009.05340.x. [ DOI ] [ PubMed ] [ Google Scholar ] Koster A, Bosma H, Penninx BW, Newman AB, Harris TB, van Eijk JT, Kempen GI, Simonsick EM, Johnson KC, Rooks RN, Ayonayon HN, Rubin SM, Kritchevsky SB. Health ABC Study. Association of inflammatory markers with socioeconomic status. J Gerontol A Biol Sci Med Sci. 2006;61:284–90. doi: 10.1093/gerona/61.3.284. [ DOI ] [ PubMed ] [ Google Scholar ] Petersen KL, Marsland AL, Flory J, Votruba-Drzal E, Muldoon MF, Manuck SB. Community socioeconomic status is associated with circulating interleukin-6 and C-reactive protein. Psychosom Med. 2008;70:646–52. doi: 10.1097/PSY.0b013e31817b8ee4. [ DOI ] [ PubMed ] [ Google Scholar ] Pollitt RA, Kaufman JS, Rose KM, Diez-Roux AV, Zeng D, Heiss G. Cumulative life course and adult socioeconomic status and markers of inflammation in adulthood. J Epidemiol Community Health. 2008;62:484–91. doi: 10.1136/jech.2006.054106. [ DOI ] [ PubMed ] [ Google Scholar ] Ranjit N, Diez-Roux AV, Shea S, Cushman M, Seeman T, Jackson SA, Ni H. Psychosocial factors and inflammation in the Multi-Ethnic Study of Atherosclerosis. Arch Intern Med. 2007;167:174–81. doi: 10.1001/archinte.167.2.174. [ DOI ] [ PubMed ] [ Google Scholar ] Friedman EM, Herd P. Income, education, and inflammation: differential associations in a national sample (the MIDUS study). Psychosom Med. 2010;72:290–300. doi: 10.1097/PSY.0b013e3181cfe4c2. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Morozink JA, Friedman EM, Coe CL, Ryff CD. Socioeconomic and psychosocial predictors of interleukin-6 in the MIDUS national sample. Health Psychol. 2010;29:626–35. doi: 10.1037/a0021360. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Carroll JE, Low CA, Prather AA, Cohen S, Fury JM, Ross DC, Marsland AL. Negative affective responses to a speech task predict changes in interleukin (IL)-6. Brain Behav Immun. 2011;25:232–8. doi: 10.1016/j.bbi.2010.09.024. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Elovainio M, Merjonen P, Pulkki-Råback L, Kivimäki M, Jokela M, Mattson N, Koskinen T, Viikari JSA, Raitakari OT, Keltikangas-Järvinen L. Hostility, metabolic syndrome, inflammation and cardiac control in young adults: The Young Finns Study. Biol Psychol. 2011;87:234–40. doi: 10.1016/j.biopsycho.2011.03.002. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 27,
+      "chunk_id": "e8041b63-cd46-4bbd-8b01-03c1478224f1",
+      "cited_text": "There are adverse health effects associated with high levels of anger or poorly controlled anger. This study examined if these effects were heightened in socioeconomically disadvantaged individuals. Specifically, the main objective was to test whether individual differences in multiple dimensions of anger moderated the inverse relationship between education and systemic inflammation, a physiological process involved in the etiology and pathogenesis of several major diseases, including cardiovascular disease and type II diabetes ( 3 )."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 28,
+      "chunk_id": "c271287d-8c09-434b-976b-48df47d68604",
+      "cited_text": "Inflammation: Links to SES and Anger Inflammation is one biological mechanism through which psychosocial processes “get under the skin” to affect disease outcomes ( 4 - 5 ). It is involved in responding to the psychosocial environment as well as in the progression of many disease processes. The present study used three markers of inflammation: pro-inflammatory cytokine, interleukin-6 (IL-6), acute phase protein, C-reactive protein (CRP), and clotting factor, fibrinogen. Relevant to the present research, these biomarkers are patterned by socioeconomic status (SES) and also share meaningful variation with anger and related constructs. Lower SES individuals face higher morbidity and mortality compared to individuals in more favorable positions ( 6 - 7 ). These gradients are evident across numerous health outcomes, including levels of IL-6, CRP, and fibrinogen, which increase moving down the socioeconomic hierarchy ( 8 - 11 ). Prior work on the current sample has shown SES gradients in IL-6, CRP, and fibrinogen ( 12 - 13 )."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 29,
+      "chunk_id": "19024d07-5a81-480b-b727-d5f3942a13e4",
+      "cited_text": "Recent work also supports a link between anger and elevated inflammation. Cross-sectional and experimental research shows positive associations between anger, hostility, and related constructs and circulating inflammatory markers and clotting factors ( 11 , 14 - 19 ) as well as with stimulated production of pro-inflammatory cytokines ( 20 - 22 ). However, many of these studies use smaller, homogeneous samples, limiting generalizations to the larger population (see 11 , 15 , 17 for exceptions). Still, they complement a larger literature linking anger to poor cardiovascular and metabolic health outcomes ( 23 - 27 ). Conversely, anger control is associated with salubrious health outcomes, including fewer cardiovascular events, faster wound healing, and higher health-related quality of life ( 25 , 28 - 29 ). Few investigations have examined its relationship with inflammation to date. In two samples, anger-control was not related to pro-inflammatory cytokine production at a wound site, despite inflammation playing a notable role in the healing process ( 28 ). The present study sought to extend the aforementioned literature by examining the relationships between several dimensions of anger and IL-6, CRP, and fibrinogen in a national sample of adults."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 30,
+      "chunk_id": "5403e5da-9c7f-40df-a4ce-efdd798fe6d9",
+      "cited_text": "Graham JE, Robles TF, Kiecolt-Glaser JK, Malarkey WB, Bissell MG, Glaser R. Hostility and pain are related to inflammation in older adults. Brain Behav Immun. 2006;20:389–400. doi: 10.1016/j.bbi.2005.11.002. [ DOI ] [ PubMed ] [ Google Scholar ] Marsland AL, Prather AA, Petersen KL, Cohen S, Manuck SB. Antagonistic characteristics are positively associated with inflammatory markers independently of trait negative emotionality. Brain Behav Immun. 2008;22:753–61. doi: 10.1016/j.bbi.2007.11.008. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Shivpuri S, Gallo LC, Mills PJ, Matthews KA, Elder JP, Talavera GA. Trait anger, cynical hostility and inflammation in Latinas: variations by anger type? Brain Behav Immun. 2011;25:1256–63. doi: 10.1016/j.bbi.2011.04.016. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Suarez EC. C-reactive protein is associated with psychological risk factors of cardiovascular disease in apparently healthy adults. Psychosom Med. 2004;66:684–91. doi: 10.1097/01.psy.0000138281.73634.67. [ DOI ] [ PubMed ] [ Google Scholar ] Janicki-Deverts D, Cohen S, Doyle WJ. Cynical hostility and stimulated Th1 and Th2 cytokine production. Brain Behav Immun. 2010;24:58–63. doi: 10.1016/j.bbi.2009.07.009. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Suarez EC, Lewis JG, Krishnan RR, Young KH. Enhanced expression of cytokines and chemokines by blood monocytes to in vitro lipopolysaccharide stimulation are associated with hostility and severity of depressive symptoms in healthy women. Psychoneuroendocrinology. 2004;29:1119–28. doi: 10.1016/j.psyneuen.2004.01.002. [ DOI ] [ PubMed ] [ Google Scholar ] Suarez EC, Lewis JG, Kuhn C. The relation of aggression, hostility, and anger to lipopolysaccharide-stimulated tumor necrosis factor (TNF)-α by blood monocytes from normal men. Brain Behav Immun. 2002;16:675–684. doi: 10.1016/s0889-1591(02)00019-3. [ DOI ] [ PubMed ] [ Google Scholar ] Chida Y, Steptoe A. The association of anger and hostility with future coronary heart disease: a meta-analytic review of prospective evidence. J Am Coll Cardiol. 2009;53:936–46. doi: 10.1016/j.jacc.2008.11.044. [ DOI ] [ PubMed ] [ Google Scholar ] Everson SA, Kaplan GA, Goldberg DE, Lakka TA, Sivenius J, Salonen JT. Anger expression and incident stroke: prospective evidence from the Kuopio Ischemic Heart Disease Study. Stroke. 1999;30:523–8. doi: 10.1161/01.str.30.3.523. [ DOI ] [ PubMed ] [ Google Scholar ] Haukkala A, Konttinen H, Laatikainen T, Kawachi I, Uutela A. Hostility, anger-control, and anger expression as predictors of cardiovascular disease. Psychosom Med. 2010;72:556–62. doi: 10.1097/PSY.0b013e3181dbab87. [ DOI ] [ PubMed ] [ Google Scholar ] Schum JL, Jorgensen RS, Verhaeghen P, Sauro M, Thibodeau R. Trait anger, anger expression, and ambulatory blood pressure: a meta-analytic review. J Behav Med. 2003;26:395–415. doi: 10.1023/a:1025767900757. [ DOI ] [ PubMed ] [ Google Scholar ] Suls J, Bunde J. Anger, anxiety, and depression as risk factors for cardiovascular disease: the problems and implications of overlapping affective dispositions. Psychol Bul. 2005;131:260–300. doi: 10.1037/0033-2909.131.2.260. [ DOI ] [ PubMed ] [ Google Scholar ] Gouin JP, Kiecolt-Glaser JK, Malarkey WB, Glaser R. The influence of anger expression on wound healing. Brain Behav Immun. 2008;22:699–708. doi: 10.1016/j.bbi.2007.10.013. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Julkunen J, Ahlström R. Hostility, anger, and sense of coherence as predictors of health related quality of life. Results of an ASCOT substudy. J Psychosom Res. 2006;61:33–9. doi: 10.1016/j.jpsychores.2005.12.005. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 31,
+      "chunk_id": "de9042ae-65b2-41f2-9a00-76fd880fc9af",
+      "cited_text": "The current study brought the above literatures together by examining the interplay of anger and educational attainment on inflammatory markers, including whether such patterns might differ for men and women. Prior findings on gender differences in anger and related constructs are mixed. Some studies show no gender differences ( 42 - 43 ); others report that men are angrier ( 44 - 47 ); and still others that women report greater anger ( 35 - 36 , 45 ). Further, the extent to which trait anger and anger expression styles predict cardiovascular outcomes has differed by gender as well, with most studies reporting stronger relationships in men ( 23 , 25 , 48 ). Given these inconsistencies, we viewed gender differences as important to consider, but had no specific hypotheses about them."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 32,
+      "chunk_id": "3ea1ce43-61c7-4b9a-b16c-45ba471837f7",
+      "cited_text": "Merjonen P, Pulkki-Råback L, Puttonen S, Keskivaara P, Juonala M, Telama R, Viikari J, Raitakari OT, Keltikangas-Järvinen L. Anger is associated with subclinical atherosclerosis in low SES but not in higher SES men and women. The Cardiovascular Risk in Young Finns Study. J Behav Med. 2008;31:35–44. doi: 10.1007/s10865-007-9131-6. [ DOI ] [ PubMed ] [ Google Scholar ] Beatty DL, Matthews KA. Unfair treatment and trait anger-in relation to nighttime ambulatory blood pressure in African American and white adolescents. Psychosom Med. 2009;71:813–20. doi: 10.1097/PSY.0b013e3181b3b6f8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Aristotle. Rhetoric. Roberts WR translation. Clarendon Press; Oxford: 1924. [ Google Scholar ] Harmon-Jones E, Peterson CK, Harmon-Jones C. Anger, motivation, and asymmetrical frontal cortical activations. In: Potegal M, Stemmler G, Spielberger C, editors. International handbook on anger. Springer Science + Business Media, LLC; New York: 2010. pp. 61–78. [ Google Scholar ] Mikula G, Scherer KR, Athenstaedt U. The role of injustice in the elicitation of differential emotional reactions. Pers Soc Psychol Bull. 1998;24:769–83. [ Google Scholar ] Ross CE, Van Willigen M. Gender, parenthood, and anger. J Marriage Fam. 1996;58:572–84. [ Google Scholar ] Schieman S. The sociological study of anger: basic social patterns and contexts. In: Potegal M, Stemmler G, Spielberger C, editors. International handbook on anger. Springer Science + Business Media, LLC; New York: 2010. pp. 329–48. [ Google Scholar ] Matthews KA, Gallo LC. Psychological perspectives on pathways linking socioeconomic status and physical health. Annu Rev Psychol. 2011;62:501–30. doi: 10.1146/annurev.psych.031809.130711. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Eaker ED, Sullivan LM, Kelly-Hayes M, D'Agostino RB, Sr, Benjamin EJ. Anger and hostility predict the development of atrial fibrillation in men in the Framingham Offspring Study. Circulation. 2004;16:1267–71. doi: 10.1161/01.CIR.0000118535.15205.8F. [ DOI ] [ PubMed ] [ Google Scholar ] Haukkala A. Socio-economic differences in hostility measures—a population based study. Psychol Health. 2002;17:191–202. [ Google Scholar ] Gallo LC, Matthews KA, Kuller LH, Sutton-Tyrrell K, Edmundowicz D. Educational attainment and coronary and aortic calcification in postmenopausal women. Psychosom Med. 2001;63:925–35. doi: 10.1097/00006842-200111000-00011. [ DOI ] [ PubMed ] [ Google Scholar ] Schieman S. Education and the activation, course, and management of anger. J Health Soc Behav. 2000;41:20–39. [ PubMed ] [ Google Scholar ] Costa PT, Jr, Terracciano A, McCrae RR. Gender differences in personality traits across cultures: robust and surprising findings. J Pers Soc Psychol. 2001;81:322–31. doi: 10.1037/0022-3514.81.2.322. [ DOI ] [ PubMed ] [ Google Scholar ] Schieman S. Age and anger. J Health Soc Behav. 1999;40:273–89. [ PubMed ] [ Google Scholar ] Linden W, Hogan BE, Rutledge T, Chawla A, Lenz JW, Leung D. There is more to anger coping than “in” or “out.”. Emotion. 2003;3:12–29. doi: 10.1037/1528-3542.3.1.12. [ DOI ] [ PubMed ] [ Google Scholar ] Maier KJ, Goble LA, Neumann SA, Giggey PP, Suarez EC, Waldstein SR. Dimensions across measures of dispositional hostility, expressive style, and depression show some variation by race/ethnicity and gender in young adults. J Soc Clin Psychol. 2009;28:1199–1225. [ Google Scholar ] Scherwitz L, Perkins L, Chesney M, Hughes G. Cook-Medley hostility scale and subsets: relationship to demographic and psychosocial characteristics in young adults in the CARDIA study. Psychosom Med. 1991;53:36–49. doi: 10.1097/00006842-199101000-00004. [ DOI ] [ PubMed ] [ Google Scholar ] Yan LL, Liu K, Matthews KA, Daviglus ML, Ferguson TF, Kiefe CI. Psychosocial factors and risk of hypertension: the Coronary Artery Risk Development in Young Adults (CARDIA) Study. JAMA. 2003;290:2138–48. doi: 10.1001/jama.290.16.2138. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 33,
+      "chunk_id": "10ff88bd-aba1-4ff7-9c1b-90b93c84a55a",
+      "cited_text": "Davidson KW, Mostofsky E. Anger expression and risk of coronary heart disease: Evidence from the Nova Scotia Health Survey. Am Heart J. 2010;159:199–206. doi: 10.1016/j.ahj.2009.11.007. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Brim OG, Ryff CD, Kessler RC. How healthy are we: a national study of well-being at midlife. University of Chicago Press; Chicago: 2004. [ Google Scholar ] Radler BT, Ryff CD. Who participates? Accounting for longitudinal retention in the MIDUS National Survey of Health and Well-being. J Aging Health. 2010 Apr;22(3):307–31. doi: 10.1177/0898264309358617. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Fried LP. Risk factors for 5-year mortality in older adults: The Cardiovascular Health Study. JAMA. 1998;279:585–592. doi: 10.1001/jama.279.8.585. [ DOI ] [ PubMed ] [ Google Scholar ] Love GD, Seeman TE, Weinstein M, Ryff CD. Bioindicators in the MIDUS National Study: protocol, measures, sample, and comparative context. J Aging Health. 2010;22:1059–80. doi: 10.1177/0898264310374355. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Mohamed-Ali V, Goodrick S, Rawesh A, Katz DR, Miles JM, Yudkin JS, Klein S, Coppack SW. Subcutaneous adipose tissue releases interleukin-6, but not tumor necrosis factor-α, in vivo. J Clin Endocrinol Metab. 1997;82:4196–200. doi: 10.1210/jcem.82.12.4450. [ DOI ] [ PubMed ] [ Google Scholar ] Jain MK, Ridker PM. Anti-inflammatory effects of statins: clinical evidence and basic mechanisms. Nat Rev Drug Discov. 2005;4:977–87. doi: 10.1038/nrd1901. [ DOI ] [ PubMed ] [ Google Scholar ] Kenis G, Maes M. Effects of antidepressants on the production of cytokines. Int J Neuropsychopharmacol. 2002;5:401–12. doi: 10.1017/S1461145702003164. [ DOI ] [ PubMed ] [ Google Scholar ] Libby P. Inflammatory mechanisms: the molecular basis of inflammation and disease. Nutr Rev. 2007;65:S140–6. doi: 10.1111/j.1753-4887.2007.tb00352.x. [ DOI ] [ PubMed ] [ Google Scholar ] O'Connor MF, Irwin MR. Links between behavioral factors and inflammation. Clin Pharmacol Ther. 2010;87:479–82. doi: 10.1038/clpt.2009.255. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Pearson TA, Mensah GA, Alexander RW, Anderson JL, Cannon RO, 3rd, Criqui M, Fadl YY, Fortmann SP, Hong Y, Myers GL, Rifai N, Smith SC, Jr, Taubert K, Tracy RP, Vinicor F. Centers for Disease Control and Prevention; American Heart Association. Markers of inflammation and cardiovascular disease: application to clinical and public health practice: A statement for healthcare professionals from the Centers for Disease Control and Prevention and the American Heart Association. Circulation. 2003;107:499–511. doi: 10.1161/01.cir.0000052939.59093.45. [ DOI ] [ PubMed ] [ Google Scholar ] Barefoot JC, Peterson BL, Dahlstrom WG, Siegler IC, Anderson NB, Williams RB., Jr Hostility patterns and health implications: correlates of Cook-Medley Hostility Scale scores in a national survey. Health Psychol. 1991;10:18–24. doi: 10.1037//0278-6133.10.1.18. [ DOI ] [ PubMed ] [ Google Scholar ] Schieman S. Socioeconomic status and the frequency of anger across the life course. Sociol Perspect. 2003;46:207–22. 2003. [ Google Scholar ] Lachman ME, Weaver SL. The sense of control as a moderator of social class differences in health and well-being. J Pers Soc Psychol. 1998;74:763–73. doi: 10.1037//0022-3514.74.3.763. [ DOI ] [ PubMed ] [ Google Scholar ] Marmot MG, Fuhrer R, Ettner SL, Marks NF, Bumpass LL, Ryff CD. Contribution of psychosocial factors to socioeconomic differences in health. Milbank Q. 1998;76:403–48. doi: 10.1111/1468-0009.00097. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Tiedens LZ. Anger and advancement versus sadness and subjugation: the effect of negative emotional expressions on social status conferral. J Pers Soc Psychol. 2001;80:86–94. [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 34,
+      "chunk_id": "c1bf9e19-29b1-45b7-98d0-21e4f6b23061",
+      "cited_text": "Need for Integration None of the aforementioned research on inflammation and anger incorporated SES, except to use it as a control variable. Two studies, however, included SES and supported the hypothesis that the health-compromising effects of anger may be greater among low SES individuals. One showed that the link between anger and atherosclerosis was significant only in young adults from low SES backgrounds, though did not find a comparable association with adult SES ( 30 ). Another showed that trait anger was associated with ambulatory blood pressure most strongly in low SES, African-American adolescents ( 31 ). These results suggest that the risk for detrimental health effects associated with disadvantaged SES backgrounds may be exacerbated by an emotional profile marked by high anger."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 35,
+      "chunk_id": "38eb70b2-20eb-40e0-9b6d-4a84960b342a",
+      "cited_text": "Considering anger as a pertinent correlate of social inequality has distant roots. Over 2,000 years ago, Aristotle observed that frames of mind, such as being poor and having it disregarded by others, can stir men to anger ( 32 ). Contemporary research supports this view. Primary causes of anger are perceived injustices and goal blockages ( 33 - 35 ), which may be experienced more frequently by low SES individuals. SES is inversely related to household size and economic hardship, which both contribute to greater anger as well ( 35 - 36 ). We employ education as the indicator of SES because it is an individual-level variable (i.e., everyone has a level of attainment) and is a precursor to income and occupational status ( 37 ). In the Framingham Offspring Study, education inversely predicted trait anger and physical symptoms of anger (e.g., getting a headache), though it did not predict styles of anger expression ( 38 ). In another sample, cynical distrust and anger suppression were higher among the less educated; though higher education predicted greater expressions of anger ( 39 ). On the other hand, no educational differences in trait anger or anger expression were found in a sample of postmenopausal women, although mean levels of hostility decreased linearly ( 40 ). Few reports have assessed the relationship between SES and anger-control, though available evidence suggests they are positively related ( 36 , 41 )."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 36,
+      "chunk_id": "3c5aa4f7-2a77-4d6e-ad14-f430dd9d6d17",
+      "cited_text": "Discussion The current investigation extended prior research on whether trait anger and anger expression differ as a function of education as well as whether varieties of anger relate to inflammation. As predicted, those with more education showed higher anger-control, but this outcome was driven primarily by men. These results converge with work showing that education is positively related to the effective management of anger. Data from the General Social Survey revealed that highly educated individuals who also had a high sense of control were more cognitively flexible with regard to anger-provoking situations (i.e., better able to look at the situation from a different perspective), more likely to communicate with the target of anger, and more likely to use active problem solving once angry. However, the relationship between education and anger management was much weaker among those with a lower sense of control ( 41 ). At the same time, our findings failed to replicate prior evidence of SES disparities in the experience of anger and hostility ( 38 , 59 ). We found no differences in trait anger, anger-in, and anger-out by education. Other sociodemographic factors, such as age or race, may be part of the relationship between SES and anger. For example, more angry profiles have been observed in younger adults and non-White minority groups ( 59 - 60 ). We also saw little evidence of gender differences in anger, thus adding to previous support in this regard ( 42 - 43 )."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 37,
+      "chunk_id": "9159234e-c591-4613-8ade-787fcb290cdd",
+      "cited_text": "For individuals with a college degree, however, higher trait anger and anger-out were associated with lower fibrinogen. These findings were unexpected and suggest that among the educationally advantaged, there may be physiological benefits to feeling and expressing anger. Such individuals may be in positions of power and have a stronger sense of control, including higher personal mastery and lower perceived constraints ( 61 - 62 ). These findings underscore the need to consider the context in which anger is experienced and expressed in order to understand biological concomitants. In some settings, anger may not be health-compromising. Indeed, appropriately using anger may exact desirable outcomes. Social psychological research suggests that expressing anger confers higher social status by creating impressions of competence ( 63 ). Whether these effects extend to other contexts of advantage (e.g., high income) or other health outcomes is a worthy question for future work."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 38,
+      "chunk_id": "3f6853ae-b4b9-4033-bc60-aaff867d1607",
+      "cited_text": "Brummett BH, Boyle SH, Ortel TL, Becker RC, Siegler IC, Williams RB. Associations of depressive symptoms, trait hostility, and gender with C-reactive protein and interleukin-6 response after emotion recall. Psychosom Med. 2010;72:333–9. doi: 10.1097/PSY.0b013e3181d2f104. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Stewart JC, Janicki-Deverts D, Muldoon MF, Kamarck TW. Depressive symptoms moderate the influence of hostility on serum interleukin-6 and C-reactive protein. Psychosom Med. 2008;70:197–204. doi: 10.1097/PSY.0b013e3181642a0b. [ DOI ] [ PubMed ] [ Google Scholar ] Miller GE, Freedland KE, Carney RM, Stetler CA, Banks WA. Cynical hostility, depressive symptoms, and the expression of inflammatory risk markers for coronary heart disease. J Behav Med. 2003;26:501–15. doi: 10.1023/a:1026273817984. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 39,
+      "chunk_id": "ae6d3d27-439a-4021-8eaf-4d3aed50f7f5",
+      "cited_text": "Alternatively, and supporting the mitigation pathway, discernible educational gradients in IL-6 were absent among women with greater anger-control, suggesting that anger-control may be protective for women with low education. Women use more support seeking and anger diffusion strategies than men when angry ( 44 ) and our results suggest that low SES women who employ these techniques have a reduced inflammatory load. These findings converge with our previous work showing that educational differences in IL-6 were diminished among those with high psychological well-being ( 13 ). The combined evidence supports the view that psychological resources (i.e., high well-being, high anger-control) may confer biological benefits to individuals with less socioeconomic capital. That this effect was specific to women calls for future work on gender differences in relationships among psychosocial factors and biological mechanisms. Our findings diverge from a prior meta-analysis that documents stronger relationships between anger and cardiovascular outcomes in men than in women ( 23 ). However, few of those studies considered the control and management of anger, which may be especially beneficial for women."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 40,
+      "chunk_id": "7f9ecf0a-5072-42aa-8dc7-f495ec39177d",
+      "cited_text": "Our moderation approach clarified who may be vulnerable or resilient to the pernicious or protective effects of various anger dimensions in the context of SES. The key argument is that those who are educationally disadvantaged are not psychologically equivalent. Rather, they bring different profiles to their experiences, and such differences appear to be meaningfully related to inflammatory outcomes. Additional work needs to address how these relationships are developed and maintained. Such work calls for mediation models, which identify pathways through which socioeconomic and psychosocial factors affect health, one being poor health behaviors ( 37 ). Several effects in these analyses were attenuated to marginal significance ( p < .07) after adjusting for smoking, alcohol consumption and physical activity, indicating that lifestyle factors account for much of the variance in IL-6 and fibrinogen associated with education and anger. These health behaviors may constitute mechanisms through which the interplay of education and anger influence inflammatory outcomes, calling for further inquiry, including in intervention contexts."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 41,
+      "chunk_id": "a480bc7e-6fd1-47d8-ab54-7e7400ba58b3",
+      "cited_text": "Using data from MIDUS (Midlife in the U.S.), the first question was whether education was significantly related to trait anger and anger expression styles. We hypothesized that those with less education would report greater trait anger, anger-out, and anger-in and lower anger-control. Second, we hypothesized that greater trait anger, anger-out, and anger-in and lower anger-control would predict higher levels of IL-6, CRP, and fibrinogen. Regarding integrative models, which were the key focus, we posited two directional effects. The exacerbation pathway predicted that the inverse relationship between educational attainment and inflammatory markers would be strongest among individuals with high trait anger, anger-out, and/or anger-in. Thus, it is the combination of low education and high anger that is expected to predict the highest levels of inflammatory markers. The mitigation pathway, in contrast, predicted that the inverse relationship between education and inflammatory markers would be buffered among individuals who reported high anger-control."
+    },
+    {
+      "source_id": "7467d4bf-cfad-4e62-a50e-4e87e78ed617",
+      "citation_number": 42,
+      "chunk_id": "5533c203-5956-4e6c-a420-b7b02540573b",
+      "cited_text": "The primary objective, however, was to examine the whether individual differences in anger moderated the link between low education and pro-inflammatory profiles, following the hypothesized exacerbation and mitigation pathways. Overall, findings were consistent with predictions. Educational gradients in IL-6 and fibrinogen were most apparent among those with high trait anger, anger-out, and low anger-control. That is, for individuals with a high school education or less, anger-out was associated with higher IL-6 and anger-control predicted lower IL-6 in women. These results support both the exacerbation and mitigation pathways, showing that the relationship between education and inflammation was more pronounced among those with more angry profiles, while the education--inflammation link was attenuated among women with high anger-control. Our results clarify who is most sensitive to psychosocial influences on IL-6 and fibrinogen, and emphasize that specific dimensions of anger may matter more for those in lower social classes."
+    }
+  ]
+}

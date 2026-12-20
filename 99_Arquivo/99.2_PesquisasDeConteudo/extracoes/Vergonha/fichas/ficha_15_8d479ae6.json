@@ -1,0 +1,678 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Budiarto Y, Helmi AF [1].\n- **Exact Full Title:** Shame and Self-Esteem: A Meta-Analysis [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Eur J Psychol* (Europe's Journal of Psychology), 2021 May 31;17(2):131–145 [1, 2]. DOI: 10.5964/ejop.2115 [1]. URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8768475/ (PMCID: PMC8768475; PMID: 35136434) [3, 4].\n- **Study Design:** Systematic review and meta-analysis (random-effects model) with meta-regression (restricted maximum likelihood [REML] method) conducted according to PRISMA guidelines, synthesizing 18 quantitative studies (correlational, cross-sectional, experimental, psychometric, and 1 retrospective/prospective study) [4-8].\n- **Population / Sample:** 18 human studies [4, 9]. The abstract reports \"A total of 578 samples\" [4], whereas the study selection text notes 578 initial potential articles screened [10] and Table 3 details 18 individual study samples ranging from *N* = 70 to *N* = 657 across clinical samples (eating disorders, schizoaffective disorder, sexual abuse, and lesbian, gay, or bisexual [LGB] individuals; *M* age = 11.50 to 36.49 years) and nonclinical samples (*M* age = 13.55 to 34.89 years), including both male and female participants [9, 11, 12].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Measures Evaluated:**\n  - **Shame:** Measured via standardized shame scales targeting self-evaluation in an embarrassing event; studies measuring shyness, embarrassment, vicarious shame, body shame, humiliation, or guilt were excluded [6, 13].\n  - **Self-Esteem:** Measured via standardized self-esteem questionnaires; related constructs such as self-concept, self-efficacy, self-worth, body esteem, collective esteem, and social esteem were excluded [6, 14].\n  - **Moderators:** Sample mean age (continuous), population characteristics (clinical vs. nonclinical), and study quality (adapted 13-item Quality Assessment and Validity Tool for Correlational Studies, scored 0–14 and classified as low [0–4], medium [5–9], or high [10–14]) [14, 15].\n  - **Biomarkers / Brain ROIs / Physiological Parameters / Experimental Tasks:** None were measured or analyzed by the meta-analysis authors.\n- **Own Empirical Findings:**\n  - **Shame–Self-Esteem Correlation:** A statistically significant negative correlation was found between shame and self-esteem, with a random-effects pooled effect size of *r* = −.643 (reported as *r* = −.64 in the abstract), 95% CI [−0.784, −0.502], *Z* = −8.981, *p* < .001 (classified as a large effect size in the abstract and discussion, though noted parenthetically as moderate in the results text) [4, 16-18]. All 18 individual studies exhibited negative correlations (*r* = −.17 to −.98) [9].\n  - **Heterogeneity:** Significant heterogeneity was observed across studies (*I*² = 95.09% [95.093% in the abstract], *Q* = 346.44, *df* = 17, *p* < .001) [4, 11, 16]. Sensitivity analysis of relative weights showed no divergent study weights requiring exclusion, indicating that heterogeneity was not caused by sampling error [13].\n  - **Publication Bias:** Multiple assessments indicated no publication bias: symmetrical funnel plot [19]; Orwin's fail-safe *N* = 1 (number of missing studies needed to shift observed Fisher's *Z* = −0.621 over −0.650 against a trivial criterion of −0.600) [20]; Begg and Mazumdar's rank correlation (Kendall's tau = −.03 [−0.026], *Z* = 0.15, *p* = .439 one-tailed, *p* = .879 two-tailed) [21, 22]; and Egger's regression intercept (*B*₀ = −0.946, 95% CI [−8.581, 6.688], *t* = 0.263, *df* = 16, *p* = .398 one-tailed, *p* = .796 two-tailed) [22]. Duval and Tweedie's Trim and Fill imputed 7 missing studies on the left side, adjusting the point estimate from −0.643 (95% CI [−0.784, −0.502]) to −0.812 (95% CI [−0.962, −0.663], *Q* = 741.736) [17, 23].\n  - **Meta-Regression (REML):**\n    - **Age (Significant Moderator):** Mean age significantly moderated the shame–self-esteem correlation (coefficient = −0.031 [−0.03 in text], *SE* = 0.01, 95% CI [−0.06, −0.01], *Z* = −2.42, *p* = .015 [reported as .02 in text and .002 in abstract]), indicating that as age increases, the negative correlation moves further from zero and strengthens [4, 8, 24, 25].\n    - **Clinical vs. Nonclinical Characteristics (Non-Significant):** Did not moderate the effect size (coefficient = −0.229, *SE* = 0.19, 95% CI [−0.61, 0.15], *Z* = −1.20, *p* = .232) [8, 24].\n    - **Study Quality (Non-Significant):** Did not moderate the effect size (coefficient = 0.276, *SE* = 0.21, 95% CI [−0.13, 0.68], *Z* = 1.33, *p* = .184); 14 studies were rated high quality and 4 medium quality [7, 8, 24].\n    - **Simultaneous Model:** Age, clinical characteristics, and study quality jointly affected the effect size (*Q* = 9.32, *df* = 3, *p* = .03) [8, 24].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Self-Esteem and Psychological Functioning:** Branden (1994) conceptualizes self-esteem as a basic human need reflecting perceived worthiness and competence to cope with daily life; high self-esteem correlates with altruism, compassion, resilience, and adaptability, whereas low self-esteem correlates with depression (Steiger et al., 2014; Johnson & O'Brien, 2013), addiction, and low resilience [26, 27]. Rosenberg (1965, as cited in Gilbert & Procter, 2006) defines self-esteem as self-worth, feasibility, and adequacy [27], and Reilly et al. (2014) note it is shaped by positive or negative self-assessment via social comparison [26].\n- **Shame Conceptualization and Multidimensionality:** Tangney and Dearing (2002) define shame as a strong negative, self-conscious emotion involving global self-evisceration and negative, global, stable self-evaluations [28, 29]. Hejdenberg and Andrews (2011) note that shame can target behavior, physical characteristics, or broader identities [28]. Andrews et al. (2002) distinguish three dimensions: (1) characteristic shyness (personal habits, interpersonal styles, skills), (2) shameful behavior (doing something wrong, saying something stupid, failing in competition), and (3) bodily shame (physical appearance) [28]. Frequent shame experiences can crystallize into trait shame, characterized by crippling feelings of inferiority, despair, helplessness, and an eagerness to hide personal flaws (Andrews et al., 2002) [30, 31]. Fortes and Ferreira (2015) note shame's capacity to cause \"self-break,\" and Franzoni et al. (2013) report that shame can sever body image and induce low self-esteem and guilt [28, 30].\n- **Bidirectional Vulnerability and Social-Self Threat:** Gilbert and Procter (2006) report that low self-esteem increases vulnerability to negative mood states such as shame [27], while Wells et al. (1999) posit that high shame correlates with low self-esteem due to perceived flaws and defects [27]. Elison et al. (2014) link shame experiences to self-esteem fluctuations and chronically low self-esteem [30, 31], and Garofalo et al. (2016) report substantial associations between low self-esteem and both guilt and shame [30]. Gruenewald et al. (2004) demonstrate that socially evaluated poor performance threatens the social self, producing a decline in social self-esteem and an increase in shame [29].\n- **Developmental and Lifespan Trajectories:** A sense of self emerges around age 2 (Lewis, 2000), and self-evaluation against moral and social norms begins around age 3 (Muris & Meesters, 2014) [32]. Experiencing shame requires the cognitive capacity to view oneself as an object of reflection and the social maturity to apply social scripts and behavioral rules (Emde et al., 1987; Lewis et al., 1989) [33]. Children distinguish guilt (moral norm violations) from shame (Ferguson et al., 1991), and the emotion decreases with age (Williams & Bybee, 1994) [32]. De Rubeis and Hollenstein (2009) observed a slight 1-year decline in shame during early adolescence [12]. Across the lifespan, Orth, Robins, and Soto (2010) found that shame declines from adolescence into middle adulthood, reaching its lowest point around age 50 before increasing in old age [33], whereas Orth, Trzesniewski, and Robins (2010) found that self-esteem increases through young and middle adulthood, peaks around ages 60–65, and declines in old age [12, 27].\n- **Clinical vs. Nonclinical Shame:** Dyer et al. (2017) found significantly higher shame levels in clinical samples (dissociative identity disorder [DID], complex trauma, and general mental health) compared to healthy controls [34].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Shame is defined as a strong negative, self-evaluative, and self-conscious emotion characterized by perceptions of global self-devaluation, global self-evisceration, and negative, global, and stable evaluations of the self [28-30]. While Andrews et al. (2002) conceptualize shame multidimensionally (shyness, shameful behavior, and bodily shame) and describe chronic/frequent shame as crystallizing into disabling trait shame [28, 30, 31], the meta-analysis operationalized shame strictly as self-evaluation in an embarrassing event, excluding body shame, trait shame, shyness, embarrassment, vicarious shame, humiliation, and guilt [6, 13].\n- **2. Associated or Derived Emotions:** Shame can elicit feelings of guilt and co-occurs with guilt in relation to low self-esteem [28, 30]. Trait shame involves feelings of despair/hopelessness and helplessness [30, 31]. Shyness and embarrassment are noted as conceptually adjacent constructs [6, 28].\n- **3. Phenomenology & Subjective Pain:** Shame is experienced as an emotionally painful state involving perceived global self-devaluation, \"global self-evisceration,\" and potential \"self-break\" [28, 30]. In its trait form, it is described as especially painful and often crippling/disabling, marked by feelings of inferiority, despair/hopelessness, helplessness, and severance of body image [28, 30, 31].\n- **4. Phases / Temporal Progression:** Frequent experiences of state shame can crystallize over time into trait-like proneness to shame (trait shame) and chronically low self-esteem [30, 31]. Developmentally, shame emerges after children acquire cognitive self-reflection and social maturity [33], declines from adolescence to a nadir around age 50, and rises in old age [33], while the inverse association between shame and self-esteem intensifies with increasing age [4, 25].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Shame is anchored in negative, global, and stable self-evaluations—such as perceiving oneself as \"a bad person\"—and perceptions of personal flaws, defects, and global self-devaluation [27-29]. Self-esteem itself is shaped by positive or negative self-assessments formed through social comparison with others [26].\n- **7. Compensatory Behavioral Patterns:** Trait shame involves an \"eagerness to hide personal flaws\" and a \"willingness to conceal private failure\" [30, 31].\n- **10. Main Triggers:** Social events in which personal status or social rejection is sensed [28]; socially assessed poor performance that threatens the social self [29]; doing something wrong, saying something stupid, or failing in competition [28]; sexual abuse [12]; and stigma (e.g., psychosis stigma, affiliate stigma) [9, 12].\n- **11. Possible Systemic Origins:** Developmental emergence of self-concept (age 2) and understanding of social norms/scripts (age 3) [32, 33]; childhood parentification (cited in Wells et al., 1999) [27]; sexual abuse [12]; and clinical or social stigma contexts (eating disorders, schizoaffective disorder, LGB minority status, and caregiving for children with autism spectrum disorder) [9, 12].\n- **17. Typical Relational Consequences:** Shame is triggered in social contexts involving status threat or rejection [28] and motivates concealment of private failure [31], while self-esteem is identified as essential for productive functioning in interpersonal relationships, workplaces, and education [26].\n- **20. Integrative Psychophysiological Loop:** Only a cognitive-affective/self-evaluative loop is described (no physiological layer is reported in this source): shame produces perceived global self-devaluation and lowers self-esteem, while low self-esteem increases vulnerability to negative emotional states including shame, reinforcing a cycle in which repeated shame experiences crystallize into trait shame and chronically low self-esteem [27, 30, 31].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biomarkers were investigated. Descriptive psychological/clinical associations cited or included in the meta-analysis encompass depression [26, 27], addiction [26], body image disorders [28], dissociative identity disorder (DID), complex trauma, general mental health conditions [34], eating disorders [12], and schizoaffective disorder [12].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **High Unexplained Heterogeneity:** Substantial heterogeneity (*I*² = 95.09%) persisted across the 18 studies even after narrowing the shame construct to exclude body shame and trait shame, and sensitivity analysis confirmed this was not due to sampling error [4, 11, 13].\n- **Language and Construct Exclusions:** Literature screening was restricted to English-language papers [6], excluded overlapping constructs (shyness, embarrassment, vicarious shame, body shame, humiliation, guilt, self-concept, self-efficacy, self-worth) [6, 14], and excluded 6 of 24 otherwise eligible studies because they lacked mean age and clinical/nonclinical demographic data [10].\n- **Quality Deficits in Primary Studies:** Based on the quality assessment (Table 2), 17 of 18 studies were non-prospective, 0 of 18 used probability/random sampling, 0 of 18 addressed outlier management, 7 of 18 lacked anonymity assurance, 5 of 18 sampled from only a single site, and 4 studies were rated medium rather than high quality [7, 35].\n- **Clinical Sample Diversity and Precision:** The clinical category combined heterogeneous populations (eating disorders, schizoaffective disorder, sexual abuse, and LGB samples), which may have interfered with detecting a moderating effect compared to nonclinical samples [12]. Additionally, some individual studies (e.g., Gao et al., 2013 study 2; Simonds et al., 2016) had wide confidence intervals indicating low precision [16].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 6, 8, 9, 12, 13, 14, 15, 16, 18, 19`\n\n🔍 Would you like me to run the same extraction protocol on one of the neurobiology or HPA-axis sources in your notebook next so we can populate the physiological and neural pillars?",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Shame\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "10f79898-462c-4c16-8014-1ebb1bd4191c",
+  "sources_used": [
+    "8d479ae6-3ea9-42bf-b03a-65aad0aaebde"
+  ],
+  "citations": {
+    "1": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "2": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "3": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "4": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "5": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "6": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "7": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "8": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "9": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "10": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "11": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "12": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "13": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "14": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "15": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "16": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "17": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "18": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "19": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "20": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "21": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "22": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "23": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "24": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "25": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "26": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "27": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "28": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "29": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "30": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "31": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "32": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "33": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "34": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+    "35": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde"
+  },
+  "references": [
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 1,
+      "chunk_id": "f810bb7a-6ddf-4ace-845b-4bd6040ae938",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Eur J Psychol . 2021 May 31;17(2):131–145. doi: 10.5964/ejop.2115 Search in PMC Search in PubMed View in NLM Catalog Add to search Shame and Self-Esteem: A Meta-Analysis Yohanes Budiarto Yohanes Budiarto a Faculty of Psychology, Universitas Gadjah Mada, Yogyakarta, Indonesia b Faculty of Psychology, Universitas Tarumanagara, Jakarta, Indonesia Find articles by Yohanes Budiarto a, b, * , Avin Fadilla Helmi Avin Fadilla Helmi a Faculty of Psychology, Universitas Gadjah Mada, Yogyakarta, Indonesia"
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 2,
+      "chunk_id": "db7ed15c-b149-46de-8ccd-f81125d13b31",
+      "cited_text": "Articles from Europe's Journal of Psychology are provided here courtesy of PsychOpen® Leibniz Institute for Psychology Information ACTIONS View on publisher site PDF (929.0 KB) Cite Collections Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC8768475/ Copy RESOURCES Similar articles Cited by other articles Links to NCBI Databases On this page Abstract Method Results Discussion Acknowledgments Biographies References Cite Copy Download .nbib .nbib Format: AMA APA MLA NLM"
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 3,
+      "chunk_id": "b5c3f0e4-68d8-4c8e-99ee-3f129ed7575d",
+      "cited_text": "Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC8768475/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 4,
+      "chunk_id": "880b1360-96ea-4370-8c5a-01de46879c9a",
+      "cited_text": "This is an open-access article distributed under the terms of the Creative Commons Attribution (CC BY) 4.0 License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited. PMC Copyright notice PMCID: PMC8768475 PMID: 35136434 Abstract Scholars agree that shame has many effects related to psychological functioning declines, and one among others is the fluctuation of self-esteem. However, the association between shame and self-esteem requires further studies. Heterogeneity studies due to different measurements, various sample characteristics, and potential missing research findings may result in uncertain conclusions. This study aimed to explore the relationship between shame and self-esteem by meta-analysis to come up with evidence of heterogeneity and publication bias of the study. Eighteen studies from the initial 235 articles involving the term shame and self-esteem were studied using the random-effects model. A total of 578 samples were included in the study. The overall effect size estimate between shame and self-esteem (r = −.64) indicates that shame correlates negatively with self-esteem and is large effect size. The result showed that heterogeneity study was found (I² = 95.093%). The Meta-regression showed that age moderated the relationship between shame and self-esteem (p = .002), while clinical sample characteristics (p = .232) and study quality (p = .184) did not affect the overall effect size."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 5,
+      "chunk_id": "1c69a295-724d-465f-ac59-972192c3290d",
+      "cited_text": "From the description above, the research questions are as follows: 1) \"Does shame correlate with self-esteem?,\" 2) “Do age differences moderate the relationship between shame and self-esteem?\" 3) “Do clinical characteristics moderate the relationship between shame and self-esteem?\" and 4) \"Do quality studies affect the effect size of the study?\" Method Statistical Analysis Comprehensive Meta-Analysis (Version 3.0) software (CMA; Borenstein, Hedges, Higgins, & Rothstein, 2013 ) is used to perform statistical analyses of publication bias, study heterogeneity, and meta-regression. The random-effects model is used to estimate the variance distribution of observed effects sizes given in participants, regions, and methods throughout the study studied ( Borenstein, Hedges, Higgins, & Rothstein, 2010 ). When researchers decide to include a group of studies in a meta-analysis, researchers assume that research has sufficient common sense to synthesize information, but generally, there is no reason that they are “identical” in the sense that the actual effect size is the same in all studies ( Konstantopoulos, 2006 )."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 6,
+      "chunk_id": "27a999a9-52bb-4cf4-bf5d-2a0808b0941f",
+      "cited_text": "Study Search After the research questions were formulated, the next step is to define the eligibility criteria of the study, namely the characteristics that had to be met to be included in the meta-analysis. This study follows the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines ( Liberati et al., 2009 ). Inclusion Criteria and Exclusion Criteria We applied the following standards to screen the data found in databases: English language papers: We limit studies in English, so that understanding of the content of studies is adequate. Samples involving clinical or nonclinical characteristics, as well as the means of age, were retained so that it could be used as a moderator variable when heterogeneity of studies was found. Measurement of shame: Shame was measured with a standard scale. Studies of shame psychometric were also coded. We ensured that the variable shame did not overlap with the concepts of shyness, embarrassment, vicarious shame, body shame, humiliation, and guilt. When found, those terms were excluded from the study. Measurement of self-esteem: Self-esteem was measured using a standardized questionnaire. Any concepts related to self-esteem, such as self-concept, self-efficacy, and self-worth, were excluded from the study. Study design: Selected studies are limited to quantitative studies; however, the design of the studies could vary as prospective studies, cross-sectional experiments and correlations, and psychometrics. We excluded publications that reported only qualitative data, reviews, or theoretical works. Statistical information: only studies showing correlation coefficients between shame and self-esteem, whether found in pilot studies or primary studies, were selected in the analysis. Other information, such as betta weights in the regression study, was converted to the correlation coefficient."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 7,
+      "chunk_id": "ecba1d38-bda0-43f4-b0c2-e4790a5687f5",
+      "cited_text": "<cited_table> Open in a new tab Note . 0–4 = LO; 5–9 = MED; 10–14 = HI. A summary of quality assessments of 18 studies that had been screened showed that 14 studies have high quality and four studies of medium quality. Four studies of medium quality were two studies of Gao, Qin, Qian, and Liu (2013) , Wood, Byrne, Burke, Enache, and Morrison (2017) , and Yelsma, Brown, and Ellison (2002) . The quality of the study medium is due to not fulfilling random sampling criteria, participant anonymity, non-prospective study designs, and sampling from various sites. Fourteen studies reviewed were of high quality ( Feiring, Taska, & Chen, 2002 ; Goss, 2013 ; Greene & Britton, 2013 ; Legate, Weinstein, Ryan, DeHaan, & Ryan, 2019 ; Passanisi, Gervasi, Madonia, Guzzo, & Greco, 2015 ; Pilarska, 2018 ; Reilly et al., 2014 ; Simonds et al., 2016 ; Velotti, Garofalo, Bottazzi, & Caretti, 2017 ; Ward, 2014 ; Woodward, McIlwain, & Mond, 2019 ; Zhou, Wang, & Yi, 2018 ). Of all studies, only a study by Feiring et al. (2002) conducted a retrospective study even though the selection of samples was not random. The majority of studies in this meta-analysis did not conduct random sampling and outlier handling in the analysis. A moderation analysis of the study quality classification was carried out to see its effect on the overall effect size. The moderation analysis was carried out together with age, characteristics of the samples, and quality study by meta-regression. Table 2 summarizes the quality assessment of 18 studies included.",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "STATISTICAL ANALYSIS",
+            "",
+            ""
+          ],
+          [
+            "1. If multiple outcomes were studied, are correlation analyzed?",
+            "0",
+            "1"
+          ],
+          [
+            "2. Were outliers managed?",
+            "0",
+            "1"
+          ],
+          [
+            "Overall Study Validity Rating",
+            "",
+            "TOTAL"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 8,
+      "chunk_id": "e902d667-399b-4b68-ac94-c6fa8c7abb30",
+      "cited_text": "The age, clinical/nonclinical characteristics, and high and low study qualities moderating effect tests are based on the random-effects model with the restricted maximum likelihood model (REML) estimation method. Based on the analysis using a meta-regression test, it can be explained that the regression coefficient for age is equal to − 0.03, which means that every one degree of age equals a decrease in the effect size of 0.03. The p = .02 shows the variable age functions as a moderator in the relationship between shame and self-esteem. Thus, it can be concluded that age moderates the relationship between shame and self-esteem because age is significantly related to effect size. Differences in sample characteristics based on clinical and nonclinical groups do not have a moderating effect on the relationship between shame and self-esteem ( p = .232). The quality of studies that are categorized into high and moderate-quality does not moderate the relationship between shame and self-esteem ( p = .184). Study quality, age, and sample characteristics simultaneously affect the effect size ( p = .03). The summary of the meta-regression is shown in Table 8 ."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 9,
+      "chunk_id": "9d509a54-c534-4a3b-8459-58780a85895e",
+      "cited_text": "Table 3. Summary of Studies in the Meta-Analysis. <cited_table>",
+      "cited_table": {
+        "num_columns": 13,
+        "rows": [
+          [
+            "Study no.",
+            "Study name",
+            "N",
+            "Effect direction",
+            "r",
+            "SE",
+            "Variance",
+            "Fisher's",
+            "95% CI",
+            "SE",
+            "Variance",
+            "M",
+            "Population characteristic"
+          ],
+          [
+            "1",
+            "Feiring et al. (2002)",
+            "137",
+            "Negative",
+            "−.17",
+            ".08",
+            "0.007",
+            "−0.17",
+            "[−0.495,−0.258]",
+            "0.09",
+            "0.007",
+            "11.50",
+            "Clinical"
+          ],
+          [
+            "2",
+            "Gao et al. (2013)",
+            "277",
+            "Negative",
+            "−.36",
+            ".05",
+            "0.003",
+            "−0.38",
+            "[−0.582,−0.103]",
+            "0.06",
+            "0.004",
+            "22.57",
+            "Nonclinical"
+          ],
+          [
+            "3",
+            "Gao et al. (2013)",
+            "70",
+            "Negative",
+            "−.33",
+            ".11",
+            "0.012",
+            "−0.34",
+            "[−0.495,−0.258]",
+            "0.12",
+            "0.015",
+            "20.54",
+            "Nonclinical"
+          ],
+          [
+            "4",
+            "Goss (2013)",
+            "179",
+            "Negative",
+            "−.56",
+            ".05",
+            "0.003",
+            "−0.63",
+            "[−0.620,−0.325]",
+            "0.07",
+            "0.006",
+            "27.20",
+            "Clinical"
+          ],
+          [
+            "5",
+            "Goss (2013)",
+            "180",
+            "Negative",
+            "−.43",
+            ".06",
+            "0.004",
+            "−0.47",
+            "[−0.754,−0.601]",
+            "0.07",
+            "0.006",
+            "27.20",
+            "Clinical"
+          ],
+          [
+            "6",
+            "Greene and Britton (2013)",
+            "657",
+            "Negative",
+            "−.59",
+            ".02",
+            "0.001",
+            "−0.68",
+            "[−0.835,−0.402]",
+            "0.04",
+            "0.002",
+            "34.89",
+            "Nonclinical"
+          ],
+          [
+            "7",
+            "Legate et al. (2019)",
+            "484",
+            "Negative",
+            "−.63",
+            ".03",
+            "0.000",
+            "−0.74",
+            "[−0.784,−0.503]",
+            "0.05",
+            "0.002",
+            "28.40",
+            "Clinical"
+          ],
+          [
+            "8",
+            "Passanisi et al. (2015)",
+            "209",
+            "Negative",
+            "−.57",
+            ".05",
+            "0.002",
+            "−0.65",
+            "[−0.784,−0.511]",
+            "0.07",
+            "0.005",
+            "21.66",
+            "Nonclinical"
+          ],
+          [
+            "9",
+            "Pilarska (2018)",
+            "357",
+            "Negative",
+            "−.33",
+            ".05",
+            "0.002",
+            "−0.34",
+            "[−0.341,−0.002]",
+            "0.05",
+            "0.003",
+            "21.19",
+            "Nonclinical"
+          ],
+          [
+            "10",
+            "Reilly et al. (2014)",
+            "145",
+            "Negative",
+            "−.55",
+            ".06",
+            "0.003",
+            "−0.62",
+            "[−0.783,−0.454]",
+            "0.08",
+            "0.007",
+            "26.01",
+            "Nonclinical"
+          ],
+          [
+            "11",
+            "Simonds et al. (2016)",
+            "85",
+            "Negative",
+            "−.55",
+            ".08",
+            "0.006",
+            "−0.62",
+            "[−0.630,−0.339]",
+            "0.11",
+            "0.012",
+            "13.55",
+            "Nonclinical"
+          ],
+          [
+            "12",
+            "Velotti et al. (2017)",
+            "251",
+            "Negative",
+            "−.51",
+            ".05",
+            "0.002",
+            "−0.56",
+            "[−0.687,−0.438]",
+            "0.06",
+            "0.004",
+            "28.50",
+            "Nonclinical"
+          ],
+          [
+            "13",
+            "Velotti et al. (2017)",
+            "129",
+            "Negative",
+            "−.42",
+            ".07",
+            "0.005",
+            "−0.45",
+            "[−0.622,−0.273]",
+            "0.09",
+            "0.008",
+            "31.00",
+            "Nonclinical"
+          ],
+          [
+            "14",
+            "Ward (2014)",
+            "115",
+            "Negative",
+            "−.68",
+            ".05",
+            "0.003",
+            "−0.83",
+            "[−1.014,−0.644]",
+            "0.09",
+            "0.009",
+            "24.13",
+            "Nonclinical"
+          ],
+          [
+            "15",
+            "Wood et al. (2017)",
+            "79",
+            "Negative",
+            "−.98",
+            ".05",
+            "0.000",
+            "−0.30",
+            "[−2.522,−2.073]",
+            "0.11",
+            "0.013",
+            "36.49",
+            "Clinical"
+          ],
+          [
+            "16",
+            "Woodward et al. (2019)",
+            "403",
+            "Negative",
+            "−.83",
+            ".01",
+            "0.000",
+            "−0.19",
+            "[−0.985,−0.789]",
+            "0.05",
+            "0.003",
+            "23.90",
+            "Nonclinical"
+          ],
+          [
+            "17",
+            "Yelsma et al. (2002)",
+            "185",
+            "Negative",
+            "−.45",
+            ".06",
+            "0.003",
+            "−0.48",
+            "[−0.447,−0.239]",
+            "0.07",
+            "0.005",
+            "21.00",
+            "Nonclinical"
+          ],
+          [
+            "18",
+            "Zhou et al. (2018)",
+            "263",
+            "Negative",
+            "−.48",
+            ".05",
+            "0.002",
+            "−0.52",
+            "[−0.645,−0.401]",
+            "0.06",
+            "0.004",
+            "34.60",
+            "Nonclinical"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 10,
+      "chunk_id": "d3087b1a-69f3-41b8-aaf7-bee985a35288",
+      "cited_text": "Literature searches were conducted on the PsycINFO database, Sage Journals, Scopus, and Proquest. The keywords used in the research were: \"shame,\" \"self-esteem,\" \"self-worth,\" \"shame scale.\" The first step was to screen all 578 potential articles, as displayed in PsycInfo. Three hundred forty-three articles were excluded because quantitative data were not stated. We continued to explore the remaining 235 full articles that explicitly mentioned quantitative information in abstracts and found 217 studies that mention correlation coefficients in the results. We continued to screen for the full article and strictly selected the construct of shame and self-esteem. We excluded 193 studies that did not measure shame referred to in our study. From the selection results, we found 24 study articles that measured both shame and self-esteem and also found the effect size needed. After digging up information that could be the causes of heterogeneity in studies such as population characteristics and means of age, six studies were found that lacked both demographic information. Finally, we had 18 studies from 2002 to 2018, analyzed in the meta-analysis. (see Figure 1 for the flowchart of study selection)."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 11,
+      "chunk_id": "bebef714-83c0-4c61-a102-9c272d0077da",
+      "cited_text": "Open in a new tab a Female participants. b Male participants. Heterogeneity Study Heterogeneity testing of all studies is summarized in Table 4 . I 2 statistics for heterogeneity was 95.09 (95.09%), p < .001, which resulted in the acceptance of alternative hypotheses and showed significant heterogeneity in the studies taken. I 2 shows the amount of variability that cannot be explained by chance. In other words, I 2 index explains the percentage of variability estimate (95.09%) in results across studies that is due to real differences and not due to chance. Also, Q values higher than df indicates heterogeneity."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 12,
+      "chunk_id": "e3573fd3-d7fc-42f7-83f4-50ae0e97a159",
+      "cited_text": "In a prospective study, De Rubeis and Hollenstein (2009) found that, during early adolescence, shame slightly decreased over a period of 1 year. Similarly, self-esteem follows a quadratic life-span trajectory, increasing during young and middle adulthood, peaking at about 60 to 65 years of age, and declining in old age ( Orth, Trzesniewski, et al., 2010 ). This age dynamics influence the quality of shame and self-esteem relationship. In the context of the study sample with clinical and nonclinical characteristics, no moderating effect was found. This finding indicates that the dynamics of shame and self-esteem in both characteristics of the research sample are similar. The clinical samples in this study were various, involving those with an eating disorder ( Goss, 2013 ), schizoaffective disorder ( Wood et al., 2017 ), sexual abuse ( Feiring et al., 2002 ), and lesbian, gay, or bisexual (LGB; Legate et al., 2019 ). These different clinical characteristics may interfere with the moderation effect when comparing to nonclinical samples."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 13,
+      "chunk_id": "6915b6c3-ac6c-4563-82dc-ea48f6f607d4",
+      "cited_text": "In the process of selecting a study, the initial screening has been done so that the variables of shame that are analyzed only involve shame based on self-evaluation in an embarrassing event. Thus, the various measures of shame that are not included in this study include body-shame and trait shame. However, this study still finds heterogeneity in the studies studied. When sensitivity analysis is carried out by looking at relative weight images, there are no different relative weights from the studies analyzed, so that study ejection is not carried out from the analysis. From this, it can be concluded that the occurrence of heterogeneity is not caused by sampling error."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 14,
+      "chunk_id": "183d8cd7-0ed3-4451-999b-2db5cf130abe",
+      "cited_text": "Figure 1. The Study Selection Process for Meta-Analysis Based on PRISMA Flow Diagram. Open in a new tab Shame and esteem-related keywords such as body-shame, body esteem, collective esteem, and social esteem were excluded in the analysis. For descriptive purposes, the researcher noted the years of study, researchers, the source of the article, sample size, characteristics of the sample divided into clinical and nonclinical, and the mean age of the sample. The mean age of participants in the form of continuous data and the distribution of sample characteristics as clinical and nonclinical were used as moderators in the meta-regression analysis."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 15,
+      "chunk_id": "be68ed8d-a24f-4767-9f92-4b8d8ed0c962",
+      "cited_text": "Quality Assessments Quality assessment of the studies in this study was adapted from the Quality Assessment and Validity Tool for Correlational Studies ( Cicolini, Simonetti, & Comparcini, 2014 ). We employed four criteria, which are described in 13 questions to assess the design, sampling techniques, measurements, and statistical analysis of each study we study. The availability of information in the study following the question was given a score of 1 (Yes/reported), and a score of 0 (No/not measured) was given when the information needed in the study was not found. From these 13 questions, the range was 0–14 because there was one question that had a score of 2 (Yes), namely questions related to the reliability of the instruments in the study. Studies were then categorized into three groups based on total scores: low (0–4), medium (5–9), and high (10–14). Table 1 below shows the template of the quality assessment of each study."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 16,
+      "chunk_id": "872051f3-b45e-43ba-8580-983903401fc6",
+      "cited_text": "Table 4. Heterogeneity Test Across Studies. <cited_table> Open in a new tab Figure 2 below summarizes the results of the meta-analysis with 95% Confidence Interval (CI). The analysis carried out in this study was based on the random-effects model due to the non-homogeneous characteristics of the population. In Feiring's study, the horizontal line/CI almost touched the value of 0 so that the p -value (.047) was close to .05. The forest plot shows that study 2 by Gao et al. (2013) and Simonds et al. (2016) have wide plot lines. The plotline indicates a wider CI, which means that the study has low precision. The overall summary information at the 95% confidence interval shows that in the correlation study between shame and self-esteem, the random effect size is − .643 (moderate effect), with Z -value = − 8.981 and p < .001. Based on the effect size value with p < .001, the alternative hypothesis cannot be rejected so that there is a negative correlational relationship between shame and self-esteem.",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "I",
+            "Q",
+            "df",
+            "p"
+          ],
+          [
+            "95.09",
+            "346.44",
+            "17",
+            ".000"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 17,
+      "chunk_id": "14efae25-cb0c-4146-b9d5-c8f287410683",
+      "cited_text": "Duval and Tweedie went more advanced by a method that allowed us to link these missing studies. That is, the researcher determines where the missing study tends to \"disappear,\" then adds it to the analysis, and then recalculates the combined effect. This method is known as Trim and Fill ( Duval & Tweedie, 2000 ). If we refer to Figure 3 , an asymmetrical study of the right side is trimmed to find an unbiased effect (in an iterative procedure) and then fill the plot by re-entering the study trimmed on the left side of the mean effect. This program looks for missing studies based on the random-effects model and looking for studies that are lost only to the left side of the mean effect. This method shows that there are seven missing studies. Based on the random effect model, the estimated points at the 95% confidence interval for the combined study are − 0.643 ( − 0.784, − 0.502). Using Trim and Fill, the estimated imputed points are − 0.812 ( − 0.962, − 0.663). See Table 7 for Duval and Tweedie's Trim and Fill output."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 18,
+      "chunk_id": "e55ff627-c9b8-4e8d-9c89-f6eb92049455",
+      "cited_text": "Figure 4. Regression Plot of Age as a Moderator. Open in a new tab Discussion The meta-analysis results displayed a negative correlation between shame and self-esteem with effect size is different from zero ( r = − .643, p < .001). The random-effects model analysis shows the mean of the distribution of the true effects is 0.643. According to Cohen's classification, it is classified as a large effect size. This finding supports the research hypothesis that there is a relationship between shame and self-esteem."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 19,
+      "chunk_id": "2e4e0555-3d46-4c77-a448-4fc421ef5669",
+      "cited_text": "Based on Funnel Plots in Figure 3 , it appears that the distribution of effects on the standard error forms a \"funnel,\" giving the impression that there are no biases in the analyzed studies, no asymmetrical plot. Figure 3. Funnel Plots of the Observed and Imputed Studies. Open in a new tab The majority of studies with large effects appear towards the top of the graph and tend to cluster near the mean effect size. More small-effect research appears to the bottom of the graph, and because there are more sampling variations in the estimation of effect sizes in studies with small effects, this study will be spread over a range of values."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 20,
+      "chunk_id": "e703553d-a08a-4a52-8119-3f7cf5345689",
+      "cited_text": "Table 5. The Orwin's Fail-Safe N Test. <cited_table> Open in a new tab The mean Fisher's Z in the new study (which is missing) can be a value other than zero, which in this study, was set at 0.00001. Also, the value of the criteria used is the effect size Z instead of the p -value. This means that the Orwin fail-safe N is the number of missing studies, which when added to the analysis, will bring the combined Z value above the specified threshold (currently the upper limit is set at, 0.600). The fail-safe N Orwin numbers obtained is 1. This result means that we need to find 1 study with the mean Fisher's Z value of 0.648 to bring the combined Z value above the value 0.650.",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Orwin's fail-safe",
+            "Criterion"
+          ],
+          [
+            "Fisher's",
+            "−0.621"
+          ],
+          [
+            "The criterion for a trivial Fisher's",
+            "−0.600"
+          ],
+          [
+            "Mean Fisher's",
+            "0.000"
+          ],
+          [
+            "Number of missing studies to bring Fisher's",
+            "1.000"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 21,
+      "chunk_id": "3a0a8b17-fdb2-4e09-878e-1c2926aa7d65",
+      "cited_text": "Bagg and Mazumdar's Rank Correlation The rank correlation test uses the Begg and Mazumdar tests ( Begg & Mazumdar, 1994 ), which involve correlations between effect sizes rank and variances rank, respectively. The result of the analysis shows a value of p = .879, indicating the acceptance of the null hypothesis and showing no publication bias. In this case, Kendall's value b is − 0.026, with p -value 1-tailed (recommended) of .439 or p two-tailed value of .444 based on normal estimated continuity correction, as shown in Table 6 . The estimated value of Kendall's tau rank correlation coefficient shows that the observed outcomes and the corresponding sampling variances are not highly correlated. This finding means that a very low correlation would indicate that the funnel plot is symmetric, which may not show a result of publication bias."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 22,
+      "chunk_id": "54a32c59-eacc-42ac-af32-66c510532984",
+      "cited_text": "Table 6. Rank Correlation Test for Funnel Plot Asymmetry. <cited_table> Open in a new tab Egger's Regression Intercept Egger shows that the bias assessment is based on precision (the opposite of the standard error) to predict standardized effects (effect size divided by standard error). In this equation, the measure of the effect is captured by the slope of the regression line ( B 1 ), while it can be captured by the intercept ( B 0 ). In this study, the intercept ( B 0 ) was −0.946, 95% CI[−8.581, 6.688], with t = 0.263, df = 16. The p 1-tailed value (recommended) was .398, and the p 2-tailed value is .796 indicating no evidence of publication bias.",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Kendall's Tau",
+            "Z",
+            "p"
+          ],
+          [
+            "−.03",
+            "0.15",
+            ".439 (one-tailed)"
+          ],
+          [
+            "",
+            "",
+            ".879 (two-tailed)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 23,
+      "chunk_id": "150e1263-7f93-4200-ac2a-80b4d5ef3010",
+      "cited_text": "Table 7. Duval and Tweedie's Trim and Fill. <cited_table> Open in a new tab Age, Characteristics of Samples, and Quality of Studies as Moderators After heterogeneity of the studies is detected, the next step is to identify the variables and characteristics which cause heterogeneity. Meta-regression analysis is used to estimate the parameter effects with minimum variance. In this study, the age, population characteristics, and study quality are considered as covariates between shame and self-esteem.",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Value",
+            "Studies trimmed",
+            "Point estimate",
+            "LL",
+            "UL",
+            "Q"
+          ],
+          [
+            "Observed values",
+            "",
+            "−0.643",
+            "−0.784",
+            "−0.502",
+            "346.444"
+          ],
+          [
+            "Adjusted values",
+            "7",
+            "−0.812",
+            "−0.962",
+            "−0.663",
+            "741.736"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 24,
+      "chunk_id": "0ad87268-225a-4b37-aae4-78663ac0a606",
+      "cited_text": "Table 8. Moderating Testing (Random Effects, REML Method). | Covariate | Coefficient | SE | 95% CI || Z | p (2-sided) | | ^^ | ^^ | ^^ | LL | UL | ^^ | ^^ | | --- | --- | --- | --- | --- | --- | --- | | Intercept | −0.007 | 0.38 | −0.75 | 0.73 | −0.02 | .985 | | Clinical characteristics | −0.229 | 0.19 | −0.61 | 0.15 | −1.20 | .232 | | Study quality | 0.276 | 0.21 | −0.13 | 0.68 | 1.33 | .184 | | Age | −0.031 | 0.01 | −0.06 | −0.01 | −2.42 | .015 | Open in a new tab Note . Simultaneous test: Q = 9.32, df = 3, p = .03."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 25,
+      "chunk_id": "09e02a21-0c79-41c7-aede-5d5a9581da16",
+      "cited_text": "Apart from the above calculations, a scatter plot can also explain the pattern of the relationship between age as a moderator and the observed effect size. The scatter diagram below illustrates that there is a clear relationship between age as a moderator and the observed effect size. It can be concluded that as age increases, the effect size moves away from 0. This means that the relationship between shame and self-esteem (when other covariates are controlled) gets stronger as we age. Figure 4 shows the regression plot of age as a moderator."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 26,
+      "chunk_id": "9c5d7f13-4145-4bdb-9fbf-4098c2d854af",
+      "cited_text": "Keywords: shame, self-esteem, meta-analysis, meta-regression, publication bias Self-esteem is a psychological trait that is very well known and very well studied and explained by Branden (1994) as a person's belief in their worthiness to be rejoicing and able to cope with and handle everyday life issues. Self-esteem can be determined by positive or negative self-assessment by comparing one with others ( Reilly, Rochlen, & Awad, 2014 ). According to Branden (1994) , self-esteem is a basic human need that is important for the continuation of positive, productive functions of life, such as interpersonal relationships, workplaces, and education. High self-esteem correlates with various positive effects such as altruism, compassion, the ability to deal with change and resilience ( Branden, 1994 ). On the opposite, low self-esteem correlated with depression ( Steiger, Allemand, Robins, & Fend, 2014 ), addiction, and low levels of resilience and competence to overcome life difficulties ( Branden, 1994 )."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 27,
+      "chunk_id": "d5674606-bf78-4de5-906f-c8ab33cc5200",
+      "cited_text": "Rosenberg, 1965, describes self-esteem as a self-related concept that refers to self-worth, feasibility, and adequacy (as cited in Gilbert & Procter, 2006 ). Gilbert and Procter (2006) find that low self-esteem increases an individual's vulnerability to negative mood conditions such as shame. Likewise, Wells, Glickauf-Hughes, and Jones (1999) postulate that high levels of shame are correlated with low self-esteem due to flaws and defects arising from experiences of shame that reflect low self-esteem. This correlation is very important because low self-esteem has been associated with negative mental conditions, such as depression ( Johnson & O'Brien, 2013 ). Within a life-span, self-esteem increases during young and middle adulthood, reaching the highest point at about age 60 to 65, and declining in old age ( Orth, Trzesniewski, & Robins, 2010 )."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 28,
+      "chunk_id": "46d3c6b4-a125-4f96-afbf-fe333417d784",
+      "cited_text": "Shame is generally defined as strong negative emotions characterized by perceptions of the global devaluation of oneself. Tangney and Dearing (2002) define shame as strong negative emotions in which the feeling of global self-evisceration is experienced. Shame is often generated by social events in which a personal status or feeling of rejection is sensed. Shame can refer to various aspects of the self, such as behavior or characteristics of the body, and broader identities ( Hejdenberg & Andrews, 2011 ). In particular, the multidimensional conceptualization of shame has been posited ( Andrews, Qian, & Valentine, 2002 ) to distinguish: 1) characteristic experiences of shyness (i.e., regarding personal habits, various styles with others, and personal skills); 2) experience shameful behavior (doing something wrong, saying something stupid, and failing in competition); and 3) bodily shame (i.e., called shame about one's physical appearance). Shame can cause severance of body image, low self-esteem, and feelings of guilt ( Franzoni et al., 2013 )."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 29,
+      "chunk_id": "47babfa3-9695-4c4b-a4a8-1af8e25ab42c",
+      "cited_text": "Shame, as self-conscious emotion, deals with negative, global, and stable evaluations of the self ( Tangney & Dearing, 2002 ), and it brings impact to the fluctuation of self-esteem. When a person perceives himself as \"a bad person,\" their self-esteem decreases. Usually, feelings of shame happen due to a condition where the personal self is devalued, such as a bad performance socially assessed. Poor performance leads to greater reactions of psychological states indicating a danger to the social self, namely a decline in social self-esteem and an increase in shame ( Gruenewald, Kemeny, Aziz, & Fahey, 2004 )."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 30,
+      "chunk_id": "22e5de97-4e27-46d9-a40e-ea9dfbe63d64",
+      "cited_text": "Shame and Self-Esteem Shame is a self-evaluative emotion that involves concern and attention about oneself. When shame is perceived as an emotionally painful emotion, it may have the power for self-break ( Fortes & Ferreira, 2015 ). When individuals experience shame, the devaluation of self is perceived, and it may lower self-esteem. The frequent feeling of shame can eventually form into a trait of shame. Trait shame, in turn, involves negative feelings that are very painful and often crippling, which involve feelings of inferiority, despair, helplessness, and the eagerness to hide personal flaws ( Andrews et al., 2002 ). Thus, it can be assumed that shame experience is closely related to fluctuations in self-esteem ( Elison, Garofalo, & Velotti, 2014 ). Furthermore, low self-esteem can increase an individual's vulnerability to experience negative emotional states, including shame. Thus, although the direction of their association is unclear, several studies have reported a substantial relationship between low self-esteem and negative emotions, such as guilt and shame ( Garofalo, Holden, Zeigler-Hill, & Vellotti, 2016 )."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 31,
+      "chunk_id": "28d7ca2a-2c0e-4800-b35a-733cb05ab282",
+      "cited_text": "Many shameful experiences can eventually crystallize into a trait-like proneness of shame. Trait shame, in turn, includes an especially painful and often disabling, adverse sensation involving a sense of inferiority, hopelessness, and helplessness, as well as a willingness to conceal private failure ( Andrews et al., 2002 ). Also, shame experiences have been suggested to be closely linked to fluctuations in self-esteem, and many shame experiences might be conceptually linked to chronically low self-esteem rates ( Elison et al., 2014 )."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 32,
+      "chunk_id": "327833ad-6b98-413b-a240-6e5143c6d0d6",
+      "cited_text": "Demographic Dynamics in the Relationship Between Shame and Self-Esteem As the self-concept develops, children begin to sense of self-appears at age two until they get a more stable self-concept ( Lewis, 2000 ). During this development, at about age 3, children start to develop the capacity of self-evaluation related to differences between them and other children and understand morality and social norm ( Muris & Meesters, 2014 ). Children and adolescents seem to have the same differences as adults in determinant factors of guilt and shame. Children, when asked about their understanding of situational determinants of guilt and shame, they state that feelings of guilt are related to violations of moral norms such as property damage or personal reproach ( Ferguson, Stegge, & Damhuis, 1991 ). The emotion decreases with age ( Williams & Bybee, 1994 )."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 33,
+      "chunk_id": "d3d4f028-5a75-4f90-8fc8-caf2028dcf06",
+      "cited_text": "Children are believed to start experience shame only when they have reached the cognitive capacity to understand themselves as objects for reflection and have social maturity to understand and apply social scripts and rules of behavior ( Emde, Johnson, & Easterbrooks, 1987 ; Lewis, Sullivan, Stanger, & Weiss, 1989 ). A cohort-sequential longitudinal study by Orth, Robins, and Soto (2010) found that shame declined from adolescence into middle adulthood, arriving at the lowest point around age 50 years, and then grew old. This variation brings impact to the self-esteem dynamics as shame requires self-evaluation, which in turn, the evaluation impacts self-esteem."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 34,
+      "chunk_id": "4ad74a27-7b22-42a2-bfec-8322ff8b1331",
+      "cited_text": "The dynamic relationship between shame and self-esteem may also be moderated by population trait: clinical and nonclinical populations. Dyer et al. (2017) conducted research comparing clinical samples (Dissociative identity disorder [DID], Complex Trauma and General Mental Health) with a healthy volunteer control group and found that the clinical groups exhibited significantly greater shame than those of nonclinical samples. These clinical traits populations are used as a moderating factor in the relationship between shame and self-esteem."
+    },
+    {
+      "source_id": "8d479ae6-3ea9-42bf-b03a-65aad0aaebde",
+      "citation_number": 35,
+      "chunk_id": "c825e666-79ec-434c-b16f-409de49a379c",
+      "cited_text": "Table 2. Summary of Quality Assessment of Each Study. <cited_table> <cited_table> <cited_table> <cited_table> <cited_table> Open in a new tab Results In this study, the effects size index used is the correlation coefficient. When the correlation coefficient is used as a measurable effect, both Hedges and Olkin and Rosenthal and Rubin recommend the transformation of this effect size to a standard normal metric (using the r -to-Fisher Z transformation). The following Table 3 shows the distribution of research data studied, supplemented by information on the correlation coefficients that have been transformed into Fisher's Z along with their standard errors, variances, Z values, and p -values.",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Standard",
+            "Number of studies",
+            ""
+          ],
+          [
+            "^^",
+            "Yes",
+            "No"
+          ]
+        ]
+      }
+    }
+  ]
+}

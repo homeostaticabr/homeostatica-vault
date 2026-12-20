@@ -1,0 +1,1097 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Hyde J, Carr H, Kelley N, Seneviratne R, Reed C, Parlatini V, Garner M, Solmi M, Rosson S, Cortese S, Brandt V [1-6].\n- **Exact Full Title:** Efficacy of neurostimulation across mental disorders: systematic review and meta-analysis of 208 randomized controlled trials [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Mol Psychiatry*. 2022 Apr 1;27(6):2709–2719. doi: 10.1038/s41380-022-01524-8; PMCID: PMC8973679; PMID: 35365806; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8973679/ [1, 7].\n- **Study Design:** Systematic review and random-effects meta-analysis of randomized, sham-controlled trials (RCTs), registered with PROSPERO (CRD42021250057) and conducted in accordance with PRISMA guidelines [7-10].\n- **Population / Sample:** 208 RCTs (reported in 211 articles) involving human adult participants with a primary diagnosis of a mental health condition established via standardized diagnostic criteria (DSM-III/IV/5, ICD-9/10/11, or other standardized diagnostic tools) [9, 11, 12]. Although the protocol planned to include children and adolescents, all retained trials were conducted in adults [9, 12]. Across the 208 RCTs, conditions comprised major depressive disorder (MDD) or bipolar depressive episodes (*n* = 99), schizophrenia or schizoaffective disorder (*n* = 59), obsessive-compulsive disorder (OCD, *n* = 27), substance use disorder (SUD, *n* = 10), posttraumatic stress disorder (PTSD, *n* = 8), generalized anxiety disorder (GAD, *n* = 5), attention-deficit/hyperactivity disorder (ADHD, *n* = 2), and Tourette's/tic disorders (*n* = 2) [11]. For anxiety and trauma/obsessive-compulsive conditions pooled in continuous meta-analyses: GAD TMS (*K* = 3, *N* = 111) and tDCS (*K* = 2, *N* = 42); PTSD TMS (*K* = 10, *N* = 255); OCD TMS (*K* = 26, *N* = 760) and tDCS (*K* = 2, *N* = 46) [13, 14]. (An overall summed *N* across all 208 RCTs is `[Not reported in source]`; per-outcome *K* and *N* are reported in Tables 1–4 [13-25]).\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Interventions, and Outcomes Measured:**\n  - **Primary Outcome:** Change in core symptom severity from baseline to immediately after the last treatment session, pooled as standardized mean differences (SMD) for continuous scales and as odds ratios (OR) for dichotomous response rates (≥50% score improvement) where continuous data were unavailable [10, 26, 27].\n  - **Secondary Outcomes:** Score changes across four neurocognitive domains—attention/vigilance, executive functioning, processing speed, and working memory—operationalized using the NIMH-MATRICS cognitive test battery framework [9, 26].\n  - **Neurostimulation Parameters Extracted:** Modalities included transcranial magnetic stimulation (TMS: repetitive TMS [rTMS], intermittent and continuous theta-burst stimulation [iTBS, cTBS], synchronized TMS [sTMS]) and transcranial direct current stimulation (tDCS), compared against sham stimulation [7, 10, 19, 28]. Extracted parameters included cortical stimulation site (unilateral left or right dorsolateral prefrontal cortex [LDLPFC, RDLPFC], bilateral DLPFC [BLDLPFC], supplementary motor area [SMA], visual cortex [VC], right parietal cortex, and left temporoparietal junction [TPJ]), frequency (low frequency [LF, ≤1 Hz] vs. high frequency [HF, ≥5 Hz]), stimulation intensity, and number of sessions [10, 27, 29-31].\n  - **Risk of Bias (RoB2):** Approximately 23% of included RCTs were rated at overall high risk of bias (most commonly due to inappropriate analysis [15%] and/or missing data reporting [16%]), 69% had some concerns, and 10% were low risk [32].\n\n- **Empirical Findings for Anxiety and Adjacent Conditions (GAD, PTSD, OCD):**\n  - **GAD — TMS:** Active TMS was significantly superior to sham for reducing GAD core symptoms with a large effect size and no statistically significant heterogeneity (*K* = 3, *N* = 111, SMD = −1.80, 95% CI: −2.60 to −1.00, *Z* = 4.40, *p* < 0.001; *Q* = 5.37, *p* = 0.068, *I*² = 63%) [13, 32]. In sensitivity analysis excluding high-risk-of-bias trials, the effect remained significant (*K* = 2, *N* = 86, SMD = −1.95, 95% CI: −3.11 to −0.80, *Z* = 3.31, *p* = 0.001; *Q* = 4.53, *p* = 0.033, *I*² = 78%) [22]. Each of the three included GAD RCTs used a different protocol—HF-RDLPFC, LF-RDLPFC, and LF right parietal stimulation—with all three reporting significant positive effects [30].\n  - **GAD — tDCS:** Active tDCS was not significantly superior to sham for GAD symptoms (*K* = 2, *N* = 42, SMD = −0.55, 95% CI: −1.17 to 0.07, *Z* = 1.74, *p* = 0.083; *Q* = 0.55, *p* = 0.457, *I*² = 0%; identical in sensitivity analysis) [14, 23, 32].\n  - **PTSD — TMS:** Active TMS significantly reduced PTSD core symptom severity with a large effect size, accompanied by significant heterogeneity (*K* = 10, *N* = 255, SMD = −1.09, 95% CI: −1.61 to −0.57, *Z* = 4.10, *p* < 0.001; *Q* = 42.44, *p* < 0.001, *I*² = 79%; Egger's *t* = 0.59, *p* = 0.572) [13, 32]. This remained significant in sensitivity analysis (*K* = 8, *N* = 225, SMD = −1.03, 95% CI: −1.61 to −0.45, *Z* = 3.47, *p* = 0.001; *I*² = 82%) [22]. Subgroup analyses showed both HF-RDLPFC (10 sessions: *K* = 3, *N* = 73, SMD = −1.32, 95% CI: −2.50 to −0.14, *p* = 0.028; *I*² = 80%) and LF-RDLPFC (10–15 sessions: *K* = 4, *N* = 70, SMD = −0.83, 95% CI: −1.43 to −0.23, *p* = 0.006; *Q* = 4.90, *p* = 0.179, *I*² = 38%) were superior to sham, with LF-RDLPFC showing no significant heterogeneity [20, 29, 33].\n  - **OCD — TMS:** Active TMS significantly reduced OCD symptoms with a medium effect size and significant heterogeneity (*K* = 26, *N* = 760, SMD = −0.66, 95% CI: −0.91 to −0.41, *Z* = 5.10, *p* < 0.001; *Q* = 72.18, *p* < 0.001, *I*² = 65%; Egger's *t* = 3.31, *p* = 0.003) [13, 32]. Sensitivity analysis remained significant (*K* = 18, *N* = 536, SMD = −0.65, 95% CI: −0.95 to −0.36, *p* < 0.001; *I*² = 65%; Egger's *t* = 1.89, *p* = 0.078) [22]. Subgroup analyses demonstrated significant superiority over sham for BLDLPFC (10–20 sessions: *K* = 4, *N* = 87, SMD = −1.10, 95% CI: −1.54 to −0.65, *p* < 0.001; *I*² = 0%), LF-RDLPFC (10–20 sessions: *K* = 4, *N* = 95, SMD = −0.54, 95% CI: −1.00 to −0.18, *p* = 0.005; *I*² = 8%), and LF-SMA (10–25 sessions: *K* = 6, *N* = 183, SMD = −1.24, 95% CI: −2.23 to −0.25, *p* = 0.014; *I*² = 89%), whereas HF-LDLPFC (*K* = 2, *N* = 58, SMD = −0.13, *p* = 0.604) and HF-RDLPFC (*K* = 3, *N* = 99, SMD = −0.65, *p* = 0.124) were non-significant [20, 29, 34].\n  - **OCD — tDCS:** Active tDCS was not significantly superior to sham (*K* = 2, *N* = 46, SMD = −0.37, 95% CI: −0.95 to 0.22, *p* = 0.218; *I*² = 0%) [14, 32].\n\n- **Empirical Findings Across Other Included Disorders & Cognitive Domains:**\n  - **Depression:** TMS significantly reduced depressive symptoms overall (*K* = 76, *N* = 3366, SMD = −0.45, *p* < 0.001; *I*² = 62%; dichotomous response OR = 3.66, 95% CI: 2.38 to 5.63, *p* < 0.001) and in unipolar depression (*K* = 42, *N* = 2336, SMD = −0.60, *p* < 0.001; *I*² = 74%), but not in bipolar depression (*K* = 4, *N* = 145, SMD = −0.20, *p* = 0.209) [13, 18]. tDCS significantly reduced overall depression symptoms (*K* = 9, *N* = 419, SMD = −0.87, *p* = 0.007; *I*² = 88%), though this became non-significant in sensitivity analysis (*K* = 8, *N* = 355, SMD = −0.59, *p* = 0.118) and in the unipolar subgroup (*K* = 5, *N* = 148, SMD = −1.04, *p* = 0.069) [14, 23].\n  - **Schizophrenia:** Both TMS and tDCS significantly reduced negative symptoms (TMS: *K* = 31, *N* = 1266, SMD = −0.49, *p* < 0.001; tDCS: *K* = 7, *N* = 267, SMD = −0.54, *p* = 0.009), total symptoms (TMS: *K* = 29, *N* = 1334, SMD = −0.50, *p* < 0.001; tDCS: *K* = 9, *N* = 386, SMD = −0.63, *p* = 0.002), and auditory hallucinations (TMS: *K* = 16, *N* = 545, SMD = −0.19, *p* = 0.029; tDCS: *K* = 7, *N* = 312, SMD = −0.42, *p* = 0.040), but neither was effective for overall positive symptoms (TMS: *p* = 0.338; tDCS: *p* = 0.237) [14, 15].\n  - **SUD, ADHD, and Tic Disorders:** tDCS significantly reduced SUD symptoms without heterogeneity (*K* = 7, *N* = 224, SMD = −0.73, *p* < 0.001; *I*² = 0%), whereas TMS was non-significant for SUD (*K* = 4, *N* = 100, SMD = −1.46, *p* = 0.128) and ADHD (*K* = 2, *N* = 51, SMD = −0.50, *p* = 0.237) [13, 14]. Two RCTs using inhibitory TMS over the SMA in tic disorders found no positive effects [35].\n  - **Neurocognitive Functioning & Session Duration:** In primary analyses, active TMS was not superior to sham for any cognitive domain, though sensitivity analysis excluding high-risk-of-bias studies showed significant improvement in executive functioning in depression (*K* = 7, *N* = 229, SMD = −0.27, *p* = 0.040) [15, 16, 24, 29, 34]. Active tDCS significantly improved attention (*K* = 6, *N* = 247, SMD = −0.30, *p* = 0.021; *I*² = 19%) and working memory (*K* = 7, *N* = 279, SMD = −0.38, *p* = 0.032; *I*² = 51%) in schizophrenia, with null findings in other domains and in depression [16, 17, 29]. Across disorders, 10–20 TMS sessions were typically most effective, with longer durations not increasing effect sizes [36, 37].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Biophysical & Synaptic Mechanisms of NIBS:** Cited literature indicates that NIBS produces immediate effects on neural excitability as well as longer-lasting after-effects (Cirillo et al., 2017) [28, 38]. During TMS, a brief electrical current through a wire coil generates a magnetic field across the skull, inducing a cortical surface current that depolarizes neurons or their axons and alters neural population activation patterns, most effectively via rTMS or TBS (Klomjai et al., 2015; Hallett, 2000) [28, 38]. tDCS delivers direct electrical currents to targeted cortical areas, with after-effects sharing a neurobiological basis with TMS and likely involving induction of long-term potentiation (LTP)-like plasticity (Liebetanz et al., 2002; Fritsch et al., 2010; Ranieri et al., 2012) [28, 38]. Preclinical rodent and human studies cited by the authors report that direct current stimulation induces AMPA receptor translocation and phosphorylation (Stafford et al., 2018; Martins et al., 2019), GAP-43 expression (Martins et al., 2019), BDNF-dependent synaptic plasticity (Fritsch et al., 2010), hippocampal CA3-CA1 LTP modulation (Ranieri et al., 2012), and activity-dependent LTP/LTD and dendritic effects (Kronberg et al., 2017) [28, 38, 39].\n- **Excitability Imbalances & Circuit Dysfunction Across Disorders:** Mental disorders are broadly cited as involving imbalances in neural excitability (Kuhn & Gallinat, 2013; Zhou et al., 2020) [38, 40]. In depression, HF-LDLPFC rTMS increases activity in the left PFC, a region exhibiting abnormal baseline activity in MDD (Speer et al., 2009; George et al., 1998) [41, 42]. In schizophrenia, dysfunctional PFC activation is linked to negative symptoms and cognitive deficits (Zhou et al., 2015), whereas auditory hallucinations are hypothesized to arise from spontaneous activity in hyperactive temporal regions inadequately inhibited due to prefrontal hypoactivity (Hugdahl, 2015) [31, 43].\n- **Dopaminergic & Cognitive Modulation:** Cited human PET/neuroimaging evidence shows that bifrontal tDCS increases dopamine release in the ventral striatum (Fonteneau et al., 2018), and striatal dopamine activity is hypothesized to support prefrontal higher-order cognition, including working memory updating and attention shifting (Cools, 2011) [36, 44].\n- **Prior Syntheses & Combined-Therapy Context:** Prior meta-analyses reported TMS efficacy in anxiety and trauma-related disorders (Cirillo et al., 2019), PTSD (Kan et al., 2020), and OCD (Perera et al., 2021) [30, 33, 42]. Cited trials also suggest NIBS efficacy can be enhanced when co-initiated with pharmacotherapy (Brunoni et al., 2013), cognitive therapies (Segrave et al., 2014; Kozel et al., 2018), exposure-based therapy (Cobb et al., 2021), or cognitive training (Au et al., 2016; Kronberg et al., 2017), and that anxiety-related disorders benefit from exposure-based techniques (Van Dis et al., 2020) [12, 39, 44-46].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - The source investigates cortical targets modulated by NIBS in adult human RCTs across anxiety and related disorders [11, 29, 30]. In GAD, the three included TMS RCTs targeted the right dorsolateral prefrontal cortex (RDLPFC, using both high-frequency [≥5 Hz] and low-frequency [≤1 Hz] protocols) and the right parietal cortex (low-frequency), with all three cortical targets yielding significant symptom reductions [10, 30]. In PTSD, both HF-RDLPFC and LF-RDLPFC rTMS significantly reduced core symptom severity, with LF-RDLPFC demonstrating a consistent effect without significant heterogeneity [20, 29, 33]. In OCD, significant symptom reductions were observed with bilateral DLPFC (BLDLPFC), LF-RDLPFC, and LF supplementary motor area (LF-SMA) TMS, whereas unilateral HF-LDLPFC and HF-RDLPFC were non-significant [20, 29, 33]. Mechanistically, TMS induces an electrical current on the cortical surface that depolarizes neurons or axons to alter neural population activation patterns, while tDCS applies direct electrical currents to targeted cortical areas to modulate neural excitability imbalances [28, 40].\n\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - While the authors' meta-analyses did not directly measure biochemical outcomes, the source cites preclinical and human mechanistic literature regarding how NIBS (specifically tDCS and TMS) induces neurobiological after-effects [28, 36]. Specifically, cited studies report that direct current stimulation induces LTP-like plasticity involving AMPA receptor translocation and phosphorylation, GAP-43 expression, BDNF-dependent synaptic plasticity, and hippocampal CA3-CA1 LTP modulation in animal/preclinical models [28, 38]. Additionally, cited human evidence indicates that bifrontal tDCS increases dopamine release in the ventral striatum, a pathway hypothesized to support prefrontal-mediated attention shifting and working memory updating [36, 44].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Exclusion of Combined Interventions:** RCTs combining NIBS with concomitant treatments (e.g., pharmacotherapy, cognitive therapies, exposure-based therapy, or cognitive training) were excluded to isolate NIBS effects, which limits applicability given cited evidence that NIBS may be more effective when co-initiated with other interventions [12, 26, 45].\n2. **Uncontrolled Concomitant Medication:** The authors could not control for the effects of concomitant stable medications due to limitations in available data (highlighted particularly for schizophrenia trials where most participants were medicated) [12].\n3. **Small Number of RCTs for Specific Disorders and Modalities:** Insufficient trial numbers precluded subgroup analyses for GAD and ADHD, and fewer than 10 tDCS RCTs were available for any single mental disorder [12-14].\n4. **Inability to Perform Meta-Regression:** Planned meta-regressions could not be conducted because potential regressors were inconsistently reported across studies and fewer than 10 studies per regressor were available [12].\n5. **Absence of Pediatric/Adolescent Data:** Although children and adolescents were eligible per protocol, all retained RCTs were in adults, precluding assessment of developmental differences in efficacy [12].\n6. **No Long-Term Follow-Up Analysis:** Follow-up assessment data were outside the study's scope and not analyzed, preventing evaluation of the durability of NIBS effects [12, 26].\n7. **Significant Between-Study Heterogeneity:** Several primary and subgroup meta-analyses exhibited significant heterogeneity (significant Cochran's Q and high *I*²), requiring cautious interpretation [12, 29, 37, 47].\n8. **Risk of Bias:** Approximately 23% of RCTs were rated at high risk of bias (mainly due to inappropriate analysis and missing data reporting), and 69% had \"some concerns\" (largely due to the absence of prespecified analysis plans) [12, 32].\n9. **Potential Publication Bias:** Funnel plots and Egger's tests indicated possible publication bias in TMS trials for OCD and schizophrenia (and unipolar depression) [12-14].\n10. **Omission of Safety, Tolerability, and Individual Patient Data (IPD):** Data on safety, tolerability, acceptability, and individual-level responder proportions were not extracted or analyzed [12].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17, 18, 19, 20, 21`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Anxiety\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "465ca07a-52ee-4aa1-bcb7-f7f3869f5237",
+  "sources_used": [
+    "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d"
+  ],
+  "citations": {
+    "1": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "2": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "3": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "4": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "5": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "6": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "7": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "8": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "9": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "10": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "11": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "12": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "13": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "14": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "15": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "16": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "17": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "18": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "19": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "20": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "21": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "22": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "23": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "24": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "25": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "26": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "27": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "28": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "29": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "30": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "31": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "32": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "33": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "34": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "35": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "36": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "37": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "38": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "39": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "40": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "41": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "42": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "43": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "44": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "45": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "46": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+    "47": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d"
+  },
+  "references": [
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 1,
+      "chunk_id": "f532e774-04c5-4f5d-9bc1-cbce602eff2b",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC8973679/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Mol Psychiatry . 2022 Apr 1;27(6):2709–2719. doi: 10.1038/s41380-022-01524-8 Search in PMC Search in PubMed View in NLM Catalog Add to search Efficacy of neurostimulation across mental disorders: systematic review and meta-analysis of 208 randomized controlled trials Joshua Hyde"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 2,
+      "chunk_id": "add944f2-3060-419a-bb48-8593b7694d6a",
+      "cited_text": "Joshua Hyde 1 Centre for Innovation in Mental Health, School of Psychology, University of Southampton, Southampton, UK Find articles by Joshua Hyde 1, ✉ , Hannah Carr Hannah Carr 1 Centre for Innovation in Mental Health, School of Psychology, University of Southampton, Southampton, UK Find articles by Hannah Carr 1 , Nicholas Kelley Nicholas Kelley 2 Centre for Research on Self and Identity, School of Psychology, University of Southampton, Southampton, UK Find articles by Nicholas Kelley 2 , Rose Seneviratne"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 3,
+      "chunk_id": "e4ec4c65-37fe-48f2-a4dc-a0aed6826703",
+      "cited_text": "Rose Seneviratne 1 Centre for Innovation in Mental Health, School of Psychology, University of Southampton, Southampton, UK Find articles by Rose Seneviratne 1 , Claire Reed Claire Reed 1 Centre for Innovation in Mental Health, School of Psychology, University of Southampton, Southampton, UK Find articles by Claire Reed 1 , Valeria Parlatini Valeria Parlatini 3 Department of Child and Adolescent Psychiatry, Institute of Psychiatry, Psychology and Neuroscience, King's College London, London, UK Find articles by Valeria Parlatini 3"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 4,
+      "chunk_id": "ee5c96b2-911c-4a41-92b4-938763b00125",
+      "cited_text": ", Matthew Garner Matthew Garner 1 Centre for Innovation in Mental Health, School of Psychology, University of Southampton, Southampton, UK 4 Clinical and Experimental Sciences (CNS and Psychiatry), Faculty of Medicine, University of Southampton, Southampton, UK Find articles by Matthew Garner 1, 4 , Marco Solmi Marco Solmi 5 Department of Psychiatry, University of Ottawa, Ottawa, ON Canada 6 Department of Mental Health, The Ottawa Hospital, Ottawa, ON Canada Find articles by Marco Solmi 5, 6 , Stella Rosson"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 5,
+      "chunk_id": "4165db2f-8d7d-4ca8-945c-8cf56c76a004",
+      "cited_text": "Stella Rosson 7 Department of Mental Health, Azienda AULSS 3 Serenissima, Venice, Italy Find articles by Stella Rosson 7 , Samuele Cortese Samuele Cortese 1 Centre for Innovation in Mental Health, School of Psychology, University of Southampton, Southampton, UK 4 Clinical and Experimental Sciences (CNS and Psychiatry), Faculty of Medicine, University of Southampton, Southampton, UK 8 Solent NHS Trust, Southampton, UK 9 Division of Psychiatry and Applied Psychology, School of Medicine, University of Nottingham, Nottingham, UK 10"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 6,
+      "chunk_id": "ea57ba7a-1517-45ef-b459-fd0b17c76296",
+      "cited_text": "Hassenfeld Children's Hospital at NYU Langone, New York University Child Study Center, New York, NY USA Find articles by Samuele Cortese 1, 4, 8, 9, 10, # , Valerie Brandt Valerie Brandt 1 Centre for Innovation in Mental Health, School of Psychology, University of Southampton, Southampton, UK Find articles by Valerie Brandt 1, # Author information Article notes Copyright and License information 1 Centre for Innovation in Mental Health, School of Psychology, University of Southampton, Southampton, UK 2 Centre for Research on Self and Identity, School of Psychology, University of Southampton, Southampton, UK 3"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 7,
+      "chunk_id": "5b8c60a0-9824-440c-b789-2c0f26a5d24e",
+      "cited_text": "PMC Copyright notice PMCID: PMC8973679 PMID: 35365806 Abstract Non-invasive brain stimulation (NIBS), including transcranial magnetic stimulation (TMS), and transcranial direct current stimulation (tDCS), is a potentially effective treatment strategy for a number of mental conditions. However, no quantitative evidence synthesis of randomized controlled trials (RCTs) of TMS or tDCS using the same criteria including several mental conditions is available. Based on 208 RCTs identified in a systematic review, we conducted a series of random effects meta-analyses to assess the efficacy of NIBS, compared to sham, for core symptoms and cognitive functioning within a broad range of mental conditions. Outcomes included changes in core symptom severity and cognitive functioning from pre- to post-treatment. We found significant positive effects for several outcomes without significant heterogeneity including TMS for symptoms of generalized anxiety disorder (SMD = −1.8 (95% CI: −2.6 to −1), and tDCS for symptoms of substance use disorder (−0.73, −1.00 to −0.46). There was also significant effects for TMS in obsessive-compulsive disorder (−0.66, −0.91 to −0.41) and unipolar depression symptoms (−0.60, −0.78 to −0.42) but with significant heterogeneity. However, subgroup analyses based on stimulation site and number of treatment sessions revealed evidence of positive effects, without significant heterogeneity, for specific TMS stimulation protocols. For neurocognitive outcomes, there was only significant evidence, without significant heterogeneity, for tDCS for improving attention (−0.3, −0.55 to −0.05) and working memory (−0.38, −0.74 to −0.03) in individuals with schizophrenia. We concluded that TMS and tDCS can benefit individuals with a variety of mental conditions, significantly improving clinical dimensions, including cognitive deficits in schizophrenia which are poorly responsive to pharmacotherapy."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 8,
+      "chunk_id": "2fef546f-8ecd-49f7-9675-6fcf45b4d992",
+      "cited_text": "Methods The study was registered with PROSPERO (number CRD42021250057), and followed PRISMA guidelines [ 15 ]. Search strategy and selection process PubMed, OVID, and Web of Knowledge databases were systematically searched, from inception until April 26th 2021, with no language/document type restrictions. We used the Pubmed search syntax “(random*) AND (“TMS” OR rTMS OR tDCS OR TMS)” combined with a list of ICD-11 mental health conditions, adapted for each database (see Supplementary Materials for full list of search terms). References of each relevant retrieved meta-analysis were hand-searched for additional eligible studies. All reports were screened for eligibility by two independent screeners. Conflicts were resolved by discussion with a senior author."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 9,
+      "chunk_id": "6f3cfa6b-a61d-4189-adbd-6d5439974b33",
+      "cited_text": "Inclusion criteria Studies were included if they met the following criteria: (1) randomized, sham-controlled trials using TMS and/or tDCS, (2) including children and/or adults with a primary diagnosis of a mental health condition using standardized diagnostic criteria (DSM-III/IV/5, ICD-9/10/11 or based on other standardized diagnostic tools), and (3) using standardized scales assessing core symptom severity and/or tasks measuring cognitive functioning (executive function, attention/vigilance, processing speed, and working memory)."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 10,
+      "chunk_id": "c07d2b9d-a6d3-4b35-a27b-13007b26ebb4",
+      "cited_text": "Risk of bias assessment Risk of bias was assessed independently by two investigators with the Cochrane risk of bias for randomized trials version 2 (RoB2) assessment tool [ 19 ]. Items include whether the allocation sequence was random, whether participants or experimenters were aware of their assigned intervention, whether an appropriate analysis was planned and used, and whether the results may have been biased by missing data. Statistical analysis All analyses were conducted using Comprehensive Meta-Analysis software, version 3 [ 20 ], when two or more eligible TMS/tDCS RCTs on the same outcome were available. Data were grouped by disorder, stimulation technique (TMS/tDCS), and outcome (symptoms/cognitive domain); and pooled using random effects models based on standardized mean difference (SMD). SMD values of 0.2–0.5 were considered small, values of 0.5–0.8 medium, and values >0.8 were considered large, according to the commonly reported thresholds by Cohen (even though Cohen himself urged caution in this interpretation) [ 21 ]. Heterogeneity was assessed with Cochran's Q test and the I 2 statistic, which estimate the presence of significant heterogeneity, and the proportion of total variability due to between-study heterogeneity, respectively. Publication bias was assessed visually via funnel plots and quantitatively with the Egger's test where at least ten studies were available. To examine sources of heterogeneity in core symptom severity outcomes among TMS trials, subgroup analyses were conducted based on: (a) stimulation technique, (b) stimulation site, (c) stimulation frequency, and (d) number of sessions. For subgroup analyses, rTMS at frequencies ≤1 Hz was defined as low frequency (LF), and rTMS at frequencies ≥5 Hz was defined as high frequency (HF). Where applicable, cTBS was grouped with LF rTMS and iTBS was grouped with HF rTMS due to the small number of available TBS trials. Sensitivity analyses were conducted excluding studies with a risk of bias assessment rated as “high”."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 11,
+      "chunk_id": "f626244a-7f14-4f93-8b76-aaa951a08cff",
+      "cited_text": "Post hoc analyses and changes to the pre-registred protocol are reported in the Supplementary Materials . Results The systematic search yielded 3592 references from databases and 27 articles from bibliographies. After screening, 208 RCTs reported in 211 articles were included (Fig. 1 ; study characteristics in Supplementary Table 1 ). The majority investigated current depressive episodes in patients with major depressive disorder (MDD) or bipolar disorder ( n = 99), and schizophrenia or schizoaffective disorder ( n = 59), followed by obsessive-compulsive disorder (OCD, n = 27), substance use disorder (SUD, n = 10), posttraumatic stress disorder (PTSD, n = 8), generalized anxiety disorder (GAD, n = 5), attention-deficit/hyperactivity disorder (ADHD, n = 2), and tourettes/tic disorders ( n = 2). For schizophrenia, data were available to assess the efficacy on positive, negative, and total core symptoms, as well as auditory hallucinations. The full list of included and excluded references (with reasons) are reported in the Supplementary Materials ."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 12,
+      "chunk_id": "149c3281-b71c-40fc-b416-3ae6b26ee4be",
+      "cited_text": "Strengths and limitations Strengths of the current meta-analysis are the comprehensive search strategy, no limitations in language or type of document, the inclusion of unpublished infomation/data gathered by study authors, and inclusion of the most rigorous study design (RCT) only. The overall quality of included RCTs was also good. Although many RCTs were of “some concerns” according to the RoB2, this was due largely to a lack of a prespecified analysis plan rather than issues with RCT design. Another strength is the exploration of subgroups based on stimulation site and number of sessions, which allowed for identification of particularly strong treatment paradigms. Furthermore, only studies with formally diagnosed patients and those involving NIBS as a monotherapy or augmentation of stable treatment were retained, thus avoiding heterogeneity related to different diagnostic methods and confounding effects of additional therapies. However, although the effects of each treatment are difficult to disentangle in combined trials, previous studies have shown that NIBS can be more effective when co-initiated with other treatments such as pharmacotherapy [ 76 ], cognitive therapies [ 77 , 78 ], exposure-based therapy [ 79 ] or cognitive training [ 64 , 65 ]. Thus, our analysis was also limited by the exclusion of combined trials. We suggest that future RCTs should consider neurotherapies combined with other strategies, particularly in individuals with anxiety-related disorders, who can benefit from exposure-based techniques [ 80 ] and in those with ADHD, who can benefit from cognitive training in terms of improvement in some executive functions [ 81 ]. Furthermore, it should be noted that, given the nature of available data, we could not control for the effect of concomitant medication. Therefore, our results should be interpreted with caution, especially in relation to trials in individuals with schizophrenia, in which the majority of patients were medicated during the course of neurotherapy. Our meta-analysis was also limited by the small number of available RCTs for some disorders and stimulation types. For example, no subgroup analyses could be run within ADHD or GAD due to a lack of studies, and fewer than 10 tDCS RCTs were available for any mental disorder. Furthermore, as it is recommended to conduct meta-regression analyses with at least ten studies per regressor [ 82 ], and data on potential regressors were not consistently reported across studies, it was not possible to explore the planned regressors. We also planned to include RCTs in children/adolescents however, all the retained studies were in adults, which prevented us from assessing possible developmental differences in efficacy. We also could not examine the longer term effects of NIBS as data from follow-up periods were not analyzed. Additionally, funnel plots showed the possibility of some publication bias in the results regarding TMS in patients with OCD and schizophrenia. Finally, for the present report, our primary analysis was based on standardized mean difference as this was calculable from data provided by the majority of included studies. We did not plan to extract any data pertaining to NIBS safety, tolerability or individual patient responses as this was beyond the scope of the present study. Both TMS and tDCS have been widely reported as safe techniques with minimal adverse effects [ 83 , 84 ], and as such the focus of this study was on efficacy. However, future studies should consider analysis of individual patient data as this would provide a reliable assessment of the percentage of responders and the acceptability of NIBS across mental disorders."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 13,
+      "chunk_id": "a6736095-ce13-410d-a334-3872cfe95751",
+      "cited_text": "Table 1. Summary of the meta-analyses results: core symptoms severity—continuous outcomes. <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Heterogeneity",
+            "",
+            "",
+            "Egger's test",
+            ""
+          ],
+          [
+            "^^",
+            "K",
+            "N",
+            "SMD (95% CI)",
+            "Z",
+            "p",
+            "Q",
+            "p",
+            "I",
+            "t",
+            "P"
+          ],
+          [
+            "Core symptom severity",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 14,
+      "chunk_id": "ee83a217-b4f1-40f0-84ae-0ec106a6ecd8",
+      "cited_text": "<cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "Schizophrenia",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Positive symptoms",
+            "33",
+            "1474",
+            "−0.11 (−0.33 to 0.11)",
+            "0.96",
+            "0.338",
+            "153.20",
+            "<0.001",
+            "77",
+            "2.27",
+            "0.029"
+          ],
+          [
+            "Negative symptoms",
+            "31",
+            "1266",
+            "−0.49 (−0.73 to −0.26)",
+            "4.07",
+            "<0.001",
+            "133.98",
+            "<0.001",
+            "78",
+            "2.45",
+            "0.020"
+          ],
+          [
+            "Total symptoms",
+            "29",
+            "1334",
+            "−0.50 (−0.66 to −0.33)",
+            "5.81",
+            "<0.001",
+            "58.67",
+            "<0.001",
+            "52",
+            "2.42",
+            "0.022"
+          ],
+          [
+            "Auditory hallucinations",
+            "16",
+            "545",
+            "−0.19 (−0.36 to −0.02)",
+            "2.19",
+            "0.029",
+            "12.62",
+            "0.632",
+            "0",
+            "2.64",
+            "0.020"
+          ],
+          [
+            "SUD",
+            "4",
+            "100",
+            "−1.46 (−3.35 to 0.42)",
+            "1.52",
+            "0.128",
+            "49.44",
+            "<0.001",
+            "92",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 15,
+      "chunk_id": "d3a2c70b-7f8b-4e8c-866d-2f1092fc41ad",
+      "cited_text": "<cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "Schizophrenia",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Positive symptoms",
+            "8",
+            "367",
+            "−0.12 (−0.33 to 0.08)",
+            "1.18",
+            "0.237",
+            "3.59",
+            "0.826",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "Negative symptoms",
+            "7",
+            "267",
+            "−0.54 (−0.95 to −0.14)",
+            "2.61",
+            "0.009",
+            "14.98",
+            "0.020",
+            "60",
+            "",
+            ""
+          ],
+          [
+            "Total symptoms",
+            "9",
+            "386",
+            "−0.63 (−1.03 to −0.23)",
+            "3.10",
+            "0.002",
+            "26.14",
+            "0.001",
+            "69",
+            "",
+            ""
+          ],
+          [
+            "Auditory hallucinations",
+            "7",
+            "312",
+            "−0.42 (−0.81 to −0.02)",
+            "2.06",
+            "0.040",
+            "16.50",
+            "0.011",
+            "64",
+            "",
+            ""
+          ],
+          [
+            "SUD",
+            "7",
+            "224",
+            "−0.73 (−1.00 to −0.46)",
+            "5.29",
+            "<0.001",
+            "2.95",
+            "0.815",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "Cognitive functioning",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "TMS",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 16,
+      "chunk_id": "a42448d3-c2b6-45ad-a926-a5fd47bc7275",
+      "cited_text": "<cited_table> <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "Processing speed",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Depression",
+            "7",
+            "276",
+            "0.07 (−0.17 to 0.31)",
+            "0.59",
+            "0.553",
+            "4.71",
+            "0.582",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "Schizophrenia",
+            "5",
+            "168",
+            "−0.26 (−0.57 to 0.04)",
+            "1.70",
+            "0.090",
+            "1.84",
+            "0.765",
+            "0",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 17,
+      "chunk_id": "9d593661-4316-45a2-8ffa-3965cac2ff85",
+      "cited_text": "<cited_table> <cited_table> Open in a new tab K number of studies included, N overall number of participants, SMD standardized mean difference, ADHD attention deficit hyperactivity disorder, GAD Generalized Anxiety Disorder, OCD obsessive-compulsive disorder, PTSD Posttraumatic stress disorder, SUD substance use disorders, TMS transcranial magnetic stimulation, tDCS transcranial direct current stimulation.",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "Processing speed",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Depression",
+            "3",
+            "123",
+            "0.05 (−0.31 to 0.41)",
+            "0.29",
+            "0.771",
+            "1.34",
+            "0.512",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "Schizophrenia",
+            "7",
+            "261",
+            "−0.38 (−0.78 to 0.18)",
+            "1.87",
+            "0.061",
+            "14.23",
+            "0.027",
+            "58",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 18,
+      "chunk_id": "ab0d61d3-fadf-4c67-9fc5-32654a5b6aac",
+      "cited_text": "Meta-analyses results-efficacy on core symptoms-dicothomous outcomes Pooled odds ratios for depression response rates showed that there were significantly more responders to active TMS than sham (Table 2 ). Table 2. Summary of dichotomous outcomes TMS depression meta-analyses results. | | | | | | | Heterogeneity ||| Egger's test || <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "^^",
+            "K",
+            "N",
+            "OR (95% CI)",
+            "Z",
+            "p",
+            "Q",
+            "P",
+            "I",
+            "t",
+            "P"
+          ],
+          [
+            "Overall",
+            "25",
+            "1326",
+            "3.66 (2.38 to 5.63)",
+            "5.90",
+            "<0.001",
+            "42.94",
+            "0.010",
+            "44",
+            "2.66",
+            "0.014"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 19,
+      "chunk_id": "6bca5ba3-5843-4f1d-a5cb-9021bb81aa5f",
+      "cited_text": "Table 3. Summary subgroup meta-analyses: core symptoms, continuous outcome, TMS. <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 12,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Heterogeneity",
+            "",
+            "",
+            "Egger's test",
+            ""
+          ],
+          [
+            "^^",
+            "N Sess",
+            "K",
+            "N",
+            "SMD (95% CI)",
+            "Z",
+            "p",
+            "Q",
+            "P",
+            "I",
+            "t",
+            "P"
+          ],
+          [
+            "Depression unipolar",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 20,
+      "chunk_id": "877d53ee-026d-4096-820f-a6a03522077b",
+      "cited_text": "<cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 12,
+        "rows": [
+          [
+            "Bipolar",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HF-LDLPFC",
+            "",
+            "3",
+            "99",
+            "−0.28 (−0.67 to 0.11)",
+            "1.43",
+            "0.154",
+            "1.37",
+            "0.504",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "OCD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 21,
+      "chunk_id": "59a34046-43ea-4aee-8f5f-3b2a91d34542",
+      "cited_text": "<cited_table> Open in a new tab K number of studies included, N overall number of participants, SMD standardized mean difference, OCD obsessive-compulsive disorder, PTSD Posttraumatic stress disorder, TMS transcranial magnetic stimulation, sTMS synchronized TMS, BLDLPFC dorsolateral prefrontal cortex, LDLPFC left dorsolateral prefrontal cortex, RDLPFC right dorsolateral prefrontal cortex, SMA supplementary motor area, HF high-frequency stimulation (≥5 Hz), LF low-frequency stimulation (≤1 Hz).",
+      "cited_table": {
+        "num_columns": 12,
+        "rows": [
+          [
+            "Stimulation type",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BLDLPFC",
+            "",
+            "3",
+            "77",
+            "0.06 (−0.39 to 0.50)",
+            "0.24",
+            "0.811",
+            "1.36",
+            "0.507",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "HF-LDLPFC",
+            "5–40",
+            "19",
+            "1029",
+            "−0.61 (−0.92 to −0.30)",
+            "3.86",
+            "<0.001",
+            "96.74",
+            "<0.001",
+            "81",
+            "3.06",
+            "0.007"
+          ],
+          [
+            "",
+            "5",
+            "3",
+            "107",
+            "−0.23 (−0.61 to 0.16)",
+            "1.16",
+            "0.244",
+            "1.00",
+            "0.605",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "",
+            "10",
+            "2",
+            "139",
+            "−0.11 (−0.46 to 0.24)",
+            "0.62",
+            "0.537",
+            "1.00",
+            "0.318",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "",
+            "15",
+            "5",
+            "284",
+            "−0.83 (−1.42 to −0.25)",
+            "2.79",
+            "0.005",
+            "17.07",
+            "0.002",
+            "77",
+            "",
+            ""
+          ],
+          [
+            "",
+            "20",
+            "6",
+            "319",
+            "−1.12 (−1.99 to −0.25)",
+            "2.52",
+            "0.012",
+            "60.44",
+            "<0.001",
+            "92",
+            "",
+            ""
+          ],
+          [
+            "",
+            "40",
+            "3",
+            "185",
+            "−0.10 (−0.39 to 0.19)",
+            "0.68",
+            "0.495",
+            "0.23",
+            "0.892",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "LF-LDLPFC",
+            "10",
+            "2",
+            "43",
+            "−0.32 (0.92 to 0.29)",
+            "1.02",
+            "0.307",
+            "0.81",
+            "0.368",
+            "0",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 22,
+      "chunk_id": "675a33b6-9851-452f-ab17-98fa09f5619f",
+      "cited_text": "Table 4. Sensitivity analyses of continuous outcome primary meta-analyses results. <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Heterogeneity",
+            "",
+            "",
+            "Egger's test",
+            ""
+          ],
+          [
+            "^^",
+            "K",
+            "N",
+            "SMD (95% CI)",
+            "Z",
+            "p",
+            "Q",
+            "p",
+            "I",
+            "t",
+            "P"
+          ],
+          [
+            "Core symptom severity",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 23,
+      "chunk_id": "ac91ab88-86b9-4255-92e3-93e66cf885ec",
+      "cited_text": "<cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "TDCS",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Depression",
+            "8",
+            "355",
+            "−0.59 (−1.32 to 0.15)",
+            "1.56",
+            "0.118",
+            "72.33",
+            "<0.001",
+            "90",
+            "",
+            ""
+          ],
+          [
+            "GAD",
+            "2",
+            "42",
+            "−0.55 (−1.17 to 0.07)",
+            "1.74",
+            "0.083",
+            "0.55",
+            "0.457",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "OCD",
+            "2",
+            "46",
+            "−0.37 (−0.95 to 0.22)",
+            "1.23",
+            "0.218",
+            "0.003",
+            "0.953",
+            "0",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 24,
+      "chunk_id": "415294b1-dba2-437b-9a3f-c6166a7e48cc",
+      "cited_text": "<cited_table> <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "Attention",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Depression",
+            "2",
+            "62",
+            "−0.05 (−0.45 to 0.56)",
+            "0.21",
+            "0.837",
+            "0.37",
+            "0.545",
+            "0",
+            "",
+            ""
+          ],
+          [
+            "Schizophrenia",
+            "2",
+            "101",
+            "0.03 (−0.39 to 0.44)",
+            "0.12",
+            "0.906",
+            "1.13",
+            "0.288",
+            "11",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 25,
+      "chunk_id": "9804c638-fa12-4381-8b4b-116c121f3b82",
+      "cited_text": "<cited_table> <cited_table> <cited_table> <cited_table> Open in a new tab",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "Attention",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Schizophrenia",
+            "6",
+            "247",
+            "−0.30 (−0.55 to −0.05)",
+            "−2.31",
+            "0.021",
+            "6.15",
+            "0.292",
+            "19",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 26,
+      "chunk_id": "765373d9-f3f5-4ef8-8eb8-4832bdb2baa4",
+      "cited_text": "Studies were excluded if: (1) data for core symptom severity or cognitive functioning were unavailable, (2) patients were in remission, (3) there was another concomitant intervention (e.g., pharmacotherapy/cognitive training), and (4) a crossover design was used and data for the first phase was not available. Outcomes Change in core symptom severity in each mental disorder was the primary outcome. Secondary outcomes were score changes in standard cognitive functioning tasks. Change was defined as the difference in scores between baseline and after the last treatment session. Four neurocognitive domains (attention/vigilance, executive functioning, processing speed, and working memory) were chosen, and associated tasks/constructs were defined based on guidelines from the MATRICS cognitive test battery for schizophrenia [ 16 ], as in previous analyses of neurostimulation for cognitive enhancement [ 17 , 18 ]. Data for follow-up assessments were beyond the scope of the present paper."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 27,
+      "chunk_id": "701bce56-2400-4551-8f3d-62ed6c6d9082",
+      "cited_text": "Data extraction Data were extracted by JH and independently checked by HC, RS, and VP Where outcome data were not available, corresponding authors were systematically contacted. Wherever available, data were extracted as baseline and endpoint means and standard deviations, or mean change scores and standard deviations. Where continuous outcome data were not available, response rates (≥50% score improvement) were extracted and pooled separately. Other extracted information included: participant demographics/baseline characteristics and intervention parameters, i.e., stimulation site, intensity/frequency, and number of sessions."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 28,
+      "chunk_id": "e2a9a8d8-5de2-4ed8-bcd8-ce73f91876ed",
+      "cited_text": "Subject terms: Addiction, ADHD, Depression, Schizophrenia, Psychiatric disorders Introduction Mental ill-health affects more than 1 billion people globally and causes ~19% of years lived with disability [ 1 ], with numbers rising following the outbreak of Covid-19 [ 2 – 4 ]. Non-invasive brain stimulation (NIBS) has been proposed as an intervention strategy for mental disorders. NIBS has immediate effects on neural excitability but also after effects [ 5 ], which makes it a potentially suitable therapeutic tool for mental disorders. NIBS encompasses transcranial magnetic stimulation (TMS) and transcranial direct current stimulation (tDCS). During TMS, a brief electrical current flows through a wire coil, creating a magnet field that passes through the skull and induces a current on the surface of the cortex, depolarizing neurons or their axons [ 6 ]. This leads to alterations in the activation patterns of neural populations and can be most effectively achieved using repetitive TMS (rTMS) or theta-burst stimulation (TBS). tDCS is another non-invasive neurostimulation method that uses direct electrical currents to stimulate a targeted cortical area. The neurobiological basis for the longer lasting effects of tDCS is similar to the one found in TMS [ 7 – 9 ], and likely involves inducing long-term potentiation (LTP)-like plasticity [ 10 , 11 ]."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 29,
+      "chunk_id": "9e3dccd8-e1b2-4bf9-9d3a-b691febbe6f1",
+      "cited_text": "Meta-analyses results-efficacy on cognitive functioning We found that active TMS was not superior to sham for cognitive enhancement in any mental condition. tDCS significantly enhanced attention and working memory in patients with schizophrenia (Table 1 ; Supplementary Figs. 29 – 44 ). A number of analyses were characterized by significant heterogeneity (significant Q test, Tables 1 , 2 ). Subgroup analyses for TMS trials of core symptoms Stimulation site and frequency Across disorders, the most common TMS stimulation site was the unilateral left (L) or right (R) dorsolateral prefrontal cortex (DLPFC) or bilateral DLPFC. For unipolar depression, BLDLPFC and HF-LDLPFC TMS were superior to sham. For OCD, BLDLPFC, LF-RDLPFC and LF supplementary motor area (LF-SMA) TMS were each superior to sham. For PTSD, HF-RDLPFC, and LF-RDLPFC TMS were superior to sham. For schizophrenia negative symptoms HF-LDLPFC was superior to sham (Table 3 )."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 30,
+      "chunk_id": "170f39cf-f95f-4bb7-a258-11555af9db36",
+      "cited_text": "In line with previous evidence synthesis [ 22 ], TMS significantly reduced GAD symptoms, with a large effect size and no significant heterogeneity. However, only three RCTs were available for analysis. Each study utilized a different stimulation protocol, with high-frequency right DLPFC (HF-R), low-frequency right DLPFC (LF-R), and low-frequency right parietal stimulation, all producing significant positive effects. Therefore, despite this positive finding, more studies are needed to better understand the therapeutic mechanisms and optimal treatment parameters of NIBS for GAD."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 31,
+      "chunk_id": "81b8714c-7131-436e-95c9-74b4e8f35d0f",
+      "cited_text": "In patients with schizophrenia, NIBS did not appear effective for reducing overall positive symptoms. Negative symptoms were significantly improved by both TMS and tDCS protocols with a medium effect size. However, these results were characterized by high heterogeneity and therefore some caution is warranted when interpreting the results of NIBS on negative symptoms in schizophrenia. For auditory hallucinations, tDCS yielded a small positive effect but with high heterogeneity and TMS yielded a negligible but homogenous positive effect. These findings were similar to a previous study found that TMS was effective for auditory hallucinations but not overall positive symptoms, which could even worsen [ 35 ]. The most common cortical targets for schizophrenia are the left DLPFC and the left temporoparietal junction (TPJ). Dysfunctional PFC activation has been associated with negative symptoms and cognitive deficits [ 36 ], and auditory hallucinations are thought to originate from spontaneous activity in hyperactive temporal regions, which is not adequately inhibited due to prefrontal hypoactivity [ 37 ]. Accordingly, our subgroup analyses showed that TMS protocols targeting hallucinations typically employed low-frequency stimulation over the left TPJ [ 38 – 45 ], while those targeting negative symptoms commonly used HF-LDLPFC stimulation [ 46 – 50 ]. Typically, tDCS protocols positioned the anode to excite neural activity in the left DLPFC and the cathode to inhibit neural activity in the left TPJ, which allowed both negative symptoms and hallucinations to be targeted [ 51 – 55 ]. In summary, it appears that neurostimulation could be used in patients with schizophrenia, especially for negative symptoms."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 32,
+      "chunk_id": "02f3c996-df6e-40ac-8ae4-e88433f18ed2",
+      "cited_text": "Fig. 1. PRISMA flow diagram. Open in a new tab The chart illustrates literature search process and how many studies were excluded at each stage. Risk of bias Around 23% RCTs were considered overall high risk of bias, most commonly due to inappropriate analysis (15%) and/or reporting of missing data (16%). Overall, the risk of bias was typically of some concerns (69%), or low (10%; Supplementary Table 2 ). Meta-analyses results-efficacy on core symptoms-continuous outcomes Active TMS was significantly superior to sham for the treatment of symptoms of depression, GAD, OCD, PTSD, total symptoms, negative symptoms and auditory hallucinations in schizophrenia but not for symptoms of ADHD, SUD, and overall positive symptoms in schizophrenia (Table 1 ; Supplementary Figs. 1 – 12 , Funnel plots in Supplementary Figs. 13 – 20 ). Regarding tDCS, active stimulation was significantly bettter than sham for symptoms of depression, SUD, total, negative symptoms and auditory hallucinations in schizophrenia but not for symptoms of GAD, OCD, and overall positive symptoms in schizophrenia (Table 1 ; Supplementary Figs. 21 – 28 )."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 33,
+      "chunk_id": "50dde4b3-6786-41dd-9b37-eb5cbf83932b",
+      "cited_text": "PTSD symptom severity significantly decreased following rTMS, yielding large effect sizes and significant improvements in the majority of RCTs, albeit with significant heterogeneity. As in previous reports [ 23 ], LF-RDLPFC rTMS yielded a significant effect without heterogeneity, indicating robust symptom improvement. OCD symptoms were significantly reduced with TMS, with a medium effect size. Although heterogeneity for the overall findings was high, seven RCTs showed significant improvements of OCD symptoms. When taking into account different stimulation parameters, BLDLPFC rTMS produced the largest effect size without significant heterogeneity, indicating robust symptom improvement. Consistent with a previous analysis [ 24 ], LF-RDLPFC rTMS was also independently effective, whereas HF-RDLPFC stimulation was not. However, the low number of available RCTs suggests that these results should be considered cautiously. In line with previous literature, low-frequency SMA stimulation yielded large and significant effects but no robust conclusions can be drawn due to high heterogeneity [ 24 ]."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 34,
+      "chunk_id": "d592d966-021a-4cd0-bc2f-4e4674028d92",
+      "cited_text": "Number of treatment sessions For unipolar depression, HF-LDLPFC trials of 10, 20 and 30 sessions were superior to sham. For OCD, BLDLPFC, and LF-RDLPFC trials of 10–20 treatment sessions and LF-SMA trials of 10–25 sessions were superior to sham. For PTSD, 10–20 sessions of LF-RDLPFC were superior to sham. For schizophrenia, HF-LDLPFC trials of 10, 15, and 20 sessions were superior to sham (Table 3 ). Sensitivity analyses of core symptoms Sensitivity analyses excluding high risk of bias RCTs did not show substantial differences for the core symptom domains. The only change was the finding of TMS inducing significant improvements in executive functioning in depression (Table 4 )."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 35,
+      "chunk_id": "f7866a51-cdc7-4b28-bd51-0ce45775d283",
+      "cited_text": "Finally, two RCTs investigating the efficacy of TMS for tic disorders were included in the systematic review but not the meta-analysis. One RCT was in adults [ 67 ], the other in children and young adults [ 68 ]. Both trials used inhibitory TMS over the supplementary motor area (SMA) but neither found positive effects of TMS on tic symptoms. Several small open label studies have found positive effects of low fequency TMS over the SMA for tic symptoms [ 69 – 72 ], but these findings have not yet been replicated in RCTs."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 36,
+      "chunk_id": "e3b22cb1-282a-4422-ba95-7a87f33eaadd",
+      "cited_text": "In terms of the impact of the duration of treatment, within disorder subgroup analyses of stimulation protocols with sufficient studies suggested that 10–20 sessions of TMS was typically most effective for reducing symptoms. Longer trial durations did not appear to increase effect sizes, although within most disorders the number of trials with more than ten sessions was limited. Regarding improvement in cognitive functioning, small to moderate effect sizes without significant heterogeneity were found for tDCS on attention and working memory performance in patients with schizophrenia, and executive functioning performance in patients with depression after sensitivity analyses. RCTs for schizophrenia are of particular importance, as a previous evidence synthesis of pharmacological treatments for cognitive deficits in schizophrenia showed limited efficacy [ 73 ]. The effects for all other cognitive domains across disorders were either non-significant or could not be calculated due to lack of data in the studies. Overall, these results are consistent with a previous meta-analysis investigating the effects of NIBS on several cognitive functioning domains across several mental health disorders [ 18 ], with limited evidence for the overall effectiveness of NIBS on cognitive functioning but potential for positive effects on attention and working memory. A possible explanation for this finding may be provided by recent empirical evidence demonstrating that bifrontal tDCS can increase dopamine release in the ventral striatum [ 74 ]. It is hypothesized that dopamine activity in the striatum has associations with prefrontal functioning and more specifically with higher-order cognition including working memory updating and attention shifting [ 75 ]. Thus, increased dopamine activity in this area could be a potential mechanism behind these positive tDCS effects. However, we did not find any positive effect of tDCS for other cognitive domains across mental disorders, suggesting that tDCS could only be used to target specific cognitive functions in specific patient groups."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 37,
+      "chunk_id": "7962283a-865d-47af-94ff-13d424d56d40",
+      "cited_text": "Conclusions Overall, TMS was found to be superior to sham for GAD, and tDCS to be superior to sham for cravings in SUD. We also found significant medium to large effect sizes for TMS for reducing symptom severity of unipolar and overall depressive episodes, OCD, PTSD, and negative symptoms in patients with schizophrenia and TDCS for reducing symptom severity of overall depressive episodes, auditory hallucinations, and negative symptoms of schizophrenia. However, these results were characterized by significant heterogeneity, so must be interpreted with caution. In contrast to TMS, tDCS was effective for the enhancement of attention and working memory in patients with schizophrenia. In order to be most effective, TMS should entail 10–20 sessions. Further high quality NIBS trials are needed within understudied disorders and novel stimulation techniques. Additionally, further exploration of heterogeneity among trials within well-researched disorders is warranted to identify sources of variability in treatment effects."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 38,
+      "chunk_id": "53594594-2787-4cb4-8191-946b56c734dd",
+      "cited_text": "Abbott A. COVID's mental-health toll: how scientists are tracking a surge in depression. Nature. 2021;590:194–5. doi: 10.1038/d41586-021-00175-z. [ DOI ] [ PubMed ] [ Google Scholar ] Brooks SK, Webster RK, Smith LE, Woodland L, Wessely S, Greenberg N, et al. The psychological impact of quarantine and how to reduce it: rapid review of the evidence. Lancet. 2020;395:912–20. doi: 10.1016/S0140-6736(20)30460-8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Taquet M, Luciano S, Geddes JR, Harrison PJ. Bidirectional associations between COVID-19 and psychiatric disorder: retrospective cohort studies of 62 354 COVID-19 cases in the USA. Lancet Psychiatry. 2021;8:130–40. doi: 10.1016/S2215-0366(20)30462-4. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Klomjai W, Katz R, Lackmy-Vallee A. Basic principles of transcranial magnetic stimulation (TMS) and repetitive TMS (rTMS) Ann Phys Rehabil Med. 2015;58:208–13. doi: 10.1016/j.rehab.2015.05.005. [ DOI ] [ PubMed ] [ Google Scholar ] Hallett M. Transcranial magnetic stimulation and the human brain. Nature. 2000;406:147–50. doi: 10.1038/35018000. [ DOI ] [ PubMed ] [ Google Scholar ] Liebetanz D, Nitsche MA, Tergau F, Paulus W. Pharmacological approach to the mechanisms of transcranial DC-stimulation-induced after-effects of human motor cortex excitability. Brain. 2002;125:2238–47. doi: 10.1093/brain/awf238. [ DOI ] [ PubMed ] [ Google Scholar ] Stafford J, Brownlow ML, Qualley A, Jankord R. AMPA receptor translocation and phosphorylation are induced by transcranial direct current stimulation in rats. Neurobiol Learn Mem. 2018;150:36–41. doi: 10.1016/j.nlm.2017.11.002. [ DOI ] [ PubMed ] [ Google Scholar ] Martins CW, de Melo Rodrigues LC, Nitsche MA, Nakamura-Palacios EM. AMPA receptors are involved in prefrontal direct current stimulation effects on long-term working memory and GAP-43 expression. Behav Brain Res. 2019;362:208–12. doi: 10.1016/j.bbr.2019.01.023. [ DOI ] [ PubMed ] [ Google Scholar ] Fritsch B, Reis J, Martinowich K, Schambra HM, Ji Y, Cohen LG, et al. Direct current stimulation promotes BDNF-dependent synaptic plasticity: potential implications for motor learning. Neuron. 2010;66:198–204. doi: 10.1016/j.neuron.2010.03.035. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ranieri F, Podda MV, Riccardi E, Frisullo G, Dileone M, Profice P, et al. Modulation of LTP at rat hippocampal CA3-CA1 synapses by direct current stimulation. J Neurophysiol. 2012;107:1868–80. doi: 10.1152/jn.00319.2011. [ DOI ] [ PubMed ] [ Google Scholar ] Kuhn S, Gallinat J. Resting-state brain activity in schizophrenia and major depression: a quantitative meta-analysis. Schizophr Bull. 2013;39:358–65. doi: 10.1093/schbul/sbr151. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zhou HX, Chen X, Shen YQ, Li L, Chen NX, Zhu ZC, et al. Rumination and the default mode network: Meta-analysis of brain imaging studies and implications for depression. Neuroimage. 2020;206:116287. doi: 10.1016/j.neuroimage.2019.116287. [ DOI ] [ PubMed ] [ Google Scholar ] Cirillo G, Di Pino G, Capone F, Ranieri F, Florio L, Todisco V, et al. Neurobiological after-effects of non-invasive brain stimulation. Brain Stimul. 2017;10:1–18. doi: 10.1016/j.brs.2016.11.009. [ DOI ] [ PubMed ] [ Google Scholar ] Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. PLoS Med. 2021;18:e1003583.. doi: 10.1371/journal.pmed.1003583. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Green MF, Nuechterlein KH, Gold JM, Barch DM, Cohen J, Essock S, et al. Approaching a consensus cognitive battery for clinical trials in schizophrenia: the NIMH-MATRICS conference to select cognitive domains and test criteria. Biol Psychiatry. 2004;56:301–7. doi: 10.1016/j.biopsych.2004.06.023. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 39,
+      "chunk_id": "2d87e108-4935-4280-913d-5cf145081945",
+      "cited_text": "Fröhlich F, Burrello TN, Mellin JM, Cordle AL, Lustenberger CM, Gilmore JH, et al. Exploratory study of once-daily transcranial direct current stimulation (tDCS) as a treatment for auditory hallucinations in schizophrenia. Eur Psychiatry. 2016;33:54–60. doi: 10.1016/j.eurpsy.2015.11.005. [ DOI ] [ PubMed ] [ Google Scholar ] Valiengo LDCL, Goerigk S, Gordon PC, Padberg F, Serpa MH, Koebe S, et al. Efficacy and safety of transcranial direct current stimulation for treating negative symptoms in schizophrenia: a randomized clinical trial. JAMA Psychiatry. 2020;77:121–9. doi: 10.1001/jamapsychiatry.2019.3199. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ma T, Sun Y, Ku Y. Effects of non-invasive brain stimulation on stimulant craving in users of cocaine, amphetamine, or methamphetamine: a systematic review and meta-analysis. Front Neurosci. 2019;13:1095. doi: 10.3389/fnins.2019.01095. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Liu Q, Shen Y, Cao X, Li Y, Chen Y, Yang W, et al. Either at left or right, both high and low frequency rTMS of dorsolateral prefrontal cortex decreases cue induced craving for methamphetamine. Am J Addict. 2017;26:776–9. doi: 10.1111/ajad.12638. [ DOI ] [ PubMed ] [ Google Scholar ] Liu T, Li Y, Shen Y, Liu X, Yuan T-F. Gender does not matter: add-on repetitive transcranial magnetic stimulation treatment for female methamphetamine dependents. Prog Neuropsychopharmacol Biol Psychiatry. 2019;92:70–5. doi: 10.1016/j.pnpbp.2018.12.018. [ DOI ] [ PubMed ] [ Google Scholar ] Bolloni C, Panella R, Pedetti M, Frascella AG, Gambelunghe C, Piccoli T, et al. Bilateral transcranial magnetic stimulation of the prefrontal cortex reduces cocaine intake: a pilot study. Front Psychiatry. 2016;7:133. doi: 10.3389/fpsyt.2016.00133. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Shahbabaie A, Ebrahimpoor M, Hariri A, Nitsche MA, Hatami J, Fatemizadeh E, et al. Transcranial DC stimulation modifies functional connectivity of large‐scale brain networks in abstinent methamphetamine users. Brain Behav. 2018;8:e00922. doi: 10.1002/brb3.922. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Shahbabaie A, Golesorkhi M, Zamanian B, Ebrahimpoor M, Keshvari F, Nejati V, et al. State dependent effect of transcranial direct current stimulation (tDCS) on methamphetamine craving. Int J Neuropsychopharmacol. 2014;17:1591–8. doi: 10.1017/S1461145714000686. [ DOI ] [ PubMed ] [ Google Scholar ] Hanlon CA, Dowdle LT, Correia B, Mithoefer O, Kearney-Ramos T, Lench D, et al. Left frontal pole theta burst stimulation decreases orbitofrontal and insula activity in cocaine users and alcohol users. Drug Alcohol Depend. 2017;178:310–7. doi: 10.1016/j.drugalcdep.2017.03.039. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Westwood SJ, Radua J, Rubia K. Noninvasive brain stimulation in children and adults with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis. J Psychiatry Neurosci. 2021;46:E14–33. doi: 10.1503/jpn.190179. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Au J, Katz B, Buschkuehl M, Bunarjo K, Senger T, Zabel C, et al. Enhancing working memory training with transcranial direct current stimulation. J Cogn Neurosci. 2016;28:1419–32. doi: 10.1162/jocn_a_00979. [ DOI ] [ PubMed ] [ Google Scholar ] Kronberg G, Bridi M, Abel T, Bikson M, Parra LC. Direct current stimulation modulates LTP and LTD: activity dependence and dendritic effects. Brain stimulation. 2017;10:51–8. doi: 10.1016/j.brs.2016.10.001. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Westwood SJ, Criaud M, Lam SL, Lukito S, Wallace-Hanlon S, Kowalczyk OS, et al. Transcranial direct current stimulation (tDCS) combined with cognitive training in adolescent boys with ADHD: a double-blind, randomised, sham-controlled trial. Psychol Med. 2021:1-16. [ DOI ] [ PMC free article ] [ PubMed ]"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 40,
+      "chunk_id": "e861e8e1-328c-4ee8-ab8e-656c7860b64b",
+      "cited_text": "As many mental disorders are associated with imbalances in excitability [ 12 , 13 ], NIBS is a potentially effective treatment strategy for a number of mental conditons. While meta-analyses of randomized controlled trials (RCTs) of TMS or tDCS for individual mental disorders are available, to date no meta-analytic synthesis using the same criteria across a large number of mental disorders has been published. Therefore, we conducted a series of meta-analyses of RCTs of TMS and/or tDCS using the same criteria across a broad range of mental conditions. Additionally, one key issue in assessing the effectiveness of NIBS is that their size and durability depends on the stimulation site, frequency, intensity, the number of stimulation sessions, and the shape of the magnetic pulse [ 14 ]. Therefore, we conducted additional analyses according to stimulation site, frequency, and number of stimulation sessions."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 41,
+      "chunk_id": "11c83574-443f-4306-be5f-8e25147b3b77",
+      "cited_text": "Overall, TMS was effective in treating depressive episodes with a medium effect size, but high heterogeneity. Notably, when depressive episodes were split by polarity, TMS was effective in treating unipolar but not bipolar depression although for the latter there were only four available RCTs. Considering stimulation parameters as a possible source of variability across unipolar depression TMS studies, our subgroup analysis on BLDLPFC stimulation yielded a small but consistent effect, with no significant heterogeneity. A subgroup analysis on LF-RDLPFC stimulation also yielded a positive effect, although this was characterized by significant heterogeneity and comprised only three studies. In addition, we also found a positive effect of HF-LDLPFC stimulation, which was the most commonly implemented stimulation in RCTs for depression overall ( n = 46). HF-LDLPFC rTMS has been shown to increase activity in the left PFC [ 25 ], an area that shows abnormal activity in patients with MDD [ 26 ]. Accordingly, large HF-LDLPFC TMS RCTs have found significant antidepressant effects [ 27 , 28 ], and this stimulation type is currently recommended by treatment guidelines [ 29 ]. However, in our subgroup analysis on HF-LDLPFC stimulation for unipolar depression, heterogeneity remained significant, suggesting that the efficacy cannot be assumed to be robust across studies or participants, although heterogeneous findings should be expected with a large number of studies. Overall, the results of the current meta-analysis suggest that BLDLPFC rTMS might have a more consistent, small effect on symptoms of unipolar depression, while HF-LDLPFC stimulation could achieve larger effects but with more variability. Notably, effect sizes for tDCS overall depression symptom improvement were higher than those reported in previous studies [ 30 – 32 ], and are comparable to those recently reported for psycho- and pharmacotherapies [ 33 , 34 ]. However, while the effect sizes are promising, the results should be interpreted with caution due to high heterogeneity."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 42,
+      "chunk_id": "950faa39-af92-438f-b3ab-86a9a19ccdb1",
+      "cited_text": "Lage C, Wiles K, Shergill SS, Tracy DK. A systematic review of the effects of low-frequency repetitive transcranial magnetic stimulation on cognition. J Neural Transm. 2016;123:1479–90. doi: 10.1007/s00702-016-1592-8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Begemann MJ, Brand BA, Curcic-Blake B, Aleman A, Sommer IE. Efficacy of non-invasive brain stimulation on cognitive functioning in brain disorders: a meta-analysis. Psychol Med. 2020;50:2465–86. doi: 10.1017/S0033291720003670. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sterne JAC, Savovic J, Page MJ, Elbers RG, Blencowe NS, Boutron I, et al. RoB 2: a revised tool for assessing risk of bias in randomised trials. BMJ. 2019;366:l4898. doi: 10.1136/bmj.l4898. [ DOI ] [ PubMed ] [ Google Scholar ] Borenstein M, Hedges L, Higgins J, Rothstein H. Comprehensive meta-analysis. 3rd ed. Englewood, NJ: Biostat; 2013. Correll J, Mellinger C, McClelland GH, Judd CM. Avoid Cohen's 'small','medium', and 'large'for power analysis. Trends Cogn Sci. 2020;24:200–7. doi: 10.1016/j.tics.2019.12.009. [ DOI ] [ PubMed ] [ Google Scholar ] Cirillo P, Gold AK, Nardi AE, Ornelas AC, Nierenberg AA, Camprodon J, et al. Transcranial magnetic stimulation in anxiety and trauma-related disorders: a systematic review and meta-analysis. Brain Behav. 2019;9:e01284. doi: 10.1002/brb3.1284. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Kan RLD, Zhang BBB, Zhang JJQ, Kranz GS. Non-invasive brain stimulation for posttraumatic stress disorder: a systematic review and meta-analysis. Transl Psychiatry. 2020;10:168. doi: 10.1038/s41398-020-0851-5. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Perera MPN, Mallawaarachchi S, Miljevic A, Bailey NW, Herring SE, Fitzgerald PB. Repetitive transcranial magnetic stimulation for obsessive-compulsive disorder: a meta-analysis of randomized, sham-controlled trials. Biol Psychiatry Cogn Neurosci Neuroimaging. 2021;6:947–60. doi: 10.1016/j.bpsc.2021.03.010. [ DOI ] [ PubMed ] [ Google Scholar ] Speer AM, Benson BE, Kimbrell TK, Wassermann EM, Willis MW, Herscovitch P, et al. Opposite effects of high and low frequency rTMS on mood in depressed patients: relationship to baseline cerebral activity on PET. J Affect Disord. 2009;115:386–94. doi: 10.1016/j.jad.2008.10.006. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] George M, Nahas Z, Speer AM, Kimbrell T, Wassermann E, Teneback C, et al. Transcranial magnetic stimulation: a new method for investigating the neuroanatomy of depression. Adv Biol Psychiatry. 1998;19:94–122. doi: 10.1159/000058883. [ DOI ] [ Google Scholar ] George MS, Lisanby SH, Avery D, McDonald WM, Durkalski V, Pavlicova M, et al. Daily left prefrontal transcranial magnetic stimulation therapy for major depressive disorder: a sham-controlled randomized trial. Arch Gen Psychiatry. 2010;67:507–16. doi: 10.1001/archgenpsychiatry.2010.46. [ DOI ] [ PubMed ] [ Google Scholar ] O'Reardon JP, Solvason HB, Janicak PG, Sampson S, Isenberg KE, Nahas Z, et al. Efficacy and safety of transcranial magnetic stimulation in the acute treatment of major depression: a multisite randomized controlled trial. Biol Psychiatry. 2007;62:1208–16. doi: 10.1016/j.biopsych.2007.01.018. [ DOI ] [ PubMed ] [ Google Scholar ] Arns M, Bervoets C, van Eijndhoven P, Baeken C, van den Heuvel OA, Aleman A, et al. Consensus statement on the application of rTMS in depression in the Netherlands and Belgium. Tijdschr Psychiatr. 2019;61:411–20. [ PubMed ] [ Google Scholar ] Mutz J, Vipulananthan V, Carter B, Hurlemann R, Fu CHY, Young AH. Comparative efficacy and acceptability of non-surgical brain stimulation for the acute treatment of major depressive episodes in adults: systematic review and network meta-analysis. BMJ. 2019;364:l1079. doi: 10.1136/bmj.l1079. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 43,
+      "chunk_id": "78c6f05d-f02e-4e4b-8b7a-7c8142fa0f14",
+      "cited_text": "Zhang R, Lam CL, Peng X, Zhang D, Zhang C, Huang R, et al. Efficacy and acceptability of transcranial direct current stimulation for treating depression: a meta-analysis of randomized controlled trials. Neurosci Biobehav Rev. 2021;126:481–90. doi: 10.1016/j.neubiorev.2021.03.026. [ DOI ] [ PubMed ] [ Google Scholar ] Fregni F, El-Hagrassy MM, Pacheco-Barrios K, Carvalho S, Leite J, Simis M, et al. Evidence-based guidelines and secondary meta-analysis for the use of transcranial direct current stimulation in neurological and psychiatric disorders. Int J Neuropsychopharmacol. 2021;24:256–313. doi: 10.1093/ijnp/pyaa051. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cuijpers P, Karyotaki E, Eckshtain D, Ng MY, Corteselli KA, Noma H, et al. Psychotherapy for depression across different age groups: a systematic review and meta-analysis. JAMA Psychiatry. 2020;77:694–702. doi: 10.1001/jamapsychiatry.2020.0164. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cuijpers P, Noma H, Karyotaki E, Vinkers CH, Cipriani A, Furukawa TA. A network meta-analysis of the effects of psychotherapies, pharmacotherapies and their combination in the treatment of adult depression. World Psychiatry. 2020;19:92–107. doi: 10.1002/wps.20701. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Kennedy NI, Lee WH, Frangou S. Efficacy of non-invasive brain stimulation on the symptom dimensions of schizophrenia: A meta-analysis of randomized controlled trials. Eur Psychiatry. 2018;49:69–77. doi: 10.1016/j.eurpsy.2017.12.025. [ DOI ] [ PubMed ] [ Google Scholar ] Zhou Y, Fan L, Qiu C, Jiang T. Prefrontal cortex and the dysconnectivity hypothesis of schizophrenia. Neurosci Bull. 2015;31:207–19. doi: 10.1007/s12264-014-1502-8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hugdahl K. Auditory hallucinations: a review of the ERC “VOICE” project. World J Psychiatry. 2015;5:193–209. doi: 10.5498/wjp.v5.i2.193. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bais L, Vercammen A, Stewart R, van Es F, Visser B, Aleman A, et al. Short and long term effects of left and bilateral repetitive transcranial magnetic stimulation in schizophrenia patients with auditory verbal hallucinations: a randomized controlled trial. PLoS ONE. 2014;9:e108828. doi: 10.1371/journal.pone.0108828. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Blumberger DM, Christensen BK, Zipursky RB, Moller B, Chen R, Fitzgerald PB, et al. MRI-targeted repetitive transcranial magnetic stimulation of Heschl's gyrus for refractory auditory hallucinations. Brain Stimul. 2012;5:577–85. doi: 10.1016/j.brs.2011.12.002. [ DOI ] [ PubMed ] [ Google Scholar ] Brunelin J, Poulet E, Bediou B, Kallel L, Dalery J, D'Amato T, et al. Low frequency repetitive transcranial magnetic stimulation improves source monitoring deficit in hallucinating patients with schizophrenia. Schizophr Res. 2006;81:41–5. doi: 10.1016/j.schres.2005.10.009. [ DOI ] [ PubMed ] [ Google Scholar ] de Jesus DR, Gil A, Barbosa L, Lobato MI, Magalhães PV, Favalli GP, et al. A pilot double-blind sham-controlled trial of repetitive transcranial magnetic stimulation for patients with refractory schizophrenia treated with clozapine. Psychiatry Res. 2011;188:203–7. doi: 10.1016/j.psychres.2010.11.022. [ DOI ] [ PubMed ] [ Google Scholar ] Fitzgerald PB, Benitez J, Daskalakis JZ, Brown TL, Marston NA, de Castella A, et al. A double-blind sham-controlled trial of repetitive transcranial magnetic stimulation in the treatment of refractory auditory hallucinations. J Clin Psychopharmacol. 2005;25:358–62. doi: 10.1097/01.jcp.0000168487.22140.7f. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 44,
+      "chunk_id": "bb232fdd-6721-49dc-b27e-456ed7cd95e0",
+      "cited_text": "Landeros-Weisenberger A, Mantovani A, Motlagh MG, de Alvarenga PG, Katsovich L, Leckman JF, et al. Randomized sham controlled double-blind trial of repetitive transcranial magnetic stimulation for adults with severe tourette syndrome. Brain Stimul. 2015;8:574–81. doi: 10.1016/j.brs.2014.11.015. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wu SW, Maloney T, Gilbert DL, Dixon SG, Horn PS, Huddleston DA, et al. Functional MRI-navigated repetitive transcranial magnetic stimulation over supplementary motor area in chronic tic disorders. Brain Stimul. 2014;7:212–8. doi: 10.1016/j.brs.2013.10.005. [ DOI ] [ PubMed ] [ Google Scholar ] Mantovani A, Leckman JF, Grantz H, King RA, Sporn AL, Lisanb SH. Repetitive transcranial magnetic stimulation of the supplementary motor area in the treatment of Tourette syndrome: report of two cases. Clin Neurophysiol. 2007;118:2314–5. doi: 10.1016/j.clinph.2007.07.011. [ DOI ] [ PubMed ] [ Google Scholar ] Mantovani A, Lisanby SH, Pieraccini F, Ulivelli M, Castrogiovanni P, Rossi S. Repetitive transcranial magnetic stimulation (rTMS) in the treatment of obsessive-compulsive disorder (OCD) and Tourette's syndrome (TS) Int J Neuropsychopharmacol. 2006;9:95–100. doi: 10.1017/S1461145705005729. [ DOI ] [ PubMed ] [ Google Scholar ] Kwon HJ, Lim WS, Lim MH, Lee SJ, Hyun JK, Chae JH, et al. 1-Hz low frequency repetitive transcranial magnetic stimulation in children with Tourette's syndrome. Neurosci Lett. 2011;492:1–4. doi: 10.1016/j.neulet.2011.01.007. [ DOI ] [ PubMed ] [ Google Scholar ] Le K, Liu L, Sun ML, Hu L, Xiao N. Transcranial magnetic stimulation at 1 Hertz improves clinical symptoms in children with Tourette syndrome for at least 6 months. J Clin Neurosci. 2013;20:251–6.. doi: 10.1016/j.jocn.2012.01.049. [ DOI ] [ PubMed ] [ Google Scholar ] Huhn M, Nikolakopoulou A, Schneider-Thoma J, Krause M, Samara M, Peter N, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis. Lancet. 2019;394:939–51. doi: 10.1016/S0140-6736(19)31135-3. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Fonteneau C, Redoute J, Haesebaert F, Le Bars D, Costes N, Suaud-Chagny M-F, et al. Frontal transcranial direct current stimulation induces dopamine release in the ventral striatum in human. Cereb Cortex. 2018;28:2636–46. doi: 10.1093/cercor/bhy093. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cools R. Dopaminergic control of the striatum for high-level cognition. Curr Opin Neurobiol. 2011;21:402–7. doi: 10.1016/j.conb.2011.04.002. [ DOI ] [ PubMed ] [ Google Scholar ] Brunoni AR, Valiengo L, Baccaro A, Zanão TA, de Oliveira JF, Goulart A, et al. The sertraline vs. electrical current therapy for treating depression clinical study: results from a factorial, randomized, controlled trial. JAMA Psychiatry. 2013;70:383–91. doi: 10.1001/2013.jamapsychiatry.32. [ DOI ] [ PubMed ] [ Google Scholar ] Segrave RA, Arnold S, Hoy K, Fitzgerald PB. Concurrent cognitive control training augments the antidepressant efficacy of tDCS: a pilot study. Brain Stimul. 2014;7:325–31. doi: 10.1016/j.brs.2013.12.008. [ DOI ] [ PubMed ] [ Google Scholar ] Kozel FA, Motes MA, Didehbani N, DeLaRosa B, Bass C, Schraufnagel CD, et al. Repetitive TMS to augment cognitive processing therapy in combat veterans of recent conflicts with PTSD: A randomized clinical trial. J Affect Disord. 2018;229:506–14. doi: 10.1016/j.jad.2017.12.046. [ DOI ] [ PubMed ] [ Google Scholar ] Cobb AR, O'Connor P, Zaizar E, Caulfield K, Gonzalez-Lima F, Telch MJ. tDCS-augmented in vivo exposure therapy for specific fears: a randomized clinical trial. J Anxiety Disord. 2021;78:102344. [ DOI ] [ PubMed ]"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 45,
+      "chunk_id": "32bba844-cfba-48ea-a2a7-914774e63ccd",
+      "cited_text": "We did not find TMS to be superior to sham for ADHD core symptoms. This is in line with a recent meta-analysis that found no effect of TMS or tDCS on ADHD clinical and cognitive symptoms [ 63 ]. The present analysis of ADHD was limited by RCT availability, and the exclusion of studies combining NIBS with cognitive training (CT). As per protocol, studies combining NIBS with CT were excluded from our analysis, as the focus was specifically on NIBS, and disentangling the specific contribution of NIBS when combined with CT would be challenging. However, while there is some evidence that the positive effects of tDCS can be enhanced when combined with CT by priming the brain regions that mediate the cognitive function being trained [ 64 , 65 ], recent well-designed RCTs have not replicated these findings in ADHD [ 66 ]. Further RCTs combining tDCS and CT for ADHD should be conducted, to allow future meta-analyses assessing the potential of combining tDCS with CT for individuals with ADHD."
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 46,
+      "chunk_id": "03c344bd-eeb7-4afa-92f7-766ac167575a",
+      "cited_text": "Van Dis EA, Van Veen SC, Hagenaars MA, Batelaan NM, Bockting CL, Van Den Heuvel RM, et al. Long-term outcomes of cognitive behavioral therapy for anxiety-related disorders: a systematic review and meta-analysis. JAMA Psychiatry. 2020;77:265–73. doi: 10.1001/jamapsychiatry.2019.3986. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cortese S, Ferrin M, Brandeis D, Buitelaar J, Daley D, Dittmann RW, et al. Cognitive training for attention-deficit/hyperactivity disorder: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials. J Am Acad Child Adolesc Psychiatry. 2015;54:164–74. doi: 10.1016/j.jaac.2014.12.010. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Dekkers OM, Vandenbroucke JP, Cevallos M, Renehan AG, Altman DG, Egger M. COSMOS-E: guidance on conducting systematic reviews and meta-analyses of observational studies of etiology. PLoS Med. 2019;16:e1002742. doi: 10.1371/journal.pmed.1002742. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rossi S, Antal A, Bestmann S, Bikson M, Brewer C, Brockmöller J, et al. Safety and recommendations for TMS use in healthy subjects and patient populations, with updates on training, ethical and regulatory issues: expert guidelines. Clin Neurophysiol. 2021;132:269–306. doi: 10.1016/j.clinph.2020.10.003. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zhao H, Qiao L, Fan D, Zhang S, Turel O, Li Y, et al. Modulation of brain activity with noninvasive transcranial direct current stimulation (tDCS): clinical applications and safety concerns. Front Psychol. 2017;8:685. doi: 10.3389/fpsyg.2017.00685. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "b5f92e84-17d9-4d4e-aa6f-966b3c2e2d5d",
+      "citation_number": 47,
+      "chunk_id": "85bdb8d4-7471-4ebb-a52a-ba4bf9b9fe04",
+      "cited_text": "GAD generalized anxiety disorder, OCD obsessive-compulsive disorder, PTSD posttraumatic stress disorder, SUD substance use disorders, TMS transcranial magnetic stimulation, tDCS transcranial direct current stimulation. a Re-calculated with papers including at least one “high risk” category removed. b Change to significance. Again a number of results were limited by significant heterogeneity (Tables 1 , 2 ). Discussion We conducted the first series of meta-analyses of RCTs investigating the efficacy of NIBS for the treatment of core symptoms and improvement of cognitive functioning using the same criteria within a broad range of mental disorders. We found that TMS and tDCS had significant effects on the core symptom severity of several disorders, although significant heterogeneity limits the confidence of some results. We discuss here the effects of NIBS grouped by mental disorder."
+    }
+  ]
+}

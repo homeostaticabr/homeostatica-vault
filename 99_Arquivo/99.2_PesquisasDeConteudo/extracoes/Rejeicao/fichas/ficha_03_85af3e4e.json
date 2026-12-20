@@ -1,0 +1,518 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Nunez SG, Rabelo SP, Subotic N, Caruso JW, Knezevic NN [1-3]\n- **Exact Full Title:** Chronic Stress and Autoimmunity: The Role of HPA Axis and Cortisol Dysregulation [1]\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Int J Mol Sci*, 2025 Oct 14;26(20):9994. doi: 10.3390/ijms26209994 (PMCID: PMC12563903; PMID: 41155288; https://pmc.ncbi.nlm.nih.gov/articles/PMC12563903/) [1, 4, 5]\n- **Study Design:** Narrative literature review (no new primary data were created or analyzed) [5-7]\n- **Population / Sample:** Not applicable (review synthesizing human clinical/population studies, randomized controlled trials, and preclinical animal/in vitro models) [5, 7-10]\n\n---\n\n### A. Empirical Measurements & Own Findings\nSkipped — this publication is a narrative literature review, and the authors explicitly report that no new data were created or analyzed in this study [5-7].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\nThis review compiles evidence from human observational cohorts, clinical trials, and animal/cellular models linking chronic stress–induced hypothalamic–pituitary–adrenal (HPA) axis dysregulation to immune imbalance and autoimmunity [5, 8, 11]:\n- **HPA Axis & Glucocorticoid Resistance:** Cited literature demonstrates that psychological/emotional stressors are integrated by limbic structures (amygdala, prefrontal cortex) and relayed via the bed nucleus of the stria terminalis (BNST) to the hypothalamic paraventricular nucleus (PVN), driving CRH, ACTH, and cortisol secretion [12, 13]. In humans, chronic caregiving stress (parents of cancer patients) significantly reduced dexamethasone's ability to suppress IL-6 production compared to parents of healthy children, supporting a glucocorticoid-resistance model [14].\n- **Clinical & Population Autoimmune Studies:**\n  - **Montero-López et al. (2017):** In 65 women (35 with SLE, Sjögren's syndrome, or systemic sclerosis vs. 30 healthy controls), affected patients showed elevated hair and salivary cortisol, higher somatization scores, and lower anxiety scores on the SCL-90-R, indicating short- and long-term HPA hyperactivation [8, 15].\n  - **Song et al. (2018):** A population-based and sibling-comparison cohort (>100,000 individuals with stress-related disorders) found higher subsequent risk of 41 autoimmune diseases (hazard ratios ~1.09 for rheumatoid arthritis to 1.49 for autoimmune thyroid disease) [8, 16]. *(Note: Passage 29 refers to Song et al. as \"based on an animal model\" in the prose, whereas Table 1 [8] and the cited JAMA title [17] describe it as a human population-based cohort >100,000).*\n  - **Hannibal & Bishop (2014):** Linked chronic stress–related cortisol dysfunction to altered cytokine regulation and pain sensitization in chronic pain populations [8].\n  - **Breunig et al. (2025):** Reported shared genetic/stress–immune regulatory architecture and overlapping inflammatory pathways across psychiatric and autoimmune disease clusters [8].\n  - **Lei et al. (2025):** Reviewed HPA dysregulation, hippocampal GR downregulation, feedback impairment, and neuroinflammation in chronic stress–associated depressive disorders [8].\n- **Genetic & Epigenetic Susceptibility:** Cited studies link autoimmune risk to HLA, *PD-1* (rheumatic disorders), *PTPN22* 620V/620W (Criswell et al.: positive correlation with SLE, RA, T1DM, Hashimoto's thyroiditis; negative/null association with MS, confirmed by Begovich et al.), and *NOD2*/*ATG16L1* plus 99 GWAS susceptibility loci in IBD (IL-23/Th17 pathway, autophagy, epithelial barrier), alongside epigenetic mechanisms (H3K27 acetylation, non-coding RNAs, DNA methylation) [18-22].\n- **Preclinical Animal Models:**\n  - **Zhang et al. (2025):** Predator-induced stress (cats) in lupus-prone MRL-lpr vs. MRL/MPJ mice heightened HPA reactivity and accelerated lupus pathology (↑ IL-6, ↑ Th17, ↓ Treg, ↑ anti-dsDNA antibodies, proteinuria) only in genetically predisposed MRL-lpr mice [8, 16].\n  - **Vodička et al. (2018):** Repeated restraint stress in Fischer 344 rats impaired hemodynamic and behavioral stability [23, 24].\n  - **Xia et al. (2016/2019):** Prenatal ethanol exposure in rats reprogrammed the HPA axis and increased metabolic syndrome susceptibility [24, 25].\n  - **Han et al. (2017):** UV skin irradiation in mice activated the systemic HPA axis and decreased hippocampal neurogenesis and synaptic protein expression [24, 26].\n  - **Heidt et al. (2014):** Chronic variable stress activated bone marrow hematopoietic stem cells (HSCs), driving sustained myelopoiesis and inflammatory monocyte release [27, 28].\n- **Organ-Specific & Non-Pharmacological Literature:** Compiled studies detail HPA–autonomic/vagal interactions (Agorastos et al., 2019), overtraining syndrome (Cadegiani & Kater, 2019), insulin–HPA crosstalk (Cozma et al., 2022), cardiovascular mortality (Jokinen, 2009; Girod & Brotman, 2004; Joseph & Whirledge, 2017), GI/IBS/IBD and microbiota–gut–brain links (Jones et al., 2006; Kennedy et al., 2014; Bonaz, 2013; Sandhu et al., 2017), cutaneous HPA-like signaling (Slominski et al., 2007; Jozic et al., 2015; Vilela et al., 2016; Lim, 2022; Lin et al., 2017), musculoskeletal pain/atrophy (Green et al., 2013; Braun et al., 2011; Gonsalves et al., 2020; Pavlou et al., 2021), hematopoietic niche remodeling (Hofmann & Kokkaliaris, 2024; Cordeiro Gomes et al., 2021; Bogeska et al., 2022; Fudulu et al., 2021; Zhou et al., 2023; Horikawa et al., 2024), and non-pharmacological interventions (mindfulness/MBSR in SLE by Taub et al., 2021; tele-yoga in ankylosing spondylitis by Singh et al., 2023; EULAR recommendations by Parodis et al., 2022) [10, 23, 25-27, 29-34].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n\n- **0. Homeostasis, Allostasis & Allostatic Load Context:**\n  - *Note:* The source does not use the terms \"allostasis\" or \"allostatic load,\" framing the transition instead around **homeostasis** and **maladaptive HPA axis dysregulation** [5, 12, 35].\n  - Under physiological conditions, the HPA axis maintains systemic and immune homeostasis via pulsatile, circadian cortisol secretion and negative feedback inhibition at the hypothalamus and pituitary [13, 36, 37]. During acute stress, cortisol restrains pro-inflammatory cytokines (IL-1β, IL-6, TNF-α), supports anti-inflammatory IL-10, and exerts permissive effects on catecholamines to support fight-or-flight adaptation before negative feedback restores baseline [37-39].\n  - Under chronic stress, persistent HPA activation disrupts circadian/pulsatile rhythms, impairs negative feedback, induces glucocorticoid receptor (GR) resistance, and drives adrenal hypertrophy followed by adrenal resistance/exhaustion and paradoxical hypocortisolism, shifting the immune milieu toward chronic inflammation and autoimmunity [35, 39-42].\n\n- **1. Operational Definition:**\n  - *Note:* The source does not define \"rejection.\" It defines **autoimmune diseases** as chronic systemic inflammatory conditions characterized by immune dysregulation and the breakdown of immune tolerance toward self-antigens [5, 43].\n  - It operationally distinguishes **physiological stress responses** (acute, self-limiting HPA activation that preserves immune balance) from **chronic stress–induced HPA dysregulation** (prolonged activation leading to feedback failure, GR resistance, paradoxical cortisol dysregulation, and loss of self-tolerance) [5, 12, 35, 41, 44].\n\n- **3. Phenomenology & Subjective Pain:**\n  - *Note:* Rejection-specific subjective pain is not covered. However, the source links chronic stress and HPA/cortisol dysregulation to **pain sensitization** in chronic pain populations [8], **visceral pain** and hypersensitivity in irritable bowel syndrome (IBS) [29], **chronic muscle pain** (with greater female susceptibility following early-life stress) [30], **neuropathic pain** in multiple sclerosis [10], **fatigue** associated with reduced physical fitness in SLE [34], and **elevated somatization scores** alongside lower anxiety scores in women with autoimmune diseases [8, 15].\n\n- **4. Phases / Temporal Progression:**\n  - **Acute / Adaptive Phase:** Stressor triggers PVN CRH → pituitary ACTH → adrenal cortisol; cortisol suppresses NF-κB/AP-1, restrains IL-1β/IL-6/TNF-α, supports IL-10, and negative feedback terminates the surge [36-39].\n  - **Chronic Hyperactivation Phase:** Persistent stress abolishes normal pulsatile and circadian cortisol rhythms, induces adrenal hypertrophy and hypersecretion (in animal models), and downregulates GR density in the hippocampus and prefrontal cortex, impairing negative feedback [40, 44].\n  - **Exhaustion / Paradoxical Hypocortisolism Phase:** Prolonged extreme demand induces adrenal gland adaptive changes—reduced adrenal cortex responsiveness to ACTH (\"adrenal resistance\" or \"adrenal exhaustion\")—producing a paradoxical hypocortisolism state that leaves inflammation unchecked [14, 41].\n  - **Lifespan Sensitization:** Prenatal stress programs lifelong HPA hypersensitivity [25, 45], adverse childhood experiences leave elevated inflammatory markers decades later [46], and aging combined with social isolation creates a feedforward loop of immune senescence, neuroinflammation, and frailty [47].\n\n- **10. Main Triggers:**\n  - *Human / Real-World Stressors:* Chronic psychological and physiological/environmental stress [5, 18, 43], caregiving for children with cancer [14], work-related stress and frontline healthcare work during COVID-19 [48, 49], social isolation [47], adverse childhood experiences [46], prenatal exposures (e.g., ethanol) [25], UV radiation [26], and nutritional/metabolic fluctuations [25, 33].\n  - *Animal / Experimental Paradigms:* Predator-induced stress (cats) in lupus-prone mice [16], chronic variable stress [27], repeated restraint stress [23], and pre-weaning separation in piglets [49]. *(Cyberball and TSST are not mentioned.)*\n\n- **11. Possible Systemic Origins:**\n  - **Prenatal & Early-Life Adversity:** Prenatal stress and prenatal ethanol exposure reprogram offspring HPA axis sensitivity toward affective, metabolic, and inflammatory vulnerability [25, 45]; early-life stress sensitizes HPA/GR signaling (driving sex-dimorphic chronic muscle pain) and elevates inflammatory markers decades later [30, 46].\n  - **Genetic & Epigenetic Factors:** Multifactorial susceptibility involving HLA, *CTLA-4* (limited evidence), *PD-1*, *PTPN22* 620V/620W, *NOD2*, *ATG16L1*, and 99 IBD GWAS loci (IL-23/Th17, autophagy, epithelial barrier) [18, 19, 21], mediated by epigenetic modifications (H3K27 acetylation, non-coding RNAs, DNA methylation) [22].\n  - **Aging, Social Isolation & Microbiome:** Aging and social isolation exacerbate HPA dysregulation [47]; diet and gut microbiota influence HPA activity via the microbiota–gut–brain axis [29, 50].\n\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - **Amygdala & BNST:** The amygdala processes fear and emotions and relays stress signals via intermediary neurons in the bed nucleus of the stria terminalis (BNST) and neighboring hypothalamic nuclei to the PVN [12, 13].\n  - **Prefrontal Cortex (PFC) & Hippocampus:** Integrate stress inputs and mediate negative feedback; excess cortisol downregulates GR density in both regions, impairing feedback inhibition and perpetuating HPA dysregulation [8, 12, 40]. UV-induced HPA activation also reduces hippocampal neurogenesis and synaptic protein expression in mice [26].\n  - **Hypothalamic PVN & Anterior Pituitary:** PVN initiates the cascade via CRH; anterior pituitary secretes ACTH [12, 36].\n  - **CNS Glia (Microglia & Astrocytes):** Chronic stress impairs GR sensitivity in microglia and astrocytes, increasing central pro-inflammatory cytokine production, microglial activation, and oxidative stress, which impair neuroplasticity and promote neurodegeneration [9, 45, 51].\n\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - **HPA Hormones:** CRH, ACTH, and glucocorticoids (cortisol in humans, corticosterone in rodents) [12, 36, 52].\n  - **Receptor Signaling:**\n    - *Glucocorticoid Receptors (GR):* Intracellular receptors that repress pro-inflammatory transcription factors **NF-κB** and **AP-1**, decreasing IL-1β, IL-6, TNF-α, and chemokines [12, 37]. Chronic stress induces GR downregulation and **glucocorticoid resistance** [35, 40, 51].\n    - *Mineralocorticoid Receptors (MR):* Excess cortisol binds MR on macrophages and immune cells, upregulating pro-inflammatory IL-6 and TNF-α [53].\n  - **Catecholamines:** Cortisol exerts a permissive effect enhancing catecholamine actions during fight-or-flight; catecholamines act via **β-adrenergic receptors** on immune cells, favoring **Th2** responses and reducing **Th1**-mediated inflammation [38, 52].\n  - **Cytokines & Antibodies:** Pro-inflammatory shifts (↑ IL-1β, ↑ IL-6, ↑ TNF-α, ↑ IL-17) and reduced anti-inflammatory signaling (↓ IL-10); elevated anti-dsDNA autoantibodies in predisposed mice [9, 16, 37, 39].\n  - **Cutaneous & Metabolic Mediators:** Skin expresses CRH, ACTH, **CYP11B**, and **11β-HSD1** (increasing local keratinocyte cortisol) [26]; insulin signaling interacts bidirectionally with HPA hyperactivation [25]; micronutrient deficiencies (magnesium, vitamin D) enhance glucocorticoid signaling and neuromuscular tension [30]; chronic stress alters bone marrow/spleen lipid mediators [33].\n\n- **14. Systemic Physiological Responses:**\n  - **Immune & Hematopoietic:** Blunted dendritic cell tolerogenicity (impairing self/non-self discrimination), ↓ Treg number/function and ↓ IL-10, ↑ Th17/IL-17, ↑ macrophage TNF-α/IL-1β/IL-6, ↑ B-cell autoantibodies, and ↓ NK cell cytolytic activity [9, 52-54]. In bone marrow, cortisol and catecholamines activate HSCs, expand myeloid lineages at the expense of lymphoid progenitors, release inflammatory monocytes, and impair HSC self-renewal [27, 31].\n  - **Autonomic & Cardiovascular:** Fight-or-flight increases blood pressure, cardiac output, bronchodilation, and blood glucose [38]; endocrine challenges alter vagal/heart rate variability (HRV) activity [25]; chronic HPA dysregulation drives hypertension, endothelial damage, dyslipidemia, insulin resistance, reduced hemodynamic stability, and cardiovascular mortality [23, 53].\n  - **Endocrine & Metabolic:** Impaired cortisol regulation and metabolic imbalance in overtraining syndrome (OTS) and type 2 diabetes [25, 55].\n  - **Gastrointestinal:** Visceral hypersensitivity, altered motility, gut barrier dysfunction (IBS), intensified mucosal inflammation (IBD), and altered microbiota–gut–brain signaling [29].\n  - **Integumentary (Skin):** Delayed wound healing (IL-6, TNF-α), collagen degradation/photoaging, and impaired skin barrier repair (atopic dermatitis) [26, 46].\n  - **Musculoskeletal:** Muscle wasting/atrophy via ubiquitin-proteasome catabolic pathways, chronic muscle pain, and stress-related muscle tension/bruxism [30].\n\n- **15. Stress Axes Activation (HPA & SAM):**\n  - **HPA Axis:** Acute activation is self-limiting via negative feedback [36, 38]. Chronic activation produces hypercortisolism, loss of circadian/pulsatile rhythm, GR resistance (e.g., blunted dexamethasone suppression of IL-6 in chronic caregivers), and eventual adrenal resistance/exhaustion leading to **paradoxical hypocortisolism** [14, 40, 41]. Sustained HPA responses are documented in IBS [29] and hyper-reactivity in Fischer 344 rats [23].\n  - **SAM / Sympathetic Nervous System (SNS):** Parallel fight-or-flight catecholamine release is permissively enhanced by cortisol [38, 52]; SNS and HPA signals converge on bone marrow HSCs to drive myelopoiesis [27], while endocrine HPA challenges induce vagal/autonomic HRV shifts [25].\n\n- **16. Associated Functional Complaints:**\n  - Descriptively associated with chronic pain and pain sensitization [8], chronic muscle pain [30], neuropathic pain [10], visceral pain [29], bruxism and muscle tension [30], fatigue (in SLE) [34], somatization [8, 15], delayed wound healing [26, 46], and GI motility/barrier symptoms [29].\n\n- **18. Subtle or Latent Signs:**\n  - **Cortisol Awakening Response (CAR):** Abnormal CAR patterns serve as a biomarker of HPA axis integrity linked to mood and cognitive disorders [56].\n  - **Hair & Salivary Cortisol:** Elevated hair and salivary cortisol reflecting long- and short-term HPA hyperactivity in autoimmune patients [8, 15].\n  - **Blunted Glucocorticoid Sensitivity:** Reduced *ex vivo* dexamethasone suppression of IL-6 in chronically stressed caregivers [14].\n  - **Latent Inflammatory Priming:** Elevated inflammatory markers persisting decades after adverse childhood experiences [46].\n\n- **19. Protective & Regulation Strategies:**\n  - **Mind–Body & Psychological Interventions:** Mindfulness and Mindfulness-Based Stress Reduction (MBSR) enhance emotional regulation, downregulate physiological stress responses, and improved emotional coping and distress in a pilot RCT for SLE [10, 48]; meditation modulates inflammatory responses and reduces pain [10]; adaptive coping, social support, emotion-focused coping, and problem-solving reduce psychological burden and burnout [49].\n  - **Environmental & Social Buffering:** Exposure to natural environments lowers cortisol and improves mental health [48]; gradual stressor exposure and social buffering reduced physiological stress markers in piglets [49].\n  - **Physical Activity & Lifestyle:** Regular physical activity, adequate sleep, and dietary/lifestyle reform improve physiological parameters, fatigue (SLE), and disease activity/quality of life (e.g., tele-yoga RCT in ankylosing spondylitis; holistic wellness in RA) [10, 34].\n  - **Multidisciplinary Care:** EULAR recommendations emphasize patient education, psychosocial support, and physical therapy in SLE and systemic sclerosis [34].\n\n- **20. Integrative Psychophysiological Loop:**\n  - Chronic psychological/environmental stress is processed by limbic circuits (amygdala, BNST, PFC) to drive hypothalamic PVN CRH → pituitary ACTH → sustained adrenal cortisol [12, 13]. Excess cortisol downregulates hippocampal/PFC GRs (impairing negative feedback) [40], induces peripheral immune GR resistance [14, 35], and activates pro-inflammatory MR signaling [53], shifting immune cells toward ↑ IL-1β, IL-6, TNF-α, IL-17 and ↓ IL-10/Treg [9, 39]. Pro-inflammatory cytokines then positively feed back to further stimulate CRH and ACTH release [37], while stress-mobilized bone marrow monocytes interact directly with adrenal zona fasciculata cells to modulate glucocorticoid output [32], and aging/social isolation reinforce neuroinflammation and immune senescence [47].\n\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - **Investigated Biomarkers:** Hair and salivary cortisol [8, 15], CAR [56], dexamethasone-mediated IL-6 suppression [14], IL-1β, IL-6, TNF-α, IL-17, IL-10 [9, 37, 39], Treg/Th17 ratios [8, 9, 16], NK cell activity [9, 52], anti-dsDNA antibodies and proteinuria [8, 16], and genetic/epigenetic markers (HLA, *PTPN22*, *PD-1*, *NOD2*, *ATG16L1*, H3K27 acetylation, DNA methylation, non-coding RNAs) [18, 19, 21, 22].\n  - **Associated Conditions (Descriptive):** Autoimmune diseases (SLE, RA, MS, Sjögren's syndrome, systemic sclerosis, T1DM, Hashimoto's/autoimmune thyroid disease, IBD/Crohn's/ulcerative colitis, ankylosing spondylitis, atopic dermatitis) [5, 8, 15, 16, 19, 21, 26, 29, 34, 35]; metabolic/endocrine conditions (type 2 diabetes, metabolic syndrome, overtraining syndrome) [25, 55]; cardiovascular disease and hypertension [23, 53]; IBS [29]; chronic pain/cachexia [8, 30]; and neuropsychiatric/neurodegenerative disorders (melancholic depression, mood/cognitive disorders, Alzheimer's disease/dementia) [47, 56].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Research Gaps in Low-Resource Settings:** The authors note a lack of high-quality studies in low-resource settings to define and implement effective non-pharmacological strategies globally [34].\n- **Unresolved Mechanistic & Temporal Dynamics:** The precise molecular mechanisms driving the transition from immune tolerance to autoimmunity under chronic stress, the temporal dynamics of glucocorticoid resistance versus hypercortisolism, and the specific determinants of individual susceptibility or resilience to HPA dysregulation remain unclear [50].\n- **Multifactorial Confounding:** Genetic susceptibility, epigenetic modifications, environmental exposures, the microbiome, and sex hormones interact with neuroendocrine stress pathways, complicating causal isolation [50].\n- **Reversibility & Circadian Significance:** The reversibility of HPA axis alterations and immune dysfunction after stress or inflammation resolves, as well as the clinical significance of circadian rhythm disturbances in humans, require further clarification via longitudinal, multi-omics, systems-level studies [5, 57].\n\n---\n\n### E. Items Not Covered in This Source\n`2, 5, 6, 7, 8, 9, 17`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Rejection\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single provided source. Never extrapolate, guess, or import knowledge from outside this document.\n2. Write the entire fact sheet in clear, precise scientific English.\n3. DO NOT impose artificial brevity on topics actually covered by this paper: extract every relevant physiological mechanism, brain region, neurotransmitter/hormone, biomarker, sample size, statistical direction, and protocol detail present in the text.\n4. Conversely, DO NOT pad or repeat empty sections: for any numbered item (0–21) NOT addressed by this paper, omit it from Section C and simply list its number at the end under Section E (`NOT COVERED IN THIS SOURCE`).\n5. EPISTEMIC SEPARATION (CRITICAL): Clearly distinguish what the authors THEMSELVES measured/tested empirically in this paper (Section A) from secondary literature cited in the Introduction, Literature Review, or Discussion (Section B). Never present a cited hypothesis or background claim as an empirical finding of this paper.\n6. SPECIES / DESIGN CLARITY: Explicitly specify human studies (meta-analyses, RCTs, longitudinal cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. EDUCATIONAL & WELLNESS BOUNDARY: Report scientific mechanisms objectively without prescribing medical treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis & Allostatic Load Context:** adaptive biological role, transition from acute allostasis to chronic allostatic load/overload.\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "9236e782-537d-4099-9594-82d805a21f52",
+  "sources_used": [
+    "85af3e4e-35d8-4753-9af1-987f015b2d93"
+  ],
+  "citations": {
+    "1": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "2": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "3": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "4": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "5": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "6": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "7": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "8": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "9": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "10": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "11": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "12": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "13": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "14": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "15": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "16": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "17": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "18": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "19": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "20": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "21": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "22": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "23": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "24": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "25": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "26": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "27": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "28": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "29": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "30": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "31": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "32": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "33": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "34": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "35": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "36": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "37": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "38": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "39": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "40": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "41": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "42": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "43": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "44": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "45": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "46": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "47": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "48": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "49": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "50": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "51": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "52": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "53": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "54": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "55": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "56": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+    "57": "85af3e4e-35d8-4753-9af1-987f015b2d93"
+  },
+  "references": [
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 1,
+      "chunk_id": "2ef5a0ce-e212-4f4b-a22b-ed464cd3a46f",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Int J Mol Sci . 2025 Oct 14;26(20):9994. doi: 10.3390/ijms26209994 Search in PMC Search in PubMed View in NLM Catalog Add to search Chronic Stress and Autoimmunity: The Role of HPA Axis and Cortisol Dysregulation Sergio Gutierrez Nunez Sergio Gutierrez Nunez 1 Department of Anesthesiology, Advocate Illinois Masonic Medical Center, Chicago, IL 60657, USA; sergio.gutierreznunez@aah.org (S.G.N.); sara.peixotorabelo@aah.org (S.P.R.); suboticnikola412@gmail.com (N.S.); wilcaruso@gmail.com (J.W.C.)"
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 2,
+      "chunk_id": "fb2b5b0d-d690-4629-9917-19470e64d035",
+      "cited_text": "Find articles by Sergio Gutierrez Nunez 1, † , Sara Peixoto Rabelo Sara Peixoto Rabelo 1 Department of Anesthesiology, Advocate Illinois Masonic Medical Center, Chicago, IL 60657, USA; sergio.gutierreznunez@aah.org (S.G.N.); sara.peixotorabelo@aah.org (S.P.R.); suboticnikola412@gmail.com (N.S.); wilcaruso@gmail.com (J.W.C.) Find articles by Sara Peixoto Rabelo 1, † , Nikola Subotic Nikola Subotic 1 Department of Anesthesiology, Advocate Illinois Masonic Medical Center, Chicago, IL 60657, USA; sergio.gutierreznunez@aah.org (S.G.N.); sara.peixotorabelo@aah.org (S.P.R.); suboticnikola412@gmail.com (N.S.); wilcaruso@gmail.com (J.W.C.)"
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 3,
+      "chunk_id": "086b3786-3425-46f5-9a40-f163c6510c7f",
+      "cited_text": "Find articles by Nikola Subotic 1 , James Wilson Caruso James Wilson Caruso 1 Department of Anesthesiology, Advocate Illinois Masonic Medical Center, Chicago, IL 60657, USA; sergio.gutierreznunez@aah.org (S.G.N.); sara.peixotorabelo@aah.org (S.P.R.); suboticnikola412@gmail.com (N.S.); wilcaruso@gmail.com (J.W.C.) Find articles by James Wilson Caruso 1 , Nebojsa Nick Knezevic Nebojsa Nick Knezevic 1 Department of Anesthesiology, Advocate Illinois Masonic Medical Center, Chicago, IL 60657, USA; sergio.gutierreznunez@aah.org (S.G.N.); sara.peixotorabelo@aah.org (S.P.R.); suboticnikola412@gmail.com (N.S.); wilcaruso@gmail.com (J.W.C.) 2"
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 4,
+      "chunk_id": "3b03344b-8e06-46da-a0f4-282b5b174901",
+      "cited_text": "Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC12563903/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 5,
+      "chunk_id": "b293100f-daa4-4b69-ace5-8858c9d593be",
+      "cited_text": "PMC Copyright notice PMCID: PMC12563903 PMID: 41155288 Abstract Autoimmune diseases are chronic inflammatory conditions characterized by the breakdown of immune tolerance to self-antigens. While genetic and environmental factors play key roles, growing evidence highlights chronic stress as a significant contributor to immune dysregulation through its impact on the hypothalamic–pituitary–adrenal (HPA) axis. The HPA axis, primarily via cortisol secretion, serves as the major neuroendocrine mediator of stress responses, influencing both immune regulation and systemic homeostasis. This review synthesizes current literature on HPA axis physiology, the mechanisms of cortisol signaling, and the maladaptive effects of chronic stress. Emphasis is placed on clinical and experimental findings linking HPA dysfunction to immune imbalance and autoimmunity, as well as organ-specific consequences across neuroimmune, endocrine, cardiovascular, gastrointestinal, integumentary, and musculoskeletal systems. Chronic stress leads to impaired HPA axis feedback, glucocorticoid receptor resistance, and paradoxical cortisol dysregulation, fostering a pro-inflammatory state. This dysregulation promotes cytokine imbalance, weakens protective immune mechanisms, and shifts the immune response toward autoimmunity. Evidence from both human and animal studies associates persistent HPA dysfunction with diseases such as systemic lupus erythematosus, rheumatoid arthritis, and multiple sclerosis. HPA axis dysregulation under chronic stress constitutes a critical mechanistic link between psychological stress and autoimmune disease. Understanding these pathways provides opportunities for therapeutic interventions, including stress management, lifestyle modification, and neuroendocrine-targeted treatments. Future research should focus on multi-omics and longitudinal approaches to clarify the reversibility of HPA alterations and identify resilience factors."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 6,
+      "chunk_id": "f1769883-4ef6-4b9e-9d04-7d3eb7d45471",
+      "cited_text": "Open in a new tab Author Contributions Conceptualization, S.G.N., S.P.R. and N.N.K.; writing—original draft preparation, S.G.N., S.P.R., N.S.; writing—review and editing, S.G.N., S.P.R., N.S., and J.W.C.; visualization, J.W.C.; supervision, N.N.K.; project administration, N.N.K. All authors have read and agreed to the published version of the manuscript. Institutional Review Board Statement Not applicable. Informed Consent Statement Not applicable. Data Availability Statement No new data were created or analyzed in this study."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 7,
+      "chunk_id": "83fb5ce2-cc9a-450b-89dc-9217751d40aa",
+      "cited_text": "Associated Data This section collects any data citations, data availability statements, or supplementary materials included in this article. Data Availability Statement No new data were created or analyzed in this study. Articles from International Journal of Molecular Sciences are provided here courtesy of Multidisciplinary Digital Publishing Institute (MDPI) ACTIONS View on publisher site PDF (802.5 KB) Cite Collections Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC12563903/ Copy"
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 8,
+      "chunk_id": "f213ad4c-697e-464a-bae2-d79ed92c8439",
+      "cited_text": "Table 1. Clinical evidence linking chronic stress, HPA axis dysregulation, and autoimmunity. <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Study/Authors",
+            "Population/Model",
+            "HPA Axis Findings",
+            "Cytokine/Immune Findings",
+            "Autoimmune/Clinical Outcome"
+          ],
+          [
+            "Montero-López et al. (2017) [",
+            "35 women with SLE, Sjögren's, systemic sclerosis vs. 30 controls",
+            "Elevated hair and salivary cortisol",
+            "Altered stress biomarkers; higher somatization and lower anxiety scores",
+            "Supports hyperactivation of the HPA axis in autoimmune disease"
+          ],
+          [
+            "Song et al. (2018) [",
+            "Population-based cohort (>100,000) with stress-related disorders",
+            "Stress-related disorders are used as a proxy for chronic HPA dysregulation",
+            "Association with pro-inflammatory signaling pathways",
+            "Higher risk of autoimmune diseases (HR ≈ 1.1–1.5 by disease)"
+          ],
+          [
+            "Zhang et al. (2025) [",
+            "Lupus-prone MRL-lpr vs. MRL/MPJ mice under predator stress",
+            "Heightened HPA sensitivity; stress reactivity increased",
+            "↑ IL-6, ↑ Th17, ↓ Treg; ↑ anti-dsDNA antibodies; proteinuria",
+            "Accelerated lupus progression in predisposed mice"
+          ],
+          [
+            "Lei et al. (2025) [",
+            "Narrative mini-review—depressive disorders with chronic stress",
+            "HPA dysregulation; hippocampal GR downregulation/feedback impairment",
+            "Neuroinflammation; reduced glucocorticoid signaling efficacy",
+            "Increased vulnerability to inflammatory and autoimmune conditions"
+          ],
+          [
+            "Hannibal & Bishop (2014) [",
+            "Clinical populations with chronic pain",
+            "Cortisol dysfunction in chronic stress contexts",
+            "Altered cytokine regulation and sensitization to pain",
+            "Rationale for stress-management to restore HPA–immune balance"
+          ],
+          [
+            "Breunig et al. (2025) [",
+            "Genetic/psychiatric comorbidity analysis",
+            "Shared stress–immune regulatory architecture",
+            "Overlap of inflammatory pathways across disorders",
+            "Supports clustering of psychiatric and autoimmune diseases"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 9,
+      "chunk_id": "ee7a99af-8535-420b-ad27-4f8a3f64d54a",
+      "cited_text": "Table 2. Immune cell-specific cytokine changes during chronic stress/HPA dysfunction. <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Immune Cell Type",
+            "Normal (Acute Stress)",
+            "Chronic Stress/HPA Dysregulation",
+            "Key References"
+          ],
+          [
+            "Macrophages",
+            "Balanced cytokine production; tissue repair support",
+            "↑ TNF-α, ↑ IL-1β, ↑ IL-6; pro-inflammatory phenotype",
+            "["
+          ],
+          [
+            "Dendritic Cells",
+            "Tolerogenic programming is maintained by cortisol; balanced antigen presentation",
+            "Reduced tolerogenicity and impaired maintenance of self-tolerance",
+            "["
+          ],
+          [
+            "T Regulatory Cells (Tregs)",
+            "↑ IL-10; suppression of autoreactive responses",
+            "↓ Treg number/function; ↓ IL-10; impaired tolerance",
+            "["
+          ],
+          [
+            "Th17 Cells",
+            "Limited activation under immune homeostasis",
+            "↑ IL-17; promotes autoimmunity and chronic inflammation",
+            "["
+          ],
+          [
+            "B Cells",
+            "Controlled antibody production",
+            "↑ Autoantibody production (e.g., anti-dsDNA)",
+            "["
+          ],
+          [
+            "Natural Killer (NK) Cells",
+            "Cytolytic activity and immune surveillance",
+            "↓ NK activity; reduced cytotoxicity and cytokine output",
+            "["
+          ],
+          [
+            "Microglia/Astrocytes",
+            "CNS homeostasis; controlled cytokine milieu",
+            "↑ Pro-inflammatory cytokines; impaired GR sensitivity; neuroinflammation",
+            "["
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 10,
+      "chunk_id": "42fe1809-555e-466a-b9e6-776b94183880",
+      "cited_text": "Lifestyle interventions also play a key role in long-term stress management and prevention of HPA axis maladaptation. In individuals with chronic conditions such as hypertension, adherence to lifestyle reform—including diet, exercise, and stress reduction techniques—has been associated with improved physiological parameters and better disease control [ 91 ]. Non-pharmacological interventions have also gained growing recognition as essential adjuncts in the management of autoimmune diseases. These strategies address not only the physical symptoms but also the psychological and functional impairments often experienced by patients. Mind–body practices such as meditation and mindfulness-based stress reduction (MBSR) have demonstrated positive effects on stress perception and disease-related outcomes. In a pilot randomized controlled trial, an adapted MBSR protocol for patients with systemic lupus erythematosus (SLE) led to improved emotional coping and decreased psychological distress [ 92 ]. Meditation has also been shown to modulate the inflammatory response and reduce pain, possibly through neuroendocrine and immune system interactions [ 93 ]. Similarly, wellness practices—including stress management, regular physical activity, and adequate sleep—have been advocated as core components of holistic care in rheumatoid arthritis (RA), with potential benefits extending beyond conventional treat-to-target strategies [ 94 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 11,
+      "chunk_id": "6a36c1e1-5f31-4394-9e82-a7a618c442cd",
+      "cited_text": "Clinical data shows elevated cortisol levels in patients with autoimmune diseases, supporting the link between chronic stress and autoimmunity [ 14 ]. Findings that may indicate that stress-induced neuroendocrine imbalance is not only linked to immune dysfunction but also clinically relevant in autoimmune disease pathogenesis. Accordingly, this review aims to summarize the physiology of the HPA axis and glucocorticoid signaling, analyze the mechanisms by which chronic stress induces immune dysregulation, examine organ-specific consequences across systems, and discuss therapeutic implications of targeting stress-responsive pathways in autoimmune disease."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 12,
+      "chunk_id": "778054c1-6ab6-44cd-a054-f7f3502a9dc1",
+      "cited_text": "Stress-related mental and physiological inputs are integrated by limbic structures, particularly the amygdala and prefrontal cortex, which relay signals to the paraventricular nucleus (PVN) of the hypothalamus [ 4 ]. The PVN plays a pivotal role by secreting corticotropin-releasing hormone (CRH), the key initiator of the HPA axis cascade. CRH then stimulates the anterior pituitary to release adrenocorticotropic hormone (ACTH), ultimately driving cortisol secretion by the adrenal cortex [ 4 , 5 ]. Under physiological conditions, cortisol exerts many effects through complex mechanisms that include, but are not limited to, binding to intracellular glucocorticoid receptors (GRs) and regulating gene transcription [ 6 ]. It maintains homeostasis and exerts anti-inflammatory actions, such as regulating leukocyte trafficking and reducing pro-inflammatory cytokine secretion, via these pathways [ 7 , 8 ]. Moreover, cortisol enhances catecholamine actions, further shaping immune responses by modulating cytokine production [ 9 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 13,
+      "chunk_id": "a6c27c95-fc66-4922-8261-3a7548c3db10",
+      "cited_text": "Cortisol is a glucocorticoid hormone secreted at a basal state that follows a pulsatile and oscillatory nature according to the circadian rhythm [ 18 ]. Additionally, surges in cortisol levels occur in response to stressful stimuli. Neurons in the paraventricular nucleus (PVN) receive sensory input through several relays. One notable relay comes from the amygdala, a key brain structure involved in processing fear and emotions [ 4 ]. It communicates with the PVN via intermediary neurons in the bed nucleus of the stria terminalis and neighboring hypothalamic nuclei. This network ensures that emotional or psychological stressors can trigger an activation of the HPA axis and subsequent cortisol release [ 4 , 19 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 14,
+      "chunk_id": "0a0e2b4f-1f8f-4223-8a8e-40c3bdad9b6a",
+      "cited_text": "The HPA axis alterations have many clinical implications: hypocortisolism and glucocorticoid resistance can impair multiple physiological systems and functions [ 6 ]. Additionally, these dysfunctions increase the vulnerability to inflammatory or autoimmune diseases due to inadequate glucocorticoid-mediated immune regulation [ 21 ]. 4. Immunological Consequences of HPA Axis Dysfunction The pulsatile, circadian, and natural rhythm of cortisol release plays a crucial role in synchronizing immune responses and maintaining homeostasis. A study that tested the primary hypothesis that chronic psychological stress impairs the immune system's capacity to respond to the anti-inflammatory actions of glucocorticoid hormones. The results provided preliminary support: among parents of cancer patients, dexamethasone's ability to suppress IL-6 production was significantly reduced compared to parents of medically healthy children [ 21 ]. These findings suggest that HPA axis dysregulation under chronic stress may lead to an altered cortisol response, impairing effective immune regulation. This may lead to sustained production of pro-inflammatory cytokines like IL-6 and TNF-α [ 23 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 15,
+      "chunk_id": "188270eb-b12a-4151-b21f-9db8bb1b98b0",
+      "cited_text": "A study by Montero Lopez et al. [ 14 ] examined HPA axis activity in 65 women, 35 with autoimmune diseases (SLE, Sjögren's syndrome, systemic sclerosis) and 30 healthy controls. Higher cortisol levels were observed in both saliva and hair samples of the affected group, alongside elevated somatization scores and lower anxiety scores. Assessments included perceived stress measures, the SCL-90-R questionnaire, and cortisol analyses. These findings indicate increased short-term and long-term HPA axis activity in women with autoimmune diseases."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 16,
+      "chunk_id": "66710990-a392-419e-9eab-1c23a50aec76",
+      "cited_text": "A study, based on an animal model, conducted by Song et al. [ 33 ] explored the relationship between stress-related disorders and 41 autoimmune diseases in men and women using both population-based and sibling comparison designs. Risk levels varied by disease—for instance, hazard ratios ranged from 1.09 for rheumatoid arthritis to 1.49 for autoimmune thyroid disease, possibly reflecting differences in disease severity or underlying mechanisms [ 40 ]. An animal model study by Zhang et al. [ 34 ] explored the relationship between anxiety and systemic lupus erythematosus (SLE) in MRL-lpr and MRL/MPJ mice exposed to predator-induced stress (cats). MRL-lpr mice demonstrated heightened stress sensitivity, accompanied by pronounced immunological alterations—increased IL-6 levels, elevated anti-dsDNA antibodies, proteinuria, reduced Treg, and elevated Th17 cell proportions—indicative of accelerated disease progression. In contrast, MRL/MPJ mice exhibited a moderate inflammatory response without signs of immune dysregulation or renal impairment. These findings suggest that stress may exacerbate lupus pathology in genetically predisposed individuals."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 17,
+      "chunk_id": "0657b4eb-4aea-483b-8edf-23714c78bde6",
+      "cited_text": "Lin S.C., Yen J.H., Tsai J.J., Tsai W.C., Ou T.T., Liu H.W., Chen C.J. Association of a programmed death 1 gene polymorphism with the development of rheumatoid arthritis, but not systemic lupus erythematosus. Arthritis Rheum. 2004;50:770–775. doi: 10.1002/art.20040. [ DOI ] [ PubMed ] [ Google Scholar ] Nielen M.M., van Schaardenburg D., Reesink H.W., van de Stadt R.J., van der Horst-Bruinsma I.E., de Koning M.H.M.T., Habibuw M.R., Vandenbroucke J.P., Dijkmans B.A.C. Specific autoantibodies precede the symptoms of rheumatoid arthritis: A study of serial measurements in blood donors. Arthritis Rheum. 2004;50:380–386. doi: 10.1002/art.20018. [ DOI ] [ PubMed ] [ Google Scholar ] Prokunina L., Padyukov L., Bennet A., de Faire U., Wiman B., Prince J., Alfredsson L., Klareskog L., Alarcón-Riquelme M. Association of the PD-1.3A allele of the PDCD1 gene in patients with rheumatoid arthritis negative for rheumatoid factor and the shared epitope. Arthritis Rheum. 2004;50:1770–1773. doi: 10.1002/art.20280. [ DOI ] [ PubMed ] [ Google Scholar ] Criswell L.A., Pfeiffer K.A., Lum R.F., Gonzales B., Novitzke J., Kern M., Moser K.L., Begovich A.B., Carlton V.E., Li W., et al. Analysis of families in the Multiple Autoimmune Disease Genetics Consortium (MADGC) collection: The PTPN22 620W allele associates with multiple autoimmune phenotypes. Am. J. Hum. Genet. 2005;76:561–571. doi: 10.1086/429096. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Song H., Fang F., Tomasson G., Arnberg F.K., Mataix-Cols D., Fernández de la Cruz L.F., Almqvist C., Fall K., Valdimarsdóttir U.A. Association of Stress-Related Disorders with Subsequent Autoimmune Disease. JAMA. 2018;319:2388–2400. doi: 10.1001/jama.2018.7028. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zhang F., Zhang Q., Dang R.N., Tian X.X., Li L.J., Zhou Q.M., Li X.Y., Wu Y.S., Zou H.M. Effects of environmentally-induced anxiety on autoimmunity in the MRL/lpr mouse. Lupus Sci. Med. 2025;12:e001528. doi: 10.1136/lupus-2025-001528. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Begovich A.B., Caillier S.J., Alexander H.C., Penko J.M., Hauser S.L., Barcellos L.F., Oksenberg J.R. The R620W polymorphism of the protein tyrosine phosphatase PTPN22 is not associated with multiple sclerosis. Am. J. Hum. Genet. 2005;76:184–187. doi: 10.1086/427244. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Homer C.R., Richmond A.L., Rebert N.A., Achkar J.P., McDonald C. ATG16L1 and NOD2 interact in an autophagy-dependent antibacterial pathway implicated in Crohn's disease pathogenesis. Gastroenterology. 2010;139:1630–1641. doi: 10.1053/j.gastro.2010.07.006. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lees C.W., Barrett J.C., Parkes M., Satsangi J. New IBD genetics: Common pathways with other diseases. Gut. 2011;60:1739–1753. doi: 10.1136/gut.2009.199679. [ DOI ] [ PubMed ] [ Google Scholar ] Hamilton J.P. Epigenetics: Principles and practice. Dig. Dis. 2011;29:130–135. doi: 10.1159/000323874. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] El Hadad J., Schreiner P., Vavricka S.R., Greuter T. The Genetics of Inflammatory Bowel Disease. Mol. Diagn. Ther. 2024;28:27–35. doi: 10.1007/s40291-023-00678-7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Richard-Miceli C., Criswell L.A. Emerging patterns of genetic overlap across autoimmune disorders. Genome Med. 2012;4:6. doi: 10.1186/gm305. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sanders V.M., Straub R.H. Norepinephrine, the beta-adrenergic receptor, and immunity. Brain Behav. Immun. 2002;16:290–332. doi: 10.1006/brbi.2001.0639. [ DOI ] [ PubMed ] [ Google Scholar ] Muscari I., Fierabracci A., Adorisio S., Moretti M., Cannarile L., Hong V.T.M., Ayroldi E., Delfino D.V. Glucocorticoids and natural killer cells: A suppressive relationship. Front. Immunol. 2021;12:744215. doi: 10.1016/j.bcp.2022.114930. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 18,
+      "chunk_id": "46071b18-287c-4f69-ba9d-0429e7f2ed7d",
+      "cited_text": "5. Clinical and Experimental Evidence As previously mentioned, autoimmune diseases have a multifactorial etiology. In addition to environmental factors, numerous genetic, immunological, and hormonal components—many of which are independent of environmental conditions—play a significant role in their development. Physical and psychological stress are also considered important triggers in the onset of various autoimmune diseases [ 27 ]. Although many studies have not confirmed a strong role of genetic factors or predispositions in the development of autoimmune diseases, aside from the well-documented involvement of human leukocyte antigen (HLA) evidence for other genetic components, such as the regulatory gene CTLA-4, remains limited [ 28 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 19,
+      "chunk_id": "b6a3266f-4e88-475b-a345-505768de8b97",
+      "cited_text": "However, certain studies have indicated a significant influence of the PD-1 gene, a member of the CTLA-4 family, in the pathogenesis of more severe forms of autoimmune diseases, particularly rheumatic disorders [ 29 , 30 , 31 ]. In a study conducted by Criswell et al. [ 32 ], the association of the 620 V variant of the protein tyrosine phosphatase PTPN22 with several autoimmune diseases—including systemic lupus erythematosus (SLE), rheumatoid arthritis (RA), type 1 diabetes mellitus (T1DM), and Hashimoto's thyroiditis—was examined, with a positive correlation observed. As summarized in Table 1 , clinical and population studies consistently link chronic stress–related HPA axis dysregulation with elevated cortisol, pro-inflammatory signaling, and higher autoimmune disease risk."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 20,
+      "chunk_id": "eb733ce7-b116-45a1-b860-7de584ef557a",
+      "cited_text": "Open in a new tab Human cohorts and patient studies show elevated hair/salivary cortisol, altered stress biomarkers, and increased autoimmune risk; animal models demonstrate stress-exacerbated disease activity. Abbreviations: HPA, hypothalamic–pituitary–adrenal; HR, hazard ratio; SLE, systemic lupus erythematosus; Th17, T helper 17; Treg, regulatory T cell; ↑ increased; ↓ decreased Interestingly, the same study reported a negative correlation between this genetic variant and the development of multiple sclerosis, a finding also confirmed by research conducted by Begovich et al. [ 35 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 21,
+      "chunk_id": "1f369c5b-48d8-433f-b6a4-7cb645b59026",
+      "cited_text": "The development of autoimmune intestinal diseases, particularly Crohn's disease, has been associated with specific genetic loci, including variants in the NOD2 and ATG16L1 genes. These genetic changes disrupt the autophagy process in dendritic cells of patients with Crohn's disease [ 36 ]. Genome-wide association studies (GWAS) have significantly advanced our understanding of inflammatory bowel diseases (IBD), identifying 99 susceptibility loci—71 for Crohn's disease and 47 for ulcerative colitis, with approximately one-third shared between the two. Shared risk genes are involved in immune regulation, particularly the IL-23/Th17 signaling pathway (e.g., STAT3, TYK2, IL23R, IL12B, JAK2), along with others such as REL, NKX2.3, SMAD3, IL10, CARD9, ICOSLG, ORMDL3, and PRDM1. Crohn's disease is specifically associated with genes involved in autophagy and innate immunity (IRGM, ATG16L1, NOD2), highlighting defective bacterial clearance as a key mechanism. In contrast, ulcerative colitis shows associations with genes related to epithelial barrier function (LAMB1, GNA12, CDH1, HNF4A) [ 37 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 22,
+      "chunk_id": "e8110e8f-c074-48ed-89d5-ed914e0ee869",
+      "cited_text": "Epigenetic mechanisms are increasingly recognized as key contributors to the pathogenesis of IBD, potentially explaining its “hidden heritability.” Epigenetics links environmental influences with genetic background by studying heritable changes in gene function that are not caused by alterations in the DNA sequence (e.g., mutations or recombination) [ 38 ]. The main epigenetic modifications include: [ 27 ] post-translational histone modifications, such as H3K27 acetylation; [ 28 ] expression of non-coding RNAs; and [ 29 ] DNA methylation, the most extensively studied to date [ 39 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 23,
+      "chunk_id": "6f1979f4-ab34-41ea-8886-e51ed4091b0d",
+      "cited_text": "6.3. Cardiovascular Consequences of HPA Axis Dysfunction in Chronic Stress and Autoimmunity Chronic HPA axis dysregulation is increasingly recognized as a key contributor to cardiovascular disease through its effects on cortisol, vascular tone, glucose metabolism, and inflammation. HPA axis hyperactivity has been linked to poor cardiovascular outcomes. Jokinen (2009) found that elevated HPA activity in mood disorder patients was associated with increased cardiovascular mortality, likely due to stress-related neuroendocrine imbalances and vascular dysfunction [ 60 ]. Girod and Brotman highlighted that chronic glucocorticoid imbalance contributes to hypertension, endothelial damage, dyslipidemia, and insulin resistance-key risk factors for cardiovascular disease [ 61 ]. Vodička et al. found that rats exposed to repeated stress had reduced hemodynamic and behavioral stability, suggesting excessive cortisol may increase vulnerability to stress-related cardiac events [ 62 ]. Joseph and Whirledge (2017) emphasize that chronic HPA activation disrupts reproductive and metabolic balance, promoting systemic inflammation and endothelial dysfunction—key contributors to cardiovascular risk [ 63 ]. This underscores HPA hyperactivity as a systemic driver of cardiovascular pathology under chronic stress."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 24,
+      "chunk_id": "919d5c25-16de-4042-a5bd-ce256b8dec48",
+      "cited_text": "Xia L.P., Shen L., Kou H., Zhang B.J., Zhang L., Wu Y., Li X.J., Xiong J., Yu Y., Wang H. Prenatal Ethanol Exposure Enhances the Susceptibility to Metabolic Syndrome in Offspring Rats by HPA Axis-Associated Neuroendocrine Metabolic Programming. Int. J. Mol. Sci. 2016;17:1859. doi: 10.1016/j.toxlet.2014.01.023. [ DOI ] [ PubMed ] [ Google Scholar ] Cozma D., Siatra P., Oikonomakos I., Kalra D., Friedrich U.A., Dahl A., Bornstein S.R., Zeissig S., Andoniadou C.L., Steenblock C. Insulin Signaling in Hyperactivation of the HPA Axis in Metabolic Diseases. Ann. Rheum. Dis. 2022;81:SAT272. doi: 10.1530/endoabs.90.EP18. [ DOI ] [ Google Scholar ] Jokinen J. HPA axis hyperactivity and cardiovascular mortality in mood disorder inpatients. J. Affect. Disord. 2009;116:88–92. doi: 10.1016/j.jad.2008.10.025. [ DOI ] [ PubMed ] [ Google Scholar ] Girod J.P., Brotman D.J. Does altered glucocorticoid homeostasis increase cardiovascular risk? Cardiol. Rev. 2004;12:129–138. doi: 10.1016/j.cardiores.2004.07.006. [ DOI ] [ PubMed ] [ Google Scholar ] Vodička M., Vavřínová A., Mikulecká A., Zicha J., Behuliak M. Hyper-reactivity of HPA axis in Fischer 344 rats is associated with impaired cardiovascular and behavioral adaptation to repeated restraint stress. Physiol. Res. 2018;67:505–514. doi: 10.1080/10253890.2020.1777971. [ DOI ] [ PubMed ] [ Google Scholar ] Joseph D.N., Whirledge S. Stress and the HPA Axis: Balancing Homeostasis and Fertility. Int. J. Mol. Sci. 2017;18:2224. doi: 10.3390/ijms18102224. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Jones M.P., Dilley J.B., Drossman D., Crowell M.D. Brain–gut connections in functional GI disorders: Anatomic and physiologic relationships. Neurogastroenterol. Motil. 2006;18:91–103. doi: 10.1111/j.1365-2982.2005.00730.x. [ DOI ] [ PubMed ] [ Google Scholar ] Kennedy P.J., Cryan J.F., Quigley E.M.M., Dinan T.G., Clarke G. A sustained hypothalamic–pituitary–adrenal axis response to acute psychosocial stress in irritable bowel syndrome. Psychol. Med. 2014;44:3123–3134. doi: 10.1017/S003329171400052X. [ DOI ] [ PubMed ] [ Google Scholar ] Bonaz B.L. Brain–Gut Interactions in Inflammatory Bowel Disease. Gastroenterology. 2013;144:36–49. doi: 10.1053/j.gastro.2012.10.003. [ DOI ] [ PubMed ] [ Google Scholar ] Sandhu K.V., Sherwin E., Schellekens H., Stanton C., Dinan T.G., Cryan J.F. Feeding the microbiota–gut–brain axis: Diet, microbiome, and neuropsychiatry. Transl. Res. 2017;179:223–244. doi: 10.1016/j.trsl.2016.10.002. [ DOI ] [ PubMed ] [ Google Scholar ] Slominski A., Wortsman J., Tuckey R.C., Paus R. Differential expression of HPA axis homolog in the skin. Trends Endocrinol. Metab. 2007;18:17–25. doi: 10.1016/j.mce.2006.12.012. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Jozic I., Stojadinovic O., Kirsner R.S.F., Tomic-Canic M. Skin under the (Spot)-Light: Cross-Talk with the Central Hypothalamic-Pituitary-Adrenal (HPA) Axis. J. Investig. Dermatol. 2015;135:1469–1471. doi: 10.1038/jid.2015.56. [ DOI ] [ PubMed ] [ Google Scholar ] Vilela D.D.C., Chamusca F.V., Andrade J.C.S., Vallve M.L.F., Gonzalez A.C., Andrade Z.A., Medrado A.R.A.P., Reis S.R.A. Influence of the HPA axis on the inflammatory response in cutaneous wounds with the use of 670-nm laser photobiomodulation. Lasers Med. Sci. 2016;3:114–120. doi: 10.1016/j.jphotobiol.2012.05.018. [ DOI ] [ PubMed ] [ Google Scholar ] Lim H.S. Early stage ultraviolet irradiation damage to skin collagen can be suppressed by HPA axis control via controlled CYP11B. Biomed. Pharmacother. 2022;155:113716. doi: 10.1016/j.biopha.2022.113716. [ DOI ] [ PubMed ] [ Google Scholar ] Han M., Ban J.J., Bae J.S., Shin C.Y., Lee D.H., Chung J.H. UV irradiation to mouse skin decreases hippocampal neurogenesis and synaptic protein expression via HPA axis activation. Sci. Rep. 2017;7:42338. doi: 10.1038/s41598-017-15773-z. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 25,
+      "chunk_id": "ddd956e7-baff-4dae-8bab-ad902a37f036",
+      "cited_text": "6.2. Endocrine Consequences of HPA Axis Dysfunction in Chronic Stress and Autoimmunity HPA axis dysfunction disrupts endocrine balance and contributes to metabolic and autoimmune disorders. By regulating glucocorticoid release, it affects both energy metabolism and immune function, linking the neuroendocrine and peripheral systems. Agorastos et al. (2019) found that endocrine challenges trigger vagal changes, highlighting autonomic balance as key to HPA function [ 56 ]. This autonomic-endocrine interaction may be disrupted in chronic stress conditions, leading to maladaptive glucocorticoid secretion and enhanced inflammatory responses. Cadegiani and Kater (2019) observed impaired cortisol regulation and metabolic imbalance in athletes with overtraining syndrome (OTS), reflecting prolonged HPA hyperactivation [ 57 ]. These findings underscore the role of neuroendocrine stress pathways in systemic metabolic dysfunction. Prenatal factors can shape HPA-endocrine function. Xia et al. (2019) showed that prenatal ethanol exposure reprograms the HPA axis, increasing offspring susceptibility to metabolic syndrome by altering neuroendocrine-metabolic pathways [ 58 ]. Early-life stressors may thus predispose to metabolic and autoimmune disorders. Dysregulated insulin signaling is both a cause and effect of HPA axis hyperactivation in metabolic diseases. Cozma et al. (2022) linked impaired insulin pathways to chronic HPA activation, systemic inflammation, and metabolic dysfunction, highlighting endocrine-immune crosstalk in disease pathogenesis [ 59 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 26,
+      "chunk_id": "c6ff82c3-1e42-40b2-84d8-508f31d5f90c",
+      "cited_text": "6.5. Tegumentar Consequences of HPA Axis Dysfunction in Chronic Stress and Autoimmunity The skin functions as a peripheral neuroendocrine organ that mirrors the central HPA axis, expresses CRH, ACTH, and steroidogenic enzymes, allowing autonomous regulation of local stress responses, immune activity, and barrier integrity [ 68 ]. The cutaneous HPA-like axis is essential for maintaining local homeostasis and closely interacts with central neuroendocrine pathways. Jozic et al. highlight the dynamic cross-talk between the skin and the central HPA axis [ 69 ]. Dysregulation of the cutaneous HPA axis contributes to skin disorders and delayed wound healing. Vilela et al. showed that modulating HPA-driven inflammation improves wound repair by promoting tissue regeneration [ 70 ], highlighting the therapeutic potential of targeting HPA signaling in skin healing. Environmental stressors like UV radiation activate the HPA axis and worsen skin damage. Lim (2022) found that modulating HPA-related CYP11B activity can reduce early UV-induced collagen degradation, suggesting a glucocorticoid-mediated protective mechanism against photoaging [ 71 ]. Han et al. showed that UV skin irradiation triggers systemic HPA axis activation, affecting both skin health and reducing hippocampal neurogenesis and synaptic protein expression, revealing a bidirectional skin-brain stress axis [ 72 ]. Psychological stress affects skin barrier integrity and inflammation via HPA dysregulation. Lin et al. showed that stress-induced activation of 11β-HSD1 in keratinocytes raises local cortisol, impairing barrier repair and worsening atopic dermatitis [ 73 ]. The skin both regulates and is affected by HPA axis activity; stress-induced dysfunction worsens inflammation and healing, linking it to chronic inflammatory diseases."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 27,
+      "chunk_id": "2e77ae5a-a8e8-4e4a-a0c1-8461f04b1bb5",
+      "cited_text": "6.7. Hematopoietic Consequences of HPA Axis Dysfunction in Chronic Stress and Autoimmunity Chronic stress profoundly alters the hematopoietic system through dysregulation of the hypothalamic–pituitary–adrenal (HPA) axis and the sympathetic nervous system. Elevated cortisol and catecholamines act on bone marrow, leading to an expansion of myeloid lineages at the expense of lymphoid progenitors, thereby creating a microenvironment that favors autoimmunity [ 79 ]. Heidt et al. demonstrated that chronic variable stress activates hematopoietic stem cells (HSCs), driving sustained myelopoiesis and enhanced release of inflammatory monocytes into circulation [ 80 ]. This shift not only promotes systemic inflammation but also provides a mechanistic link between stress and the exacerbation of autoimmune pathology."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 28,
+      "chunk_id": "ef8a2d8f-d4ae-4445-b6f1-0f9d2178ce97",
+      "cited_text": "Lin T.K., Zhong L., Santiago J.L. Association between Stress and the HPA Axis in Atopic Dermatitis. Int. J. Mol. Sci. 2017;18:2131. doi: 10.3390/ijms18102131. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Webster J.M., Kempen L.J.A.P., Hardy R.S., Langen R.C.J. Inflammation and Skeletal Muscle Wasting During Cachexia. Front. Physiol. 2020;11:597675. doi: 10.3389/fphys.2020.597675. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Green P.G., Alvarez P., Levine J.D. Sexual dimorphic role of the glucocorticoid receptor in chronic muscle pain produced by early-life stress. Pain. 2013;154:1979–1986. doi: 10.1177/17448069211011313. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Braun T.P., Zhu X., Szumowski M., Scott G.D., Grossberg A.J., Levasseur P.R., Graham K., Khan S., Damaraju S., Colmers W.F., et al. Central nervous system inflammation induces muscle atrophy via activation of the hypothalamic-pituitary-adrenal axis. Brain Behav. Immun. 2011;25:544–552. doi: 10.1084/jem.20111020. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Gonsalves S.G., Ross A., Steele M.E., Saligan L.N. Differential impacts of body composition indices on cortisol response and HPA axis activity. Psychoneuroendocrinology. 2020;120:104798. doi: 10.1210/jendso/bvae163.168. [ DOI ] [ Google Scholar ] Pavlou I.A., Spandidos D.A., Zoumpourlis V., Adamaki M. Nutrient insufficiencies and deficiencies involved in the pathogenesis of bruxism (Review) Mol. Med. Rep. 2021;24:693. doi: 10.3892/etm.2023.12262. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Leimkühler N.B., Schneider R.K. Inflammatory bone marrow microenvironment. Hematol. Am. Soc. Hematol. Educ. Program. 2019;2019:294–302. doi: 10.1182/hematology.2019000045. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Heidt T., Sager H.B., Courties G., Dutta P., Iwamoto Y., Zaltsman A., von Zur Muhlen C., Bode C., Fricchione G.L., Denninger J., et al. Chronic variable stress activates hematopoietic stem cells. Nat Med. 2014;20:754–758. doi: 10.1038/nm.3589. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hofmann J., Kokkaliaris K.D. Bone marrow niches for hematopoietic stem cells: Life span dynamics and adaptation to acute stress. Blood. 2024;144:21–34. doi: 10.1182/blood.2023023788. [ DOI ] [ PubMed ] [ Google Scholar ] Gomes A.C., Saraiva M., Gomes M.S. The bone marrow hematopoietic niche and its adaptation to infection. Semin. Cell Dev. Biol. 2021;112:37–48. doi: 10.1016/j.semcdb.2020.05.014. [ DOI ] [ PubMed ] [ Google Scholar ] Bogeska R., Mikecin A.M., Kaschutnig P., Fawaz M., Büchler-Schäff M., Le D., Ganuza M., Vollmer A., Paffenholz S.V., Asada N., et al. Inflammatory exposure drives long-lived impairment of hematopoietic stem cell self-renewal activity and accelerated aging. Cell Stem Cell. 2022;29:1273–1284.e8. doi: 10.1016/j.stem.2022.06.012. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Fudulu D.P., Horn G., Hazell G., Lefrançois-Martinez A.M., Martinez A., Angelini G.D., Lightman S.L., Spiga F. Co-culture of monocytes and zona fasciculata adrenal cells: An in vitro model to study the immune-adrenal cross-talk. Mol. Cell Endocrinol. 2021;526:111195. doi: 10.1016/j.mce.2021.111195. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zhou H.Y., Feng X., Wang L.W., Zhou R., Sun H., Chen X., Lu R.B., Huang Y., Guo Q., Luo X.H. Bone marrow immune cells respond to fluctuating nutritional stress to constrain weight regain. Cell Metab. 2023;35:1915–1930.e8. doi: 10.1016/j.cmet.2023.08.009. [ DOI ] [ PubMed ] [ Google Scholar ] Horikawa I., Nagai H., Taniguchi M., Chen G., Shinohara M., Suzuki T., Ishii S., Katayama Y., Kitaoka S., Furuyashiki T. Chronic stress alters lipid mediator profiles associated with immune-related gene expressions and cell compositions in mouse bone marrow and spleen. J. Pharmacol. Sci. 2024;154:279–293. doi: 10.1016/j.jphs.2024.02.010. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 29,
+      "chunk_id": "44e4f924-2a72-4ac6-8faa-3fa53bd4a92f",
+      "cited_text": "6.4. Gastrointestinal Consequences of HPA Axis Dysfunction in Chronic Stress and Autoimmunity The HPA axis regulates gastrointestinal motility, secretion, immune function, and gut–brain communication. Its dysregulation is linked to functional and inflammatory GI disorders and affects gut microbiota-CNS interaction. The brain–gut axis, comprising neural, hormonal, and immune pathways, is influenced by HPA-mediated stress. Jones et al. (2006) showed that abnormal HPA signaling causes visceral hypersensitivity, motility changes, and gut barrier dysfunction, contributing to functional GI disorders like IBS [ 64 ]. Kennedy et al. noted that IBS patients show prolonged HPA axis activation to acute stress, with sustained cortisol release and increased autonomic response. This hyperactivation may drive chronic visceral pain, motility changes, and inflammation, linking psychological stress to GI dysfunction [ 65 ]. Bonaz (2013) highlighted that in IBD, chronic stress and HPA dysregulation worsen intestinal inflammation through neuroendocrine-immune interactions. This interplay intensifies mucosal immune activation and disease flares, suggesting stress pathway modulation as a therapeutic target [ 66 ]. Emerging evidence shows that gut microbiota influences HPA axis regulation. Sandhu et al. (2017) noted that diet and microbiota affect the microbiota gut–brain axis, impacting neuropsychiatric health and HPA activity, because microbial metabolites are linked to heightened HPA responses and could worsen GI dysfunction and inflammation [ 67 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 30,
+      "chunk_id": "4b2e9faf-bd7e-4168-87d1-f563817a675f",
+      "cited_text": "6.6. Musculoskeletal Consequences of HPA Axis Dysfunction in Chronic Stress and Autoimmunity The musculoskeletal system is strongly affected by HPA axis activity, with chronic glucocorticoid exposure leading to muscle wasting, pain, and changes in body composition [ 74 ]. Early-life stress sensitizes the HPA axis, causing persistent glucocorticoid receptor activation and sex-specific muscle pain differences. Green et al. found that females are more susceptible to HPA-driven chronic muscle pain [ 75 ]. Inflammation impacts muscle health through the HPA axis. Braun et al. showed that CNS inflammation activates the HPA axis, leading to muscle atrophy via catabolic pathways like ubiquitin-proteasome degradation [ 76 ]. This mechanism is key in cachexia and chronic inflammation, where sustained HPA activation speeds up muscle wasting [ 74 ]. Body composition and nutritional status affect HPA axis activity. Gonsalves et al. showed that lean mass and fat levels influence cortisol secretion and feedback, suggesting muscle mass may buffer against HPA hyperactivity [ 77 ]. Pavlou et al. found that micronutrient deficiencies (e.g., magnesium, vitamin D) worsen stress-related muscle tension and bruxism via enhanced glucocorticoid signaling and neuromuscular impairment [ 78 ]. Collectively, these findings indicate that HPA axis dysregulation contributes to muscle atrophy, pain syndromes, and metabolic alterations."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 31,
+      "chunk_id": "77645240-e140-431b-b65b-3f45d811c1d8",
+      "cited_text": "Hofmann et al. and Cordeiro Gomes et al. highlighted that the bone marrow niche is highly adaptive to acute stress and infection, but chronic exposure leads to maladaptive remodeling that shifts differentiation toward inflammatory phenotypes [ 81 , 82 ]. Such changes disrupt the balance of self-renewal and differentiation, impairing the regenerative capacity of HSCs. Moreover, Bogeska et al. showed that inflammatory exposure induces long-term impairment of HSC self-renewal and accelerates their functional aging, contributing to persistent immune dysregulation [ 83 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 32,
+      "chunk_id": "c708a797-bbc4-46cc-a469-bbda62369075",
+      "cited_text": "On the other hand, immune–adrenal cross-talk also plays a central role in regulating hematopoietic activity. Fudulu et al. demonstrated that monocytes interact directly with adrenal zona fasciculata cells, shaping glucocorticoid output and thereby closing a feedback loop between hematopoiesis and HPA function [ 84 ]. Such bidirectional communication suggests that stress-induced alterations in hematopoietic output can further reinforce maladaptive HPA activity, perpetuating a cycle of inflammation."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 33,
+      "chunk_id": "31a5f412-37b8-423a-bddc-7326043f60c2",
+      "cited_text": "Metabolic and nutritional stressors also intersect with HPA-mediated hematopoietic changes. Zhou et al. reported that bone marrow immune cells sense nutritional fluctuations to regulate systemic energy balance, while Horikawa et al. found that chronic stress alters lipid mediator profiles and gene expression in bone marrow and spleen, reshaping immune cell composition [ 85 , 86 ]. Together, these findings support that both endocrine and metabolic stressors converge on the bone marrow to promote a pro-inflammatory hematopoietic bias."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 34,
+      "chunk_id": "2100bcdc-f600-4cd7-a850-96b684bb7ada",
+      "cited_text": "Physical activity plays a central role in many non-pharmacological protocols, with evidence supporting its impact on fatigue, pain, and physical functioning. For instance, fatigue in SLE has been directly associated with reduced physical fitness, suggesting a target for tailored exercise interventions [ 95 ]. In patients with ankylosing spondylitis, a randomized controlled trial of tele-yoga during the COVID-19 pandemic demonstrated meaningful improvements in disease activity and quality of life compared to controls [ 96 ]. These findings are consistent with broader evidence supporting exercise-based therapies in autoimmune-related chronic pain conditions [ 93 ]. Expert consensus, including EULAR recommendations, emphasizes a multidisciplinary approach for systemic lupus erythematosus and systemic sclerosis, highlighting the importance of patient education, psychosocial support, and physical therapy in routine care [ 97 ]. However, gaps in research remain—particularly in low-resource settings—underscoring the need for high-quality studies to better define and implement effective non-pharmacological strategies globally [ 98 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 35,
+      "chunk_id": "170a8fea-27f7-494f-a64c-74e295e554a6",
+      "cited_text": "However, under conditions of chronic stress, the HPA axis may lose its adaptive function. Prolonged cortisol exposure can lead to feedback impairment and glucocorticoid receptor resistance, resulting in diminished immunosuppressive effects and a pro-inflammatory state [ 10 , 11 ]. Prolonged stress may disturb cytokine regulation, promote sustained inflammatory activity, and weaken the numbers and functional capacity of protective immune cells [ 12 ]. Such chronic HPA axis dysfunction not only impacts the way the immune system responds to stressors but also shifts the immune environment toward autoimmunity, thereby contributing to the onset or exacerbation of diseases such as rheumatoid arthritis, lupus, or multiple sclerosis [ 13 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 36,
+      "chunk_id": "937996f0-cd21-404c-a9d3-a1d4a1b4bbf9",
+      "cited_text": "2. The Physiology of the HPA Axis and Cortisol The hypothalamic–pituitary–adrenal (HPA) axis is a neuroendocrine system composed of hormones, signaling pathways, and feedback loops that regulate various physiological processes [ 15 ]. One of the main functions of this axis is the response to stress, which begins in the paraventricular nucleus (PVN) of the hypothalamus with the release of corticotropin-releasing hormone (CRH). CRH further acts on the anterior pituitary gland to stimulate the secretion of adrenocorticotropic hormone (ACTH) [ 16 ]. ACTH then travels through the bloodstream to the adrenal cortex, specifically targeting the zona fasciculata to induce cortisol production [ 17 ]. This system is regulated by a negative feedback mechanism, in which both ACTH and cortisol act as inhibitors of CRH and ACTH secretion, thereby maintaining homeostasis [ 16 , 17 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 37,
+      "chunk_id": "b37bc7d3-c9d7-4f79-9580-b12b17ec7a4f",
+      "cited_text": "The physiological responses to cortisol depend on the specific organ or system involved. At the immune system level, anti-inflammatory properties of cortisol are widely known and used in clinical settings [ 17 ]. Cortisol can enhance innate immune system response, but it also reduces cytokine expression and production [ 20 ]. It acts through the glucocorticoid receptor (GR), which modulates gene expression by suppressing pro-inflammatory signaling pathways involving transcription factors such as NF-κB and AP-1 [ 18 ]. This results in decreased production of pro-inflammatory cytokines (including IL-1β, IL-6, and TNF-α), chemokines, and other immune-activating molecules. Moreover, these pro-inflammatory cytokines participate in a positive feedback loop that increases the stimulation of CRH and ACTH release [ 17 ]. As illustrated in Figure 1 , hypothalamic CRH stimulates ACTH and downstream cortisol, while cortisol and ACTH close the loop by inhibiting CRH synthesis and release. Cortisol also inhibits the proliferation of T and B lymphocytes, limits leukocyte migration to inflamed tissues, and contributes to the maintenance of immune homeostasis [ 7 , 20 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 38,
+      "chunk_id": "d3973ea5-9055-4824-b686-b7a1458d6627",
+      "cited_text": "Figure 1. Open in a new tab HPA axis showcasing the relationship between CRH, ACTH, and Cortisol. illustrating negative feedback from cortisol and ACTH on CRH production. Also, cortisol exerts a permissive effect, meaning that its presence enhances the action of other hormones such as catecholamines that are produced in response to central nervous system activation during the fight-or-flight reaction [ 9 ]. This interaction enables multiple physiological responses, including increased blood pressure and cardiac output, bronchodilation, or elevated blood glucose levels [ 6 ]. Once the stressor is removed, the HPA axis's characteristic negative feedback loop acts to suppress cortisol secretion, restoring homeostasis. Altogether, this orchestrated system enables the body to mount an adequate response to stressful stimuli. In addition to their cardiovascular and metabolic effects, catecholamines also influence the immune system by modulating leukocyte trafficking and cytokine production, thereby contributing to an adequate immune system response [ 9 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 39,
+      "chunk_id": "453a39b7-58a7-42f3-81f3-de1e84f63ef8",
+      "cited_text": "Figure 2 contrasts acute versus chronic stress: cortisol restrains IL-1β/IL-6/TNF-α and supports IL-10 in the acute phase, whereas chronic HPA dysregulation/GR resistance tips the network toward ↑ IL-6/TNF-α/IL-17 and ↓ IL-10, favoring autoimmunity. Figure 2. Open in a new tab Acute vs. chronic stress: cytokine balance to imbalance via HPA axis dysregulation. Left: acute stress—cortisol restrains IL-1β/IL-6/TNF-α and supports IL-10, maintaining immune homeostasis. Right: chronic stress/GR resistance—↑ IL-6/TNF-α/IL-17 with ↓ IL-10 sustains inflammation and promotes autoimmunity. Abbreviations: ACTH, adrenocorticotropic hormone; CRH, corticotropin-releasing hormone; GR, glucocorticoid receptor; HPA, hypothalamic–pituitary–adrenal; IL, interleukin; MR, mineralocorticoid receptor; TNF-α, tumor necrosis factor-α."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 40,
+      "chunk_id": "39fbd567-e9ad-434e-9670-786099eeade5",
+      "cited_text": "3. Chronic Stress and HPA Axis Dysregulation The persistent activation of the HPA axis caused by multiple factors, including chronic stress, alters the normal regulatory processes, including loss of the normal pulsatile and circadian rhythms, impaired negative feedback mechanisms, and maladaptive changes in receptor sensitivity [ 10 , 11 ]. Over time, this can lead to adrenal hypertrophy and increased hormonal secretion, as demonstrated in animal models [ 19 ]. Excess cortisol can affect multiple structures, including key neuroanatomical sites such as the hippocampus and prefrontal cortex, where downregulation of glucocorticoid receptor (GR) density and impaired feedback inhibition further perpetuate HPA axis dysregulation [ 20 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 41,
+      "chunk_id": "b4d9ad97-bae4-4686-b814-0824ace75544",
+      "cited_text": "Over time, the initial state of hypercortisolism may evolve into other stages: the extreme and persistent demand on the HPA axis present during chronic stress conditions may also lead to adrenal gland adaptive changes [ 11 , 21 ]. These alterations include a reduced responsiveness of the adrenal cortex to ACTH and other regulatory stimuli, resulting in a diminished capacity to produce adequate amounts of cortisol. This functional impairment is also referred to as adrenal resistance or adrenal exhaustion, due to the diminished responsiveness of the adrenal glands to regulatory stimuli [ 22 ]. Consequently, despite elevated or dysregulated circulating cortisol levels initially, a paradoxical hypocortisolism state may emerge in advanced or prolonged stress exposure due to this adrenal resistance and impaired signaling within the HPA axis [ 11 , 22 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 42,
+      "chunk_id": "4bd0e3cd-01e1-48a5-ac79-11a9ecbe5be5",
+      "cited_text": "As shown in Figure 3 , chronic HPA axis dysregulation—loss of circadian cortisol rhythm and impaired feedback—drives systemic pathology across the brain, musculoskeletal, gastrointestinal, integumentary, cardiovascular and hematopoietic systems. The interplay between inflammation, nutrition, and glucocorticoid receptor sensitivity emphasizes the importance of targeting HPA activity for the prevention and treatment of muscle-related complications in autoimmune and chronic stress conditions. Figure 3."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 43,
+      "chunk_id": "fce50cd9-fb51-4e2b-89e2-a0e36410e874",
+      "cited_text": "Keywords: autoimmune diseases, chronic stress, hypothalamic–pituitary–adrenal axis, cortisol, glucocorticoid receptor, immune dysregulation, neuroendocrine–immune interactions 1. Introduction Autoimmune diseases constitute a group of systemic inflammatory conditions marked by immune system dysfunction that ultimately leads to the loss of tolerance toward the body's own antigens [ 1 ]. Genetic, epigenetic, environmental, and hormonal factors may play a key role in the development of these conditions [ 2 ]. Among the hormonal and environmental factors, chronic psychological and physiological stress has emerged as an important modifier of immune regulation [ 3 ]. The hypothalamic–pituitary–adrenal (HPA) axis constitutes the principal neuroendocrine pathway through which stress alters immune responses, mainly via glucocorticoid secretion [ 4 , 5 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 44,
+      "chunk_id": "5f962cbb-e18c-4545-ae4d-0c3c2e75f8fb",
+      "cited_text": "Altogether, at the immune system level the HPA axis and cortisol maintain an immune balance under physiological conditions, predominantly by restraining inflammation. Catecholamines, released in parallel during stress and enhanced by cortisol presence, also contribute to this regulation by modulating leukocyte trafficking and cytokine production [ 9 ]. However, under conditions of prolonged stress, persistent elevation of cortisol can disrupt this regulatory system, leading to hypersecretion, sensitized stress responses, and adrenal exhaustion [ 16 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 45,
+      "chunk_id": "22dc7d39-b5e8-4aa2-8bc1-e905b657c2fd",
+      "cited_text": "In animal and human models, stress-induced activation of the HPA axis leads to increased central cytokine production, microglial activation, and oxidative stress, which collectively impair neuroplasticity and promote neurodegeneration [ 43 , 52 ]. Prenatal stress further compounds this vulnerability, programming the offspring's HPA axis toward hypersensitivity and increasing the lifetime risk of affective and inflammatory diseases [ 53 ]. These early-life perturbations may predispose individuals to altered emotional regulation, increased susceptibility to autoimmune conditions, and heightened neuroinflammatory responses to future stressors."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 46,
+      "chunk_id": "08d50326-33ce-4fa8-aa18-68575a773875",
+      "cited_text": "The skin is another major target of stress-induced immune alterations; cytokine imbalance in this context—mostly IL6 and TNFa—can delay wound healing and accelerate cutaneous aging [ 47 ]. Furthermore, early-life stress has been identified as a critical factor in lifelong immune dysregulation. Individuals with adverse childhood experiences often exhibit elevated inflammatory markers even decades later, suggesting a sustained pro-inflammatory state [ 48 ]. Collectively, these findings underscore how chronic HPA axis activation and stress hormone imbalance contribute to immune dysfunction, promoting aging and increasing susceptibility to inflammatory, autoimmune, metabolic, and neuropsychiatric disorders [ 46 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 47,
+      "chunk_id": "3c35cd33-88e6-493d-b5ac-568e7a5d6ba6",
+      "cited_text": "Moreover, aging and social isolation appear to exacerbate HPA dysregulation, creating a feedforward loop of immune senescence, neuroinflammation, and frailty, especially in neurodegenerative conditions such as Alzheimer's disease [ 54 ]. In late-stage dementia, this crosstalk between the HPA axis and systemic immune responses has been shown to accelerate cognitive decline and impair behavioral resilience [ 55 ]. Taken together, these findings highlight the nervous system as both a mediator and a target of HPA axis dysfunction in the context of chronic stress and autoimmune vulnerability. Targeting neuroimmune pathways through both behavioral and pharmacologic means may represent a promising strategy to reduce neuropsychiatric comorbidities in autoimmune populations."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 48,
+      "chunk_id": "9eecbeda-a727-46fb-a41a-15ef2a863eaf",
+      "cited_text": "Open in a new tab HPA axis dysregulation leads to systemic pathology affecting various systems, including the brain, musculoskeletal, gastrointestinal, integumentary, hematopoietic and cardiovascular system. 7. Therapeutic Implications and Interventions Given the broad and systemic impact of chronic stress and HPA axis dysregulation there is growing interest in non-pharmacological strategies to mitigate these effects. Evidence supports the role of mindfulness and nature-based interventions in reducing work-related stress and promoting psychological resilience. Mindfulness-based practices, in particular, have been shown to enhance emotional regulation and downregulate physiological stress responses, contributing to better HPA axis balance and overall well-being [ 87 ]. Similarly, increased exposure to natural environments appears to lower cortisol levels and improve mental health outcomes, suggesting a potential role in restoring neuroendocrine homeostasis [ 87 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 49,
+      "chunk_id": "99fc16bf-d0fe-41a3-8e60-ade4621d2156",
+      "cited_text": "In clinical populations, such as cancer survivors, adaptive coping strategies are directly associated with improved quality of life and reduced psychological burden [ 88 ]. Among frontline healthcare workers, especially nurses during the COVID-19 pandemic, effective stress management approaches, including social support, emotion-focused coping, and problem-solving—were critical to reducing burnout and preserving mental health [ 89 ]. Moreover, in animal models, gradual exposure to stressors and social buffering, as demonstrated in piglets through pre-weaning socialization, reduced physiological stress markers, highlighting the value of structured environmental and social interventions in modulating stress responses [ 90 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 50,
+      "chunk_id": "a98e6c8a-73c4-42eb-9cef-3860d7a8fc54",
+      "cited_text": "8. Future Directions and Gaps Despite the advances in understanding the relationship between HPA axis dysfunction, immune regulation, and autoimmunity, many questions remain unanswered. Some gaps include the precise molecular mechanisms driving the transition from immune tolerance to autoimmunity under chronic stress, the temporal dynamics of glucocorticoid resistance and hypercortisolism, and the specific factors that determine individual susceptibility or resilience to HPA axis dysregulation [ 13 ]. Moreover, the development of autoimmunity is multifactorial: genetic susceptibility, epigenetic modifications, environmental exposures, the microbiome, sex hormones, alongside neuroendocrine stress pathways may interact and contribute to the pathogenesis of autoimmunity [ 2 , 99 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 51,
+      "chunk_id": "47cdbd23-ec90-4e91-881c-3bd7cc1eb8ce",
+      "cited_text": "Open in a new tab Chronic stress skews macrophages, dendritic cells, T/B cells, NK cells, and CNS glia toward pro-inflammatory phenotypes with reduced tolerance (↑ TNF-α/IL-1β/IL-6/IL-17; ↓ IL-10, ↓ NK function). Abbreviations: GR, glucocorticoid receptor; IFN-γ, interferon-γ; IL, interleukin; NK, natural killer; TNF-α, tumor necrosis factor-α. Since the early hypothesis linking emotions and CNS activity to immune changes [ 44 ], research has revealed that stress-induced neuroendocrine mediators such as glucocorticoids and catecholamines affect immune cells at molecular, cellular, and systemic levels [ 3 , 45 ]. GCs generally suppress the production of pro-inflammatory cytokines like IL-1β, IL-6, and TNF-α, but prolonged stress impairs GC receptor signaling and may lead to glucocorticoid resistance, especially in the brain's microglia and astrocytes [ 43 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 52,
+      "chunk_id": "6492d4cb-4f20-4e8d-b3a7-62cdcbb43f85",
+      "cited_text": "Glucocorticoids (primarily cortisol in humans and corticosterone in rodents) have many permissive and stimulatory properties that help facilitate the peripheral actions of catecholamines [ 43 ]. Catecholamines modulate immunity via β-adrenergic receptors, favoring Th2-type responses and reducing Th1-mediated inflammation, which may contribute to increased autoimmunity or inadequate viral control related to chronic stress [ 41 ]. This glucocorticoid-driven modulation also extends to cytotoxic immune populations such as natural killer (NK) cells. Sustained glucocorticoid exposure has been shown to suppress NK cell activity, impacting their cytolytic functions and cytokine production. This leads to reduced immune surveillance and potentially increased autoantigen exposure [ 42 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 53,
+      "chunk_id": "b94dcf89-d585-465b-a2fe-d9396f053ff3",
+      "cited_text": "Additionally, excess cortisol may increase the binding to Mineralocorticoid Receptors that can produce a pro-inflammatory response [ 23 , 24 ]. When this happens at the level of certain immune cell populations, it has been associated with promoting pro-inflammatory responses [ 23 ]. Mineralocorticoid receptor (MR) activation in macrophages and other immune cells promotes upregulation of genes encoding cytokines like IL-6 and TNF-α [ 25 ]. Chronic HPA axis dysfunction and its impact on immune function have been linked to increased susceptibility to infections, delayed wound healing, greater risk for autoimmune conditions (e.g., rheumatoid arthritis, lupus), and even increased cardiovascular risk due to chronic inflammation [ 20 , 25 ]. One contributing factor may be that GC-mediated tolerogenic effects on dendritic cells are blunted during HPA axis dysfunction, reducing the capacity of the immune system to differentiate self from non-self [ 13 , 26 ]. As a result, a shift occurs from an environment of immune tolerance toward one that favors autoimmunity, which may be clinically manifested as the onset or exacerbation of autoimmune diseases, such as multiple sclerosis, rheumatoid arthritis, or lupus [ 13 , 26 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 54,
+      "chunk_id": "9309bbf3-e307-4d7c-8929-7adb7d3f47c7",
+      "cited_text": "6. Molecular and Cellular Mechanisms As mentioned before, the relation between stress and the immune system is complex and bidirectional. Glucocorticoids (GCs) are potent modulators of immune function. They affect trafficking, maturation, and function of dendritic cells, neutrophils, macrophages, and lymphocytes. GCs also influence cytokine production at both local and systemic levels. However, chronic or repeated stress exposure may lead to either immunosuppression or exaggerated inflammation, depending on the context and individual susceptibility [ 12 ]. Table 2 maps the cell-specific cytokine shifts under chronic stress—↑ TNF-α/IL-1β/IL-6 (macrophages), ↑ IL-17 (Th17), ↓ IL-10 and Treg function, and ↓ NK activity—collectively eroding immune tolerance."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 55,
+      "chunk_id": "b420ce1a-9827-4896-b76c-9708a33826f2",
+      "cited_text": "In summary, chronic stress can affect immune function across multiple physiological systems, contributing to both acute and long-term health consequences. For instance, in individuals with chronic conditions such as type 2 diabetes, dysregulation of the hypothalamic–pituitary–adrenal (HPA) axis leads to reduced glucocorticoid sensitivity. This state contributes to elevated circulating pro-inflammatory cytokines, suggesting a mechanistic link between HPA axis dysfunction, and increased autoimmune and metabolic disease risk in chronically stressed populations [ 46 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 56,
+      "chunk_id": "4212fc45-4210-40b2-bc28-e1a1a6f1178a",
+      "cited_text": "6.1. Neuroimmune Consequences of HPA Axis Dysfunction in Chronic Stress and Autoimmunity The interplay between the hypothalamic–pituitary–adrenal (HPA) axis and the nervous system is central to understanding how stress contributes to the pathogenesis and progression of autoimmune and neuropsychiatric disorders. Chronic psychological stress disrupts the regulation of the HPA axis, leading to sustained cortisol exposure, altered glucocorticoid receptor sensitivity, and downstream neuroimmune alterations [ 49 ]. These dysregulations have been implicated in the development of depressive phenotypes, particularly melancholic depression, where HPA axis hyperactivity and inflammation frequently coexist [ 50 ]. The “cortisol awakening response” (CAR), a biomarker of HPA axis integrity, has been linked not only to stress responsiveness but also to long-term neurological outcomes, with abnormal CAR patterns observed in various mood and cognitive disorders [ 51 ]."
+    },
+    {
+      "source_id": "85af3e4e-35d8-4753-9af1-987f015b2d93",
+      "citation_number": 57,
+      "chunk_id": "4bd1af38-79c9-465f-8daa-c07c63c90a4e",
+      "cited_text": "Another critical area requiring clarification is the reversibility of HPA axis alterations and immune dysfunction once chronic stress or inflammation is resolved. Additionally, the role of circadian rhythm disturbances in modulating both endocrine and immune functions, as well as their clinical significance in humans, warrants further exploration [ 100 ]. Addressing these issues will require longitudinal, multi-omics, systems-level approaches and translational studies integrating clinical, molecular and behavioral endpoints."
+    }
+  ]
+}

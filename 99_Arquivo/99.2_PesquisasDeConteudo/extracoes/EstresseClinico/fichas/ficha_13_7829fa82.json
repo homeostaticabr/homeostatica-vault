@@ -1,0 +1,858 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Ahmed F, Baruch J, Armstrong P [1, 2].\n- **Exact Full Title:** Examining the Constructs of Burnout, Compassion Fatigue, Secondary Traumatic Stress in Physicians Using Factor Analyses [1, 2].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Frontiers in Public Health* (Section: Occupational Health and Safety), 2022, 10([Issue not reported in source]):[Pages not reported in source; Article 893165], doi: 10.3389/fpubh.2022.893165, URL: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2022.893165/full [2-4].\n- **Study Design:** Cross-sectional observational survey study using Confirmatory Factor Analysis (CFA) and Exploratory Factor Analysis (EFA), reported in accordance with STROBE guidelines [5, 6].\n- **Population / Sample:** Allopathic physicians with full, active Rhode Island medical licenses [6]. Of 3,598 physicians surveyed (387 ineligible, yielding 3,211 eligible), 375 complete responses (265 postal mail [70.7%], 110 electronic [29.3%]) were included in the final analysis (20% response rate via AAPOR equation RR3) [6, 7]. Mean age was 52.43 years (SD = 11.70), 159 were female (42.4%), mean years in practice was 24.1 (SD = 12.2), and race/ethnicity distribution was 298 White (79.5%), 37 Asian (9.9%), 17 Hispanic/Latino (4.5%), 6 Black (1.6%), and 17 Other/blank (4.5%) [8]. Diverse practice settings, roles (e.g., 66.1% attending physician/hospitalist), and specialties (e.g., 24.3% internal medicine, 15.7% pediatrics, 13.1% psychiatry) were represented [8].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Tools Measured:**\n  - **Secondary Traumatic Stress (STS):** Measured with the 17-item Secondary Traumatic Stress Scale (STSS; 5-point Likert scale over the prior 7 days; \"clients\" replaced with \"patients\"; overall \\\\(\\alpha = 0.89\\\\); Intrusion \\\\(\\alpha = 0.68\\\\), Avoidance \\\\(\\alpha = 0.78\\\\), Arousal \\\\(\\alpha = 0.76\\\\)—subscales were not analyzed separately) [9].\n  - **Burnout:** Measured with the 10-item Burnout Measure, Short Version (BM-SV; 7-point Likert scale over the last month; \\\\(\\alpha = 0.90\\\\)), assessing physical, mental, and emotional exhaustion as a unidimensional construct [10].\n  - **Compassion Fatigue (CF):** Measured with the 11-item CF subscale (\\\\(\\alpha = 0.80\\\\)) of the revised Professional Quality of Life scale (ProQOL-21; 3-to-5-point Likert scales) [11]. (The 10-item Compassion Satisfaction subscale [\\\\(\\alpha = 0.88\\\\)] was not analyzed [11].)\n  - **Note on Scope:** No biological biomarkers, neuroimaging/brain ROIs, autonomic/physiological parameters, or laboratory tasks were measured; Vicarious Trauma (VT) was not empirically measured [9-11].\n- **Confirmatory Factor Analysis (CFA) Findings (DWLS Estimation):**\n  - Five *a priori* theoretical models were tested: Model 1 (single factor: STS, CF, and burnout), Model 2 (2 factors: STS+CF vs. burnout), Model 3 (2 factors: burnout+CF vs. STS), Model 4 (3 distinct, freely covarying factors), and Model 5 (bifactorial CF consisting of burnout and STS) [12-14].\n  - **All five models failed to demonstrate adequate model fit** (conventional criteria: \\\\(\\chi^2/\\text{df} \\le 3\\\\), \\\\(\\text{TLI} \\ge 0.95\\\\), \\\\(\\text{RMSEA} \\le 0.08\\\\), \\\\(\\text{SRMR} < 0.10\\\\)) [14-16]:\n    - Model 1: \\\\(\\chi^2 = 2,583\\\\) (\\\\(\\text{df} = 665, p < 0.001\\\\)), \\\\(\\chi^2/\\text{df} = 3.88\\\\), \\\\(\\text{TLI} = 0.86\\\\), \\\\(\\text{SRMR} = 0.112\\\\), \\\\(\\text{RMSEA} = 0.088\\\\) (90% CI: 0.084–0.091) [16].\n    - Model 2: \\\\(\\chi^2 = 2,457\\\\) (\\\\(\\text{df} = 664, p < 0.001\\\\)), \\\\(\\chi^2/\\text{df} = 3.70\\\\), \\\\(\\text{TLI} = 0.87\\\\), \\\\(\\text{SRMR} = 0.108\\\\), \\\\(\\text{RMSEA} = 0.085\\\\) (90% CI: 0.081–0.089) [16].\n    - Model 3: \\\\(\\chi^2 = 2,307\\\\) (\\\\(\\text{df} = 664, p < 0.001\\\\)), \\\\(\\chi^2/\\text{df} = 3.47\\\\), \\\\(\\text{TLI} = 0.88\\\\), \\\\(\\text{SRMR} = 0.104\\\\), \\\\(\\text{RMSEA} = 0.081\\\\) (90% CI: 0.078–0.085) [16].\n    - Model 4: \\\\(\\chi^2 = 2,244\\\\) (\\\\(\\text{df} = 662, p < 0.001\\\\)), \\\\(\\chi^2/\\text{df} = 3.39\\\\), \\\\(\\text{TLI} = 0.89\\\\), \\\\(\\text{SRMR} = 0.103\\\\), \\\\(\\text{RMSEA} = 0.080\\\\) (90% CI: 0.076–0.084) [16]. Latent factors in Model 4 were highly intercorrelated: \\\\(r = 0.821\\\\) (Burnout–STS), \\\\(r = 0.770\\\\) (CF–STS), and \\\\(r = 0.864\\\\) (CF–Burnout) [15].\n    - Model 5: \\\\(\\chi^2 = 2,302\\\\) (\\\\(\\text{df} = 664, p < 0.001\\\\)), \\\\(\\chi^2/\\text{df} = 3.47\\\\), \\\\(\\text{TLI} = 0.88\\\\), \\\\(\\text{SRMR} = 0.102\\\\), \\\\(\\text{RMSEA} = 0.081\\\\) (90% CI: 0.078–0.085) [16].\n  - Sensitivity analyses using five hot-deck imputed datasets showed no substantial differences [15, 17].\n- **Exploratory Factor Analysis (EFA) Findings (Principal Axis Factoring, Promax Rotation):**\n  - Sampling adequacy was supported (\\\\(\\text{KMO} = 0.930\\\\); Bartlett's test \\\\(\\chi^2(703) = 7,340.9, p < 0.001\\\\)) [18].\n  - Parallel analysis and scree test retained **four factors** across 27 retained items (11 items were removed due to secondary loadings \\\\(> 0.3\\\\) or primary loadings \\\\(< 0.5\\\\)), explaining **54.3% of total variance** (factor intercorrelations in the final solution ranged from \\\\(0.33\\\\) to \\\\(0.64\\\\)) [18-21]:\n    1. **Factor 1 — Depressive symptoms / depressed mood:** Eigenvalue = \\\\(9.20\\\\), \\\\(34.1\\%\\\\) variance explained, \\\\(\\alpha = 0.892\\\\); composed of BM-SV and ProQOL-21 items reflecting feeling trapped, hopeless, helpless, worn out, depressed, \"on edge,\" \"bogged down,\" and disappointed with people [20-24].\n    2. **Factor 2 — Primary Traumatic Stress (PTS)-like symptoms:** Eigenvalue = \\\\(2.29\\\\), \\\\(8.5\\%\\\\) variance explained, \\\\(\\alpha = 0.851\\\\); composed of 9 STSS items across Avoidance, Arousal, and Intrusion subscales (e.g., little interest in being around others, feeling jumpy, avoiding some patients, reminders upsetting, expecting something bad, memory gaps, trouble concentrating, emotional numbness, less active than usual) [20-23].\n    3. **Factor 3 — Reactions / responses to patients' trauma:** Eigenvalue = \\\\(1.66\\\\), \\\\(6.1\\%\\\\) variance explained, \\\\(\\alpha = 0.707\\\\); composed of 6 ProQOL-21 items pertaining specifically to patients' traumatic experiences [20-23].\n    4. **Factor 4 — Sleep disturbance / disturbances:** Eigenvalue = \\\\(1.52\\\\), \\\\(5.6\\%\\\\) variance explained, \\\\(\\alpha = 0.867\\\\); composed of 2 items (BM-SV9 \"Difficulties sleeping\" and STSS4 \"I had trouble sleeping\") [20-23].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Burnout:** Conceptualized in prior literature as work-induced exhaustion and demotivation affecting work ability and willingness (Schaufeli & Taris; Malach-Pines; Maslach et al.), often viewed as multidimensional (physical exhaustion, emotional and spiritual disturbance, depersonalization, and reduced personal fulfillment) [25, 26]. Its distinction from non-work-related depression is contested, with recent factor-analytic work suggesting burnout and depressive symptoms may not represent distinct phenomena (Bianchi) [24-26].\n- **Secondary Traumatic Stress (STS):** Early work by Charles Figley defined STS as the \"stress from helping or wanting to help a traumatized person\" [27]. Later literature defines it as a state similar to Post-Traumatic Stress (PTS) induced by secondary rather than primary trauma exposure (Baird & Kracen), distinguished from PTS primarily by etiology (Sprang & Craig) [26, 27].\n- **Compassion Fatigue (CF):** Defined as a broader range of negative affective experiences resulting from assisting others undergoing difficulty (Stamm; Heritage, Rees, & Hegney), and in physicians as a loss of capacity to engage compassionately with patients (Lynch & Lobo) [26, 27].\n- **Theoretical Overlap & Competing Models:** Prior literature conflicts on whether CF, STS, and burnout are a single construct, two constructs (e.g., Figley's early model equating CF and STS; Keidel and Aycock & Boyle treating burnout and CF as synonyms; Stamm's original ProQOL modeling CF as a composite of burnout and STS), or three distinct constructs differentiated by onset, time course, provider empathy, and trauma exposure [12, 26, 28-30].\n- **Non-Physician Origins:** The authors note that the terms \"burnout,\" \"CF,\" and \"STS\" initially emerged to describe experiences of non-physician professionals (e.g., Figley; McHolm; Leone et al.), which may contribute to their lack of construct validity in physician samples [30-32].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n\n- **1. Operational Definition:**\n  - *Burnout* is defined in the cited literature as work-induced exhaustion and demotivation involving physical exhaustion, emotional and spiritual disturbance, depersonalization, and reduced personal fulfillment [25].\n  - *STS* is defined as stress from helping or wanting to help a traumatized person, or a PTS-like state induced by secondary exposure to trauma [27].\n  - *CF* is defined as broader negative affective experiences from assisting others in difficulty, typically operationalized in physicians as a loss of capacity to engage compassionately with patients [27].\n  - Empirically, however, the authors demonstrate that standard measures of these three constructs fail to maintain their theoretical definitions in physicians, fracturing instead into depressive mood, PTS-like symptoms, reactions to patients' trauma, and sleep disturbances [22, 24, 33, 34]. *(Vicarious trauma is not operationally defined in this source.)*\n- **2. Associated or Derived Emotions:**\n  - Across the retained EFA factors, negative affective states co-occur and correlate (\\\\(r = 0.33\\\\)–\\\\(0.64\\\\)), including depressive mood (feeling trapped, hopeless, helpless, worn out, depressed, \"on edge,\" \"bogged down,\" and disappointed with people), emotional numbness, and distress/upset triggered by reminders of patient care [20, 21, 23, 24].\n- **3. Phenomenology & Subjective Pain:**\n  - Subjective experiences captured in Factor 1 reflect feelings of stagnation, depletion, and despondence (feeling trapped by one's job, hopeless, helpless, and \"I've had it\") [20, 24].\n  - Factor 2 and Factor 3 capture trauma-related subjective experiences: feeling emotionally numb, jumpy, expecting something bad to happen, experiencing intrusive frightening thoughts, feeling as though one is experiencing a patient's trauma, and feeling depressed because of patients' traumatic experiences [20, 23].\n- **4. Phases / Temporal Progression:**\n  - Mentioned only in secondary literature cited in the Introduction: burnout and CF have been differentiated in terms of onset and time course, with some authors proposing burnout as a precursor to CF and others proposing CF as a precursor to burnout [29]. No empirical longitudinal progression was measured in this cross-sectional study [5].\n- **7. Compensatory Behavioral Patterns:**\n  - Avoidance and behavioral withdrawal appear in EFA Factor 2 and Factor 3 items: wanting to avoid working with some patients (STSS14), avoiding activities or situations that remind the physician of patients' frightening experiences (ProQOL23), being less active than usual (STSS9), and having little interest in being around others (STSS7) [20].\n- **10. Main Triggers:**\n  - Real-world occupational triggers identified in the EFA and theoretical discussion include: (a) general patient care encounters (Factor 2: PTS-like responses to patient care), (b) direct exposure to patients' traumatic experiences and narratives (Factor 3: reactions to patients' trauma), (c) reminders of work with patients (STSS6), and (d) systemic/occupational strain (feeling \"bogged down\" by the system and trapped by medical practice) [20, 25, 27, 34].\n- **11. Possible Systemic Origins:**\n  - Only occupational and professional factors are addressed: burnout is framed as a function of work-related and professional factors, while CF and STS are linked to empathic engagement, assisting suffering individuals, and exposure to patients' trauma [25, 27, 29].\n- **14. Systemic Physiological Responses:**\n  - Only sleep and arousal/fatigue-related items are captured: sleep disturbances emerged as an independent fourth EFA factor (BM-SV9 \"Difficulties sleeping\" and STSS4 \"I had trouble sleeping\"; \\\\(\\alpha = 0.867\\\\)), alongside losing sleep over a patient's traumatic experiences (ProQOL8), feeling \"jumpy\" (STSS8), feeling \"on edge\" (ProQOL11), and feeling \"worn out\" (ProQOL19) [20, 21, 34]. No autonomic, cardiovascular, endocrine, or immune biomarkers were measured.\n- **16. Associated Functional Complaints:**\n  - Sleep difficulties/insomnia (Factor 4) and reduced work productivity resulting from losing sleep over a patient's traumatic experiences (ProQOL8) are documented [20, 34].\n- **17. Typical Relational Consequences:**\n  - Documented interpersonal impacts include having little interest in being around others (STSS7), feeling disappointed with people (BM-SV2), wanting to avoid working with certain patients (STSS14), and—in CF definitions—a loss of capacity to engage compassionately with patients [20, 27].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - No biological biomarkers were investigated. Descriptively, the study demonstrates strong empirical overlap between burnout/CF items and **depressive mood / depression** (Factor 1; noting literature questioning whether burnout and depression are distinct phenomena) [24], **primary traumatic stress (PTS)-like symptoms** (Factor 2) [34], and **insomnia / sleep disturbances** (Factor 4) [34].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Low Response Rate:** The survey achieved a 20% response rate, attributed to low physician response rates generally and resource constraints that prevented incentives or additional recruitment strategies (although \\\\(N = 375\\\\) exceeded the *a priori* target of 300 for factor analysis power) [7, 35].\n2. **Response Bias:** The cross-sectional survey design is subject to response bias, potentially over-representing physicians with a particular interest in burnout, CF, STS, and related topics [35].\n3. **Single Scale per Construct:** To keep survey length reasonable, only one scale was used per construct (BM-SV, ProQOL-21, STSS); it is unclear whether results would differ using alternative scales [36].\n4. **Psychometric vs. Theoretical Ambiguity:** It remains unclear whether the observed lack of construct validity is primarily a psychometric artifact of the selected scales or a broader theoretical problem with clinical implications [36].\n5. **Limited Generalizability:** Findings in Rhode Island allopathic physicians cannot be generalized to non-physician healthcare providers (e.g., nurses, psychotherapists), whose experiences may fit existing models better [31, 36].\n6. **EFA Constraints:** Because the EFA is constrained by the psychometric limitations of the input scales, the four extracted factors should not be interpreted as conclusive, alternative definitions of adverse physician experiences [24].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 5, 6, 8, 9, 12, 13, 15, 18, 19, 20`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Clinical Stress (Burnout, Secondary Traumatic Stress, Vicarious Trauma, and Compassion Fatigue)\nADDITIONAL SCOPE: Escopo B2H (profissionais de saúde): abrange Burnout, Estresse Traumático Secundário, Trauma Vicário e Fadiga da Compaixão; distinguir claramente os achados de cada quadro quando os artigos especificarem.\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "83e27b3f-cddd-41c8-990c-a7c0a49dab2f",
+  "sources_used": [
+    "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7"
+  ],
+  "citations": {
+    "1": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "2": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "3": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "4": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "5": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "6": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "7": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "8": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "9": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "10": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "11": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "12": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "13": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "14": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "15": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "16": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "17": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "18": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "19": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "20": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "21": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "22": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "23": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "24": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "25": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "26": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "27": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "28": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "29": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "30": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "31": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "32": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "33": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "34": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "35": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+    "36": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7"
+  },
+  "references": [
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 1,
+      "chunk_id": "34ead981-7751-477b-ab3d-64cfda3a303f",
+      "cited_text": "ORIGINAL RESEARCH article Front. Public Health, 05 May 2022 Sec. Occupational Health and Safety Volume 10 - 2022 | https://doi.org/10.3389/fpubh.2022.893165 Examining the Constructs of Burnout, Compassion Fatigue, Secondary Traumatic Stress in Physicians Using Factor Analyses F A Fadwa Ahmed 1 * J B Jay Baruch 2 P A Paul Armstrong 3 Warren Alpert Medical School of Brown University, Providence, RI, United States Department of Emergency Medicine, Warren Alpert Medical School of Brown University, Providence, RI, United States Department of English, Brown University, Providence, RI, United States See more"
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 2,
+      "chunk_id": "480b849d-34a2-490f-9448-30d18d7be1b9",
+      "cited_text": "Summary Keywords burnout, compassion fatigue, secondary traumatic stress, physicians, factor analysis Citation Ahmed F, Baruch J and Armstrong P (2022) Examining the Constructs of Burnout, Compassion Fatigue, Secondary Traumatic Stress in Physicians Using Factor Analyses. Front. Public Health 10:893165. doi: 10.3389/fpubh.2022.893165 Received 10 March 2022 Accepted 13 April 2022 Published 06 May 2022 Volume 10 - 2022 Edited by Josep Pifarre, Universitat de Lleida, Spain Reviewed by Juan Gómez-Salgado, University of Huelva, Spain; Basem Gohar, University of Guelph, Canada"
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 3,
+      "chunk_id": "f52b62da-6af2-48eb-b227-1b9913505966",
+      "cited_text": "Articles Research Topics Editorial board About journal About journal Scope Field chief editors Mission & scope Facts Journal sections Open access statement Copyright statement Quality For authors Why submit? Article types Author guidelines Editor guidelines Publishing fees Submission checklist Contact editorial office Submit your research Search Login ORIGINAL RESEARCH article Front. Public Health, 05 May 2022 Sec. Occupational Health and Safety Volume 10 - 2022 | https://doi.org/10.3389/fpubh.2022.893165"
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 4,
+      "chunk_id": "ed476ea4-3da8-442d-b55d-a83b51d75766",
+      "cited_text": "Copy to clipboard Citation Ahmed F, Baruch J and Armstrong P (2022) Examining the Constructs of Burnout, Compassion Fatigue, Secondary Traumatic Stress in Physicians Using Factor Analyses. Front. Public Health 10:893165. doi: 10.3389/fpubh.2022.893165 Copy citation Export citation file BibTex EndNote Reference Manager Simple Text file Facebook X LinkedIn [](mailto:?subject=Interesting science article: Examining the Constructs of Burnout, Compassion Fatigue, Secondary Traumatic Stress in Physicians Using Factor Analyses&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"Examining the Constructs of Burnout, Compassion Fatigue, Secondary Traumatic Stress in Physicians Using Factor Analyses\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2022.893165/full)[Email](mailto:?subject=Interesting science article: Examining the Constructs of Burnout, Compassion Fatigue, Secondary Traumatic Stress in Physicians Using Factor Analyses&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"Examining the Constructs of Burnout, Compassion Fatigue, Secondary Traumatic Stress in Physicians Using Factor Analyses\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2022.893165/full) WeChat Table 1.DOCX Guidelines Author guidelines Services for authors Policies and publication ethics Editor guidelines Fee policy Explore Articles Research Topics Journals How we publish Outreach Frontiers Forum Frontiers Policy Labs Frontiers for Young Minds Frontiers Planet Prize Connect Help center Emails and alerts Contact us Submit Career opportunities"
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 5,
+      "chunk_id": "97e7f500-660b-4ee5-bef8-6dc2f627c48b",
+      "cited_text": "Considering the variety of terms and models used to describe negative affective experiences among physicians, the extent to which each represents its own distinct construct remains unclear. The present study seeks to clarify the discriminant validity and factor structure of burnout, CF, and STS constructs. Using cross-sectional survey data from a sample of Rhode Island physicians, the present study seeks to evaluated whether confirmatory factor analysis (CFA) provides supporting evidence to any of the multiple conflicting models of burnout, CF, and STS ( 9 , 12 , 22 , 23 , 37 , 38 ) ( Figure 1 )."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 6,
+      "chunk_id": "a7cdd4d2-1006-423a-b909-8f00f80315cf",
+      "cited_text": "In the case that CFA did not support any existing models, we planned to conduct an exploratory factor analysis (EFA) to gain insight into the factor structure underlying current measures of burnout, CF, and STS. Methods Study Sample and Recruitment Procedure For this study, surveys were distributed to Rhode Island physicians both by paper mail and electronically between July and August 2019. A sample size of at least 300 participants was sought to achieve adequate power for factor analyses ( 39 ). A list of all allopathic physicians with full, active Rhode Island licenses was obtained through the Rhode Island Department of Health (RIDOH) online database. Surveys were sent via postal mail to all physicians with mailing addresses listed in the database ( N = 3,598). An online version of the survey hosted on Qualtrics survey software was also sent to all physicians with e-mail addresses listed in the RIDOH database ( N = 1,877). Confidentiality was maintained and participation was voluntary. The survey was sent to a total of 3,598 physicians, 387 of whom were ineligible because they were not at the listed address, deceased, or no longer active in patient care, yielding an eligible sample of 3,211. Responses were collected through October 2019. The institutional review board of Brown University approved this study and waived the requirement for written informed consent, as participation was voluntary and completion of the survey implied consent. This study followed Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) guidelines."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 7,
+      "chunk_id": "25d0a772-db75-41bf-95ad-c4f5ce7c4074",
+      "cited_text": "Results Sample Characteristics A total of 270 paper and 135 electronic responses were recorded, 16 of which did not contain answers to any items on relevant burnout, CF, and STS scales and were thus excluded as non-responses. Of a remaining total of 389 responses, 13 were missing between 1 and 10 responses for individual items on relevant scales (2.6–24.6%) and one was missing 36 items (94.7%). These 14 partial responses were excluded, leaving a total of 375 complete responses included in the final analysis, 265 (70.7%) postal mail and 110 (29.3%) electronic responses. The calculated response rate (American Association for Public Opinion Research equation RR3) was 20%. Demographic and professional characteristics of participants are listed in Table 1 ."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 8,
+      "chunk_id": "35140fa9-7894-4737-a921-33840934c199",
+      "cited_text": "Table 1 <cited_table>",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Characteristic",
+            "No. (%)"
+          ],
+          [
+            "Age, mean (SD), y",
+            "52.43 (11.70)"
+          ],
+          [
+            "Female",
+            "159 (42.4)"
+          ],
+          [
+            "Race/ethnicity",
+            ""
+          ],
+          [
+            "White",
+            "298 (79.5)"
+          ],
+          [
+            "Black",
+            "6 (1.6)"
+          ],
+          [
+            "Hispanic/Latino",
+            "17 (4.5)"
+          ],
+          [
+            "Asian",
+            "37 (9.9)"
+          ],
+          [
+            "Other/blank",
+            "17 (4.5)"
+          ],
+          [
+            "Years in practice, mean (SD)",
+            "24.1 (12.2)"
+          ],
+          [
+            "Practice setting",
+            ""
+          ],
+          [
+            "Hospital-based",
+            "162 (42.6)"
+          ],
+          [
+            "Large group practice (6+ physicians)",
+            "96 (25.3)"
+          ],
+          [
+            "Small group practice (<6 physicians)",
+            "64 (16.8)"
+          ],
+          [
+            "Individual/solo practice",
+            "39 (10.3)"
+          ],
+          [
+            "Other",
+            "30 (7.9)"
+          ],
+          [
+            "Role",
+            ""
+          ],
+          [
+            "Attending physician/hospitalist",
+            "257 (66.1)"
+          ],
+          [
+            "Head of department",
+            "31 (9.0)"
+          ],
+          [
+            "Medical director",
+            "71 (18.3)"
+          ],
+          [
+            "Fellow",
+            "9 (2.3)"
+          ],
+          [
+            "Unspecified",
+            "26 (6.7)"
+          ],
+          [
+            "Specialty, no. (%)",
+            ""
+          ],
+          [
+            "Anesthesiology",
+            "9 (4.8)"
+          ],
+          [
+            "Dermatology",
+            "5 (1.3)"
+          ],
+          [
+            "Emergency medicine",
+            "12 (3.2)"
+          ],
+          [
+            "Family/general practice",
+            "26 (6.9)"
+          ],
+          [
+            "Internal medicine",
+            "91 (24.3)"
+          ],
+          [
+            "Neurology",
+            "9 (2.4)"
+          ],
+          [
+            "Obstetrics/gynecology",
+            "19 (5.1)"
+          ],
+          [
+            "Ophthalmology",
+            "11 (2.9)"
+          ],
+          [
+            "Otolaryngology",
+            "5 (1.3)"
+          ],
+          [
+            "Pathology",
+            "7 (1.9)"
+          ],
+          [
+            "Pediatrics",
+            "59 (15.7)"
+          ],
+          [
+            "Psychiatry",
+            "49 (13.1)"
+          ],
+          [
+            "Radiology",
+            "5 (1.3)"
+          ],
+          [
+            "Surgery",
+            "28 (7.5)"
+          ],
+          [
+            "Surgical subspecialty",
+            "10 (2.7)"
+          ],
+          [
+            "Other",
+            "30 (8.0)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 9,
+      "chunk_id": "c785ea4e-1f58-42d8-a2a4-25814154bc16",
+      "cited_text": "Measures In addition to questions pertaining to demographic and medical practice information, the survey included self-report measures for burnout, STS, and CF, selected based on their widespread use and strong prior demonstrations of unidimensional construct validity. Secondary Traumatic Stress Scale The measure consists of 17 items, and prompts responders to answer based on how frequently each item statement was true for them in the prior 7 days ( 40 ). Answers range from “Never” to “Very Often” on a five-point Likert scale. Several items refer directly to work-related experiences with “client(s)” in whom responders are in “helping relationships with.” In this study, the word “clients” was replaced with “patients.” The measure has high internal consistency (α = 0.89) and consists of three subscales: Intrusion (α = 0.68), Avoidance (α = 0.78), and Arousal (α = 0.76). Subscales were not analyzed separately in the present study, since the unified construct of STS was the variable of interest."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 10,
+      "chunk_id": "ce83a0f2-2d9f-41d1-9c02-0da602cf8a38",
+      "cited_text": "Burnout Measure, Short Version The scale is a 10-item, short version of the Burnout Measure ( 4 ) with high internal consistency (α = 0.90) ( 2 ). Each item is a continuation of the statement “When you think about your work overall, how often in the last month have you felt…”, with answers on a seven-point Likert scale ranging from “Never” to “Always.” It assesses physical, mental, and emotional exhaustion to evaluate burnout and is a satisfactory measurement of burnout as a unidimensional construct ( 2 , 13 )."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 11,
+      "chunk_id": "981cc6f9-6c9e-41d4-b25c-944b7966be44",
+      "cited_text": "Professional Quality of Life, Revised (ProQOL-21) This is a revised version of the ProQOL ( 12 ) with 21-items scored on three-to-five point Likert scales, depending on the item ( 13 ). It is composed of two subscales that offer a more robust measurement of Compassion Satisfaction (CS; 10 items; α = 0.88) and CF (11 items; α = 0.80). Heritage, Rees, and Hegney ( 13 ) modified the original ProQOL such that the CF subscale more precisely targets a unidimensional construct. Though the CF and CS items are included together on the ProQOL-21, the two subscales target separate constructs, and scores for each subscale are to be interpreted separately rather than added to produce a total score. Only the CF subscale of the ProQOL-21 was of interest in the present study. To facilitate interpretation, the items of the ProQOL-21 are labeled with their original ProQOL item numbers throughout this article. The ProQOL-21 was selected over the original due to its robust demonstration of a unidimensional CF construct, which was the variable of interest in the present analysis."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 12,
+      "chunk_id": "4bde7359-347d-47ba-84f0-60e8d317d182",
+      "cited_text": "Figure 1 A-priori models tested in confirmatory factor analyses. (A) Model 1: STS, CF, and burnout represent a single underlying construct ( 37 ). (B) Model 2: STS and CF represent a single underlying construct, while burnout represents a separate and correlated construct ( 9 ). (C) Model 3: Burnout and CF represent a single underlying construct, while STS represents a separate and correlated construct ( 22 , 23 ). (D) Model 4: STS, CF, and burnout each represent a separate construct ( 38 ). (E) Model 5: CF describes a bifactorial construct in which burnout and STS are distinct but correlated factors ( 12 ). STS, secondary traumatic stress; CF, compassion fatigue."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 13,
+      "chunk_id": "64bf58be-be1f-47e7-bb01-f269fdce6179",
+      "cited_text": "In Models 1–4, CF, STS, and burnout each represented a latent variable onto which all items from their associated scales (ProQOL-21 CF subscale, STSS, and BM-SV, respectively) were permitted to load onto. In all models, latent variable means and variances were standardized to zero and one, respectively. In Model 1, covariances between latent Burnout, CF, and STS factors were all constrained to one and thus represented a single underlying latent factor ( 37 ). In Model 2, only the covariance between CF and STS was constrained to one ( 9 ), and in Model 3, only the covariance between latent CF and burnout factors was constrained to one ( 22 , 23 ). Model 4 tests burnout, CF, and STS as three distinct latent factors permitted to covary freely with one another ( 38 )."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 14,
+      "chunk_id": "d7cfc739-933e-42f6-a01e-f3a21e512719",
+      "cited_text": "Given that the original ProQOL was designed based on the premise that CF represents a bifactorial construct consisting of burnout and STS ( 12 ), a fifth model (Model 5) was tested in which STS and burnout each represent a latent variable. STSS items and STS-specific ProQOL-21 items permitted to load onto the former, and BM-SV items and burnout-specific ProQOL-21 items permitted to load onto the latter. Because the data was ordinal and observations demonstrated non-normal distributions, a diagonally weighted least square (DWLS) approach was used to estimate model parameters, and the full weight matrix used to compute robust standard errors and a mean- and variance-adjusted test statistic ( 44 ). Assessment of model fit was based on interpretation of multiple fit indices, bearing in mind the following conventional criteria of good fit: χ 2 /d.f. ≤ 3, Tucker-Lewis Index (TLI) ≥ 0.95, Root Mean Square Error of Approximation (RMSEA) ≤ 0.08, and Standardized Root Mean Square Residual (SRMR) <0.10. Because Models 1 through 4 were nested, these models were compared to one another using the χ 2 difference test ( 45 ). In the absence of a well-fitting CFA, we planned to perform an EFA using principal axis factoring (PAF)."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 15,
+      "chunk_id": "77b7fb95-72ab-43e1-8e66-6c1f0bf96d6c",
+      "cited_text": "All a-priori models of burnout, compassion fatigue, and secondary traumatic stress failed to demonstrate adequate model fit in CFA. Model fit indices are summarized in Table 2 and Figure 2 contains a graphical summary of standardized path coefficients for each model. All three latent factors in Model 4 were highly correlated with one another; the correlation was 0.821 between the Burnout and STS factors, 0.770 between CF and STS factors, and 0.864 between CF and Burnout factors. Results of the same CFAs using the five hot-deck imputed datasets did not demonstrate any substantial differences."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 16,
+      "chunk_id": "22b65caa-34ee-4e15-afb0-d958a57e3b9a",
+      "cited_text": "Table 2 <cited_table> Model fit estimates from confirmatory factor analyses of five theoretical models of burnout, compassion fatigue, and secondary traumatic stress. p < 0.001 .",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Model",
+            "χ 2",
+            "df",
+            "χ 2/ df",
+            "TLI",
+            "SRMR",
+            "RMSEA(90% CI)"
+          ],
+          [
+            "1",
+            "2,583",
+            "665",
+            "3.88",
+            "0.86",
+            "0.112",
+            "0.088 (0.084–0.091)"
+          ],
+          [
+            "2",
+            "2,457",
+            "664",
+            "3.70",
+            "0.87",
+            "0.108",
+            "0.085 (0.081–0.089)"
+          ],
+          [
+            "3",
+            "2,307",
+            "664",
+            "3.47",
+            "0.88",
+            "0.104",
+            "0.081 (0.078–0.085)"
+          ],
+          [
+            "4",
+            "2,244",
+            "662",
+            "3.39",
+            "0.89",
+            "0.103",
+            "0.080 (0.076–0.084)"
+          ],
+          [
+            "5",
+            "2,302",
+            "664",
+            "3.47",
+            "0.88",
+            "0.102",
+            "0.081 (0.078–0.085)"
+          ],
+          [
+            "Model comparisons",
+            "Δχ 2",
+            "Δdf",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2–1",
+            "−126",
+            "1",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3–1",
+            "−276",
+            "1",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4–2",
+            "−213",
+            "2",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4–3",
+            "−63",
+            "2",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4–1",
+            "−339",
+            "3",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 17,
+      "chunk_id": "7960b47e-96c5-4ffd-a85b-06e05fc1a6d4",
+      "cited_text": "Because all variables had <2% missing data, and because fewer than 5% of participants had missing data, these missing data were deemed negligible and only complete cases were included in final analyses. Sensitivity analyses were performed including incomplete cases, with missing data imputed using multiple hot deck imputation across five datasets. Hot deck imputation and CFA was conducted in R version 4.1.1 using the hot.deck package version 1.2 ( 46 ) and lavaan latent variable analysis package version 0.6.8 ( 47 ), respectively. All other statistics were performed using SPSS 28.0. SPSS syntax provided by O'Connor ( 48 ) were used to run Velicar's minimum average partial test and parallel analyses to determine the number of factors to retain for EFA."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 18,
+      "chunk_id": "0441e969-1b11-47d8-8af9-e4dc4fce4310",
+      "cited_text": "Exploratory Factor Analyses In the absence of a factor model with acceptable performance on CFA, an EFA was conducted using the correlation matrix of data from CF, STS, and burnout scales. Kaiser-Meyer-Olkin measure of sampling adequacy was 0.930, and Barlett's test of sphericity was significant [ χ 2( 703) χ ( 703 ) 2 = 7,340.9, p < 0.001], both of which suggested appropriateness of proceeding with the EFA. An initial unrotated PAF solution extracted seven factors with eigenvalues >1 [Eigenvalues (% of variance explained): 12.64 (33.3), 2.84 (7.5), 1.82 (4.8), 1.77 (4.7), 1.38 (3.6), 1.18 (3.1), and 1.14 (3.0), respectively]; however, only five of these factors are retained by Velicar's minimum average partial test, and only four factors by parallel analysis and scree test. Subsequent EFA was tested with five and four factors; ultimately, four factors were selected due to low primary factor loadings and high cross-loadings on a fifth extracted factor. The correlation matrix from the initial, unrotated PAF solution including all items are included in Supplementary Table 1 ."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 19,
+      "chunk_id": "fcb5e8bd-d2c4-4c91-8181-004d6d48fa15",
+      "cited_text": "Repeat EFA was set to extract four factors. Promax rotation was used to analyze interfactor correlations, which demonstrated substantial correlations between factors (range 0.212–0.633). Thus, an oblique rotation was deemed more appropriate than an orthogonal rotation, and promax was ultimately used in the final PAF solution. Investigation of factor pattern loadings revealed that a total of 11 items did not meet criteria for retention. Namely, item 21 of the ProQOL, item 1 of the BM-SV, and items 3, 5, 10, 13, and 15 of the STSS had secondary factor loadings >0.3; and items 7 and 8 of the BM-SV as well as items 2 and 12 of the STSS had primary factor loadings that were under 0.5. Items that were removed from the final solution and their primary and secondary factor loadings are outlined in Supplementary Table 2 ."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 20,
+      "chunk_id": "67a52e30-710c-4d19-870d-51f67213ce62",
+      "cited_text": "The pattern correlation matrix of the final four-factor solution using the remaining 27 items is represented in Table 3 , along with the Eigenvalues and variance explained by each factor. The structure correlation matrix for the same EFA solution is included in Supplementary Table 3 . Table 3 <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Scale item",
+            "Factor",
+            "",
+            "",
+            "",
+            "h2"
+          ],
+          [
+            "",
+            "1",
+            "2",
+            "3",
+            "4",
+            ""
+          ],
+          [
+            "BM-SV4: Trapped",
+            "0.96",
+            "",
+            "",
+            "",
+            "0.81"
+          ],
+          [
+            "ProQOL10: I feel trapped by my job as a physician.",
+            "0.84",
+            "",
+            "",
+            "",
+            "0.62"
+          ],
+          [
+            "BM-SV3: Hopeless",
+            "0.77",
+            "",
+            "",
+            "",
+            "0.68"
+          ],
+          [
+            "BM-SV5: Helpless",
+            "0.77",
+            "",
+            "",
+            "",
+            "0.67"
+          ],
+          [
+            "BM-SV10: “I've had it”",
+            "0.75",
+            "",
+            "",
+            "",
+            "0.61"
+          ],
+          [
+            "BM-SV6: Depressed",
+            "0.65",
+            "",
+            "",
+            "",
+            "0.59"
+          ],
+          [
+            "ProQOL19 I feel worn out because of my work as a physician.",
+            "0.64",
+            "",
+            "",
+            "",
+            "0.50"
+          ],
+          [
+            "ProQOL11 Because of my medical practice, I have felt “on edge” about various things.",
+            "0.60",
+            "",
+            "",
+            "",
+            "0.46"
+          ],
+          [
+            "BM-SV2: Disappointed with people",
+            "0.57",
+            "",
+            "",
+            "",
+            "0.50"
+          ],
+          [
+            "ProQOL26 I feel “bogged down” by the system.",
+            "0.55",
+            "",
+            "",
+            "",
+            "0.44"
+          ],
+          [
+            "STSS7: I had little interest in being around others.",
+            "",
+            "0.73",
+            "",
+            "",
+            "0.51"
+          ],
+          [
+            "STSS8: I felt jumpy.",
+            "",
+            "0.66",
+            "",
+            "",
+            "0.43"
+          ],
+          [
+            "STSS14: I wanted to avoid working with some patients.",
+            "",
+            "0.61",
+            "",
+            "",
+            "0.40"
+          ],
+          [
+            "STSS6: Reminders of my work with patients upset me.",
+            "",
+            "0.57",
+            "0.25",
+            "",
+            "0.35"
+          ],
+          [
+            "STSS16: I expected something bad to happen",
+            "",
+            "0.56",
+            "",
+            "",
+            "0.37"
+          ],
+          [
+            "STSS17: I noticed gaps in my memory about patient sessions.",
+            "",
+            "0.56",
+            "",
+            "",
+            "0.45"
+          ],
+          [
+            "STSS11: I had trouble concentrating.",
+            "",
+            "0.55",
+            "",
+            "",
+            "0.36"
+          ],
+          [
+            "STSS1: I felt emotionally numb.",
+            "0.25",
+            "0.55",
+            "",
+            "",
+            "0.35"
+          ],
+          [
+            "STSS9: I was less active than usual.",
+            "",
+            "0.54",
+            "",
+            "",
+            "0.47"
+          ],
+          [
+            "ProQOL14: I feel as though I am experiencing the trauma of a patient.",
+            "",
+            "",
+            "0.64",
+            "",
+            "0.37"
+          ],
+          [
+            "ProQOL9: I think that I might have been affected by the traumatic stress of patients.",
+            "",
+            "",
+            "0.60",
+            "",
+            "0.26"
+          ],
+          [
+            "ProQOL13: I feel depressed because of the traumatic experiences of my patients.",
+            "",
+            "",
+            "0.57",
+            "",
+            "0.25"
+          ],
+          [
+            "ProQOL8: I am not as productive at work because I am losing sleep over traumatic experiences of a patient.",
+            "",
+            "",
+            "0.49",
+            "",
+            "0.24"
+          ],
+          [
+            "ProQOL25: As a result of my medical practice, I have intrusive, frightening thoughts.",
+            "",
+            "",
+            "0.47",
+            "",
+            "0.20"
+          ],
+          [
+            "ProQOL23: I avoid certain activities or situations because they remind me of frightening experiences of my patients.",
+            "",
+            "",
+            "0.46",
+            "",
+            "0.33"
+          ],
+          [
+            "BM-SV9: Difficulties sleeping",
+            "",
+            "",
+            "",
+            "0.86",
+            "0.81"
+          ],
+          [
+            "STSS4: I had trouble sleeping.",
+            "",
+            "",
+            "",
+            "0.81",
+            "0.68"
+          ],
+          [
+            "Eigenvalue",
+            "9.20",
+            "2.29",
+            "1.66",
+            "1.52",
+            ""
+          ],
+          [
+            "% variance explained",
+            "34.1",
+            "8.5",
+            "6.1",
+            "5.6",
+            ""
+          ],
+          [
+            "Cumulative % variance explained",
+            "34.1",
+            "42.5",
+            "48.7",
+            "54.3",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 21,
+      "chunk_id": "86e5626c-28e9-4246-a154-ef782282f6d3",
+      "cited_text": "Table 4 <cited_table> Descriptive statistics and intercorrelations for factors extracted from final exploratory principal axis factoring solution. Based on standardized item responses . No., number; PTS, Primary Traumatic Stress . Repeat EFAs conducted using the five imputed datasets did not result in any appreciable qualitative differences.",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Factor",
+            "No. items",
+            "Cronbach's alpha",
+            "Factor intercorrelations",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          [
+            "1. Depressive symptoms",
+            "8",
+            "0.892",
+            "1.00",
+            "0.64",
+            "0.41",
+            "0.35"
+          ],
+          [
+            "2. PTS-like symptoms",
+            "9",
+            "0.851",
+            "0.64",
+            "1.00",
+            "0.53",
+            "0.41"
+          ],
+          [
+            "3. Reactions to patients' trauma",
+            "6",
+            "0.707",
+            "0.41",
+            "0.53",
+            "1.00",
+            "0.33"
+          ],
+          [
+            "4. Sleep disturbance",
+            "2",
+            "0.867",
+            "0.35",
+            "0.41",
+            "0.33",
+            "1.00"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 22,
+      "chunk_id": "d48fc35d-4f45-445d-b8e9-0d7394053fb1",
+      "cited_text": "Results: By CFA, all five a priori models of burnout, CF, and STS fail to demonstrate adequate model fit (Standardized Root Mean Square Residual >0.10, Tucker-Lewis Index <0.90). EFA with parallel analysis extracts four factors underlying the three burnout, STS, and CF measures. The four factors describe 54.3% of variance and can be described as (1) depressive mood; (2) primary traumatic stress-like symptoms; (3) responses to patients' trauma; and (4) sleep disturbances. Conclusion: In spite of abundant discussion surrounding burnout, CF, and STS in physicians, measures of these constructs did not uphold their theoretical factor structures in the present study. Future research might explore other constructs and measures that may describe adverse affective physician experiences."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 23,
+      "chunk_id": "5528a043-8327-4ac0-b84e-f93220bc18ee",
+      "cited_text": "Exploratory factor analysis of the BM-SV, ProQOL-21, and STSS: factor loadings from the pattern matrix of the final four-factor principal axis factoring promax-rotated solution. Factor loadings <0.20 are suppressed . BM-SV, Burnout Measure-Short Version; ProQOL, Professional Quality of Life Scale (though ProQOL-21 was used, item numbers are from original ProQOL); STSS, Secondary Traumatic Stress Scale; h2, communality . Items loading onto the first factor described feeling trapped, hopeless, helpless, worn out, depressed, “on edge,” “bogged down,” and disappointed, as measured by items from both the BM-SV and the ProQOL-21. Items from all three STSS subscales (seven from the Avoidance subscale, two from the Arousal subscale, and one from the Intrusion subscale) loaded onto the second factor, with “little interest in being around others” having the highest loading. Six ProQOL-21 items loaded onto the third factor; items pertained to emotional responses specifically relating to patients' traumatic experiences. One item from tbe BM-SV and one from the STSS-Arousal subscale loaded most highly onto the final factor. A summary of the four factors that emerged from EFA and their intercorrelations are described in Table 4 ."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 24,
+      "chunk_id": "8b24580e-55d1-47e6-bd5d-0e07a90eb5cd",
+      "cited_text": "The present study's EFA is subject to the psychometric limitations of the measures used. As such, the factors that emerged from these analyses should not be interpreted as conclusive, alternative definitions of adverse physician experiences. Rather, examining the manner in which items from burnout, CF, and STS scales dissolve across dimensions that do not clearly correspond with any of the three concepts may offer insight into where and how existing constructs fracture. The items loading onto the first factor from EFA describes negative affective experiences related to work—feelings of stagnation, depletion, despondence. Rather than “burnout” or “compassion fatigue”, this factor seems more clearly summarized by the term “depressed mood”. Indeed, the distinction between burnout and depression, and whether this distinction is pragmatically or clinically relevant from a psychiatric standpoint, is a matter of its own contention, with recent literature suggesting that the two may not represent distinct phenomena ( 8 ). To define physicians' negative affective experiences, the relationships between these experiences and primary depression require clarification and consensus."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 25,
+      "chunk_id": "9af25c84-b696-406e-b68f-803b3116d459",
+      "cited_text": "Introduction Work-related adverse experiences have been well-documented in populations of healthcare providers. Research of these adverse effects describes them under a variety of terms, the most prominent of which include secondary traumatic stress (STS), compassion fatigue (CF), and burnout. Although they are frequently discussed together in relation to physicians, there has been little agreement about the differences and relationships between STS, CF, and burnout in this population. Burnout is generally used to describe work-induced exhaustion and demotivation that can affect one's ability and willingness to do their work ( 1 – 3 ). Often, it is regarded as a multidimensional construct, containing elements of physical exhaustion, emotional and spiritual disturbance, depersonalization, and a reduced sense of personal fulfillment ( 4 – 7 ). Though burnout is generally defined as a function of work-related and professional factors, the distinction between burnout and non-work-related syndromes such as depression remains a subject of contention ( 8 )."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 26,
+      "chunk_id": "5a7e084e-6ced-43ad-8dd3-dffb380ce0d8",
+      "cited_text": "Conflict of interest The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. Supplementary material The Supplementary Material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fpubh.2022.893165/full#supplementary-material References Schaufeli WB Taris TW. The conceptualization and measurement of burnout: common ground and worlds apart. Work Stress. ( 2005) 19: 256– 62. 10.1080/02678370500385913 CrossRef Google Scholar Malach-Pines A. The burnout measure, short version. Int J Stress Manag. ( 2005) 12: 78– 88. 10.1037/1072-5245.12.1.78 CrossRef Google Scholar Maslach C Leiter MP Schaufeli W. Measuring Burnout. Oxf Handb Organ Well Being ( 2008). Available online at: http://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199211913.001.0001/oxfordhb-9780199211913-e-005 (accessed November 13, 2018). Google Scholar Malakh-Pines A Aronson E. Career Burnout: Causes and Cures . New York: Free Press ( 1988). p. 280. Google Scholar Maslach C Schaufeli WB Leiter MP. Job burnout. Annu Rev Psychol. ( 2001) 52: 397– 422. 10.1146/annurev.psych.52.1.397 Pubmed Abstract CrossRef Google Scholar Maslach C. Burnout: The Cost of Caring . Cambridge, MA: ISHK ( 2003). p. 302. Google Scholar Maslach C. Job burnout: new directions in research and intervention. Curr Dir Psychol Sci. ( 2003) 12: 189– 92. 10.1111/1467-8721.01258 CrossRef Google Scholar Bianchi R. Do burnout and depressive symptoms form a single syndrome? Confirmatory factor analysis and exploratory structural equation modeling bifactor analysis. J Psychosom Res. ( 2020) 131: 109954. 10.1016/j.jpsychores.2020.109954 Pubmed Abstract CrossRef Google Scholar Figley CR. Compassion fatigue as secondary traumatic stress disorder: An overview. In: Figley CR, editor. Compassion Fatigue: Secondary Traumatic Stress Disorders from Treating the Traumatized . New York, NY: Brunner/ Mazel ( 1995). p. 1– 20. Google Scholar Baird K Kracen A. Vicarious traumatization and secondary traumatic stress: a research synthesis. Couns Psychol Q. ( 2006) 19: 181– 8. 10.1080/09515070600811899 CrossRef Google Scholar Sprang G Craig C. An inter-battery exploratory factor analysis of primary and secondary traumatic stress: determining a best practice approach to assessment. Best Pract Ment Health . ( 2015) 11: 1– 13. Available online at: https://link.gale.com/apps/doc/A439635925/HRCA?u=anon~1c97e021&sid=googleScholar&xid=f5fbd430 Google Scholar Stamm BH. The Concise ProQOL Manual . Pocatello ( 2010). Available online at: ProQOL.org (accessed February 28, 2022). Google Scholar Heritage B Rees CS Hegney DG. The ProQOL-21: a revised version of the professional quality of life (ProQOL) scale based on Rasch analysis. PLoS ONE. ( 2018) 13: e0193478. 10.1371/journal.pone.0193478 Pubmed Abstract CrossRef Google Scholar Lynch SH Lobo ML. Compassion fatigue in family caregivers: a Wilsonian concept analysis. J Adv Nurs. ( 2012) 68: 2125– 34. 10.1111/j.1365-2648.2012.05985.x Pubmed Abstract CrossRef Google Scholar Boscarino JA Figley CR Adams RE. Compassion fatigue following the September 11 terrorist attacks: a study of secondary trauma among New York City social workers. Int J Emerg Ment Health. ( 2004) 6: 57– 66. Available online at: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2713725/ Pubmed Abstract Google Scholar El-bar N Levy A Wald HS Biderman A. Compassion fatigue, burnout and compassion satisfaction among family physicians in the Negev area - a cross-sectional study. Isr J Health Policy Res . ( 2013) 2: 31. 10.1186/2045-4015-2-31 Pubmed Abstract CrossRef Google Scholar Sorenson C Bolick B Wright K Hamilton R. Understanding compassion fatigue in healthcare providers: a review of current literature. J Nurs Scholarsh Off Publ Sigma Theta Tau Int Honor Soc Nurs. ( 2016) 48: 456– 65. 10.1111/jnu.12229 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 27,
+      "chunk_id": "458a5083-1c81-471e-ac64-c53e8bcea876",
+      "cited_text": "Charles Figley's early descriptions of secondary traumatic stress (STS) define it as the “stress from helping or wanting to help a traumatized person” ( 9 ). More recent literature has defined it as a state similar to Post-Traumatic Stress (PTS) that is induced by secondary, rather than primary, exposure to trauma ( 10 ). Analogous to burnout and depression, PTS and STS have been regarded as similar but distinct phenomena, their primary difference pertaining to their etiological factors ( 11 ). Compassion fatigue (CF) describes some broader range of negative affective experiences that results from attempts to assist others undergoing difficulty ( 12 , 13 ). Most definitions of CF in physicians refer to a healthcare provider's loss of capacity to engage compassionately with patients ( 14 )."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 28,
+      "chunk_id": "cd6e7265-288d-411c-91f1-723e13345e9f",
+      "cited_text": "Research has shown that CF, STS, and burnout correlate with each other, and whether or not they constitute fundamentally distinct phenomena remains unclear ( 15 – 17 ). In Figley's initial model, he regards CF and STS as interchangeable terms, defining burnout as a distinct but related phenomenon ( 9 ). Other literature has instead proposed that CF represents a syndrome that arises from the co-occurrence of burnout and STS and contains symptoms of both ( 18 , 19 ). The Professional Quality of Life Scale, perhaps the most widely used of any CF measure, models CF as a composite of burnout and STS symptoms ( 12 )."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 29,
+      "chunk_id": "4d652fc6-fa25-457f-a8da-f4fcc9710d9e",
+      "cited_text": "Several other authors, however, propose that CF, STS, and burnout represent distinct phenomena ( 14 , 20 ). A number of theories point to differences in etiology, time course, influencing factors, and qualitative attributes as distinguishing features. For instance, CF and STS have been distinguished based on the differential importance of risk factors such as provider empathy and exposure to patients' trauma ( 20 , 21 ). Similarly, burnout and compassion fatigue, while sometimes regarded as synonyms ( 22 , 23 ), have been differentiated in terms of onset and time course ( 24 – 26 ) as well as the circumstances that lead to them ( 14 , 27 – 29 ). Some have regarded burnout as a precursor to compassion fatigue, and others vice versa ( 14 , 24 , 30 – 35 ). Others still suggest the absence of a strong correlation between the two ( 21 , 36 )."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 30,
+      "chunk_id": "fb25b8da-a539-467f-b19a-aa09f127e670",
+      "cited_text": "Adams RE Boscarino JA Figley CR. Compassion fatigue and psychological distress among social workers: a validation study. Am J Orthopsychiatry. ( 2006) 76: 103– 8. 10.1037/0002-9432.76.1.103 Pubmed Abstract CrossRef Google Scholar Bride BE Radey M Figley CR. Measuring compassion fatigue. Clin Soc Work J. ( 2007) 35: 155– 63. 10.1007/s10615-007-0091-7 CrossRef Google Scholar Najjar N Davis LW Beck-Coon K Carney Doebbeling C. Compassion fatigue: a review of the research to date and relevance to cancer-care providers. J Health Psychol. ( 2009) 14: 267– 77. 10.1177/1359105308100211 Pubmed Abstract CrossRef Google Scholar Meadors P Lamson A Swanson M White M Sira N. Secondary traumatization in pediatric healthcare providers: compassion fatigue, burnout, and secondary traumatic stress. Omega 2009 . ( 2010) 60: 103– 28. 10.2190/OM.60.2.a Pubmed Abstract CrossRef Google Scholar Keidel GC. Burnout and compassion fatigue among hospice caregivers. Am J Hosp Palliat Med. ( 2002) 19: 200– 5. 10.1177/104990910201900312 Pubmed Abstract CrossRef Google Scholar Aycock N Boyle D. Interventions to manage compassion fatigue in oncology nursing. Clin J Oncol Nurs. ( 2009) 13: 183– 91. 10.1188/09.CJON.183-191 Pubmed Abstract CrossRef Google Scholar Sabo BM. Compassion fatigue and nursing work: can we accurately capture the consequences of caring work? Int J Nurs Pract. ( 2006) 12: 136– 42. 10.1111/j.1440-172X.2006.00562.x Pubmed Abstract CrossRef Google Scholar Weintraub AS Geithner EM Stroustrup A Waldman ED. Compassion fatigue, burnout and compassion satisfaction in neonatologists in the US. J Perinatol. ( 2016) 36: 1021– 6. 10.1038/jp.2016.121 Pubmed Abstract CrossRef Google Scholar Wu S Singh-Carlson S Odell A Reynolds G Su Y. Compassion fatigue, burnout, and compassion satisfaction among oncology nurses in the United States and Canada. Oncol Nurs Forum. ( 2016) 43: E161– 9. 10.1188/16.ONF.E161-E169 Pubmed Abstract CrossRef Google Scholar Rourke MT. Compassion fatigue in pediatric palliative care providers. Pediatr Clin North Am. ( 2007) 54: 631– 44. 10.1016/j.pcl.2007.07.004 Pubmed Abstract CrossRef Google Scholar Mcholm F. Rx for compassion fatigue. J Christ Nurs . ( 2006) 23: 12– 9. 10.1097/00005217-200611000-00003 Pubmed Abstract CrossRef Google Scholar Figley CR. Compassion fatigue: psychotherapists' chronic lack of self care. J Clin Psychol. ( 2002) 58: 1433– 41. 10.1002/jclp.10090 Pubmed Abstract CrossRef Google Scholar Maytum JC Heiman MB Garwick AW. Compassion fatigue and burnout in nurses who work with children with chronic conditions and their families. J Pediatr Health Care. ( 2004) 18: 171– 9. 10.1016/j.pedhc.2003.12.005 Pubmed Abstract CrossRef Google Scholar Udipi S Veach PM Kao J LeRoy BS. The psychic costs of empathic engagement: personal and demographic predictors of genetic counselor compassion fatigue. J Genet Couns. ( 2008) 17: 459– 71. 10.1007/s10897-008-9162-3 Pubmed Abstract CrossRef Google Scholar Abendroth M Flannery J. Predicting the risk of compassion fatigue: a study of hospice nurses. J Hosp Palliat Nurs. ( 2006) 8: 346– 56. 10.1097/00129191-200611000-00007 CrossRef Google Scholar Collins S Long A. Too tired to care? The psychological effects of working with trauma. J Psychiatr Ment Health Nurs. ( 2003) 10: 17– 27. 10.1046/j.1365-2850.2003.00526.x Pubmed Abstract CrossRef Google Scholar Klein CJ Riggenbach-Hays JJ Sollenberger LM Harney DM McGarvey JS. Quality of life and compassion satisfaction in clinicians: a pilot intervention study for reducing compassion fatigue. Am J Hosp Palliat Med. ( 2018) 35: 882– 8. 10.1177/1049909117740848 Pubmed Abstract CrossRef Google Scholar Bourassa DB. Compassion fatigue and the adult protective services social worker. J Gerontol Soc Work. ( 2009) 52: 215– 29. 10.1080/01634370802609296 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 31,
+      "chunk_id": "c672f147-b584-42a2-9f59-6308512799fb",
+      "cited_text": "If burnout, CF, STS are neither themselves nor one another, this begs the question: What are they? There is little doubt regarding the existence and prevalence of adverse physician experiences, though the terms used to describe these experiences may fall short of defining them. The failure of existing measures to capture clear factors underlying these terms may reflect the lack of theoretical consensus regarding these constructs, how they are related, and how they are different ( 9 , 12 , 14 – 22 , 27 , 28 , 30 – 33 ). Alternatively, the lack of evidence for existing models in the present study may be attributable to the fact that the terms “burnout,” “CF,” and “STS” initially emerged to describe experiences of non-physician professionals ( 9 , 29 , 51 ). The lack of model fit for burnout, CF, and STS constructs observed in the present study thus cannot be generalized to non-physician healthcare providers, whose observable experiences may exhibit better fit with existing models and more discrimination between constructs. Given that existing quantitative measures emerged from constructs without consistent and demonstrable theoretical underpinnings, and that the terms “burnout,” “CF,” and “STS” initially emerged to describe non-physician professionals' experiences, further investigation of adverse physician experiences may benefit from characterization of potential underlying constructs using rigorous quantitative and/or open, generative qualitative approaches centering physicians. Through such investigations, cohesive descriptions and unifying constructs may be more clearly defined and provide a foundation for models of affective experiences among physicians. The ensuing clarity of terms and measures used to discuss and quantify negative affective physician experiences may then give way to a more robust pursuit of potential solutions."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 32,
+      "chunk_id": "ed6fe2d6-7235-4ca4-b372-8a0a65ed16ca",
+      "cited_text": "Gribben JL MacLean SA Pour T Waldman ED Weintraub AS. A cross-sectional analysis of compassion fatigue, burnout, and compassion satisfaction in pediatric emergency medicine physicians in the United States. Acad Emerg Med. ( 2019) 26: 732– 43. 10.1111/acem.13670 Pubmed Abstract CrossRef Google Scholar Salston M Figley CR. Secondary traumatic stress effects of working with survivors of criminal victimization. J Trauma Stress. ( 2003) 16: 167– 74. 10.1023/A:1022899207206 Pubmed Abstract CrossRef Google Scholar Sodeke-Gregson EA Holttum S Billings J. Compassion satisfaction, burnout, and secondary traumatic stress in UK therapists who work with adult trauma clients. Eur J Psychotraumatology. ( 2013) 4: 21869. 10.3402/ejpt.v4i0.21869 Pubmed Abstract CrossRef Google Scholar Wilson Van Voorhis CR Morgan BL. Understanding power and rules of thumb for determining sample sizes. Tutor Quant Methods Psychol. ( 2007) 3: 43– 50. 10.20982/tqmp.03.2.p043 CrossRef Google Scholar Bride BE Robinson MM Yegidis B Figley CR. Development and validation of the secondary traumatic stress scale. Res Soc Work Pract. ( 2004) 14: 27– 35. 10.1177/1049731503254106 CrossRef Google Scholar Sowden JF Schonfeld IS Bianchi R. Are Australian teachers burned-out or depressed? A confirmatory factor analytic study involving the Occupational Depression Inventory. J Psychosom Res. ( 2022) 157: 110783. 10.1016/j.jpsychores.2022.110783 Pubmed Abstract CrossRef Google Scholar Henson RK Roberts JK. Use of exploratory factor analysis in published research: common errors and some comment on improved practice. Educ Psychol Meas. ( 2006) 66: 393– 416. 10.1177/0013164405282485 CrossRef Google Scholar Bianchi R Schonfeld IS Verkuilen J. A five-sample confirmatory factor analytic study of burnout-depression overlap. J Clin Psychol. ( 2020) 76: 801– 21. 10.1002/jclp.22927 Pubmed Abstract CrossRef Google Scholar Rex B. Kline. Principles and Practice of Structural Equation Modeling Fourth. New York, NY: The Guilford Press ( 2016). Google Scholar Werne C Schermelleh-Enge K. Deciding between Competing Models-Chi-Square Difference Tests. Available online at: http://www.psychologie.uzh.ch/dam/jcr:ffffffff-b371-2797-0000-00000fda8f29/chisquare_diff_en.pdf (accessed January 21, 2022). Google Scholar Cranmer SJ Gill J. We have to be discrete about this: a non-parametric imputation technique for missing categorical data. Br J Polit Sci. ( 2013) 43: 425– 49. 10.1017/S0007123412000312 CrossRef Google Scholar Rosseel Y. lavaan: an R package for structural equation modeling. J Stat Softw. ( 2012) 48: 1– 36. 10.18637/jss.v048.i02 Pubmed Abstract CrossRef Google Scholar O'Connor BP. SPSS and SAS programs for determining the number of components using parallel analysis and velicer's MAP test. Behav Res Methods Instrum Comput J Psychon Soc Inc. ( 2000) 32: 396– 402. 10.3758/BF03200807 Pubmed Abstract CrossRef Google Scholar Smart D English A James J Wilson M Daratha KB Childers B et al. Compassion fatigue and satisfaction: a cross-sectional survey among US healthcare workers. Nurs Health Sci. ( 2014) 16: 3– 10. 10.1111/nhs.12068 Pubmed Abstract CrossRef Google Scholar Manning-Jones S de Terte I. Secondary traumatic stress, vicarious posttraumatic growth, and coping among health professionals. A comparison study. J Psychol . ( 2016) 45: 10. Available online at: https://www.psychology.org.nz/journal-archive/Secondary-Traumatic-Stress.pdf Google Scholar Leone SS Wessely S Huibers MJH Knottnerus JA Kant Ij. Two sides of the same coin? On the history and phenomenology of chronic fatigue and burnout. Psychol Health. ( 2011) 26: 449– 64. 10.1080/08870440903494191 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 33,
+      "chunk_id": "848612ac-46ac-45d7-b4f0-b72aac4a38aa",
+      "cited_text": "Discussion While burnout, CF, and STS have been discussed at length, there is little consensus regarding their definitions. They have been variably described as three separate constructs, a single construct, or two constructs (with either burnout and CF or STS and CF representing a single underlying factor) ( 9 , 12 , 15 – 17 , 22 ). None of these proposed theoretical factor structures are upheld by CFA in the present study of physicians. Mixed findings regarding relationships between CF, STS, and burnout in physicians may thus be attributable to a lack of construct validity that these terms and their associated measures suffer from in this population ( 10 , 49 , 50 ). In the absence of clearly delineated concepts, further attempts to discern correlations, influencing factors, and consequences of adverse physician experiences using existing tools will be limited by psychometric shortcomings and phenomenological gaps."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 34,
+      "chunk_id": "85d2ee10-5447-4aca-8d3e-2b4fcbfb4fb1",
+      "cited_text": "The second and third factors from EFA share common ground in their relationship to trauma. Items loading onto the second factor describe negative affective responses to patient care that mirror symptoms of primary traumatic stress, while those loading onto the third describe negative affective responses specific to patients' experiences of trauma. Thus, factors differ in terms of what appears to comprise the traumatic event: the patient care encounter or the patients' trauma. While prior definitions of STS have concatenated the two sets of responses into a single phenomenon, this analysis points toward the possibility of a difference ( 9 – 11 ). Separation of the data across these two different dimensions suggests that a physician's response to work that is symptomatically similar to primary traumatic stress may not necessarily represent a response to patients' experiences or narratives of primary trauma. Further investigations of PTS-like symptoms and physicians' responses to patients' trauma requires critical examination of various sources of distress physicians are exposed to and qualitative differences in their emotional, mental, and behavioral responses to them. The fourth factor emerging from EFA requires little interpretation, with both items loading onto it pertaining to sleep difficulties. To determine how insomnia fits into the scheme of adverse physician experiences, phenomenological clarity of these experiences, their roots, and their consequences must first be established."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 35,
+      "chunk_id": "703417ca-70b3-4e10-b282-f0ddc2830595",
+      "cited_text": "Limitations of the present study include the relatively low response rate to the survey. This was anticipated in part, due to the low response rates of physicians in general, and because we could not implement incentives or additional participation-maximizing recruitment strategies due to resource constraints. However, the primary purpose of the study was not to survey and/or characterize the population, but rather to determine whether negative affective experiences were well-characterized by existing measures. A sample size of at least 300 was thus sought a priori to meet recommended power for factor analyses, and this goal was surpassed ( 39 ). Interpretation of the results should bear in mind that, by nature of the study design, results are subject to response bias. In our case, one way this may have manifested is a higher response rate from physicians who have a particular interest in burnout, CF, STS, and related topics."
+    },
+    {
+      "source_id": "7829fa82-da90-4fc5-8c8b-1ffdeb4468b7",
+      "citation_number": 36,
+      "chunk_id": "e98ca046-8bd0-4906-8d0b-f925ef609efe",
+      "cited_text": "An additional limitation of the study is that, to keep the survey at a reasonable length, we were only able to use one measure for each of the three constructs tested (burnout, CF, and STS). There are, however, multiple existing scales for each that we might have selected from. We selected the BM-SV, ProQOL-21, and STSS based on previous evidence that they performed well as unidimensional constructs ( 2 , 3 , 13 ). However, the unidimensionality of each construct was not upheld when the scales were examined in conjunction. It is unclear whether results would have varied should different scales had been used, and whether the problem of construct validity in the present study is a primarily psychometric one rather than a theoretical one with clear clinical implications. Further research should explore the replicability of these findings using different existing measures of burnout, CF, and STSS and in samples of different professional populations, such as nurses and psychotherapists. Additionally, the clinical implications of distinctions (or lack thereof) between burnout, CF, STS, and other pathologies in physicians are difficult to ascertain at this point, in the midst of conflicting theories and evidence. Future analyses of burnout, CF, STS, and related constructs in physicians should consider the clinical implications of symptom overlap and syndromic delineations."
+    }
+  ]
+}

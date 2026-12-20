@@ -1,0 +1,371 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Set Z [1]\n- **Exact Full Title:** Potential Regulatory Elements Between Attachment Styles and Psychopathology: Rejection Sensitivity and Self-esteem [1]\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Noro Psikiyatr Ars* (*Archives of Neuropsychiatry*), 2019 (Epub 2019 Jul 16; Collection 2019 Sep), 56(3):205–212, doi: 10.29399/npa.23451, PMCID: PMC6732807, PMID: 31523148, URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6732807/ [1-4]\n- **Study Design:** Cross-sectional relational screening study using structural equation modeling (SEM) with maximum likelihood estimation (IBM SPSS and Amos 21.0) [5-7].\n- **Population / Sample:** 340 non-clinical human participants (university students from various faculties and departments of two state universities in Turkey during the 2017–2018 academic year); 239 females (70.3%) and 101 males (29.7%), aged 17 to 36 years (mean = 21.19, SD = 2.25) [5, 7].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Instruments Measured:**\n  - **Adult Attachment Styles:** Experiences in Close Relationships Inventory-II (ECRI-II; Turkish adaptation by Selçuk et al., 2005; 36 items total: 18 anxious attachment items, 18 avoidant attachment items; subscale score range 18–126; study Cronbach's \\\\(\\alpha = 0.87\\\\) for anxiety, \\\\(0.82\\\\) for avoidance, \\\\(0.86\\\\) overall) [8]. Modeled as three item parcels each (`KAYP1–3` for anxious attachment; `KACP1–3` for avoidant attachment) [9, 10].\n  - **Depression Symptoms:** Beck Depression Inventory (BDI; Turkish adaptation by Tegin, 1980; 21 symptom categories scored 0–3, max score 63, assessing the past week; study Cronbach's \\\\(\\alpha = 0.86\\\\)) [11, 12].\n  - **Anxiety Symptoms:** Beck Anxiety Inventory (BAI; Turkish adaptation by Ulusoy, 1998; 21 items on a 4-point Likert scale: 13 physiological, 5 cognitive, and 3 somatic/cognitive items; study Cronbach's \\\\(\\alpha = 0.92\\\\)) [13]. BDI and BAI scores served as observed indicators for the latent **Psychopathology** variable [10, 14].\n  - **Rejection Sensitivity:** Rejection Sensitivity Scale (RSS; Turkish adaptation by Özen, Sümer, & Demir, 2011; 26 items on a 6-point Likert scale across two subscales: \"sensitivity to rejection by friends\" and \"sensitivity to rejection by parents\"; study Cronbach's \\\\(\\alpha = 0.88\\\\)) [15].\n  - **Self-Esteem:** Self-Esteem Scale (developed by Tukuş, 2010; 20 items on a 6-point Likert scale, 10 reverse-coded; study Cronbach's \\\\(\\alpha = 0.89\\\\)), modeled via three item parcels (`BEN1–3`) [9, 10, 16].\n  - *Note:* No physiological parameters, biomarkers, brain regions of interest, or experimental tasks were measured [5, 8, 11-13, 15, 16].\n- **Model Fit & Factor Loadings:**\n  - Both the measurement model (\\\\(\\chi^2(55, N=340)=201.92, p=0.001\\\\); GFI=0.92, AGFI=0.86, CFI=0.94, NFI=0.92, RMSEA=0.089 [90% CI: 0.076–0.10]) and the structural model (\\\\(\\chi^2(55, N=340)=201.91, p=0.001\\\\); GFI=0.92, AGFI=0.86, CFI=0.94, NFI=0.92, RMSEA=0.089 [90% CI: 0.076–0.10]) demonstrated good fit [17, 18]. All standardized factor loadings were statistically significant (\\\\(p<0.05\\\\)): anxious attachment (\\\\(0.79\\\\)–\\\\(0.89\\\\)), avoidant attachment (\\\\(0.75\\\\)–\\\\(0.91\\\\)), rejection sensitivity (\\\\(0.72\\\\)–\\\\(0.99\\\\)), self-esteem (\\\\(0.85\\\\)–\\\\(0.89\\\\)), and psychopathology (\\\\(0.67\\\\)–\\\\(0.93\\\\)) [14, 19].\n- **Latent Variable Correlations (\\\\(p<0.05\\\\)):**\n  - **Anxious attachment** correlated positively with rejection sensitivity (\\\\(r=0.35\\\\)), psychopathology (\\\\(r=0.42\\\\)), and avoidant attachment (\\\\(r=0.25\\\\)), and negatively with self-esteem (\\\\(r=-0.49\\\\)) [20].\n  - **Avoidant attachment** correlated positively with rejection sensitivity (\\\\(r=0.22\\\\)) and negatively with self-esteem (\\\\(r=-0.14\\\\)), but showed **no statistically significant relationship** with psychopathology (\\\\(r=0.08\\\\), non-significant) [20].\n  - **Rejection sensitivity** correlated negatively with self-esteem (\\\\(r=-0.41\\\\)) and positively with psychopathology (\\\\(r=0.20\\\\)) [20].\n  - **Self-esteem** correlated negatively with psychopathology (\\\\(r=-0.54\\\\)) [20].\n- **Direct Structural Paths & Mediation Findings (\\\\(p<0.05\\\\)):**\n  - **Anxious attachment** significantly predicted higher rejection sensitivity (\\\\(\\beta=0.35\\\\)), higher psychopathology (\\\\(\\beta=0.50\\\\) when the self-esteem-to-psychopathology path was fixed to zero; \\\\(\\beta=0.21\\\\) in the full model), and lower self-esteem (\\\\(\\beta=-0.51\\\\) when the rejection-sensitivity-to-self-esteem path was fixed to zero; \\\\(\\beta=-0.40\\\\) in the full model) [18, 21].\n  - **Avoidant attachment** significantly predicted higher rejection sensitivity (\\\\(\\beta=0.15\\\\)) [18], but had **no significant predictive effect** on self-esteem or psychopathology [22].\n  - **Rejection sensitivity** significantly predicted lower self-esteem (\\\\(\\beta=-0.21\\\\)) [18], but had **no significant direct predictive effect** on psychopathology [22].\n  - **Partial Mediations:** Self-esteem partially mediated the relationship between anxious attachment and psychopathology (path coefficient decreased from \\\\(0.50\\\\) to \\\\(0.21\\\\), remaining significant) [21]. Rejection sensitivity partially mediated the relationship between anxious attachment and self-esteem (path coefficient magnitude decreased from \\\\(0.51\\\\) to \\\\(0.40\\\\), remaining significant; in the Discussion, the author notes this indirect path was not statistically significant as a complete mediation) [21, 23]. Overall, rejection sensitivity showed an indirect relationship with psychopathology via self-esteem [21].\n  - **Null Mediations:** Rejection sensitivity did not mediate the relationship between anxious or avoidant attachment and psychopathology, and self-esteem did not mediate the relationship between avoidant attachment and psychopathology [22].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Attachment Theory & Internal Working Models:** Attachment is described as an innate system triggered by internal or external stimulation and anxiety, requiring the caregiver as a safe haven in danger and a safe base for exploration (Bowlby) [24, 25]. Unmet or inconsistent needs produce insecure attachment and enduring internal working models of self and others (Bowlby; Bartholomew & Horowitz) [25-27]. Anxious attachment is characterized by high anxiety, strong need for intimacy, and fear of rejection, whereas avoidant attachment prioritizes extreme autonomy and emotional distance to prevent frustration (Bartholomew & Horowitz) [26].\n- **Attachment & Internalizing Psychopathology:** Insecure attachment is a risk factor for internalizing problems such as anxiety, depression, and social isolation, as well as dysfunctional stress responses (Brumariu & Kerns; Sümer et al.) [27]. One meta-analysis found insecurely attached children had twofold internalizing problems compared to securely attached children, with avoidant children showing the highest levels (Madigan et al.) [28]; conversely, another study found no significant difference in internalizing problems among secure, anxious, and avoidant preschool children (Lecompte et al.) [29].\n- **Rejection Sensitivity & Developmental Vulnerability:** Rejection sensitivity—anxious anticipation of rejection, easy perception of rejection, and overreacting to it—stems from early caregiving where needs are rejected or unmet inconsistently, as well as childhood rejection, abuse, or neglect (Downey & Feldman; Bowlby; Khoshkam et al.; Ayduk & Gyurak) [30]. Longitudinal and meta-analytic studies link rejection sensitivity to depression (Chango et al.) and anxiety (Rowe et al.; Gao et al.) [30, 31]. Anxious and avoidant individuals show higher rejection sensitivity than securely attached individuals (Ishaq & Haque) [30, 32].\n- **Self-Esteem Mechanisms:** Self-esteem is shaped by attachment figures' responses to a child's needs (Hazan & Shaver) [31]. Low self-esteem increases sensitivity to disapproval or rejection, avoidance of embarrassing or threatening situations, and preoccupation with one's image as seen by others (Khoshkam et al.; Rosenberg & Owens) [23, 31]. Anxious attachment lowers self-esteem by increasing dysfunctional attitudes, which heightens depressive symptoms (Crocker & Park) [33]. Longitudinal studies identify low self-esteem as a risk factor for depression and social anxiety disorder (Orth et al.; Sowislo & Orth; Tuijl et al.) [34].\n- **Parenting & Socio-Ecological Factors:** Authoritarian parenting is associated with parental rejection and child rejection sensitivity, whereas democratic parenting reflects acceptance (Çardak et al.) [35]. Parental rejection is shaped by culture and socioeconomic conditions (Rohner et al.) [35]. Socio-ecological relational mobility—low in collectivist societies (e.g., East Asia) where relationships are viewed as stable and termination is devastating, versus high in individualist societies (e.g., North America)—influences cautious interpersonal assessment, social risk aversion, and the impact of acceptance on self-esteem (Schug et al.; Yuki & Schug; Li et al.) [36, 37].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Rejection sensitivity is defined as the anxious anticipation of rejection, the easy emergence of the perception of rejection, and overreacting to rejection [30]. In this study, it is operationalized using the RSS across two relational domains: sensitivity to rejection by friends and by parents [15]. The author also notes that literature distinguishes sub-dimensions such as anxious rejection sensitivity and angry rejection sensitivity, which were not separated in this study [7].\n- **2. Associated or Derived Emotions:** Empirical psychopathology indicators include depression and anxiety [10, 11, 13]. Secondary literature and discussion highlight fear of rejection [26], embarrassment [31], and heightened emotionality regarding separation from significant others [23].\n- **3. Phenomenology & Subjective Pain:** Within the BDI and literature cited, subjective distress encompasses pessimism, feelings of failure, dissatisfaction, guilt, feelings of punishment, self-hatred, self-blame, desire to self-punish, bouts of crying, irritability, negative self-perception (interpreting difficulties as personal inadequacies), and taking extreme offense at perceived or real criticism [11, 30, 33].\n- **4. Phases / Temporal Progression:** The paper models a developmental and mediational progression rather than acute laboratory phases: early-life attachment experiences form enduring internal working models [25, 27], which foster rejection sensitivity and erode self-esteem [21, 30, 33], ultimately increasing vulnerability to adult anxiety and depressive symptoms [21, 33].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Key cognitive mechanisms include internal working models (mental representations of self and others) [25, 26], negative self-evaluation and viewing difficulties as personal inadequacies [33], dysfunctional attitudes [33], anxious anticipation and rapid detection of rejection hints [23, 30], preoccupation with one's image as seen by others [23], and over-interpreting perceived or real criticisms [30].\n- **7. Compensatory Behavioral Patterns:** Avoidant attachment involves prioritizing extreme autonomy, keeping emotional distance, and avoiding intimacy to protect against potential frustration or rejection [26, 32]. Low self-esteem drives avoidance of distressing situations that could lead to rejection or embarrassment, avoidance of relationships, and avoidance of behaviors that threaten self-esteem [23, 31]. Additional patterns include social introversion [11] and preferring socially less risk-averse situations [36].\n- **10. Main Triggers:** Real or perceived criticisms [30], interpersonal problems [30], separation from or termination of relationships with significant others [23, 36], and unmet or inconsistently met needs by parents or friends [15, 25, 30, 32].\n- **11. Possible Systemic Origins:** Early-life insecure attachment and inconsistent/unresponsive caregiving [24, 25, 30], childhood rejection, abuse, or neglect [30], authoritarian (rejecting) versus democratic (accepting) parenting [35], and broader socioeconomic and cultural structures (such as collectivist societies with low relational mobility) [35-37].\n- **16. Associated Functional Complaints:** Measured descriptively via BDI and BAI items (without physiological biomarker testing): sleep disorders, fatigue, exhaustion, loss of appetite, weight loss, somatic complaints, loss of sex drive, and physiological/somatic anxiety symptoms [11, 13].\n- **17. Typical Relational Consequences:** Difficulties in close relationships [27], avoidance of intimacy and relationships [31, 32], cautiousness when assessing acquaintances [36], sensitivity to rejection by friends and parents [15], and severe emotional impact upon relationship termination in low-relational-mobility contexts [36].\n- **19. Protective & Regulation Strategies:** Secure attachment (using caregivers as a safe haven and safe base) [24], democratic/accepting parental attitudes [35], higher self-esteem (self-reliance and goal pursuit) [31], and psychological interventions targeting attachment styles, self-esteem, and cultural factors in individuals with anxiety and depression [38].\n- **20. Integrative Psychophysiological Loop:** The paper outlines a psychological-relational loop (without physiological layers): early anxious attachment fosters rejection sensitivity and dysfunctional attitudes, which erode self-esteem; lowered self-esteem then increases susceptibility to anxiety and depression symptoms [21, 33].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biological biomarkers were investigated. Empirically, anxious attachment, rejection sensitivity, and low self-esteem were associated with depression (BDI) and anxiety (BAI) symptoms [18, 20, 21]. Cited literature also links these constructs to social anxiety disorder [34], panic disorder, obsessive-compulsive disorder [27, 39], and general internalizing problems [27, 28].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Limited Generalizability:** The sample consisted of university students from only two state universities with an uneven gender distribution (70.3% female, 29.7% male) [5, 7].\n- **Non-Clinical Sample:** Because participants were a non-clinical group, caution is required when generalizing results to clinical or at-risk populations [7].\n- **Cross-Sectional Design:** Longitudinal research is needed to evaluate changes in depression and anxiety symptom levels over time [7].\n- **Unidimensional Rejection Sensitivity Measurement:** The study did not distinguish between different dimensions of rejection sensitivity (e.g., anxious rejection sensitivity vs. angry rejection sensitivity), which may have distinct effects on mental health [7].\n- **Single-Informant Self-Report:** Measurements were collected only from the participants themselves; future studies should include reports from additional informants such as parents or friends [7].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 6, 8, 9, 12, 13, 14, 15, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Rejection\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single provided source. Never extrapolate, guess, or import knowledge from outside this document.\n2. Write the entire fact sheet in clear, precise scientific English.\n3. DO NOT impose artificial brevity on topics actually covered by this paper: extract every relevant physiological mechanism, brain region, neurotransmitter/hormone, biomarker, sample size, statistical direction, and protocol detail present in the text.\n4. Conversely, DO NOT pad or repeat empty sections: for any numbered item (0–21) NOT addressed by this paper, omit it from Section C and simply list its number at the end under Section E (`NOT COVERED IN THIS SOURCE`).\n5. EPISTEMIC SEPARATION (CRITICAL): Clearly distinguish what the authors THEMSELVES measured/tested empirically in this paper (Section A) from secondary literature cited in the Introduction, Literature Review, or Discussion (Section B). Never present a cited hypothesis or background claim as an empirical finding of this paper.\n6. SPECIES / DESIGN CLARITY: Explicitly specify human studies (meta-analyses, RCTs, longitudinal cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. EDUCATIONAL & WELLNESS BOUNDARY: Report scientific mechanisms objectively without prescribing medical treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis & Allostatic Load Context:** adaptive biological role, transition from acute allostasis to chronic allostatic load/overload.\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "9c1bbdfc-f72f-4faf-8361-d13022a0ac4c",
+  "sources_used": [
+    "6af9facb-2ad8-41f3-b783-e474bf599949"
+  ],
+  "citations": {
+    "1": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "2": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "3": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "4": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "5": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "6": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "7": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "8": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "9": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "10": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "11": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "12": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "13": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "14": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "15": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "16": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "17": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "18": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "19": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "20": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "21": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "22": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "23": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "24": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "25": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "26": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "27": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "28": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "29": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "30": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "31": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "32": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "33": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "34": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "35": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "36": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "37": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "38": "6af9facb-2ad8-41f3-b783-e474bf599949",
+    "39": "6af9facb-2ad8-41f3-b783-e474bf599949"
+  },
+  "references": [
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 1,
+      "chunk_id": "5cd2b452-e1cb-4c3a-bab4-986f36e30609",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Noro Psikiyatr Ars . 2019 Jul 16;56(3):205–212. doi: 10.29399/npa.23451 Search in PMC Search in PubMed View in NLM Catalog Add to search Potential Regulatory Elements Between Attachment Styles and Psychopathology: Rejection Sensitivity and Self-esteem Zeynep Set Zeynep Set 1 Namık Kemal University, Department of Psychology, Tekirdağ, Turkey Find articles by Zeynep Set 1, ✉ Author information Article notes Copyright and License information 1"
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 2,
+      "chunk_id": "0e2b7541-c595-45c0-a460-4a965554ebe8",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC6732807/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 3,
+      "chunk_id": "542aa44c-13bf-444e-89b7-24ade9bcc6c2",
+      "cited_text": "Namık Kemal University, Department of Psychology, Tekirdağ, Turkey ✉ Correspondence Address: Zeynep Set, Tekirdağ Namık Kemal Üniversitesi, Psikoloji Bölümü, Uygulamalı Psikoloji Anabilim Dalı, Tekirdağ, Turkey • E-mail : zeynepset@gmail.com Received 2018 Oct 17; Accepted 2019 Mar 12; Collection date 2019 Sep. Copyright: © 2019 Turkish Neuropsychiatric Society PMC Copyright notice PMCID: PMC6732807 PMID: 31523148 Abstract Introduction: The importance of attachment in individuals' development is enormous. The attachment patterns established with the first experiences are thought to affect our relationships and especially our mental state. In this study, it is aimed to examine the mediator effect of self-esteem and rejection sensitivity in the relationship between attachment, depression and anxiety."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 4,
+      "chunk_id": "0c24bafc-c9b4-4750-bb99-1610a7094238",
+      "cited_text": "Articles from Archives of Neuropsychiatry are provided here courtesy of Turkish Neuropsychiatric Society ACTIONS View on publisher site PDF (416.7 KB) Cite Collections Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC6732807/ Copy RESOURCES Similar articles Cited by other articles Links to NCBI Databases On this page Abstract INTRODUCTION METHOD RESULTS DISCUSSION Footnotes REFERENCES Cite Copy Download .nbib .nbib Format: AMA APA MLA NLM Add to Collections"
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 5,
+      "chunk_id": "068c0eff-cc48-4bb4-b05c-6e783969e57f",
+      "cited_text": "METHOD Research Model This study was designed using the relational screening research design to reveal the relationships ( Figure 1 ) between attachment styles, psychopathology, rejection sensitivity, and the self-esteem variables. Ethical approval for the study was obtained from the Non-Interventional Clinical Research Ethics Committee of Tekirdağ Namık Kemal University (date 26.04.2018; approval number 2018/60/04/08). Figure 1. Open in a new tab Mediation Effect. Study Sample The participants consisted of 340 university students studying in various faculties and departments of two different state universities during the 2017–2018 academic year. Of the participants, 239 (70.3%) were female and 101 (29.7%) were male, with ages ranging from 17 to 36 years old ( X —=21.19, S=2.25). Verbal and written consent was obtained from the participants by stating the purpose of the study."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 6,
+      "chunk_id": "353944c0-590d-491f-809a-5255f2632bcb",
+      "cited_text": "Procedure The average data collection time for each participant was between 10 and 15 minutes. The structural model planned to be tested in the study was tested with IBM SPSS and Amos 21.0, using the maximum likelihood estimation method. The fitness of the model to the data was evaluated by looking at the significance of the t-values of the path coefficients towards implicit variables as well as looking at the fitness indices. When testing whether the measurement models and hypothetical models were confirmed, the fitness index values were taken as follows: chi-square/df<5; 0.90<comparative fit index (CFI); 0.90<goodness of fit index (GFI); standardized root mean square residual (SRMR)<0.08; root mean square error of approximation (RMSEA)<0.08; and 90<non-normed fit index (NNFI). In the preliminary analysis, it was determined that the observed variables' kurtosis values were between 0.01 and 1.88, and skewness values were between 0.01 and 0.99, which were within the acceptable limits ( 25 )."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 7,
+      "chunk_id": "ad4220b3-e0f2-460b-8d7f-54c4a522f8b7",
+      "cited_text": "When evaluating the results, it should be taken into consideration that the findings cannot be generalized since the study was conducted with students from only two universities, with an uneven distribution of numbers of female and male participants. Since a cross-sectional method was used in the study, a longitudinal study is needed to assess the changes in levels of depression and anxiety symptoms. Since the sample contains a non-clinical group, attention should be paid when considering the results for risk groups. In addition, studies show that different dimensions of rejection sensitivity (e.g., anxious rejection sensitivity, angry rejection sensitivity) may have different effects on mental health, but this study does not address the different dimensions of rejection sensitivity. In future research, it is believed that it may be useful to consider the different dimensions of rejection sensitivity and to include measurements taken from different individuals, such as parents or friends, in addition to measurements taken from the respective individuals."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 8,
+      "chunk_id": "d01af698-839a-4f70-a805-061dc8b4da0e",
+      "cited_text": "Data Collection Instruments Experiences in Close Relationships Inventory-II (ECRI-II) The Turkish validity and reliability study of the ECRI-II, developed by Fraley and Shaver, was carried out by Selçuk et al. ( 23 ). There is a total of 36 items on the scale, with 18 items in the anxiety sub-scale and 18 in the avoidance sub-scale. The score taken from each sub-scale ranges from 18 to 126, and increasing scores in the scale indicate increasing avoidant attachment. The Cronbach's alpha coefficient was calculated as 0.90 for the avoidant attachment sub-scale and 0.86 for the anxious attachment sub-scale. The test-retest reliability coefficients for the scale's avoidance and anxiety sub-scales were 0.81 and 0.82, respectively ( 23 ). For this study, the internal consistency coefficient was 0.87 for the anxiety sub-scale, 0.82 for the avoidance sub-scale, and 0.86 for the overall scale."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 9,
+      "chunk_id": "c0fdcb40-254d-4ccb-99ce-1987914fe2b2",
+      "cited_text": "When examining the intermediary effect, it is expressed as a completely intermediary, partially intermediary, and inconsistent intermediary effect, which is determined according to different situations where the paths between the intermediary variable and the dependent variable vary in accordance with their significance. Figure 3 shows the modeling of the intermediary impact types ( 28 ). Figure 3. Open in a new tab Hypothetic model; KAYP1–3, three parcels of YIYE-II items of anxious attachment sub-dimension; KACP1–3 three parcels of YIYE-II items of avoidant attachment sub-dimension; BEN1–3, three parcels of Self-Esteem Scale Items; DEP, Total Scores of Beck Depression Scale; KAYG, , Total Scores of Beck Anxiety Scale; ARK, Total Scores of From Friends Subscale of Rejection Sensitivity Scale; EBV, Total Scores of From Parents Subscale of Rejection Sensitivity Scale."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 10,
+      "chunk_id": "1b185284-587c-4241-b5a9-bc1ab2c2d93d",
+      "cited_text": "RESULTS Measurement Model The cases to be investigated with the measurement model are as follows. (a) demonstration of whether the BDI and BAI scores represent the psychopathology variable (b) demonstration of whether the three-parcel ECRI-II's anxious attachment sub-scale items represent the anxious attachment variable, and whether the three-parcel ECRI-II avoidant attachment sub-scale items represent the avoidant attachment variable (c) demonstration of whether the three-parcel self-esteem items represent the self-esteem variable (d) demonstration of whether the friends and parents sub-scale score of the RSS represents the rejection sensitivity variable."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 11,
+      "chunk_id": "c4f28b25-b876-431d-9727-4e8ba7186440",
+      "cited_text": "Beck Depression Inventory (BDI) The BDI, developed by Aaron T. Beck in 1961, measures somatic, emotional, cognitive, and motivational symptoms seen in depression. The aim of the scale is not to diagnose depression but to objectively determine the degree of depression symptoms. The scale contains 21 symptom categories. These include mood, pessimism, feelings of failure, dissatisfaction, guilt, feelings of punishment, self-hatred, self-blame, desire to self-punish, bouts of crying, irritability, social introversion, indecision, body image, inhibition of operability, sleep disorders, fatigue, exhaustion, loss of appetite, weight loss, somatic complaints, and loss of sex drive."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 12,
+      "chunk_id": "4a229220-2eef-4fbe-bfc8-569a6d6d4e97",
+      "cited_text": "For the BDI, the individual is asked to choose the statement that best expresses how he/she felt in the last week, including the present day. Each item is scored between 0 and 3. The highest depression score achieved by summing these is 63, and a higher total score indicates higher levels of depression. The Turkish adaptation of the scale was carried out by Tegin in 1980. In the reliability study of the Turkish form, the two half-test reliability coefficient of the scale was 0.78 for the student group and 0.61 for the patients with depression. The test-retest reliability coefficient was 0.65. The internal consistency coefficient for this study was calculated as 0.86."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 13,
+      "chunk_id": "52a1c017-b0f7-4464-9b0d-c6bacc8f5284",
+      "cited_text": "Beck Anxiety Inventory (BAI) The BAI, also developed by Beck, measures anxiety symptoms and reveals the cognitive aspects of anxiety; it consists of a total of 21 items, with 13 items assessing physiological symptoms, 5 assessing cognitive direction, and 3 assessing both somatic and cognitive symptoms. The Turkish adaptation of the scale was carried out by Ulusoy in 1998. Each item in the scale is scored on a 4-point Likert-type scale. Increasing scores in the scale indicate the increasing severity of anxiety. The internal consistency coefficient for this study was calculated as 0.92."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 14,
+      "chunk_id": "ec8e9f02-0903-4855-b62d-cd2f1b5c590b",
+      "cited_text": "p<0.05; KAYP1–3, three parcels of YIYE-II items of anxious attachment sub-dimension; KACP1–3 three parcels of YIYE-II items of avoidant attachment sub-dimension; BEN1–3, three parcels of Self-Esteem Scale Items; DEP, Total Scores of Beck Depression Scale; KAYG, , Total Scores of Beck Anxiety Scale; ARK, Total Scores of From Friends Subscale of Rejection Sensitivity Scale; EBV, Total Scores of From Parents Subscale of Rejection Sensitivity Scale. When the values given in Table 2 were examined, the standardized factor loads in the model for the ECRI-II anxious attachment sub-scale items, which represent anxious attachment, were found to vary between 0.79 and 0.89, which are statistically significant (p<0.05). Thus, the anxious attachment sub-scale items of the parcel ECRI-II can be interpreted as representing the anxious attachment variable. The standardized factor loads in the model for the ECRI-II's avoidant attachment sub-scale items, representing the avoidant attachment, were found to vary between 0.75 and 0.91, and these values are statistically significant (p<0.05). Thus, the avoidant attachment sub-scale items of the parcel ECRI-II can be interpreted as representing the avoidant attachment variable. In the measurement model, the standardized factor load values, indicating that the friends and parents sub-scale scores of the RSS represent the rejection sensitivity variable, were between 0.72 and 0.99, and these values are statistically significant (p<0.05). The friends and parents sub-scale score of the RSS can be interpreted as representing the rejection sensitivity variable. Similarly, in the measurement model, the three-parcel self-esteem scale items were found to represent the self-esteem variable, and the standardized factor load values were found to vary between 0.85 and 0.89, which are statistically significant (p<0.05). The three-parcel self-esteem scale items can be said to represent the self-esteem variable. In the model, the standardized factor load values of the BDI and BAI scores, representing the psychopathology variable, were found to vary between 0.67 and 0.93, and these values are statistically significant (p<0.05). Thus, the BDI and BAI scores can be interpreted as representing the psychopathology variable. As a result, the observed variables obtained by the scales within the measurement model were found to serve the purpose of measuring the implicit variables of anxious attachment, avoidant attachment, rejection sensitivity, self-esteem, and psychopathology. Table 3 shows the correlation values of the implicit variables."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 15,
+      "chunk_id": "ca267a0e-0af6-446e-a0d2-43ff71eb4462",
+      "cited_text": "Rejection Sensitivity Scale (RSS) The Turkish adaptation of the RSS, developed by Downey and Feldman ( 7 ) to determine sensitivity to rejection, was carried out by Özen, Sümer, and Demir ( 24 ). There is a total of 26 items on the scale and two sub-scales: “sensitivity to rejection by friends” and “sensitivity to rejection by parents.” Each item is scored on a 6-point Likert-type scale. The internal consistency coefficient of the Turkish form of the scale is between 0.73 and 0.85. The internal consistency coefficient for this study was calculated as 0.88."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 16,
+      "chunk_id": "9c6dea16-4be4-4011-9dba-1651a0bc9c58",
+      "cited_text": "Self-esteem scale The self-esteem scale, developed by Tukuş in 2010 to measure the positive and negative aspects of self-esteem in two dimensions, has a total of 20 items, with 10 reverse-coded items. Each item on the scale is scored on a 6-point Likert-type scale. The total score of the scale is obtained by reversing the reverse-coded items; increasing scores indicate increased self-esteem. The internal consistency coefficient of the scale was 0.91 for its positive sub-scale and 0.87 for its negative sub-scale. For this study, however, the internal consistency coefficient was calculated as 0.89."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 17,
+      "chunk_id": "94784aa5-2fea-4f18-9fb4-19b979bf1ec0",
+      "cited_text": "For this purpose, measurements of the model determined within the scope of the study were found as: X 2 (55, N=340)=201,92; p=0.001; GFI=0.92; AGFI=0.86; CFI=0.94; NFI=0.92; RMSEA=0.089 (90% confidence interval for RMSEA=0.076–0.10). It can be stated that the model fits well with the data according to the resulting goodness of fit index values. In other words, the implicit variables of psychopathology, anxious and avoidant attachment, self-esteem, and sensitivity to rejection are represented by the identified and observed variables. The correlation coefficients between the sub-scale scores of each scale in the measurement model were found to vary between 0.77 and −0.03 ( Table 1 )."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 18,
+      "chunk_id": "f237abb0-b820-414b-94c7-049ce9a31747",
+      "cited_text": "When the results of the structural model are examined, the fitness index values were found as follows: X 2 (55, N=340)=201,91; p=0.001; GFI=0.92; AGFI=0.86; CFI=0.94; NFI=0.92; RMSEA=0.089 (90% confidence interval for RMSEA=0.076–0.10). Looking at these values, it can be stated that the model fits well with the data. When the standardized path coefficients in the model given in Figure 4 were examined, it was found that anxious attachment is a statistically significant predictor of rejection sensitivity ( β =0.35, p<0.05), psychopathology ( β =0.50, p<0.05), and self-esteem ( β =−0.51, p<0.05) whereas avoidant attachment was found to be a significant predictor of only rejection sensitivity ( β =0.15, p<0.05), and rejection sensitivity was found to be a significant predictor of self-esteem ( β =−0.21, p<0.05). Therefore, as individuals' anxious attachment level increases, their sensitivity to rejection and psychopathology also increases while their self-esteem decreases. An increasing avoidant attachment level in individuals also increases their sensitivity to rejection. In addition, as individuals' sensitivity to rejection increases, their self-esteem decreases."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 19,
+      "chunk_id": "e0480ab4-a7b0-435b-b7a7-8a30e6d2dc0b",
+      "cited_text": "Table 2. Factor scores, standard errors, and t values of measurement model Variables Nonstandardized Factor Scores Standardized Factor Scores SE t <cited_table> <cited_table> <cited_table> <cited_table> <cited_table> Open in a new tab *",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Anxious Attachment",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "KAYP3",
+            "1.00",
+            "0.79",
+            "-",
+            "-"
+          ],
+          [
+            "KAYP2",
+            "1.02",
+            "0.89",
+            "0.06",
+            "16.28"
+          ],
+          [
+            "KAYP1",
+            "0.99",
+            "0.8",
+            "0.07",
+            "15.18"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 20,
+      "chunk_id": "906d198e-57f7-45a3-9cd6-b84b3d42cd21",
+      "cited_text": "Table 3. Correlations among latent variables in the model <cited_table> Open in a new tab * p<0.05. According to the results of the analysis given in Table 3 , there was a positive relationship between anxious attachment and rejection sensitivity (r=0.35, p<0.05) and psychopathology (r=0.42, p<0.05) while there was a negative and significant relationship with self-esteem (r=−0.49, p<0.05). It can be said that as anxious attachment scores increase, rejection sensitivity and psychopathology scores also increase, and the self-esteem scores decreased in the individuals included in the study. In addition, a positive correlation was observed between avoidant attachment and rejection sensitivity (r=0.22, p<0.05) while there was a negative correlation with self-esteem (r=−0.14, p<0.05). Likewise, it can be said that as individuals' avoidant scores increase, their sensitivity to rejection scores also increase, and self-esteem scores decrease as well. However, it was found that there was no statistically significant relationship between avoidant attachment and psychopathology.",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Latent Variables",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "1. Anxious Attachment",
+            "-",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2. Avoidant Attachment",
+            "0.25",
+            "-",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3. Rejection Sensitivity",
+            "0.35",
+            "0.22",
+            "-",
+            "",
+            ""
+          ],
+          [
+            "4. Self Esteem",
+            "-0.49",
+            "-0.14",
+            "-0.41",
+            "-",
+            ""
+          ],
+          [
+            "5. Psychopathology",
+            "0.42",
+            "0.08",
+            "0.20",
+            "-0.54",
+            "-"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 21,
+      "chunk_id": "68505f3b-62a5-43c6-85f5-fcd23cf7f032",
+      "cited_text": "According to Figure 4 , when the model was retested by setting the path coefficient from self-esteem to psychopathology to zero, it was found that the path coefficient from anxious attachment to psychopathology was 0.50 and statistically significant (p<0.05); however, when the path coefficient from self-esteem to psychopathology was not fixed, this relationship was found to be 0.21 and still statistically significant (p<0.05). Similarly, when the path coefficient from rejection sensitivity to self-esteem was fixed to zero, the path coefficient from anxious attachment to self-esteem was found to be 0.51 and statistically significant (p<0.05), but when it was not fixed, this relationship was 0.40 and still statistically significant (p<0.05). Accordingly, it can be stated that self-esteem has a partial intermediary effect on the relationship between anxious attachment and psychopathology, and rejection sensitivity has a partial intermediary effect in the relationship between anxious attachment and self-esteem. When the model is considered in general, although there is no statistically significant complete intermediary effect, it can be said that the there is an indirect relationship via self-esteem in the relationship between rejection sensitivity and psychopathology due to the identified partial intermediary effect."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 22,
+      "chunk_id": "99f0792f-d135-49ca-93a8-201bd73d86f7",
+      "cited_text": "Indirect relationships were also evaluated in the hypothetical model presented for testing within the scope of the study. In this context, first of all, it was tested whether there is an intermediary role of self-esteem and sensitivity to rejection in the relationship between anxious and avoidant attachment and psychopathology; the intermediary role of sensitivity to rejection in the relationship between anxious and avoidant attachment and self-esteem was also tested as well as the intermediary role of self-esteem in the relationship between sensitivity to rejection and psychopathology. When we look at Figure 4 , it can be stated that the sensitivity to rejection has no intermediary role in the relationship between anxious and avoidant attachment and psychopathology since it was found that avoidant attachment and sensitivity to rejection had no significant predictive effect on psychopathology (p<0.05). In addition, since it was found that avoidant attachment had no significant predictor effect on self-esteem (p<0.05), it was determined that self-esteem had no intermediary effect in the relationship between avoidant attachment and psychopathology."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 23,
+      "chunk_id": "bae3fba9-4973-4421-a776-8c97e3c3608c",
+      "cited_text": "Additionally, there was a negative correlation between rejection sensitivity and self-esteem. Sarıçam et al. also reported in their research findings that self-esteem decreases with increasing rejection sensitivity. Individuals with low self-esteem tend to be sensitive to criticism, avoid behaviors that may threaten self-esteem, and think about (pay attention to) their image as seen by others ( 31 ). Although it was not statistically significant, it can be said that there is an indirect relationship between anxious attachment and self-esteem over sensitivity to rejection. This is because, in individuals with an anxious attachment style, their anxiety level increases and self-esteem decreases. Anxious individuals, on the other hand, perceive hints of rejection more easily or are more emotional about departing from significant others ( 32 ). In line with these inferences, Khoshkam et al. ( 11 ) state that there is a negative correlation between anxious attachment styles and anxiety and self-esteem."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 24,
+      "chunk_id": "e65db45e-069a-4967-b7f4-1cb79c81a95c",
+      "cited_text": "Discussion: The findings of the study show that there is a difference between anxious and avoidant attachment patterns and anxious attachment is associated with increased rejection sensitivity and susceptibility to depression and anxiety and decreased self-esteem. Keywords: Attachment, psychopathology, rejection sensitivity, self-esteem INTRODUCTION Attachment is thought to be an innate system, arising from internal or external stimulation and triggered by anxiety. For children's healthy development and safe attachment, it has been suggested that it is necessary for children to use the mother as a safe haven in times of danger ( 1 ), or as a safe base for exploratory behavior in instances of no danger, until attachment occurs."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 25,
+      "chunk_id": "0c9f795d-fb0d-4dc2-9fe0-88de52f9e7d0",
+      "cited_text": "Children who are unable to use their mothers as a safe base, or whose needs are unmet or met inconsistently develop insecure attachment. By internalizing these attachment experiences over time, a child develops mental representations about himself/herself and others; in other words, children form their internal working models in this way ( 2 ). Thus, these models, which are formed by the very earliest experiences, play an important role in the relationships, expectations, and perceptions that children will have in the future by influencing their assessment of themselves and others."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 26,
+      "chunk_id": "332f6a7a-4f67-4edc-b5ea-ed4b06ccd214",
+      "cited_text": "Individuals with anxious attachment styles, who consider themselves positive and others negative, are characterized by a high level of anxiety, a lack of secure attachment, a strong need for intimacy, and a fear of rejection in their relationships ( 3 ). In the avoidant attachment style, which is characterized by a positive mental model of the self and a negative mental model of others, individuals give extreme importance to their autonomy and try to protect themselves from potential frustrations by keeping a distance ( 3 ). Within the scope of this study, two dimensions of the above-mentioned adult attachment will be discussed."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 27,
+      "chunk_id": "b30a576e-ee08-42d3-952f-8ca9ce320ed1",
+      "cited_text": "Attachment Style and Psychopathology It has been suggested that internal working models, which are formed as a result of early attachment styles, continue to exist throughout life, directly affecting mental health in particular ( 2 ). According to attachment theory, insecure attachment is considered a risk factor for internalization problems such as anxiety, depression, and social isolation ( 4 ). In addition, people who develop anxious or avoidant attachment at an early age may be predisposed to psychopathologies during a period of their development as they have problems in their close relationships and give dysfunctional responses under stress ( 5 )."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 28,
+      "chunk_id": "ed378fde-ccb6-44a9-b18d-64147ede4138",
+      "cited_text": "In one meta-analysis study, children with insecure attachment were found to have two-fold internalization problems compared to children with secure attachment, and children with avoidant attachment were found to have the highest level of internalization problems ( 6 ). In light of all these findings, the aim of this study is to develop and test a model that shows how insecure attachment styles (anxious and avoidant) can directly or indirectly affect psychopathology. Intermediaries: Rejection Sensitivity and Self-esteem"
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 29,
+      "chunk_id": "c1f04fc6-253f-4814-bf5d-6c54d12d9521",
+      "cited_text": "Contrary to expectations, no significant relationship was found between avoidant attachment and psychopathology. Similarly, Lecompte et al. ( 44 ) also report that they found no significant difference in secure, anxious, and avoidant children in terms of internalization problems. One possible explanation for these findings may be that children with avoidant attachment may be able to use their caregivers to manage stressful conditions to some extent as a result of their self-sufficiency, or it may be the children's view of their caregivers, who are not considered the source of their fear."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 30,
+      "chunk_id": "be14323f-fd13-4250-97e6-e90979490415",
+      "cited_text": "Rejection sensitivity is a concept that refers to the anxious anticipation of rejection, the easy emergence of the perception of rejection, and overreacting to rejection ( 7 ). The idea that people have a desire to avoid rejection and need acceptance forms the basis of attachment theory ( 8 ). According to Bowlby ( 9 ), children whose needs are rejected or not met consistently and sensitively do not feel a sense of trust towards others and become sensitive to rejection. A study investigating the effects of different attachment styles on rejection sensitivity has found that individuals with secure attachment styles had a higher level of rejection sensitivity than individuals with anxious and avoidant attachment styles ( 10 ). Similarly, individuals who were rejected in early childhood ( 7 , 11 ) or who have experienced abuse or neglect ( 12 ) may develop sensitivity to rejection and may experience difficulties in adulthood by showing too much sensitivity to interpersonal problems and taking extreme offense at perceived and real criticisms ( 13 )."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 31,
+      "chunk_id": "ade8c0d6-c684-4959-8747-086223ff8c6a",
+      "cited_text": "Studies have also investigated the relationship between rejection sensitivity and psychopathology. Chango et al. ( 14 ) found that individuals with vulnerability caused by rejection sensitivity were more inclined to develop depression. Likewise, another study found that there was a moderately significant relationship between rejection sensitivity and anxiety ( 15 ). Self-esteem is defined as a positive or negative assessment of one's own self ( 16 ). In other words, self-esteem is the sum of the individual's self-assessments, and it has been suggested that it is shaped by the responses given by the attachment figure to the child's needs ( 17 ). People with high self-esteem rely on themselves more and are more ambitious in achieving their goals. Individuals with low self-esteem, however, have greater sensitivity to disapproval or rejection, a tendency to avoid distressing situations that may lead to rejection and embarrassment, and a tendency to avoid relationships ( 11 ). In line with this, the study conducted by Sarıçam, Gençdoğan, and Erözkan ( 18 ) with university students shows that self-esteem decreases as the sensitivity to rejection increases."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 32,
+      "chunk_id": "79bc784b-4c38-4093-aeaf-d87f97c0d029",
+      "cited_text": "A positive relationship was observed between avoidant attachment and rejection sensitivity. Avoidant attachment has an effect on increased sensitivity to rejection. The avoidant attachment style has also been found to have an effect on increased sensitivity to rejection. Similar to these findings, Ishaq and Haque ( 10 ) found that individuals with anxious and avoidant attachment styles had higher sensitivity to rejection compared to individuals with secure attachment. These individuals are afraid of being rejected because they have parents who do not meet their needs and do not provide adequate support, thus they avoid intimacy ( 43 )."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 33,
+      "chunk_id": "24bce838-6e9e-4800-b7cc-b45255f7a7d9",
+      "cited_text": "The model suggesting that anxious attachment makes an individual more prone to depression and anxiety and is associated with high rejection sensitivity and low self-esteem was supported. The findings were in line with previous studies ( 4 , 5 , 29 ) that found individuals with insecure attachment were more prone to psychopathology and provide empirical support to Bowlby's ( 9 ) attachment theory, emphasizing the importance of attachment styles established at an early age. Children may develop a negative self-perception as a result of the negative relationship established with the attachment figure, and this can lead them to perceive the difficulties they experience as their own inadequacies. Therefore, negative self-perception can reduce the sense of self-value that individuals perceive, and this can increase the risk of vulnerability to depression and anxiety. The partial intermediary effect of self-esteem on the relationship between anxious attachment and psychopathology is consistent with the study by Crocker and Park. An anxious attachment style reduces self-esteem by increasing dysfunctional attitudes, and low self-esteem leads to increased depressive symptoms ( 30 )."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 34,
+      "chunk_id": "43751f69-77d2-4805-8628-954e87643426",
+      "cited_text": "The negative self-model that can develop in cases where the relationship with the attachment figure is negative can increase a person's vulnerability to depression by reducing his/her self-valuation. A longitudinal study found that low self-esteem was a risk factor for depression ( 19 , 20 ). Another study found that open self-esteem was significantly correlated with both depression and social anxiety disorder ( 21 ). The relationship between self-esteem and anxiety has rarely been studied, and it is thought that self-esteem may have an intermediary effect on anxiety ( 22 )."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 35,
+      "chunk_id": "4b68078e-a57c-495e-8608-4be40a878e90",
+      "cited_text": "There are numerous studies in the literature about the effect of rejection sensitivity on parental attitudes in particular. These studies show that children who are rejected by their parents are more likely to be more sensitive to rejection than children who are accepted by their parents ( 38 ). In a study comparing children who were raised with an authoritarian family attitude and children who were raised with a democratic family attitude, the authoritarian families were found to have an attitude of rejection while the democratic families had an attitude of acceptance. Furthermore, the study findings showed that sensitivity to rejection develops in children who were raised in authoritarian families with a rejection attitude ( 39 ). Rohner argues that parental rejection is influenced by society, the cultural environment, and the socioeconomic level, so child-rearing attitudes cannot be separated from social conditions ( 40 – 42 )."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 36,
+      "chunk_id": "16ff7967-22f5-4606-aa57-65d1e59faae9",
+      "cited_text": "Culturally relational mobility can be shown as a possible explanation for the relationship between anxious attachment and self-esteem indirectly over rejection sensitivity. Relational mobility creates a freer environment when building new relationships, based on individuals' personal preferences. As a result, individuals are able to achieve the motivation necessary to find positive aspects of their relationships and to improve their relationships ( 33 ). In contrast, stability in relationships is greater in societies with low relational mobility, and the termination of an existing relationship in individuals in such societies has a more devastating effect ( 34 ). As a result, individuals in both societies may tend to be cautious when assessing the behavior of acquaintances and prefer socially less risk-averse situations ( 35 , 36 )."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 37,
+      "chunk_id": "4c0fa372-9fde-4be3-888d-129945c37ab4",
+      "cited_text": "Previous studies have shown that socio-ecological factors have an effect on individual sensitivity to rejection. In collectivist societies where relational mobility is low (e.g., East Asia), people tend to adopt the belief that their social relationships are more stable due to interdependence while in individualist societies where relational mobility is high (e.g., North America), people tend to adopt the belief that social relationships are perishable by their discretional nature ( 37 ). In light of this information, it is believed that sensitivity to rejection has a strong effect on the individuals studied, and the sense of acceptance perceived by these individuals has a significant effect on self-esteem due to the collectivist social structure of the studied environment."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 38,
+      "chunk_id": "f7b5b079-9338-4a13-bda9-f0df8efb59b3",
+      "cited_text": "Despite its limitations, this study shows the importance of focusing on attachment styles in the development of interventions for individuals with psychopathology. Based on this, it is believed that developing intervention programs focused on attachment styles may be beneficial for individuals with symptoms of anxiety and depression. It is also emphasized that self-esteem, and in particular its cultural factors, should be taken into account when examining the relationship between attachment styles and psychopathology."
+    },
+    {
+      "source_id": "6af9facb-2ad8-41f3-b783-e474bf599949",
+      "citation_number": 39,
+      "chunk_id": "3c19a2c4-5a51-479a-bfcc-12d270e2d39e",
+      "cited_text": "REFERENCES Miller PH. Gelişim Psikolojisi Kuramları. In: Gültekin Z, editor. İstanbul: İmge Kitabevi; 2008. [ Google Scholar ] Bowlby J. Bağlanma. In: Soylu TV, editor. İstanbul: Pinhan Yayıncılık; 1969. [ Google Scholar ] Bartholomew K, Horowitz LM. Attachment styles among young adults:A test of a four category model. J Pers Soc Psychol. 1991;61:226–244. doi: 10.1037//0022-3514.61.2.226. [ DOI ] [ PubMed ] [ Google Scholar ] Brumariu LA, Kerns KA. Parent-child attachment and internalizing symptoms in childhood and adolescence:A review of empirical findings and future directions. Dev Psychopathol. 2010;22:177–203. doi: 10.1017/S0954579409990344. [ DOI ] [ PubMed ] [ Google Scholar ] Sümer N, Ünal S, Selçuk E, Kaya B, Polat R, Çekem B. Bağlanma ve Psikopatoloji:Bağlanma boyutlarının Depresyon, Panik Bozukluk, Obsesif Kompulsif Bozuklukla ilişkisi. Türk Psikoloji Derg. 2009;24:38–45. [ Google Scholar ] Madigan S, Atkinson L, Laurin K, Benoit D. Attachment and internalizing behavior in early childhood:A meta-analysis. Dev Psychol. 2012;49:672–689. doi: 10.1037/a0028793. [ DOI ] [ PubMed ] [ Google Scholar ] Downey G, Feldman SI. Implications of rejection sensitivity for intimate relationships. J Pers Soc Psychol. 1996;70;:1327–1343. doi: 10.1037//0022-3514.70.6.1327. [ DOI ] [ PubMed ] [ Google Scholar ] DeWall CN, Masten CL, Powell C, Combs D, Schurtz DR, Eisenberger NI. Do neural responses to rejection depend on attachment style?An fMRI study. Soc Cog Affect Neurosci. 2012;7:184–192. doi: 10.1093/scan/nsq107. https://doi.org/10.1093/scan/nsq107. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bowlby J. Attachment and Loss. Vol. 3. Loss. New York: Basic Books; 1980. [ Google Scholar ] Ishaq M, Haque MA. Attachment Styles, Self-Esteem and Rejection Sensitivity among University Students. Pakistan J Psychol. 2015:46. [ Google Scholar ] Khoshkam S, Bahrami F, Ahmadi SA, Fatehizade M, Etemadi O. Attachment style and rejection sensitivity:the mediating effect of self-esteem and worry among Iranian college students. Eur J Psychol. 2012;8:363–374. [ Google Scholar ] Ayduk Ö, Gyurak A. Applying the cognitive-affective processing systems approach to conceptualizing rejection sensitivity. Soc Personal Psychol Compass. 2008;2:2016–2033. doi: 10.1111/j.1751-9004.2008.00143.x. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Gao S, Assink M, Cipriani A, Lin K. Associations between rejection sensitivity and mental health outcomes:A meta-analytic review. Clin Psychol Rev. 2017;57:59–74. doi: 10.1016/j.cpr.2017.08.007. [ DOI ] [ PubMed ] [ Google Scholar ] Chango JM, McElhaney KB, Allen JP, Schad MM, Marston E. Relational stressors and depressive symptoms in late adolescence:Rejection sensitivity as a vulnerability. J Abnorm Child Psychol. 2012;40:369–379. doi: 10.1007/s10802-011-9570-y. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rowe SL, Gembeck MJZ, Rudolph J, Nesdale D. A longitudinal study of rejecting and autonomy-restrictive parenting, rejection sensitivity, and socioemotional symptoms in early adolescents. J Abnorm Child Psychol. 2015;43:1107–1118. doi: 10.1007/s10802-014-9966-6. [ DOI ] [ PubMed ] [ Google Scholar ] Hamarta E Üniversite öğrencilerinin yakın ilişkilerindeki bazıdeğişkenlerin (benlik saygısı, depresyon ve saplantılıdüşünme) bağlanma stilleri açısından incelenmesi. Selçuk Üniversitesi, Sosyal Bilimler Enstitüsü, Doktora Tezi. 2004 [ Google Scholar ] Hazan C, Shaver PR. Attachment as an organizational framework for research on close relationships. Psychol Inquiry. 1994;1:1–22. [ Google Scholar ] Saricam H, Gencdogan B, Erozkan A. The examination of the relationship between the university students'rejection sensivities, self esteem and loneliness levels. Procedia-Soc Behav Sci. 2012;46;:2716–2720. [ Google Scholar ]"
+    }
+  ]
+}

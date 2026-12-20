@@ -1,0 +1,599 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Sillis L, Claes L, Andriessen K [1].\n- **Exact Full Title:** Association between Grief and Somatic Complaints in Bereaved University and College Students [2].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *International Journal of Environmental Research and Public Health* (*Int J Environ Res Public Health*), 2022 Sep 24;19(19):12108, doi: 10.3390/ijerph191912108, https://pmc.ncbi.nlm.nih.gov/articles/PMC9566792/ [2].\n- **Study Design:** Cross-sectional online survey study (quantitative correlational and hierarchical regression analyses, with descriptive frequency analysis of two open-ended questions) [3-7].\n- **Population / Sample:** *N* = 688 bereaved university and college students enrolled at 18 Flemish universities and colleges in Belgium (*M* age = 21.39, *SD* = 1.97, range 18–28 years; 85.6% female) who had experienced the death of a close person between their 12th birthday and six months prior to participation [3, 8]. Regarding the relationship to the deceased, approximately 51% lost a grandparent, 16% a parent, 5% a sibling, 11% another family member, and 17% a friend or other person; approximately 75% of deaths were due to natural causes (illness) [8].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Instruments Measured:**\n  - **Sociodemographic and bereavement variables:** Age, gender/sex (0 = female, 1 = male), time since bereavement (continuous), cause of death (1 = natural death, 0 = other), type of relationship (1 = first-degree relative, 0 = other), and university/college name [9].\n  - **Grief:** Measured via the 40-item Adolescent Grief Inventory (AGI; 5-point Likert scale, past month, six factors: sadness, self-blame, anxiety and self-harm, shock, anger and betrayal, and sense of peace; Cronbach's \\\\(\\alpha = 0.90\\\\)) [10].\n  - **Perceived Social Support:** Measured via the 12-item Multidimensional Scale of Perceived Social Support (MSPSS; 7-point Likert scale, past two weeks, three subscales: significant other, family, friends; Cronbach's \\\\(\\alpha = 0.91\\\\)) [11].\n  - **Somatic Grief Reactions & Panic Behavior:** Measured via the 14-item Hogan Grief Reaction Checklist–Panic Behavior (HGRC-PB; 5-point Likert scale, past two weeks, score range 14–70; Cronbach's \\\\(\\alpha = 0.91\\\\)) [12].\n  - **Additional Somatic Complaints & Help-Seeking:** Assessed via two open-ended questions asking whether participants experienced other somatic complaints related to grief (converted into a binary dummy variable, 0 = no, 1 = yes) and whether they took steps to remedy these complaints [4, 13].\n- **Significant vs. Non-Significant Empirical Effects:**\n  - **Bivariate Correlations (HGRC-PB):** Grief severity (AGI) was significantly and positively correlated with somatic complaints on the HGRC-PB (\\\\(r = 0.56, p < 0.01\\\\)) [14]. Higher HGRC-PB scores also correlated significantly with younger age (Pearson \\\\(r = -0.11, p < 0.01\\\\); Spearman \\\\(r = -0.12, p < 0.01\\\\)), female sex (\\\\(r = -0.25 / -0.27, p < 0.01\\\\)), non-natural cause of death (\\\\(r = -0.13 / -0.12, p < 0.01\\\\)), and lower perceived social support (\\\\(r = -0.16 / -0.16, p < 0.01\\\\)) [14, 15]. Time since bereavement (\\\\(r = -0.03 / -0.06\\\\)) and type of relationship (\\\\(r = 0.07 / 0.08\\\\)) were non-significant [15].\n  - **Bivariate Correlations (Other Somatic Complaints Dummy Variable):** Positively correlated with grief severity (\\\\(r = 0.25, p = 0.01\\\\)) and type of relationship (first-degree relative; \\\\(r = 0.20 / 0.20, p < 0.01\\\\)) [14-16]. Age (\\\\(r = 0.05 / 0.04\\\\)), sex (\\\\(r = -0.06 / -0.06\\\\)), time since bereavement (\\\\(r = -0.03 / -0.05\\\\)), cause of death (\\\\(r = -0.06 / -0.06\\\\)), and social support (\\\\(r = -0.07 / -0.07\\\\)) were non-significant [15].\n  - **Multiple Hierarchical Regression 1 (Dependent Variable: HGRC-PB):**\n    - *Step 1 (Control variables):* Explained 11.2% of variance (\\\\(\\Delta R^2 = 0.11, F(5, 668) = 16.84, p < 0.001\\\\)), with female sex (\\\\(B = -5.79, \\beta = -0.17, t = -5.22, p < 0.001\\\\)) and lower social support (\\\\(B = -0.10, \\beta = -0.11, t = -3.30, p < 0.001\\\\)) emerging as significant predictors, whereas age (\\\\(p = 0.09\\\\)), time since bereavement (\\\\(p = 0.40\\\\)), and cause of death (\\\\(p = 0.34\\\\)) were non-significant [15, 17].\n    - *Step 2 (Grief / AGI):* Explained an additional 23.90% of variance (\\\\(\\Delta R^2 = 0.24, F(1, 667) = 246.16, p < 0.001\\\\); \\\\(B = 11.44, \\beta = 0.53, t = 15.57, p < 0.001\\\\)) [15, 17].\n    - *Step 3 (AGI × Social Support interaction):* Did not significantly moderate the relationship (\\\\(\\Delta R^2 = 0.00, F(1, 666) = 0.04, p = 0.843\\\\)) [15, 17].\n  - **Multiple Hierarchical Regression 2 (Dependent Variable: Other Somatic Complaints Dummy):**\n    - *Step 1 (Type of relationship):* Explained 4% of variance (\\\\(\\Delta R^2 = 0.04, F(1, 671) = 27.70, p < 0.001\\\\); \\\\(B = 0.12, \\beta = 0.15, t = 3.84, p < 0.001\\\\)) [16, 17].\n    - *Step 2 (Grief / AGI):* Explained an additional 4.45% of variance (\\\\(\\Delta R^2 = 0.045, F(1, 670) = 33.08, p < 0.001\\\\); \\\\(B = 0.13, \\beta = 0.22, t = 5.60, p < 0.001\\\\)) [16, 17].\n    - *Step 3 (AGI × Social Support interaction):* Non-significant (\\\\(\\Delta R^2 = 0.001, F(1, 669) = 0.75, p = 0.387\\\\)) [16, 17].\n  - **Descriptive Frequencies:** The mean HGRC-PB score was 33.15 (*SD* = 12.40), indicating moderate worries and somatic complaints [18]. Additionally, 12.94% (*n* = 89) reported other somatic complaints, and 18.60% of the total sample (*N* = 688) sought help to remedy their somatic complaints, most commonly via medication (*n* = 64) [18, 19].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Stress Physiology & Long-Term Health Vulnerability:** Short-term stress responses to bereavement can be behaviorally and psychologically adaptive, whereas ongoing long-term physiological stress responses—particularly **cortisol dysregulations**—contribute to hypertension, heart disease, infectious illnesses, depression, substance use, and externalizing/internalizing disorders (Luecken; Luecken & Roubinov; Dietz et al.) [20, 21].\n- **Cardiovascular & Familial Buffering:** Strong relationships with a surviving parent and family members attenuate adverse blood pressure and heart stress responses in bereaved emerging adults compared to non-bereaved peers with strong families (Luecken et al.) [21, 22].\n- **Sleep & Cognitive Arousal Loop:** Intrusive thoughts about the deceased and attempts to suppress them increase physiological arousal, leading to longer sleep latency and sleep disturbances in bereavement-related depression (Hall et al.) [21, 23]. Insomnia is highlighted as a major somatic grief symptom in bereaved college students during the first two years post-loss (Hardison et al.; Balk) [21, 23].\n- **Somatic Symptoms & Blocked Grief Expression:** Bereaved college students frequently report insomnia, headaches, exhaustion, weakness, digestive disturbances, and nausea (Lagrand), as well as elevated risks of headache and breathing problems, particularly after sibling loss or high pre-loss relational conflict (Herberman Mash et al.) [21, 23-25]. Chronic headaches have been linked to the death of a family member when grief expression is impeded or unprocessed (Kaiser & Primavera) [21, 23, 24].\n- **Long-Term Morbidity & Low Help-Seeking:** Bereaved parents show elevated rates of cardiovascular disease, chronic obstructive pulmonary disease, hypertension, and diabetes two years post-loss (Bolton et al.), and high traumatic grief at six months is associated with cancer and heart attacks in widows at two years (Chen et al.) [26, 27]. Bereaved individuals—especially those most vulnerable or bereaved by suicide—frequently fail to recognize somatic complaints as grief reactions and rarely seek help (Stroebe et al.; Spillane et al.; Erlangsen & Pitman) [26-28].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** While the authors do not use the explicit terms allostasis or allostatic load, the cited literature describes the transition from acute adaptive stress responses to chronic physiological dysregulation: short-term stress responses to novel events such as bereavement can be adaptive for behavioral and psychological functioning, but ongoing long-term physiological stress responses contribute to chronic physical and psychiatric morbidity [20].\n- **1. Operational Definition:** Grief is defined as the primarily affective reaction to a loss, manifesting across both psychological and somatic domains [29]. In this study, grief severity is operationalized via the AGI total score (encompassing sadness, self-blame, anxiety and self-harm, shock, anger and betrayal, and sense of peace) [10].\n- **2. Associated or Derived Emotions:** Common affective grief reactions include sadness, anger, guilt, regret, longing, self-blame, shock, betrayal, and anxiety, alongside elevated vulnerability to posttraumatic stress and depression [10, 29].\n- **3. Phenomenology & Subjective Pain:** Subjective somatic and affective distress includes chest pain or pressure (*n* = 34 in open-ended responses), headaches, dizziness, muscle weakness and strain (*n* = 10), extreme fatigue, exhaustion, reduced energy, agitation, nightmares, worries, and panic-related somatic behaviors (HGRC-PB mean = 33.15, *SD* = 12.40) [10, 12, 18, 23, 30].\n- **4. Phases / Temporal Progression:** Cited studies note insomnia as a major somatic symptom during the first and second years of bereavement, and somatic complaints may emerge or persist one to two years post-loss (e.g., delayed physical pain, chronic illness onset at two years) [23, 26, 31]. However, in the authors' cross-sectional sample (losses occurring between age 12 and 6 months prior), time since bereavement showed no significant correlation with HGRC-PB (\\\\(r = -0.03\\\\)) or other somatic complaints (\\\\(r = -0.03\\\\)) [3, 15].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Intrusive thoughts of the deceased person and cognitive attempts to suppress those thoughts are cited as drivers of physiological arousal and sleep disturbance [23]. Concentration problems (*n* = 12 in open-ended responses) and reduced study motivation are also reported [18, 29, 31].\n- **7. Compensatory Behavioral Patterns:** Cited lifestyle risk behaviors following bereavement include smoking, alcohol and substance use, and a sedentary lifestyle [32]. Behaviorally, students may suppress intrusive thoughts [23] or avoid disclosing their grief in peer settings [33]. Regarding active coping in the authors' sample, only 18.60% sought help for somatic complaints, primarily turning to medication (*n* = 64), therapy/psychologists (*n* = 33), physiotherapy/osteopathy (*n* = 19), homeopathy/nutrients (*n* = 16), medical doctors/hospitals/operations (*n* = 10), or acupuncture/Reiki/yoga (*n* = 4) [19].\n- **10. Main Triggers:** Real-world bereavement triggers include the death of a close person, with higher somatic complaints linked to non-natural causes of death (such as sudden or violent deaths including suicide) [14, 29] and the loss of a first-degree relative (e.g., parent or sibling) [14, 16, 34]. Pre-loss relational conflict with the deceased is also cited as a trigger for increased somatic complaints [24].\n- **11. Possible Systemic Origins:** Emerging adulthood (ages 18–29) involves biopsychosocial transitions, moving away from home, geographical distance from natural support networks, academic pressure, and a university peer culture oriented toward fun with easy access to alcohol and drugs [33, 35]. Cumulative socio-economic stressors (academic, work, financial) and pre-loss personal or family mental health history also increase vulnerability [22, 32]. Empirically, female sex, younger age, and lower perceived social support were associated with higher somatic complaints [14, 15].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** The source cites **cortisol dysregulations** as a physiological grief reaction associated with increased risk of substance use as well as internalizing and externalizing disorders [20].\n- **14. Systemic Physiological Responses:**\n  - *Cardiovascular:* Chest pain/pressure (*n* = 34) [18, 30], adverse blood pressure and heart stress responses [22], hypertension, heart disease, and heart attacks [20, 26].\n  - *Respiratory:* Breathing problems [23], hyperventilation (*n* = 8) [18], and exacerbation of respiratory illnesses/COPD [26, 31].\n  - *Gastrointestinal & Metabolic:* Indigestion, digestive disturbances, nausea, constipation, vomiting/puking (*n* = 26), altered appetite, loss of appetite, and abnormal weight loss [18, 23, 30].\n  - *Musculoskeletal:* Muscle weakness [30] and muscle strain (*n* = 10) [18].\n  - *Sleep & Autonomic Arousal:* Sleep problems, insomnia, longer sleep latency, nightmares, and increased physiological arousal [10, 18, 23, 30].\n  - *Immune & Dermatological:* Infectious illnesses [20], general illness, skin rash, and hair loss [18].\n- **16. Associated Functional Complaints:** Beyond somatic pain, gastrointestinal distress, sleep disruption, and fatigue, bereaved students experience concentration problems, decreased study motivation, and impaired academic achievement [18, 29, 31].\n- **17. Typical Relational Consequences:** Bereaved students may experience impaired social functioning [35], reluctance to discuss their loss [33], and difficulty obtaining support because peers lack listening and support skills [33]. Fewer social contacts correlate with poorer overall health [24], while relational closeness and pre-loss conflict with the deceased shape somatic symptom severity [22, 24].\n- **19. Protective & Regulation Strategies:** Perceived social support (MSPSS) was significantly and negatively associated with HGRC-PB somatic complaints (\\\\(r = -0.16, p < 0.01\\\\); regression \\\\(B = -0.10, p < 0.001\\\\)), although it did not statistically moderate the grief–somatic relationship [15, 17]. Cited literature indicates that social support enables self-disclosure, emotional processing, meaning-making, and personal growth, while strong post-loss family support aids cardiovascular recovery [22, 33]. Proactive outreach, psychoeducation on somatic grief, lifestyle guidance (sleep, diet, exercise), and trained student health services are recommended [31, 36].\n- **20. Integrative Psychophysiological Loop:** Cited evidence describes a cognitive–physiological feedback loop in which intrusive thoughts of the deceased and deliberate attempts to suppress them elevate physiological arousal, which prolongs sleep latency and disrupts sleep [23]. More broadly, affective grief and ongoing physiological stress responses produce somatic symptoms that impair concentration and academic motivation [20, 29, 31], while low help-seeking and barriers to social disclosure leave these symptoms unaddressed [19, 26, 33].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biological samples or biomarkers were measured in the primary study. Cited literature links bereavement-related physiological stress and cortisol dysregulation to substance use, depression, posttraumatic stress, internalizing/externalizing disorders, hypertension, cardiovascular disease, heart attacks, COPD, diabetes, infectious illnesses, cancer, and exacerbation of pre-existing chronic illnesses [20, 26, 29, 31].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Cross-sectional design:** Prevents causal inference or tracking of somatic complaints over time [7].\n- **Self-reported data:** Introduces potential recall bias [7].\n- **Limited item coverage:** Because the study was embedded within a larger research project, only a limited number of questions could be asked specifically about somatic complaints [7].\n- **Lack of qualitative depth:** Did not use qualitative methods to explore students' lived experiences with somatic complaints [7].\n- **COVID-19 pandemic timing:** Data collection (March–October 2020) coincided with the onset of the COVID-19 pandemic, and it is unknown whether this influenced participants or data collection [3, 7].\n\n---\n\n### E. Items Not Covered in This Source\n`6, 8, 9, 12, 15, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Grief\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "b9bb9a0b-c1dc-4069-808e-7a5880c79bb3",
+  "sources_used": [
+    "2d09bc5e-4eb1-4c61-be79-e345251fbb72"
+  ],
+  "citations": {
+    "1": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "2": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "3": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "4": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "5": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "6": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "7": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "8": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "9": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "10": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "11": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "12": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "13": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "14": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "15": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "16": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "17": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "18": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "19": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "20": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "21": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "22": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "23": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "24": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "25": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "26": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "27": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "28": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "29": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "30": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "31": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "32": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "33": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "34": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "35": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+    "36": "2d09bc5e-4eb1-4c61-be79-e345251fbb72"
+  },
+  "references": [
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 1,
+      "chunk_id": "38b184e9-cc99-4c78-8992-b998d1b0f4c6",
+      "cited_text": "Lauren Sillis 1 Faculty of Psychology and Educational Sciences, KU Leuven, 3000 Leuven, Belgium Find articles by Lauren Sillis 1 , Laurence Claes Laurence Claes 1 Faculty of Psychology and Educational Sciences, KU Leuven, 3000 Leuven, Belgium 2 Faculty of Medicine and Health Sciences, University of Antwerp, 2000 Antwerp, Belgium Find articles by Laurence Claes 1, 2 , Karl Andriessen Karl Andriessen 1 Faculty of Psychology and Educational Sciences, KU Leuven, 3000 Leuven, Belgium 3 Centre for Mental Health, Melbourne School of Population and Global Health, The University of Melbourne, Melbourne, VIC 3010, Australia"
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 2,
+      "chunk_id": "87c5d048-d847-423b-b49d-178b41628e34",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC9566792/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Int J Environ Res Public Health . 2022 Sep 24;19(19):12108. doi: 10.3390/ijerph191912108 Search in PMC Search in PubMed View in NLM Catalog Add to search Association between Grief and Somatic Complaints in Bereaved University and College Students Lauren Sillis"
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 3,
+      "chunk_id": "1e360631-5bc4-41e7-8dce-c327cdcfcf05",
+      "cited_text": "2. Materials and Methods 2.1. Study Design and Sampling We recruited students who were between 18 and 28 years old and enrolled in a Flemish college or university in Belgium. Participants had to have experienced the death of a close person between their 12th birthday (to minimize recall bias) and six months before participation in the study. In line with COVID-19-related restrictions, recruitment occurred remotely between March and October 2020. We disseminated the study announcement via approximately 200 student organisations at 18 universities and colleges, and via social media (Facebook, LinkedIn and Twitter). Participants could enrol in a draw to win one of five EUR 20.00 gift vouchers."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 4,
+      "chunk_id": "c2983143-8083-4e39-8e8f-3f30aeb05f60",
+      "cited_text": "Finally, the questionnaire asked two open-ended questions: “Have you experienced other somatic complaints in regard to your grief? If so, please specify”. “Have you taken any steps to remedy these somatic complaints? If so, please specify”. 2.3. Data Analysis We uploaded all data in SPSS v27 [ 42 ]. We calculated Pearson/Spearman correlations between the GHRC-PB scores and other somatic complaints scores (HGRC-PB; dummy variable 'other somatic complaints') and age, sex, time since bereavement, cause of death, type of relationship with deceased person, and social support scores to check whether we had to control for these variables in the multiple hierarchic regressions."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 5,
+      "chunk_id": "59274806-7072-4bf1-8cdc-21921aee19ab",
+      "cited_text": "We assessed the association between grief (AGI) [ 39 ] and somatic complaints (HGRC-PB) [ 41 ] with a Pearson correlation. We then performed a multiple hierarchic regression, with the score on the HGRC-PB as a dependent variable, and the significant control variables (step 1), the total AGI score (grief) (step 2) and the interaction term of the standardized total AGI score and the social support score (step 3) as independent variables. The last step was added to investigated whether the relationship between grief and somatic complaints (HGRC-PB) was moderated by social support."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 6,
+      "chunk_id": "f2a26fc0-f623-4618-a529-e25ca8203cf3",
+      "cited_text": "The replies to the two open-ended questions were analysed descriptively using frequencies and percentages. 2.4. Ethical Approval At the end of the survey, participants received a link with the contact details of relevant student services at each college and university. They also received the contact details of community counselling centres, and the telephone number of the suicide prevention centre. Throughout the study, participants could contact the researchers in case they had any questions. All participants provided online informed consent. The Social and Societal Ethics Committee of the KU Leuven–University of Leuven approved the study (G-2019 10 1762, 19 March 2020)."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 7,
+      "chunk_id": "872255e1-ef99-4a50-9793-e6aea2f099c0",
+      "cited_text": "The study findings should be considered within certain limitations. This cross-sectional study relied on self-reported data, which may entail a recall bias. Nonetheless, we successfully recruited a large sample with participants from different institutions. As our study was part of a larger project, we could only ask a limited number of questions about somatic complaints. Future studies could use qualitative methods to explore bereaved students' experiences with somatic complaints and adopt longitudinal designs to measure such complaints over time. The data collection coincided with the onset of the COVID-19 pandemic, and it is unknown whether this affected the participants or the data collection."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 8,
+      "chunk_id": "b4ad6b21-fccf-4418-8194-1b39dc65aebd",
+      "cited_text": "Using G*Power 3.1.9.7 the minimum sample size was estimated at N = 143: a linear regression with three independent variables and one dependent variable with N = 119 has an effect size of 0.15 with power of 95.10% (α = 0.05). A minimum of N = 143 would allow for a 20% of drop-out in participants. A total of 1390 students started the study questionnaire. Of these, 620 participants were excluded due to incomplete surveys and 79 others who did not fulfil the inclusion criteria (mostly regarding time since bereavement). Finally, three participants with sex 'other' were excluded, since this group was too small to include in the analysis. The final sample included N = 688 ( M age = 21.39, SD = 1.97, range 18–28 years), and 85.6% were female. About 51% of participants had lost a grandparent, 16% a parent, 5% a sibling, 11% another family member, and 17% a friend or other person. Approximately 75% of the deceased persons had died through natural causes (illness)."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 9,
+      "chunk_id": "4a066465-eed4-486f-8bd2-56d8155d2045",
+      "cited_text": "2.2. Survey We created the survey in Qualtrics, a secure online platform for survey hosting. The questionnaire included sociodemographic questions regarding participants' age, gender (0 = female, 1 = male), time since bereavement (continuous variable); cause of death (1 = natural death, 0 = other), type of relationship (1 = first degree relative, 0 = other), the name of their university/college, followed by two standardized instruments, which were translated according to the four steps described by the World Health Organization: (1) forward translation, (2) expert panel consultation, (3) backward translation and (4) pre-testing of the translated scale [ 38 ]."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 10,
+      "chunk_id": "f79a68b3-5980-4b85-885e-a504deaf2d97",
+      "cited_text": "The Adolescent Grief Inventory (AGI) [ 39 ] validated for use in populations aged between 12 and 28 years, contains 40 items divided over six factors: sadness, self-blame, anxiety and self-harm, shock, anger and betrayal, and sense of peace (for example: “I had nightmares”). Participants rate the items on a five-point Likert-type scale ranging from “1. Not at all” to “5. Extremely”, indicating how much the statements applied to them during the past month. Item scores are averaged to become the total score. A higher score indicates stronger grief reactions (range 1–5). The Cronbach's alpha coefficient of the total scale in our sample was 0.90."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 11,
+      "chunk_id": "46683d4b-0d01-4ffb-9dd2-b1227dd42f1a",
+      "cited_text": "The Multidimensional Scale of Perceived Social Support (MSPSS) [ 40 ] consists of 12 items divided into 3 subscales: significant other, family, and friends (for example: “I can talk about my problems with my family”). Participants rated each statement on a seven-point Likert-type scale ranging from “1. Very strongly disagree” to “7. Very strongly agree”, based on the past two weeks. Item scores are averaged to become the total scores. Higher scores indicate more perceived social support (range 1–7). The Cronbach's alpha coefficient of the total scale was 0.91."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 12,
+      "chunk_id": "c803150d-0f2b-42f3-9634-61486bd79b4c",
+      "cited_text": "The Hogan Grief Reaction Checklist–Panic Behavior (HGRC-PB) [ 41 ] includes 14 statements regarding panic and somatic reactions (for example: “I often have headaches”). Participants respond to each item on a five-point Likert-type scale, ranging from “1. Does not describe me very well” to “5. Describes me very well”, regarding how much it applied to them during the past two weeks. Scores are summed and higher scores indicate more physical complaints (range 14–70). The Cronbach's alpha coefficient in this study was 0.91."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 13,
+      "chunk_id": "c502a809-0007-4b45-b67f-525b62eedd93",
+      "cited_text": "The replies to the additional question “Have you experienced other somatic complaints in regard to your grief? were converted to a dummy variable 'somatic complaints' with 'no' = 0 and 'yes' = 1. We conducted a second hierarchical regression analysis with other somatic complaints as a dependent variable, and the significant control variables (step 1), the total AGI score (grief) and the interaction term of the standardized total AGI score and the social support score (step 3) as independent variables. We also checked the assumptions to perform the regression analyses. The data of the HGRC-PB were not normally distributed, but all other assumptions were met (i.e., linear relationship, no multicollinearity: Variance Inflation Factors (VIF) indices <10 en Tolerance indices >0.10, homoscedasticity)."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 14,
+      "chunk_id": "8ca5e80e-e66b-49de-9d27-fbc2c4696c0c",
+      "cited_text": "3. Results The Pearson correlation indicated a significant, positive correlation between reporting somatic complaints (HGRC-PB) and the level of grief (AGI) ( r = 0.56, p < 0.01). The Pearson/Spearman correlations between the variables age, sex, time since bereavement, cause of death, type of relation with deceased person, social support, and the somatic complaints (HGRC-PB, dummy variable) are displayed in Table 1 . More somatic complaints (HGRC-PB) were significantly related to a younger age, female gender, no natural cause of death, and less social support. Other somatic complaints (dummy variable) were only significantly related to type of relationship with the deceased person, in that the death of a relative was significantly related with more other somatic symptoms."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 15,
+      "chunk_id": "cffcd391-a0fd-4d51-b39c-ab6550f97a75",
+      "cited_text": "Table 1. Pearson (first line)/Spearman (second line) correlations between the control variables and the somatic complaints (HGRC-PB, dummy variable). <cited_table> Open in a new tab p < 0.01. The regression analysis ( Table 2 ) demonstrated that the control variables (age, sex, time since bereavement, cause of death, and social support) explained 11.2% of the somatic complaints (∆ R 2 = 0.11, F (5, 668) = 16.84, p < 0.001). The level of grief explained 23.90% of the somatic complaints, in addition to the control variables (∆ R 2 = 0.24, F (1, 667) = 246.16, p < 0.001), and finally, the interaction between grief and social support did not explain additional variance in somatic complaints (∆ R 2 = 0.00, F (1, 666) = 0.04, p = 0.843), in addition to the control variables and the level of grief. Hence, it was concluded that being female, having less social support and having higher levels of grief all significantly correlated with more somatic complaints (HGRC-PB).",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "",
+            "HGRC-PB",
+            "Other Somatic Symptoms (Dummy Variable)"
+          ],
+          [
+            "Age",
+            "−0.11 *",
+            "0.05"
+          ],
+          [
+            "^^",
+            "−0.12 *",
+            "0.04"
+          ],
+          [
+            "Sex",
+            "−0.25 *",
+            "−0.06"
+          ],
+          [
+            "^^",
+            "−0.27 *",
+            "−0.06"
+          ],
+          [
+            "Time since bereavement",
+            "−0.03",
+            "−0.03"
+          ],
+          [
+            "^^",
+            "−0.06",
+            "−0.05"
+          ],
+          [
+            "Cause of death",
+            "−0.13 *",
+            "−0.06"
+          ],
+          [
+            "^^",
+            "−0.12 *",
+            "−0.06"
+          ],
+          [
+            "Type of relation",
+            "0.07",
+            "0.20 *"
+          ],
+          [
+            "^^",
+            "0.08",
+            "0.20 *"
+          ],
+          [
+            "Social Support",
+            "−0.16 *",
+            "−0.07"
+          ],
+          [
+            "^^",
+            "−0.16 *",
+            "−0.07"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 16,
+      "chunk_id": "38cbd533-edba-4c7e-acf8-5be1b4a61b5d",
+      "cited_text": "Open in a new tab B = standardized regression coefficients. ∆R 2 = increase in proportion explained variance. AGI: Adolescent Grief Inventory [ 39 ], HGRC-PB: Hogan Grief Reaction Checklist–Panic Behavior [ 41 ]. Using a dummy variable 'somatic complaints', the Pearson correlation indicated a significant, positive correlation between the experienced complaints and the level of grief ( r = 0.25, p = 0.01). The hierarchic regression analysis ( Table 2 ) showed that the control variable type of relationship with the deceased person was significantly associated with the report of other somatic complaints and explained 4% of the variance of other somatic complaints (∆ R 2 = 0.04, F (1, 671) = 27.70, p < 0.001). The level of grief (AGI) explained 4.45% of the somatic complaints, in addition to the control variable type of relationship with the deceased person (∆ R 2 = 0.045, F (1, 670) = 33.08, p < 0.001), and finally, the interaction between grief and social support did not explain additional variance in other somatic complaints (∆ R 2 = 0.001, F (1, 669) = 0.75, p = 0.387), in addition to the control variable and the level of grief. It was concluded that the type of relationship with the deceased person (first degree relative) and a higher level of grief were positively associated with the dummy variable somatic complaints."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 17,
+      "chunk_id": "4f5ef411-9bff-47a6-a3dd-40ffe070ee4e",
+      "cited_text": "Table 2. Final Multiple Hierarchic Regression Analyses of Grief on Somatic Complaints (HGRC-PB). <cited_table>",
+      "cited_table": {
+        "num_columns": 8,
+        "rows": [
+          [
+            "",
+            "",
+            "Somatic Complaints",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Variable",
+            "B",
+            "SE(b)",
+            "Beta",
+            "t",
+            "p",
+            "∆R"
+          ],
+          [
+            "Step 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.11"
+          ],
+          [
+            "",
+            "Regression constant",
+            "19.51",
+            "5.17",
+            "",
+            "",
+            "<0.001",
+            ""
+          ],
+          [
+            "",
+            "Age",
+            "−0.34",
+            "0.20",
+            "−0.05",
+            "−1.70",
+            "0.09",
+            ""
+          ],
+          [
+            "",
+            "Sex_female",
+            "−5.79",
+            "1.11",
+            "−0.17",
+            "−5.22",
+            "<0.001",
+            ""
+          ],
+          [
+            "",
+            "Time since bereavement",
+            "−0.01",
+            "0.01",
+            "−0.03",
+            "−0.85",
+            "0.40",
+            ""
+          ],
+          [
+            "",
+            "Cause of death",
+            "0.90",
+            "0.94",
+            "0.03",
+            "0.96",
+            "0.34",
+            ""
+          ],
+          [
+            "",
+            "Social support",
+            "−0.10",
+            "0.03",
+            "−0.11",
+            "−3.30",
+            "<0.001",
+            ""
+          ],
+          [
+            "Step 2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.24"
+          ],
+          [
+            "",
+            "AGI",
+            "11.44",
+            "0.74",
+            "0.53",
+            "15.57",
+            "<0.001",
+            ""
+          ],
+          [
+            "Step 3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.00"
+          ],
+          [
+            "",
+            "AGI × Social Support",
+            "0.07",
+            "0.36",
+            "0.01",
+            "0.20",
+            "0.84",
+            ""
+          ],
+          [
+            "",
+            "",
+            "Somatic complaints (Dummy)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Variable",
+            "B",
+            "SE(b)",
+            "Beta",
+            "t",
+            "p",
+            "∆R"
+          ],
+          [
+            "Step 1",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.04"
+          ],
+          [
+            "",
+            "Regression constant",
+            "−0.21",
+            "0.06",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Type of relationship with deceased person",
+            "0.12",
+            "0.03",
+            "0.15",
+            "3.84",
+            "<0.001",
+            ""
+          ],
+          [
+            "Step 2",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.045"
+          ],
+          [
+            "",
+            "AGI",
+            "0.13",
+            "0.02",
+            "0.22",
+            "5.60",
+            "<0.001",
+            ""
+          ],
+          [
+            "Step 3",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.00"
+          ],
+          [
+            "",
+            "AGI x Social support",
+            "−0.01",
+            "0.01",
+            "−0.03",
+            "−0.87",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 18,
+      "chunk_id": "1365ddb0-2924-407b-8cc9-7651c3bcb768",
+      "cited_text": "The mean score on the HGRC-PB was 33.15 ( SD = 12.40), which indicates that the group of participants scored moderate on worries and somatic complaints. Furthermore, 12.94% of the participants ( n = 89) reported having experienced other somatic complaints (participants could report more than one complaint), including pain/pressure on the chest ( n = 34), intestine-related complaints such as constipation, indigestion, puking, nausea ( n = 26), sleep and concentration problems ( n = 12), muscle strain ( n = 10), hyperventilation ( n = 8), and others, such as general illness, skin rash, hair loss, and loss of appetite ( n = 16)."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 19,
+      "chunk_id": "6440b973-664e-46ff-9919-e6e133d7c927",
+      "cited_text": "A total of 18.60% of all participants ( N = 688) reported having searched for help to remedy these complaints (HGRC-PB and question about other complaints; Table 3 ), mostly using medication ( n = 64). Table 3. Frequency Table How Handled Somatic Complaints 1 ( N = 688). <cited_table> Open in a new tab 1 Participants could report more than one item.",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "",
+            "n",
+            "Percentage (%)"
+          ],
+          [
+            "Medication",
+            "64",
+            "0.09"
+          ],
+          [
+            "Therapy/psychologist",
+            "33",
+            "0.05"
+          ],
+          [
+            "Physiotherapy/osteopathy",
+            "19",
+            "0.03"
+          ],
+          [
+            "Homeopathy/nutrients",
+            "16",
+            "0.02"
+          ],
+          [
+            "Doctor/hospital/operation",
+            "10",
+            "0.01"
+          ],
+          [
+            "Acupuncture/Reiki/Yoga",
+            "4",
+            "0.01"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 20,
+      "chunk_id": "e19aa999-6641-445e-89dc-814da3192b73",
+      "cited_text": "The literature further suggests that physiological processes after bereavement may impact psychological and biological processes and contribute to increased long term vulnerability to stress-related mental and physical disorders [ 21 , 22 , 23 ]. Short-term stress responses to novel situations, such as bereavement, can be adaptive in regard to behavioural and psychological reactions. However, in the long-term, ongoing physiological stress responses contribute to physical and psychological illnesses such as hypertension, heart disease, infectious illnesses, and depression [ 21 , 22 , 23 ]. Physiological reactions, especially cortisol dysregulations, have been associated with increased risk of substance use, as well as externalizing and internalizing disorders."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 21,
+      "chunk_id": "006dc548-ec5f-45b5-97bb-82228efc282e",
+      "cited_text": "Seiler A., Murdock K.W., Fagundes C.P. Impaired mental health and low-grade inflammation among fatigued bereaved individuals. J. Psychosom. Res. 2018;112:40–46. doi: 10.1016/j.jpsychores.2018.06.010. [ DOI ] [ PubMed ] [ Google Scholar ] Stroebe M., Schut H., Stroebe W. Health outcomes of bereavement. Lancet. 2007;370:1960–1973. doi: 10.1016/S0140-6736(07)61816-9. [ DOI ] [ PubMed ] [ Google Scholar ] Thompson L.W., Breckenridge J.N., Gallagher D., Peterson J. Effects of bereavement on self-perceptions of physical health in elderly widows and widowers. J. Gerontol. 1984;39:309–314. doi: 10.1093/geronj/39.3.309. [ DOI ] [ PubMed ] [ Google Scholar ] Luecken L.J. Long-term consequences of parental death in childhood: Psychological and physiological manifestations. In: Stroebe M.S., Hansson R.O., Schut H., Stroebe W., editors. Handbook of Bereavement Research and Practice: Advances in Theory and Intervention. American Psychological Association; Washington, DC, USA: 2008. pp. 397–416. [ Google Scholar ] Luecken L.J., Roubinov D.S. Pathways to lifespan health following childhood parental death. Soc. Personal. Psychol. Compass. 2012;6:243–257. doi: 10.1111/j.1751-9004.2011.00422.x. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Dietz L.J., Stoyak S., Melhem N., Porta G., Matthews K.A., Payne M.W., Brent D.A. Cortisol response to social stress in parentally bereaved youth. Biol. Psychiatry. 2013;73:379–387. doi: 10.1016/j.biopsych.2012.08.016. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Luecken L.J., Rodriguez A.P., Appelhans B.M. Cardiovascular stress responses in young adulthood associated with family-of-origin relationship experiences. Psychosom. Med. 2005;67:514–521. doi: 10.1097/01.psy.0000160466.10397.18. [ DOI ] [ PubMed ] [ Google Scholar ] Stikkelbroek Y., Bodden D.H., Reitz E., Vollebergh W.A., van Baar A.L. Mental health of adolescents before and after the death of a parent or sibling. Eur. Child Adolesc. Psychiatry. 2016;25:49–59. doi: 10.1007/s00787-015-0695-3. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Andriessen K., Draper B., Dudley M., Mitchell P.B. Pre- and postloss features of adolescent suicide bereavement: A systematic review. Death Stud. 2016;40:229–246. doi: 10.1080/07481187.2015.1128497. [ DOI ] [ PubMed ] [ Google Scholar ] Louis E., Lagrand L.E. Loss reactions of college students: A descriptive analysis. Death Educ. 1981;5:235–248. [ Google Scholar ] Balk D.E. Grieving: 22 to 30 percent of all college students. New Dir. Stud. Serv. 2008;121:5–14. doi: 10.1002/ss.262. [ DOI ] [ Google Scholar ] Hardison H.G., Neimeyer R.A., Lichstein K.L. Insomnia and complicated grief symptoms in bereaved college students. Behav. Sleep Med. 2005;3:99–111. doi: 10.1207/s15402010bsm0302_4. [ DOI ] [ PubMed ] [ Google Scholar ] Hall M., Buysse D.J., Dew M.A., Prigerson H.G., Lupfer D.J., Reynolds C.F. Intrusive thoughts and avoidance behaviors are associated with sleep disturbances in bereavement-related depression. Depress. Anxiety. 1997;6:106–112. doi: 10.1002/(SICI)1520-6394(1997)6:3<106::AID-DA3>3.0.CO;2-B. [ DOI ] [ PubMed ] [ Google Scholar ] Kaiser R.S., Primavera J.P. Failure to mourn as a possible contributory factor to headache onset in adolescence. Headache. 1993;33:69–72. doi: 10.1111/j.1526-4610.1993.hed3302069.x. [ DOI ] [ PubMed ] [ Google Scholar ] Cohen H., Samp J.A. Grief communication: Exploring disclosure and avoidance across the developmental spectrum. West. J. Commun. 2018;82:238–257. doi: 10.1080/10570314.2017.1326622. [ DOI ] [ Google Scholar ] Tan J., Andriessen K. The experiences of grief and personal growth in university students: A qualitative study. Int. J. Environ. Res. Public Health. 2021;18:1899. doi: 10.3390/ijerph18041899. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 22,
+      "chunk_id": "ca9cf614-c5d7-49e3-9a21-7dee7580030c",
+      "cited_text": "Research regarding parental loss indicated that a strong relationship with the surviving parent and other family members mitigated the negative physiological effect of parental bereavement. Bereaved emerging adults who experienced strong familial support recovered better from adverse blood pressure and heart stress responses than non-bereaved peers with strong families [ 24 ]. The finding suggests that social support and parenting after bereavement contribute to building resilience for future stress [ 22 , 24 ]. While pre-loss factors, such as closeness of the relationship with the deceased person and personal and family history of mental health problems, are associated with grief and mental health problems after the bereavement, a systematic review of the literature has indicated that social support and quality of the relationships after the bereavement attenuate the negative impact of bereavement [ 25 , 26 ]."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 23,
+      "chunk_id": "78e4821b-cb77-48c7-a51d-8098fc8160f0",
+      "cited_text": "Some studies have been conducted with bereaved university students. An explorative investigation by Lagrand [ 27 ] found that insomnia, headaches, exhaustion, feelings of weakness, digestive disturbances, and nausea were frequently reported by bereaved college students. Other studies emphasized the importance of sleep problems, especially insomnia as a major somatic grief symptom in college students in the first and second year of bereavement [ 28 , 29 ]. Findings from Hall and colleagues [ 30 ] indicated that intrusive thoughts of the deceased person interfered with sleep in individuals with bereavement-related depression. Moreover, an increase in the frequency of such thoughts and associated attempts to suppress them led to an increase in physiological arousal, which in turn resulted in longer sleep latency [ 30 ]. Herberman Mash and colleagues [ 4 ] reported on elevated risks of headache and breathing problems in bereaved students, and Kaiser and colleagues [ 31 ] specified that chronic headaches appeared to occur when other grief expressions were impeded."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 24,
+      "chunk_id": "c4e290b2-04da-499a-b4c5-ec122cdef8ee",
+      "cited_text": "The findings are supported by a study by Kaiser and Primavera [ 31 ] who reported a correlation between the death of a family member and the development of chronic headache in emerging adulthood, especially when the bereaved person could not process the grief [ 31 ]. Moreover, the type of the relationship with the deceased would be associated with reporting somatic complaints, such as headache and breathing problems [ 4 ]. Emerging adults who lost a sibling reported more somatic complaints than those who lost a friend. More conflicts in the relationship with the deceased was also associated with reporting more somatic complaints [ 4 ]. Further, those who have fewer social contacts may experience overall poorer health compared to those who are socially active [ 44 ]. Nonetheless, further research may clarify the role of type of relationship on somatic complaints in bereavement."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 25,
+      "chunk_id": "b9b8243a-78c1-4832-bc22-566b5818bb6e",
+      "cited_text": "Arnett J.J., Žukauskienė R., Sugimura K. The new life stage of emerging adulthood at ages 18–29 years: Implications for mental health. Lancet Psychiatry. 2014;1:569–576. doi: 10.1016/S2215-0366(14)00080-7. [ DOI ] [ PubMed ] [ Google Scholar ] Battle C.L., Greer J.A., Ortiz-Hernandez S., Todd D.M. Developing and implementing a bereavement support program for college students. Death Stud. 2013;37:362–382. doi: 10.1080/07481187.2011.634087. [ DOI ] [ PubMed ] [ Google Scholar ] Herberman Mash H.B., Fullerton C.S., Ursano R.J. Complicated grief and bereavement in young adults following close friend and sibling loss. Depress. Anxiety. 2013;30:1202–1210. doi: 10.1002/da.22068. [ DOI ] [ PubMed ] [ Google Scholar ] Servaty-Seib H.L., Taub D.J. Bereavement and college students: The role of counseling psychology. Couns. Psychol. 2010;38:947–975. doi: 10.1177/0011000010366485. [ DOI ] [ Google Scholar ] Alonso J., Mortier P., Auerbach R.P., Bruffaerts R., Vilagut G., Cuijpers P., Demyttenaere K., Ebert D.D., Ennis E., Gutiérrez-García R.A. Severe role impairment associated with mental disorders: Results of the WHO world mental health surveys international college student project. Depress. Anxiety. 2018;35:802–814. doi: 10.1002/da.22778. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Auerbach R.P., Mortier P., Bruffaerts R., Alonso J., Benjet C., Cuijpers P., Demyttenaere K., Ebert D.D., Green J.G., Hasking P. WHO World Mental Health Surveys International College Student Project: Prevalence and distribution of mental disorders. J. Abnorm. Psychol. 2018;127:623–638. doi: 10.1037/abn0000362. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Balk D.E., Walker A.C., Baker A. Prevalence and severity of college student bereavement examined in a randomly selected sample. Death Stud. 2010;34:459–468. doi: 10.1080/07481180903251810. [ DOI ] [ PubMed ] [ Google Scholar ] Stroebe M., Hansson R., Schut H., Stroebe W., editors. Handbook of Bereavement Research and Practice: Advances in Theory and Intervention. American Psychological Association; Washington, DC, USA: 2008. [ Google Scholar ] Stroebe M.S., Stroebe W., Hansson R.O., editors. Handbook of Bereavement: Theory, Research and Intervention. Cambridge University Press; Cambridge, UK: 1993. [ Google Scholar ] Granek L. Mourning sickness: The politicizations of grief. Rev. Gen. Psychol. 2014;18:61–68. doi: 10.1037/gpr0000001. [ DOI ] [ Google Scholar ] Hirooka K., Fukahori H., Ozawa M., Akita Y. Differences in posttraumatic growth and grief reactions among adolescents by relationship with the deceased. J. Adv. Nurs. 2017;73:955–965. doi: 10.1111/jan.13196. [ DOI ] [ PubMed ] [ Google Scholar ] Elsner T.L., Krysinska K., Andriessen K. Bereavement and educational outcomes in children and young people: A systematic review. Sch. Psychol. Int. 2022;43:55–70. doi: 10.1177/01430343211057228. [ DOI ] [ Google Scholar ] Høeg B.L., Appel C.W., von Heymann-Horan A.B., Frederiksen K., Johansen C., Bøge P., Dencker A., Dyregrov A., Mathiesen B.B., Bidstrup P.E. Maladaptive coping in adults who have experienced early parental loss and grief counseling. J. Health Psychol. 2017;22:1851–1861. doi: 10.1177/1359105316638550. [ DOI ] [ PubMed ] [ Google Scholar ] Feigelman W., Rosen Z., Joiner T., Silva C., Mueller A.S. Examining longer-term effects of parental death in adolescents and young adults: Evidence from the national longitudinal survey of adolescent to adult health. Death Stud. 2017;41:133–143. doi: 10.1080/07481187.2016.1226990. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Varga M.A., Varga M., Balentyne P., Lanier B. Holistically understanding and supporting bereaved emerging adults. Mortality. 2021;26:36–48. doi: 10.1080/13576275.2020.1732315. [ DOI ] [ Google Scholar ] De Keijser J. Gecompliceerde rouw [Complicated grief] Tijdschr. voor Psychother. 2004;30:60–69. doi: 10.1007/BF03062068. [ DOI ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 26,
+      "chunk_id": "12b7beff-1c96-4638-a4ec-05b47a7b3e4f",
+      "cited_text": "Less than one in five of our participants searched for help regarding their somatic complaints. This is corroborated by research with adult populations indicating that bereaved individuals tend not to seek help even if they experience functional impairments, to the extent that those most vulnerable appear to seek the least help [ 19 , 45 ]. Research with people bereaved by suicide suggested that those bereaved do not readily recognize somatic complaints as grief reactions or reasons for help-seeking [ 46 , 47 ]. Our findings as well as those of the literature are worrisome given the long-term risk of somatic complaints after bereavement. Bolton and colleagues [ 48 ] reported elevated rates of chronic illnesses, such as cardiovascular disease, chronic obstructive pulmonary disease, hypertension, and diabetes, in bereaved parents two years after their bereavement, and high levels of traumatic grief at six months have been associated with cancer and heart attacks in widows two years after bereavement [ 49 ]."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 27,
+      "chunk_id": "84486bc8-cedf-4e67-87e6-35d62c769ec7",
+      "cited_text": "Tureluren E., Claes L., Andriessen K. Personal growth in bereaved students: Associations with support, grief, and distress. Death Stud. 2022 doi: 10.1080/07481187.2022.2063457. [ DOI ] [ PubMed ] [ Google Scholar ] Servaty-Seib H.L., Pistole M.C. Adolescent grief: Relationship category and emotional closeness. Omega. 2007;54:147–167. doi: 10.2190/M002-1541-JP28-4673. [ DOI ] [ PubMed ] [ Google Scholar ] Balk D.E., Vesta L.C. Psychological development during four years of bereavement: A longitudinal case study. Death Stud. 1998;22:23–41. doi: 10.1080/074811898201713. [ DOI ] [ PubMed ] [ Google Scholar ] Tedrick Parikh S.J., Servaty-Seib H.L. College students' beliefs about supporting a grieving peer. Death Stud. 2013;37:653–669. doi: 10.1080/07481187.2012.684834. [ DOI ] [ PubMed ] [ Google Scholar ] World Health Organisation . Process of Translation and Adaptation of Instruments. World Health Organization; Geneva, Switzerland: [(accessed on 13 January 2020)]. Available online: https://www.who.int/substance_abuse/research_tools/translation/en/ [ Google Scholar ] Andriessen K., Hadzi-Pavlovic D., Draper B., Dudley M., Mitchell P.B. The Adolescent Grief Inventory: Development of a novel grief measurement. J. Affect. Disord. 2018;240:203–211. doi: 10.1016/j.jad.2018.07.012. [ DOI ] [ PubMed ] [ Google Scholar ] Zimet G.D., Dahlem N.W., Zimet S.G., Farley G.K. The Multidimensional Scale of Perceived Social Support. J. Pers. Assess. 1988;52:30–41. doi: 10.1207/s15327752jpa5201_2. [ DOI ] [ Google Scholar ] Hogan N.S., Greenfield D.B., Schmidt L.A. Development and validation of The Hogan Grief Reaction Checklist. Death Stud. 2001;25:1–32. doi: 10.1080/074811801750058609. [ DOI ] [ PubMed ] [ Google Scholar ] IBM Corp . IBM SPSS Statistics for Windows. IBM Corp.; Armonk, NY, USA: 2020. Version 27.0. [ Google Scholar ] Balk D.E. Dealing with Dying, Death, and Grief during Adolescence. Routledge; New York, NY, USA: 2014. [ Google Scholar ] Liu W.M., Forbat L., Anderson K. Death of a close friend: Short and long-term impacts on physical, psychological and social well-being. PLoS ONE. 2019;14:e0214838. doi: 10.1371/journal.pone.0214838. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Stroebe M., Stroebe W., Schut H., Boerner K. Grief is not a disease but bereavement merits medical awareness. Lancet. 2017;389:347–349. doi: 10.1016/S0140-6736(17)30189-7. [ DOI ] [ PubMed ] [ Google Scholar ] Erlangsen A., Runeson B., Bolton J.M., Wilcox H.C., Forman J.L., Krogh J., Shear M.K., Nordentoft M., Conwell Y. Association between spousal suicide and mental, physical, and social health outcomes: A longitudinal and nationwide register-based study. JAMA Psychiatry. 2017;74:456–464. doi: 10.1001/jamapsychiatry.2017.0226. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Spillane A., Matvienko-Sikar K., Larkin C., Corcoran P., Arensman E. What are the physical and psychological health effects of suicide bereavement on family members? An observational and interview mixed-methods study in Ireland. BMJ Open. 2018;8:1–11. doi: 10.1136/bmjopen-2017-019472. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bolton J.M., Au W., Leslie W.D., Martens P.J., Enns M.W., Roos L.L., Katz L.Y., Wilcox H.C., Erlangsen A., Chateau D., et al. Parents bereaved by offspring suicide: A population-based longitudinal case-control study. JAMA Psychiatry. 2013;70:158–167. doi: 10.1001/jamapsychiatry.2013.275. [ DOI ] [ PubMed ] [ Google Scholar ] Chen J.H., Bierhals A.J., Prigerson H.G., Kasl S.V., Mazure C.M., Jacobs S. Gender differences in the effects of bereavement-related psychological distress in health outcomes. Psychol. Med. 1999;29:367–380. doi: 10.1017/S0033291798008137. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 28,
+      "chunk_id": "56cff17d-c0e6-4764-a9da-1266f88b0ac5",
+      "cited_text": "Erlangsen A., Pitman A. Effects of suicide bereavement on mental and physical health. In: Andriessen K., Krysinska K., Grad O., editors. Postvention in Action: The International Handbook of Suicide Bereavement Support. Hogrefe; Göttingen, Germany: Boston, MA, USA: 2017. pp. 17–26. [ Google Scholar ] Clark S., Ebert L. After suicide: Roles of the general practitioner. In: Andriessen K., Krysinska K., Grad O., editors. Postvention in Action: The International Handbook of Suicide Bereavement Support. Hogrefe; Göttingen, Germany: Boston, MA, USA: 2017. pp. 150–161. [ Google Scholar ] O'Connor M., Breen L.J. General Practitioners' experiences of bereavement care and their educational support needs: A qualitative study. BMC Med. Educ. 2014;14:59. doi: 10.1186/1472-6920-14-59. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sikstrom L., Saikaly R., Ferguson G., Mosher P.J., Bonato S., Soklaridis S. Being there: A scoping review of grief support training in medical education. PLoS ONE. 2019;14:e0224325. doi: 10.1371/journal.pone.0224325. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hay A., Howell J.A., Rudaizky D., Breen L.J. Experiences and support needs of bereaved students in higher education. Omega. 2022 doi: 10.1177/00302228221096565. [ DOI ] [ PubMed ] [ Google Scholar ] Tureluren E., Claes L., Andriessen K. Help-seeking behavior in bereaved university and college students: Associations with grief, mental health distress, and personal growth. Front. Psychol. 2022;13:963839. doi: 10.3389/fpsyg.2022.963839. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 29,
+      "chunk_id": "28547b30-714d-4f94-845f-94a112389c29",
+      "cited_text": "Many emerging adults experience bereavement while they are enrolled as students in higher education, and between 22% and 30% of students have experienced the death of a close person in the past year [ 8 ]. Grief is understood as the primarily affective reaction to a loss, which can be manifested in psychological and somatic reactions [ 9 ]. Common grief reactions include, for example, feelings of sadness, anger, guilt, regret, and longing, as well as loss of energy, concentration, and sleep problems [ 10 , 11 , 12 ]. Bereavement can have a negative impact on students' academic achievement [ 13 ] and development of coping [ 14 ]. Bereavement can also increase the risk of a long-term impact on their physical and mental health, for example, regarding posttraumatic stress, and depression, especially after sudden and violent deaths such as suicide [ 15 , 16 ]."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 30,
+      "chunk_id": "4756c786-7734-4bdc-9053-80f0ed84cdfa",
+      "cited_text": "Studies have reported an association between early parental death and health problems during adulthood, and several somatic complaints have been found in grieving adult populations, such as altered appetite, abnormal weight loss, reduced energy, extreme fatigue, increase or decrease of sexual desire, agitation, and sleep problems [ 17 , 18 , 19 ]. Furthermore, headache, dizziness, indigestion, chest pain, and muscle weakness [ 11 , 19 ], as well as worsened illness in older bereaved spouses [ 20 ], have been reported as possible grief symptoms."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 31,
+      "chunk_id": "fd25ecf7-4031-4450-ac33-b02966f1c89e",
+      "cited_text": "Somatic grief reactions may go unrecognized, especially if these occur one or two years after the loss. Somatic reactions may also affect concentration and study motivation, which in turn affects academic achievement [ 13 ]. Somatic grief reactions can be more pronounced after a highly distressing loss as through suicide [ 50 ]. These observations underscore the crucial importance of exploring somatic grief reactions in bereaved students. As bereavement may have long-term health consequences, the literature recommends outreach and early intervention by health professionals. For example, a general practitioner or a practitioner from a student health service can reach out to the bereaved individual or family to assess their health such as cardiac symptoms [ 51 ]. Early intervention may also provide an opportunity to initiate subsequent and long-term care [ 51 , 52 ]. Symptoms such as physical pain may occur only after a while, and existing chronic illnesses such as diabetes or respiratory illnesses can exacerbate following bereavement [ 51 ]. A general practitioner is also well placed to advise on sleep and healthy lifestyle, including diet and exercise, and initiate mental health treatment or refer to a specialized mental health professional as needed [ 51 ]. Usually, general practitioners and student health services are accessible and affordable, and may also offer a listening ear and psychoeducation to the bereaved individuals [ 51 , 52 ]. Usually, student health services have lower thresholds compared to specialized grief or psychological services. Appropriate training of staff at these health services would be a prerequisite for providing adequate support to the bereaved students [ 53 , 54 , 55 ]."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 32,
+      "chunk_id": "67b8d9ec-6340-417e-bbae-2eb2310e72e1",
+      "cited_text": "The literature identified various factors that increase the likelihood of health problems after bereavement. Life-style risk factors include smoking, alcohol and substance use, and a sedentary lifestyle [ 19 , 21 ]. Additionally, a cumulative effect of bereavement distress, socio-economic factors (e.g., academic, work related, or financial issues) and exposure to other distressing events would increase the risk of health problems over the lifespan, indicating a need for both socio-economic and resilience-based interventions to mitigate the long-term impact of bereavement [ 22 ]."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 33,
+      "chunk_id": "296f5378-9004-4102-b9df-1d40e3c6c3b6",
+      "cited_text": "Social support is an important source of help for bereaved students [ 8 ]. It facilitates self-disclosure, sharing, and processing negative emotions, which enables meaning making and personal growth [ 32 , 33 , 34 ]. However, many bereaved students are located at a geographical distance from their natural social support network [ 3 , 35 ]. Students may also experience a strong academic pressure, and their culture is primarily oriented at having fun, often with easy access to alcohol and drugs [ 3 , 5 , 36 ]. Thus, bereaved students can be reluctant when talking about their bereavement, may experience difficulties in finding social support, and peers may lack the skills to adequately listen and provide support [ 36 , 37 ]."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 34,
+      "chunk_id": "d6441f33-6471-4cba-86f7-a093a3631d25",
+      "cited_text": "4. Discussion We found that less social support, no natural cause of death, younger age (for HGRC-PB), type of relationship (for other somatic complaints), and level of grief were positively associated with somatic complaints, and bereaved students reported various complaints such as feeling pain and strains. These results confirmed the hypotheses. The study found that type of relationship (first-degree relatives) was positively associated with somatic complaints. This is in line with the grief literature indicating a stronger impact of bereavement in first-degree relatives compared to other types of relationship [ 15 , 43 ]. The literature also corroborates our finding that the impact of a bereavement is stronger at younger age, while the effect of sex is less clear in the literature [ 15 , 43 ]."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 35,
+      "chunk_id": "3760d418-6c3f-4544-a6b4-1eea491b9feb",
+      "cited_text": "Keywords: bereavement, grief, emerging adults, tertiary education, somatic symptoms, physical complaints, pain, social support, intervention 1. Introduction Emerging adulthood is the transitional stage of life between the ages of 18 and 29, during which emerging adults develop their own identity and an autonomous self [ 1 , 2 , 3 , 4 ]. Many emerging adults move away from home, for example, to engage in employment or higher education [ 5 ]. While this can be a very gratifying stage of life, due to biopsychosocial developments, they are also vulnerable for developing mental health problems, such as anxiety, mood, and substance abuse disorders, and problems with social functioning [ 6 , 7 ]."
+    },
+    {
+      "source_id": "2d09bc5e-4eb1-4c61-be79-e345251fbb72",
+      "citation_number": 36,
+      "chunk_id": "05abbcf8-8690-4381-ba8b-3d88ff2c5937",
+      "cited_text": "5. Conclusions Our study revealed a positive association between less social support, type of relationship, and the level of grief, and somatic complaints, and bereaved students reported various complaints. Given the potentially devastating impact of bereavement on students' health and functioning, our findings imply that information and psychoeducation for bereaved students and their social environment must address somatic grief reactions and encourage timely help-seeking for these complaints. In addition, staff members at psychosocial and medical services for students should receive appropriate training to be equipped and skilled to recognize somatic in addition to psychological grief reactions, inquire about such complaints, and provide adequate support to prevent long-term health ramifications."
+    }
+  ]
+}

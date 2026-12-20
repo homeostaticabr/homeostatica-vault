@@ -1,0 +1,591 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Chiang JJ, Ko A, Bower JE, Taylor SE, Irwin MR, Fuligni AJ [1-3].\n- **Exact Full Title:** Stress, Psychological Resources, and HPA and Inflammatory Reactivity During Late Adolescence [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Development and Psychopathology* (*Dev Psychopathol*), 2019 May (published in final edited form 2018 Aug 6; available in PMC 2019 Nov 1); 31(2):699–712. DOI: 10.1017/S0954579418000287; PMCID: PMC6363904; PMID: 30079845; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6363904/ [1, 4].\n- **Study Design:** Observational laboratory-based acute psychosocial stress experiment (Trier Social Stress Test; TSST) nested within the second wave of a three-wave longitudinal parent study (laboratory visit completed an average of 5.5 months, *SD* = 2.7, range = 1.4–12.2 months after Wave 2) [5-8].\n- **Population / Sample:** Human late adolescents (*N* = 91; ages 18–20 years, *M* = 18.37, *SD* = 0.51; 57% female) drawn from a larger Wave 2 sample (*n* = 248) in the Los Angeles area [5, 8, 9]. Ethnic composition: 62.64% Latino and 37.36% European-American [9]. Median annual household income was \\$79,000 (range = \\$11,000–\\$350,000), with parental education spanning less than high school (14.44%), high school diploma (7.78%), vocational/some college (38.89%), college degree (23.33%), and graduate/professional school (15.57%) [9].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Experimental Stress Paradigm:** All participants completed the Trier Social Stress Test (TSST) between 12:00 PM and 6:00 PM following insertion of an indwelling intravenous catheter in the nondominant antecubital vein and a 20-minute neutral-content video acclimation period [7]. The TSST comprised a 5-minute speech preparation period, a 5-minute impromptu speech for an ideal job before an evaluative panel trained to provide nonverbal negative feedback, and a 5-minute mental arithmetic task (serially subtracting 13 from 2,935) while the panel urged greater speed and accuracy [7].\n- **Psychosocial Stressors Measured:**\n  - *Major life events (past 12 months):* 21-item checklist adapted from Conger et al. (2002) and Hammen (1991) across family, friends, and school domains (e.g., parental divorce/separation, serious family illness, close friend moving away, serious falling out/ending a friendship, school suspension/expulsion, drop in grades); *M* = 3.15, *SD* = 2.04, range = 0.00–12.00 [10, 11].\n  - *Daily interpersonal stress:* 15-day nightly diary assessing 8 negative social interactions across family, peers, and school (argued with parent, other family member, or friend; punished by parent; parents argued; something bad happened to a family member; argument/punishment by a school adult; insulted, threatened, or made fun of at school) [12]. Operationalized primarily as proportion of days with ≥1 stressor (*M* = 0.24, *SD* = 0.21, range = 0.00–0.93, ~3.6 days) and secondarily as cumulative stressor sum (*r* = .89, *p* < .001) [11-14].\n  - *Early adversity (ages 5–15):* Risky Families Questionnaire (Taylor et al., 2004; 5-point scale, *α* = .84) indexing family conflict, violence, corporal punishment, low parental affection (reverse-coded), neglect, and chaos; *M* = 1.92, *SD* = 0.60, range = 1.00–3.92 [11, 15].\n- **Psychological Resources Composite:** Principal-components analysis of four scales yielded a single component explaining 61.2% of variance; standardized scores were averaged (*M* = 0.00, *SD* = 0.78, range = −2.47 to 1.26) [11, 16]:\n  - *Perceived control / mastery:* 7-item Pearlin Mastery Scale (*α* = .74; loading = .83) [16, 17].\n  - *Dispositional optimism:* 6-item Life Orientation Test–Revised (LOT-R; *α* = .83; loading = .83) [16, 18].\n  - *Self-esteem:* 10-item Rosenberg Self-Esteem Scale (*α* = .93; loading = .73) [16, 18].\n  - *Positive reappraisal:* Cognitive reappraisal subscale of the Emotion Regulation Questionnaire (ERQ; *α* = .88; loading = .72) [16, 19].\n- **Biomarkers & Covariates:**\n  - *HPA reactivity (salivary cortisol):* 6 Salimetrics oral swabs (baseline post-video, immediately post-TSST, and +30, +45, +60, +75 min post-TSST onset), assayed in duplicate via high-sensitivity chemiluminescence-immunoassays (intra-/inter-assay CVs < 10%), natural log-transformed, with 10 outlier samples (>3 *SD*) Winsorized [20]. The TSST elicited significant cortisol increases from baseline to +30 and +45 minutes [20]. Models adjusted for gender, parental education, time of day, exercise, smoking, and oral contraceptive use [21].\n  - *Inflammatory reactivity (plasma IL-6):* 4 blood samples (6 mL EDTA tubes at baseline, +30, +60, +90 min post-TSST onset), assayed in duplicate via Quantikine high-sensitivity human IL-6 ELISA (CVs < 7%), natural log-transformed, with 11 outlier samples (>3 *SD*) Winsorized [22]. The TSST elicited a 34% average increase in IL-6 from baseline to +90 minutes [22]. Models adjusted for age, gender, parental education, ethnicity, and waist circumference [21].\n- **Direction of Significant vs. Non-Significant Effects (Multi-level modeling; interactions probed at ±0.5 *SD*):**\n  - *Baseline levels:* Neither stressors nor psychological resources were significantly associated with baseline cortisol (*ps* = .099–.990) or baseline IL-6 (*ps* = .176–.812) [23-28].\n  - *Main effects on cortisol reactivity (Stress × Time):* All three stressors significantly predicted **blunted/smaller cortisol reactivity** to the TSST:\n    - Major life events: linear *p* = .005, quadratic *p* = .006 (high: *b(SE)* = .07(.06), *p* = .195 linear, −.03(.01), *p* = .006 quadratic; low: *b(SE)* = .21(.05), *p* < .001 linear, −.05(.01), *p* < .001 quadratic) [23].\n    - Daily interpersonal stress (proportion of days): linear *p* = .017, quadratic *p* = .011 (high: *b(SE)* = .19(.06), *p* = .001 linear, −.04(.01), *p* < .001 quadratic; low: *b(SE)* = .37(.04), *p* < .001 linear, −.07(.01), *p* < .001 quadratic) [24]. Cumulative daily stressors showed a parallel effect (linear *p* = .028, quadratic *p* = .027) [14].\n    - Early adversity: linear *p* = .002, quadratic *p* < .001 (high: *b(SE)* = .20(.06), *p* = .001 linear, −.04(.01), *p* < .001 quadratic; low: *b(SE)* = .36(.04), *p* < .001 linear, −.07(.01), *p* < .001 quadratic) [25].\n  - *Moderation by psychological resources on cortisol reactivity (Stress × Resources × Time):*\n    - **Major life events:** Significant 3-way interaction (linear *p* < .001, quadratic *p* = .001) [29]. More major life events predicted blunted cortisol at lower psychological resources (linear *b(SE)* = −.07(.02), *p* = .002; quadratic *b(SE)* = .01(.004), *p* = .008), but not at higher psychological resources (linear *p* = .715; quadratic *p* = .968) [29].\n    - **Daily interpersonal stress (proportion of days):** Significant 3-way interaction for linear change (*p* < .015) and marginal for quadratic (*p* = .070) [30]. Daily stress predicted blunted cortisol at lower psychological resources (linear *b(SE)* = −.60(.22), *p* = .006; quadratic *b(SE)* = .09(.04), *p* = .020), but not at higher psychological resources (linear *p* = .778; quadratic *p* = .342) [30]. By contrast, for *cumulative sum* of daily stressors, the 3-way interaction was **non-significant** (linear *p* = .119; quadratic *p* = .459) [14].\n    - **Early adversity:** Marginal trend for 3-way interaction on linear change (*p* = .073) and non-significant for quadratic (*p* = .310) [31]. Simple interactions showed early adversity predicted cortisol responses at lower resources (linear *b(SE)* = −.26(.08), *p* = .001; quadratic *b(SE)* = .04(.01), *p* = .005) but not at higher resources (linear *p* = .406; quadratic *p* = .072) [31].\n  - *Null findings for IL-6 reactivity:* None of the stressors (major life events *p* = .669; daily stress *p* = .869; cumulative daily stress *p* = .619; early adversity *p* = .283), psychological resources (*ps* = .248–.609), or Stress × Psychological Resources interactions (major life events *p* = .098; daily stress *p* = .261; cumulative daily stress *p* = .306; early adversity *p* = .10) significantly predicted IL-6 reactivity [26-28, 32].\n  - *Sensitivity analyses (depressive symptoms):* Psychological resources correlated strongly with depressive symptoms (*r* = −.60) [33]. Adjusting for depressive symptoms did not alter primary results, and depressive symptoms did not moderate daily stress or early adversity (*ps* = .564–.885) [28]. However, depressive symptoms **did** moderate major life events (linear *p* = .003; quadratic *p* = .023): major life events predicted blunted cortisol only among those with higher depressive symptoms (linear *b(SE)* = −.06(.03), *p* = .019), not lower depressive symptoms (*p* = .803) [28].\n  - *Exploratory analyses (ethnicity):* No ethnic differences emerged for IL-6 or for major life events/daily stress on cortisol, nor for psychological-resource moderation [34]. Only early adversity × ethnicity on cortisol was significant (linear *p* = .009, quadratic *p* = .003): early adversity predicted blunted cortisol in Latino adolescents (linear *b(SE)* = −.25(.07), *p* < .001; quadratic *b(SE)* = .05(.01), *p* < .001), but not in European-American adolescents (linear *p* = .947; quadratic *p* = .699) [34].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Allostasis, Allostatic Load & Stress-Disease Pathways:** Acute HPA axis activation (cortisol) and inflammatory responses support short-term adaptation, but repeated or chronic activation compromises HPA and immune regulation, contributing to long-term disease and premature mortality (McEwen & Seeman, 1999; Ehrlich, Miller, & Chen, 2016; Heim & Binder, 2012; Slavich & Irwin, 2014; Miller, Chen, & Parker, 2011; Repetti, Taylor, & Seeman, 2002; Syed & Nemeroff, 2017) [35].\n- **Counter-Regulatory Hypocortisolism:** Although childhood stress has been linked to both heightened and dampened cortisol depending on stressor characteristics and measurement (Chiang, Taylor, & Bower, 2015; Repetti, Robles, & Reynolds, 2011), chronic or repeated stress consistently predicts blunted acute cortisol reactivity (Bunea et al., 2017; Carpenter et al., 2007, 2011; Elzinga et al., 2008; Lovallo, 2013; MacMillan et al., 2009) [36]. Hypocortisolism is hypothesized to emerge after sustained periods of hypercortisolism as a counter-regulatory mechanism to limit detrimental glucocorticoid overexposure (Fries et al., 2005; Miller, Chen, & Zhou, 2007) [36, 37].\n- **Inflammation & Glucocorticoid Signaling:** Early stress is reliably linked to elevated circulating inflammatory markers in adulthood (Baumeister et al., 2016; Coelho et al., 2014), whereas findings in youth are mixed, suggesting delayed systemic effects (Slopen et al., 2012, 2013) [36, 38]. Normally, free/unbound cortisol (~10% of total cortisol; El-Farhan, Rees, & Evans, 2017) binds glucocorticoid receptors in immune cells and translocates to the nucleus to down-regulate cytokine production (Irwin & Cole, 2011; Rohleder, 2014), unless excreted or inactivated by counter-regulatory mechanisms (Ehrlich et al., 2016; Miller et al., 2009) [39]. Circulating cytokines also stem from non-immune sources such as adipocytes (Black, 2003), and stress-induced pro-inflammatory phenotypes in youth may be more detectable via *ex vivo* bacterial stimulation (Chen et al., 2015; Miller et al., 2011) [38].\n- **Adolescent Social-Threat Sensitivity & Neurodevelopment:** Adolescents report psychosocial stress levels equal to or exceeding adults (APA, 2014) alongside heightened environmental sensitivity (Blakemore & Mills, 2014; Somerville, 2013; Spear, 2009), exhibiting greater negative affective and neurobiological responses to social threat and peer rejection/ostracism than children and adults (Gunnar et al., 2009; Sebastian, Viding, Williams, & Blakemore, 2010; Stroud et al., 2009) [40]. Rapid development of amygdala-prefrontal cortex circuitry and the ventral striatum during adolescence shapes long-term biological patterns and health trajectories (Del Giudice, Ellis, & Shirtcliff, 2011; Tottenham & Galván, 2016; Viner et al., 2012) [40].\n- **Psychological Resources & Coping:** Individual psychological resources (mastery, purpose, positive affect, optimism, self-esteem, positive reappraisal; Chen & Miller, 2013; Gallo et al., 2009; Taylor & Seeman, 1999) predict lower cardiovascular disease and mortality (Carver et al., 2010; Lundgren et al., 2015; Stamatakis et al., 2004; Surtees et al., 2006) and buffer inflammation and blood pressure recovery in adults (Boylan et al., 2016; Elliot & Chapman, 2016) and cardiometabolic/inflammatory risk in low-SES youth via \"shift-and-persist\" strategies (Chen et al., 2013, 2015; Kallem et al., 2013) [41, 42]. They promote emotion regulation, active problem-solving, and support-seeking over rumination (Taylor & Broffman, 2011; Taylor & Stanton, 2007) [37].\n- **Cultural Context (Familism):** Latino families are characterized by higher familism—viewing family as the self and primary support, prioritizing interconnectedness and family needs (Fuligni, Tseng, & Lam, 1999; Sabogal et al., 1987)—which may heighten distress from early family adversity [43].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis & Allostatic Load Context:** Acute HPA axis (cortisol) and inflammatory (IL-6) responses support short-term adaptation to challenging circumstances [35]. However, repeated or chronic activation disrupts HPA and immune regulation, leading to counter-regulatory hypocortisolism after sustained hypercortisolism and compromising long-term health [35-37].\n- **1. Operational Definition:** The paper does not define \"rejection\" as a standalone construct; instead, it operationalizes acute social-evaluative threat via the TSST [7] and real-world interpersonal stressors via daily negative social interactions (including being insulted, threatened, or made fun of at school, and arguments with parents, family, friends, or school adults) [12], major life events (including a serious falling out or ending a friendship) [10], and harsh early family climate [15].\n- **2. Associated or Derived Emotions:** Depressive symptoms were measured in sensitivity analyses and correlated inversely with psychological resources (*r* = −.60) [28, 33]. Secondary literature cited notes heightened negative affective responses to social threat and ostracism during adolescence [40] and long-term risk for mood and anxiety disorders following early life stress [35].\n- **4. Phases / Temporal Progression:** The study spans early family adversity (ages 5–15) [15], past-year major life events [10], current 15-day daily interpersonal stress [12], and acute laboratory stress reactivity (TSST up to +90 min) [7, 20, 22]. Mechanistically, repeated acute HPA activation and delayed recovery are proposed to precede counter-regulatory hypocortisolism [36, 37], while temporally distal early adversity may \"get under the skin\" and solidify more deeply than proximal stressors [44], and systemic inflammatory elevations may emerge later in adulthood [36, 38].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Empirically measured cognitive/self-evaluative resources included cognitive positive reappraisal (changing thoughts to reduce negative emotion and stay calm), dispositional optimism (expecting good outcomes), perceived mastery/control over one's future, and global self-esteem [17-19]. Cited coping literature contrasts these adaptive appraisals against maladaptive rumination [37].\n- **7. Compensatory Behavioral Patterns:** Discussed via cited literature: psychological resources bias individuals toward active problem-solving, emotion regulation, and seeking support or resources rather than rumination [37]. Cited literature also links early adversity and blunted stress reactivity to impulsive behavior and long-term health behaviors [36, 40].\n- **10. Main Triggers:**\n  - *Laboratory trigger:* Trier Social Stress Test (5-minute impromptu job-candidate speech and 5-minute mental arithmetic before an evaluative panel providing nonverbal negative feedback and urging speed/accuracy) [7].\n  - *Real-world triggers:* Daily negative social interactions (arguments with parents, family, friends, or school adults; parental punishment; being insulted, threatened, or made fun of at school) [12], major life events (e.g., ending a close friendship, parental divorce/separation, school suspension) [10], and early family adversity [15].\n- **11. Possible Systemic Origins:** Early psychosocial family climate from ages 5–15 (conflict, violence, corporal punishment, neglect, chaos, low parental affection) [15]; socioeconomic status/parental education [9, 36, 42]; cultural family values such as familism in Latino families [34, 43]; and racial/socioeconomic discrimination noted in exploratory rationale [34, 45].\n- **12. Neurobiology (Circuits & Brain Regions):** No neuroimaging was performed empirically. Cited literature highlights that adolescence is a sensitive period of rapid neurobiological development in **amygdala-prefrontal cortex circuitry** and the **ventral striatum** (Tottenham & Galván, 2016), accompanied by heightened neurobiological reactivity to social threat and ostracism [40].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Empirically measured salivary **cortisol** and plasma **interleukin-6 (IL-6)** [20, 22]. Discussion details that only ~10% of cortisol is unbound/biologically active (El-Farhan et al., 2017); free cortisol must evade excretion/inactivation by counter-regulatory mechanisms, bind to **glucocorticoid receptors** in immune cells, and translocate to the cell nucleus to down-regulate pro-inflammatory cytokine production [39].\n- **14. Systemic Physiological Responses:** Plasma IL-6 increased by an average of 34% from baseline to +90 min post-TSST, though neither stress nor psychological resources moderated IL-6 reactivity [22, 26-28]. Waist circumference (adiposity) was significantly associated with IL-6 across models (*b* = 0.02, *p* ≤ .001) [21, 46]. Cited literature links blunted cortisol reactivity to poorer lung function, reduced vaccine antibody responses, and greater adiposity [36], and psychological resources to faster blood pressure recovery [41].\n- **15. Stress Axes Activation (HPA & SAM):** Only the **HPA axis** was investigated (SAM axis was not measured). Acute TSST stress significantly activated the HPA axis (salivary cortisol peaking at +30 to +45 min) [11, 20]. Chronic/repeated stressors (early adversity, major life events, daily interpersonal stress) were associated with blunted/hyporeactive HPA responses to acute stress, which psychological resources buffered for major life events and daily interpersonal stress [23-25, 29, 30, 47].\n- **16. Associated Functional Complaints:** No functional complaints were measured empirically. Cited literature links blunted cortisol reactivity and early life stress to post-traumatic stress disorder, chronic fatigue syndrome, fibromyalgia, upper respiratory infections, and mood/anxiety disorders [35, 36].\n- **17. Typical Relational Consequences:** Reflected in stressor measures: serious falling out or ending a close friendship [10], daily arguments with parents, other family members, friends, and adults at school, parental punishment, and peer insult, threat, or ridicule at school [12], as well as heightened vulnerability to family conflict in Latino youth with strong familism values [43].\n- **18. Subtle or Latent Signs:** Subclinical blunting of acute cortisol reactivity in physically healthy late adolescents despite normal baseline cortisol [8, 23-25, 38], early stress \"getting under the skin\" [44], and latent inflammatory vulnerability not yet detectable in resting or acute-stress circulating IL-6 during late adolescence [36, 38].\n- **19. Protective & Regulation Strategies:** Individual psychological resources (composite of mastery/perceived control, dispositional optimism, self-esteem, and cognitive positive reappraisal) attenuated stress-related HPA blunting for major life events and daily interpersonal stress [16-19, 29, 30]. Cited literature also identifies warm/supportive relationships [41], \"shift-and-persist\" strategies [42], active problem-solving, and support-seeking [37] as protective.\n- **20. Integrative Psychophysiological Loop:** Major life events, daily interpersonal stress, and early adversity correlate negatively with psychological resources (*r* = −.33 to −.49) [13, 48]. Lower psychological resources reduce adaptive coping (positive reappraisal, active problem-solving, support-seeking) and favor maladaptive responses such as rumination, prolonging cortisol exposure across repeated stressors until counter-regulatory hypocortisolism (blunted acute HPA reactivity) develops [37], which is implicated in downstream immune and physical health vulnerability [35, 36, 39].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers: salivary cortisol and plasma IL-6 [20, 22]. Depressive symptoms correlated inversely with psychological resources (*r* = −.60) and moderated major life events' effect on cortisol [28, 33]. Descriptive literature links HPA dysregulation and heightened inflammation to PTSD, chronic fatigue syndrome, fibromyalgia, poorer lung function, reduced vaccine antibody response, obesity/adiposity, cardiovascular disease, diabetes/metabolic syndrome, certain cancers, mood/anxiety disorders, and premature mortality [35, 36, 41, 42, 45].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Observational design:** Precludes causal inference and leaves unmeasured confounding variables as plausible alternative explanations, even after adjusting for covariates and depressive symptoms [8].\n- **Single laboratory assessment:** Because HPA reactivity was assessed at only one time point, the longitudinal persistence of stress effects and psychological-resource buffering across development remains unknown [8].\n- **Unestablished clinical significance:** No physical health outcomes were measured, so the clinical relevance of the observed magnitude of cortisol reductions cannot be determined [8].\n- **Restricted generalizability:** The sample was limited to European-American and Latino adolescents from the Los Angeles area within a narrow age range (18–20 years) [5, 8, 9].\n- **Additional interpretive caveats noted in Discussion:** Salivary cortisol does not index unbound/free cortisol (~10%), glucocorticoid receptor binding, nuclear translocation, or counter-regulatory inactivation in immune cells [39]; small subgroup sizes may have limited power to detect ethnic differences in buffering [43]; and strong overlap between psychological resources and depressive symptoms (*r* = −.60) suggests resources may partly act as a proxy for overall mental health adjustment in the context of major life events [33].\n\n---\n\n### E. Items Not Covered in This Source\n`3, 6, 8, 9`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Rejection\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single provided source. Never extrapolate, guess, or import knowledge from outside this document.\n2. Write the entire fact sheet in clear, precise scientific English.\n3. DO NOT impose artificial brevity on topics actually covered by this paper: extract every relevant physiological mechanism, brain region, neurotransmitter/hormone, biomarker, sample size, statistical direction, and protocol detail present in the text.\n4. Conversely, DO NOT pad or repeat empty sections: for any numbered item (0–21) NOT addressed by this paper, omit it from Section C and simply list its number at the end under Section E (`NOT COVERED IN THIS SOURCE`).\n5. EPISTEMIC SEPARATION (CRITICAL): Clearly distinguish what the authors THEMSELVES measured/tested empirically in this paper (Section A) from secondary literature cited in the Introduction, Literature Review, or Discussion (Section B). Never present a cited hypothesis or background claim as an empirical finding of this paper.\n6. SPECIES / DESIGN CLARITY: Explicitly specify human studies (meta-analyses, RCTs, longitudinal cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. EDUCATIONAL & WELLNESS BOUNDARY: Report scientific mechanisms objectively without prescribing medical treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis & Allostatic Load Context:** adaptive biological role, transition from acute allostasis to chronic allostatic load/overload.\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "afd0cfa0-8b26-486f-8b79-d8dde8884f24",
+  "sources_used": [
+    "68d3afa0-5b43-4e13-baa3-3459dac9b404"
+  ],
+  "citations": {
+    "1": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "2": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "3": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "4": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "5": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "6": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "7": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "8": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "9": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "10": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "11": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "12": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "13": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "14": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "15": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "16": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "17": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "18": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "19": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "20": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "21": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "22": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "23": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "24": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "25": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "26": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "27": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "28": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "29": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "30": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "31": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "32": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "33": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "34": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "35": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "36": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "37": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "38": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "39": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "40": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "41": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "42": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "43": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "44": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "45": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "46": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "47": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "48": "68d3afa0-5b43-4e13-baa3-3459dac9b404"
+  },
+  "references": [
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 1,
+      "chunk_id": "77bbc4fe-c91a-4bec-8018-52a16f23c4d9",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Dev Psychopathol . Author manuscript; available in PMC: 2019 Nov 1. Published in final edited form as: Dev Psychopathol. 2018 Aug 6;31(2):699–712. doi: 10.1017/S0954579418000287 Search in PMC Search in PubMed View in NLM Catalog Add to search Stress, Psychological Resources, and HPA and Inflammatory Reactivity During Late Adolescence Jessica J Chiang Jessica J Chiang, Ph.D. a Institute for Policy Research, Northwestern University Find articles by Jessica J Chiang a"
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 2,
+      "chunk_id": "675bfe88-191a-4e9f-a2d0-f0277b967eed",
+      "cited_text": ", Ahra Ko Ahra Ko, M.A. b Los Angeles County Department for Mental Health Find articles by Ahra Ko b , Julienne E Bower Julienne E Bower, Ph.D. c Department of Psychology, University of California, Los Angeles d Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles e Cousins Center for Psychoneuroimmunology, University of California, Los Angeles Find articles by Julienne E Bower c, d, e , Shelley E Taylor Shelley E Taylor, Ph.D. c Department of Psychology, University of California, Los Angeles"
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 3,
+      "chunk_id": "f9bda2b9-58b1-4098-9d37-4d1843f99032",
+      "cited_text": "Find articles by Shelley E Taylor c , Michael R Irwin Michael R Irwin, M.D. c Department of Psychology, University of California, Los Angeles d Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles e Cousins Center for Psychoneuroimmunology, University of California, Los Angeles Find articles by Michael R Irwin c, d, e , Andrew J Fuligni Andrew J Fuligni, Ph.D. c Department of Psychology, University of California, Los Angeles d Department of Psychiatry and Biobehavioral Sciences, University of California, Los Angeles e"
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 4,
+      "chunk_id": "b8bead40-c360-4264-8151-f5ccd53def3b",
+      "cited_text": "Address correspondence to Jessica J. Chiang, Ph.D., Northwestern University, 1801 Maple Avenue, Suite 2450, Evanston, IL 60201. jessica.chiang@northwestern.edu Issue date 2019 May. PMC Copyright notice PMCID: PMC6363904 NIHMSID: NIHMS972171 PMID: 30079845 The publisher's version of this article is available at Dev Psychopathol Abstract Psychosocial stress during childhood and adolescence is associated with alterations in the hypothalamic-pituitary-adrenal (HPA) axis and with heightened inflammation, both of which are implicated in poor health. However, factors that may protect against these effects relatively early in life are not well understood. Thus, we examined whether psychosocial resources protect against stress-related alterations in the HPA-axis and heightened inflammation in a sample of 91 late adolescents. Participants completed measures of various stressors (major life events, daily interpersonal stress, early adversity), and psychosocial resources (mastery, optimism, self-esteem, and positive reappraisal). They also completed the Trier Social Stress Test and provided saliva and blood samples for the assessment of cortisol and IL-6 reactivity. Each of the stressors was associated with lower cortisol reactivity. Additionally, associations with major life events and daily stress were moderated by psychological resources, such that more life events and daily stress were associated with decreased HPA reactivity among adolescents with lower levels of psychological resources, but not among those with higher levels of psychological resources. This pattern of findings was observed only for cortisol reactivity and not for IL-6 reactivity. Findings suggest that psychological resources may counteract the effects of certain adversity-related decreases in cortisol reactivity."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 5,
+      "chunk_id": "e1357310-d15c-46b8-a110-fba6a8a6d5bd",
+      "cited_text": "Method Participants Participants were 18 to 20-year-old adolescents ( n = 91; M age = 18.37, SD = .51*;* 57% female) drawn from a larger sample of 248 adolescents ( M age = 18.31, SD = .77) partaking in the second wave of a three-wave longitudinal study on the psychosocial contributions to the development of early health risk from mid-adolescence to early adulthood. During the first wave of the larger parent study, 316 tenth and eleventh graders ( M age = 16.40, SD = .74) were recruited, 214 of whom participated in the second wave two years later. During the second wave, 34 new participants were added to refresh the sample. Two years after the second wave, 180 participants ( M age = 20.29, SD = .74) from Wave 1 and/or Wave 2 provided data during the third and final wave."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 6,
+      "chunk_id": "2adec72a-1ad4-4640-9dff-9ebbfe61b445",
+      "cited_text": "Data collection of the larger study involved a home visit during which participants completed a series of questionnaires and a 15-day daily diary protocol. After completing the Wave 2 protocol, participants were pre-screened to ensure that they identified as Latino or European-American (other ethnicities were excluded due to insufficient numbers in the larger study) and were at least 18 years of age. Pre-screening was based on responses to demographic questionnaires collected in the larger parent study. Eligible individuals were contacted via telephone, and those who responded (n = 169) were given information on the current experimental study and invited to participate. Individuals expressing interest were scheduled for a laboratory visit and instructed to refrain from eating or drinking anything (except water) the hour prior to the visit. Ninety-one participants, 79 of whom were from the original Wave 1 sample and 12 of whom were from the pool of newly added participants at Wave 2, completed the laboratory visit an average of 5.5 ( SD = 2.7, range = 1.4 to 12.2) months after they completed Wave 2 of the parent study. Participants in the present study did not differ from the larger Wave 2 sample on age, gender, parent education, and ethnicity ( ps > .156). They also did not differ on major life events and daily interpersonal stress ( ps > .173), which were assessed as part of the larger parent study."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 7,
+      "chunk_id": "0939aa8e-9543-48be-a20a-bbddd604997c",
+      "cited_text": "Procedure Participants arrived at the University of California, Los Angeles (UCLA) Clinical and Translational Research Center (CTRC) and provided informed written consent and anthropometric measures. A nurse then inserted an indwelling intravenous catheter in the antecubital vein of the nondominant arm, after which participants viewed a neutral-content video for 20 minutes to facilitate acclimation to the testing environment. The first saliva and blood samples were collected after this baseline period. Participants then completed the Trier Social Stress Task (TSST), a well-established acute laboratory-based social stressor that activates the HPA axis and increases inflammation ( Kirschbaum, Pirke, & Hellhammer, 1993 ; Steptoe, Hamer, & Chida, 2007 ). Participants delivered a 5-minute impromptu speech on why they were the best candidates for their ideal jobs in front of an evaluative panel of expert interviewers consisting of research assistants trained to provide nonverbal negative feedback. Participants were given five minutes to prepare for their speech. Immediately after delivering their speech, participants performed a five-minute mental arithmetic task involving subtracting by 13's from 2,935 while the evaluative panel urged them to go more quickly and perform more accurately. After the TSST, participants provided five additional saliva samples (immediately and 30, 45, 60, and 75 minutes post-TSST onset) and three additional blood samples (30, 60, and 90 minutes post-TSST onset). After the final blood sample was collected, participants were debriefed and compensated. All visits were conducted between the hours of 12pm and 6pm, and the UCLA Institutional Review Board approved all procedures."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 8,
+      "chunk_id": "9da83c9b-110a-4bd6-9713-b5934a3cec68",
+      "cited_text": "The current investigation was not without limitations. First, the observational nature of the study precludes any conclusion about causal relations and makes alternative explanations plausible. Although we adjusted for potential confounds and considered depressive symptoms as an alternative explanation, other unmeasured factors associated with stress and HPA axis functioning may have contributed to the observed findings. Second, given the one-time assessment of HPA axis reactivity to stress, we were unable to determine whether the effects of the various stressors on cortisol reactivity and the attenuation of these associations by psychological resources persist across time. As development continues, later experiences may alter the health trajectories that early experiences initially set in motion ( Chiang, Chen, & Miller, 2018 ; Gouin, Caldwell, Woods, & Malarkey, 2017 ), making it important for future longitudinal studies to elucidate whether the current findings persist across time. Third, the clinical relevance of the study findings cannot be determined. We did not measure any physical health outcomes, and the clinical significance of the magnitude of cortisol decreases we observed remain unknown. Lastly, participants were European- and Latin-Americans from the Los Angeles area and of a narrow age range. Thus, more work is needed to determine generalizability of our findings."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 9,
+      "chunk_id": "b3569853-6fcc-497d-b625-9f5fab963994",
+      "cited_text": "The subsample in the current study were from European-American (37.36%) and Latino backgrounds (62.64%). Primary caregivers reported on annual household income as well as their own and spouse's highest level of education on an 11-point scale ( 1 = some elementary school, 11 = graduated from medical law, or graduate school) . Education across parents was averaged. Across the study sample, median household income was $79,000 (range = $11,000 – $350,000). Approximately 14.44% of participants had parents with less than a high school diploma, 7.78% had at least one parent with a high school diploma, 38.89% had at least one parent who completed vocational trade school or some college, 23.33% had at least one parent with a college degree, and 15.57% had at least one parent who completed some or all of graduate or professional school."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 10,
+      "chunk_id": "1f9c6a08-06e0-4b61-a503-c8e1cefd15ef",
+      "cited_text": "Measures Major life events During the second wave visit of the parent study, participants completed a major life event checklist. They reported on whether they had experienced any of 21 events across the domains of family, friends, and school within the past 12 months. Items were adapted from previously used measures of stressful events that have been linked to negative outcomes ( Conger et al., 2002 ; Hammen, 1991 ). Example items included parents divorced or separated, family member became seriously ill, a close friend moved quite far away, you had a serious falling out or ended a friendship with a close friend, you were suspended or expelled in school, and your grades in school went down a lot. Affirmative responses were summed across items."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 11,
+      "chunk_id": "52bd530e-6032-4473-952e-1068d7c45323",
+      "cited_text": "Table 1. Sample characteristics and descriptive statistics of study variables. <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Variable",
+            "Mean (SD)",
+            "Range"
+          ],
+          [
+            "Age",
+            "18.37 (.51)",
+            "18.00 – 20.00"
+          ],
+          [
+            "Female (%)",
+            "57%",
+            ""
+          ],
+          [
+            "Latino (%)",
+            "63%",
+            ""
+          ],
+          [
+            "Parent education",
+            "7.44 (2.01)",
+            "2.00 – 10.50"
+          ],
+          [
+            "Major life events",
+            "3.15 (2.04)",
+            "0.00 – 12.00"
+          ],
+          [
+            "Daily interpersonal stress (proportion of days)",
+            "0.24 (0.21)",
+            "0.00 – 0.93"
+          ],
+          [
+            "Early adversity",
+            "1.92 (0.60)",
+            "1.00 – 3.92"
+          ],
+          [
+            "Psychological resources",
+            "0.00 (0.78)",
+            "−2.47 – 1.26"
+          ],
+          [
+            "Cortisol",
+            "13.03 (39.06)",
+            "−74.24 – 94.67"
+          ],
+          [
+            "Baseline",
+            "16.84 (15.69)",
+            "3.51 – 111.16"
+          ],
+          [
+            "Post-TSST",
+            "17.76 (13.81)",
+            "4.69 – 109.53"
+          ],
+          [
+            "+30 minutes",
+            "24.60 (15.40)",
+            "5.68 – 90.47"
+          ],
+          [
+            "+45 minutes",
+            "19.71 (11.95)",
+            "4.24 – 71.57"
+          ],
+          [
+            "+60 minutes",
+            "15.82 (8.11)",
+            "4.09 – 45.41"
+          ],
+          [
+            "+75 minutes",
+            "14.20 (6.98)",
+            "2.10 – 41.86"
+          ],
+          [
+            "IL-6",
+            "",
+            ""
+          ],
+          [
+            "Baseline",
+            "1.47 (1.39)",
+            "0.34 – 7.53"
+          ],
+          [
+            "+30 minutes",
+            "1.44 (1.29)",
+            "0.27 – 7.54"
+          ],
+          [
+            "+60 minutes",
+            "1.70 (1.49)",
+            "0.35 – 9.28"
+          ],
+          [
+            "+90 minutes",
+            "1.97 (1.65)",
+            "0.41 – 8.36"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 12,
+      "chunk_id": "30427788-5aa8-4aeb-aafc-1cd5e4f635b1",
+      "cited_text": "Daily interpersonal stress Participants also completed a daily diary protocol during the second wave visit of the parent study. Each night for 15 consecutive evenings, participants reported on whether they had experienced any of eight negative social interactions across the contexts of family, peers, and school. Items were argued with a parent, argued with another family member, argued with a friend, punished by a parent, parents argued, something bad happened to a family member, had an argument or was punished by an adult at school, and was insulted, threatened, or made fun of by someone at school. These items were selected because they have previously been shown to be stressful for adolescents ( Chung, Flook, & Fuligni, 2009 ; Fuligni et al., 2009 ; Nishina & Juvonen, 2005 ). Consistent with previous research on daily stress ( Chiang et al., 2016 ; Grzywacz, Almeida, & McDonald, 2002 ; Sin, Graham-Engeland, Ong, & Almeida, 2015 ), affirmative responses were summed and recoded as 0 or 1 for each day to indicate whether any one of the stressors occurred that day. The average of recoded scores across days was subsequently computed to indicate the proportion of days that at least one stressor occurred."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 13,
+      "chunk_id": "4140d6fe-8fa5-4211-92c9-0eea6f045acc",
+      "cited_text": "Missing data Rates of missing data were low for variables included in analyses. Variables that had missing data included IL-6 at all time points, parent education, and daily family stress. For IL-6, only 7 out of the 364 (1.9%) samples had missing data. Only one (1.1%) participant had missing data on parent education, and only three (3.3%) participants had missing data on daily interpersonal stress. In all models, full information maximum likelihood estimation was used. Results Descriptive statistics are presented in Table 1 and bivariate correlations are displayed in Table 2 . Overall, adolescents experienced a few major life events, had negative social interactions on 24% of days (i.e., 3.6 days), and experienced fairly low levels of early adversity. As expected, more major life events, daily interpersonal stress, and early adversity were positively correlated with one another and negatively correlated with psychological resources. Of the different stressors, only greater early adversity was associated with lower cortisol. Psychological resources were also not associated with cortisol. Neither stress nor psychological resources was correlated with IL-6."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 14,
+      "chunk_id": "3724c21e-41cd-4bfb-893d-dc550ad1f9d7",
+      "cited_text": "Footnotes 1 We also examined whether summing the number of daily stressors across days yielded similar findings given that the cumulative exposure to stress across days might be distinct from the proportion of stressor days. These two measures of daily stress were highly correlated ( r = .89, p < .001). Similar to proportion of stressor days, cumulative stress exposure modulated cortisol responses to the TSST (linear: b(SE) = -.01(.01), p = .028; quadratic: b(SE) = .002(.001), p = .027). Adolescents who reported a greater number of stressors across days had smaller cortisol responses (linear: b(SE) = .23(.07), p < .001; quadratic: b(SE) = -.04(.01), p < .001) compared to those who reported a smaller number of stressors across days (linear: b(SE) = .36(.04), p < .001; quadratic: b(SE) = -.07 (.01), p < .001). Contrasting findings for proportion of stressor days, however, there was no evidence that the variation in cortisol responses related to cumulative stress exposure across days was further modulated by psychological resources (linear: b(SE) = .01(.01), p = .119; quadratic: b(SE) = -.001(.001), p = .459). 2"
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 15,
+      "chunk_id": "d02d5848-ef1c-4c5a-969f-7ade9be84055",
+      "cited_text": "Early adversity The Risky Families questionnaire ( Taylor, Lerner, Sage, Lehman, & Seeman, 2004 ) was used to measure early adversity and was administered during the laboratory visit. Specifically, the Risky Families questionnaire assesses the family psychosocial climate in which participants grew up when they were 5 to 15 years old. On a 5-point scale ( 1=not at all to 5=very often ), participants indicated how frequently they experienced conflict, violence, corporal punishment, parental affection, neglect, and chaos. The Risky Families questionnaire has been widely used in previous research and aligns with clinical interviews assessing early life stress. Items framed positively were reverse-coded, and scores across items were averaged. The scale demonstrated good internal reliability in the present sample ( α = .84)."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 16,
+      "chunk_id": "58fc5f05-be62-437e-8b56-30eca62b764a",
+      "cited_text": "Negatively worded items on each scale were reverse-coded, such that higher scores indicated greater mastery, optimism, self-esteem, and positive reappraisal. Items were then summed for each scale. Principal-components analysis indicated that a single component explained 61.2% of the variance. Factor loadings were .83 for mastery, .83 for optimism, .73 for self-esteem, and .72 for reappraisal. Thus, we averaged standardized scores of the four scales to create a composite score indexing psychological resources."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 17,
+      "chunk_id": "7f890cb5-10e0-494e-aa64-56e8688741bc",
+      "cited_text": "Psychological resources Measures of psychological resources were completed during the laboratory visit and assessed perceived control, optimism, self-esteem, and positive reappraisal. Perceived control was assessed using the 7-item Pearlin Mastery Scale ( Pearlin & Schooler, 1978 ). Participants indicated the extent to which they agreed with statements such as: “There is little I can do to change many of the important things in my life (reverse coded),” and “What happens to me in the future mostly depends on me,” using a 4-point scale ( 1=strongly disagree 4=strongly agree ). In the current study, internal consistency was adequate ( α = .74)."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 18,
+      "chunk_id": "aa29bfbf-2ca8-4c91-a92c-592e84920769",
+      "cited_text": "Dispositional optimism was assessed using the six-item Life Orientation Test (LOT-R) ( Scheier, Carver, & Bridges, 1994 ). Using a 5-point scale ( 0=strongly disagree, 4=strongly agree ), participants rated the degree to which they agreed with each item. Example items include “In uncertain times, I usually expect the best” and “Overall, I expect more good things to happen to me than bad.” This scale demonstrated good internal reliability in the present study ( α = .83). Self-esteem was assessed using the ten-item Rosenberg Self-Esteem Scale ( Rosenberg, 1965 ). Participants rated items such as, “I feel that I have a number of good qualities” and “On the whole, I am satisfied with myself,” on a 4-point scale ( 0=strongly agree, 3=strongly disagree ). Internal consistency of this scale was high ( α = .93)."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 19,
+      "chunk_id": "e374f5be-74ec-42af-a30c-38e3a1927d6b",
+      "cited_text": "Positive reappraisal was assessed using the cognitive reappraisal subscale from the Emotion Regulation Questionnaire (ERQ) ( Gross & John, 2003 ). Using a 7-point scale ( 1 = not at all, 7 = a lot ), participants indicated the extent to which they agreed with statements such as “To feel less negative emotion, I change what I think about” and “When I'm faced with a stressful situation, I make myself think about it in a way that helps me stay calm.” The ERQ has been well-validated and internal consistency in the present sample was high ( α = .88)."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 20,
+      "chunk_id": "e3f9b12b-9446-410e-9f55-8a4fafa2baf2",
+      "cited_text": "HPA reactivity Six saliva samples were collected using oral swabs (Salimetrics) throughout the laboratory visit. They were collected immediately after the neutral-content video (baseline) and TSST, and 30, 45, 60, and 75 minutes after TSST onset. Samples were stored at -80°C until transported on ice to the Laboratory of Biological Psychology at the Technical University of Dresden, Germany where they were assayed for cortisol in duplicate using high-sensitivity chemiluminescence-immunoassays (IBL, International, Hamburg, Germany). Intra- and inter-assay coefficients of variations were below 10%. Outlier screening revealed a total of 10 samples across time points that had cortisol values greater than three standard deviations (SDs) from their respective means. These values were Winsorized and replaced with the value at three SDs. Cortisol values were then natural log-transformed to correct for their skewed distributions. We previously reported that the TSST activated the HPA axis, as evidenced by a significant increase in cortisol from baseline to 30 and 45 minutes post TSST ( Chiang, Bower, Irwin, Taylor, & Fuligni, 2017 )."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 21,
+      "chunk_id": "ddc2518d-5b69-42ec-aa59-878f560dd558",
+      "cited_text": "Analytic Approach Selection of covariates Bivariate correlations among potential covariates and cortisol and IL-6 at each time point were examined to identify the panel of covariates to be included in primary analyses. Gender, parental education, time of day, exercise, smoking, and use of oral contraceptives were significantly or marginally associated with at least one of the cortisol measures across time points ( rs = -.40 - .30, ps < .06). Thus, these were included as covariates in all models with cortisol as the outcome. For IL-6, age, gender, parent education, ethnicity, and waist circumference showed marginal or significant correlations with at least one IL-6 measure across time points ( rs = -.21 - .47, ps < .06), and were therefore included as a covariate in models with IL-6 as the outcome. Models with and without covariates yielded similar results."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 22,
+      "chunk_id": "0d0817af-c8a5-430a-b5d1-2157b74ecbfb",
+      "cited_text": "Inflammatory reactivity Four blood samples of 6mL were collected at baseline, and 30, 60, and 90 minutes after TSST onset into EDTA lavender-top tubes. Samples were placed on ice immediately after collection, after which they were centrifuged, aliquoted into plasma samples, and stored at −80°C. After data collection was completed, samples were assayed in duplicate for interleukin (IL)-6 using the Quantikine high sensitivity human IL-6 ELISA kits (R&D Systems, Inc., Minneapolis, MN) by the UCLA Cousins Center Inflammatory Biology Core. Intra- and inter-assay coefficients of variability were below 7%. Outlier screening revealed a total of 11 samples across time points that had IL-6 values greater than 3 SDs from their respective means. These values were Winsorized and replaced with the value at three SDs. All values were natural log-transformed given the skewed distribution. As reported previously ( Chiang et al., 2017 ), the TSST was effective in eliciting an inflammatory response, with participants exhibiting a 34% average increase in IL-6 from baseline to 90 minutes after TSST onset."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 23,
+      "chunk_id": "407193ee-2ba9-4d13-a9a7-07b74a6c80d7",
+      "cited_text": "Open in a new tab Note. † p = .06 - .09 * p < .05 ** p < .01 *** p < .001 HPA Reactivity Major life events As shown in Table 3 (column 1), neither major life events ( p = .623) nor psychological resources ( p = .870) were associated with baseline levels of cortisol. Cortisol reactivity to the TSST was also not modulated by psychological resources (linear: p = .297; quadratic: p = .201). However, there was a significant interaction between major life events and time (linear: p = .005; quadratic: p = .006). Follow-up tests revealed that adolescents who experienced more major life events exhibited smaller cortisol responses (linear: b(SE) = .07(.06), p = .195; quadratic: b(SE) = -.03(.01), p = .006) relative to those who experienced fewer major life events (linear: b(SE) = .21(.05), p < .001; quadratic: b(SE) = −.05 (.01), p < .001)."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 24,
+      "chunk_id": "7f283b87-870a-4675-9dcf-3c146e627a41",
+      "cited_text": "Figure 1. Open in a new tab (a) At lower levels of psychological resources, major life events are associated with decreased cortisol reactivity. (b) At higher levels of psychological resources, major life events are not associated with cortisol reactivity. Error bars reflect 95% confidence intervals. Daily interpersonal stress Paralleling findings for major life events, daily interpersonal stress operationalized as proportion of stressor days ( p = .624) and psychological resources (p = .990) were not related to cortisol levels at baseline ( Table 3 , column 3). In addition, psychological resources were not associated with cortisol reactivity to the TSST (linear: p = .424; quadratic: p = .286). However, there was a significant interaction between daily interpersonal stress and time (linear: p = .017; quadratic: p = .011). Adolescents who experienced more interpersonal stress in their daily lives had smaller cortisol responses (linear: b(SE) = .19(.06), p = .001; quadratic: b(SE) = -.04(.01), p < .001) compared to their peers who experienced less interpersonal stress in their everyday lives (linear: b(SE) = .37(.04), p < .001; quadratic: b(SE) = -.07 (.01), p < .001)."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 25,
+      "chunk_id": "35aa607e-1e98-4086-b44f-4cb66b2a5e93",
+      "cited_text": "Early adversity Table 3 (column 5) shows that early adversity ( p = .099) and psychological resources ( p = .396) were not associated with baseline cortisol. Psychological resources were not associated with rate of change in cortisol (linear: p = .095), but was associated with quadratic change ( p = .036). However, simple slope analyses revealed similar quadratic change at both high and low levels of psychological resources (quadratic: bs *(SEs*) = -.06(.01), ps < .001). Similar to major life events and daily interpersonal stress, early adversity also modulated cortisol responses to the TSST (linear: p = .002; quadratic: p < .001). Cortisol responses were smaller among those reporting higher levels of early adversity (linear: b(SE) = .20(.06), p = .001; quadratic: b(SE) = -.04(.01), p < .001) compared to cortisol responses among those reporting lower levels of early adversity (linear: b(SE) = .36(.04), p < .001; quadratic: b(SE) = -.07(.01), p < .001)."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 26,
+      "chunk_id": "18082640-1abe-4e2a-9e1e-d679d3640eb7",
+      "cited_text": "Inflammatory Reactivity Major life events As shown in Table 4 (column 1), neither major life events nor psychological resources were associated with baseline levels of IL-6 (major life events: p = .812; psychological resources: p = .332) and IL-6 reactivity (major life events: p = .669; psychological resources: p = .609). There was also no major life events by psychological resources interaction effect on IL-6 reactivity ( p = .098; Table 4 , column 2). Table 4. Results of models predicting IL-6 from stress, psychological resources, and their interactions. Major Life Events Daily Interpersonal Stress Early Adversity"
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 27,
+      "chunk_id": "a2f531dc-6e72-41d3-9eb6-a4fb77c6bd0e",
+      "cited_text": "Open in a new tab Note. Gender was coded as 0=male 1=female and ethnicity was coded as 0=European American, 1=Latino. † p = .06 - .08 * p ≤ .05 ** p ≤ .01 *** p ≤ .001 Daily interpersonal stress Table 4 also shows that daily interpersonal stress operationalized as proportion of stressor days and psychological resources were not related to IL-6 at baseline (daily stress: p = .176; psychological resources: p = .452) and in response to the TSST (daily stress: p = .869; psychological resources: p = .408). Daily interpersonal stress and psychological resources also did not interact to influence IL-6 reactivity ( p = .261) 2 ."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 28,
+      "chunk_id": "88e10917-0156-43bf-a581-0f526ef7592e",
+      "cited_text": "Early adversity Again, as shown in Table 4 , early adversity and psychological resources were not associated with baseline IL-6 (early adversity: p = .455; psychological resources: p = .494) and IL-6 reactivity (early adversity: p = .283; psychological resources: p = .248). There was also no interaction effect between early family stress and psychological resources on inflammatory reactivity ( p = .10). Sensitivity Analyses We tested whether higher psychological resources may be a proxy for better overall mental health by statistically adjusting for depressive symptoms and by testing whether depressive symptoms interacted with the various stressors to predict HPA reactivity. Results remained the same when including depressive symptoms as a covariate. There was also no evidence that daily interpersonal stress or early adversity interacted with depressive symptoms to influence cortisol responses (linear terms: ps = .644 - .796; quadratic terms: ps = .564 - .885). Depressive symptoms did, however, interact with major life events to predict cortisol responses (linear term: b(SE) = −.004(.001), p = .003; quadratic term: b(SE) = .001(.0003), p = .023). Major life events were related to cortisol reactivity only among those with higher depressive symptoms (n = 21; linear term: b(SE) = −.06(.03), p = .019; quadratic term: b(SE) = .01(.005), p = .074), but not among those with lower depressive symptoms (n = 33; linear term: b(SE) = .01(.03), p = .803; quadratic term: b(SE) = −.002(.005), p = .643)."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 29,
+      "chunk_id": "063722c6-2d12-4fcb-9d56-f3f7086bc207",
+      "cited_text": "Open in a new tab Note. Gender was coded as 0=male 1=female and ethnicity was coded as 0=European American, 1=Latino. † p = .06 - .08 * p ≤ .05 ** p ≤ .01 *** p ≤ .001 The association between major life events and cortisol responses were modulated by psychological resources, as evidenced by the significant interaction between major life events, psychological resources, and time (linear: p < .001; quadratic: p = .001; Table 3 , column 2). At lower levels of psychological resources, cortisol responses varied as a function of major life (linear: b(SE) = -.07(.02), p = .002; quadratic: b(SE) = .01(.004), p = .008). By contrast, at higher levels of psychological resources, major life events were not associated with cortisol responses (linear: b(SE) = .01(.02), p = .715; quadratic: b(SE) = .0002(.004), p = .968). Visualization of these simple interaction effects shows that among individuals with low psychological resources ( Figure 1a ), those with more major life events exhibit smaller cortisol responses relative to their peers who report fewer major life events. However, among those with high psychological resources ( Figure 1b ), cortisol responses of those with more major life events more closely resemble those with fewer major life events."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 30,
+      "chunk_id": "80698432-ce36-42ac-87ff-f6820365019c",
+      "cited_text": "Variation in cortisol responses associated with daily interpersonal stress were further modulated by psychological resources, as reflected in the significant three-way interaction between daily interpersonal stress, psychological resources, and time (linear: p < .015; quadratic: p = .070; Table 3 , column 4). Tests of simple interactions indicated that daily interpersonal stress was associated with cortisol responses at lower levels of psychological resources (linear: b(SE) = -.60(.22), p = .006; quadratic: b(SE) = .09(.04), p = .020), but not at higher levels of psychological resources (linear: b(SE) = -.07(.25), p = .778; quadratic: b(SE) = .04(.04), p = .342). Visualization of the simple interaction effects revealed a similar pattern as that depicted in Figure 1 1 ."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 31,
+      "chunk_id": "88037cec-2acb-4e76-9461-465c7057b6b9",
+      "cited_text": "There was a trend towards a three-way interaction between early adversity, psychological resources, and time (linear: p = .073; quadratic: p = .310; Table 3 , column 6). At low levels of psychological resources, early adversity was related to cortisol responses (linear: b(SE) = -.26(.08), p = .001; quadratic: b(SE) = .04(.01), p = .005). At high levels of psychological resources, early adversity was not related to cortisol responses (linear: b(SE) = -.07(.08), p = .406; quadratic: b(SE) = .03(.01), p = .072). Visualization of the simple interaction effects revealed a similar pattern as that depicted in Figure 1 ."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 32,
+      "chunk_id": "000a4e20-f740-44ea-875b-b4abc22a03c0",
+      "cited_text": "The cumulative number of stressors across the days similarly did not modulate IL-6 responses ( b(SE) = 𢄣.001(.003), p = .619). This association was also not further modulated by psychological resources ( b(SE) = .003(.003), p = .306). Conflicts of interest: none References American Psychological Association A. P. Stress in America: Are teens adopting adults' stress habits. Stress in America Surveys. 2014 ( http://www/.apa.org/news/press/releases/stress/2013/stress-report.pdf ) Baumeister D, Akhtar R, Ciufolini S, Pariante CM, Mondelli V. Childhood trauma and adulthood inflammation: a meta-analysis of peripheral C-reactive protein, interleukin-6 and tumour necrosis factor-α. Molecular Psychiatry. 2016;21(5):642–649. doi: 10.1038/mp.2015.67. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Black PH. The inflammatory response is an integral part of the stress response: Implications for atherosclerosis, insulin resistance, type II diabetes and metabolic syndrome X. Brain, Behavior, and Immunity. 2003;17(5):350–364. doi: 10.1016/S0889-1591(03)00048-5. [ DOI ] [ PubMed ] [ Google Scholar ] Blakemore SJ, Mills KL. Is adolescence a sensitive period for sociocultural processing? Annual Review of Psychology. 2014;65:187–207. doi: 10.1146/annurev-psych-010213-115202. [ DOI ] [ PubMed ] [ Google Scholar ] Boylan JM, Jennings JR, Matthews KA. Childhood socioeconomic status and cardiovascular reactivity and recovery among Black and White men: Mitigating effects of psychological resources. Health Psychology. 2016;35(9):957–966. doi: 10.1037/hea0000355. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Brody GH, Yu T, Beach SRH. Resilience to adversity and the early origins of disease. Development and Psychopathology. 2016;28(4pt2):1347–1365. doi: 10.1017/S0954579416000894. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Brown DW, Anda RF, Tiemeier H, Felitti VJ, Edwards VJ, Croft JB, Giles WH. Adverse childhood experiences and the risk of premature mortality. American Journal of Preventive Medicine. 2009;37(5):389–396. doi: 10.1016/j.amepre.2009.06.021. [ DOI ] [ PubMed ] [ Google Scholar ] Brydon L, Steptoe A. Stress-induced increases in interleukin-6 and fibrinogen predict ambulatory blood pressure at 3-year follow-up. Journal of Hypertension. 2005;23(5):1001–1007. doi: 10.1097/01.hjh.0000166841.57474.d0. [ DOI ] [ PubMed ] [ Google Scholar ] Bunea IM, Szentágotai-Tătar A, Miu AC. Early-life adversity and cortisol response to social stress: a meta-analysis. Translational Psychiatry. 2017;7(12):1274. doi: 10.1038/s41398-017-0032-3. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cărnuţă M, Crişan LG, Vulturar R, Opre A, Miu AC. Emotional non-acceptance links early life stress and blunted cortisol reactivity to social threat. Psychoneuroendocrinology. 2015;51:176–187. doi: 10.1016/j.psyneuen.2014.09.026. [ DOI ] [ PubMed ] [ Google Scholar ] Carpenter LL, Carvalho JP, Tyrka AR, Wier LM, Mello AF, Mello MF, Price LH. Decreased adrenocorticotropic hormone and cortisol responses to stress in healthy adults reporting significant childhood maltreatment. Biological Psychiatry. 2007;62(10):1080–1087. doi: 10.1016/j.biopsych.2007.05.002. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Carpenter LL, Shattuck TT, Tyrka AR, Geracioti TD, Price LH. Effect of childhood physical abuse on cortisol stress response. Psychopharmacology. 2011;214(1):367–375. doi: 10.1007/s00213-010-2007-4. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Carroll D, Bibbey A, Roseboom TJ, Phillips AC, Ginty AT, Rooij SR. Forced expiratory volume is associated with cardiovascular and cortisol reactions to acute psychological stress. Psychophysiology. 2012;49(6):866–872. doi: 10.1111/j.1469-8986.2012.01361.x. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 33,
+      "chunk_id": "6eea0356-ee3c-409b-b90a-ae3155a9c140",
+      "cited_text": "One caveat to the observed pattern of findings is that there was some evidence that psychological resources per se did not buffer the effects of major life events on cortisol responses. Psychological resources and depressive symptoms were correlated fairly strongly (r = −.60), and major life events interacted with depressive symptoms, such that major life events were related to cortisol responses only among those with higher depressive symptoms, but not among individuals with lower depressive symptoms. It may be that for the effects of major life events, psychological resources served as a proxy for overall adjustment, and lower mental health may be the important moderator that accentuates relations between major life events and HPA axis functioning. By contrast, psychological resources may be effective in counteracting the adverse health-related effects not only of socioeconomic disadvantage, as shown in previous studies ( Chen et al., 2013 ; Chen et al., 2015 ; Kallem et al., 2013 ), but also of other chronic stressors such as more mundane daily stressors that may accumulate over time."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 34,
+      "chunk_id": "edbecdee-c067-4df5-a044-64ce9bf12b29",
+      "cited_text": "Exploratory Analyses Compared to European-Americans, Latinos face higher rates of poverty and socioeconomic and racial discrimination, and have different family values, which may lead to differential effects of stress and psychological resources on biological responsivity. Therefore, we examined whether ethnicity moderated the effects of stress and the effects of the stress by psychological resources interactions on cortisol and IL-6 responses. Overall there was no evidence that stress associations with cortisol (linear: ps > .352; quadratic: ps > .155) and IL-6 ( ps > .110) responses were different across ethnicity. The only exception to this pattern of findings was the association between early adversity and cortisol responses (linear term: b(SE) = -.31 (.12), p = .009; quadratic term: b(SE) = .06 (.02), p = .003). Early adversity was associated with decreased cortisol responses among Latinos (linear term: b(SE) = -.25 (.07), p < .001; quadratic term: b(SE) = .05 (.01), p < .001), but not among European-Americans (linear term: b(SE) = .01 (.09), p = .947; quadratic term: b(SE) = -.01 (.01), p = .699). There was no evidence of ethnic differences in stress associations with cortisol (linear: ps > .590; quadratic: ps > .255) and IL-6 ( ps > .065) responses moderated by psychological resources."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 35,
+      "chunk_id": "6b168b92-fc1d-48f7-9043-601e8e546e95",
+      "cited_text": "Keywords: major life events, daily stress, early adversity, cortisol, IL-6 Psychosocial stress during childhood and adolescence can have immediate and long-term impacts on both mental and physical health, increasing risk for numerous conditions that range from mood and anxiety disorders to upper respiratory infections to premature mortality ( Brown et al., 2009 ; Cohen, Doyle, Turner, Alper, & Skoner, 2004 ; Demakakos, Pillas, Marmot, & Steptoe, 2016 ; Miller, Chen, & Parker, 2011 ; Repetti, Taylor, & Seeman, 2002 ; Syed & Nemeroff, 2017 ). These associations are thought to be driven in part by gradual changes in the stress response system, specifically in the hypothalamic-pituitary-adrenal (HPA) axis and in inflammatory processes ( Ehrlich, Miller, & Chen, 2016 ; Heim & Binder, 2012 ; Slavich & Irwin, 2014 ). Stress activates the HPA axis, resulting in secretion of the hormone cortisol, and increases inflammation. These biological responses to stress promote short-term adaptation to challenging circumstances. However, repeated or chronic activation of these responses can interfere with later HPA axis functioning and inflammatory processes in ways that compromise long-term health ( McEwen & Seeman, 1999 )."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 36,
+      "chunk_id": "0f52d871-d531-45c5-8cae-3ece398a173d",
+      "cited_text": "A substantial body of work has linked various childhood and adolescent stressors, including socioeconomic disadvantage, maltreatment, harsh parenting, and parental separation or loss, to alterations in the HPA axis and to heightened inflammation. Outcomes of HPA axis functioning include the components of the diurnal rhythm of cortisol (i.e., cortisol awakening response, diurnal slope, and waking and bedtime cortisol levels) and responses to acute psychosocial stress. Previous studies have linked childhood and adolescent stress to both heightened and dampened levels of cortisol, which may be due to differences in stressor characteristics and HPA-axis measurement ( Chiang, Taylor, & Bower, 2015 ; Repetti, Robles, & Reynolds, 2011 ). Seemingly discrepant findings may also reflect the notion that because excessive exposure to glucocorticoids can be detrimental, hypocortisolism may emerge after sustained periods of hypercortisolism as a counter-regulatory mechanism ( Fries, Hesse, Hellhammer, & Hellhammer, 2005 ; Miller, Chen, & Zhou, 2007 ). Indeed, with respect to HPA responses to acute stress, past studies have consistently linked chronic or repeated stress to dampened cortisol responses ( Bunea, Szentágotai-Tătar, & Miu, 2017 ; Cărnuţă, Crişan, Vulturar, Opre, & Miu, 2015 ; Carpenter et al., 2007 ; Carpenter, Shattuck, Tyrka, Geracioti, & Price, 2011 ; Elzinga et al., 2008 ; Engert et al., 2010 ; Janusek, Tell, Gaylord-Harden, & Mathews, 2017 ; Kraft & Luecken, 2009 ; Lovallo, 2013 ; MacMillan et al., 2009 ), a pattern that has also been observed in individuals with post-traumatic stress disorder, chronic fatigue syndrome, and fibromyalgia ( Heim, Ehlert, & Hellhammer, 2000 ). Dampened cortisol reactivity to stress has also been associated with poorer lung function, decreased anti-body responses to vaccination, and greater adiposity ( Carroll et al., 2012 ; de Rooij, 2013 ; Phillips, Carroll, Burns, & Drayson, 2005 ). In addition to its links to HPA axis alterations, childhood and adolescent stress has also been related to heightened levels of circulating inflammatory markers in adulthood ( Baumeister, Akhtar, Ciufolini, Pariante, & Mondelli, 2016 ; Coelho, Viola, Walss-Bass, Brietzke, & Grassi-Oliveira, 2014 ). Studies of youth have yielded more mixed results, suggesting potential delayed effects on systemic inflammation ( Slopen, Koenen, & Kubzansky, 2012 ; Slopen, Kubzansky, McLaughlin, & Koenen, 2013 ). Importantly, heightened inflammation is implicated in numerous age-related chronic conditions, including heart disease and certain cancers ( Brydon & Steptoe, 2005 ; Choy, 2012 ; Elinav et al., 2013 ; Libby, 2006 ; Wellen & Hotamisligil, 2005 )."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 37,
+      "chunk_id": "1af7f413-0497-4d67-b8e0-63d85430312e",
+      "cited_text": "The present findings converge with past work showing that among socioeconomically disadvantaged youth, positive reappraisal tendencies and finding meaning in life were associated with reduced risk of poor health-related outcomes, such as obesity and cardiovascular risk ( Chen et al., 2013 ; Chen et al., 2015 ; Kallem et al., 2013 ). We extend this work by demonstrating that individual psychological resources may also protect young individuals from the effects of other stressors, including major life events, daily interpersonal stress, and to some extent early adversity, on reduced HPA responses to acute stress, which is thought to be one key mechanism linking stress to health and psychopathology ( Ehrlich et al., 2016 ; Heim & Binder, 2012 ). The current findings raise the question of how psychological resources may counter the effects of chronic or repeated stress on HPA axis reactivity to subsequent acute stress. One explanation is that psychological resources foster effective coping strategies ( Taylor & Broffman, 2011 ; Taylor & Stanton, 2007 ). Having higher levels of optimism, self-esteem, self-mastery, and a tendency to positively reappraise negative or threatening situations likely biases one towards regulation of stress-evoked negative emotions, active problem-solving, and/or seeking support or other resources, over maladaptive ways of coping, such as rumination. In the face of major life events or repeated daily stress, these coping strategies may attenuate HPA reactivity and/or facilitate quicker recovery. To the extent that hypocortisolism results after extended periods of high levels of cortisol as a counter-regulatory mechanism ( Fries et al., 2005 ; Miller et al., 2007 ), attenuated reactivity to and/or quicker recovery from previous stress may reduce the amount of overall exposure to cortisol and prevent or delay hypocortisolism from emerging."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 38,
+      "chunk_id": "b15bd0de-d759-4de0-a5ae-32d1ed07a8ae",
+      "cited_text": "The fact that we observed no stress and IL-6 associations or moderation by psychological resources seems to diverge from prior studies showing significant interactions between socioeconomic status and psychological resources on inflammatory processes ( Chen et al., 2015 ; Elliot & Chapman, 2016 ). However, these studies examined production of inflammatory cytokines in response to a bacterial stimulus in youth and circulating markers of systemic inflammation under tonic conditions in midlife adults. In the present study, we focused on circulating IL-6 in response to an acute psychosocial stressor in late adolescents. The lack of findings for IL-6 reactivity may have to do with the fact that systemic inflammation remains low in earlier life stages whereas the HPA axis is known to be highly sensitive to the environment across the lifespan, even early in life when physical health is relatively intact ( Gunnar & Quevedo, 2007 ; Hostinar, Sullivan, & Gunnar, 2014 ). As such, there may be delayed effects of stress on circulating markers of inflammation, and links may emerge in later in life. Consistent with this notion, associations between stress and circulating markers of inflammation are more consistently observed in adults compared to youth ( Baumeister et al., 2016 ; Coelho et al., 2014 ; Slopen et al., 2012 ). The fact that circulating inflammatory cytokines stem from both immune and non-immune sources, such as adipocytes ( Black, 2003 ), may also make it difficult to detect associations among stress, psychological resources, and inflammatory reactivity in young individuals. To the extent that stress biases immune cells specifically towards a pro-inflammatory phenotype ( Miller et al., 2011 ) and that psychological resources counteract the impact of stress (as described above), effects in young persons may be better detected when stimulating immune cells, as in the study by Chen et al. (2015) ."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 39,
+      "chunk_id": "3023883f-17e4-4790-84fe-ede9e7aeea3e",
+      "cited_text": "Findings for stress and its interaction with psychological resources were specific to the HPA axis, and not observed for inflammatory reactivity. At first, this may seem somewhat surprising given that the HPA axis regulates inflammatory activity ( Irwin & Cole, 2011 ; Rohleder, 2014 ). In particular, cortisol down-regulates the production of cytokines when bound to its corresponding receptors in immune cells, and as such, decreased cortisol reactivity might be expected to result in increases in circulating levels of IL-6 among those with higher levels of stress and lower levels of psychological resources. However, in order for cortisol to bind to its receptor in immune cells, cortisol must be unbound to carrier proteins. Yet, only a small fraction of cortisol (approximately 10%) remains unbound and biologically active ( El-Farhan, Rees, & Evans, 2017 ). Furthermore, before modifying other biological systems, including the immune system, unbounded, free cortisol, must avoid being excreted and converted to its inactive form by counter-regulatory mechanisms ( Ehrlich et al., 2016 ; Miller et al., 2009 ). Once bound to its receptors, it must translocate to the nucleus of the cell where it can then exert its effects. Measures of salivary cortisol, as used in the present study, do not offer any insight into these processes, and therefore, the downstream effects of the smaller cortisol responses on inflammatory processes in adolescents with higher levels of stress and lower psychological resources cannot be determined in the present study."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 40,
+      "chunk_id": "fdaf55b8-4359-4031-a614-07647ec85c7c",
+      "cited_text": "The majority of these studies have focused on adults, raising the question of whether psychological resources can similarly buffer against the adverse effects of chronic or repeated stress during earlier life stages. Adolescence may be an especially important focal point for several reasons. First, the adolescent years are marked by an increase in stress. Demands across domains (school, peers, and family) are known to increase during this time, and adolescents have reported similar or higher levels of psychosocial stress than adults ( American Psychological Association, 2014 ). Second, in addition to facing increasing stress, research suggests that sensitivity to the environment increases during adolescence, potentially rendering adolescents more vulnerable to the effects of stress ( Blakemore & Mills, 2014 ; Somerville, 2013 ; Spear, 2009 ). Evidence for this notion comes from studies showing that adolescents exhibit greater negative affective and neurobiological responses to social threat compared to children and adults ( Gunnar, Wewerka, Frenn, Long, & Griggs, 2009 ; Sebastian, Viding, Williams, & Blakemore, 2010 ; Stroud et al., 2009 ). Lastly, the foundations of future adult health may be set during adolescence. The idea here is that with rapid neurobiological and psychosocial development that facilitates the transition into an independent, productive adult, adolescent experiences can not only directly shape biological patterns of functioning, but also modify health trajectories initiated in childhood and contribute to the adoption of long-term health behaviors ( Del Giudice, Ellis, & Shirtcliff, 2011 ; Tottenham & Galván, 2016 ; Viner et al., 2012 )."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 41,
+      "chunk_id": "4fcf1d79-b217-487b-88e0-60a5ac8c494e",
+      "cited_text": "Although much research has linked childhood and adolescent stress to HPA alterations and heightened inflammation, factors that protect against these are not completely understood. Previous research has pointed to warm and supportive relationships as important protective factors ( Brody, Yu, & Beach, 2016 ; Carroll et al., 2013 ; Chen, Miller, Kobor, & Cole, 2011 ), but less is known about individual psychological characteristics that may similarly counteract the biological effects of early stress. Theoretical models purport several individual psychological characteristics, collectively known as psychological resources, that promote resilience in the face of adversity; these include constructs such as mastery or a sense of control over one's life, purpose in life, positive affect, optimism, self-esteem, and the ability to positively reappraise negative emotions and situations ( Chen & Miller, 2013 ; Gallo, de los Monteros, & Shivpuri, 2009 ; Taylor & Seeman, 1999 ). These individual characteristics have independently and together been associated with lower risk for clinical health outcomes such as mortality and cardiovascular disease ( Carver, Scheier, & Segerstrom, 2010 ; Lundgren, Garvin, Jonasson, Andersson, & Kristenson, 2015 ; Stamatakis et al., 2004 ; Surtees, Wainwright, Luben, Khaw, & Day, 2006 ; Taylor & Broffman, 2011 ). They have also been shown to buffer against chronic stress-related increases in inflammation and delayed blood pressure recovery from subsequent acute stress ( Boylan, Jennings, & Matthews, 2016 ; Elliot & Chapman, 2016 )."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 42,
+      "chunk_id": "17e4e14d-f5b5-4e8b-a6d8-a170feba30c7",
+      "cited_text": "Past studies examining whether psychological resources buffer against the negative health effects of chronic stress during adolescence have found that optimism in combination with meaning in life attenuated the association between socioeconomic disadvantage and obesity, cardio-metabolic risk, and inflammatory processes ( Chen, Lee, Cavey, & Ho, 2013 ; Chen, McLean, & Miller, 2015 ; Kallem et al., 2013 ). However, such studies are few, and buffering effects on the HPA axis have not been examined. Yet, as described above, the HPA axis is thought to be an important pathway linking early stress to poor health. Additionally, past studies have focused on only a single form of adversity, namely socioeconomic disadvantage. However, youth encounter a variety of stressors in their lives. Furthermore, more mundane and less severe stressors occurring in everyday life (e.g., conflict, work deadlines), in addition to other various chronic stressors (e.g., childhood maltreatment, major life events), have been linked to poor health outcomes and to compromised biological functioning ( Chiang, Eisenberger, Seeman, & Taylor, 2012 ; DeLongis, Folkman, & Lazarus, 1988 ; Dietz et al., 2013 ; Luecken & Appelhans, 2006 ; Miller et al., 2011 ; Repetti et al., 2011 ; Stawski, Cichy, Piazza, & Almeida, 2013 ; Stone et al., 1994 ). Whether psychological resources protect against the health-related effects of these other stressors is not entirely clear."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 43,
+      "chunk_id": "ddaa5bda-41ab-4227-b0bf-b228df6509f3",
+      "cited_text": "Interestingly, exploratory analyses revealed ethnic differences in the associations between early adversity and cortisol responses, but not in the buffering role of psychological resources. Specifically, the association between early adversity and cortisol reactivity was evident only in Latino adolescents, but not in their European-American counterparts. These findings may reflect ethnic differences in family values. Our measure of early adversity assessed overall family environment, and compared to European-American families, Latino families are characterized by higher levels of familism, or the view that the family constitutes the self and is the primary source of support; family duties, interconnectedness and unity among family members, and family needs rather than individual needs are also emphasized ( Fuligni et al., 1999 ; Sabogal et al., 1987 ). As such, early family-related stress, may be more distressing for Latino adolescents. We found no ethnic differences in the protective role of psychological resources, which might suggest that psychological resources do not operate as a protective factor for Latino youth exposed to a harsh family climate. However, the current sample size may be a limiting factor. Future work should further probe psychological resources as a possible protective factor, particularly for Latino youth experiencing high levels of family-related stress."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 44,
+      "chunk_id": "6048cfdf-bc91-41d8-ac18-d79c3d1c1e33",
+      "cited_text": "Psychological resources seemed to have stronger protective effects for major life events and daily stress relative to early adversity. Whereas significant interactions with psychological resources emerged for major life events and daily stress, there was only a marginally significant interaction between early adversity and psychological resources on linear cortisol changes, and there was no interaction for quadratic cortisol changes. Why we observed this pattern is not entirely clear, but may have to do with temporal distance between exposure to the different stressors and the assessment of cortisol responses. In the current study, major life events tapped into stressful events within the last year and daily stress assessed the everyday interpersonal in participants' current lives. By contrast, early adversity assessed participants' family climate from ages 5 to 15. Given the longer period of time between early adversity and assessment of HPA reactivity, the effects of early adversity may have had more sufficient time to “get under the skin” and solidify. As such, psychological resources may be particularly less effective for more temporally distal stressors relative to more temporally proximal stressors. Of course, this remains speculative, and requires empirical examination."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 45,
+      "chunk_id": "b1889c17-83cf-46eb-8ccd-06052616362c",
+      "cited_text": "The overall purpose of the present study was to examine whether various stressors were associated with HPA axis alterations and heightened inflammation during late adolescence, and whether psychological resources (mastery, self-esteem, optimism, and the tendency to positively reappraise negative situations) mitigated these associations. We focused on cortisol and interleukin (IL)-6 reactivity to a standard laboratory stress task as indices of HPA axis functioning and inflammatory processes, respectively. We examined several types of stressors, including major life events in the past year, daily negative social interactions across a 15-day period, and the early psychosocial family climate. Given that prior work has tied each of these stressors to health outcomes and biological functioning in both youth and adults ( Carroll et al., 2013 ; Chiang et al., 2016 ; Fuligni et al., 2009 ; Kershaw et al., 2014 ; Loucks, Almeida, Taylor, & Matthews, 2011 ; Miller & Chen, 2010 ; Pyykkönen et al., 2010 ; Stroud, Chen, Doane, & Granger, 2016 ), we did not hypothesize any differential effects according to stressor type. Instead, we hypothesized that all three types of stress would be associated with sub-optimal biological profiles, as evidenced by dampened cortisol and heightened IL-6 responses to acute stress. We further hypothesized significant interactions between each of the three types of stress and psychological resources, such that those reporting greater levels of stress and lower levels of psychological resources would exhibit reduced cortisol and elevated IL-6 reactivity. These associations were expected to be attenuated among those who reported stress but had higher levels of psychological resources. Given that our sample included Latino and European-American adolescents, exploratory analyses examined whether there were any ethnic differences in stress associations with cortisol and IL-6 responses and in the potential buffering role of psychological resources. Socioeconomic status, family values, and rates of racial discrimination are known to differ between these two ethnic groups ( Fuligni, Tseng, & Lam, 1999 ; Greene, Way, & Pahl, 2006 ; Sabogal, Marín, Otero-Sabogal, Marín, & Perez-Stable, 1987 ; Semega, Frontenot, Kollar, & Bureau, 2017 ), which may translate to differential effects of stress and its interactions with psychological resources on biological responsivity."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 46,
+      "chunk_id": "2fd0abe0-c11f-4df6-ab5c-6cb4da7f9834",
+      "cited_text": "<cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Model 1",
+            "Model 2",
+            "Model 1",
+            "Model 2",
+            "Model 1",
+            "Model 2"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 47,
+      "chunk_id": "3d20f3bf-6ccf-4f01-9ab0-74f57227e7ea",
+      "cited_text": "Discussion The present study aimed to deepen our understanding of factors that may protect against the negative biological effects of psychosocial stress during adolescence, a developmental period important to the establishment of future adult health. Consistent with past work on childhood and adolescent stress and HPA axis responses to subsequent acute stress (e.g., Cărnuţă et al., 2015 ; Carpenter et al., 2007 ; Elzinga et al., 2008 ; Kraft & Luecken, 2009 ), we found that experiences of various stressors, including major life events, daily interpersonal stress, and early adversity, were associated with smaller cortisol responses to an acute laboratory-based stressor. Individual psychological resources moderated the links from major life events and daily stress to cortisol reactivity, such that they were evident only among adolescents who reported lower levels of psychological resources. By comparison, these stress-cortisol reactivity associations were not apparent among those reporting higher levels of psychological resources. These findings were specific to the HPA axis and were not evident for inflammatory processes."
+    },
+    {
+      "source_id": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+      "citation_number": 48,
+      "chunk_id": "8b682f9d-982f-4864-98d2-b3cb37508833",
+      "cited_text": "Open in a new tab Note. Cortisol and IL-6 reflect raw, unwinsorized values. Table 2. Bivariate correlations among primary study variables. <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Variable",
+            "Major Life Events",
+            "Daily Interpersonal Stress",
+            "Early Adversity",
+            "Psychological Resources"
+          ],
+          [
+            "Major life events",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Daily stress",
+            "0.28",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Early adversity",
+            "0.39",
+            "0.28",
+            "",
+            ""
+          ],
+          [
+            "Psychological resources",
+            "−0.33",
+            "−0.33",
+            "−0.49",
+            ""
+          ],
+          [
+            "Cortisol: baseline",
+            "−0.01",
+            "−0.06",
+            "−0.10",
+            "0.11"
+          ],
+          [
+            "Cortisol: post TSST",
+            "−0.04",
+            "−0.08",
+            "−0.28",
+            "0.11"
+          ],
+          [
+            "Cortisol: +30 min",
+            "−0.20",
+            "−0.20",
+            "−0.28",
+            "0.08"
+          ],
+          [
+            "Cortisol: +45 min",
+            "−0.19",
+            "−0.18",
+            "−0.31",
+            "0.13"
+          ],
+          [
+            "Cortisol: +60 min",
+            "−0.17",
+            "−0.18",
+            "−0.26",
+            "0.15"
+          ],
+          [
+            "Cortisol +90 min",
+            "−0.10",
+            "−0.08",
+            "−0.21",
+            "0.16"
+          ],
+          [
+            "IL-6: baseline",
+            "−0.01",
+            "−0.14",
+            "0.01",
+            "0.05"
+          ],
+          [
+            "IL-6: +30 min",
+            "−0.02",
+            "−0.12",
+            "0.002",
+            "−0.01"
+          ],
+          [
+            "IL-6: +45 min",
+            "−0.02",
+            "−0.14",
+            "−0.03",
+            "−0.003"
+          ],
+          [
+            "IL-6: +90 min",
+            "0.03",
+            "−0.12",
+            "−0.02",
+            "−0.02"
+          ]
+        ]
+      }
+    }
+  ]
+}

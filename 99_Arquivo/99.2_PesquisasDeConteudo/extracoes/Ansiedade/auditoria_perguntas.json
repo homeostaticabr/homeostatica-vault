@@ -1,0 +1,34 @@
+[
+  {
+    "ref": "14",
+    "autor": "Ariño-Braña et al. (2025)",
+    "uuid": "0e3737db-3b76-497a-8bd2-b676367dc960",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 6.2 que, em ScanSTRESS fMRI (N = 74), maior reatividade de cortisol mediou menor empatia pela dor alheia via conectividade ínsula–paracentral (14), e na Seção 6.4 que neurofeedback EEG de sessão única (↑SMR/↓theta) reduziu cortisol salivar e ansiedade em homens saudáveis (14).",
+    "pergunta": "O relatório atribui à fonte: (1) que no paradigma ScanSTRESS fMRI (N = 74), maior reatividade de cortisol mediou menor empatia pela dor alheia via conectividade ínsula–paracentral; e (2) que neurofeedback EEG de sessão única (↑SMR/↓theta) reduziu cortisol salivar e ansiedade em homens saudáveis. Essas duas informações constam no artigo como citações secundárias de outros estudos (ou achado próprio), e a direção/mediação descrita (cortisol -> conectividade ínsula-paracentral -> menor empatia; redução tanto de cortisol quanto de ansiedade) confere integralmente com o texto da fonte?"
+  },
+  {
+    "ref": "16",
+    "autor": "Vaccarino et al. (2025)",
+    "uuid": "ec41a843-5aba-4e90-88dc-9a672f9625c4",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 3.5 que dados de coorte sueca pareada por irmãos (HR = 2.1 para DCV incidente no ano 1 pós-diagnóstico de ansiedade) provam que a comorbidade ansiedade–DCV não é explicada por genética ou ambiente familiar compartilhado (16), e na Seção 5.1 que transtornos mentais não mostram associação com carga de placa de cálcio coronariano ou defeitos de perfusão miocárdica (16).",
+    "pergunta": "O relatório afirma que dados de coorte sueca pareada por irmãos (HR = 2.1 para DCV incidente no 1º ano pós-diagnóstico de ansiedade) provam que a comorbidade ansiedade–DCV não é explicada por genética ou ambiente familiar compartilhado, e que transtornos mentais não mostram associação com cálcio coronariano ou defeitos de perfusão miocárdica. Essas informações constam no artigo como citações secundárias? O HR = 2.1 refere-se especificamente ao diagnóstico de ansiedade (ou a outro grupo diagnóstico, como transtornos relacionados ao estresse/psiquiátricos em geral), e o artigo sustenta que isso 'prova' ausência de explicação por fatores familiares/genéticos?"
+  },
+  {
+    "ref": "18",
+    "autor": "Hu et al. (2022)",
+    "uuid": "5a51cbc9-3b22-49fc-aacf-7111dc63244d",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório afirma na Seção 4.1 que estressores sistêmicos (inflamação, infecção) ativam preferencialmente a CeA enquanto estressores psicológicos ativam preferencialmente a amígdala medial (MeA) (18), e na Seção 4.2 que microglia ativada por estresse dispara o inflamassoma NLRP3 e TNF-α degrada junções oclusivas da barreira hematoencefálica (occludin, claudin-5) recrutando monócitos via CCL2 (18), sem ressalva de espécie.",
+    "pergunta": "O relatório apresenta sem ressalva de espécie que estressores sistêmicos ativam preferencialmente a CeA e estressores psicológicos a MeA, e que microglia ativa NLRP3 enquanto TNF-α degrada junções da BHE (occludin, claudin-5) recrutando monócitos via CCL2. Na fonte, essas afirmações são citações secundárias baseadas em modelos animais (roedores) ou há evidência empírica direta em humanos para esses mecanismos específicos?"
+  },
+  {
+    "ref": "23",
+    "autor": "Zhang et al. (2022)",
+    "uuid": "d3a984da-6b20-4153-b05a-edcdb374232f",
+    "categoria_risco": "causalidade_simples",
+    "afirmacao_relatorio": "O relatório afirma na Seção 1.4 que maior duração do TAS se correlaciona com redução progressiva de substância cinzenta no putâmen bilateral (23), e na Seção 3.1 que a evitação social e de olhar no TAS é impulsionada ('driven by') por desequilíbrio motivacional de aproximação–evitação no estriado dorsal/putâmen (23).",
+    "pergunta": "O relatório afirma que maior duração do TAS se correlaciona com redução 'progressiva' de substância cinzenta no putâmen bilateral e que a evitação social/de olhar é 'impulsionada' ('driven by') por desequilíbrio aproximação–evitação no estriado dorsal/putâmen. O estudo de Zhang et al. (2022) tem desenho longitudinal/intervencionista que permita inferir progressão temporal ou causalidade, ou é um estudo transversal caso-controle? Além disso, o estudo mediu empiricamente evitação social/de olhar ou desequilíbrio aproximação–evitação, ou trata-se apenas de interpretação/citação secundária na discussão?"
+  }
+]

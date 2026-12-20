@@ -1,0 +1,388 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Coelho J, Taillard J, Bernard A, Lopez R, Fond G, Boyer L, Lucas G, Alla F, Buysse DJ, Wallace ML, Verdun-Esquer C, Geoffroy PA, d’Incau E, Philip P, Micoulaud-Franchi JA [3–15].\n- **Exact Full Title:** Emotional Exhaustion, a Proxy for Burnout, Is Associated with Sleep Health in French Healthcare Workers without Anxiety or Depressive Symptoms: A Cross-Sectional Study [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *J Clin Med* (Journal of Clinical Medicine), 2023; 12(5):1895. doi: 10.3390/jcm12051895. PMCID: PMC10004252; PMID: 36902682; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10004252/ [1, 2].\n- **Study Design:** Observational cross-sectional Internet-based survey in humans, reported in accordance with STROBE guidelines [2, 3].\n- **Population / Sample:** *N* = 1,069 French healthcare workers (HCWs; 13.0% response rate from 8,211 eligible HCWs at Bordeaux University Hospital), surveyed between June and October 2020 following the first COVID-19 lockdown in France (17 March–11 May 2020) [2-5]. Mean age: 39.2 ± 11.3 years; sex: 900 female (84.2%), 169 male (15.8%); job category: 866 nurses (81.0%), 203 physicians (19.0%); work conditions: 514 shift workers (48.1%), 199 night workers (18.6%), 168 telecommuting (15.7%), and 234 working in a COVID-19 unit (21.9%) [5, 6].\n- **Construct Scope Note:** This source exclusively investigates **burnout** (operationalized via emotional exhaustion); it does not examine or report data on Secondary Traumatic Stress, Vicarious Trauma, or Compassion Fatigue [2, 7, 8].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Tools Measured:**\n  - **Emotional Exhaustion (EE; proxy for overall burnout):** Measured using the single-item version of the Maslach Burnout Inventory (\"I feel burned out from my work\") on a 7-point Likert scale from \"never\" to \"daily\"; EE presence was defined as occurring \"once a week\" or more frequently [8].\n  - **Sleep Health:** Measured using the French version of the RU-SATED v2.0 scale (6 items assessing Regularity, Satisfaction, Alertness, Timing, Efficiency, and Duration on a 3-point Likert scale: 0 = \"rarely/never\", 1 = \"sometimes\", 2 = \"usually/always\"; total score 0–12, dichotomized at the median with >8 indicating good sleep health) [9].\n  - **Anxiety and Depressive Symptoms:** Measured using the Patient Health Questionnaire-4 (PHQ-4; 2 items for anxiety, Cronbach's α = 0.82; 2 items for depressive symptoms, Cronbach's α = 0.81; scores ≥ 3 indicating significant symptoms) [10].\n  - **Self-Perceived Health:** Measured using a single item from the Minimum European Health Module (\"How is your health in general?\" on a 4-point Likert scale; \"bad\" or \"very bad\" classified as poor) [11].\n  - **Sociodemographic & Occupational Covariates:** Age, sex, job category (physician vs. nurse), perceived socioeconomic status (comfortable, adequate, difficult), work schedule (fixed vs. shift), night work (>3 h between 9 p.m. and 6 a.m. at least twice weekly), telecommuting, and work in a COVID-19 unit [3, 11].\n- **Descriptive & Univariate Findings:**\n  - Mean RU-SATED score was 7.9 ± 2.4, with 474 HCWs (44.3%) reporting good sleep health (>8) and 595 (55.7%) reporting poor sleep health [6, 12].\n  - Overall, 143 HCWs (13.4%) reported EE, 384 (35.9%) reported significant anxiety symptoms, 167 (15.6%) reported significant depressive symptoms, and 163 (15.3%) reported poor self-perceived health [5, 6].\n  - In univariate analyses, EE was significantly associated with poor sleep health (17.7% vs. 8.0%, χ² = 20.3, *p* < 0.001), female sex (χ² = 6.20, *p* = 0.009), difficult perceived socioeconomic status (χ² = 17.8, *p* < 0.001), poor self-perceived health (χ² = 29.4, *p* < 0.001), anxiety symptoms (76.9% in EE vs. 29.6% without EE, χ² = 119, *p* < 0.001), and depressive symptoms (45.5% in EE vs. 11.0% without EE, χ² = 109, *p* < 0.001) [6].\n  - Univariate associations with EE were **non-significant** for age (*p* = 0.167), job category (*p* = 0.972), work schedule (*p* = 0.821), night work (*p* = 0.342), telecommuting (*p* = 0.706), and working in a COVID-19 unit (*p* = 0.777) [6].\n- **Multivariable, Stratified & Dimension-Specific Findings:**\n  - **Main Association:** Good sleep health was associated with a significantly lower likelihood of EE both unadjusted (OR = 2.46 [95% CI: 1.66–3.64], *p* < 0.001 for absence of EE) and after adjusting for all sociodemographic, occupational, and self-perceived health covariates (adjusted OR = 2.50 [1.61–3.88], *p* < 0.001) [13]. A linear sensitivity analysis treating sleep health and EE as continuous variables confirmed this inverse association (β = −0.12 [−0.16; −0.08], *p* < 0.001) [13].\n  - **Covariate Effects in Adjusted Models:** Males, nurses, and HCWs with comfortable socioeconomic status had lower likelihoods of EE than females, physicians, and those with difficult socioeconomic status, respectively; shift work and night work were **not** significantly associated with EE [13].\n  - **Stratification by Anxiety & Depressive Symptoms:** Sleep health interacted with anxiety (*p* = 0.152) and depressive symptoms (*p* = 0.037) in relation to EE [14]. In stratified adjusted analyses, good sleep health remained significantly associated with the absence of EE among HCWs **without** anxiety (n = 685; OR = 2.66 [1.20–5.89], *p* = 0.014) and **without** depressive symptoms (n = 902; OR = 2.56 [1.47–4.46], *p* < 0.001) [15]. Conversely, associations were **non-significant** among HCWs **with** anxiety (n = 384; OR = 1.52 [0.83–2.77], *p* = 0.166) or **with** depressive symptoms (n = 167; OR = 1.24 [0.50–3.12], *p* = 0.641) [15]. Including anxiety, depressive symptoms, and their interaction term as covariates yielded a consistent overall association (OR = 2.35 [1.10–5.04], *p* = 0.028) [15].\n  - **Individual Sleep Health Dimensions:** In adjusted analyses, only \"Satisfaction\" (\"sometimes\" satisfied: 2-fold lower likelihood of EE; \"usually/always\" satisfied: 5-fold lower likelihood of EE vs. \"rarely/never\") and \"Alertness\" (\"usually/always\" alert: 2-fold lower likelihood of EE vs. \"rarely/never\") were significantly associated with the absence of EE [16]. \"Regularity,\" \"Timing,\" \"Efficiency,\" and \"Duration\" were not significantly associated with EE in the full sample, though a post hoc analysis found \"Regularity\" was associated with burnout among night workers (*n* = 199) [16, 17].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Burnout Construct & Prevalence:** Burnout was originally conceptualized by Maslach et al. (1996) as a triad of emotional exhaustion, depersonalization, and reduced professional accomplishment resulting from prolonged occupational stress [7, 18]. Global meta-analyses cited report burnout prevalence of 6.0% among physicians (Karuna et al., 2022) and 11.2% among nurses (Woo et al., 2020) [7, 19].\n- **Health & Occupational Correlates of Burnout:** Burnout is linked in cited literature to mortality, cardiometabolic morbidity, depression, suicidality, cognitive impairment, reduced work performance, serious thoughts of dropping out, and perceived major medical errors (Bayes et al., 2021; West et al., 2009, 2012) [7, 8, 18, 20]. Substantial conceptual and empirical overlap between burnout and depression is also noted (Bianchi et al., 2015) [20, 21].\n- **Sleep, Circadian Disruption & Occupational Stress:** Sleep–wake rhythm disturbances driven by stress and atypical work schedules (night shifts, on-call duties) are implicated in HCW burnout (Kancherla et al., 2020; Stewart et al., 2021) [7, 22]. Work acts as a major societal/social constraint limiting sleep opportunities (Grandner, 2019; Taillard et al., 2021) [20, 23]. Under the job demand–control model (Karasek, 1979; Karasek et al., 1998), psychological/emotional demands, low job control, and low social support drive burnout (Aronsson et al., 2017), whereas personal accomplishment may compensate for high EE and depersonalization [17, 23, 24].\n- **Sleep Health Framework & Physiological Links:** Buysse (2014) defined sleep health as a positive, multidimensional, modifiable construct [25, 26]. Prior cited studies link good sleep health to favorable cardiometabolic markers (Buxton et al., 2018), physical health (Kubala et al., 2020), lower motor vehicle accident risk (Coelho et al., 2021), lower incident depression (Furihata et al., 2017), and better self-perceived health (Dalmases et al., 2019) [25, 27]. Sleep quality dimensions (\"Satisfaction,\" \"Alertness\") are distinguished from sleep behavior dimensions (\"Regularity,\" \"Timing,\" \"Duration\"), which relate to distinct physiological processes—for example, \"Regularity,\" \"Timing,\" \"Efficiency,\" and \"Duration\" predicted all-cause mortality in older men, whereas \"Satisfaction\" was borderline and \"Alertness\" was non-significant (Wallace et al., 2018) [17, 24].\n- **Autonomic Stress Marker Interaction:** A cited cross-sectional study of 84 adults found an interaction between subjective sleep quality and mental health in relation to heart-rate variability (HRV), an objective indicator of chronic stress (Thielmann et al., 2021) [25, 27], whereas a study of 6,307 firefighters found no interaction between insomnia and self-reported anxiety/depression diagnoses in relation to EE (Wolkow et al., 2019) [25, 27].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Burnout is defined as a state of psychological, emotional, and physical stress resulting from prolonged exposure to an occupational trigger, comprising emotional exhaustion (depletion of emotional resources), depersonalization (cynical attitudes toward others, such as patients), and reduced professional accomplishment (negative self-evaluation) [7]. In this study, emotional exhaustion occurring at least once per week is used as a validated proxy for overall burnout [8].\n- **2. Associated or Derived Emotions:** Anxiety and depressive symptoms frequently co-occur with burnout/EE: in this sample, 76.9% of HCWs with EE reported significant anxiety symptoms and 45.5% reported significant depressive symptoms [6]. The authors note the well-documented overlap between burnout and depression, which may account for the attenuation of the sleep health–EE association in subgroups with clinical anxiety or depressive symptoms [15, 21].\n- **3. Phenomenology & Subjective Pain:** Burnout is characterized subjectively by the depletion of emotional resources and feeling \"burned out from my work\" [7, 8]. In this cohort, EE was significantly accompanied by poor self-perceived general health (30.8% vs. 12.9% in non-EE) and subjective sleep dissatisfaction [6, 9, 16].\n- **10. Main Triggers:** Real-world occupational triggers in HCWs include emotionally draining stressors in complex patient care, heavy workloads, time pressure, value conflicts paired with low rewards, contradictory demands, lack of resources, pandemic-related work overload (COVID-19), atypical work schedules (shift work, frequent night shifts, on-call duties), and difficult socioeconomic status [7, 11, 13].\n- **11. Possible Systemic Origins:** Occupational and socioeconomic structures are highlighted: work schedules and shift/night work constrain sleep–wake rhythms and sleep opportunities [7, 23]; physician status (vs. nursing), female sex, and difficult perceived socioeconomic status were associated with higher adjusted odds of EE [13].\n- **14. Systemic Physiological Responses:** Sleep health and sleep–wake rhythm regulation are the primary physiological/behavioral systems examined [7, 9]. Poor sleep health—specifically low subjective sleep satisfaction and reduced daytime alertness—was strongly associated with EE [16]. In cited literature, sleep quality and mental health interact in association with heart-rate variability (HRV), an objective autonomic marker of chronic stress [25], and burnout/poor sleep health are linked to cardiometabolic morbidity and mortality [7, 17, 25].\n- **16. Associated Functional Complaints:** Sleep disturbances/insomnia, poor sleep satisfaction, impaired daytime alertness, and poor self-perceived general health [6, 7, 16]; cited literature also links burnout to cognitive impairment and reduced work performance [7].\n- **19. Protective & Regulation Strategies:** Good sleep health—particularly high sleep satisfaction and daytime alertness—was associated with a 2.5-fold lower likelihood of EE, including among HCWs without anxiety or depressive symptoms [2, 15, 16]. The authors highlight sleep health promotion interventions as a modifiable, positive strategy to complement organizational work-redesign efforts and psychological support systems for early detection [23, 25, 28]. Cited literature also notes that personal accomplishment may buffer against high EE and depersonalization [17].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** In primary data, EE was strongly associated with anxiety symptoms (PHQ-4 ≥ 3), depressive symptoms (PHQ-4 ≥ 3), and poor self-perceived health [6]. In cited literature, burnout is associated with mortality, cardiometabolic morbidity, depression, suicidality, and cognitive impairment [7, 8]; sleep health is associated with favorable cardiometabolic markers and lower all-cause mortality [17, 25]; and sleep quality/mental health interaction is associated with heart-rate variability (HRV) [25].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Voluntary Sampling & Low Response Rate:** Voluntary participation yielded a 13.0% response rate (1,069/8,211 HCWs), creating potential self-selection bias and over-representation of individuals interested in sleep (though age, sex, and job category distributions were comparable to the broader Bordeaux University Hospital workforce) [29].\n2. **Lack of Objective Sleep Measurements:** No objective sleep assessments (e.g., polysomnography or actigraphy) were performed; consequently, underlying clinical sleep disorders (such as obstructive sleep apnea syndrome, chronic insomnia disorder, or restless legs syndrome) were not evaluated [29].\n3. **Single-Item Burnout Proxy & Self-Reported Mental Health:** Burnout was assessed using a single-item measure of EE rather than the full Maslach Burnout Inventory (omitting depersonalization and personal accomplishment), and anxiety/depression were screened via a brief self-report tool (PHQ-4) rather than clinical diagnostic interviews [29].\n4. **Pandemic Context:** Data were collected during the COVID-19 health crisis when HCW psychological distress and sleep disruption were elevated, although working in a COVID-19 unit did not affect the results (potentially because the region was relatively spared at the end of the first lockdown) [29].\n5. **Cross-Sectional Design:** The cross-sectional design precludes any causal inference regarding the directionality between sleep health and burnout [28, 29].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 4, 5, 6, 7, 8, 9, 12, 13, 15, 17, 18, 20` (Note: Items `12`, `13`, and `15`—brain circuits/regions, neurochemistry/hormones, and HPA/SAM stress axes—are not addressed in this source, nor are Secondary Traumatic Stress, Vicarious Trauma, or Compassion Fatigue.)\n\n---\n\n🔍 Would you like me to proceed with this exact same extraction protocol on the next selected source in your notebook?",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Clinical Stress (Burnout, Secondary Traumatic Stress, Vicarious Trauma, and Compassion Fatigue)\nADDITIONAL SCOPE: Escopo B2H (profissionais de saúde): abrange Burnout, Estresse Traumático Secundário, Trauma Vicário e Fadiga da Compaixão; distinguir claramente os achados de cada quadro quando os artigos especificarem.\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "6cf78ae6-5180-4be4-aaf6-bac28c43a05f",
+  "sources_used": [
+    "38b234a9-6ad4-4fa8-92a1-5aaef58e8739"
+  ],
+  "citations": {
+    "1": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "2": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "3": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "4": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "5": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "6": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "7": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "8": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "9": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "10": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "11": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "12": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "13": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "14": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "15": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "16": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "17": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "18": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "19": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "20": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "21": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "22": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "23": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "24": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "25": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "26": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "27": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "28": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "29": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739"
+  },
+  "references": [
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 1,
+      "chunk_id": "75671b06-cef2-4cda-8091-084656591397",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC10004252/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice J Clin Med . 2023 Feb 27;12(5):1895. doi: 10.3390/jcm12051895 Search in PMC Search in PubMed View in NLM Catalog Add to search Emotional Exhaustion, a Proxy for Burnout, Is Associated with Sleep Health in French Healthcare Workers without Anxiety or Depressive Symptoms: A Cross-Sectional Study Julien Coelho"
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 2,
+      "chunk_id": "204697a0-381c-4201-b3d9-c7ceca959fdb",
+      "cited_text": "PMC Copyright notice PMCID: PMC10004252 PMID: 36902682 Abstract Burnout is frequent among healthcare workers, and sleep problems are suspected risk factors. The sleep health framework provides a new approach to the promotion of sleep as a health benefit. The aim of this study was to assess good sleep health in a large sample of healthcare workers and to investigate its relationship with the absence of burnout among healthcare workers while considering anxiety and depressive symptoms. A cross-sectional Internet-based survey of French healthcare workers was conducted in summer 2020, at the end of the first COVID-19 lockdown in France (March to May 2020). Sleep health was assessed using the RU-SATED v2.0 scale (RegUlarity, Satisfaction, Alertness, Timing, Efficiency, Duration). Emotional exhaustion was used as a proxy for overall burnout. Of 1069 participating French healthcare workers, 474 (44.3%) reported good sleep health (RU-SATED > 8) and 143 (13.4%) reported emotional exhaustion. Males and nurses had a lower likelihood of emotional exhaustion than females and physicians, respectively. Good sleep health was associated with a 2.5-fold lower likelihood of emotional exhaustion and associations persisted among healthcare workers without significant anxiety and depressive symptoms. Longitudinal studies are needed to explore the preventive role of sleep health promotion in terms of the reduction in burnout risk."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 3,
+      "chunk_id": "742668cc-5cf9-41ca-8b1b-957bc905142d",
+      "cited_text": "2. Materials and Methods This observational cross-sectional study was conducted from June to October 2020. The 8211 HCWs in Bordeaux University Hospital were asked to complete an Internet-based questionnaire. They were informed of the research objective (i.e., to evaluate sleep health). The STROBE (Strengthening the Reporting of Observational Studies in Epidemiology) statement was used to report this study [ 28 ]. The following sociodemographic data were collected: age, sex (male, female), job category (physician, nurse), and perceived socioeconomic status (comfortable, adequate, difficult)."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 4,
+      "chunk_id": "6339bd32-13ce-4ce9-99a5-872bf064cd1e",
+      "cited_text": "Thus, we used the RU-SATED questionnaire to (1) assess sleep health in a large population of HCWs (physicians and nurses) in a French public hospital at the end of the first COVID-19 lockdown (17 March–11 May 2020) and (2) investigate the relationship between the RU-SATED score and burnout. We hypothesized that good sleep health would be associated with a lesser likelihood of burnout. We also determined the consistency of the results among the six sleep health dimensions and evaluated the roles of anxiety and depressive symptoms in any such association."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 5,
+      "chunk_id": "7505352e-6e3d-4931-a59d-b67d858bb384",
+      "cited_text": "To determine the consistency of associations among the six sleep health dimensions, we performed a secondary analysis of the association between each dimension and the absence of EE. For all tests, the accepted significance level was 5%. The data analyses were conducted using R v. 4.1.2. 3. Results 3.1. Characteristics of the Study Population The sample comprised 1069 HCWs, or 13.0% of the 8211 HCWs at Bordeaux University Hospital. The mean age was 39.2 ± 11.3 years, 900 (84.2%) participants were female, and 866 (81.0%) participants were nurses. A total of 514 (48.1%) HCWs had shift schedules and 199 (18.6%) were engaged in night work. Anxiety and depressive symptoms were present in 384 (35.9%) and 167 (15.6%) HCWs, respectively. Further descriptive data are presented in Table 1 ."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 6,
+      "chunk_id": "c365ef9b-e92f-4721-b622-755f7c09ef44",
+      "cited_text": "Table 1. Characteristics of the study population and their distributions according to sleep health and emotional exhaustion. | | Total n = 1069 | | Sleep Health a ||| Emotional Exhaustion b |||| <cited_table>",
+      "cited_table": {
+        "num_columns": 10,
+        "rows": [
+          [
+            "^^",
+            "^^",
+            "Good",
+            "Poor",
+            "Statistic",
+            "p",
+            "Yes",
+            "No",
+            "Statistic",
+            "p"
+          ],
+          [
+            "Age (years)",
+            "39.2 ± 11.3",
+            "39.8 ± 10.8",
+            "39.8 ± 11.7",
+            "t = 1.41",
+            "0.159",
+            "40.4 ± 10.8",
+            "39.1 ± 11.4",
+            "t = 1.39",
+            "0.167"
+          ],
+          [
+            "Sex  - - Male - - Female",
+            "169 (15.8%) 900 (84.2%)",
+            "80 (16.9%) 394 (83.1%)",
+            "89 (15.0%) 506 (85.0%)",
+            "X",
+            "0.393",
+            "12 (8.4%) 131 (91.6%)",
+            "157 (17.0%) 769 (83.0%)",
+            "X",
+            "0.009"
+          ],
+          [
+            "Job category  - - Nurses - - Physicians",
+            "866 (81.0%) 203 (19.0%)",
+            "332 (70.0%) 142 (30.0%)",
+            "534 (89.8%) 61 (10.2%)",
+            "X",
+            "<0.001",
+            "116 (81.1%) 27 (18.9%)",
+            "750 (81.0%) 176 (19.0%)",
+            "X",
+            "0.972"
+          ],
+          [
+            "Perceived socioeconomic status  - - Comfortable - - Adequate - - Difficult",
+            "501 (46.9%) 501 (46.9%) 67 (6.3%)",
+            "287 (60.6%) 172 (36.3%) 15 (3.2%)",
+            "214 (36.0%) 329 (55.3%) 52 (8.7%)",
+            "X",
+            "<0.001",
+            "56 (39.2%) 67 (46.9%) 20 (14.0%)",
+            "445 (48.1%) 434 (46.9%) 47 (5.1%)",
+            "X",
+            "<0.001"
+          ],
+          [
+            "Work schedule:  - - Shift - - Fixed",
+            "514 (48.1%) 555 (51.9%)",
+            "192 (40.5%) 282 (59.5%)",
+            "322 (54.1%) 273 (45.9%)",
+            "X",
+            "<0.001",
+            "67 (46.9%) 76 (53.2%)",
+            "447 (48.3%) 479 (51.7%)",
+            "X",
+            "0.821"
+          ],
+          [
+            "Night work:  - - Yes - - No",
+            "199 (18.6%) 870 (81.4%)",
+            "50 (10.6%) 424 (89.4%)",
+            "149 (25.0%) 446 (75.0%)",
+            "X",
+            "<0.001",
+            "22 (15.4%) 121 (84.6%)",
+            "177 (19.1%) 749 (80.9%)",
+            "X",
+            "0.342"
+          ],
+          [
+            "Telecommuting: Yes",
+            "168 (15.7%)",
+            "81 (17.1%)",
+            "87 (14.6%)",
+            "X",
+            "0.271",
+            "24 (16.8%)",
+            "144 (15.6%)",
+            "X",
+            "0.706"
+          ],
+          [
+            "Work in a COVID-19 unit: Yes",
+            "234 (21.9%)",
+            "90 (19.0%)",
+            "144 (24.2%)",
+            "X",
+            "0.041",
+            "30 (21.0%)",
+            "204 (22.0%)",
+            "X",
+            "0.777"
+          ],
+          [
+            "Self-perceived health: Poor",
+            "163 (15.3%)",
+            "32 (6.8%)",
+            "131 (22.0%)",
+            "X",
+            "<0.001",
+            "44 (30.8%)",
+            "119 (12.9%)",
+            "X",
+            "<0.001"
+          ],
+          [
+            "Anxiety symptoms: Yes",
+            "384 (35.9%)",
+            "98 (20.7%)",
+            "286 (48.1%)",
+            "X",
+            "<0.001",
+            "110 (76.9%)",
+            "274 (29.6%)",
+            "X",
+            "<0.001"
+          ],
+          [
+            "Depressive symptoms: Yes",
+            "167 (15.6%)",
+            "34 (7.2%)",
+            "133 (22.4%)",
+            "X",
+            "<0.001",
+            "65 (45.5%)",
+            "102 (11.0%)",
+            "X",
+            "<0.001"
+          ],
+          [
+            "Sleep health: Good",
+            "474 (44.3%)",
+            "",
+            "",
+            "",
+            "",
+            "38 (26.6%)",
+            "436 (47.1%)",
+            "X",
+            "<0.001"
+          ],
+          [
+            "Emotional exhaustion: Yes",
+            "143 (13.4%)",
+            "38 (8.0%)",
+            "105 (17.7%)",
+            "X",
+            "<0.001",
+            "",
+            "",
+            "",
+            "<0.001"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 7,
+      "chunk_id": "0816dc2e-b8bd-41cd-b3e9-51337db045b2",
+      "cited_text": "Keywords: sleep health, burnout, healthcare workers, cross-sectional 1. Introduction Burnout, first described by Maslach et al. [ 1 ], is a state of psychological, emotional, and physical stress in response to prolonged exposure to an occupational trigger. It encompasses feelings of emotional exhaustion (EE, depletion of emotional resources), depersonalization (developing cynical attitudes about others, such as patients), and reduced professional accomplishment (negative evaluation of oneself). Burnout is related to adverse health outcomes, including mortality, cardiometabolic morbidity, depression and suicide, cognitive impairment, and reduced work performance [ 2 ]. The frequency of burnout among healthcare workers (HCWs) is high [ 3 ]. Recent meta-analyses yielded 6.0% and 11.2% burnout prevalence rates among physicians and nurses, respectively, worldwide [ 4 , 5 ]. Indeed, HCWs are consistently subjected to emotionally draining stressors in the provision of complex patient care and treatment [ 6 ], including heavy workloads, time pressure, and conflicts of value associated with low rewards, contradictory demands, and the lack of resources [ 7 ]. For instance, during the period of work overload due to the 2019 coronavirus (COVID-19) pandemic, HCWs reported increased exhaustion, anxiety, and depressive symptoms, as well as insomnia [ 8 ]. Sleep alterations due to the disturbance of sleep–wake rhythms by stress and work conditions (i.e., atypical work schedule with frequent night shifts and on-call duties) are also implicated in the development of burnout in HCWs [ 9 , 10 ]."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 8,
+      "chunk_id": "61e5aa4b-5dd4-4ef7-887d-663d1454135a",
+      "cited_text": "Emotional exhaustion, measured by the single-item version of the Maslach Burnout Inventory, was used as a proxy for overall burnout [ 33 ]. It consists of a single statement (“I feel burned out from my work”) rated on a 7-point Likert-scale ranging from “never” to “daily.” This item correlates strongly with the global score for EE (r ≥ 0.76), has good external validity in association with workplace well-being outcomes (suicidality, serious thoughts of dropping out, perceived major medical error) [ 34 ], and has greater predictive power for burnout than does depersonalization [ 35 ]. Responses of “once a week” or more frequently were considered to indicate the presence of EE as suggested in the original validation study [ 33 ]. Conversely, responses of “a few times per month” or less frequently were considered to indicate the absence of EE."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 9,
+      "chunk_id": "f5c623bf-acfe-471a-9544-9ad148d7305b",
+      "cited_text": "Sleep health was measured using the French version of the RU-SATED v2.0 scale [ 18 ], a self-administered questionnaire evaluating the six dimensions of sleep health: sleep “Regularity” (bedtimes and wake times occurring within a 1-h period across days), sleep “Satisfaction” (subjective assessment of “good” or “poor” sleep), “Alertness” during waking hours (awake all day without dozing), appropriate “Timing” (asleep or trying to sleep between 2:00 and 4:00 a.m.), “Efficiency” (<30 min wake time during the night), and adequate “Duration” (6–8 h/day). Items are rated on a 3-point Likert frequency scale (0, “rarely/never”; 1, “sometimes”; 2, “usually/always”). The total score, obtained by summing the item scores, ranges from 0 to 12; higher scores indicate better sleep health. In the absence of a validated cut-off, the total score was dichotomized based on the median, with scores > 8 indicating good sleep health, as in previous studies [ 23 , 32 ]."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 10,
+      "chunk_id": "518c65ab-d211-40c7-b13a-c19bbe8e4f10",
+      "cited_text": "Anxiety and depressive symptoms were measured using the Patient Health Questionnaire-4, a reliable and valid four-item tool to which responses regarding the previous 2 weeks are provided on a 3-point Likert scale [ 31 ]. Responses to the first two items (feeling nervous, anxious, or on edge and not being able to stop or control worrying) are summed to obtain the anxiety score and those to the last two items (little interest or pleasure in doing things and feeling down, depressed, or hopeless) are summed to obtain the depressive symptom score. Cronbach's alpha values for the anxiety and depressive symptom subscales were 0.82 and 0.81, respectively. Scores ≥ 3 were considered to indicate significant anxiety or depressive symptoms."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 11,
+      "chunk_id": "854a9635-fd56-453f-ba7c-40e5b726cad6",
+      "cited_text": "The following data on work conditions, related to sleep–wake rhythms, were collected: work schedule (fixed or shift), night work (defined as >3 h work between 9 p.m. and 6 a.m. two times per week or more) [ 29 ], and telecommuting (yes, no). The study was conducted during the COVID-19 pandemic; therefore, we collected data concerning COVID-19 exposure (work in a COVID-19 unit; yes, no). Self-perceived health was assessed using a single item from the Minimum European Health Module [ 30 ]: “How is your health in general?” rated on a 4-point Likert scale ranging from 0 (“very good”) to 3 (“very bad”). We considered that participants who responded “bad” or “very bad” had poor self-perceived health."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 12,
+      "chunk_id": "2941638b-defd-41fd-9913-e8b1043cb79b",
+      "cited_text": "Open in a new tab a Measured by the RU-SATED with good sleep health defined as a score > 8; b measured by the single-item version of the Maslach Burnout Inventory with emotional exhaustion defined as a frequency of once a week or more; the student t -test was used for continuous variables, while the chi-square test was used for categorical variables to test the univariate associations of each characteristic with good sleep health and the absence of emotional exhaustion. The mean RU-SATED score was 7.9 ± 2.4, with 474 (44.3%) HCWs reporting good sleep health. Good sleep health was more common among physicians, those with comfortable socioeconomic status, and HCWs on fixed schedules. Conversely, poor sleep health was more common among night workers and those who worked in a COVID-19 unit and/or had poor self-perceived health, anxiety, and/or depressive symptoms."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 13,
+      "chunk_id": "6bc3f96c-598a-44e2-b7da-6f13215aa84c",
+      "cited_text": "A total of 143 (13.4%) HCWs reported EE. This condition was more common among females, those in difficult socioeconomic status, and those with poor self-perceived health, anxiety, and/or depressive symptoms. 3.2. Association between EE and Sleep Health HCWs reporting good sleep health had a two-fold lower likelihood of EE ( n = 38 [8.0%]) than those reporting poor sleep health ( n = 105 [17.6%]; OR = 2.46 [1.66–3.64], p < 0.001). In the analysis adjusted for age, sex, job category, perceived socioeconomic status, work schedule, night work, telecommuting, work in a COVID-19 unit, and self-perceived health, good sleep health remained associated with a lesser likelihood of EE (OR = 2.50 [1.61–3.88], p < 0.001). Males, nurses, and those with a comfortable socioeconomic status had lesser likelihoods of EE than females, physicians, and those with difficult socioeconomic status, respectively. Shift work and night work were not associated with EE in the multivariate models ( Figure 1 ). Sensitivity analyses showed similar results using sleep health and EE as continuous variables (ß = −0.12 [−0.16; −0.08], p < 0.001; Figure S1 )."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 14,
+      "chunk_id": "3c1e58ee-6c82-497c-8ebf-2508dc1f5683",
+      "cited_text": "Descriptive statistics (frequencies for categorical variables, means, and standard deviations for continuous variables) were calculated. Univariate associations with EE were assessed using the chi-squared test for categorical variables and Student's t -test for continuous variable. Multivariable logistic regression analysis was performed to estimate adjusted odds ratios (ORs) with 95% confidence intervals (CIs) for the association between good sleep health (the main explanatory variable) and the absence of EE (the dependent variable). Odds ratios were displayed as >1 for ease of interpretation. We selected confounding factors according to a review of the literature for factors influencing both sleep and burnout (age, sex, job category, work schedule, night work, telecommuting, work in a COVID-19 unit, and self-perceived health) [ 13 , 36 , 37 , 38 ]. The perceived socioeconomic status was also included, as it was associated with sleep health and EE at the 0.20 threshold in univariate analyses. The linearity hypothesis for quantitative variables was verified using fractional polynomials [ 39 ], and analysis of the residuals was conducted to confirm the suitability of the model. To explore the dose–response relationship, a sensitivity analysis was performed with sleep health represented as a continuous variable in a linear regression model. Covariate interactions with sleep health were examined, and no result was significant at the 0.20 threshold [ 40 ]. Sleep health interacted significantly with anxiety ( p = 0.152) and depressive symptoms ( p = 0.037) in relation to EE. Thus, stratified analyses were conducted to explore whether the relationship between good sleep health and the absence of EE was persistent and similar in HCWs according to the presence or absence of anxiety and depressive symptoms."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 15,
+      "chunk_id": "f32558ea-33c2-4ee1-9be5-e60b71432e87",
+      "cited_text": "Figure 1. Open in a new tab Adjusted associations between the absence of emotional exhaustion and socio-demographic data, working condition, and sleep health. Forest plot of the associations with the absence of emotional exhaustion after adjustment for age, sex, job category, perceived socioeconomic status, work schedule, night work, telecommuting, work in a COVID-19 unit, self-perceived health, and sleep health. 3.3. Association between EE and Sleep Health According to ANXIETY and Depressive Symptoms In adjusted analyses, EE was less common in HCWs with good sleep health among those without anxiety ( n = 685; OR = 2.66 [1.20–5.89], p = 0.014) and without depressive symptoms ( n = 902; OR = 2.56 [1.47–4.46], p < 0.001). Among HCWs with anxiety ( n = 384) and those with depressive symptoms ( n = 167), associations were not significant, and estimates were closer to 1 (OR = 1.52 [0.83–2.77], p = 0.166 and OR = 1.24 [0.50–3.12], p = 0.641, respectively; Figure 2 ). Sensitivity analyses showed similar results when including anxiety and depressive symptoms and their interaction term as covariates in the multivariate model (OR = 2.35 [1.10–5.04], p = 0.028; Figure S2 )."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 16,
+      "chunk_id": "2bec5774-c55e-4510-a123-89f2482eca8b",
+      "cited_text": "Figure 2. Open in a new tab Adjusted associations between sleep health and the absence of emotional exhaustion (EE) according to anxiety and depressive symptoms. Forest plot of the associations with the absence of emotional exhaustion (EE) after adjustment for age, sex, job category, perceived socioeconomic status, work schedule, night work, telecommuting, work in a COVID-19 unit, self-perceived health, and sleep health, stratified for anxiety and depressive symptoms. 3.4. Associations between EE and Sleep Health Dimensions In adjusted analyses, HCWs reporting that they were sometimes and usually/always satisfied with their sleep had two- and five-fold lesser likelihoods of EE, respectively, than those reporting that they were rarely/never satisfied. Similarly, HCWs reporting that they were usually/always alert had a two-fold lesser likelihood of EE than those reporting that they were rarely/never alert. The other sleep health dimensions were not associated with EE ( Figure 3 )."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 17,
+      "chunk_id": "f1e2f741-62e0-49f7-82da-fbffc0e66622",
+      "cited_text": "Previous studies have involved the exploration of relationships between separate sleep health dimensions and mental health. The RU-SATED scale dimensions of “Regularity” and “Satisfaction” had the strongest estimated associations with depression, and the “Timing” and “Efficiency” dimensions had the weakest associations [ 47 ]. The inclusion of night schedule data in our models may explain the lack of association between “Regularity” and burnout. A post hoc analysis showed that “Regularity” was associated with burnout among night workers ( n = 199). The “Satisfaction”, “Alertness”, and “Efficiency” dimensions of the Spanish version of the SATED scale (the RU-SATED instrument without “Regularity”) correlated strongly with anxiety and depression [ 17 ]. In another assessment of the same five sleep health dimensions, “Satisfaction” and “Alertness” had the strongest estimated longitudinal associations with incident depression and “Duration” had the weakest association [ 22 ]. Overall, the “Satisfaction” and “Alertness” dimensions appear to be important for mental health, as suggested in a study conducted to validate the French version of the RU-SATED scale [ 18 ]. Thus, they could be used to assess sleep health in relation to burnout. The discrepancy in association strength among the six sleep health dimensions suggests the need for a better understanding of the concept of sleep health and the distinction between sleep quality dimensions (“Alertness” and “Satisfaction”) and sleep behavior dimensions (“Regularity”, “Timing”, and “Duration”) [ 18 ]. Each dimension (except for “Satisfaction”) can also be measured objectively [ 48 ] and each is related to physiological processes that may have different implications for health [ 14 ]. Indeed, “Regularity”, “Timing”, “Efficiency”, and “Duration” showed the strongest associations with mortality, whereas “Satisfaction” was borderline significant and “Alertness” was not significant in a study of 2887 men followed during 11 years [ 49 ]. This point is important because behavioral sleep interventions have different efficacies, depending on the dimension targeted [ 50 ]. Thus, the relationships of sleep health dimensions to other burnout dimensions need to be investigated. Indeed, as described by the job demand–control model, personal accomplishment could compensate for situations with high levels of EE and depersonalization [ 51 ]. Future studies should assess the relationship of sleep health to the other two dimensions of burnout (depersonalization and personal accomplishment) using a suitable questionnaire."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 18,
+      "chunk_id": "ebaf8a67-b031-496f-87b0-7b0e9bf935d4",
+      "cited_text": "References Maslach C., Jackson S.E., Leiter M.P. Maslach Burnout Inventory Manual. 3rd ed. Consulting Psychologists Press; Menlo Park, CA, USA: 1996. [ Google Scholar ] Bayes A., Tavella G., Parker G. The Biology of Burnout: Causes and Consequences. World J. Biol. Psychiatry Off. J. World Fed. Soc. Biol. Psychiatry. 2021;22:686–698. doi: 10.1080/15622975.2021.1907713. [ DOI ] [ PubMed ] [ Google Scholar ] De Hert S. Burnout in Healthcare Workers: Prevalence, Impact and Preventative Strategies. Local Reg. Anesth. 2020;13:171–183. doi: 10.2147/LRA.S240564. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 19,
+      "chunk_id": "961fef25-c8b1-40a1-bee7-ac5ff22fe814",
+      "cited_text": "Woo T., Ho R., Tang A., Tam W. Global Prevalence of Burnout Symptoms among Nurses: A Systematic Review and Meta-Analysis. J. Psychiatr. Res. 2020;123:9–20. doi: 10.1016/j.jpsychires.2019.12.015. [ DOI ] [ PubMed ] [ Google Scholar ] Karuna C., Palmer V., Scott A., Gunn J. Prevalence of Burnout among GPs: A Systematic Review and Meta-Analysis. Br. J. Gen. Pract. 2022;72:e316–e324. doi: 10.3399/BJGP.2021.0441. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Gómez-Urquiza J.L., Aneas-López A.B., Fuente-Solana E.I., Albendín-García L., Díaz-Rodríguez L., Fuente G.A. Prevalence, Risk Factors, and Levels of Burnout Among Oncology Nurses: A Systematic Review. Oncol. Nurs. Forum. 2016;43:E104–E120. doi: 10.1188/16.ONF.E104-E120. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 20,
+      "chunk_id": "cef92cb6-a54f-4a0e-96c6-c8651a00ab37",
+      "cited_text": "Von Elm E., Altman D.G., Egger M., Pocock S.J., Gøtzsche P.C., Vandenbroucke J.P. STROBE Initiative The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies. Int. J. Surg. Lond. Engl. 2014;12:1495–1499. doi: 10.1016/j.ijsu.2014.07.013. [ DOI ] [ Google Scholar ] Leger D., Esquirol Y., Gronfier C., Metlaine A. Le travail posté et de nuit et ses conséquences sur la santé: État des lieux et recommandations. Presse Médicale. 2018;47:991–999. doi: 10.1016/j.lpm.2018.10.014. [ DOI ] [ PubMed ] [ Google Scholar ] Cox B., van Oyen H., Cambois E., Jagger C., le Roy S., Robine J.-M., Romieu I. The Reliability of the Minimum European Health Module. Int. J. Public Health. 2009;54:55–60. doi: 10.1007/s00038-009-7104-y. [ DOI ] [ PubMed ] [ Google Scholar ] Kroenke K., Spitzer R.L., Williams J.B.W., Löwe B. An Ultra-Brief Screening Scale for Anxiety and Depression: The PHQ-4. Psychosomatics. 2009;50:613–621. doi: 10.1176/appi.psy.50.6.613. [ DOI ] [ PubMed ] [ Google Scholar ] Yuksel D., McKee G.B., Perrin P.B., Alzueta E., Caffarra S., Ramos-Usuga D., Arango-Lasprilla J.C., Baker F.C. Sleeping When the World Locks down: Correlates of Sleep Health during the COVID-19 Pandemic across 59 Countries. Sleep Health. 2021;7:134–142. doi: 10.1016/j.sleh.2020.12.008. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] West C.P., Dyrbye L.N., Sloan J.A., Shanafelt T.D. Single Item Measures of Emotional Exhaustion and Depersonalization Are Useful for Assessing Burnout in Medical Professionals. J. Gen. Intern. Med. 2009;24:1318–1321. doi: 10.1007/s11606-009-1129-z. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] West C.P., Dyrbye L.N., Satele D.V., Sloan J.A., Shanafelt T.D. Concurrent Validity of Single-Item Measures of Emotional Exhaustion and Depersonalization in Burnout Assessment. J. Gen. Intern. Med. 2012;27:1445–1452. doi: 10.1007/s11606-012-2015-7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Flickinger T.E., Kon R.H., Jacobsen R., Owens J., Schorling J., Plews-Ogan M. Single-Item Burnout Measure Correlates Well with Emotional Exhaustion Domain of Burnout but Not Depersonalization among Medical Students. J. Gen. Intern. Med. 2020;35:3383–3385. doi: 10.1007/s11606-020-05808-z. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lim N., Kim E.K., Kim H., Yang E., Lee S.M. Individual and Work-Related Factors Influencing Burnout of Mental Health Professionals: A Meta-Analysis. J. Employ. Couns. 2010;47:86–96. doi: 10.1002/j.2161-1920.2010.tb00093.x. [ DOI ] [ Google Scholar ] Demir Zencirci A., Arslan S. Morning-Evening Type and Burnout Level as Factors Influencing Sleep Quality of Shift Nurses: A Questionnaire Study. Croat. Med. J. 2011;52:527–537. doi: 10.3325/cmj.2011.52.527. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Demir A., Ulusoy M., Ulusoy M.F. Investigation of Factors Influencing Burnout Levels in the Professional and Private Lives of Nurses. Int. J. Nurs. Stud. 2003;40:807–827. doi: 10.1016/S0020-7489(03)00077-4. [ DOI ] [ PubMed ] [ Google Scholar ] Royston P., Ambler G., Sauerbrei W. The Use of Fractional Polynomials to Model Continuous Risk Variables in Epidemiology. Int. J. Epidemiol. 1999;28:964–974. doi: 10.1093/ije/28.5.964. [ DOI ] [ PubMed ] [ Google Scholar ] Selvin S. Statistical Analysis of Epidemiologic Data. 2nd ed. Oxford University Press; New York, NY, USA: 1996. [ Google Scholar ] Bianchi R., Schonfeld I.S., Laurent E. Burnout-Depression Overlap: A Review. Clin. Psychol. Rev. 2015;36:28–41. doi: 10.1016/j.cpr.2015.01.004. [ DOI ] [ PubMed ] [ Google Scholar ] Grandner M.A. Sleep and Health. 1st ed. Academic Press Inc.; Cambridge, MA, USA: 2019. [ Google Scholar ] Taillard J., Sagaspe P., Philip P., Bioulac S. Sleep Timing, Chronotype and Social Jetlag: Impact on Cognitive Abilities and Psychiatric Disorders. Biochem. Pharmacol. 2021;191:114438. doi: 10.1016/j.bcp.2021.114438. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 21,
+      "chunk_id": "9ee987b7-7905-46da-b166-249732bf2998",
+      "cited_text": "Figure 3. Open in a new tab Adjusted associations between each sleep health dimension and the absence of emotional exhaustion (EE). Forest plot of the associations with the absence of emotional exhaustion (EE) after adjustment for age, sex, job category, perceived socioeconomic status, work schedule, night work, telecommuting, work in a COVID-19 unit, self-perceived health, and sleep health. 4. Discussion 4.1. Key Results Good sleep health was associated with a two-fold lesser likelihood of EE, a proxy for burnout, during the COVID-19 health crisis in a sample of 1069 French HCWs. Males, nurses, and HCWs in comfortable socioeconomic status had lower likelihood of EE. None of these covariates explained the association between sleep health and EE in an adjusted analysis; neither did age, work schedule, night work, telecommuting, work in a COVID-19 unit, or self-perceived health. The sleep health dimensions of “Satisfaction” and “Alertness” were associated with low likelihoods of EE, as indicated by the at least five-fold lesser likelihood of EE among HCWs reporting that they were usually/always satisfied with their sleep than among those reporting that they were rarely/never satisfied. These associations were also significant among HCWs without anxiety or depressive symptoms. The overlap between burnout and depression [ 41 ], associated with decreased power in subgroup analyses, might explain the lack of a significant association among HCWs with anxiety or depressive symptoms."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 22,
+      "chunk_id": "67e83c84-7491-498a-8252-a7aa1642ed6a",
+      "cited_text": "Kancherla B.S., Upender R., Collen J.F., Rishi M.A., Sullivan S.S., Ahmed O., Berneking M., Flynn-Evans E.E., Peters B.R., Gurubhagavatula I. What Is the Role of Sleep in Physician Burnout? J. Clin. Sleep Med. JCSM Off. Publ. Am. Acad. Sleep Med. 2020;16:807–810. doi: 10.5664/jcsm.8412. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Stewart N.H., Koza A., Dhaon S., Shoushtari C., Martinez M., Arora V.M. Sleep Disturbances in Frontline Health Care Workers during the COVID-19 Pandemic: Social Media Survey Study. J. Med. Internet Res. 2021;23:e27331. doi: 10.2196/27331. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 23,
+      "chunk_id": "0e1db144-8437-4243-8669-771a654d07f2",
+      "cited_text": "4.2. Interpretation Our findings are consistent with previous findings on relationships between sleep alterations and burnout [ 9 , 10 ]. The confirmation of this relationship using the RU-SATED scale was important from an interventional perspective. In the sleep health framework, sleep is a positive dimension including measurable sleep quality and modifiable sleep behaviors [ 14 ]. Thus, improvement of the sleep health of individuals, independently of the presence or absence of sleep disorders, may benefit their workplace well-being [ 14 ]. Work is an important contributor to the societal and social constraints that limit sleep opportunities for individuals [ 42 , 43 ]; thus, employers and HCWs should be aware of this framework and use it to prevent burnout. Nevertheless, further studies should consider other work characteristics, such as those measured by the Job Content Questionnaire (i.e., psychological demands, emotional demands, job control, social support) [ 44 ], that are important contributors to burnout [ 45 ]. Taking these numerous and highly correlated factors into account will likely require structural equation modeling to explore interactions with sleep health, burnout, and mental health [ 46 ], as for sleep duration [ 7 ]. Such studies could lead to the identification of organizational characteristics that are detrimental or beneficial to sleep and workplace well-being, enabling recommendations for organizational changes. At the same time, individual factors such as mental health and socioeconomic status are also crucial contributors to burnout. The implementation of support systems, including psychological evaluation, could facilitate early diagnosis and thus improve the prognosis of sleep alterations and their consequences [ 8 ]."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 24,
+      "chunk_id": "621ff99d-a922-4326-b5e6-161f9d60a7ec",
+      "cited_text": "Karasek R., Brisson C., Kawakami N., Houtman I., Bongers P., Amick B. The Job Content Questionnaire (JCQ): An Instrument for Internationally Comparative Assessments of Psychosocial Job Characteristics. J. Occup. Health Psychol. 1998;3:322–355. doi: 10.1037/1076-8998.3.4.322. [ DOI ] [ PubMed ] [ Google Scholar ] Aronsson G., Theorell T., Grape T., Hammarström A., Hogstedt C., Marteinsdottir I., Skoog I., Träskman-Bendz L., Hall C. A Systematic Review Including Meta-Analysis of Work Environment and Burnout Symptoms. BMC Public Health. 2017;17:264. doi: 10.1186/s12889-017-4153-7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Stein C.M., Morris N.J., Nock N.L. Structural Equation Modeling. Methods Mol. Biol. Clifton NJ. 2012;850:495–512. doi: 10.1007/978-1-61779-555-8_27. [ DOI ] [ PubMed ] [ Google Scholar ] Barham W.T., Buysse D.J., Kline C.E., Kubala A.G., Brindle R.C. Sleep Health Mediates the Relationship between Physical Activity and Depression Symptoms. Sleep Breath. Schlaf Atm. 2021;26:1341–1349. doi: 10.1007/s11325-021-02496-9. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wallace M.L., Yu L., Buysse D.J., Stone K.L., Redline S., Smagula S.F., Stefanick M.L., Kritz-Silverstein D., Hall M.H. Multidimensional Sleep Health Domains in Older Men and Women: An Actigraphy Factor Analysis. Sleep. 2018;44:zsaa181. doi: 10.1093/sleep/zsaa181. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wallace M.L., Stone K., Smagula S.F., Hall M.H., Simsek B., Kado D.M., Redline S., Vo T.N., Buysse D.J. Osteoporotic Fractures in Men (MrOS) Study Research Group Which Sleep Health Characteristics Predict All-Cause Mortality in Older Men? An Application of Flexible Multivariable Approaches. Sleep. 2018;41:zsx189. doi: 10.1093/sleep/zsx189. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Albakri U., Drotos E., Meertens R. Sleep Health Promotion Interventions and Their Effectiveness: An Umbrella Review. Int. J. Environ. Res. Public. Health. 2021;18:5533. doi: 10.3390/ijerph18115533. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Karasek R. Job Demands, Job Decision Latitude, and Mental Strain: Implications for Job Redesign. Adm. Sci. Q. 1979;24:285–308. doi: 10.2307/2392498. [ DOI ] [ Google Scholar ] De Sousa G.M., de Oliveira Tavares V.D., de Meiroz Grilo M.L.P., Coelho M.L.G., de Lima-Araújo G.L., Schuch F.B., Galvão-Coelho N.L. Mental Health in COVID-19 Pandemic: A Meta-Review of Prevalence Meta-Analyses. Front. Psychol. 2021;12:703838. doi: 10.3389/fpsyg.2021.703838. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rothman K.J., Gallacher J.E., Hatch E.E. Why Representativeness Should Be Avoided. Int. J. Epidemiol. 2013;42:1012–1014. doi: 10.1093/ije/dys223. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 25,
+      "chunk_id": "79727825-2ead-42ad-976a-c52ef172cf2b",
+      "cited_text": "The COVID-19 health crisis aggravated HCWs' critical situation by massively disrupting their sleep [ 11 ] and mental health [ 8 , 12 ], worsening their work conditions, and increasing the prevalence of burnout [ 13 ]. Beyond facilitating the study of sleep alterations and their causes and consequences, the sleep health framework provides a new approach to the promotion of sleep as a positive dimension for the benefit of health [ 14 ]. It constitutes a privileged dimension for interventions that attempt to improve the sleep and workplace well-being of HCWs. A short, practical self-reported scale (RU-SATED) was recently developed and validated in a variety of languages [ 15 , 16 , 17 , 18 , 19 ], and it is a reliable and valid tool that has shown promise for the rapid evaluation of sleep health. It is a six-item self-reported questionnaire exploring the six sleep health dimensions (“Regularity”, “Satisfaction”, “Alertness”, “Timing”, “Efficiency”, and “Duration”). Good sleep health has been associated with several positive health outcomes, such as good cardiometabolic markers [ 20 ], a low risk of motor vehicle accidents [ 18 ], good physical [ 21 ] and mental health [ 22 ], and good self-perceived health status [ 23 ]. To date, good sleep health and its relationship with the absence of burnout have not been studied among HCWs. Burnout [ 24 ], anxiety, and depressive symptoms are closely associated with sleep [ 25 ]; therefore, they deserve particular attention in studies of the relationship between sleep and burnout. A study of 6307 firefighters revealed no interaction between insomnia and self-reported diagnoses of anxiety and depression in relation to EE [ 26 ], whereas a study conducted with 84 adults revealed an interaction between sleep quality and mental health in association with heart-rate variability, an objective indicator of chronic stress [ 27 ]."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 26,
+      "chunk_id": "60803474-6f0e-4d39-bdbd-a698f220c50e",
+      "cited_text": "Ghahramani S., Lankarani K.B., Yousefi M., Heydari K., Shahabi S., Azmand S. A Systematic Review and Meta-Analysis of Burnout Among Healthcare Workers During COVID-19. Front. Psychiatry. 2021;12:758849. doi: 10.3389/fpsyt.2021.758849. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Buysse D.J. Sleep Health: Can We Define It? Does It Matter? Sleep. 2014;37:9–17. doi: 10.5665/sleep.3298. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ravyts S.G., Dzierzewski J.M., Perez E., Donovan E.K., Dautovich N.D. Sleep Health as Measured by RU SATED: A Psychometric Evaluation. Behav. Sleep Med. 2019;19:48–56. doi: 10.1080/15402002.2019.1701474. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 27,
+      "chunk_id": "a60f1ed5-004a-4f94-9120-cfe7831f111d",
+      "cited_text": "Brandolim Becker N., Martins R.I.S., Jesus S.d.N., Chiodelli R., Rieber S.M. Sleep Health Assessment: A Scale Validation. Psychiatry Res. 2018;259:51–55. doi: 10.1016/j.psychres.2017.10.014. [ DOI ] [ PubMed ] [ Google Scholar ] Benítez I., Roure N., Pinilla L., Sapiña-Beltran E., Buysse D.J., Barbé F., de Batlle J. Validation of the Satisfaction Alertness Timing Efficiency and Duration (SATED) Questionnaire for Sleep Health Measurement. Ann. Am. Thorac. Soc. 2020;17:338–343. doi: 10.1513/AnnalsATS.201908-628OC. [ DOI ] [ PubMed ] [ Google Scholar ] Coelho J., Lopez R., Richaud A., Buysse D.J., Wallace M.L., Philip P., Micoulaud-Franchi J.-A. Toward a Multi-Lingual Diagnostic Tool for the Worldwide Problem of Sleep Health: The French RU-SATED Validation. J. Psychiatr. Res. 2021;143:341–349. doi: 10.1016/j.jpsychires.2021.09.008. [ DOI ] [ PubMed ] [ Google Scholar ] Furihata R., Tateyama Y., Nakagami Y., Akahoshi T., Itani O., Kaneita Y., Buysse D.J. The Validity and Reliability of the Japanese Version of RU-SATED. Sleep Med. 2022;91:109–114. doi: 10.1016/j.sleep.2022.02.014. [ DOI ] [ PubMed ] [ Google Scholar ] Buxton O.M., Lee S., Marino M., Beverly C., Almeida D.M., Berkman L. Sleep Health and Predicted Cardiometabolic Risk Scores in Employed Adults from Two Industries. J. Clin. Sleep Med. JCSM Off. Publ. Am. Acad. Sleep Med. 2018;14:371–383. doi: 10.5664/jcsm.6980. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Kubala A.G., Buysse D.J., Brindle R.C., Krafty R.T., Thayer J.F., Hall M.H., Kline C.E. The Association between Physical Activity and a Composite Measure of Sleep Health. Sleep Breath. Schlaf Atm. 2020;24:1207–1214. doi: 10.1007/s11325-019-02007-x. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Furihata R., Hall M.H., Stone K.L., Ancoli-Israel S., Smagula S.F., Cauley J.A., Kaneita Y., Uchiyama M., Buysse D.J. Study of Osteoporotic Fractures (SOF) Research Group An Aggregate Measure of Sleep Health Is Associated with Prevalent and Incident Clinically Significant Depression Symptoms among Community-Dwelling Older Women. Sleep. 2017;40:zsw075. doi: 10.1093/sleep/zsw075. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Dalmases M., Benítez I., Sapiña-Beltran E., Garcia-Codina O., Medina-Bustos A., Escarrabill J., Saltó E., Buysse D.J., Plana R.E., Sánchez-de-la-Torre M., et al. Impact of Sleep Health on Self-Perceived Health Status. Sci. Rep. 2019;9:7284. doi: 10.1038/s41598-019-43873-5. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Koutsimani P., Montgomery A., Georganta K. The Relationship Between Burnout, Depression, and Anxiety: A Systematic Review and Meta-Analysis. Front. Psychol. 2019;10:284. doi: 10.3389/fpsyg.2019.00284. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Alvaro P.K., Roberts R.M., Harris J.K. A Systematic Review Assessing Bidirectionality between Sleep Disturbances, Anxiety, and Depression. Sleep. 2013;36:1059–1068. doi: 10.5665/sleep.2810. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wolkow A.P., Barger L.K., O'Brien C.S., Sullivan J.P., Qadri S., Lockley S.W., Czeisler C.A., Rajaratnam S.M.W. Associations between Sleep Disturbances, Mental Health Outcomes and Burnout in Firefighters, and the Mediating Role of Sleep during Overnight Work: A Cross-Sectional Study. J. Sleep Res. 2019;28:e12869. doi: 10.1111/jsr.12869. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Thielmann B., Schierholz R.S., Böckelmann I. Subjective and Objective Consequences of Stress in Subjects with Subjectively Different Sleep Quality—A Cross-Sectional Study. Int. J. Environ. Res. Public. Health. 2021;18:9990. doi: 10.3390/ijerph18199990. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 28,
+      "chunk_id": "8717b8dc-acdb-4c69-8505-e4377995088d",
+      "cited_text": "5. Conclusions Although the cross-sectional design of this study hampered the drawing of causal inferences, our findings suggest: (1) that sleep health, and in particular the “Satisfaction” and “Alertness” RU-SATED dimension scores, are associated with HCW burnout; (2) that sleep health alteration could constitute a risk factor of HCW burnout; and (3) that sleep health promotion should be investigated as a strategy to reduce HCW burnout and could be used to complement work organization–centered strategies."
+    },
+    {
+      "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+      "citation_number": 29,
+      "chunk_id": "b1e440d0-29b9-487e-82f4-043d651f19c7",
+      "cited_text": "4.3. Limitations This study has several limitations. First, participants were included on a voluntary basis, leading to a low response rate (13.0%) and a probable over-representation of persons interested in sleep. However, the sample was representative of Bordeaux University Hospital HCWs in terms of age (mean, 42.5 years in the Bordeaux University Hospital population and 39.2 years in our sample), sex (83.3% and 84.2% female), and job category (87.7% and 81.0% nurses). Moreover, the mean RU-SATED score (7.9) was comparable to that from an international study conducted during the COVID-19 lockdown (8.1) [ 32 ]. The rates of anxiety and depressive symptoms were high (35.9% and 15.6%, respectively), but comparable to those reported for the post–COVID-19 lockdown period (27.8% and 26.9%, respectively) [ 52 ]. Except for mental health, there were no effect-modifying factors for the association between sleep health and burnout in the literature and no interactions were found in our data. Therefore, a selection bias that could alter the association between sleep health and burnout was unlikely. The lack of representativeness of this sample should not hinder the interpretation of associations between variables of interest [ 53 ]. Second, objective sleep measurements were not taken in this study. Thus, the presence or absence of sleep disorders (e.g., obstructive sleep apnea syndrome, chronic insomnia disorder, and restless legs syndrome) were not assessed, although they constitute risk factors for poor sleep heath and burnout. Further studies should explore the relationship between sleep health and burnout while considering sleep disorders in order to distinguish general and clinical population. Third, we used a single-item scale to assess EE, a proxy for burnout, which may seem to be insufficient to identify burnout with precision. However, the scale has been validated [ 33 , 34 ], and the burnout rate among nurses in our sample (13.4%) is consistent with that obtained in an international meta-analysis (11.2%) [ 4 ]. Moreover, mental health assessment did not rely on a clinical diagnosis of anxiety and depression disorders, but used a short self-reported scale (PHQ-4) that is a valid and reliable tool to evaluate the severity of the anxiety and depressive symptoms. Fourth, the study was conducted during the COVID-19 health crisis with a population of HCWs with increased psychological distress. Indeed, sleep health and workplace well-being were disturbed during this period [ 11 , 13 ]. However, working in a COVID-19 unit had no impact on the results of this study, probably because it was conducted at the end of the first lockdown in a region relatively spared by the outbreak and in a period with few health restrictions and no saturation of the healthcare system. Replication of this study should confirm that the findings can be extrapolated to other health contexts. Fifth, the study was limited by its cross-sectional design. No causal inference can be made between burnout and sleep health. Due to the entanglement of many associated factors in this relationship, longitudinal approaches using structural equation modeling based on documented mechanistic assumptions are needed."
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Abe K, Tei S, Takahashi H, Fujino J [1-4].\n- **Exact Full Title:** Structural brain correlates of burnout severity in medical professionals: A voxel-based morphometric study [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Neurosci Lett*. 2022 Jan 30 (Issue date: 2022 Feb 16);772([Not reported in source]):136484. doi: 10.1016/j.neulet.2022.136484; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9758014/ [1, 5, 6].\n- **Study Design:** Cross-sectional structural magnetic resonance imaging (MRI) study using voxel-based morphometry (VBM) in humans [7-9].\n- **Population / Sample:** *N* = 43 active-service nurses recruited via advertising from hospitals in Kyoto, Japan (32 females; 41 right-handed; age range: 22–39 years, mean ± SD = 27.2 ± 4.0 years; minimum 1 year of nursing practice; estimated IQ = 98.0 ± 8.4 on the Japanese Version of the National Adult Reading Test short form) [10]. All participants were non-clinical/healthy regarding psychiatric and major medical conditions: none met criteria for any DSM-IV Axis I disorder on the Structured Clinical Interview for DSM-IV Axis I Disorders (SCID I), and none had a history of head trauma, serious medical or surgical illness, or substance abuse [10].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Instruments Measured:**\n  - *Psychiatric Screening & Premorbid IQ:* SCID I (administered by experienced psychiatrists) and the Japanese Version of the National Adult Reading Test (JART) short form [10].\n  - *Burnout Severity:* Japanese version of the Maslach Burnout Inventory (MBI), restricted to two core subscales: **Emotional Exhaustion** (5 items; assessing feelings of being emotionally over-extended and exhausted by work; sample range = 5–24, mean ± SD = 16.6 ± 4.6) and **Depersonalization** (6 items; assessing emotional detachment toward care recipients; sample range = 6–20, mean ± SD = 11.8 ± 3.6) [11, 12]. The \"personal accomplishment\" subscale was excluded [11].\n- **Neuroimaging Protocol & Regions of Interest (ROIs):**\n  - *Acquisition:* 3 T whole-body MRI scanner (Trio, Siemens, Erlangen, Germany) with an 8-channel phased-array head coil; T1-weighted 3D-MPRAGE sequence (TR = 2000 ms, TE = 4.38 ms, TI = 990 ms, FOV = 225 × 240 mm, matrix = 240 × 256, resolution = 0.9375 × 0.9375 × 1.0 mm³, 208 axial sections without intersection gaps) [13].\n  - *Preprocessing:* SPM8 and VBM8 toolbox on MATLAB; spatial normalization using DARTEL, Jacobian-modulated for non-linear warping only, and smoothed with an 8 mm full-width at half-maximum Gaussian kernel [14, 15].\n  - *A Priori ROIs (Automated Anatomical Labeling atlas in WFU PickAtlas):* Ventromedial prefrontal cortex (vmPFC), middle frontal gyrus (MFG), anterior cingulate cortex, insula, amygdala, caudate, putamen, thalamus, and hippocampus [15].\n  - *Statistical Models:* Separate multiple regression general linear models (GLMs) for emotional exhaustion and depersonalization with age and gender as covariates of no interest (intracranial volume excluded due to non-linear-only modulation) [15]. Primary thresholds: cluster-level family-wise error (FWE)-corrected *p* < 0.05 (voxel-level uncorrected *p* < 0.005) for ROIs, and voxel-level FWE-corrected *p* < 0.05 (*k* ≥ 100 contiguous voxels) for whole-brain analyses outside ROIs [15].\n- **Significant Primary Findings (FWE-corrected *p* < 0.05):**\n  - *Emotional Exhaustion (negative correlations with gray matter [GM] volume):*\n    - Left vmPFC: MNI (−2, 26, −17), *T* = 4.17, cluster = 574 voxels [12, 16].\n    - Right vmPFC: MNI (2, 58, −18), *T* = 4.20, cluster = 485 voxels [12, 16].\n    - Left insula: MNI (−33, 17, −9), *T* = 3.74, cluster = 393 voxels [12, 16].\n  - *Depersonalization (negative correlations with GM volume):*\n    - Left vmPFC: MNI (0, 56, −18), *T* = 3.76, cluster = 305 voxels [17, 18].\n    - Left thalamus: MNI (−10, −10, 18), *T* = 4.11, cluster = 224 voxels [17, 18].\n- **Non-Significant / Null Findings & Exploratory Subgroup Analyses:**\n  - *Positive Correlations:* No brain regions showed significant positive correlations between GM volume and either emotional exhaustion or depersonalization [16, 18, 19].\n  - *Other A Priori ROIs & Whole-Brain:* No FWE-corrected significant correlations were observed in the anterior cingulate cortex, amygdala, caudate, putamen, hippocampus, or whole-brain regions outside the ROIs [12, 15, 17].\n  - *Exploratory Lenient Threshold (uncorrected p < 0.005, k = 100):* Emotional exhaustion negatively correlated with left MFG GM volume, and depersonalization negatively correlated with right vmPFC GM volume [20].\n  - *High vs. Low Burnout Group Comparisons:* Under the primary FWE-corrected threshold, no significant GM volume differences were found between high and low emotional exhaustion or depersonalization groups [19]. Under the lenient threshold (uncorrected *p* < 0.005, *k* = 100), the high emotional exhaustion group showed lower GM volumes in the left vmPFC, left MFG, and left insula compared with the low group, and the high depersonalization group showed lower bilateral vmPFC GM volumes compared with the low group [19].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Occupational Burnout & Functional Consequences:** Burnout is characterized by emotional depletion and loss of motivation caused by chronic emotional and interpersonal work-related stressors (Maslach; Kubo & Tao) [21, 22]. In medical professionals, recurrent stressful interactions with patients drive high emotional exhaustion and depersonalization, contributing to reduced motivation, medical errors, and voluntary absenteeism (Lai et al.; Durning et al.; Tei et al.; de Andrade et al.; Shiwaku et al.; Matsumoto et al.) [21-23].\n- **Functional Neuroimaging (fMRI) in Medical Professionals:**\n  - In pediatric residents, prefrontal cortex activity during an attentional task correlated positively with burnout scores (de Andrade et al.) [24].\n  - In nurses, reduced empathy-related brain activity predicted higher burnout severity, and lower insula activity during empathy was associated with greater emotional exhaustion—suggesting that medical professionals who struggle to identify their own emotional reactions experience stronger emotional dissonance, emotional exhaustion, and burnout (Tei et al.) [24, 25].\n- **Chronic Stress, Structural Brain Volume, & Plasticity:**\n  - Neurotoxic effects of chronic stress are associated with regional GM volume decreases, whereas positive GM volume increases can occur following therapeutic interventions (Savic; Kubota et al.; Seminowicz et al.; Hoexter et al.) [8, 23, 24, 26].\n  - Occupationally stressed individuals exhibited significant thinning of the mesial frontal cortex / mPFC compared with healthy controls, supporting the view that cerebral changes arise not only from extreme life-threatening events but also from accumulated everyday stress (Savic) [24, 27].\n  - Patients with high mental fatigue in stress-related exhaustion disorder showed smaller caudate and putamen volumes than those with low-to-moderate mental fatigue (Gavelin et al., 2020) [22, 24].\n- **Region-Specific Mechanistic Literature:**\n  - *vmPFC:* Modulates stress-related stimuli (Admon et al.; Sinha et al.; Suzuki & Tanaka) and shows structural alterations in post-traumatic stress disorder (PTSD) (Carrion et al.; Keding & Herringa; Morey et al.) [26, 27]. Occupational stress can also include *eustress* that enhances performance in medical professionals (Silva et al.; Gibbons) [27, 28].\n  - *Insula (Left Insula):* Involved in olfaction, gustation, somatosensory processing, and negative emotion processing (Chang et al.; Lamm et al.; Uddin et al.), with the left insula specifically supporting executive set-switching (Varjačić et al.) and language attainment (Chee et al.) [25, 28].\n  - *Thalamus:* Acts as a sensory hub between subcortical nuclei and cortices, regulating sensory filtering, sleep and wakefulness, circadian rhythms, alertness, consciousness, motor control, and cognition (Rikhye et al.; Yin et al.; Yoshii) [28-30]. In an animal model, severe stress induced thalamic atrophy (Yoshii et al., 2017) [29, 30]. In humans with stress-related exhaustion, training increased left thalamic activation (Gavelin et al., 2017) [29, 30].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Burnout is defined as emotional depletion and loss of motivation resulting from chronic emotional and interpersonal work-related stressors [21]. It is operationalized through two core dimensions: **emotional exhaustion** (feelings of being emotionally over-extended and exhausted by one's work) and **depersonalization** (emotional detachment toward the recipients of one's care) [7, 11].\n- **2. Associated or Derived Emotions:** Emotional dissonance (arising when individuals struggle to identify their own emotional reactions) and negative emotions processed by the insula [25].\n- **3. Phenomenology & Subjective Pain:** Subjective experience of being emotionally over-extended and exhausted by work, emotional detachment toward care recipients [11], and internal emotional dissonance [25].\n- **7. Compensatory Behavioral Patterns:** Emotional detachment toward care recipients (depersonalization) [11], voluntary absenteeism [21], and individual coping responses that may involve compensatory neuroanatomical changes [27].\n- **10. Main Triggers:** Chronic emotional and interpersonal work-related stressors [21], recurrent stressful interactions with patients [21], complex medical situations [25], accumulated everyday occupational stress [27], and heightened workplace stress during the COVID-19 pandemic [7, 31].\n- **11. Possible Systemic Origins:** Occupational environment and demands faced by medical professionals (specifically active-service hospital nurses) within healthcare systems [10, 21, 31].\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - *vmPFC (bilateral for emotional exhaustion; left for depersonalization):* Lower GM volume correlates with higher burnout severity; the vmPFC modulates stress-related stimuli and emotion regulation under stress [7, 12, 17, 27].\n  - *Left Insula:* Lower GM volume correlates with higher emotional exhaustion; involved in somatosensory, olfactory, gustatory, and negative emotion processing, empathy, executive set-switching, and language attainment [7, 12, 25].\n  - *Left Thalamus:* Lower GM volume correlates with higher depersonalization; serves as a sensory hub between subcortical nuclei and cortices, supporting sensory filtering, sleep/wakefulness, circadian rhythms, alertness, consciousness, motor control, and cognition [7, 17, 29].\n  - *Left MFG (exploratory/lenient threshold):* Lower GM volume showed a negative association with emotional exhaustion at an uncorrected threshold [19, 20].\n- **14. Systemic Physiological Responses:** Cited thalamic mechanisms link thalamic abnormalities to dysregulation of sleep and wakefulness, circadian rhythms, alertness, and sensory filtering [29].\n- **16. Associated Functional Complaints:** Reduced motivation, medical errors, voluntary absenteeism [21], mental fatigue (cited in stress-related exhaustion) [24], and potential disturbances in sleep/wakefulness, alertness, and sensory filtering [29].\n- **17. Typical Relational Consequences:** Recurrent stressful interpersonal interactions with patients [21] and emotional detachment toward the recipients of one's care [11].\n- **19. Protective & Regulation Strategies:** Adaptive *eustress* (stress levels that enhance performance in medical professionals), individual coping responses [27], and therapeutic interventions or training (cited as increasing prefrontal GM volume or left thalamic activation) [8, 29].\n- **20. Integrative Psychophysiological Loop:** Chronic occupational and interpersonal stressors (e.g., recurrent stressful patient interactions) are associated with neurotoxic GM volume reductions in the vmPFC, left insula, and left thalamus (or pre-existing structural vulnerability) [8, 21, 27]. Reduced vmPFC and insula integrity impairs stress-stimulus modulation, emotional self-awareness, and executive set-switching, amplifying emotional dissonance and emotional exhaustion [25, 27], while thalamic alterations disrupt sensory filtering, alertness, and circadian regulation, coinciding with depersonalization [17, 29].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Regional brain GM volumes measured via structural MRI/VBM (bilateral vmPFC, left insula, left thalamus) serve as structural neural correlates of burnout severity [7, 12, 17]. Cited literature notes structural parallels in vmPFC and thalamus with PTSD [27, 29] and in caudate/putamen with stress-related exhaustion disorder [24].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Uncontrolled Confounding Factors:** Variables known to influence burnout severity and central nervous system morphology—specifically participants' fields of specialization, working hours, and sleep conditions—were not controlled, introducing potential bias [9].\n2. **Small Sample Size:** The sample size (*N* = 43) was relatively small for investigating individual differences [9, 10].\n3. **Self-Report & Simplistic Burnout Categorization:** Burnout severity was assessed solely via self-reported questionnaires, and categorizing burnout only by emotional exhaustion and depersonalization (excluding personal accomplishment) limits interpretation [9, 11].\n4. **Cross-Sectional Design:** Because the study is cross-sectional, it cannot determine whether the observed GM volume reductions reflect neurotoxic effects of occupational stress, compensatory neuroanatomical changes associated with coping, or pre-existing neural vulnerability [9, 27].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 4, 5, 6, 8, 9, 13, 15, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Occupational Burnout\nADDITIONAL SCOPE: Foco: Burnout ocupacional em público geral e trabalhadores.\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "ff7d14b1-00b2-488d-89e1-3c36cd6b6a1c",
+  "sources_used": [
+    "a49f7753-143b-43fa-a005-d78239990982"
+  ],
+  "citations": {
+    "1": "a49f7753-143b-43fa-a005-d78239990982",
+    "2": "a49f7753-143b-43fa-a005-d78239990982",
+    "3": "a49f7753-143b-43fa-a005-d78239990982",
+    "4": "a49f7753-143b-43fa-a005-d78239990982",
+    "5": "a49f7753-143b-43fa-a005-d78239990982",
+    "6": "a49f7753-143b-43fa-a005-d78239990982",
+    "7": "a49f7753-143b-43fa-a005-d78239990982",
+    "8": "a49f7753-143b-43fa-a005-d78239990982",
+    "9": "a49f7753-143b-43fa-a005-d78239990982",
+    "10": "a49f7753-143b-43fa-a005-d78239990982",
+    "11": "a49f7753-143b-43fa-a005-d78239990982",
+    "12": "a49f7753-143b-43fa-a005-d78239990982",
+    "13": "a49f7753-143b-43fa-a005-d78239990982",
+    "14": "a49f7753-143b-43fa-a005-d78239990982",
+    "15": "a49f7753-143b-43fa-a005-d78239990982",
+    "16": "a49f7753-143b-43fa-a005-d78239990982",
+    "17": "a49f7753-143b-43fa-a005-d78239990982",
+    "18": "a49f7753-143b-43fa-a005-d78239990982",
+    "19": "a49f7753-143b-43fa-a005-d78239990982",
+    "20": "a49f7753-143b-43fa-a005-d78239990982",
+    "21": "a49f7753-143b-43fa-a005-d78239990982",
+    "22": "a49f7753-143b-43fa-a005-d78239990982",
+    "23": "a49f7753-143b-43fa-a005-d78239990982",
+    "24": "a49f7753-143b-43fa-a005-d78239990982",
+    "25": "a49f7753-143b-43fa-a005-d78239990982",
+    "26": "a49f7753-143b-43fa-a005-d78239990982",
+    "27": "a49f7753-143b-43fa-a005-d78239990982",
+    "28": "a49f7753-143b-43fa-a005-d78239990982",
+    "29": "a49f7753-143b-43fa-a005-d78239990982",
+    "30": "a49f7753-143b-43fa-a005-d78239990982",
+    "31": "a49f7753-143b-43fa-a005-d78239990982"
+  },
+  "references": [
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 1,
+      "chunk_id": "bf78661d-2167-4dd3-8c37-18d95e3ab0be",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Neurosci Lett . 2022 Jan 30;772:136484. doi: 10.1016/j.neulet.2022.136484 Search in PMC Search in PubMed View in NLM Catalog Add to search Structural brain correlates of burnout severity in medical professionals: A voxel-based morphometric study Kohya Abe Kohya Abe a Department of Psychiatry and Behavioral Sciences, Graduate School of Medical and Dental Sciences, Tokyo Medical and Dental University, 1-5-45 Yushima, Bunkyo-ku, Tokyo, Japan Find articles by Kohya Abe a, 1"
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 2,
+      "chunk_id": "bf40f527-f637-42af-83bb-2758be2baf2b",
+      "cited_text": ", Shisei Tei Shisei Tei b Department of Psychiatry, Graduate School of Medicine, Kyoto University, 54 Shogoin-Kawaracho, Sakyo-ku, Kyoto, Japan c Medical Institute of Developmental Disabilities Research, Showa University, 6-11-11 Kita-karasuyama, Setagaya-ku, Tokyo, Japan d Institute of Applied Brain Sciences, Waseda University, 2-579-15 Mikajima, Tokorozawa, Saitama, Japan e School of Human and Social Sciences, Tokyo International University, 2509 Matoba, Kawagoe, Saitama, Japan Find articles by Shisei Tei b, c, d, e, 1, ⁎"
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 3,
+      "chunk_id": "bcda7ae2-b8a8-437c-bfd5-f520296d3a5a",
+      "cited_text": ", Hidehiko Takahashi Hidehiko Takahashi a Department of Psychiatry and Behavioral Sciences, Graduate School of Medical and Dental Sciences, Tokyo Medical and Dental University, 1-5-45 Yushima, Bunkyo-ku, Tokyo, Japan b Department of Psychiatry, Graduate School of Medicine, Kyoto University, 54 Shogoin-Kawaracho, Sakyo-ku, Kyoto, Japan c Medical Institute of Developmental Disabilities Research, Showa University, 6-11-11 Kita-karasuyama, Setagaya-ku, Tokyo, Japan Find articles by Hidehiko Takahashi a, b, c"
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 4,
+      "chunk_id": "0a463dd8-57a3-48d4-b798-9359c8f2bb11",
+      "cited_text": ", Junya Fujino Junya Fujino a Department of Psychiatry and Behavioral Sciences, Graduate School of Medical and Dental Sciences, Tokyo Medical and Dental University, 1-5-45 Yushima, Bunkyo-ku, Tokyo, Japan b Department of Psychiatry, Graduate School of Medicine, Kyoto University, 54 Shogoin-Kawaracho, Sakyo-ku, Kyoto, Japan c Medical Institute of Developmental Disabilities Research, Showa University, 6-11-11 Kita-karasuyama, Setagaya-ku, Tokyo, Japan Find articles by Junya Fujino a, b, c, ⁎ Author information Article notes Copyright and License information a"
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 5,
+      "chunk_id": "b4d007ed-db34-40d7-9bc0-e6e3ce7acd9f",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC9758014/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 6,
+      "chunk_id": "612323a5-ea2f-49f8-a2ec-e8c3d497b2f8",
+      "cited_text": "Received 2021 Oct 15; Revised 2022 Jan 13; Accepted 2022 Jan 25; Issue date 2022 Feb 16. © 2022 Elsevier B.V. All rights reserved. Since January 2020 Elsevier has created a COVID-19 resource centre with free information in English and Mandarin on the novel coronavirus COVID-19. The COVID-19 resource centre is hosted on Elsevier Connect, the company's public news and information website. Elsevier hereby grants permission to make all its COVID-19-related research that is available on the COVID-19 resource centre - including this research content - immediately available in PubMed Central and other publicly funded repositories, such as the WHO COVID database with rights for unrestricted research re-use and analyses in any form or by any means with acknowledgement of the original source. These permissions are granted for free by Elsevier for as long as the COVID-19 resource centre remains active."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 7,
+      "chunk_id": "d7cc143d-05a0-4cd5-9ec2-44ebdfe82399",
+      "cited_text": "PMC Copyright notice PMCID: PMC9758014 PMID: 35108589 Abstract Occupational burnout has become a pervasive problem, especially among medical professionals who are highly vulnerable to burnout. Since the beginning of the COVID-19 pandemic, medical professionals have faced greater levels of stress. It is critical to increase our understanding of the neurobiological mechanisms of burnout among medical professionals for the benefit of healthcare systems. Therefore, in this study, we investigated structural brain correlates of burnout severity in medical professionals using a voxel-based morphometric technique. Nurses in active service underwent structural magnetic resonance imaging. Two core dimensions of burnout, namely, emotional exhaustion and depersonalization, were assessed using self-reported psychological questionnaires. Levels of emotional exhaustion were found to be negatively correlated with gray matter (GM) volumes in the bilateral ventromedial prefrontal cortex (vmPFC) and left insula. Moreover, levels of depersonalization were negatively correlated with GM volumes in the left vmPFC and left thalamus. Altogether, these findings contribute to a better understanding of the neural mechanisms of burnout and may provide helpful insights for developing effective interventions for medical professionals."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 8,
+      "chunk_id": "00ccf5d9-9c85-4a73-b5ef-0a6c1cdb4cfd",
+      "cited_text": "In the present study, we investigated the structural brain correlates of burnout severity among medical professionals using voxel-based morphometry (VBM). VBM is an automated and unbiased imaging-analysis method for exploring changes in regional GM [20] , [21] . This technique has been widely used in the study of anatomical differences and psychiatric conditions [22] , [23] , [24] . Previous studies suggest that neurotoxic effects of stress cause negative changes (i.e., a decrease) in GM volumes [18] , [24] . However, positive changes (i.e., an increase) can be observed during improvement after therapeutic intervention [25] , [26] . We predicted that regional GM volumes in the above-mentioned brain areas associated with chronic occupational stress will be negatively correlated with higher burnout severity in medical professionals."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 9,
+      "chunk_id": "defca871-bc7b-4516-82c0-9d8cd1be9da7",
+      "cited_text": "There are several limitations to this study. First, various factors have been reported to influence burnout severity and central nervous system morphology [5] , [6] , [15] , [19] . In particular, the fields of specialization, working hours, and sleep conditions of participants are important when investigating the effect of burnout on regional GM volumes. However, these factors were not controlled in this study, and this could be a source of bias. Thus, our findings should be interpreted cautiously and need to be confirmed by future studies with more detailed designs. Second, the sample size was relatively small for the study of individual differences. Third, only self-reported measures were used to assess the severity of burnout. Moreover, our simplistic categorization of burnout (i.e., emotional exhaustion and depersonalization) limits the interpretation of the findings. Fourth, this study was conducted using a cross-sectional design. Longitudinal studies applying various measurement tools to assess burnout symptoms are needed to strengthen our current findings."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 10,
+      "chunk_id": "5c4dc703-d2ff-4e0b-a5d1-870641bbbfaa",
+      "cited_text": "2. Methods 2.1. Participants A total of 43 nurses in active service were enrolled in this study (32 females, 41 right-handed, age range: 22–39 years, mean ± standard deviation (SD) = 27.2 ± 4.0 years). Participants were recruited via advertising from hospitals in Kyoto. They practiced nursing for at least 1 year. No participants met the criteria for any psychiatric disorder according to the evaluation of experienced psychiatrists using the Structured Clinical Interview for DSM-IV Axis I Disorders (SCID I). In addition, no participants had a history of head trauma, serious medical or surgical illness, or substance abuse. Average IQ was estimated to be 98.0 ± 8.4 using the Japanese Version of the National Adult Reading Test short form [27] ."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 11,
+      "chunk_id": "23bed8a1-f5c0-456a-a6ca-234e76cbfa15",
+      "cited_text": "Burnout severity was assessed using the Japanese version of the Maslach Burnout Inventory [5] , [6] , [9] , [10] , which includes two core dimensions: (1) “emotional exhaustion” and (2) “depersonalization.” The “emotional exhaustion” dimension assesses feelings of being emotionally over-extended and exhausted by one's work (5 items), while the “depersonalization” dimension assesses emotional detachment toward the recipients of one's care (6 items). Higher scores indicate higher levels of emotional exhaustion and depersonalization. In line with previous studies [9] , [10] , the “personal accomplishment” subscale was excluded."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 12,
+      "chunk_id": "fae63bb2-ec0a-4157-bb2a-9526df11ccf1",
+      "cited_text": "3. Results Participants' emotional exhaustion and depersonalization subscale scores ranged from 5 to 24 (mean ± SD = 16.6 ± 4.6) and from 6 to 20 (11.8 ± 3.6), respectively. The results reflected considerable individual differences in burnout severity in our sample. Fig. 1 , Supplementary Fig. S1 and Table 1 present the brain regions for which the GM volumes correlated with the emotional exhaustion subscale scores. Emotional exhaustion scores were negatively correlated with GM volumes in the bilateral vmPFC and left insula. In other words, participants with lower GM volumes in these brain areas showed higher levels of emotional exhaustion."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 13,
+      "chunk_id": "b308a67c-adc2-478e-a98e-3edc8e98d421",
+      "cited_text": "2.3. MRI data acquisition and pre-processing All participants underwent MRI scanning by a 3 T whole-body scanner equipped with an 8-channel phased-array head coil (Trio, Siemens, Erlangen, Germany). The scanning parameters of the T1-weighted three-dimensional magnetization-prepared rapid gradient-echo (3D-MPRAGE) sequence were as follows: TR = 2000 ms, TE = 4.38 ms, TI = 990 ms, FOV = 225 × 240 mm, matrix = 240 × 256, resolution = 0.9375 × 0.9375 × 1.0 mm 3 , and 208 total axial sections without intersection gaps."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 14,
+      "chunk_id": "efb40e48-2f5c-409f-8bc4-356460fe5cac",
+      "cited_text": "MRI data were processed using SPM8 (Wellcome Trust Center for Neuroimaging, London, UK) and the VBM8 toolbox ( http:// dbm.neuro.uni-jena.de/vbm/ ) running on MATLAB (MathWorks, Natick, MA, USA). Briefly, all images were tissue classified and spatially normalized to the same stereotaxic space using the diffeomorphic anatomical registration through exponentiated Lie algebra (DARTEL) algorithm [28] . The voxel values of segmented and normalized GM images were modulated by the Jacobian determinants obtained from non-linear normalization steps. We used the default parameters of the VBM8 toolbox. The resultant GM images were smoothed with a Gaussian kernel of 8 mm full width at half maximum. All further analyses were performed using these images."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 15,
+      "chunk_id": "adac8c2e-8f58-4410-b942-7b2fa5b84759",
+      "cited_text": "2.4. Data analyses To explore the brain regions correlated with levels of emotional exhaustion and depersonalization, we performed multiple regression analysis separately using the general linear model framework in SPM. Age and gender were entered into the model as covariates of no interest. Because the images were modulated for non-linear warping only, intracranial volume was not included as nuisance covariate [21] , [22] . Based on previous neuroimaging studies of burnout and mental stress [e.g., [2] , [15] , [17] , [18] , [19] , we focused on the following regions of interest (ROIs): vmPFC, middle frontal gyrus (MFG), anterior cingulate cortex, insula, amygdala, caudate, putamen, thalamus, and hippocampus. Anatomical masks of these ROIs were made using the Automated Anatomical Labeling atlas [29] in the WFU pickatlas toolbox [30] . The statistical threshold was set at a cluster-level family-wise error (FWE) corrected p < 0.05 for each ROI (at voxel-level, uncorrected p < 0.005), based on previous studies [e.g., [31] , [32] . With respect to brain regions outside these ROIs, the statistical threshold was set at the voxel-level p < 0.05 (FWE corrected), with a minimum cluster extent of 100 contiguous voxels after whole-brain correction for multiple comparisons."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 16,
+      "chunk_id": "3b6996e7-ad3c-48da-b7ae-149675417629",
+      "cited_text": "Fig. 1. Open in a new tab Brain regions significantly correlated with emotional exhaustion. Emotional exhaustion subscale scores were negatively correlated with GM volumes in the bilateral vmPFC and left insula. The statistical threshold was set at cluster-level FWE corrected p < 0.05. Abbreviations: FWE = family-wise error, GM = gray matter, vmPFC = ventromedial prefrontal cortex. Table 1. Brain regions correlated with emotion exhaustion. <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Brain Region",
+            "Coordinates (mm)",
+            "",
+            "",
+            "T",
+            "Cluster"
+          ],
+          [
+            "",
+            "x",
+            "y",
+            "z",
+            "",
+            "(voxels)"
+          ],
+          [
+            "Positive",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "None",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Negative",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "L vmPFC",
+            "−2",
+            "26",
+            "−17",
+            "4.17",
+            "574"
+          ],
+          [
+            "R vmPFC",
+            "2",
+            "58",
+            "−18",
+            "4.20",
+            "485"
+          ],
+          [
+            "L insula",
+            "−33",
+            "17",
+            "−9",
+            "3.74",
+            "393"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 17,
+      "chunk_id": "47cd3168-7da3-4c91-ac4b-bef3bbb0abda",
+      "cited_text": "Open in a new tab p < 0.05, cluster-level FWE corrected (at voxel-level, uncorrected p < 0.005). MNI coordinates and T -values are provided for the local voxel maximum of each respective cluster. Abbreviations: FWE = family-wise error, L = left, MNI = Montreal Neurological Institute, R = right, vmPFC = ventromedial prefrontal cortex. Fig. 2 , Supplementary Fig. S2 and Table 2 present the brain regions for which GM volumes correlated with the depersonalization subscale scores. Depersonalization scores were negatively correlated with GM volumes in the left vmPFC and left thalamus."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 18,
+      "chunk_id": "9ba04237-1483-4a22-899b-869e4201190c",
+      "cited_text": "Fig. 2. Open in a new tab Brain regions significantly correlated with depersonalization. Depersonalization subscale scores were negatively correlated with GM volumes in the left vmPFC and left thalamus. The statistical threshold was set at cluster-level FWE corrected p < 0.05. Abbreviations: FWE = family-wise error, GM = gray matter, vmPFC = ventromedial prefrontal cortex. Table 2. Brain regions correlated with depersonalization. <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Brain Region",
+            "Coordinates (mm)",
+            "",
+            "",
+            "T",
+            "Cluster"
+          ],
+          [
+            "",
+            "x",
+            "y",
+            "z",
+            "",
+            "(voxels)"
+          ],
+          [
+            "Positive",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "None",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Negative",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "L vmPFC",
+            "0",
+            "56",
+            "−18",
+            "3.76",
+            "305"
+          ],
+          [
+            "L thalamus",
+            "−10",
+            "−10",
+            "18",
+            "4.11",
+            "224"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 19,
+      "chunk_id": "191905b4-8108-4c4b-bf45-8056b7097c86",
+      "cited_text": "Our analysis did not identify any brain areas where GM volumes were positively correlated with emotional exhaustion or depersonalization subscale scores. 3.1. Additional analyses We performed further analysis to examine data in greater detail. We further divided the participants according to burnout severity into high and low groups, based on the emotional exhaustion and depersonalization subscale scores. Following this, we compared regional GM volumes between the groups. Using the same threshold in the main analyses as mentioned above, we observed no significant differences in regional GM volumes between the groups. However, when we used a more lenient threshold ( p < 0.005, uncorrected, k = 100), we found that GM volumes in the left vmPFC, left MFG, and left insula were lower in the high emotional exhaustion group than in the low emotional exhaustion group. Moreover, GM volumes in the bilateral vmPFC were lower in the high depersonalization group than in the low depersonalization group. Please see Supplementary Results, Supplementary Tables S1 and S2, and Supplementary Fig. S4 and S5 for details."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 20,
+      "chunk_id": "ad372d51-ffae-424c-b03a-293898fe1111",
+      "cited_text": "Open in a new tab p < 0.05, cluster-level FWE corrected (at voxel-level, uncorrected p < 0.005). MNI coordinates and T -values are provided for the local voxel maximum of each respective cluster. Abbreviations: FWE = family-wise error, L = left, MNI = Montreal Neurological Institute, vmPFC = ventromedial prefrontal cortex. When using a more lenient threshold ( p < 0.005, uncorrected, k = 100), emotional exhaustion scores were negatively correlated with GM volumes in the left MFG. Additionally, depersonalization scores were negatively correlated with GM volumes in the right vmPFC. Please see Supplementary Fig. S3 for details."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 21,
+      "chunk_id": "b6d368d5-aeb4-4081-ba2c-6e0faf7c1c7f",
+      "cited_text": "Keywords: Burnout, Magnetic resonance imaging, Medial prefrontal cortex, Insula, Thalamus 1. Introduction Burnout is the emotional depletion and loss of motivation resulting from chronic emotional and interpersonal work-related stressors [1] , [2] , [3] , [4] , [5] , [6] . Medical professionals are particularly vulnerable to burnout, which may lead to reduced motivation, medical errors, and voluntary absenteeism [7] , [8] , [9] , [10] . Moreover, recurrent stressful interactions with patients are known to cause high emotional exhaustion and depersonalization [10] , [11] , [12] , [13] . To ensure the efficiency of healthcare systems, a better understanding of burnout among medical professionals is needed."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 22,
+      "chunk_id": "20d52434-e6bb-4a47-af85-3b73e163c497",
+      "cited_text": "Supplementary data 1 mmc1.docx (2.7MB,docx) References Ying L., Fu S., Qian X., Sun X. Effects of mental workload on long-latency auditory-evoked-potential, salivary cortisol, and immunoglobulin A. Neurosci. Lett. 2011;491(1):31–34. doi: 10.1016/j.neulet.2011.01.002. [ DOI ] [ PubMed ] [ Google Scholar ] Gavelin H.M., Neely A.S., Dunås T., Eskilsson T., Järvholm L.S., Boraxbekk C.-J. Mental fatigue in stress-related exhaustion disorder: structural brain correlates, clinical characteristics and relations with cognitive functioning. Neuroimage Clin. 2020;27 doi: 10.1016/j.nicl.2020.102337. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Golkar A., Johansson E., Kasahara M., Osika W., Perski A., Savic I., Margulies D. The influence of work-related chronic stress on the regulation of emotion and on functional connectivity in the brain. PLoS One. 2014;9(9):e104550. doi: 10.1371/journal.pone.0104550. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Jovanovic H., Perski A., Berglund H., Savic I. Chronic stress is linked to 5-HT1A receptor changes and functional disintegration of the limbic networks. Neuroimage. 2011;55(3):1178–1188. doi: 10.1016/j.neuroimage.2010.12.060. [ DOI ] [ PubMed ] [ Google Scholar ] C. Maslach Burnout: The Cost of Caring. Prentice Hall Trade: Englewood Cliffs, NJ, USA, 1982. M. Kubo, M. Tao, Burnout among nurses−the relationship between stresses and burnout−. J. Exp. Soc. Psychol. 34 (1994) 33-43. Lai J., Ma S., Wang Y., Cai Z., Hu J., Wei N., Wu J., Du H., Chen T., Li R., Tan H., Kang L., Yao L., Huang M., Wang H., Wang G., Liu Z., Hu S. Factors associated with mental health outcomes among health care workers exposed to coronavirus disease 2019. JAMA Netw. Open. 2020;3(3):e203976. doi: 10.1001/jamanetworkopen.2020.3976. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Durning S.J., Costanzo M., Artino A.R., Jr, Dyrbye L.N., Beckman T.J., Schuwirth L., Holmboe E., Roy M.J., Wittich C.M., Lipner R.S. Functional neuroimaging correlates of burnout among internal medicine residents and faculty members. Front. Psychiatry. 2013;4:131. doi: 10.3389/fpsyt.2013.00131. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Tei S., Becker C., Sugihara G., Kawada R., Fujino J., Sozu T., Murai T., Takahashi H. Sense of meaning in work and risk of burnout among medical professionals. Psychiatry Clin. Neurosci. 2015;69(2):123–124. doi: 10.1111/pcn.12217. [ DOI ] [ PubMed ] [ Google Scholar ] S. Tei, C. Becker, R. Kawada, J. Fujino, K.F. Jankowski, G. Sugihara, T. Murai, H. Takahashi, Can we predict burnout severity from empathy-related brain activity?, Transl. psychiatry 4 (2014) e393. [ DOI ] [ PMC free article ] [ PubMed ] de Andrade A.P.M., Amaro E., Farhat S.C.L., Schvartsman C. Higher burnout scores in paediatric residents are associated with increased brain activity during attentional functional magnetic resonance imaging task. Acta. Paediatr. 2016;105(6):705–713. doi: 10.1111/apa.13371. [ DOI ] [ PubMed ] [ Google Scholar ] Shiwaku H., Doi S., Miyajima M., Matsumoto Y., Fujino J., Hirai N., Jitoku D., Takagi S., Tamura T., Maruo T., Shidei Y., Kobayashi N., Ichihashi M., Noguchi S., Oohashi K., Takeuchi T., Sugihara G., Okada T., Fujiwara T., Takahashi H. Novel brief screening scale, Tokyo Metropolitan Distress Scale for Pandemic (TMDP), for assessing mental and social stress of medical personnel in COVID-19 pandemic. Psychiatry Clin. Neurosci. 2020;24–25 doi: 10.1111/pcn.13168. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 23,
+      "chunk_id": "4971d5f4-9289-473f-ad3a-37b96e06f895",
+      "cited_text": "Matsumoto Y., Fujino J., Shiwaku H., Miyajima M., Doi S., Hirai N., Jitoku D., Takagi S., Tamura T., Maruo T., Shidei Y., Kobayashi N., Ichihashi M., Noguchi S., Oohashi K., Takeuchi T., Sugihara G., Okada T., Fujiwara T., Takahashi H. Factors affecting mental illness and social stress in hospital workers treating COVID-19: Paradoxical distress during pandemic era. J. Psychiatr. Res. 2021;137:298–302. doi: 10.1016/j.jpsychires.2021.03.007. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lou J., Sun Y., Cui Z., Gong L. Common and distinct patterns of gray matter alterations in borderline personality disorder and posttraumatic stress disorder: a dual meta-analysis. Neurosci. Lett. 2021;741:135376. doi: 10.1016/j.neulet.2020.135376. [ DOI ] [ PubMed ] [ Google Scholar ] Chow YeeKong, Masiak J., Mikołajewska E., Mikołajewski D., Wójcik G.M., Wallace B., Eugene A., Olajossy M. Limbic brain structures and burnout—A systematic review. Adv. Med. Sci. 2018;63(1):192–198. doi: 10.1016/j.advms.2017.11.004. [ DOI ] [ PubMed ] [ Google Scholar ] Paquola C., Bennett M.R., Lagopoulos J. Understanding heterogeneity in grey matter research of adults with childhood maltreatment—A meta-analysis and review. Neurosci. Biobehav. Rev. 2016;69:299–312. doi: 10.1016/j.neubiorev.2016.08.011. [ DOI ] [ PubMed ] [ Google Scholar ] Blix E., Perski A., Berglund H., Savic I., Wilke M. Long-term occupational stress is associated with regional reductions in brain tissue volumes. PLoS One. 2013;8(6):e64065. doi: 10.1371/journal.pone.0064065. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] I. Savic, Structural changes of the brain in relation to occupational stress, Cereb. Cortex 25 (2015) 1554-1564. [ DOI ] [ PubMed ] I. Savic, A. Perski, W. Osika, MRI shows that exhaustion syndrome due to chronic occupational stress is associated with partially reversible cerebral changes, Cereb. Cortex 28 (2018) 894-906. [ DOI ] [ PubMed ] Ashburner J., Friston K.J. Voxel-based morphometry—the methods. Neuroimage. 2000;11(6):805–821. doi: 10.1006/nimg.2000.0582. [ DOI ] [ PubMed ] [ Google Scholar ] Fujino J., Yamasaki N., Miyata J., Sasaki H., Matsukawa N., Takemura A., Tei S., Sugihara G., Aso T., Fukuyama H., Takahashi H., Inoue K., Murai T. Anterior cingulate volume predicts response to cognitive behavioral therapy in major depressive disorder. J. Affect. Disord. 2015;174:397–399. doi: 10.1016/j.jad.2014.12.009. [ DOI ] [ PubMed ] [ Google Scholar ] Tanaka Y., Fujino J., Ideno T., Okubo S., Takemura K., Miyata J., Kawada R., Fujimoto S., Kubota M., Sasamoto A., Hirose K., Takeuchi H., Fukuyama H., Murai T., Takahashi H. Are ambiguity aversion and ambiguity intolerance identical?: A neuroeconomics investigation. Front. Psychol. 2014;5:1550. doi: 10.3389/fpsyg.2014.01550. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Pergher V., Demaerel P., Soenen O., Saarela C., Tournoy J., Schoenmakers B., Karrasch M., Van Hulle M.M. Identifying brain changes related to cognitive aging using VBM and visual rating scales. Neuroimage Clin. 2019;22 doi: 10.1016/j.nicl.2019.101697. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Kubota M., Miyata J., Hirao K., Fujiwara H., Kawada R., Fujimoto S., Tanaka Y., Sasamoto A., Sawamoto N., Fukuyama H., Takahashi H., Murai T. Alexithymia and regional gray matter alterations in schizophrenia. Neurosci. Res. 2011;70(2):206–213. doi: 10.1016/j.neures.2011.01.019. [ DOI ] [ PubMed ] [ Google Scholar ] Seminowicz D.A., Shpaner M., Keaser M.L., Krauthamer G.M., Mantegna J., Dumas J.A., Newhouse P.A., Filippi C.G., Keefe F.J., Naylor M.R. Cognitive-behavioral therapy increases prefrontal cortex gray matter in patients with chronic pain. J. Pain. 2013;14(12):1573–1584. doi: 10.1016/j.jpain.2013.07.020. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 24,
+      "chunk_id": "c21afee5-c29a-4ce4-9722-51a9c1a89ea9",
+      "cited_text": "Several functional magnetic resonance imaging (fMRI) studies have shown that the function of several brain areas is associated with burnout severity in medical professionals. For example, de Andrade et al. (2016) reported that the prefrontal cortex activity during the execution of attentional task was positively correlated with high burnout scores in pediatric residents [11] . Moreover, reduced empathy-related brain activity has been found to predict higher burnout severity in nurses [10] . In addition to influencing brain function, various types of stress are known to influence regional brain structural volumes [14] , [15] , [16] . Recent studies have revealed that chronic stress is significantly associated with gray matter (GM) volumes in multiple brain areas [15] , [17] , [18] , [19] , such as the ventromedial prefrontal cortex (vmPFC), insula, and caudate. Savic et al. (2015) found a significant thinning of the mesial frontal cortex in occupationally stressed subjects compared to healthy controls [18] . Moreover, a recent study found that patients with high levels of mental fatigue had smaller caudate and putamen volumes compared to those with low-moderate levels of mental fatigue [2] . These findings suggest that burnout severity is associated with individual differences in regional GM volumes in medical professionals. Investigation of this issue can add to our understanding of the underlying neural mechanisms of burnout in this population and may provide helpful information for the development of effective interventions. However, to the best of our knowledge, no study has directly investigated the relationship between the regional GM volumes and burnout severity in medical professionals."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 25,
+      "chunk_id": "bd7e7cc0-2744-4738-a176-f7f21b9618af",
+      "cited_text": "Interestingly, the GM volume in the left insula was also significantly associated with emotional exhaustion. The insula is known to be involved in olfaction, gustation, somatosensory, and in the processing of negative emotions [41] , [42] , [43] , [44] , [45] , [46] , [47] , [48] . The left insula, which was specifically analyzed in this paper, is known to play an essential role in executive set-switching and language attainment [49] , [50] , which is crucial in complex medical situations. Moreover, a previous study has showed that lower activity in the insula during empathy was associated with a higher severity of emotional exhaustion in medical professionals [10] . This suggests that medical professionals who struggle to identify their own emotional reactions experience stronger emotional dissonance, emotional exhaustion, and burnout. Similar to previous studies, our findings suggest that the insula plays a key role in the individual differences in burnout severity among medical professionals."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 26,
+      "chunk_id": "c11430a8-14ac-4c4b-9303-136b5192584c",
+      "cited_text": "Hoexter M.Q., de Souza Duran F.L., D'alcante C.C., Dougherty D.D., Shavitt R.G., Lopes A.C., Diniz J.B., Deckersbach T., Batistuzzo M.C., Bressan R.A. Gray matter volumes in obsessive-compulsive disorder before and after fluoxetine or cognitive-behavior therapy: a randomized clinical trial. Neuropsychopharmacology. 2012;37:734–745. doi: 10.1038/npp.2011.250. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Matsuoka K., Uno M., Kasai K., Koyama K., Kim Y. Estimation of premorbid IQ in individuals with Alzheimer's disease using Japanese ideographic script (Kanji) compound words: Japanese version of National Adult Reading Test. Psychiatry Clin. Neurosci. 2006;60:332–339. doi: 10.1111/j.1440-1819.2006.01510.x. [ DOI ] [ PubMed ] [ Google Scholar ] Ashburner J. A fast diffeomorphic image registration algorithm. Neuroimage. 2007;38(1):95–113. doi: 10.1016/j.neuroimage.2007.07.007. [ DOI ] [ PubMed ] [ Google Scholar ] Tzourio-Mazoyer N., Landeau B., Papathanassiou D., Crivello F., Etard O., Delcroix N., Mazoyer B., Joliot M. Automated anatomical labeling of activations in SPM using a macroscopic anatomical parcellation of the MNI MRI single-subject brain. Neuroimage. 2002;15(1):273–289. doi: 10.1006/nimg.2001.0978. [ DOI ] [ PubMed ] [ Google Scholar ] Maldjian J.A., Laurienti P.J., Kraft R.A., Burdette J.H. An automated method for neuroanatomic and cytoarchitectonic atlas-based interrogation of fMRI data sets. Neuroimage. 2003;19(3):1233–1239. doi: 10.1016/s1053-8119(03)00169-1. [ DOI ] [ PubMed ] [ Google Scholar ] Fujino J., Kawada R., Tsurumi K., Takeuchi H., Murao T., Takemura A., Tei S., Murai T., Takahashi H. An fMRI study of decision-making under sunk costs in gambling disorder. Eur. Neuropsychopharmacol. 2018;28(12):1371–1381. doi: 10.1016/j.euroneuro.2018.09.006. [ DOI ] [ PubMed ] [ Google Scholar ] Liu S., Li L., Liu Z., Guo X. Long-term Tai Chi experience promotes emotional stability and slows gray matter atrophy for elders. Front. Psychol. 2019;10:91. doi: 10.3389/fpsyg.2019.00091. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Admon R., Leykin D., Lubin G., Engert V., Andrews J., Pruessner J., Hendler T. Stress-induced reduction in hippocampal volume and connectivity with the ventromedial prefrontal cortex are related to maladaptive responses to stressful military service. Hum. Brain Mapp. 2013;34(11):2808–2816. doi: 10.1002/hbm.22100. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sinha R., Lacadie C.M., Constable R.T., Seo D. Dynamic neural activity during stress signals resilient coping. Proc. Natl. Acad. Sci. USA. 2016;113(31):8837–8842. doi: 10.1073/pnas.1600965113. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Suzuki Y., Tanaka S.C. Functions of the ventromedial prefrontal cortex in emotion regulation under stress. Sci. Rep. 2021;11:18225. doi: 10.1038/s41598-021-97751-0. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Carrion V.G., Weems C.F., Watson C., Eliez S., Menon V., Reiss A.L. Converging evidence for abnormalities of the prefrontal cortex and evaluation of midsagittal structures in pediatric posttraumatic stress disorder: an MRI study. Psychiatry Res. Neuroimaging. 2009;172(3):226–234. doi: 10.1016/j.pscychresns.2008.07.008. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Keding T.J., Herringa R.J. Abnormal structure of fear circuitry in pediatric post-traumatic stress disorder. Neuropsychopharmacology. 2015;40(3):537–545. doi: 10.1038/npp.2014.239. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Morey R.A., Haswell C.C., Hooper S.R., De Bellis M.D. Amygdala, hippocampus, and ventral medial prefrontal cortex volumes differ in maltreated youth with and without chronic posttraumatic stress disorder. Neuropsychopharmacology. 2016;41(3):791–801. doi: 10.1038/npp.2015.205. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 27,
+      "chunk_id": "d1c1dd79-3afe-4bcf-a1d5-48411026b4ba",
+      "cited_text": "4. Discussion In the present study, we investigated the structural brain correlates of burnout severity in medical professionals using the VBM technique. These results can provide significant insights into the neurobiological mechanisms of burnout in medical professionals. Our results revealed that the GM volume of the vmPFC was negatively correlated with both emotional exhaustion and depersonalization scores. The vmPFC is a key region in the modulation of stress-related stimuli [33] , [34] , [35] . Previous studies of patients with post-traumatic stress disorder [36] , [37] , [38] have repeatedly found alterations in this brain region. Similarly, Savic et al. (2015) reported that the mPFC was significantly thinner in occupationally stressed subjects compared with the controls, and proposed that cerebral changes occur not only in response to the exposure to extreme and life threatening situations but also as a consequence of accumulated everyday stress [18] . Since this study was cross-sectional, it is difficult to say whether the detected associations represent neurotoxic effects of occupational stress or a pre-existing condition that may have rendered the brain more vulnerable to the effects of stress responses. Furthermore, some sources of stress can contribute to eustress, which is a level of stress that enhances performance in medical professionals [39] , [40] . Our results may also partly reflect compensatory neuroanatomical changes associated with coping responses of an individual. Nevertheless, our results conform to previous studies and highlight that the vmPFC is crucial for studying the mechanisms of burnout."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 28,
+      "chunk_id": "fa08b2fe-4597-4384-990b-6752af259ead",
+      "cited_text": "Silva E., Aguiar J., Reis L.P., Sá J.O.e., Gonçalves J., Carvalho V. Stress among Portuguese medical students: the eustress solution. J. Med. Syst. 2020;44(2) doi: 10.1007/s10916-019-1520-1. [ DOI ] [ PubMed ] [ Google Scholar ] Gibbons C. Stress, coping and burn-out in nursing students. Int. J. Nurs. Stud. 2010;47(10):1299–1309. doi: 10.1016/j.ijnurstu.2010.02.015. [ DOI ] [ PubMed ] [ Google Scholar ] Chang L.J., Yarkoni T., Khaw M.W., Sanfey A.G. Decoding the role of the insula in human cognition: functional parcellation and large-scale reverse inference. Cereb. Cortex. 2012;23:739–749. doi: 10.1093/cercor/bhs065. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hama T., Koeda M., Ikeda Y., Tateno A., Kawara T., Suzuki H., Okubo Y. Bupropion increases cerebral activation in auditory affective processing: a randomized controlled fMRI study. Neurosci. Lett. 2021;749 doi: 10.1016/j.neulet.2021.135716. [ DOI ] [ PubMed ] [ Google Scholar ] Fujino J., Yamasaki N., Miyata J., Kawada R., Sasaki H., Matsukawa N., Takemura A., Ono M., Tei S., Takahashi H., Aso T., Fukuyama H., Murai T. Altered brain response to others pain in major depressive disorder. J. Affect. Disord. 2014;165:170–175. doi: 10.1016/j.jad.2014.04.058. [ DOI ] [ PubMed ] [ Google Scholar ] Uddin L.Q., Nomi J.S., Hébert-Seropian B., Ghaziri J., Boucher O. Structure and function of the human insula. J. Clin. Neurophysiol. 2017;34:300. doi: 10.1097/WNP.0000000000000377. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Fujino J., Fujimoto S., Kodaka F., Camerer C.F., Kawada R., Tsurumi K., Tei S., Isobe M., Miyata J., Sugihara G., Yamada M., Fukuyama H., Murai T., Takahashi H. Neural mechanisms and personality correlates of the sunk cost effect. Sci. Rep. 2016;6:33171. doi: 10.1038/srep33171. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lamm C., Decety J., Singer T. Meta-analytic evidence for common and distinct neural networks associated with directly experienced pain and empathy for pain. Neuroimage. 2011;54(3):2492–2502. doi: 10.1016/j.neuroimage.2010.10.014. [ DOI ] [ PubMed ] [ Google Scholar ] Tei S., Kauppi J.-P., Jankowski K.F., Fujino J., Monti R.P., Tohka J., Abe N., Murai T., Takahashi H., Hari R. Brain and behavioral alterations in subjects with social anxiety dominated by empathic embarrassment. Proc. Natl. Acad. Sci. USA. 2020;117(8):4385–4391. doi: 10.1073/pnas.1918081117. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Vetter N.C., Buse J., Backhausen L.L., Rubia K., Smolka M.N., Roessner V. Anterior insula hyperactivation in ADHD when faced with distracting negative stimuli. Hum. Brain Mapp. 2018;39(7):2972–2986. doi: 10.1002/hbm.24053. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Varjačić A., Mantini D., Levenstein J., Slavkova E.D., Demeyere N., Gillebert C.R. The role of left insula in executive set-switching: Lesion evidence from an acute stroke cohort. Cortex. 2018;107:92–101. doi: 10.1016/j.cortex.2017.11.009. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Chee M.W.L., Soon C.S., Lee H.L., Pallier C. Left insula activation: a marker for language attainment in bilinguals. Proc. Natl. Acad. Sci. USA. 2004;101(42):15265–15270. doi: 10.1073/pnas.0403703101. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rikhye R.V., Wimmer R.D., Halassa M.M. Toward an integrative theory of thalamic function. Annu. Rev. Neurosci. 2018;41(1):163–183. doi: 10.1146/annurev-neuro-080317-062144. [ DOI ] [ PubMed ] [ Google Scholar ] Yin Y., Jin C., Hu X., Duan L., Li Z., Song M., Chen H., Feng B., Jiang T., Jin H. Altered resting-state functional connectivity of thalamus in earthquake-induced posttraumatic stress disorder: a functional magnetic resonance imaging study. Brain Res. 2011;1411:98–107. doi: 10.1016/j.brainres.2011.07.016. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 29,
+      "chunk_id": "25876337-b2b4-42a0-b889-c2e66d92b275",
+      "cited_text": "We also found that the GM volume in the left thalamus was significantly associated with depersonalization scores. The thalamus has many functions, acting as a sensory hub between other subcortical nuclei and the cortices as well as contributing to sleep and wakefulness, awareness, motor control, and cognition [51] , [52] , [53] . Abnormalities in thalamic functioning are thought to contribute to dysregulation of sensory filtering, circadian rhythms, alertness, and consciousness [51] , [52] , [53] . A previous animal study revealed that severe stress induces atrophy of the thalamus [54] . Furthermore, Gavelin et al. (2017) found that the activation of the left side of thalamus, identified in this study, was increased after a training in participants suffering from stress-related exhaustion [55] . Combined with the findings of previous studies, our results may provide useful information for developing effective interventions for burnout."
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 30,
+      "chunk_id": "ef6e8028-f0d7-43cd-ae58-d87bd9f01b60",
+      "cited_text": "Yoshii T. The role of the thalamus in post-traumatic stress disorder. Int. J. Mol. Sci. 2021;22:1730. doi: 10.3390/ijms22041730. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Yoshii T., Oishi N., Ikoma K., Nishimura I., Sakai Y., Matsuda K., Yamada S., Tanaka M., Kawata M., Narumoto J., Fukui K. Brain atrophy in the visual cortex and thalamus induced by severe stress in animal model. Sci. Rep. 2017;7:12731. doi: 10.1038/s41598-017-12917-z. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Gavelin H.M., Neely A.S., Andersson M., Eskilsson T., Järvholm L.S., Boraxbekk C.-J. Neural activation in stress-related exhaustion: cross-sectional observations and interventional effects. Psychiatry Res. Neuroimag. 2017;269:17–25. doi: 10.1016/j.pscychresns.2017.08.008. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "a49f7753-143b-43fa-a005-d78239990982",
+      "citation_number": 31,
+      "chunk_id": "7ef35741-3abb-42e4-a70e-d901d0472edb",
+      "cited_text": "Since the outbreak of the COVID-19 pandemic [7] , [11] , [12] , medical professionals have faced even greater stress. We hope that our findings will contribute to a better understanding of the mechanisms of burnout and offer useful insights for developing effective interventions to manage stress and burnout. 5. Role of the funding source This work was supported by grants-in-aid for scientific research A (24243061), Young Scientists (20 K16654), Scientific Research C (21 K07544) and on Innovative Areas (23120009), from the Ministry of Education, Culture, Sports, Science and Technology of Japan (MEXT). These agencies had no further role in the study design, the collection, analysis, and interpretation of data, the writing of the report, or in the decision to submit the paper for publication."
+    }
+  ]
+}

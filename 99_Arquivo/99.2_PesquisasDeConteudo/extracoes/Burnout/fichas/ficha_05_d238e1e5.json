@@ -1,0 +1,469 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Fischer R, Mattos P, Teixeira C, Ganzerla DS (also listed as Sganzerla in Author Contributions), Rosa RG, Bozza FA [1-4].\n- **Exact Full Title:** Association of Burnout With Depression and Anxiety in Critical Care Clinicians in Brazil [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *JAMA Network Open*, 2020 Dec 23;3(12):e2030898. doi: 10.1001/jamanetworkopen.2020.30898; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7758805/ (PMCID: PMC7758805; PMID: 33355676) [1, 5-7].\n- **Study Design:** Secondary cross-sectional study using baseline data from a cluster-randomized crossover clinical trial (the ICU Visits Study, conducted April 2017–July 2018; data analyzed December 27, 2019–October 10, 2020) [8-10].\n- **Population / Sample:** **N = 715** intensive care unit (ICU) clinicians (out of 959 assessed for eligibility) across 36 mixed medical-surgical ICUs in Brazil (19 public hospitals [53%] and 17 private nonprofit hospitals [47%]; median [IQR] ICU beds: 13.5 [10–18]) [8, 10, 11]. Median (IQR) age was **34.8 (30.2–39.3) years**; **520 (72.7%) women** and **195 (27.3%) men** [11, 12]. Occupational breakdown: 96 physicians (13.4%), 159 nurses (22.2%), 358 nurse technicians (50.1%), and 102 physiotherapists (14.3%) working at least 20 hours per week (median [IQR] workload: 40 [36–60] h/wk; median [IQR] ICU experience: 5.2 [2.1–10.0] years) [8, 10-13].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Instruments Measured:**\n  - **Burnout:** Assessed via the Brazilian Portuguese version of the Maslach Burnout Inventory (MBI; 0 = never to 6 = every day, higher scores indicating greater burnout), capturing Emotional Exhaustion (EE), Depersonalization (DP), and Personal Accomplishment (PA) [8, 14].\n  - **Depression and Anxiety:** Assessed via the Brazilian version of the Hospital Anxiety and Depression Scale (HADS; 0 = best to 3 = worst, higher scores indicating worse symptoms) [8, 14].\n  - **Reliability:** McDonald's \\\\(\\omega\\\\) exceeded 0.70 across all scales [14].\n  - **Biomarkers / Brain ROIs / Physiological Parameters / Experimental Tasks:** None measured [8, 14].\n- **Descriptive Symptom Levels & Clinical Thresholds:**\n  - Mean (SD) MBI scores were 1.84 (1.18) for EE, 0.98 (1.03) for DP, and 5.05 (0.87) for PA [13, 15].\n  - Mean (SD) HADS scores were 0.54 (0.40) for depression and 0.70 (0.45) for anxiety [13, 15].\n  - Participants exceeding clinical/dimension cutoffs: anxiety symptoms (HADS > 7) in 134 (18.7%); depression symptoms (HADS > 7) in 80 (11.2%); emotional exhaustion (MBI > 13) in 125 (17.5%); depersonalization (MBI > 10) in 120 (16.8%); and low personal accomplishment (MBI < 33) in 107 (15.0%) [12, 16].\n- **Confirmatory Factor Analysis (CFA) Findings (DWLS Estimator):**\n  - Across 10 tested models (M1–M10), any model combining core burnout dimensions (EE and DP) with anxiety, depression, or both (e.g., M1, M3, M5, M6) fit worse than models separating burnout from anxiety and depression [15, 17-19].\n  - The **5-factor model (M10)**—separating EE, DP, PA, Anxiety, and Depression—achieved the best overall fit (robust \\\\(\\chi^2 = 991.52\\\\), \\\\(df = 584\\\\), CFI = 0.99, TLI = 0.989, RMSEA = 0.021 [95% CI, 0.017–0.025], SRMR = 0.047) [15, 19, 20].\n  - **Latent Variable Intercorrelations (Table 3):** EE and DP correlated more strongly with each other (\\\\(r = 0.68\\\\)) than with Anxiety (EE–Anxiety \\\\(r = 0.62\\\\); DP–Anxiety \\\\(r = 0.55\\\\)) or Depression (EE–Depression \\\\(r = 0.59\\\\); DP–Depression \\\\(r = 0.55\\\\)), with correlation differences (\\\\(\\Delta r\\\\)) ranging from 0.02 to 0.13 [15, 21]. Anxiety and Depression correlated strongly with each other (\\\\(r = 0.85\\\\)) [21]. PA correlated negatively with EE (\\\\(r = -0.41\\\\)), DP (\\\\(r = -0.39\\\\)), Anxiety (\\\\(r = -0.40\\\\)), and Depression (\\\\(r = -0.51\\\\)) [21].\n  - *(Note: Multigroup invariance testing across professions was described in Methods [20], but specific invariance results were not reported in Results.)*\n- **Exploratory Graph Analysis (EGA) Findings (EBIC GLASSO + Walktrap, 1,000 Bootstraps):**\n  - EGA identified **3 distinct network clusters**: Cluster 1 combined HADS anxiety and depression items; Cluster 2 contained MBI personal accomplishment items; and Cluster 3 combined MBI emotional exhaustion and depersonalization items [13, 22].\n  - Across 1,000 bootstrap samples, the 3-cluster solution emerged in **625 samples (62.5%)**, whereas a 4-cluster solution (further separating EE and DP) emerged in **281 samples (28.1%)** [13, 22].\n  - A solution assigning burnout and depression items to the same cluster **never emerged** (0/1,000 bootstrap samples) [22].\n- **Core Screening Indicators:**\n  - Convergent factor loadings (M10) and network degree centrality (EBIC GLASSO) identified 3 central items: **Burnout item 8** (\"Feel burned out from work\": \\\\(\\lambda = 0.77\\\\), degree centrality = 1.29), **Anxiety item 5** (\"Worrying thoughts go through mind\": \\\\(\\lambda = 0.69\\\\), degree centrality = 1.10), and **Depression item 6** (\"Cheerful\" [reverse-scored]: \\\\(\\lambda = 0.60\\\\), degree centrality = 0.97) [13, 21, 23]. Network centrality indicators correlated \\\\(r = 0.86\\\\) with \\\\(R^2\\\\) values and \\\\(r = 0.87\\\\) with M10 standardized factor loadings [23].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Conceptualization & Dimensionality of Burnout:** Burnout is classified by the World Health Organization (ICD-10) as an occupational syndrome resulting from unresolved chronic workplace stress [24, 25]. Maslach and Jackson (1981) and Maslach, Schaufeli, and Leiter (2001) defined its three dimensions: emotional exhaustion, depersonalization/cynicism, and lack of personal accomplishment [24, 25]. Walkey and Green (1992) and Poghosyan et al. (2009) demonstrated empirical distinctiveness among these three components, with emotional exhaustion and depersonalization forming the core of burnout [24, 25].\n- **Burnout–Depression/Anxiety Overlap Debate:** Bianchi, Schonfeld, and Laurent (2015) and Schonfeld, Verkuilen, and Bianchi (2019) reviewed the correlation and potential overlap between burnout and depression [25, 26]. A systematic review by Rotenstein et al. (2018) noted that study heterogeneity prevented reliable examination of comorbidities [25, 26]. A meta-analysis by Koutsimani, Montgomery, and Georganta (2019) found moderate-to-high correlations between emotional exhaustion and depression, with lower-quality studies reporting higher correlations [25, 26].\n- **Clinical, Occupational, and Diagnostic Implications:** Moss et al. (2016) and Pastores et al. (2019) linked burnout to increased medical errors, higher healthcare practitioner costs, and long-term adverse health outcomes [24, 25]. Papazian, Sylvestre, and Herridge (2018) highlighted that ICU clinicians face high stress and burnout risks with potential consequences for patient safety and outcomes, advocating regular testing [24, 25, 27]. Oquendo, Bernstein, and Mayer (2019) cautioned that labeling clinician distress as burnout may be less stigmatizing than major depressive disorder (MDD) but risks preventing or delaying appropriate MDD treatment, leading to misdiagnosis and potentially harmful interventions [25, 26, 28]. West et al. (2009) supported single-item measures of emotional exhaustion and depersonalization for brief screening in medical professionals [23, 29].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Burnout is classified as an occupational syndrome resulting from chronic workplace stress that remains unresolved [24]. It comprises three distinct dimensions: **emotional exhaustion** (the core stress dimension involving exhaustion and depleted emotional and physical resources), **depersonalization or cynicism** (the interpersonal component involving negativity, callousness, and detachment as behavioral reactions to occupational stress), and **lack of personal accomplishment** (self-evaluation of reduced efficacy and sense of accomplishment) [24]. Empirical analyses confirm that emotional exhaustion and depersonalization form the core of burnout and are statistically distinct from clinical depression and anxiety [13, 15, 22, 24].\n- **2. Associated or Derived Emotions:** Burnout co-occurs with anxiety and depression symptoms, showing moderate-to-high latent correlations between core burnout dimensions (EE and DP) and anxiety (\\\\(r = 0.62\\\\) and \\\\(r = 0.55\\\\)) as well as depression (\\\\(r = 0.59\\\\) and \\\\(r = 0.55\\\\)), while personal accomplishment correlates negatively with anxiety (\\\\(r = -0.40\\\\)) and depression (\\\\(r = -0.51\\\\)) [15, 21]. Specific MBI items also capture feeling frustrated by the job and worrying that the job is hardening one emotionally [21].\n- **3. Phenomenology & Subjective Pain:** Subjective experiences measured in the burnout construct include feeling emotionally drained from work, used up at the end of the workday, fatigued when getting up, at the end of one's rope, frustrated by the job, and burned out from work, alongside worrying that work is causing emotional hardening [21, 24].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** The personal accomplishment dimension reflects a cognitive self-evaluation of reduced efficacy and diminished sense of accomplishment [24]. Additionally, specific items reflect attributions of blame (feeling that patients blame clinicians for problems) and, within co-occurring anxiety, persistent worrying thoughts going through the mind [21, 23].\n- **7. Compensatory Behavioral Patterns:** Depersonalization/cynicism represents behavioral reactions to occupational stress characterized by negativity, callousness, and interpersonal detachment, manifested in treating patients as impersonal objects, becoming more callous toward people, and not really caring what happens to patients [21, 24].\n- **10. Main Triggers:** Real-world triggers identified in the source include chronic unresolved workplace stress [24], high-stress ICU clinical environments [24, 27], high weekly workloads (median 40 h/wk, IQR 36–60 h/wk) and patient care loads [11, 12], stress and emotional drain from working directly with people/patients [21], and increased ICU demands associated with the COVID-19 pandemic [28].\n- **11. Possible Systemic Origins:** Systemic and occupational factors include working in medical-surgical ICUs (both public and private nonprofit hospitals) with restricted visiting hours (<4.5 hours/day), specific clinical roles (physicians, nurses, nurse technicians, physiotherapists), and the middle-income sociocultural context of Brazil [8, 10, 12, 30].\n- **17. Typical Relational Consequences:** Burnout involves interpersonal detachment, negativity, and callousness toward patients and people (e.g., treating patients as impersonal objects, feeling patients blame them for problems), and is associated with increased medical errors and adverse effects on patient safety and clinical outcomes [21, 24, 28].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biological biomarkers were investigated [8, 14]. Psychometrically, burnout is empirically distinct from—yet positively correlated with—clinical symptoms of anxiety and depression [13, 15, 21, 22]. Secondary literature cited in the source also associates burnout with increased medical errors, practitioner costs, long-term adverse health outcomes, and the clinical risk of misdiagnosing or delaying treatment for major depressive disorder (MDD) when distress is attributed solely to burnout [24, 28].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Secondary / Exploratory Analysis:** Data were extracted from a randomized clinical trial (the ICU Visits Study) not primarily designed to assess associations among burnout, depression, and anxiety symptoms in ICU clinicians; therefore, findings should be considered exploratory [30].\n2. **Sociocultural Generalizability:** Although the sample of ICUs and clinicians was relatively large, conclusions may be limited to the middle-income sociocultural context (Brazil) in which the study was conducted, and different results may emerge in other sociocultural settings [30].\n3. **Self-Report Bias & Missing Data:** All outcomes were collected via self-administered questionnaires rather than face-to-face interviews or independent assessments by trained clinicians, which may have produced a higher proportion of missing MBI and HADS values [14, 30].\n4. **Statistical & Cutoff Sensitivity:** While the theory-driven 5-factor CFA provided the best fit, exploratory EGA favored a more parsimonious 3-cluster solution, indicating that different statistical techniques and cutoff criteria could lead to different conclusions [30].\n5. **Need for Replication:** Findings require replication in new samples using different instruments and a broader variety of statistical techniques [30].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 4, 6, 8, 9, 12, 13, 14, 15, 16, 18, 19, 20`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Occupational Burnout\nADDITIONAL SCOPE: Foco: Burnout ocupacional em público geral e trabalhadores.\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "7f8f8003-45b4-491e-8fb7-13a07b3d4913",
+  "sources_used": [
+    "d238e1e5-63c8-4105-9cf2-eed1ef164432"
+  ],
+  "citations": {
+    "1": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "2": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "3": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "4": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "5": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "6": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "7": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "8": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "9": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "10": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "11": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "12": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "13": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "14": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "15": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "16": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "17": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "18": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "19": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "20": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "21": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "22": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "23": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "24": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "25": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "26": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "27": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "28": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "29": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+    "30": "d238e1e5-63c8-4105-9cf2-eed1ef164432"
+  },
+  "references": [
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 1,
+      "chunk_id": "1f675f88-b3ac-4630-94e3-cb8c7e3e5dab",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice JAMA Netw Open . 2020 Dec 23;3(12):e2030898. doi: 10.1001/jamanetworkopen.2020.30898 Search in PMC Search in PubMed View in NLM Catalog Add to search Association of Burnout With Depression and Anxiety in Critical Care Clinicians in Brazil Ronald Fischer Ronald Fischer, PhD 1 Institute D'Or for Research and Teaching, Rio de Janeiro, Brazil 2 Victoria University of Wellington, School of Psychology, Wellington, New Zealand Find articles by Ronald Fischer 1, 2, ✉"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 2,
+      "chunk_id": "183c00a7-7577-433f-a846-4860d7d8d7e2",
+      "cited_text": ", Paulo Mattos Paulo Mattos, MD, PhD 3 Instituto D'Or de Pesquisa e Ensino, Rio de Janeiro, Brazil Find articles by Paulo Mattos 3 , Cassiano Teixeira Cassiano Teixeira, MD, PhD 4 Universidade Federal de Ciências da Saúde de Porto Alegre, Porto Alegre, Brazil Find articles by Cassiano Teixeira 4 , Daniel S Ganzerla Daniel S Ganzerla, MD, PhD 5 Intensive Care Unit, Hospital Moinhos de Vento, Porto Alegre, Brazil Find articles by Daniel S Ganzerla 5 , Regis Goulart Rosa Regis Goulart Rosa, MD, PhD 5 Intensive Care Unit, Hospital Moinhos de Vento, Porto Alegre, Brazil"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 3,
+      "chunk_id": "791228f7-cc48-4992-8d2b-56b6b8ccaeae",
+      "cited_text": "Find articles by Regis Goulart Rosa 5 , Fernando A Bozza Fernando A Bozza, MD, PhD 6 Department of Critical Care, Instituto D'Or de Pesquisa e Ensino, Rio de Janeiro, Brazil 7 Oswaldo Cruz Foundation, Rio de Janeiro, Brazil Find articles by Fernando A Bozza 6, 7 Author information Article notes Copyright and License information 1 Institute D'Or for Research and Teaching, Rio de Janeiro, Brazil 2 Victoria University of Wellington, School of Psychology, Wellington, New Zealand 3 Instituto D'Or de Pesquisa e Ensino, Rio de Janeiro, Brazil 4"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 4,
+      "chunk_id": "bc43d05a-d55d-40a0-a3f1-dc4090384eb7",
+      "cited_text": "Critical revision of the manuscript for important intellectual content: Mattos, Teixeira, Sganzerla, Rosa, Bozza. Statistical analysis: Fischer, Sganzerla. Obtained funding: Rosa. Administrative, technical, or material support: Teixeira, Sganzerla, Rosa. Supervision: Mattos, Sganzerla, Rosa, Bozza. Conflict of Interest Disclosures: Dr Mattos reported receiving personal fees from Shire/Takeda outside the submitted work. No other disclosures were reported. Funding/Support: This study was funded by the Brazilian Ministry of Health through the Brazilian Unified Health System Institutional Development Program."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 5,
+      "chunk_id": "cc050604-341d-4b4e-88d6-b8a0d3389f69",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC7758805/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 6,
+      "chunk_id": "11e2cc8e-38d9-480b-b406-84052f400d84",
+      "cited_text": "Universidade Federal de Ciências da Saúde de Porto Alegre, Porto Alegre, Brazil 5 Intensive Care Unit, Hospital Moinhos de Vento, Porto Alegre, Brazil 6 Department of Critical Care, Instituto D'Or de Pesquisa e Ensino, Rio de Janeiro, Brazil 7 Oswaldo Cruz Foundation, Rio de Janeiro, Brazil Accepted for Publication: October 30, 2020. Published: December 23, 2020. doi: 10.1001/jamanetworkopen.2020.30898 Open Access: This is an open access article distributed under the terms of the CC-BY License . © 2020 Fischer R et al. JAMA Network Open . ✉"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 7,
+      "chunk_id": "ec6c0d1e-aee2-4325-92cc-eaf1135c7a9b",
+      "cited_text": "PMCID: PMC7758805 PMID: 33355676 Key Points Question Is burnout empirically distinct from depression and anxiety in intensive care unit clinicians? Findings This cross-sectional study used baseline data from a randomized clinical trial of 715 clinicians and found that burnout was statistically distinct from anxiety and depression using both latent variable and exploratory graph analysis. Core indicators of value for inclusion in short screening instruments were identified. Meaning These findings suggest that health professionals at high risk of stress need to be screened for both burnout and clinical symptoms, such as anxiety and depression, to provide timely and efficient treatment."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 8,
+      "chunk_id": "88cdacab-7c9d-4742-ac2e-4f372576ad7a",
+      "cited_text": "Design, Setting, and Participants This cross-sectional study used baseline data from the ICU Visits Study, a cluster-randomized crossover clinical trial conducted from April 2017 to July 2018 in 36 mixed public and private nonprofit ICUs in Brazil. ICU clinicians, including day-shift physicians, nurses, nurse technicians, and physiotherapists working in an ICU at least 20 hours per week, were enrolled. Data were analyzed from December 27, 2019, to October 10, 2020. Main Outcomes and Measures The main outcome measures were burnout, depression, and anxiety measured with the Maslach Burnout Inventory (MBI; range, 0-6, with high scores indicating more burnout) and the Hospital Depression and Anxiety Scale (HADS; range, 0-3, with higher scores indicating more depression or anxiety). Internal consistencies were satisfactory."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 9,
+      "chunk_id": "37f606a5-769a-4437-9fb3-e2a8a0f78781",
+      "cited_text": "The objective of our study is to empirically differentiate among depression, anxiety, and burnout in a representative sample of ICU clinicians, using appropriate statistical techniques and sufficient sample sizes to overcome noted problems with previous studies. Methods Study Design We performed a subanalysis of baseline data from the ICU Visits Study, 14 , 15 a cluster-randomized crossover clinical trial designed to assess the effects of a flexible ICU visiting policy on outcomes for patients, family members, and ICU clinicians. Details of trial rationale and methods have been reported previously. 14 The ICU Visits study was conducted from April 2017 to July 2018 in 36 mixed Brazilian ICUs after approval by institutional review boards of all centers. All participating ICU clinicians provided written informed consent for study participation. The secondary analysis of data used in this cross-sectional study was covered by the original institutional review board protocol of all participating centers. Data were analyzed from December 27, 2019, to October 10, 2020."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 10,
+      "chunk_id": "181d933a-25d2-4d55-82bc-1b1902e5f70b",
+      "cited_text": "In this secondary cross-sectional study, we assessed the overlap of burnout, depressive, and anxiety symptoms among ICU clinicians using confirmatory factor analysis (CFA) and exploratory graph analysis (EGA). 16 , 17 , 18 , 19 Population At the cluster level, medical-surgical ICUs from 36 hospitals in Brazil with 6 or more beds and restricted visiting hours (ie, <4.5 hours per day), including 19 public hospitals (53%) and 17 private nonprofit hospitals (47%), were enrolled. The median (interquartile range [IQR]) number of ICU beds was 13.5 (10-18) beds. At the participant level, we enrolled day-shift physicians, nurses, nurse technicians, and physiotherapists. ICU clinicians working less than 20 hours per week, planning to take a leave of absence (ie, >15 days), and those with missing values for burnout, anxiety, or depression outcomes were excluded. Details regarding exclusions are shown in Figure 1 ."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 11,
+      "chunk_id": "1ebce0a5-ddf8-4908-94ec-385720f0a4fb",
+      "cited_text": "Results Participants A total of 959 clinicians were assessed for eligibility ( Figure 1 ). After excluding possible participants not meeting the inclusion criteria, 715 ICU clinicians were included in the present analysis, including 96 physicians (13.4%), 159 nurses (22.2%), 358 nurse technicians (50.1%), and 102 physiotherapists (14.3%). Table 1 summarizes the characteristics of the study population. Median (IQR) age was 34.8 (30.2-39.3) years, and 520 (72.7%) were women. The median (IQR) number of years of experience in ICU work was 5.2 (2.1-10.0) years, and median (IQR) working hours per week was 40 (36-60) hours."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 12,
+      "chunk_id": "7c14f927-356a-4921-be1a-bc3694ffaf12",
+      "cited_text": "Table 1. Participant Demographic Characteristics. <cited_table>",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Characteristic",
+            "No. (%) (N = 715)"
+          ],
+          [
+            "Age, median (IQR), y",
+            "34.8 (30.2-39.3)"
+          ],
+          [
+            "Sex",
+            ""
+          ],
+          [
+            "Men",
+            "195 (27.3)"
+          ],
+          [
+            "Women",
+            "520 (72.7)"
+          ],
+          [
+            "Has children",
+            "384 (53.8)"
+          ],
+          [
+            "Marital status",
+            ""
+          ],
+          [
+            "Married or cohabitating",
+            "371 (52.3)"
+          ],
+          [
+            "Divorced",
+            "52 (7.3)"
+          ],
+          [
+            "Single",
+            "280 (39.4)"
+          ],
+          [
+            "Widowed",
+            "7 (1.0)"
+          ],
+          [
+            "Occupation",
+            ""
+          ],
+          [
+            "Physician",
+            "96 (13.4)"
+          ],
+          [
+            "Nurse",
+            "159 (22.2)"
+          ],
+          [
+            "Nurse technician",
+            "358 (50.1)"
+          ],
+          [
+            "Physiotherapist",
+            "102 (14.3)"
+          ],
+          [
+            "ICU experience, median (IQR), y",
+            "5.2 (2.1-10)"
+          ],
+          [
+            "Workload, median (IQR), h/wk",
+            "40 (36-60)"
+          ],
+          [
+            "Patients per clinician, median (IQR), No.",
+            ""
+          ],
+          [
+            "Physician",
+            "10 (6.5-10)"
+          ],
+          [
+            "Nurse",
+            "8 (5-10)"
+          ],
+          [
+            "Nurse technician",
+            "2 (2-2)"
+          ],
+          [
+            "Physiotherapist",
+            "10 (8-10)"
+          ],
+          [
+            "Clinical status",
+            ""
+          ],
+          [
+            "Anxiety symptoms",
+            "134 (18.7)"
+          ],
+          [
+            "Depression symptoms",
+            "80 (11.2)"
+          ],
+          [
+            "Emotional exhaustion",
+            "125 (17.5)"
+          ],
+          [
+            "Depersonalization",
+            "120 (16.8)"
+          ],
+          [
+            "Personal accomplishment",
+            "107 (15.0)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 13,
+      "chunk_id": "9205d532-c806-4c84-9aed-815357f083ad",
+      "cited_text": "Results The total sample included 715 ICU clinicians (median [interquartile range] age, 34.8 [30.2-39.3] years; 520 [72.7%] women), including 96 physicians (13.4%), 159 nurses (22.2%), 358 nurse technicians (50.1%), and 102 physiotherapists (14.3%). Clinicians reported low levels of emotional exhaustion (mean [SD] score, 1.84 [1.18]), depersonalization (mean [SD] score, 0.98 [1.03]), and personal accomplishment (mean [SD] score, 5.05 [0.87]) on the MBI, and similarly low levels of depression (mean [SD] score, 0.54 [0.40]) and anxiety (mean [SD] score, 0.70 [0.45]) on the HADS. Confirmatory factor analyses consistently showed improved fit separating latent burnout dimensions from depression and anxiety. An exploratory graph analysis combining gaussian graphical model with clustering algorithms for weighted networks suggested 3 clusters, with distinct burnout, anxiety, and depression clusters. This structure was confirmed using a bootstrap with 1000 random samples, in which the 3-cluster solution emerged in 625 samples (62.5%). Both latent variable loadings and network statistics suggested 3 key indicators (ie, feeling burned out from work, worrying thoughts, and reverse-scored reporting feeling cheerful) that can be used for short screening instruments."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 14,
+      "chunk_id": "d689301d-6b1f-46e8-a313-249d5c17a6f7",
+      "cited_text": "Figure 1. Selection Process of Participants. Open in a new tab HADS indicates Hospital Anxiety and Depression Scale; ICU, intensive care unit; and MBI, Maslach Burnout Inventory. Burnout, Anxiety, and Depression Symptoms ICU clinicians were evaluated using self-administered questionnaires 2 weeks before trial interventions initiation. Burnout symptoms were assessed using the Maslach Burnout Inventory (MBI). 20 Responses were measured on a scale from 0 (never) to 6 (every day), with higher scores indicating more burnout. A Brazilian Portuguese version was available. 21 Anxiety and depression symptoms were measured with the Hospital Anxiety and Depression Scale (HADS), 22 using a Brazilian version. 23 Symptoms were measured on a scale from 0 (best) to 3 (worst), with higher scores indicating worse anxiety or depression. Both mental assessment tools were chosen based on their reported validity, objectivity, and reliability in previous research for appropriately assessing mental health symptoms in occupational contexts. 12 , 24 , 25 In our sample, reliability estimates using ω showed good internal consistency (all estimates >0.70). 26 Descriptive statistics and correlations at item level are available in the eTable in the Supplement ."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 15,
+      "chunk_id": "b4f2b653-385f-4556-ab1f-dd73fc371326",
+      "cited_text": "On the MBI, participants reported overall low levels of emotional exhaustion (mean [SD] score, 1.84 [1.18]) and depersonalization (mean [SD] score, 0.98 [1.03]) and high levels of personal accomplishment (mean [SD] score, 5.05 [0.87]). Similarly, on the HADS, participants reported low levels depression (mean [SD] score, 0.54 [0.40]) and anxiety (mean [SD] score, 0.70 [0.45]). CFA The CFA analyses showed that across all possible comparisons, a solution combining the core burnout dimensions of emotional exhaustion and depersonalization with either anxiety or depression or both combined always fit worse compared with a model that separated burnout from anxiety and depression ( Table 2 ). The best fit overall was found for M10, the theoretically estimated 5-factor model separating the 3 burnout dimensions and the 2 clinical symptoms. Table 2 shows the fit indices for the individual models, and Table 3 shows the factor loadings and latent variable intercorrelations. The correlations of the latent variables supported that the 2 core burnout dimensions correlated more strongly with each other than with either depression or anxiety (change in r = 0.02 to 0.13)."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 16,
+      "chunk_id": "bc00ba02-f4a4-4691-8f5f-9ade2b6ffdc9",
+      "cited_text": "Open in a new tab Abbreviations: ICU, intensive care unit; IQR, interquartile range. a In Brazil, bedside nursing care is often delivered by nurse technicians under supervision of a nurse. b Defined as a score greater than 7 for that aspect on the Hospital Anxiety and Depression Scale. c Defined using responses to the Maslach Burnout Inventory for each aspect. Emotional exhaustion was considered a score of greater than 13; depersonalization, greater than 10; and personal accomplishment, less than 33."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 17,
+      "chunk_id": "540fba01-8cc3-4495-9ab6-ffbd8e32a313",
+      "cited_text": "We tested a series of theoretical structures to examine the statistical independence of the key constructs as measured with these 2 instruments. We first tested a 1-factor model (M1), in which all items of the MBI and HADS were forced to load on a single factor. We then tested two 2-factor models. First, we estimated a 2-factor model in which all items from the MBI and HADS loaded on their respective instrument factors, conceptually separating a burnout factor from a combined depression and anxiety latent factor (M2). A second plausible 2-factor model is one in which the emotional exhaustion and depersonalization items from the MBI and the anxiety and depression items from the HADS are forced to load on a single emotional distress and clinical symptoms factor and the personal accomplishment items from the MBI load on a efficacy factor (M3). This permits a broad test of the distinctiveness of the clinical symptoms from core components of burnout."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 18,
+      "chunk_id": "0f4819ed-79e3-4e85-b39e-89e193ff6762",
+      "cited_text": "We then tested a series of 3 factor models that further probe the comparative distinctiveness of burnout components from clinical syndromes. First, we tested a model in which emotional exhaustion and depersonalization from the MBI and personal accomplishment from the MBI were loaded on 2 separate factors and anxiety and depression were loaded on a single factor (M4). Second, we tested a model in which the emotional exhaustion and depersonalization items from the MBI and the depression items from the HADS were loaded on a single factor (testing the depression association of burnout), personal accomplishment was loaded on a second factor, and anxiety was loaded on a third factor (M5). Third, we tested the anxiety association of emotional exhaustion and depersonalization by forcing the core components of the MBI and anxiety items from the HADS to load on a single factor, depression items and personal accomplishment items were loaded on their separate factors (M6). Fourth, we tested a model in which we forced all burnout items to load on a single burnout factor and allowed separate anxiety and depression factors (M7)."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 19,
+      "chunk_id": "f8bbff76-77e0-418e-b595-23130e486f44",
+      "cited_text": "Table 2. Model Fit Parameters From the Confirmatory Factor Analysis. <cited_table>",
+      "cited_table": {
+        "num_columns": 9,
+        "rows": [
+          [
+            "Model",
+            "Model specification",
+            "Robust χ",
+            "df",
+            "CFI",
+            "TLI",
+            "RMSEA (95% CI)",
+            "SRMR",
+            "Change, χ"
+          ],
+          [
+            "M1: 1 Factor",
+            "Single factor",
+            "1831.21",
+            "594",
+            "0.928",
+            "0.924",
+            "0.055 (0.052-0.058)",
+            "0.077",
+            "NA"
+          ],
+          [
+            "M2: 2 Factors",
+            "MBI and HADS",
+            "1451.28",
+            "593",
+            "0.955",
+            "0.952",
+            "0.044 (0.041-0.046)",
+            "0.067",
+            "379.93"
+          ],
+          [
+            "M3: 2 factors",
+            "EE + DP + HADS, and PA",
+            "1583.33",
+            "593",
+            "0.95",
+            "0.946",
+            "0.046 (0.043-0.049)",
+            "0.065",
+            "247.88"
+          ],
+          [
+            "M4: 3 factors",
+            "EE + DP, PA, and HADS",
+            "1108.08",
+            "591",
+            "0.982",
+            "0.981",
+            "0.028 (0.024-0.031)",
+            "0.051",
+            "343.2"
+          ],
+          [
+            "M5: 3 factors",
+            "EE + DP + Dep, PA, and Anx",
+            "1496.97",
+            "591",
+            "0.956",
+            "0.954",
+            "0.043 (0.040-0.046)",
+            "0.062",
+            "86.36"
+          ],
+          [
+            "M6: 3 factors",
+            "EE + DP + Anx, PA, and Dep",
+            "1463.02",
+            "591",
+            "0.958",
+            "0.955",
+            "0.042 (0.039-0.045)",
+            "0.062",
+            "120.31"
+          ],
+          [
+            "M7: 3 factors",
+            "MBI, Anx, and Dep",
+            "1435.86",
+            "591",
+            "0.956",
+            "0.953",
+            "0.043 (0.040-0.046)",
+            "0.066",
+            "395.35"
+          ],
+          [
+            "M8: 4 factors",
+            "EE + DP, PA, Anx, and Dep",
+            "1076.05",
+            "588",
+            "0.984",
+            "0.983",
+            "0.026 (0.022-0.029)",
+            "0.05",
+            "32.03"
+          ],
+          [
+            "M9: 4 factors",
+            "EE, DP, PA, and HADS",
+            "1025.27",
+            "588",
+            "0.987",
+            "0.987",
+            "0.023 (0.019-0.027)",
+            "0.048",
+            "82.81"
+          ],
+          [
+            "M10: 5 factors",
+            "EE, DP, PA, Anx, Dep",
+            "991.52",
+            "584",
+            "0.99",
+            "0.989",
+            "0.021 (0.017-0.025)",
+            "0.047",
+            "33.75"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 20,
+      "chunk_id": "70d3eaf7-8f93-4459-86b4-e24b8462dc08",
+      "cited_text": "An additional model included 2 burnout factors (separating personal accomplishment from a combined emotional exhaustion and depersonalization factor as burnout core 3 , 4 ) and separate anxiety and depression factors (M8). A second 4-factor model separated the 3 MBI factors from a combined HADS anxiety and depression factor (M9). Finally, a full 5-factor model separated all the theoretically estimated dimensions, 3 different burnout dimensions and separate anxiety and depression factors (M10). We also tested whether the best fitting model differed for the different professions. We ran a multigroup invariance test, with increasing restrictive equality assumptions across models. 30 We first tested a configural model with no equality constraints across groups, in the next step constrained the factor loadings, and finally constrained the item intercepts to be equal."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 21,
+      "chunk_id": "93b52fba-f6ed-4c44-aa42-d4df1d256ec0",
+      "cited_text": "Open in a new tab Abbreviations: Anx, anxiety; Dep, depression; DP, depersonalization; CFI, comparative fit index; EE, emotional exhaustion; HADS, Hospital Anxiety and Depression Scale; MBI, Maslach Burnout Inventory; NA, not applicable; PA, personal accomplishment; RMSEA, root mean square error of approximation; SRMR, standardized root mean residual; TLI, Tucker-Lewis index. Table 3. Fully Standardized Factor Loadings, Latent Factor Correlations, and Network Centrality Parameters. | Item | Standardized factor loadings λ ||||| Network degree centrality, EBIC GLASSO estimation | | ^^ | Emotional exhaustion | Depersonalization | Personal accomplishment | Anxiety | Depression | ^^ | | --- | --- | --- | --- | --- | --- | --- | | Emotionally drained from work | 0.66 | NA | NA | NA | NA | 0.93 | | Feel used up at the end of the workday | 0.53 | NA | NA | NA | NA | 0.76 | | Feel fatigued when getting up | 0.69 | NA | NA | NA | NA | 1.08 | | Working with people puts too much stress | 0.64 | NA | NA | NA | NA | 0.95 | | Feel burned out from work | 0.77 | NA | NA | NA | NA | 1.29 | | Feel frustrated by job | 0.63 | NA | NA | NA | NA | 0.93 | | Feel working too hard on the job | 0.65 | NA | NA | NA | NA | 0.90 | | Working with patients is a drain | 0.64 | NA | NA | NA | NA | 1.02 | | Feel like at the end of the rope | 0.69 | NA | NA | NA | NA | 1.02 | | Treat patients as impersonal objects | NA | 0.49 | NA | NA | NA | 0.60 | | Become more callous toward people | NA | 0.70 | NA | NA | NA | 0.98 | | Worry that job is hardening emotionally | NA | 0.71 | NA | NA | NA | 1.04 | | Do not really care what happens to patients | NA | 0.25 | NA | NA | NA | 0.34 | | Felt patients blame them for problems | NA | 0.57 | NA | NA | NA | 0.59 | | Can easily understand patients' feelings | NA | NA | 0.24 | NA | NA | 0.45 | | Deal effectively with the patients' problems | NA | NA | 0.35 | NA | NA | 0.77 | | Feel positively influencing people's lives | NA | NA | 0.46 | NA | NA | 0.85 | | Feel very energetic | NA | NA | 0.45 | NA | NA | 0.58 | | Can easily create a relaxed atmosphere | NA | NA | 0.56 | NA | NA | 0.83 | | Feel exhilarated after working with patients | NA | NA | 0.71 | NA | NA | 1.04 | | Having accomplished worthwhile things in job | NA | NA | 0.69 | NA | NA | 0.84 | | Deal with emotional problems calmly | NA | NA | 0.54 | NA | NA | 0.80 | | Tense or wound up | NA | NA | NA | 0.66 | NA | 0.98 | | Frightened feeling as if something awful is about to happen | NA | NA | NA | 0.55 | NA | 0.98 | | Worrying thoughts go through mind | NA | NA | NA | 0.69 | NA | 1.10 | | Sit at ease and feel relaxed | NA | NA | NA | 0.53 | NA | 0.84 | | Frightened feeling like butterflies in stomach | NA | NA | NA | 0.51 | NA | 0.86 | | Restless and have to be on the move | NA | NA | NA | 0.52 | NA | 0.81 | | Sudden feelings of panic | NA | NA | NA | 0.49 | NA | 0.77 | | Enjoy the things I used to enjoy | NA | NA | NA | NA | 0.61 | 0.96 | | Laugh and see the funny side of things | NA | NA | NA | NA | 0.54 | 0.84 | | Cheerful | NA | NA | NA | NA | 0.60 | 0.97 | | Slowed down | NA | NA | NA | NA | 0.40 | 0.54 | | Lost interest in my appearance | NA | NA | NA | NA | 0.56 | 0.86 | | Look forward with enjoyment to things | NA | NA | NA | NA | 0.60 | 0.90 | | Enjoy a good book or television program | NA | NA | NA | NA | 0.45 | 0.70 | | Emotional exhaustion | 0.87 a | NA | NA | NA | NA | NA | | Depersonalization | 0.68 a | 0.78 a | NA | NA | NA | NA | | Personal accomplishment | –0.41 a | –0.39 a | 0.75 a | NA | NA | NA | | Anxiety | 0.62 a | 0.55 a | –0.40 a | 0.77 a | NA | NA | | Depression | 0.59 a | 0.55 a | –0.51 a | 0.85 a | 0.74 a | NA |"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 22,
+      "chunk_id": "4d5856da-7af3-496d-a378-884693e16762",
+      "cited_text": "Open in a new tab Abbreviations: EBIC, extended bayesian information criterion; GLASSO, graphical least absolute shrinkage and selection operator; NA, not applicable. a Latent variable correlations (latent variable variance is set to 1). EGA An EGA showed 3 distinct clusters within our network. Figure 2 shows the cluster membership. Cluster 1 combined anxiety and depression scales from the HADS; cluster 2 featured the personal accomplishment items from the MBI, and cluster 3 combined the emotional exhaustion and depersonalization MBI items. This 3-cluster solution emerged in 625 of 1000 bootstrap samples (62.5%), while a 4-cluster solution further separating emotional exhaustion and depersonalization items emerged in 281 bootstrap samples (28.1%). A solution statistically assigning burnout and depression items to the same cluster never emerged in any of the 1000 bootstrap solutions. Therefore, a 3-cluster solution is most consistent with the data, clearly differentiating burnout from depression and anxiety. This cluster solution is identical to M4. Some other latent variable CFA models showed equally or better model fit (eg, M8, M9, M10), suggesting that finer distinctions between the core burnout dimensions and anxiety and depression could improve model fit. What bootstrapped EGA provides is an additional estimate of the most parsimonious and stable clustering solution, therefore taking into consideration both model fit and parsimony based on 1000 bootstrap samples."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 23,
+      "chunk_id": "8b837876-f8fa-44e8-8d13-b0bde3e8d0c5",
+      "cited_text": "Figure 2. Community Structure Estimated Using Exploratory Graph Analysis. Open in a new tab Nodes with different colors indicate community membership; green lines, positive associations; pink lines, negative associations. The legend identifies variables associated with each community, including anxiety (ANX), depression (DEP), personal accomplishment (PA), emotional exhaustion (EE), and depersonalization (DP). Core Indicators Both factor loadings and network centrality parameters allow the identification of salient indicators within the burnout-depression-anxiety network ( Table 3 ). Burnout item 8 (I feel burned out from my work), anxiety item 5 (worrying thoughts go through my mind), and depression item 6 (I feel cheerful [reverse scored]) are strongly connected in the overall network, suggesting their suitability as brief markers to differentiate burnout from other mental health problems. These network centrality indicators converge with the standardized factor loadings from the best fitting model. In our sample, the network centrality indicators correlated 0.86 with the R 2 values (capturing the extent to which latent variables explain variability in the endorsement of the individual items) and 0.87 with the standardized factor loadings from M10, the 5-factor CFA model. Therefore, the analyses converge and confirm recently identified core items for short screening instruments. 39"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 24,
+      "chunk_id": "689cef71-8537-432c-a039-6d6a4b720e64",
+      "cited_text": "Conclusions and Relevance These findings suggest that burnout and clinical symptoms of depression and anxiety were empirically distinct in a large sample of ICU clinicians, highlighting the importance of screening for burnout and clinical symptoms to allow fast access to adequate support and treatment in health professionals at high risk of burnout. Introduction Burnout in the medical field has attracted much attention recently, given the dramatic negative outcomes associated with burnout in medical practice and clinical outcomes. Burnout is classified as an occupational syndrome 1 that results from chronic workplace stress that remains unresolved and that contains 3 major dimensions. 2 , 3 Emotional exhaustion is the core stress dimension and entails symptoms of exhaustion and depleted emotional and physical resources; depersonalization or cynicism is the interpersonal component, including negativity, callousness, and detachment as behavioral reactions to occupational stress; and finally, lack of a feeling of personal accomplishment captures the self-evaluation of reduced efficacy and sense of accomplishment. 1 , 2 Previous research has clearly demonstrated the empirical distinctiveness of these 3 components, 4 , 5 with emotional exhaustion and depersonalization forming the core of burnout. 4 Burnout has been associated with increased medical errors, increased costs for health care practitioners, and long-term adverse health outcomes. 6 , 7 Professionals working in intensive care units (ICUs) are at particularly high risk of experiencing high stress and burnout, which has potentially dramatic consequences for patient safety and outcomes. 8"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 25,
+      "chunk_id": "c5890bb5-a894-4527-b50f-cbc8da224981",
+      "cited_text": "Click here for additional data file. (567.8KB,pdf) References World Health Organization International Statistical Classification of Diseases, Tenth Revision (ICD-10). World Health Organization; 1992. [ Google Scholar ] Maslach C, Jackson SE. The measurement of experienced burnout. J Organ Behav. 1981;2(2):99-113. doi: 10.1002/job.4030020205 [ DOI ] [ Google Scholar ] Maslach C, Schaufeli WB, Leiter MP. Job burnout. Annu Rev Psychol. 2001;52(1):397-422. doi: 10.1146/annurev.psych.52.1.397 [ DOI ] [ PubMed ] [ Google Scholar ] Walkey FH, Green DE. An exhaustive examination of the replicable factor structure of the Maslach Burnout Inventory. Educ Psychol Meas. 1992;52(2):309-323. doi: 10.1177/0013164492052002006 [ DOI ] [ Google Scholar ] Poghosyan L, Aiken LH, Sloane DM. Factor structure of the Maslach Burnout Inventory: an analysis of data from large scale cross-sectional surveys of nurses from eight countries. Int J Nurs Stud. 2009;46(7):894-902. doi: 10.1016/j.ijnurstu.2009.03.004 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Moss M, Good VS, Gozal D, Kleinpell R, Sessler CN. An official Critical Care Societies Collaborative statement: burnout syndrome in critical care healthcare professionals: a call for action. Crit Care Med. 2016;44(7):1414-1421. doi: 10.1097/CCM.0000000000001885 [ DOI ] [ PubMed ] [ Google Scholar ] Pastores SM, Kvetan V, Coopersmith CM, et al. ; Academic Leaders in Critical Care Medicine (ALCCM) Task Force of the Society of the Critical Care Medicine . Workforce, workload, and burnout among intensivists and advanced practice providers: a narrative review. Crit Care Med. 2019;47(4):550-557. doi: 10.1097/CCM.0000000000003637 [ DOI ] [ PubMed ] [ Google Scholar ] Papazian L, Sylvestre A, Herridge M. Should all ICU clinicians regularly be tested for burnout: yes. Intensive Care Med. 2018;44(5):681-683. doi: 10.1007/s00134-018-5094-z [ DOI ] [ PubMed ] [ Google Scholar ] Bianchi R, Schonfeld IS, Laurent E. Burnout-depression overlap: a review. Clin Psychol Rev. 2015;36:28-41. doi: 10.1016/j.cpr.2015.01.004 [ DOI ] [ PubMed ] [ Google Scholar ] Schonfeld IS, Verkuilen J, Bianchi R. Inquiry into the correlation between burnout and depression. J Occup Health Psychol. 2019;24(6):603-616. doi: 10.1037/ocp0000151 [ DOI ] [ PubMed ] [ Google Scholar ] Rotenstein LS, Torre M, Ramos MA, et al. Prevalence of burnout among physicians: a systematic review. JAMA. 2018;320(11):1131-1150. doi: 10.1001/jama.2018.12777 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Koutsimani P, Montgomery A, Georganta K. The relationship between burnout, depression, and anxiety: a systematic review and meta-analysis. Front Psychol. 2019;10:284. doi: 10.3389/fpsyg.2019.00284 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Oquendo MA, Bernstein CA, Mayer LES. A key differential diagnosis for physicians-major depression or burnout? JAMA Psychiatry. 2019;76(11):1111. doi: 10.1001/jamapsychiatry.2019.1332 [ DOI ] [ PubMed ] [ Google Scholar ] Rosa RG, Falavigna M, Robinson CC, et al. ; ICU Visits Study Group Investigators and the BRICNet . Study protocol to assess the effectiveness and safety of a flexible family visitation model for delirium prevention in adult intensive care units: a cluster-randomised, crossover trial (the ICU Visits Study). BMJ Open. 2018;8(4):e021193. doi: 10.1136/bmjopen-2017-021193 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rosa RG, Falavigna M, da Silva DB, et al. ; ICU Visits Study Group Investigators and the Brazilian Research in Intensive Care Network (BRICNet) . Effect of flexible family visitation on delirium among patients in the intensive care unit: the ICU Visits randomized clinical trial. JAMA. 2019;322(3):216-228. doi: 10.1001/jama.2019.8766 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Babyak MA, Green SB. Confirmatory factor analysis: an introduction for psychosomatic medicine researchers. Psychosom Med. 2010;72(6):587-597. doi: 10.1097/PSY.0b013e3181de3f8a [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 26,
+      "chunk_id": "d860a97e-3784-4210-b4e6-2130a38f3541",
+      "cited_text": "However, there is currently a significant level of discussion and debate about the associations and distinctiveness of burnout with other mental health problems, including depression and anxiety. 9 , 10 , 11 , 12 , 13 A 2018 systematic review 11 indicated that the heterogeneity of published research does not allow a reliable examination of comorbidities, raising questions about whether it is possible to clearly distinguish burnout as an occupational syndrome from potentially underlying comorbidities. Similarly, studies in nonhealth sectors come to conflicting conclusions about the burnout-depression association. Emotional exhaustion and depression often correlate at moderate to high levels, with lower-quality studies reporting higher correlations 12 and few high-quality studies using appropriate statistical methods to empirically test the distinctiveness of burnout from depression. 9 The uncertainty around the possible distinctiveness raises important clinical questions for assessing the health status and providing adequate treatment options. 13"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 27,
+      "chunk_id": "e0f77de9-9514-423d-b93c-829f727269f4",
+      "cited_text": "The clinical implications of our findings are noteworthy, because previous research has found inconsistent associations between burnout and depression. Using state-of-the-art latent variable and EGAs, which are ideally suited to identify associations with potential comorbidity, burnout and depression are empirically distinct in this high-risk population of clinicians working in ICUs. Burnout itself appears to have 2 distinct components, pointing to a greater need to differentiate clinical profiles of burnout. The combined emotional exhaustion and depersonalization component is more central within the larger network, pointing to the greater clinical relevance. 8 Furthermore, by examining the network parameters of the individual indicators, we identified core behavioral indicators that are central within the burnout and depression networks. These core indicators can be used to rapidly and easily screen both depression and burnout in health care workers, allowing fast access to adequate support and treatment, which is of utmost importance in the current pandemic."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 28,
+      "chunk_id": "ad17e302-9e6e-4279-8306-9883edb970fd",
+      "cited_text": "The differentiation of burnout from related mental health problems is clinically important because it may be less stigmatizing to classify a physician's distress as burnout, but it “may prevent or delay appropriate treatment of MDD [major depressive disorder], a serious and sometimes life-threatening mental disorder,” as suggested by Oquendo et al, 13 leading to misdiagnosis of symptoms and inappropriate and possibly harmful interventions. Therefore, identifying whether these symptoms are overlapping or distinct has important consequences for efficient diagnosis and delivery of adequate treatment options, which impact both the well-being and effectiveness of clinicians as well as health outcomes of patients in critical care units, especially in the context of the increased demands on ICUs associated with the coronavirus disease 2019 pandemic."
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 29,
+      "chunk_id": "294791f2-60c3-4b47-8191-ba767c8aed25",
+      "cited_text": "Hallquist MN, Wright AGC, Molenaar PCM. Problems with centrality measures in psychopathology symptom networks: why network psychometrics cannot escape psychometric theory. Multivariate Behav Res. August 2019:1-25. doi: 10.1080/00273171.2019.1640103 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Epskamp S, Fried EI. A tutorial on regularized partial correlation networks. Psychol Methods. 2018;23(4):617-634. doi: 10.1037/met0000167 [ DOI ] [ PubMed ] [ Google Scholar ] Zou H. The adaptive lasso and its oracle properties. J Am Stat Assoc. 2006;101(476):1418-1429. doi: 10.1198/016214506000000735 [ DOI ] [ Google Scholar ] Foygel R, Drton M. Extended Bayesian Information Criteria for Gaussian Graphical Models In: Lafferty JD, Williams CKI, Shawe-Taylor J, Zemel RS, Culotta A, eds. Advances in Neural Information Processing Systems 23. NIPS; 2010:604-612. [ Google Scholar ] Yang Z, Algesheimer R, Tessone CJ. A comparative analysis of community detection algorithms on artificial networks. Sci Rep. 2016;6(1):30750. doi: 10.1038/srep30750 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] West CP, Dyrbye LN, Sloan JA, Shanafelt TD. Single item measures of emotional exhaustion and depersonalization are useful for assessing burnout in medical professionals. J Gen Intern Med. 2009;24(12):1318-1321. doi: 10.1007/s11606-009-1129-z [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "d238e1e5-63c8-4105-9cf2-eed1ef164432",
+      "citation_number": 30,
+      "chunk_id": "1e3758ec-0a36-4448-bd38-5068b3833900",
+      "cited_text": "Limitations This study has several limitations. First, the randomized clinical trial from which we extracted our data was not primarily designed to assess the associations between burnout, depression, and anxiety symptoms among ICU clinicians. Therefore, our results should be considered exploratory. Second, although the study recruited a relatively large sample of ICUs and ICU clinicians, the conclusions might be limited to the middle-income sociocultural context where the study was conducted. Thus, distinct results are possible in different sociocultural settings. All data were collected using self reports, and this strategy may have resulted in a higher proportion of missing values for MBI and HADS questionnaires than a face-to-face interview would have. Independent assessment by trained clinicians could be included in future studies. We used both theory-driven and exploratory statistical methods to empirically evaluate the overlap between the constructs. The theoretically derived 5-factor structure provided the best fit, but the exploratory EGA approach suggested that a 3-cluster solution is more parsimonious, suggesting that different choices of statistical techniques and cutoff criteria would lead to different conclusions. These findings need replication in new samples using different instruments and a wider variety of statistical techniques."
+    }
+  ]
+}

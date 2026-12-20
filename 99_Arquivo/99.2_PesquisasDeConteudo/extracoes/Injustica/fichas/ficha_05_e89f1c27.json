@@ -1,0 +1,691 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Landmark L, Sunde HF, Fors EA, Kennair LEO, Sayadian A, Backelin C, Reme SE [1-4].\n- **Exact Full Title:** Associations between pain intensity, psychosocial factors, and pain-related disability in 4285 patients with chronic pain [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Sci Rep* (Scientific Reports), 2024 Jun 12;14:13477 (Issue and pagination beyond article number: `[Not reported in source]`), DOI: `10.1038/s41598-024-64059-8`, URL: `https://pmc.ncbi.nlm.nih.gov/articles/PMC11169509/` (PMCID: PMC11169509; PMID: 38866885) [1, 5, 6].\n- **Study Design:** Human cross-sectional observational registry study conducted in a naturalistic clinical audit setting using baseline questionnaire data from the Oslo University Hospital Pain Registry collected between October 2015 and March 2020 [7-9].\n- **Population / Sample:** N = 4285 adult patients with chronic pain referred by general practitioners or specialist health care services to the Oslo University Hospital Pain Registry in the South-Eastern Health region of Norway [7].\n  - **Sex:** 58.1% women (n = 2490), 39.4% men (n = 1689), 2.5% missing (n = 106) [10].\n  - **Age:** Mean = 49.52 years, SD = 15.59 (n = 4285) [11].\n  - **Pain Duration:** 88.1% (n = 3776) ≥ 1 year; 11.9% (n = 509) < 1 year [11].\n  - **Employment & Financial Benefits:** 60.5% (n = 2592) not working (mean unemployment duration 10.84 years, SD = 9.72, n = 1847), 34.9% (n = 1496) working/student/military service, 4.6% (n = 197) missing [11, 12]; 36.3% (n = 1553) received temporary financial disability benefits and 27.8% (n = 1190) received permanent financial disability benefits [13].\n  - **Diagnostic Breakdown (from a previously published subsample of the same cohort, n = 2799):** Chronic primary pain 52.5% (n = 1469), chronic neuropathic pain 16.3% (n = 456), chronic secondary musculoskeletal pain 12% (n = 335), unspecified chronic pain 11% (n = 307), chronic postsurgical or posttraumatic pain 6.4% (n = 178), chronic secondary visceral pain 1.4% (n = 38), chronic cancer-related pain 0.3% (n = 8), and chronic secondary headache or orofacial pain 0.3% (n = 8) [14].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Tools Measured:**\n  - **Pain intensity & pain bothersomeness:** Numeric Rating Scale (NRS), 2 items (0–10 scale; correlated at r = 0.698, n = 3836, p ≤ 0.001) [15].\n  - **Pain catastrophizing:** Pain Catastrophizing Scale (PCS), 13 items (range 0–52; cohort Cronbach's α = 0.95) [16].\n  - **Psychological distress (anxiety, depression, somatization):** Hopkins Symptom Check List-25 (HSCL-25), 25 items (range 1–4; cohort Cronbach's α = 0.94) [17].\n  - **Perceived injustice:** Injustice Experience Questionnaire (IEQ), 12 items (range 0–48; cohort Cronbach's α = 0.92), measuring blame/unfairness and severity/perceived irreparability of pain-related losses [18].\n  - **Insomnia:** Insomnia Severity Index (ISI), 7 items (range 0–28; cohort Cronbach's α = 0.91) [19].\n  - **Fatigue (physical and mental):** Chalder Fatigue Questionnaire (CFQ), 11 items (dichotomized score range 0–11; cohort Cronbach's α = 0.87) [20].\n  - **Self-efficacy:** General Self-Efficacy scale (GSE), 10 items (range 1–4; cohort Cronbach's α = 0.91) [21].\n  - **Pain-related disability (dependent variable):** Modified Oswestry Disability Index (ODI; omitting the word \"back\" from the introduction), 10 items rescaled to 0–100% (cohort Cronbach's α = 0.86) [22].\n  - **Biomarkers, brain ROIs, physiological parameters, experimental tasks:** None measured by the authors [7, 15-23].\n- **Cohort Clinical Scores:**\n  - Pain intensity: M = 7.17 (SD = 1.80, n = 3840); pain bothersomeness: M = 7.70 (SD = 1.74, n = 3836); ODI disability: M = 42.66% (SD = 17.47, n = 4249, severe disability range); PCS: M = 23.86 (SD = 12.68, n = 3733); HSCL-25: M = 2.15 (SD = 0.59, n = 3879); IEQ: M = 23.68 (SD = 11.36, n = 3742, above the > 19 medium cutoff); ISI: M = 15.44 (SD = 6.74, n = 3770; 51.4% > 15); CFQ: M = 6.81 (SD = 3.26, n = 3776); GSE: M = 2.86 (SD = 0.56, n = 3769) [11, 13, 18, 22, 24].\n- **Bivariate & Demographically Adjusted Regression Findings (Dependent Variable: ODI):**\n  - All predictors showed significant associations with pain-related disability (p < 0.001) both unadjusted and after adjusting for age, gender, education level, and work status [25, 26]:\n    - **Sleep (ISI):** Unadjusted β = 0.458 (B = 1.159, SE = 0.037, n = 3757); Adjusted β = 0.405 (B = 1.024, SE = 0.037, n = 3476, Part = 0.394, 15.52%) [25].\n    - **Psychological distress (HSCL-25):** Unadjusted β = 0.452 (B = 13.244, SE = 0.420, n = 3865); Adjusted β = 0.407 (B = 11.942, SE = 0.425, n = 3576, Part = 0.393, 15.44%) [25].\n    - **Pain catastrophizing (PCS):** Unadjusted β = 0.423 (B = 0.570, SE = 0.020, n = 3720); Adjusted β = 0.369 (B = 0.498, SE = 0.020, n = 3443, Part = 0.362, 13.10%) [25].\n    - **Pain intensity (NRS):** Unadjusted β = 0.421 (B = 4.010, SE = 0.140, n = 3825); Adjusted β = 0.360 (B = 3.429, SE = 0.142, n = 3543, Part = 0.348, 12.11%) [25].\n    - **Perceived injustice (IEQ):** Unadjusted β = 0.417 (B = 0.626, SE = 0.022, n = 3731); Adjusted β = 0.364 (B = 0.549, SE = 0.023, n = 3455, Part = 0.351, 12.32%) [25].\n    - **Pain bothersomeness (NRS):** Unadjusted β = 0.355 (B = 3.508, SE = 0.149, n = 3821); Adjusted β = 0.319 (B = 3.159, SE = 0.147, n = 3540, Part = 0.314, 9.86%) [25].\n    - **Fatigue (CFQ):** Unadjusted β = 0.336 (B = 1.755, SE = 0.080, n = 3762); Adjusted β = 0.319 (B = 1.662, SE = 0.078, n = 3481, Part = 0.315, 9.92%) [25].\n    - **Self-efficacy (GSE):** Negative association; Unadjusted β = −0.313 (B = −9.581, SE = 0.475, n = 3758); Adjusted β = −0.241 (B = −7.360, SE = 0.479, n = 3476, Part = −0.233, 5.43%) [25].\n- **Combined Multiple Regression Model (n = 3321):**\n  - The full model explained 40.9% of variance in pain-related disability (R² = 0.409, F(12, 3308) = 191.089, p < 0.000), with demographic covariates accounting for 14.4% (R² = 0.144) and psychosocial variables plus pain intensity accounting for 26.5% [27]. All Variance Inflation Factors (VIFs) were below 3 [27].\n  - Primary contributors (highlighted in bold in Table 4, p < 0.001): Sleep/ISI (β = 0.196, B = 0.493, SE = 0.042, Part = 0.157), Pain intensity/NRS (β = 0.193, B = 1.811, SE = 0.186, Part = 0.130), Psychological distress/HSCL-25 (β = 0.107, B = 3.128, SE = 0.660, Part = 0.063), Fatigue/CFQ (β = 0.087, B = 0.450, SE = 0.086, Part = 0.070), Work status (β = 0.214, B = 7.419, SE = 0.515, Part = 0.193), and Age (β = 0.089, B = 0.102, SE = 0.017, Part = 0.081) [27, 28].\n  - Remaining predictors in Table 4: Pain bothersomeness/NRS (β = 0.049, B = 0.486, SE = 0.193, p = 0.012, Part = 0.034), Perceived injustice/IEQ (β = 0.066, B = 0.100, SE = 0.034, p = 0.003, Part = 0.039), Self-efficacy/GSE (β = −0.045, B = −1.386, SE = 0.501, p = 0.006, Part = −0.037), Pain catastrophizing/PCS (β = 0.028, B = 0.038, SE = 0.031, p = 0.219, Part = 0.016), Gender (p = 0.553), and Education level (p = 0.273) [28]. *(Audit note: In the Discussion and Conclusion text, the authors state that pain catastrophizing, perceived injustice, and self-efficacy were non-significant in the combined model, despite Table 4 listing p = 0.003 for IEQ and p = 0.006 for GSE [9, 28, 29].)*\n- **Moderation Analyses (Hierarchical Regression):**\n  - **Financial disability benefit status (temporary vs. permanent):** Null finding; did not moderate any psychosocial–disability associations [30].\n  - **Pain duration (< 1 year vs. ≥ 1 year):** Moderated only pain bothersomeness (p < 0.001) and pain catastrophizing (p = 0.013), with slightly stronger associations in patients with pain < 1 year than ≥ 1 year [30].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Perceived Injustice:** Operationalized via Sullivan et al. (2008) as statements reflecting blame, unfairness, and the severity and perceived irreparability of pain-related losses [18, 31]. Cited as influencing prognosis and treatment outcomes (Reme et al., 2022) [32, 33], fostering hypervigilance toward pain and exacerbating the pain experience (Vlaeyen & Linton, 2000) [32, 33], and correlating with catastrophic thinking about pain (Reme et al., 2022) [33, 34]. A systematic review by Carriere et al. (2020) reported significant associations between perceived injustice and pain intensity and disability [31, 34].\n- **Fear-Avoidance Model:** Cited from Vlaeyen & Linton (2012) and Zale & Ditre (2015), proposing that pain perceptions and beliefs generate excessive fear and pain-avoidant behaviors that perpetuate disability [35, 36]. Pain catastrophizing (negative rumination; Quartana et al., 2009) triggers unconscious fear and avoidance (Van Damme et al., 2008) [33, 35, 36]. Meta-analyses (Rogers & Farris, 2022; Martinez-Calderon et al., 2019; Alamam et al., 2021) support associations among fear of pain, catastrophizing, pain vigilance, negative affect, anxiety, pain intensity, and disability [37, 38]. Conversely, a mediation meta-analysis by Lee et al. (2015) found that self-efficacy, psychological distress, and fear mediated the pain–disability link, whereas pain catastrophizing did not [29, 37, 38].\n- **Cognitive Activation Theory of Stress (CATS) & Autonomic/Sleep Mechanisms:** Cited from Ursin & Eriksen (2004) and Wyller et al. (2009) [33, 39-41]. When individuals appraise stressors with helplessness or hopelessness rather than coping expectancies, physiological stress responses persist [39, 42]. Fear, worry, and helplessness activate the sympathetic nervous system (\"fight or flight\" response), and chronic stress activation is linked to cardiovascular issues, immune system dysfunction, and sleep disturbances/insomnia—described as similar to pain mechanisms in social rejection contexts (Eisenberger et al., 2003) [33, 42]. Persistent activation triggers automatic \"alarms\" and behavioral changes such as pain and fatigue, alongside worry and rumination [40]. Sleep disturbances and chronic stress exhibit a bidirectional relationship, and poor sleep is linked to increased pain sensitivity (Sivertsen et al., 2015) [31, 39, 42].\n- **Neural Reorganization in Pain Chronification:** Hashmi et al. (2013) is cited for the finding that neural networks undergo significant changes within the first year of pain (and stabilize thereafter) [23, 43].\n- **Self-Efficacy & Interventions:** Self-efficacy (Bandura et al., 1987) is cited as buffering against heightened stress and mediating the impact of pain intensity on disability (Martinez-Calderon et al., 2018) [33, 41, 44, 45]. Cognitive behavioral therapy (Murillo et al., 2022), digital CBT for insomnia (Vedaa et al., 2020), and Pain Reprocessing Therapy (Ashar et al., 2022) are cited as interventions targeting psychosocial mechanisms [8, 41, 46, 47].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Pain-related perceived injustice is operationally defined as negative appraisals of pain-related losses, perceptions of blame and unfairness, and the perceived severity and irreparability of those losses [18, 32]. Measured via the 12-item IEQ (0–48), scores > 19 indicate medium perceived injustice predictive of increased pain severity and work-related disability, while scores ≥ 30 represent a clinically relevant high cutoff [18]. No adaptive or normative form of injustice is conceptualized in this source.\n- **2. Associated or Derived Emotions:** Perceived injustice encompasses worry or concern, feelings of helplessness, and negative outlooks for the future [34]. Within the broader psychosocial model, it co-occurs with fear, hopelessness, and psychological distress encompassing anxiety, depression, and somatization [17, 39, 42].\n- **3. Phenomenology & Subjective Pain:** Subjective experience centers on perceived unfairness and irreparable losses tied to chronic pain [18], accompanied by severe pain intensity (M = 7.17/10), high pain bothersomeness (M = 7.70/10), severe functional disability (ODI M = 42.66%), and mental and physical fatigue [11, 13, 15, 20].\n- **4. Phases / Temporal Progression:** Pain chronification is stratified at 1 year (< 1 year vs. ≥ 1 year) based on cited evidence that neural networks undergo major changes during the first year of pain before stabilizing [23]. Empirically, pain duration moderated the effects of pain bothersomeness (p < 0.001) and pain catastrophizing (p = 0.013) on disability, with slightly stronger associations before 1 year, suggesting potential psychological adaptation over time [30, 48].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Core cognitive appraisals involve blame, unfairness, irreparability of loss, worry/concern, helplessness, and negative future expectations [18, 34]. Perceived injustice correlates with pain catastrophizing (an exaggerated negative mental set and negative rumination during actual or anticipated pain) and fosters hypervigilance and monitoring of pain signals [16, 32, 34, 35].\n- **7. Compensatory Behavioral Patterns:** Through its overlap with catastrophic thinking and the fear-avoidance cycle, this cognitive-affective pattern triggers unconscious fear and fosters pain-avoidant behaviors (avoidance of pain-triggering situations), which perpetuate disability [34, 35].\n- **10. Main Triggers:** In this clinical cohort, perceived injustice is anchored to the chronic pain condition and its associated functional and life losses [18]. In the Discussion, the authors also cite social rejection contexts as sharing similar pain and sleep-disruption mechanisms [42]. No laboratory stress paradigms were administered.\n- **14. Systemic Physiological Responses:** Based on secondary literature cited in the Discussion, fear, worry, and helplessness trigger sympathetic nervous system activation (\"fight or flight\") [42]. Chronic stress activation (helplessness/hopelessness) is associated with cardiovascular issues, immune system dysfunction, insomnia/disrupted sleep patterns, increased pain sensitivity, and persistent physical activation/arousal leading to fatigue [40, 42].\n- **15. Stress Axes Activation (HPA & SAM):** Only sympathetic nervous system (\"fight or flight\") activation and sustained physical arousal under the Cognitive Activation Theory of Stress (CATS) are discussed [40, 42]. HPA axis and cortisol dynamics are not addressed in this source.\n- **16. Associated Functional Complaints:** Perceived injustice and co-occurring psychosocial factors are associated with pain-related disability across 10 daily functioning domains (pain intensity, personal care, lifting, walking, sitting, standing, sleeping, sexual activity, social engagement, and travel) [22, 25], alongside clinically relevant insomnia (51.4% scoring > 15 on ISI) and fatigue [13, 20].\n- **19. Protective & Regulation Strategies:** General self-efficacy (optimism and belief in one's ability to cope with challenges and influence suffering) showed a significant negative association with pain-related disability in bivariate and demographically adjusted models (β = −0.313 and β = −0.241, p < 0.001) and is cited alongside resilience as a buffer against heightened stress [25, 44, 45]. Cited interventions targeting these psychosocial factors include CBT, CBT for insomnia, and Pain Reprocessing Therapy [8, 46].\n- **20. Integrative Psychophysiological Loop:** Perceived injustice (worry, helplessness, negative future outlook) correlates with pain catastrophizing and drives hypervigilance and monitoring of pain signals, exacerbating pain and feeding the fear-avoidance cycle [32, 34, 35]. Simultaneously, fear, worry, and helplessness activate the sympathetic nervous system; under CATS, persistent stress activation disrupts sleep (creating a bidirectional loop where poor sleep triggers further stress and increases pain sensitivity) and triggers automatic \"alarms\" manifesting as pain and fatigue, reinforcing chronic disability [40, 42].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biological biomarkers were investigated. Psychometrically, perceived injustice was studied across a heterogeneous chronic pain population (primary, neuropathic, secondary musculoskeletal, postsurgical/posttraumatic, visceral, cancer-related, and headache/orofacial pain) [14] alongside psychological distress (anxiety, depression, somatization), insomnia, and fatigue [17, 19, 20, 25].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Cross-sectional design:** Precludes inferring causality or directionality between pain intensity, psychosocial factors, and pain-related disability [5, 8, 9].\n2. **Scarcity of social variables:** Predominance of psychological over social variables in the analysis; social determinants, cultural influences, lifestyle factors, and underlying medical conditions were not adequately captured [8, 49].\n3. **General vs. domain-specific self-efficacy:** Use of the General Self-Efficacy scale (GSE) rather than a pain-specific self-efficacy measure limits clarity on whether general coping skills vs. domain-specific pain coping were captured [45].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 6, 8, 9, 11, 12, 13, 17, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Injustice\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "3795cc8a-e96d-4074-a656-f9d538384a54",
+  "sources_used": [
+    "e89f1c27-263f-4aef-bbd7-0d44d2ecd266"
+  ],
+  "citations": {
+    "1": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "2": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "3": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "4": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "5": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "6": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "7": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "8": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "9": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "10": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "11": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "12": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "13": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "14": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "15": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "16": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "17": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "18": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "19": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "20": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "21": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "22": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "23": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "24": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "25": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "26": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "27": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "28": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "29": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "30": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "31": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "32": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "33": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "34": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "35": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "36": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "37": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "38": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "39": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "40": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "41": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "42": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "43": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "44": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "45": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "46": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "47": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "48": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+    "49": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266"
+  },
+  "references": [
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 1,
+      "chunk_id": "35260a1e-3ced-4019-8d80-907d36b2ab14",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC11169509/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Sci Rep . 2024 Jun 12;14:13477. doi: 10.1038/s41598-024-64059-8 Search in PMC Search in PubMed View in NLM Catalog Add to search Associations between pain intensity, psychosocial factors, and pain-related disability in 4285 patients with chronic pain Live Landmark"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 2,
+      "chunk_id": "ec01a321-120e-4e4d-8b37-974560acdb5e",
+      "cited_text": "Live Landmark 1 Department of Psychology, Faculty of Social and Educational Sciences, Norwegian University of Science and Technology, Trondheim, Norway Find articles by Live Landmark 1, ✉ , Hans Fredrik Sunde Hans Fredrik Sunde 4 Centre for Fertility and Health, Norwegian Institute of Public Health, Oslo, Norway Find articles by Hans Fredrik Sunde 4 , Egil A Fors Egil A Fors 2 Department of Public Health and Nursing, Faculty of Medicine and Health Sciences, Norwegian University of Science and Technology, Trondheim, Norway"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 3,
+      "chunk_id": "99e3b07d-3a8a-4e63-8b1f-e287d7afd4b2",
+      "cited_text": "Find articles by Egil A Fors 2 , Leif Edward Ottesen Kennair Leif Edward Ottesen Kennair 1 Department of Psychology, Faculty of Social and Educational Sciences, Norwegian University of Science and Technology, Trondheim, Norway Find articles by Leif Edward Ottesen Kennair 1 , Annahita Sayadian Annahita Sayadian 3 Department of Psychology, Faculty of Social Sciences, University of Oslo, Oslo, Norway Find articles by Annahita Sayadian 3 , Caroline Backelin Caroline Backelin 3 Department of Psychology, Faculty of Social Sciences, University of Oslo, Oslo, Norway"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 4,
+      "chunk_id": "014de5cc-d4f8-4431-82aa-bba95da29d9f",
+      "cited_text": "Find articles by Caroline Backelin 3 , Silje Endresen Reme Silje Endresen Reme 3 Department of Psychology, Faculty of Social Sciences, University of Oslo, Oslo, Norway 5 Department of Pain Management and Research, Oslo University Hospital, Oslo, Norway Find articles by Silje Endresen Reme 3, 5 Author information Article notes Copyright and License information 1 Department of Psychology, Faculty of Social and Educational Sciences, Norwegian University of Science and Technology, Trondheim, Norway 2 Department of Public Health and Nursing, Faculty of Medicine and Health Sciences, Norwegian University of Science and Technology, Trondheim, Norway 3"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 5,
+      "chunk_id": "eb44625a-a8cf-44f8-a354-fe62adb00f73",
+      "cited_text": "PMC Copyright notice PMCID: PMC11169509 PMID: 38866885 Abstract Pain, a widespread challenge affecting daily life, is closely linked with psychological and social factors. While pain clearly influences daily function in those affected, the complete extent of its impact is not fully understood. Given the close connection between pain and psychosocial factors, a deeper exploration of these aspects is needed. In this study, we aim to examine the associations between psychosocial factors, pain intensity, and pain-related disability among patients with chronic pain. We used data on 4285 patients from the Oslo University Hospital Pain Registry, and investigated pain-related disability, pain intensity, pain catastrophizing, psychological distress, perceived injustice, insomnia, fatigue, and self-efficacy. We found significant associations between all psychosocial variables and pain-related disability, even after adjusting for demographic factors. In the multiple regression model, sleep problems and pain intensity were identified as primary contributors, alongside psychological distress, and fatigue. Combined, these factors accounted for 26.5% of the variability in pain-related disability, with insomnia and pain intensity exhibiting the strongest associations. While the direction of causation remains unclear, our findings emphasize the potential of interventions aimed at targeting psychosocial factors. Considering the strong link between psychosocial factors and pain-related disability, interventions targeting these factors—particularly insomnia—could reduce disability and enhance quality of life in those who suffer."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 6,
+      "chunk_id": "b6ae5037-2759-41db-aa44-813a16c4a5cf",
+      "cited_text": "Associated Data This section collects any data citations, data availability statements, or supplementary materials included in this article. Supplementary Materials Supplementary Tables. (325.7KB,pdf) Data Availability Statement The data utilized in this study are sourced from the Oslo Pain Registry (OPR). Access to the dataset is granted through the OPR board. Requests to access the data should be directed to chrekh@ous-hf.no. SPSS version 27. Articles from Scientific Reports are provided here courtesy of Nature Publishing Group"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 7,
+      "chunk_id": "3425bd30-fbcd-4ecc-b585-2673d0f7e748",
+      "cited_text": "How do various psychosocial factors correlate with pain-related disability in chronic pain patients? Do these relationships differ depending on work disability status (temporary vs permanent financial disability benefits) or pain duration (< 1 vs ≥ 1 year)? What proportion of the variance in pain-related disability can be explained by these psychosocial factors collectively? Methods Sample We utilized questionnaire data from the Oslo University Hospital Pain Registry, which includes information from all patients dealing with chronic pain and attending the Oslo University Hospital Pain Registry, totaling 4285 patients. This data was collected between October 2015 and March 2020 43 . The patients were referred to the registry from general practitioners or specialist health care services and received treatment within the South-Eastern Health region of Norway, encompassing Oslo, the country's largest city. The data collection occurred in a naturalistic clinical audit setting. Some patients were given the option to choose between a comprehensive questionnaire package and a shorter version, which included only a few selected scales to reduce the potential survey burden."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 8,
+      "chunk_id": "78686bfb-960d-487b-811a-e277e0154b06",
+      "cited_text": "Strengths, limitations, and future research Our study offers several notable strengths. It benefits from a substantial sample size, drawn from a real-world environment at Norway's largest multidisciplinary pain clinic. The research is underpinned by the application of validated questionnaires and is firmly grounded within a robust theoretical framework. Nevertheless, it's crucial to acknowledge that the cross-sectional nature of our study design precludes the ability to infer causality between the variables assessed. Additionally, the predominance of psychological over social variables in our analysis represents a limitation. Future investigations should aim to incorporate a broader selection of social variables to more fully elucidate the psychosocial dimensions at play. Regarding treatment implications, there are several opportunities to explore promising interventions. Treatments such as cognitive behavioural therapy for insomnia and Pain Reprocessing Therapy have demonstrated great potential 75 , 76 that merits further exploration in pain clinic populations. Furthermore, we advocate for a broader approach to interventions. Comprehensive strategies should not only tackle psychosocial factors but should also encompass a holistic perspective on pain management and disability prevention. Recognizing the significant role of psychosocial factors as modifiable prognostic elements 77 , future research should delve into multifaceted approaches that take into account the interconnected nature of pain intensity, psychological distress, and insomnia."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 9,
+      "chunk_id": "426bc70b-7229-4a82-950b-8bd518bbc9ee",
+      "cited_text": "Conclusion In summary, our cross-sectional bi-variate analyses revealed significant associations between pain intensity, pain catastrophizing, psychological distress, perceived injustice, sleep, fatigue, and self-efficacy with pain-related disability, aligning with previous research. In the multiple regression model, sleep problems and pain intensity were identified as primary contributors, alongside psychological distress, and fatigue. Interestingly, pain catastrophizing, perceived injustice, and self-efficacy did not show significant contributions in the combined regression model, which contrasts most previous findings. While the direction of causation remains unclear, these findings emphasize the potential for interventions targeting these psychosocial factors to be more effective in improving the lives of individuals with chronic pain compared to solely focusing on pain management."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 10,
+      "chunk_id": "961b3092-1620-4b8c-8b8b-5bea0fe96d2c",
+      "cited_text": "Statistical analysis We conducted the analysis using SPSS version 27 and reported descriptive statistics, including frequencies, means, and standard deviations (Tables 1 , 2 ). Figures was made in R using the ggplot function. Table 1. Demographics (N = 4285). Categorical variables n % <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Gender",
+            "",
+            ""
+          ],
+          [
+            "Men",
+            "1689",
+            "39.4"
+          ],
+          [
+            "Women",
+            "2490",
+            "58.1"
+          ],
+          [
+            "Missing",
+            "106",
+            "2.5"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 11,
+      "chunk_id": "9d5750f3-37eb-41e9-a4dc-476e06cf30a4",
+      "cited_text": "<cited_table> <cited_table> Open in a new tab Table 2. Clinical characteristics. N Mean SD <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Duration of pain",
+            "",
+            ""
+          ],
+          [
+            "< 1 year",
+            "509",
+            "11.9"
+          ],
+          [
+            "≥ 1 year",
+            "3776",
+            "88.1"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 12,
+      "chunk_id": "be8c761a-0ce5-4430-9bc4-ee63519a61ef",
+      "cited_text": "<cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Work or life situation",
+            "",
+            ""
+          ],
+          [
+            "Working/student/military service",
+            "1496",
+            "34.9"
+          ],
+          [
+            "Not working",
+            "2592",
+            "60.5"
+          ],
+          [
+            "Missing",
+            "197",
+            "4.6"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 13,
+      "chunk_id": "2aec40ad-833b-48eb-87d6-f86cccef988d",
+      "cited_text": "Around one-third of the participants (36.3%, n = 1553) received temporary financial disability benefits, and another one-third (27.8%, n = 1190) received permanent financial disability benefit. A large majority had experienced pain for one year or more (88.1%, n = 3776). A summary of these sample characteristics is available in Table 1 . In terms of pain-related measures, mean pain intensity (M 7.17, SD 1.80, n = 3840) and pain bothersomeness (M 7.70, SD 1.74, n = 3836) exceeded clinically relevant thresholds. Pain-related disability, on average, was severe (42.7%, SD 17.47, n = 4249). Most participants reported levels of pain catastrophizing (M 23.86, SD 12.68, n = 3733), psychological distress (M 2.15, SD 0.59, n = 3879), and perceived injustice (M 23.68, SD 11.36, n = 3742) that indicated a need for treatment. Average insomnia levels were moderate (M 15.44, SD 6.74, n = 3770), with 51.4% reporting clinically relevant insomnia (i.e., score > 15). Similarly, the average level of fatigue was 6.81 (SD 3.26, n = 3776). On the other hand, self-efficacy was within the normal range compared to samples from the general population (M 2.86, SD 0.56, n = 3769). Descriptive statistics for these psychosocial factors are visualized in Fig. 1 . Further details are provided in Table 2 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 14,
+      "chunk_id": "0cf21ddc-1172-49a8-9e7d-412cb984a466",
+      "cited_text": "This patient population was notably diverse, representing a range of chronic pain conditions, including those related to cancer, heart disease, multiple sclerosis, chronic obstructive pulmonary disease, and various subacute pain conditions. These conditions encompassed cases with and without a known explicit cause. It's worth noting that non-malignant cases were overrepresented 44 . Another study conducted on the same cohort (n = 2799) reveals that patients with primary pain constitute more than half of the patient population 45 . The overview is as follows: Chronic primary pain 52.5% (n = 1469), Chronic cancer-related pain 0.3% (n = 8), Chronic postsurgical or posttraumatic pain 6.4% (n = 178), Chronic secondary musculoskeletal pain 12% (n = 335), Chronic secondary visceral pain 1.4% (n = 38), Chronic neuropathic pain 16.3% (n = 456), Chronic secondary headache or orofacial pain 0.3% (n = 8) and Unspecified chronic pain 11% (n = 307)."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 15,
+      "chunk_id": "f02c9a0a-7ef0-4640-bd6a-2b927e74c226",
+      "cited_text": "Independent variables Pain intensity and bothersomeness: Numeric Rating Scale (NRS) The NRS questionnaire consists of two items assessing pain intensity and pain bothersomeness. For instance, it evaluates the pain experienced last week in terms of its highest, average, and lowest intensity, as well as the current pain level 46 , 47 . Pain intensity and pain bothersomeness are significantly correlated (r = 0.698, n = 3836, p ≤ 0.001), yet they measure different aspects of pain, representing two separate dimensions of the pain experience and therefore both are included. Each question offers 11 response options, spanning from 0 (“No pain at all”) to 10 (“Worst pain possible”) 46 . Mild pain intensity typically ranges from 1 to 3, moderate pain intensity ranges from 4 to 6, while scores of 7 and above are considered severe pain intensity 48 . There are no established cutoff scores for bothersomeness. The NRS has been established as a reliable and valid measure 49 . The two pain intensity and bothersomeness measures are based on the well-validated Brief Pain Inventory 50 , which has also been validated in Norwegian 51 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 16,
+      "chunk_id": "05925c3c-f1d5-4303-97d4-efd0f1ed5ba4",
+      "cited_text": "Catastrophizing: Pain Catastrophizing Scale (PCS) The PCS is a 13-item scale that measures pain catastrophizing, meaning “an exaggerated negative mental set brought to bear during actual or anticipated painful experience” 52 . Each question offers five response options, ranging from “Not at all” (0) to “All the time” (4), with a higher score indicating more intense pain catastrophizing. The scores range from 0 to 52, with individuals scoring 24 points or more being considered catastrophizers and those scoring below 15 points being considered non-catastrophizer 52 . The PCS has demonstrated reliability and validity, including a Norwegian validation 53 . In this cohort, the Cronbach's alpha was 0.95."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 17,
+      "chunk_id": "5a8c732e-58e3-497c-ab61-f049ce081321",
+      "cited_text": "Psychological distress: Hopkins Symptom Check List-25 (HSCL-25) The HSCL-25 is a 25-item questionnaire that evaluates psychological distress encompassing anxiety, depression and somatization 54 . Each question provides four different response options, ranging from 1 (“Not at all”) to 4 (“Extremely”), with higher total scores indicating greater psychological distress. An HSCL-25 mean score of 1.75 or above suggests the need for treatment 55 . The HSCL-25 is established as a reliable and valid tool and has been validated in Norwegian 55 . In this cohort, the Cronbach's alpha was 0.94."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 18,
+      "chunk_id": "575bec3b-f53d-4741-bdf4-1e5d84e742cf",
+      "cited_text": "Perceived injustice: Injustice Experience Questionnaire (IEQ) The IEQ is a 12-item questionnaire that measures the degree to which patients with chronic pain perceive injustice about their pain condition. It presents respondents with statements reflecting notions of blame or unfairness, as well as the severity and perceived irreparability of the associated losses 56 . Each question has five response options ranging from “Never” (0) to “All the time” (4) 56 . The scores range from 0 to 48, with scores above 19 (medium IEQ) predicting both increased pain severity and more work-related disability, and a cutoff score of 30 (high IEQ) being considered clinically relevant 25 . The IEQ has exhibited reliability and validity in previous studies 57 and has been validated in Norwegian 58 . Cronbach's alpha was 0.92 in this cohort."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 19,
+      "chunk_id": "9905b80d-2feb-4f6b-a0bd-1a4ab975f64e",
+      "cited_text": "Insomnia: Insomnia Severity Index (ISI) The ISI is a 7-item questionnaire that assesses insomnia symptoms over the past couple of weeks 59 . This comprehensively examines the nature, severity, and impact of insomnia symptoms, providing insights into the individual's sleep disturbances and their consequences. Each question has five response options, spanning from 0 (“None”/“Very happy”) to 4 (“Very/Very unhappy”), with higher scores indicating more severe insomnia symptoms. The scores range from 0 to 28, with scores at or above 15 being considered moderate (15–21) to severe (22–28) insomnia 59 . The ISI is known to have high reliability and validity 59 and has been validated in Norwegian 60 . In this cohort, Cronbach's alpha was 0.91."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 20,
+      "chunk_id": "a2c6c93a-1b2c-4426-b863-2c8fc170ac60",
+      "cited_text": "Fatigue: Chalder Fatigue Questionnaire (CFQ) The CFQ is an 11-item questionnaire that measures fatigue, encompassing both physical and mental aspects 61 . Each question offers four response options, ranging from “Less than usual” (0) to “Much more than usual” (3). Following Chalder's procedure, each item was dichotomized so that respondents answering 2 or 3 were considered “cases” for that particular question, and those answering 0 or 1 were considered non-cases. The total score ranges from 0 to 11, with scores of 4 or above indicating severe fatigue 62 . The CFQ has been established as a reliable and valid measure 61 and has been validated in Norwegian 63 . In this cohort, Cronbach's alpha was 0.87."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 21,
+      "chunk_id": "d60048b1-63b9-4513-9617-d5a225be4db6",
+      "cited_text": "Self-efficacy: General Self-Efficacy scale (GSE) The GSE is a 10-item questionnaire that measures perceived self-efficacy, regardless of morbidity and disability 64 . Each question has four response options, ranging from 1 (“Not at all true”) to 4 (“Exactly true”), with higher scores indicating greater perceived self-efficacy 64 . The scores range from 0 to 4, and is usually found to average 2.9 across various samples 65 . The GSE has been validated as reliable and valid and has been validated in Norwegian 66 . In this cohort, the Cronbach's alpha was 0.91."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 22,
+      "chunk_id": "653171ca-62e3-416c-9293-e6051dcc91c8",
+      "cited_text": "Dependent variable: pain-related disability, Oswestry Disability Index (ODI) The ODI is a 10-item questionnaire that measures pain-related disability across ten dimensions of daily functioning: pain intensity, personal care, lifting, walking, sitting, standing, sleeping, sexual activity, social engagement, and travel 9 . The Oslo University Hospital Pain Registry employs a modified version of the questionnaire by omitting the word “back” from the question in the introduction 43 . Each question offers six different response options, ranging from 0 to 5, with higher scores indicating more disability. The score is rescaled to range from 0 to 100%. Scores between 0 and 20% indicate minimal disability, scores between 21 and 40% indicate moderate disability, scores between 41 and 60% indicate severe disability, scores between 61 and 80% indicate being crippled, and finally, scores between 81 and 100% indicate either being bedbound or exaggerating symptoms 9 . The ODI is established as a reliable and valid tool 9 and has been validated in the original version in Norwegian 67 . The Cronbach's alpha was 0.86 in this questionnaire."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 23,
+      "chunk_id": "069a2759-0518-46b8-af49-0052c1de7f21",
+      "cited_text": "Measures The patients supplied demographic information, including their age (in years), gender (male/female), level of education (primary, secondary, short tertiary, and long tertiary), employment status (working vs non-working), length of time spent out of work (in years), degree of partial or full financial benefits (Group 1: “Sick pay” up to 1 year and “Work assessment allowance/AAP” up to 4 years or Group 2: “Permanent benefit”). Additionally, they reported the duration of their pain. Since research suggest that neural networks undergo significant changes within the initial year of experiencing pain, and thereafter stabilizing 3 , pain duration was recoded into less than a year versus one year or more 43 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 24,
+      "chunk_id": "84d887c5-859c-4474-b2bb-5d194092eacd",
+      "cited_text": "<cited_table> <cited_table> <cited_table> <cited_table> <cited_table> Open in a new tab To explore the relationship between psychosocial indicators and pain-related disability, we calculated both bivariate and adjusted regression coefficients, with pain-related disability as the dependent variable. Standardized regression coefficients are presented in the figures, while unstandardized coefficients can be found in Table 3 (for unadjusted coefficients, please see Table 3 —Supplementary Table S1 provides additional details). Our adjustments included controlling for age, gender, education level (treated as a continuous), and work status (for adjusted coefficients, consult Table 3 —see also Supplementary Table S2 ).",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Psychological distress",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Hopkins Symptom Check-List-25 (HSCL-25, range 1–4)",
+            "3879",
+            "2.15",
+            "(0.59)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 25,
+      "chunk_id": "9ad9c994-b1df-472b-a0fa-086fb4f7966f",
+      "cited_text": "Table 3. Bivariate and adjusted associations between the independent variables and pain-related disability. | Variable | Unadjusted ||||| Adjusted ||||||| <cited_table>",
+      "cited_table": {
+        "num_columns": 13,
+        "rows": [
+          [
+            "^^",
+            "B",
+            "(SE)",
+            "β",
+            "p",
+            "n",
+            "B",
+            "(SE)",
+            "β",
+            "p",
+            "n",
+            "Part",
+            "%"
+          ],
+          [
+            "Pain intensity (NRS)",
+            "4.010",
+            "0.140",
+            "0.421",
+            "< 0.001",
+            "3825",
+            "3.429",
+            "0.142",
+            "0.360",
+            "< 0.001",
+            "3543",
+            "0.348",
+            "12.11"
+          ],
+          [
+            "Pain bothersomeness (NRS)",
+            "3.508",
+            "0.149",
+            "0.355",
+            "< 0.001",
+            "3821",
+            "3.159",
+            "0.147",
+            "0.319",
+            "< 0.001",
+            "3540",
+            "0.314",
+            "9.86"
+          ],
+          [
+            "Pain catastrophizing (PCS)",
+            "0.570",
+            "0.020",
+            "0.423",
+            "< 0.001",
+            "3720",
+            "0.498",
+            "0.020",
+            "0.369",
+            "< 0.001",
+            "3443",
+            "0.362",
+            "13.10"
+          ],
+          [
+            "Psych.distress (HSCL-25)",
+            "13.244",
+            "0.420",
+            "0.452",
+            "< 0.001",
+            "3865",
+            "11.942",
+            "0.425",
+            "0.407",
+            "< 0.001",
+            "3576",
+            "0.393",
+            "15.44"
+          ],
+          [
+            "Perceived injustice (IEQ)",
+            "0.626",
+            "0.022",
+            "0.417",
+            "< 0.001",
+            "3731",
+            "0.549",
+            "0.023",
+            "0.364",
+            "< 0.001",
+            "3455",
+            "0.351",
+            "12.32"
+          ],
+          [
+            "Sleep (ISI)",
+            "1.159",
+            "0.037",
+            "0.458",
+            "< 0.001",
+            "3757",
+            "1.024",
+            "0.037",
+            "0.405",
+            "< 0.001",
+            "3476",
+            "0.394",
+            "15.52"
+          ],
+          [
+            "Fatigue (CFQ)",
+            "1.755",
+            "0.080",
+            "0.336",
+            "< 0.001",
+            "3762",
+            "1.662",
+            "0.078",
+            "0.319",
+            "< 0.001",
+            "3481",
+            "0.315",
+            "9.92"
+          ],
+          [
+            "Self-efficacy (GSE)",
+            "− 9.581",
+            "0.475",
+            "− 0.313",
+            "< 0.001",
+            "3758",
+            "− 7.360",
+            "0.479",
+            "− 0.241",
+            "< 0.001",
+            "3476",
+            "− 0.233",
+            "5.43"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 26,
+      "chunk_id": "e2c3cbcf-ad07-4677-8f87-8a3075f2ba32",
+      "cited_text": "Figure 1. Open in a new tab Distributions of variables along with clinically relevant cutoffs. Analyses We identified strong associations in the bivariate regressions between all psychosocial variables and pain-related disability, with associations ranging from 0.31 to 0.46 (shown in orange in Fig. 2 ). These associations remained significant and robust even after adjusting for demographic variables in the bivariate regressions (displayed in yellow in Fig. 2 ). For detailed results see Tables 3 and 4 and Supplementary Table S1 and S2 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 27,
+      "chunk_id": "1a64a2ce-055d-45f6-92f0-08832d165724",
+      "cited_text": "Figure 3. Open in a new tab Associations across pain duration and type of benefit between psychosocial variables and pain-related disability adjusted for age, gender, education level and work. When we included all psychosocial variables (including pain intensity) in the multiple regression model, while also being adjusted for gender, age, education, and employment we found that they collectively explained 40.9% (r2 = 0.409) (covariates 14.4%, (r2 = 0.144) and psychosocial variables 26.5%) of the total variance in pain-related disability (F (12,3308) = 191.089, p < 0.000). Most associations were unsurprisingly substantially reduced (shown in blue in Fig. 2 ). Following an examination for multicollinearity, it was observed that all Variance Inflation Factors (VIFs) remained below 3, representing a conservative threshold. This analysis indicates the absence of significant multicollinearity concerns among the predictor variables in the regression model, thereby negating the necessity for variable removal. Notably, insomnia and pain intensity were the most strongly associated with pain-related disability when adjusting for all the psychosocial factors. For more information, see Table 4 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 28,
+      "chunk_id": "4bda7145-84f3-4219-bc94-ff238de40850",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Model 2 (the combined model)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Age",
+            "0.102",
+            "0.017",
+            "0.089",
+            "< 0.001",
+            "0.081"
+          ],
+          [
+            "Gender",
+            "0.280",
+            "0.471",
+            "0.008",
+            "0.553",
+            "0.008"
+          ],
+          [
+            "Education level",
+            "0.314",
+            "0.286",
+            "0.015",
+            "0.273",
+            "0.015"
+          ],
+          [
+            "Work",
+            "7.419",
+            "0.515",
+            "0.214",
+            "< 0.001",
+            "0.193"
+          ],
+          [
+            "Pain intensity (NRS)",
+            "1.811",
+            "0.186",
+            "0.193",
+            "< 0.001",
+            "0.130"
+          ],
+          [
+            "Pain bothersomeness (NRS)",
+            "0.486",
+            "0.193",
+            "0.049",
+            "0.012",
+            "0.034"
+          ],
+          [
+            "Pain catastrophe (PCS)",
+            "0.038",
+            "0.031",
+            "0.028",
+            "0.219",
+            "0.016"
+          ],
+          [
+            "Psych.distress (HSCL-25)",
+            "3.128",
+            "0.660",
+            "0.107",
+            "< 0.001",
+            "0.063"
+          ],
+          [
+            "Perceived injustice (IEQ)",
+            "0.100",
+            "0.034",
+            "0.066",
+            "0.003",
+            "0.039"
+          ],
+          [
+            "Sleep (ISI)",
+            "0.493",
+            "0.042",
+            "0.196",
+            "< 0.001",
+            "0.157"
+          ],
+          [
+            "Fatigue (CFQ)",
+            "0.450",
+            "0.086",
+            "0.087",
+            "< 0.001",
+            "0.070"
+          ],
+          [
+            "Self-efficacy (GSE)",
+            "− 1.386",
+            "0.501",
+            "− 0.045",
+            "0.006",
+            "− 0.037"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 29,
+      "chunk_id": "15617f78-cf79-4447-81b7-77adfb47374a",
+      "cited_text": "When evaluating the combined contribution of psychosocial factors to the variation in pain-related disability, we found that these factors accounted for a quarter of the variance. Sleep problems and pain intensity emerged as primary contributors, complemented by psychological distress and fatigue. Notably, the contribution of pain catastrophizing, perceived injustice and self-efficacy were non-significant in the combined regression model, which contrasts with the typical significance of pain catastrophizing in overall regression models. One possible explanation for this discrepancy could be the inclusion of sleep and/or fatigue variables, which may not be as commonly examined. This does not necessarily diminish their importance but may suggest that they may be overshadowed when combined in a multiple regression model. Another possibility is that pain catastrophizing indeed plays a smaller role than other psychosocial variables when it comes to pain-related disability. Supporting this perspective, a systematic review by Lee et al. 41 revealed that pain catastrophizing did not mediate the link between pain intensity and disability, which contradicts its mediating role in experimental treatment studies 74 . Lee et al. speculate that while catastrophizing may mediate treatment effects, it may be less important for disability development. This intriguing disparity warrants further exploration."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 30,
+      "chunk_id": "cf1fea11-86b2-47bc-9a01-5b10abc22833",
+      "cited_text": "Figure 2. Open in a new tab Associations between psychosocial variables and pain-related disability (orange), adjusted for age, gender, education level and work (yellow) and all the psychosocial variables in a combined model including covariates (blue). The results from the moderation analyses, conducted using hierarchical regression analyses with interaction terms, revealed only a few significant differences, none of which were large (see Fig. 3 ). Pain duration played a moderating role for pain bothersomeness (< 0.001) and pain catastrophizing (p = 0.013) on pain-related disability, with slightly stronger associations among individuals who had experienced pain for less than one year than for a year or more. Financial benefits did not moderate any of the associations. For full results, please see Supplementary Table S3 and S4 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 31,
+      "chunk_id": "590747be-49e6-4334-a7cf-21e95dc5b799",
+      "cited_text": "Sullivan MJ, Bishop SR, Pivik J. The pain catastrophizing scale: Development and validation. Psychol. Assess. 1995;7:524. doi: 10.1037/1040-3590.7.4.524. [ DOI ] [ Google Scholar ] Fernandes L, Storheim K, Lochting I, Grotle M. Cross-cultural adaptation and validation of the Norwegian pain catastrophizing scale in patients with low back pain. BMC Musculoskel. Disord. 2012;13:1–9. doi: 10.1186/1471-2474-13-111. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Derogatis LR, Lipman RS, Rickels K, Uhlenhuth EH, Covi L. The Hopkins symptom checklist (HSCL): A self-report symptom inventory. Behav. Sci. 1974;19:1–15. doi: 10.1002/bs.3830190102. [ DOI ] [ PubMed ] [ Google Scholar ] Sandanger I, et al. The meaning and significance of caseness: The Hopkins Symptom Checklist-25 and the composite international diagnostic interview II. Soc. Psychiatry Psychiatr. Epidemiol. 1999;34:53–59. doi: 10.1007/s001270050112. [ DOI ] [ PubMed ] [ Google Scholar ] Sullivan MJ, et al. The role of perceived injustice in the experience of chronic pain and disability: Scale development and validation. J. Occup. Rehabil. 2008;18:249–261. doi: 10.1007/s10926-008-9140-5. [ DOI ] [ PubMed ] [ Google Scholar ] Rodero B, et al. Perceived injustice in fibromyalgia: Psychometric characteristics of the injustice experience questionnaire and relationship with pain catastrophising and pain acceptance. J. Psychosom. Res. 2012;73:86–91. doi: 10.1016/j.jpsychores.2012.05.011. [ DOI ] [ PubMed ] [ Google Scholar ] Ljosaa TM, Berg HS, Jacobsen HB, Granan L-P, Reme S. Translation and validation of the Norwegian version of the injustice experience questionnaire. Scand. J. Pain. 2022;22:77–87. doi: 10.1515/sjpain-2021-0177. [ DOI ] [ PubMed ] [ Google Scholar ] Morin CM, Belleville G, Bélanger L, Ivers H. The insomnia severity index: Psychometric indicators to detect insomnia cases and evaluate treatment response. Sleep. 2011;34:601–608. doi: 10.1093/sleep/34.5.601. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Pallesen S, et al. A new scale for measuring insomnia: The Bergen insomnia scale. Percept. Motor Skills. 2008;107:691–706. doi: 10.2466/pms.107.3.691-706. [ DOI ] [ PubMed ] [ Google Scholar ] Chalder T, et al. Development of a fatigue scale. J. Psychosom. Res. 1993;37:147–153. doi: 10.1016/0022-3999(93)90081-p. [ DOI ] [ PubMed ] [ Google Scholar ] Jackson C. The Chalder fatigue scale (CFQ 11) Occup. Med. 2015;65:86–86. doi: 10.1093/occmed/kqu168. [ DOI ] [ PubMed ] [ Google Scholar ] Loge JH, Ekeberg Ø, Kaasa S. Fatigue in the general norwegian population. J. Psychosom. Res. 1998;45:53–65. doi: 10.1016/S0022-3999(97)00291-2. [ DOI ] [ PubMed ] [ Google Scholar ] Schwarzer R, Jerusalem M. In: Measures in Health Psychology: A User's Portfolio. Causal and Control Beliefs. Wright S, Weinman J, Johnston M, editors. Springer; 1995. p. 37. [ Google Scholar ] Schwarzer, R. Everything You Wanted to Know About the General Self-Efficacy Scale but were Afraid to Ask . https://userpage.fu-berlin.de/~health/faq_gse.pdf (2014). Røysamb, E., Schwarzer, R. & Jerusalem, M. Norwegian Version of the General Perceived Self-Efficacy Scale . https://userpage.fu-berlin.de/~health/norway.htm (1998). Grotle M, Brox J, Vollestad N. Cross-cultural adaptation of the Norwegian versions of the Roland–Morris disability questionnaire and the oswestry disability index. J. Rehabil. Med. 2003;35:241–247. doi: 10.1080/16501970306094. [ DOI ] [ PubMed ] [ Google Scholar ] Carriere JS, Donayre Pimentel S, Yakobov E, Edwards RR. A systematic review of the association between perceived injustice and pain-related outcomes in individuals with musculoskeletal pain. Pain Med. 2020;21:1449–1463. doi: 10.1093/pm/pnaa088. [ DOI ] [ PubMed ] [ Google Scholar ] Sivertsen B, et al. Sleep and pain sensitivity in adults. Pain. 2015;156:1433–1439. doi: 10.1097/j.pain.0000000000000131. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 32,
+      "chunk_id": "112280fd-24f3-4978-9e44-a178c0aeac6d",
+      "cited_text": "Psychological distress is recognized as a risk factor for the development of chronic pain 22 , and persistent psychological distress and lifetime stressors are particularly implicated in the progression of chronic pain 23 , 24 . Additionally, pain-related injustice, characterized by negative appraisals of pain-related losses and unfairness, has consequences for prognoses and treatment outcomes 25 . It fosters hypervigilance toward pain and exacerbates the pain experience 26 . The impact of various forms of psychological distress can vary and influence the extent and duration of disability 27 , 28 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 33,
+      "chunk_id": "f82c4486-0633-4489-ae80-7106d10faca0",
+      "cited_text": "Van Damme S, Crombez G, Eccleston C. Coping with pain: A motivational perspective. Pain. 2008;139:1–4. doi: 10.1016/j.pain.2008.07.022. [ DOI ] [ PubMed ] [ Google Scholar ] Arnow BA, et al. Catastrophizing, depression and pain-related disability. Gen. Hosp. Psychiatry. 2011;33:150–156. doi: 10.1016/j.genhosppsych.2010.12.008. [ DOI ] [ PubMed ] [ Google Scholar ] Pincus T, Burton AK, Vogel S, Field AP. A systematic review of psychological factors as predictors of chronicity/disability in prospective cohorts of low back pain. Orthop. Proc. 2002;84:142–143. doi: 10.1097/00007632-200203010-00017. [ DOI ] [ PubMed ] [ Google Scholar ] Shaw WS, Hartvigsen J, Woiszwillo MJ, Linton SJ, Reme SE. Psychological distress in acute low back pain: A review of measurement scales and levels of distress reported in the first 2 months after pain onset. Arch. Phys. Med. Rehabil. 2016;97:1573–1587. doi: 10.1016/j.apmr.2016.02.004. [ DOI ] [ PubMed ] [ Google Scholar ] Kaleycheva N, et al. The role of lifetime stressors in adult fibromyalgia: Systematic review and meta-analysis of case-control studies. Psychol. Med. 2021;51:177–193. doi: 10.1017/S0033291720004547. [ DOI ] [ PubMed ] [ Google Scholar ] Reme SE, et al. Perceived injustice in patients with chronic pain: Prevalence, relevance, and associations with long-term recovery and deterioration. J. Pain. 2022 doi: 10.1016/j.jpain.2022.01.007. [ DOI ] [ PubMed ] [ Google Scholar ] Vlaeyen JW, Linton SJ. Fear-avoidance and its consequences in chronic musculoskeletal pain: A state of the art. Pain. 2000;85:317–332. doi: 10.1016/S0304-3959(99)00242-0. [ DOI ] [ PubMed ] [ Google Scholar ] Eisenberger NI, Lieberman MD, Williams KD. Does rejection hurt? An fMRI study of social exclusion. Science. 2003;302:290–292. doi: 10.1126/science.1089134. [ DOI ] [ PubMed ] [ Google Scholar ] Severeijns R, Vlaeyen JW, van den Hout MA, Weber WE. Pain catastrophizing predicts pain intensity, disability, and psychological distress independent of the level of physical impairment. Clin. J. Pain. 2001;17:165–172. doi: 10.1097/00002508-200106000-00009. [ DOI ] [ PubMed ] [ Google Scholar ] Ursin H, Eriksen HR. The cognitive activation theory of stress. Psychoneuroendocrinology. 2004;29:567–592. doi: 10.1016/S0306-4530(03)00091-X. [ DOI ] [ PubMed ] [ Google Scholar ] Sivertsen B, Krokstad S, Øverland S, Mykletun A. The epidemiology of insomnia: Associations with physical and mental health: The HUNT-2 study. J. Psychosom. Res. 2009;67:109–116. doi: 10.1016/j.jpsychores.2009.05.001. [ DOI ] [ PubMed ] [ Google Scholar ] Sivertsen B, Hysing M, Harvey AG, Petrie KJ. The epidemiology of insomnia and sleep duration across mental and physical health: The SHoT study. Front. Psychol. 2021;12:2309. doi: 10.3389/fpsyg.2021.662572. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hiestand S, Forthun I, Waage S, Pallesen S, Bjorvatn B. Associations between excessive fatigue and pain, sleep, mental-health and work factors in Norwegian nurses. PLoS ONE. 2023;18:e0282734. doi: 10.1371/journal.pone.0282734. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Miettinen T, et al. Sleep problems in pain patients entering tertiary pain care: The role of pain-related anxiety, medication use, self-reported diseases, and sleep disorders. Pain. 2022;163:e812–e820. doi: 10.1097/j.pain.0000000000002497. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Van Damme S, Becker S, Van der Linden D. Tired of pain? Toward a better understanding of fatigue in chronic pain. Pain. 2018;159:7–10. doi: 10.1097/j.pain.0000000000001054. [ DOI ] [ PubMed ] [ Google Scholar ] Bandura A, O'leary A, Taylor CB, Gauthier J, Gossard D. Perceived self-efficacy and pain control: Opioid and nonopioid mechanisms. J. Person. Soc. Psychol. 1987;53:563. doi: 10.1037/0022-3514.53.3.563. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 34,
+      "chunk_id": "44a712ef-6d64-4c21-a831-0ae6b74902c6",
+      "cited_text": "We also found that pain-related disability was about equally correlated with psychological distress as with pain intensity. This relationship may be reciprocal, but the finding aligns with previous research showing that individuals with higher distress levels report elevated pain intensity and pain-related disability 19 . Furthermore, we found a significant correlation between perceived injustice and pain-related disability, which was also at a similar level as pain intensity and pain-related disability. This suggests that this relatively underexplored factor may exert a relevant influence, with the caveat that the causality of this relationship remains uncertain. Perceived injustice encompasses worry or concern, feelings of helplessness, and negative outlooks for the future. This factor is known to correlate with catastrophic thinking about pain 25 . These thought patterns can lead to the monitoring of pain signals, thereby exacerbating the pain experience and contributing to the vicious circle elucidated by the fear-avoidance model. Importantly, our observations regarding the relationship between perceived injustice and pain-related disability are consistent with findings from previous studies 25 . Notably, a recent systematic review reported significant associations between perceived injustice and pain intensity and disability 68 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 35,
+      "chunk_id": "4c5a98b7-03ff-4cab-98cf-6f184e4913bf",
+      "cited_text": "Various models have been developed to understand the interplay between pain experience and behaviour, with the fear-avoidance model being one of the most established 15 . According to this model, individuals in pain may develop excessive fear and avoidance behaviors due to their perceptions and beliefs about pain. This fear and avoidance contribute to the exacerbation and perpetuation of pain-related disability 16 . While fear can serve as an adaptive response to acute pain, excessive focus on pain and catastrophic thinking can result in maladaptive cognitive and behavioural responses 17 . Pain catastrophizing, characterized by negative rumination, plays a crucial role in predicting chronic pain 18 . It triggers unconscious fear and fosters pain-avoidant behaviours 19 . The model underscores the importance of addressing and breaking this destructive cycle of fear and avoidance for improving pain-related outcomes. Avoidance of pain-triggering situations predicts pain-related disability and is often accompanied by negative expectations and emotions 20 . Individuals who engage in extensive pain catastrophizing tend to experience higher levels of pain intensity in the short term but are also at a greater risk of developing chronic pain and pain-related disability in the long term 18 , 21 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 36,
+      "chunk_id": "0ba59549-9d80-424c-ac26-fa20ef6ae650",
+      "cited_text": "Vlaeyen JW, Linton SJ. Fear-avoidance model of chronic musculoskeletal pain: 12 years on. Pain. 2012;153:1144–1147. doi: 10.1016/j.pain.2011.12.009. [ DOI ] [ PubMed ] [ Google Scholar ] Zale EL, Ditre JW. Pain-related fear, disability, and the fear-avoidance model of chronic pain. Curr. Opin. Psychol. 2015;5:24–30. doi: 10.1016/j.copsyc.2015.03.014. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Quartana PJ, Campbell CM, Edwards RR. Pain catastrophizing: A critical review. Expert Rev. Neurotherap. 2009;9:745–758. doi: 10.1586/ERN.09.34. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 37,
+      "chunk_id": "08b4d300-9abb-4075-8ecf-41b53884521b",
+      "cited_text": "Studies have consistently linked the mentioned factors to adverse outcomes for people with pain, except for self-efficacy, which tends to have the opposite effect and be beneficial 19 , 25 , 28 , 37 . A recent meta-analysis found for instance support for the various components of the fear-avoidance model in patients with chronic pain, where fear of pain, pain catastrophizing, and pain vigilance, were all strongly associated with negative affect, anxiety, pain intensity, and disability 38 . Similar findings were reported in a systematic review focused on studies of musculoskeletal pain, which identified an association between increased pain-related fear and anxiety and higher levels of pain intensity and disability 39 . Alamam et al. 40 extended this research to show that across cultures and regions, beliefs about pain, including self-efficacy, pain catastrophizing, and pain-related fear, were associated with disability due to low back pain 40 . Other studies have focused more specifically on the association between pain and disability. Here, self-efficacy, psychological distress, and fear were identified as mediators in the relationship between pain and disability, although catastrophizing did not show a mediating effect in this meta-analysis 41 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 38,
+      "chunk_id": "2b056e3d-925e-4fe8-ae18-7317577bed03",
+      "cited_text": "Matos M, Bernardes SF, Goubert L, Beyers W. Buffer or amplifier? Longitudinal effects of social support for functional autonomy/dependence on older adults' chronic pain experiences. Health Psychol. 2017;36:1195. doi: 10.1037/hea0000512. [ DOI ] [ PubMed ] [ Google Scholar ] Martinez-Calderon J, Jensen MP, Morales-Asencio JM, Luque-Suarez A. Pain catastrophizing and function in individuals with chronic musculoskeletal pain. Clin. J. Pain. 2019;35:279–293. doi: 10.1097/AJP.0000000000000676. [ DOI ] [ PubMed ] [ Google Scholar ] Rogers AH, Farris SG. A meta-analysis of the associations of elements of the fear-avoidance model of chronic pain with negative affect, depression, anxiety, pain-related disability and pain intensity. Eur. J. Pain. 2022;26:1611–1635. doi: 10.1002/ejp.1994. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Martinez-Calderon J, Flores-Cortes M, Morales-Asencio JM, Luque-Suarez A. Pain-related fear, pain intensity and function in individuals with chronic musculoskeletal pain: A systematic review and meta-analysis. J. Pain. 2019;20:1394–1415. doi: 10.1016/j.jpain.2019.04.009. [ DOI ] [ PubMed ] [ Google Scholar ] Alamam DM, et al. Low back pain-related disability is associated with pain-related beliefs across divergent non-English-speaking populations: Systematic review and meta-analysis. Pain Med. 2021;22:2974–2989. doi: 10.1093/pm/pnaa430. [ DOI ] [ PubMed ] [ Google Scholar ] Lee H, et al. How does pain lead to disability? A systematic review and meta-analysis of mediation studies in people with back and neck pain. Pain. 2015;156:988–997. doi: 10.1097/j.pain.0000000000000146. [ DOI ] [ PubMed ] [ Google Scholar ] Jacobsen HB, et al. Describing patients with a duration of sick leave over and under one year in Norway. Scand. J. Occup. Ther. 2015;22:72–80. doi: 10.3109/11038128.2014.957241. [ DOI ] [ PubMed ] [ Google Scholar ] Granan L-P, Reme SE, Jacobsen HB, Stubhaug A, Ljoså TM. The Oslo University Hospital Pain Registry: Development of a digital chronic pain registry and baseline data from 1712 patients. Scand. J. Pain. 2019;19:365–373. doi: 10.1515/sjpain-2017-0160. [ DOI ] [ PubMed ] [ Google Scholar ] Oslo University Hospital. Elektronisk kartlegging—OUS Smerteregister . https://oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/regional-kompetansetjeneste-for-smerte-reks/elektronisk-kartlegging-ous-smerteregister (2020). Munk A, Jacobsen HB, Reme SE. Coping expectancies and disability across the new ICD-11 chronic pain categories: A large-scale registry study. Eur. J. Pain. 2022;26:1510–1522. doi: 10.1002/ejp.1979. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Williamson A, Hoggart B. Pain: A review of three commonly used pain rating scales. J. Clin. Nurs. 2005;14:798–804. doi: 10.1111/j.1365-2702.2005.01121.x. [ DOI ] [ PubMed ] [ Google Scholar ] Jacobsen BK, Eggen AE, Mathiesen EB, Wilsgaard T, Njølstad I. Cohort profile: The Tromsø study. Int. J. Epidemiol. 2012;41:961–967. doi: 10.1093/ije/dyr049. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Breivik H, et al. Assessment of pain. Br. J. Anaesth. 2008;101:17–24. doi: 10.1093/bja/aen103. [ DOI ] [ PubMed ] [ Google Scholar ] Jensen MP, Karoly P, Braver S. The measurement of clinical pain intensity: A comparison of six methods. Pain. 1986;27:117–126. doi: 10.1016/0304-3959(86)90228-9. [ DOI ] [ PubMed ] [ Google Scholar ] Keller S, et al. Validity of the brief pain inventory for use in documenting the outcomes of patients with noncancer pain. Clin. J. Pain. 2004;20:309–318. doi: 10.1097/00002508-200409000-00005. [ DOI ] [ PubMed ] [ Google Scholar ] Klepstad P, et al. The Norwegian brief pain inventory questionnaire: Translation and validation in cancer pain patients. J. Pain Sympt. Manag. 2002;24:517–525. doi: 10.1016/S0885-3924(02)00526-2. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 39,
+      "chunk_id": "30cae058-aafb-4181-9f5a-e27af0b8b505",
+      "cited_text": "Psychological distress can also initiate and perpetuate physiological stress activation. The Cognitive Activation Theory of Stress (CATS) theory offers insights into how stress impacts health 29 . According to CATS, individuals´ perceptions and interpretations of perceived stressors are crucial. When individuals feel helpless or hopeless, the stress responses will persist, potentially leading to illness or disease. Furthermore, a bidirectional relationship exists between chronic stress and sleep disturbances, particularly insomnia, which is prevalent in chronic pain patients 30 and often results in fatigue 31 , a common complaint among individuals with chronic pain 32 . Recent studies have also revealed the predictive value of sleep disturbances and fatigue 33 , 34 , warranting further investigation in diverse pain populations."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 40,
+      "chunk_id": "6d90b602-42ac-4dbc-a0ab-3ff44bc21ac3",
+      "cited_text": "The Cognitive Activation Theory of Stress (CATS) also serves as a foundational framework for understanding the relationship between physical activation and fatigue 70 . This state of persistent activation can result in poor sleep patterns, but also trigger automatic and adaptive “alarms”, leading to behavioral changes, such as the emergence of symptoms like pain or fatigue. Chronic stress activation can also lead to psychological effects like worry and rumination, contributing to persistent activation and ultimately fatigue. Notably, since fatigue is common among individuals with chronic pain, with 60–70% reporting co-occurring persistent fatigue 34 , 71 , the association between fatigue and pain-related disability in our study was expected. Additionally, psychological distress and pain are closely related to fatigue; the longer and more intense pain the more pronounced the fatigue 72 . While fatigue was indeed associated with pain-related disability, the relationship between catastrophizing, psychological distress, perceived injustice, sleep problems and pain-related disability was even stronger. These results are in line with earlier literature but challenge previous perceptions that pain intensity is the primary driver of pain-related disability."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 41,
+      "chunk_id": "5bece8a1-e839-423a-a655-5d089c442c74",
+      "cited_text": "Wyller VB, Eriksen HR, Malterud K. Can sustained arousal explain the chronic fatigue syndrome? Behav. Brain Funct. 2009;5:10. doi: 10.1186/1744-9081-5-10. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Creavin ST, Dunn KM, Mallen CD, Nijrolder I, van der Windt DA. Co-occurrence and associations of pain and fatigue in a community sample of Dutch adults. Eur. J. Pain. 2010;14:327–334. doi: 10.1016/j.ejpain.2009.05.010. [ DOI ] [ PubMed ] [ Google Scholar ] Løke D, et al. The role of pain and psychological distress in fatigue: A co-twin and within-person analysis of confounding and causal relations. Health Psychol. Behav. Med. 2022;10:160–179. doi: 10.1080/21642850.2022.2033121. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Martinez-Calderon J, Zamora-Campos C, Navarro-Ledesma S, Luque-Suarez A. The role of self-efficacy on the prognosis of chronic musculoskeletal pain: A systematic review. J. Pain. 2018;19:10–34. doi: 10.1016/j.jpain.2017.08.008. [ DOI ] [ PubMed ] [ Google Scholar ] Mansell G, Kamper SJ, Kent P. Why and how back pain interventions work: What can we do to find out? Best Pract. Res. Clin. Rheumatol. 2013;27:685–697. doi: 10.1016/j.berh.2013.10.001. [ DOI ] [ PubMed ] [ Google Scholar ] Vedaa Ø, et al. Effects of digital cognitive behavioural therapy for insomnia on insomnia severity: A large-scale randomised controlled trial. Lancet Dig. Health. 2020;2:e397–e406. doi: 10.1016/S2589-7500(20)30135-7. [ DOI ] [ PubMed ] [ Google Scholar ] Ashar YK, et al. Effect of pain reprocessing therapy vs placebo and usual care for patients with chronic back pain: A randomized clinical trial. JAMA Psychiatry. 2022;79:13–23. doi: 10.1001/jamapsychiatry.2021.2669. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Tseli E, et al. Prognostic factors for physical functioning after multidisciplinary rehabilitation in patients with chronic musculoskeletal pain: A systematic review and meta-analysis. Clin. J. Pain. 2019;35:148. doi: 10.1097/AJP.0000000000000669. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 42,
+      "chunk_id": "3840240d-4d52-485e-bc4e-aa51a07586ea",
+      "cited_text": "Fear, worry and helplessness can trigger physiological responses trough the activation of the sympathetic nervous system, the body's “fight or flight” response 29 . Chronic stress activation, characterized by feelings of helplessness and hopelessness as opposed to coping, can have profound implications for health, such as cardiovascular issues, immune system dysfunction, and even sleep disturbances, such as insomnia or disrupted sleep patterns, similar to pain-mechanisms in social rejection contexts 27 . Insomnia is often an early sign of persistent stress, but the relationship may be bidirectional. Prolonged stress can lead to poor sleep, while inadequate sleep can trigger stress. In our study, we observed a strong association between sleep problems and pain-related disability, about as strong as for pain-intensity. The association is consistent with previous research showing that individuals with chronic pain often experience sleep disturbances 30 . Furthermore, it's worth noting that research suggest a potential link between poor sleep and increased pain sensitivity 69 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 43,
+      "chunk_id": "56e9b98d-88c6-42c4-87f2-a9f582e51e1b",
+      "cited_text": "References Breivik H, Collett B, Ventafridda V, Cohen R, Gallacher D. Survey of chronic pain in Europe: Prevalence, impact on daily life, and treatment. Eur. J. Pain. 2006;10:287–333. doi: 10.1016/j.ejpain.2005.06.009. [ DOI ] [ PubMed ] [ Google Scholar ] Landmark T, et al. Chronic pain: One year prevalence and associated characteristics (the HUNT pain study) Scand. J. Pain. 2013;4:182–187. doi: 10.1016/j.sjpain.2013.07.022. [ DOI ] [ PubMed ] [ Google Scholar ] Hashmi JA, et al. Shape shifting pain: Chronification of back pain shifts brain representation from nociceptive to emotional circuits. Brain. 2013;136:2751–2768. doi: 10.1093/brain/awt211. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 44,
+      "chunk_id": "62634b0a-3148-4e7f-9e33-c449872a8fc8",
+      "cited_text": "On the other hand, self-efficacy, defined as an individual's belief in their ability to perform tasks or achieve goals 35 , appears to serve as a buffer against heightened stress levels. This belief enhances motivation and shapes the pain experience by fostering confidence in one's ability to influence their suffering 35 . Improved pain-related self-efficacy is associated with enhanced coping abilities 36 . Furthermore, resilience plays a vital role in buffering against stressors that could impact the pain experience."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 45,
+      "chunk_id": "407c9dc2-b87c-4b99-8161-1c1af8e3cda5",
+      "cited_text": "Self-efficacy, defined as the belief in one's ability to cope with challenges, can positively impact various psychosocial factors and pain-related disability 73 . General self-efficacy, as measured in this study, encompasses aspects of optimism and coping with life in general, rather than specifically focusing on pain-related self-efficacy. It is important to discuss the implications and limitations of using general self-efficacy in a chronic pain population. Few studies have examined general self-efficacy in the context of chronic pain to determine whether it represents domain-specific coping or general coping skills and how it correlates with functional outcomes. Our study identified a negative correlation between self-efficacy and pain-related disability, indicating that low self-efficacy is associated with increased pain-related disability. This observation is in line with previous research suggesting that self-efficacy mediates the impact of pain intensity on pain-related disability 73 ."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 46,
+      "chunk_id": "57ac7c6e-1cd8-426d-bfc0-36e9d96ceea0",
+      "cited_text": "The association between pain intensity and the impact on functional abilities, referred to as pain-related disability, remains uncertain due to the inconsistent findings in existing research 11 . This uncertainty suggests that factors beyond pain intensity, such as widespread pain and psychosocial co-morbidity, significantly contribute to pain-related disability 12 , 13 . Studies have indicated that cognitive behavioral therapy (CBT) can reduce disability by diminishing maladaptive responses like pain-related fear and catastrophizing, while strengthening self-efficacy. However, the effectiveness of CBT in reducing pain intensity does not appear to outperform that of control treatments 14 . Consequently, further research is essential to gain a better understanding of the factors influencing pain-related disability."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 47,
+      "chunk_id": "74962c2a-4c50-453a-81ee-ed49b640d544",
+      "cited_text": "Vera Cruz G, et al. Machine learning reveals the most important psychological and social variables predicting the differential diagnosis of rheumatic and musculoskeletal diseases. Rheumatol. Int. 2022;42:1053–1062. doi: 10.1007/s00296-021-04916-1. [ DOI ] [ PubMed ] [ Google Scholar ] Murillo C, et al. How do psychologically based interventions for chronic musculoskeletal pain work? A systematic review and meta-analysis of specific moderators and mediators of treatment. Clin. Psychol. Rev. 2022;94:102160. doi: 10.1016/j.cpr.2022.102160. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 48,
+      "chunk_id": "4c4dfbad-0bd7-4f96-b368-cb3c6e06f0df",
+      "cited_text": "The observed interaction between pain duration, pain bothersomeness, and pain-related disability is a noteworthy finding. It suggests that as pain persists over time, the perceived bothersomeness of the pain may gradually diminish in its impact on daily functioning. One might speculate that individuals experiencing chronic pain may develop adaptive mechanisms or coping strategies over time, which allow them to better manage and adapt to the presence of persistent pain. These adaptations might reduce the perceived interference of pain with their daily lives. Additionally, it highlights the dynamic nature of pain experiences and the need to consider how pain perceptions and their impact may evolve with longer pain durations."
+    },
+    {
+      "source_id": "e89f1c27-263f-4aef-bbd7-0d44d2ecd266",
+      "citation_number": 49,
+      "chunk_id": "1f5eb251-d905-43f9-a587-f194645a3f53",
+      "cited_text": "Nevertheless, it is crucial to recognize that the findings from our multiple regression model, while significant, provide just a piece of the full puzzle. Pain-related disability is a multifaced outcome influenced by a range of factors, and our study concentrated on the psychosocial aspects. Many other variables are likely to influence pain-related disability. These include underlying medical conditions, lifestyle factors, cultural influences, and social determinants. The relative scarcity of social variables in our analysis is a particular issue that should be followed up in future studies. Understanding the multifaceted relationship between pain intensity, psychosocial variables, and pain-related disability is still crucial for developing more comprehensive and effective interventions in the field of pain management and rehabilitation."
+    }
+  ]
+}

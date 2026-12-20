@@ -1,0 +1,705 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Hinz E, Vitali AJ, Tong G, Pontzer H, Copeland WE [1-3].\n- **Exact Full Title:** Childhood Allostatic Load Predicts Cardiometabolic Health in Adulthood [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Proc Natl Acad Sci U S A*. 2025 Sep 22;122(39):e2508549122 (Issue date: 2025 Sep 30; PMC available: 2025 Dec 4; PMCID: PMC12501187; PMID: 40982685). DOI: 10.1073/pnas.2508549122. URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12501187/ [1, 4, 5].\n- **Study Design:** Human longitudinal developmental epidemiology cohort study using an accelerated cohort design with a 20-year follow-up, drawing data from the Great Smoky Mountains Study (GSMS) [6-8].\n- **Population / Sample:** Human youth recruited across three cohorts at ages 9, 11, and 13 from 11 counties in western North Carolina (total N = 1,420), assessed annually through age 16 (n = 2,238 complete childhood biomarker observations) and re-assessed at age 30 (n = 650 with complete anthropometric and biomarker data in both adolescence and adulthood, representing 45.8% of the original sample; 48% female, 52% male; 62% white, 6% Black, 32% American Indian) [8-10].\n\n### A. Empirical Measurements & Own Findings\n- **Childhood/Adolescent Biomarkers & Anthropometrics (Ages 9–16):**\n  - Capillary finger-stick dried blood spots (DBS) were assayed for neuroendocrine hormones—cortisol (µg/dL) and dehydroepiandrosterone sulfate (DHEA-S, ng/mL) via radioimmunoassay (RIA)—and immune markers—C-reactive protein (CRP, mg/L) and Epstein-Barr Virus (EBV) antibodies via enzyme-linked immunosorbent assay (ELISA) [11, 12]. At age 16, funds were only available to assay cortisol, CRP, and EBV antibodies, leaving DHEA-S unmeasured at that wave [7, 13].\n  - DBS CRP values were converted to serum high-sensitivity CRP (hsCRP) equivalents using the equation `1.38*(DBS CRP value) - 0.97`, and observations > 10 mg/L (n = 69) were excluded as acute infection [11]. Cortisol, DHEA-S, CRP, and EBV values were log10-transformed prior to analysis [12].\n  - Body mass index (BMI, kg/m²) was calculated from interviewer-measured weight and height [11].\n  - Covariates included age, sex, race/ethnicity (white, Black, American Indian), self-rated pubertal status via Tanner staging (I: prepubertal; II–IV: intrapubertal; V: postpubertal), and childhood socioeconomic status (SES; binary indicator of household income ever falling below the federal poverty level) [8, 11, 14, 15].\n- **Allostatic Load (AL) Operationalization:**\n  - Two sex- and age-standardized scoring methods were constructed across complete childhood observations (n = 2,238): (1) a dichotomous sum score (0–5) assigning 1 point per biomarker in the highest sex- and age-specific quartile (≥75th percentile), and (2) a continuous sum z-score summing standardized values (mean = 0, SD = 1) across cortisol, DHEA-S, CRP, EBV, and BMI [9, 16].\n  - Three temporal aggregation methods were tested per participant: *mean* AL across all childhood observations, *maximum* AL across observations, and *latest/oldest* childhood AL observation [14, 17]. Sensitivity versions omitted BMI (entering childhood BMI as a covariate) or omitted CRP (entering CRP as a covariate) [17, 18].\n- **Adult Cardiometabolic Outcomes (Age 30):**\n  - A composite adult cardiometabolic (CMB) score was constructed by summing sex-standardized z-scores for BMI (kg/m²), resting systolic blood pressure (SBP, mmHg; mean of two readings 20 minutes apart via Omron wrist cuff), diastolic blood pressure (DBP, mmHg), and waist-to-hip ratio (WHR; waist circumference divided by hip circumference) [5, 19, 20].\n- **Own Empirical Findings (Significant vs. Non-Significant):**\n  - *Descriptive & Sex/Age Differences:* Mean levels of all AL indicators increased across ages 9–16 [7]. EBV antibodies were significantly higher in females than males (t = 7.94, p < 0.001) [7]. Cortisol was significantly higher in males at ages 9–11 (p < 0.01), showed no significant sex difference at ages 12–14, and was significantly higher in females at ages 15–16 (p < 0.01) [7]. Mean BMI, CRP, and DHEA-S did not differ significantly by sex [7].\n  - *Primary Linear Regression Models:* Across all models (mean, maximum, and oldest; dichotomous sum and z-score sum), higher childhood AL significantly predicted poorer adult cardiometabolic health (higher CMB score) at age 30 (all p < 0.001) [5, 15, 21, 22]. Specifically, for dichotomous sum scores: AL Mean β = 1.03 (95% CI [0.83, 1.22], Adj. R² = 0.24), AL Max β = 0.84 ([0.67, 1.01], Adj. R² = 0.23), and AL Last β = 0.84 ([0.67, 1.02], Adj. R² = 0.22) [15, 22]. For z-score sum models: AL Mean β = 0.45 ([0.37, 0.53], Adj. R² = 0.26), AL Max β = 0.44 ([0.37, 0.52], Adj. R² = 0.26), and AL Last β = 0.41 ([0.34, 0.49], Adj. R² = 0.25) [15, 22].\n  - *Variance Explained & Model Comparison:* Childhood AL uniquely explained approximately 16% of the variance in adult CMB scores (semi-partial R²) across models [21]. The slight R² improvement of the z-score approach over the dichotomous approach was not statistically significant [23].\n  - *Covariate Effects:* In the primary models, American Indian race was significantly associated with higher adult CMB scores (p < 0.001 across all models), whereas Black race, intrapubertal/postpubertal Tanner stage, and childhood poverty SES were not statistically significant [15, 22].\n  - *Sensitivity & Imputation Analyses:* Removing BMI from the AL index and entering childhood BMI as a covariate attenuated the AL–CMB association, but childhood AL remained a significant predictor alongside childhood BMI as a significant independent predictor [18]. Removing CRP from the AL index and entering it as a covariate similarly yielded significant independent associations for both AL and CRP [18]. Multiple imputation across 20 datasets (via `mice` and Rubin's rules) produced results nearly identical to unimputed models [10, 24].\n  - *Biomarker Decomposition & Subgroup Interactions:* In individual biomarker models adjusted for race/ethnicity, pubertal stage, and childhood SES, childhood BMI, CRP (strongest associations), and DHEA-S significantly predicted adult CMB score, whereas childhood cortisol and EBV antibodies showed no significant association with adult CMB score [25, 26]. Interaction terms between childhood AL and sex, and between childhood AL and race/ethnicity (American Indian vs. non-American Indian), were not statistically significant [27].\n\n### B. Secondary Literature & Mechanisms Cited\n- **Allostasis and Allostatic Load Framework:** Physiological systems work to maintain stability in response to perceived environmental demands or stressors (Sterling & Eyer, 1988) [28, 29]. Chronic stress exposure causes prolonged activation and overtaxing of allostatic responses, producing system-wide physiological dysregulation [28]. AL indexes chronic activation across cardiovascular, metabolic, immune, and central nervous system responses (McEwen, 1998; Seeman et al., 1997) and reliably predicts adult morbidity and mortality (Seeman et al., 2001; Parker et al., 2022; Mattei et al., 2010; Karlamangla et al., 2006; Guidi et al., 2020) [28, 29].\n- **Developmental Embedding of Early Adversity:** Elevated AL during sensitive developmental periods may exert lasting downstream effects on developmental processes and adult physiological functioning (Hertzman & Boyce, 2010) [29, 30]. Prior studies using recalled childhood stress linked early-life adversity to adult AL (Misiak et al., 2022; Finlay et al., 2022) [29, 30]. Longitudinal youth studies demonstrated that childhood poverty predicts adolescent AL trajectories and perceived discrimination is associated with elevated adolescent AL (Evans & France, 2022; Evans & Kim, 2012; Fuller-Rowell et al., 2012) [29, 30]. Reviews also link higher AL to worse health outcomes in children and adolescents (Lucente & Guidi, 2023; Whelan et al., 2021) [31, 32].\n- **Methodological Heterogeneity & Scoring:** Substantial heterogeneity exists across studies in biomarker selection and physiological systems sampled (Duong et al., 2017; Johnson et al., 2017; Juster et al., 2010; McCrory et al., 2023) and in scoring algorithms (Carbone et al., 2022) [29, 32, 33]. A meta-analysis reported that mortality associations did not markedly differ by AL scoring method and that multi-system AL scores generally outperform single biomarkers (Parker et al., 2022) [29, 33]. Continuous scoring is recommended over dichotomous cutoffs to preserve biological variability (Beltran & Tarwater, 2024), while sex- and age-specific distributions account for adolescent developmental trajectories (Carbone et al., 2022) [23, 32].\n- **Biomarker-Specific Pathways:**\n  - *Cortisol:* In an adult individual participant data meta-analysis, highest-risk quartiles of BMI, DHEA-S, and CRP predicted poor self-rated health, whereas cortisol did not predict longitudinal health outcomes (McCrory et al., 2023) [26, 29]. Biomarkers fluctuate during acute perturbations and return to homeostasis when perturbations abate [26].\n  - *DHEA-S:* Although adult AL studies typically treat low DHEA-S as a risk marker (Seeman et al., 1997; McCrory et al., 2023), elevated childhood DHEA-S is associated with early adrenarche and earlier pubertal development (Santos-Silva et al., 2023; Sudman et al., 2024; Pereira et al., 2017) as well as higher BMI and metabolic syndrome components (Santos-Silva et al., 2023; Pereira et al., 2022; Utriainen et al., 2007) [26, 29, 32].\n  - *CRP, BMI, and EBV:* Elevated CRP is associated with increased BMI and adiposity (Choi et al., 2013; Timpson et al., 2011), and BMI may mediate effects on CRP and EBV (Hedström et al., 2021) [17, 18, 32, 34]. CRP > 10 mg/L indexes acute infection, whereas values < 10 mg/L index chronic, low-grade inflammation (Nehring et al., 2025) [11, 34].\n\n### C. Deep Extraction by 7-Pillar Items\n*(Note: This source investigates childhood allostatic load and adult cardiometabolic health rather than Fear specifically; only items supported by the source are expanded below.)*\n\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Physiological systems continuously adapt to maintain internal stability in response to perceived environmental demands or stressors [28]. When stress exposure becomes chronic, prolonged activation overtaxes these allostatic responses, impairing the ability to return to baseline and producing system-wide physiological dysregulation (allostatic load) [28, 35]. While individual biomarkers fluctuate in response to acute perturbations and return to homeostasis once perturbations abate, cumulative physiological wear and tear incurred during sensitive developmental periods (ages 9–16) is not merely transient and predicts cardiometabolic dysregulation up to 15–20 years later in adulthood [26, 31].\n- **11. Possible Systemic Origins:** The source highlights early-life adversity and chronic childhood stress exposure as drivers of elevated AL [30, 35, 36]. Specifically, cited literature links childhood poverty to adolescent AL trajectories and perceived discrimination to elevated adolescent AL, while the current study adjusts for childhood household poverty (federal poverty level) and race/ethnicity [11, 14, 30].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** The study measures neuroendocrine HPA-axis hormones—cortisol (µg/dL) and DHEA-S (ng/mL)—alongside the inflammatory marker CRP (mg/L) [11, 12]. In this developmental cohort, elevated childhood DHEA-S (interpreted as a marker of early neuroendocrine dysregulation and early adrenarche rather than the low DHEA-S risk pattern seen in adults) and elevated CRP significantly predicted poorer adult cardiometabolic scores, whereas childhood cortisol did not [25, 26].\n- **14. Systemic Physiological Responses:** The AL index integrates multi-system activity across immune function (chronic low-grade inflammation indexed by hsCRP < 10 mg/L; cell-mediated immunity indexed by EBV antibodies), metabolic/anthropometric status (childhood BMI), and neuroendocrine function [6, 11, 12]. Adult cardiometabolic outcomes at age 30 encompass cardiovascular regulation (resting SBP and DBP) and metabolic/adiposity indices (BMI and WHR) [19, 20].\n- **15. Stress Axes Activation (HPA & SAM):** The study directly assesses HPA/adrenocortical neuroendocrine indicators (cortisol and DHEA-S) across ages 9–16 [7, 12]. Sex-specific developmental shifts were observed for cortisol (higher in males at ages 9–11, no difference at 12–14, higher in females at 15–16) [7]. High DHEA-S in childhood is discussed as an indicator of early adrenarche and neuroendocrine dysregulation contributing to long-term wear and tear [26]. Sympathetic-adrenal-medullary (SAM) catecholamines were not measured.\n- **18. Subtle or Latent Signs:** The authors note that AL indices can identify children and adolescents who are internally physiologically dysregulated while otherwise appearing healthy, prior to the emergence of overt midlife cardiometabolic disease [35].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated childhood biomarkers (cortisol, DHEA-S, CRP, EBV antibodies, BMI) combined into composite AL scores reliably predicted adult cardiometabolic risk (SBP, DBP, WHR, BMI) at age 30, with childhood BMI, CRP, and DHEA-S driving the individual biomarker associations [5, 25]. The GSMS cohort is noted as tracking both psychiatric and physical functioning outcomes, and cited literature links adult AL to broader morbidity and all-cause mortality [8, 28].\n\n### D. Author-Stated Methodological Limitations\n- **Biomarker Fluctuation & Measurement Error:** The fluctuating nature of stress biomarkers makes consistent longitudinal capture of AL challenging and may introduce measurement error [37].\n- **Limited Biomarker Panel & Operationalization Uncertainty:** Only five biomarkers were available in the dataset (and DHEA-S was not assayed at age 16 due to funding limits), which may not fully capture allostasis induced by chronic childhood stress [7, 37]. Given the lack of consensus on AL operationalization, the composite may be interpreted more broadly as a biological risk index rather than a definitive representation of AL [37].\n- **Unmeasured Cardiometabolic & AL Indicators:** Commonly used childhood AL markers (e.g., childhood blood pressure, lipid panels) and key adult cardiometabolic disease risk factors (e.g., insulin sensitivity/HbA1c, lipid dysregulation/LDL) were not measured [37].\n- **Sample Generalizability:** The regional Southeastern US sample overrepresents American Indian participants (32%) and underrepresents Black participants (6%) compared to the general US population, limiting generalizability [8, 38].\n- **Non-Causal Observational Design:** Although robust longitudinal associations were observed, the cohort study design cannot determine causality [38].\n\n### E. Items Not Covered in This Source\n- `1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 16, 17, 19, 20` (This source examines childhood allostatic load and adult cardiometabolic health rather than Fear specifically.)\n\nWould you like to extract the next source in your notebook using this same structure?",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Fear\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "2edaa07f-5ed1-49b3-a3d0-71acb03ce11f",
+  "sources_used": [
+    "518b0cee-1196-40f0-9363-4dac4311691f"
+  ],
+  "citations": {
+    "1": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "2": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "3": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "4": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "5": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "6": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "7": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "8": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "9": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "10": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "11": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "12": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "13": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "14": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "15": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "16": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "17": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "18": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "19": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "20": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "21": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "22": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "23": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "24": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "25": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "26": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "27": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "28": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "29": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "30": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "31": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "32": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "33": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "34": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "35": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "36": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "37": "518b0cee-1196-40f0-9363-4dac4311691f",
+    "38": "518b0cee-1196-40f0-9363-4dac4311691f"
+  },
+  "references": [
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 1,
+      "chunk_id": "a2bb1b7b-eae9-4f36-ab72-cf203fb8e87f",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Proc Natl Acad Sci U S A . Author manuscript; available in PMC: 2025 Dec 4. Published in final edited form as: Proc Natl Acad Sci U S A. 2025 Sep 22;122(39):e2508549122. doi: 10.1073/pnas.2508549122 Search in PMC Search in PubMed View in NLM Catalog Add to search Childhood Allostatic Load Predicts Cardiometabolic Health in Adulthood Elena Hinz Elena Hinz 1 Department of Evolutionary Anthropology, Duke University, Durham, NC 27708 Find articles by Elena Hinz 1, *"
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 2,
+      "chunk_id": "8f841861-c6e7-4f74-a966-8131088a57f7",
+      "cited_text": ", Alexander J Vitali Alexander J Vitali 2 Larner College of Medicine, University of Vermont, Burlington, VT 05405 Find articles by Alexander J Vitali 2 , Guangyu Tong Guangyu Tong 3 Department of Internal Medicine, Yale School of Medicine, New Haven, CT 06510 4 Department of Biostatistics, Yale School of Public Health, New Haven, CT 06510 5 Center for Methods in Implementation and Prevention Science, Yale School of Public Health, New Haven, CT 06510 Find articles by Guangyu Tong 3, 4, 5 , Herman Pontzer Herman Pontzer"
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 3,
+      "chunk_id": "72488308-a3e4-48da-9196-a8c2d57d7ca3",
+      "cited_text": "1 Department of Evolutionary Anthropology, Duke University, Durham, NC 27708 6 Duke Global Health Institute, Duke University, Durham, NC 27708 Find articles by Herman Pontzer 1, 6 , William E Copeland William E Copeland 7 Department of Psychiatry, University of Vermont, Burlington, VT 05401 Find articles by William E Copeland 7 Author information Article notes Copyright and License information 1 Department of Evolutionary Anthropology, Duke University, Durham, NC 27708 2 Larner College of Medicine, University of Vermont, Burlington, VT 05405 3"
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 4,
+      "chunk_id": "f7769b9a-ea22-4554-8421-aadbf06f8373",
+      "cited_text": "Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC12501187/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 5,
+      "chunk_id": "4d50605f-5a14-48e3-a702-844fb39d107b",
+      "cited_text": "Corresponding author: Elena Hinz, elena.hinz@duke.edu Issue date 2025 Sep 30. PMC Copyright notice PMCID: PMC12501187 NIHMSID: NIHMS2118770 PMID: 40982685 The publisher's version of this article is available at Proc Natl Acad Sci U S A Abstract Allostatic load (AL) measures multi-system physiological functioning to reflect the cumulative burden of chronic stress. Incurring AL during sensitive developmental periods such as childhood may affect health outcomes later in life, but longitudinal measures to test these life course effects are lacking. This study tested associations between childhood AL and adult cardiometabolic health in a large sample of youth repeatedly measured across ages 9-16, and their adult cardiometabolic health at age 30. AL scores were calculated at each age by summing across sex- and age-standardized values for biomarkers representing immune (C-Reactive Protein, Epstein-Barr Virus antibodies), neuroendocrine (cortisol, DHEA-s), and cardiometabolic indicators (body mass index; BMI). Adult cardiometabolic health was measured using a composite sum score of sex-standardized systolic and diastolic blood pressure, BMI, and waist-to-hip ratio. Multiple approaches aggregating repeated AL scores were tested, including mean, maximum, oldest available AL score across childhood, and a version omitting BMI from the index. Childhood AL was significantly associated with adult cardiometabolic health (p<0.001), with higher AL predicting worse cardiometabolic outcomes at age 30 in all models, regardless of how AL was defined. Sensitivity analyses to address potential bias from missing observations using 20 imputed datasets were consistent with unimputed models. Follow-up analyses suggested risk for adult cardiometabolic outcomes was primarily associated with C-reactive protein, DHEA-s, and childhood BMI. In this cohort study, physiological dysregulation experienced in early life had lasting consequences. These results underscore the importance of childhood as a sensitive period during which cumulative stress exposure can shape long-term health trajectories."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 6,
+      "chunk_id": "dc328464-190a-48af-95e6-d54a5d8b3b42",
+      "cited_text": "In this study, we examined the impact of childhood and adolescent AL on adult cardiometabolic measures, using a longitudinal design with 20-year follow-up. Drawing on samples from the Great Smoky Mountains Study ( 20 , 21 ), we developed AL scores for children recruited in middle childhood (at age 9, 11, or 13) and followed up repeatedly through age 16, and tested whether early life AL predicted cardiometabolic outcomes at an age 30 follow up. Our AL construct captured physiological dysregulation in immune (C-Reactive Protein, Epstein Barr Virus antibodies [EBV]), metabolic (body mass index), and neuroendocrine (cortisol, DHEA-S) function, enabling us to assess different AL constructs. Given the multiple assessments within childhood, we were able to compare different measures of AL score (mean and maximum, as well as AL at oldest timepoint) across this early life period."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 7,
+      "chunk_id": "5b7e571c-5b02-4233-98d6-0a81b65b0f24",
+      "cited_text": "Results Descriptive Statistics. Table 1 presents descriptive information on the AL measures and individual indicators by age and by sex. Variability in the number of observations at each age is related to the study design (i.e., accelerated cohort design with three cohorts age 9, 11, and 13 at intake), participant willingness to provide a blood sample, and assay schedule (e.g., funds were only available to assay cortisol, CRP and EBV antibodies at age 16). Information on missing data at each wave of assessment is provided in supplementary table S1 . Notably, mean levels of all AL indicators increased across the age span, although the magnitude of the increases was variable. Mean levels of EBV antibodies were higher in females than males (two-sample t-test: t = 7.94, p<0.001). Mean levels of BMI, CRP, and DHEA-S did not vary significantly by sex. Mean levels of cortisol were higher in males from ages 9-11 (two-sample t-test; p<0.01), showed no significant difference between the sexes from ages 12-14, and were higher in females at ages 15-16 (two-sample t-test; p<0.01)."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 8,
+      "chunk_id": "571d2b90-8791-4738-aa14-16ee30a959b9",
+      "cited_text": "Materials and Methods Participants. This study uses data collected as part of the Great Smoky Mountains Study (GSMS), a longitudinal developmental epidemiology study that tracks psychiatric and physical functioning outcomes in children from western North Carolina ( 20 , 21 ). Three cohorts of children, ages 9, 11, and 13, were recruited from 11 counties for a total of n=1,420 participants. Full study protocols were approved by Duke University Medical Center Institutional Review Board. Informed consent was obtained from both children and parents. Each cohort was assessed annually by trained interviewers across consecutive waves of data collection, resulting in longitudinal observations spanning from ages 9-16. Participants were assessed again at age 30. Of the 1,420 GSMS participants, 650 had complete anthropometric and biomarker data in adolescence and at age 30. Of the 650 participants included in the sample, 48% are female and 52% male; 62% identify as white, 6% as Black, and 32% as American Indian. Further information on GSMS sampling methods and study design are detailed elsewhere ( 20 , 21 )."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 9,
+      "chunk_id": "abff9663-a2ea-4a9f-a17a-e52f6b02f13f",
+      "cited_text": "The first approach, a dichotomous sum score, was based on the most frequently encountered AL scoring method ( 15 ), which assigns each biomarker a 0 or 1 based on population-level quartiles of risk. The dataset was filtered to include only observations from ages 9-16 which contain measurements for the complete scope of AL biomarkers (n=2238). The data were then grouped by sex and age at observation. Each AL biomarker was assigned a score of 1 if its value fell within the highest (≥ 75 th percentile) sex- and age-specific quartile and a score of 0 otherwise. An AL index was then calculated at each observation by summing across the dichotomized biomarkers for a total possible score ranging from 0-5."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 10,
+      "chunk_id": "5ac61555-29f9-422f-991b-edae7985aca9",
+      "cited_text": "Of the original 1420 participants, all were assessed during childhood/adolescence (ages 9 to 16) and 650 (or 45.8%) were assessed in adulthood (at age 30). Participation in childhood or adult assessments was not associated with sex assigned at birth or race/ethnicity. Missingness of individual adult outcome items within completed adult interviews was rare (~1%). Twenty imputed datasets were generated to address missingness in both outcome and covariate data ( 43 ). The R package “mice” was used for both multi-level imputation accounting for repeated measures in childhood within individuals and synthesis of regression analysis results ( 44 )."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 11,
+      "chunk_id": "eb166bb0-39c0-483d-934e-1ba9682d4fb9",
+      "cited_text": "Measures Biomarkers and Anthropometrics. Participants provided blood samples via capillary finger stick collected on filter paper (dried blood spots; DBS) at each adolescent observation using a procedure previously described elsewhere ( 35 ). Samples were allowed to dry at room temperature, refrigerated, and then shipped within two weeks of collection to the laboratory where they were stored frozen (−28°C) until they were assayed. Assays on the complete scope of biomarkers included in the AL scores were conducted on DBS samples through age 16. The assays used to measure hormone concentrations of DHEA-S (ng/mL) and cortisol (ug/dL) were adapted for use in DBS samples using commercially available radioimmunoassay (RIA) kits ( 35 ). Enzyme linked immunosorbent assays adapted for use with DBS samples were used to measure EBV antibodies ( 36 ) and CRP (mg/L) concentrations ( 37 ). Serum equivalents of CRP were calculated based on a validation study that assessed the linear correlation between serum and DBS CRP values using the following equation: serum (hsCRP) = 1.38*(DBS CRP value) – 0.97 ( 38 ). Observations of CRP concentrations greater than 10 mg/L were excluded from analyses (n=69), as values above this threshold indicate acute infection and values below 10 mg/L index the extent of chronic, low-grade inflammation ( 39 ). Other variables include age at adolescent observation, pubertal status, sex, race, childhood socioeconomic status (SES), and BMI. At each adolescent observation, the interviewer assessed the participant's weight (kg) and height (m), from which BMI was calculated (kg/m 2 ). Pubertal status was assessed at each observation based on the standard Tanner staging system developed for clinical use ( 40 ). Participants rated themselves on a scale of I-V (I:prepubertal; II-IV: intrapubertal; V: postpubertal) based on sex-appropriate schematic drawings of secondary sexual characteristics. Childhood SES was indicated as a binary variable depending on whether the participant's household ever fell under the federal poverty level based on household income and family size throughout all childhood observations."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 12,
+      "chunk_id": "1954edb3-a28f-4c80-95b3-b8d532a6d413",
+      "cited_text": "Allostatic Load Scores. Three approaches were used to calculate adolescent allostatic load scores based on methods encountered in the literature. Each approach is designed to summarize physiological activity across cardiometabolic, immune, and neuroendocrine systems. The following biomarkers were incorporated into each approach: cortisol (neuroendocrine), DHEA-S (neuroendocrine), CRP (immune), EBV (immune), and BMI (cardiometabolic). Cortisol, DHEA-S, CRP, and EBV values were log 10 -transformed to improve normality prior to analysis."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 13,
+      "chunk_id": "3f63dec3-70e2-45cf-883a-86f8a65b19bf",
+      "cited_text": "Table 1. Descriptive table displaying the mean (SD) of raw variables used in allostatic load indices at each age across adolescence (Male/Female), allostatic load scores (dichotomous sum score and sum z-score) at each adolescent age, and cardiometabolic score variables at age 30. <cited_table>",
+      "cited_table": {
+        "num_columns": 9,
+        "rows": [
+          [
+            "Age",
+            "N (M/F)",
+            "Cortisol (ug/dL)",
+            "DHEA-s (ng/mL)",
+            "CRP (mg/L)",
+            "EBV antibodies",
+            "BMI (kg/m",
+            "AL Score (dichot.)",
+            "AL Score (z-score)"
+          ],
+          [
+            "9",
+            "281",
+            "16.4 (7.7)",
+            "691.6 (576.8)",
+            "0.8 (1.5)",
+            "77 (59.9)",
+            "19.5 (4.6)",
+            "1.28 (1.23)",
+            "0.06 (2.9)"
+          ],
+          [
+            "^^",
+            "233",
+            "14.0 (5.6)",
+            "661.4 (441.7)",
+            "0.9 (1.4)",
+            "88.3 (66.1)",
+            "19.0 (4.3)",
+            "1.23 (1.02)",
+            "0.06 (2.5)"
+          ],
+          [
+            "10",
+            "273",
+            "16.3 (6.8)",
+            "839.3 (602.1)",
+            "0.9 (1.4)",
+            "89 (58.7)",
+            "20.4 (5.2)",
+            "1.21 (1.14)",
+            "−0.07 (2.7)"
+          ],
+          [
+            "^^",
+            "224",
+            "14.2 (5.7)",
+            "869.3 (593.4)",
+            "0.9 (1.6)",
+            "108.0 (71.1)",
+            "19.8 (4.8)",
+            "1.34 (1.12)",
+            "0.24 (2.6)"
+          ],
+          [
+            "11",
+            "571",
+            "15.8(5.8)",
+            "1171.6 (746.7)",
+            "0.8 (1.3)",
+            "85.0 (58.8)",
+            "21.1 (5.5)",
+            "1.21 (1.21)",
+            "−0.09 (2.7)"
+          ],
+          [
+            "^^",
+            "427",
+            "14.9 (7.8)",
+            "1063.1 (651.0)",
+            "0.8 (1.5)",
+            "99.3 (67.8)",
+            "21.1 (5.5)",
+            "1.25 (1.18)",
+            "0.18 (2.7)"
+          ],
+          [
+            "12",
+            "415",
+            "15.8 (6.6)",
+            "1621.9 (877.4)",
+            "0.9 (1.6)",
+            "85.5 (59.3)",
+            "22.6 (15.4)",
+            "1.31 (1.12)",
+            "−0.02 (2.8)"
+          ],
+          [
+            "^^",
+            "334",
+            "15.2 (5.2)",
+            "1292.0 (755.4)",
+            "0.7 (1.2)",
+            "105.0 (66.5)",
+            "22.5 (5.8)",
+            "1.33 (1.06)",
+            "0.2 (2.5)"
+          ],
+          [
+            "13",
+            "513",
+            "15.4 (5.7)",
+            "1662.3 (927.2)",
+            "0.8 (1.5)",
+            "81.8 (56.6)",
+            "22.5 (5.5)",
+            "1.25 (1.11)",
+            "0.05 (2.6)"
+          ],
+          [
+            "^^",
+            "428",
+            "16.0 (6.2)",
+            "1630.4 (900.2)",
+            "0.8 (1.5)",
+            "103.2 (70.3)",
+            "23.3 (5.8)",
+            "1.25 (1.05)",
+            "−0.06 (2.6)"
+          ],
+          [
+            "14",
+            "493",
+            "16.6 (5.9)",
+            "1994.2 (1076.5)",
+            "0.9 (1.6)",
+            "89.3 (55.8)",
+            "23.6 (5.5)",
+            "1.18 (0.95)",
+            "−0.3 (2.6)"
+          ],
+          [
+            "^^",
+            "389",
+            "17.2 (6.5)",
+            "2127.2 (1143.3)",
+            "1.0 (1.7)",
+            "107.2 (71.7)",
+            "24.2 (6.1)",
+            "1.23 (1.07)",
+            "−0.38 (2.8)"
+          ],
+          [
+            "15",
+            "653",
+            "17.0 (6.1)",
+            "2287.2 (1124.2)",
+            "1.0 (1.6)",
+            "91.1 (54.1)",
+            "25.1 (6.4)",
+            "1.31 (1.18)",
+            "0.1 (2.5)"
+          ],
+          [
+            "^^",
+            "576",
+            "18.0 (6.7)",
+            "2111.6 (1124.8)",
+            "1.3 (1.9)",
+            "113.7 (73.2)",
+            "25.0 (6.5)",
+            "1.33 (1.12)",
+            "−0.16 (2.8)"
+          ],
+          [
+            "16",
+            "470",
+            "17.7 (6.8)",
+            "NA",
+            "1.3 (1.8)",
+            "98.1 (57.0)",
+            "26.0 (7.0)",
+            "NA",
+            "NA"
+          ],
+          [
+            "^^",
+            "394",
+            "20.3 (10.0)",
+            "NA",
+            "1.3 (2.0)",
+            "113.1 (65.1)",
+            "25.5 (6.3)",
+            "NA",
+            "NA"
+          ],
+          [
+            "Age",
+            "N (M/F)",
+            "BMI (kg/m",
+            "SBP (mmHg)",
+            "DBP (mmHg)",
+            "Waist to Hip Ratio",
+            "CMB Score",
+            "",
+            ""
+          ],
+          [
+            "30",
+            "790",
+            "29.6 (7.3)",
+            "131.7 (15.2)",
+            "86.3 (12.4)",
+            "0.95 (0.08)",
+            "0.12 (3.1)",
+            "",
+            ""
+          ],
+          [
+            "^^",
+            "630",
+            "29.6 (8.6)",
+            "122.5 (13.6)",
+            "80.3 (11.8)",
+            "0.89 (0.09)",
+            "0.1 (2.9)",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 14,
+      "chunk_id": "f739903e-847e-43f4-97a9-d58522803945",
+      "cited_text": "Open in a new tab Adolescent AL and Adult Outcomes. A series of regression analyses tested the associations between the childhood AL measures (i.e., dichotomous sum score and z-score based approach) and adult cardiometabolic score. In each case, a series of three models was tested: 1) The first model used the mean childhood AL score for all available childhood observations; 2) The second model used the maximum childhood AL score across all childhood observations; and 3) The final model used the AL score from the latest/oldest observation in childhood. All models were adjusted for race/ethnicity, childhood socioeconomic status, and Tanner stage. Both dichotomous and z-score based AL measures were standardized by age and sex."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 15,
+      "chunk_id": "866f204e-9bc9-4249-88f0-a2262fe0675d",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 10,
+        "rows": [
+          [
+            "",
+            "Dichotomous Sum Approach",
+            "",
+            "",
+            "",
+            "",
+            "Z-Score Sum Approach",
+            "",
+            "",
+            ""
+          ],
+          [
+            "AL [Cortisol, DHEAS, CRP, EBV, BMI] + covariates",
+            "Adult CMB Score",
+            "",
+            "",
+            "",
+            "",
+            "Adult CMB Score",
+            "",
+            "",
+            ""
+          ],
+          [
+            "^^",
+            "β",
+            "[95% CI]",
+            "P-value",
+            "Model Adj. R",
+            "",
+            "β",
+            "[95% CI]",
+            "P-value",
+            "Model Adj. R"
+          ],
+          [
+            "AL Mean",
+            "1.03",
+            "[0.83,1.22]",
+            "<0.001***",
+            "0.24",
+            "",
+            "0.45",
+            "[0.37, 0.53]",
+            "<0.001***",
+            "0.26"
+          ],
+          [
+            "Race (Black)",
+            "0.25",
+            "[−0.60,1.10]",
+            "0.56",
+            "",
+            "",
+            "0.21",
+            "[−0.65, 1.07]",
+            "0.64",
+            ""
+          ],
+          [
+            "Race (American Indian)",
+            "1.48",
+            "[1.02,1.94]",
+            "<0.001***",
+            "",
+            "",
+            "1.43",
+            "[0.96, 1.91]",
+            "<0.001***",
+            ""
+          ],
+          [
+            "Tanner Stage (Intra)",
+            "−0.46",
+            "[−1.16,0.24]",
+            "0.20",
+            "",
+            "",
+            "−0.23",
+            "[−0.87, 0.41]",
+            "0.48",
+            ""
+          ],
+          [
+            "Tanner Stage (Post)",
+            "−0.37",
+            "[−1.26,0.51]",
+            "0.41",
+            "",
+            "",
+            "−0.12",
+            "[−1.01, 0.76]",
+            "0.79",
+            ""
+          ],
+          [
+            "Childhood SES (Poverty)",
+            "−0.14",
+            "[−0.55,0.26]",
+            "0.49",
+            "",
+            "",
+            "−0.32",
+            "[−0.74, 0.1]",
+            "0.14",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 16,
+      "chunk_id": "879c3755-15ff-4162-a6d0-d771b2cfe26a",
+      "cited_text": "The second approach, z-scoring, allows biomarkers to remain as continuous variables and avoids the need to select arbitrary percentile cut-offs for defining “high risk” values. The dataset was again filtered to include complete observations in adolescence (n=2238) and grouped by sex and age at observation. Each biomarker was then standardized (mean = 0, standard deviation = 1) using the scale() function in R. Using the standardized values for each biomarker, an AL score was calculated at each observation by summing across the z-scored biomarkers."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 17,
+      "chunk_id": "26c14f5a-6d44-4f83-b09a-ed1fcae5a16b",
+      "cited_text": "Using the dichotomous sum score and sum z-score approaches, for each individual we further calculated or extracted the mean AL score across all observations, their maximum AL scores, and the AL score at the latest (oldest) timepoint across adolescence. Both approaches to calculating an AL score were also implemented in an alternative version where BMI was included as a covariate rather than within the AL index itself. BMI can be conceptualized as either a predictor or an outcome variable due to its potential mediating effects, particularly on markers of immune function and inflammation such as CRP ( 41 ) and EBV ( 42 ). Similarly, due to the strong correlation between BMI and CRP, we also implemented a version in which CRP was omitted from the AL score calculation and instead included as a covariate."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 18,
+      "chunk_id": "e23a0726-0b25-4e8a-a7fb-bc081663ed38",
+      "cited_text": "Open in a new tab Figure 1. Open in a new tab Linear regression of mean childhood allostatic load (sum z-score method) on adult cardiometabolic (CMB) score. Figure 1a includes CRP, EBV, cortisol, DHEA-S, and BMI in the AL score, and Figure 2a includes CRP, EBV, cortisol, and DHEA-S in the AL score. Sensitivity Analyses. A series of sensitivity analyses was used to test the robustness of these findings. First, we assessed whether the association between childhood AL and adult cardiometabolic outcomes was solely due to the inclusion of BMI in both measures. Models were run in which BMI was removed from the childhood AL index and childhood BMI was instead included as a covariate. These results (see supplementary table S2 and figure 1b ) continue to show significant associations between childhood allostatic load and adult cardiometabolic scores, although the associations are of smaller magnitude. Childhood BMI is a significant, independent predictor of adult cardiometabolic scores in all models. Given that elevated CRP is associated with increased BMI and adiposity ( 22 ), we conducted an additional analysis in which CRP was excluded from the childhood AL index and instead entered as a covariate ( supplementary table S3 ). These models yielded results consistent with the primary analyses, demonstrating significant associations between childhood AL and adult cardiometabolic scores, with CRP also remaining a significant independent predictor."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 19,
+      "chunk_id": "7ca1c96a-9696-4455-914f-945f2ad75b33",
+      "cited_text": "During the adult observation at age 30, the interviewers again assessed weight and height to obtain a BMI (kg/m 2 ) measurement. Two resting blood pressures were taken 20 minutes apart at the start of the assessment with an Omron BP monitor cuff placed on the participant's wrist. The mean value of the systolic (SBP; mmHg) and diastolic (DBP; mmHg) measurements were used in this study. Participants were provided with a standard measurement tape and instructed by the interviewer to wrap the tape around the narrowest part of their waist above the hip bone for a waist circumference (cm). Participants then wrapped the measurement tape around the fullest part of their hips to report a hip circumference (cm). Using the reported values, a waist-to-hip ratio (WHR) was calculated: waist circumference/hip circumference."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 20,
+      "chunk_id": "8fd44f6d-eefa-4907-934d-d08fe9554102",
+      "cited_text": "Adult Outcomes. Adult outcomes variables (SBP, DBP, WHR, and BMI) at age 30 were indexed into an adult cardiometabolic score (CMB) using a parallel approach to match the adolescent AL z-scoring method. The z-score approach grouped observations by sex, standardized each variable to a mean = 0 and standard deviation = 1, and summarized across outcome variables for a composite CMB score. Analyses. Statistical Analysis was performed in R ( 45 ). With the dichotomous sum score and sum z-score approaches, linear regression models were used to test associations between adolescent AL and adult outcomes. P-values were determined using a two-tailed, one-sample t-test for individual regression coefficients. Statistical significance was defined as a p-value of ≤ 0.05 denoted by *, p-value of ≤ 0.01 by **, and p-value of ≤ 0.001 by ***."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 21,
+      "chunk_id": "83611833-1bb4-4acb-833c-fe3bcbbfe104",
+      "cited_text": "Table 2 presents the results of each of the three models for both childhood AL measures. In all models, higher childhood AL scores were significantly associated with poorer adult cardiometabolic health ( Figure 1a ). Results were similar across the models testing different approaches for aggregating childhood observations, with the overall adjusted R 2 being slightly higher for the z-score based approach. Table 2. Regression coefficients, [95% confidence interval], and overall model adjusted R 2 for associations between mean, maximum, and oldest allostatic load constructs on adult cardiometabolic score. In all models, AL uniquely explained approximately 16% of the variance in cardiometabolic scores, based on semi-partial R 2 from full linear regression models controlling for race/ethnicity, pubertal stage, and childhood SES."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 22,
+      "chunk_id": "b98bddc7-7390-467c-84de-1d2a97124252",
+      "cited_text": "<cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 10,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "AL Max.",
+            "0.84",
+            "[0.67,1.01]",
+            "<0.001***",
+            "0.23",
+            "",
+            "0.44",
+            "[0.37, 0.52]",
+            "<0.001***",
+            "0.26"
+          ],
+          [
+            "Race (Black)",
+            "0.34",
+            "[−0.52,1.20]",
+            "0.43",
+            "",
+            "",
+            "0.23",
+            "[−0.63, 1.1]",
+            "0.60",
+            ""
+          ],
+          [
+            "Race (American Indian)",
+            "1.53",
+            "[1.07,1.99]",
+            "<0.001***",
+            "",
+            "",
+            "1.35",
+            "[0.88, 1.82]",
+            "<0.001***",
+            ""
+          ],
+          [
+            "Tanner Stage (Intra)",
+            "0.09",
+            "[−0.46,0.63]",
+            "0.76",
+            "",
+            "",
+            "0.1",
+            "[−0.45, 0.64]",
+            "0.73",
+            ""
+          ],
+          [
+            "Tanner Stage (Post)",
+            "0.19",
+            "[−0.75,1.12]",
+            "0.70",
+            "",
+            "",
+            "−0.05",
+            "[−0.91, 0.8]",
+            "0.90",
+            ""
+          ],
+          [
+            "Childhood SES (Poverty)",
+            "−0.14",
+            "[−0.55,0.27]",
+            "0.50",
+            "",
+            "",
+            "−0.38",
+            "[−0.79, 0.03]",
+            "0.07",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 23,
+      "chunk_id": "1da5a421-7d87-4841-9f4c-15f61620e40d",
+      "cited_text": "This study tested various methods of coding AL as a predictor, including a sum score of dichotomized AL variables and a composite score summing across z-scored AL variables. From each method, we calculated individuals' mean AL across adolescence, their maximum AL score across all observations, and their AL score at the oldest (latest) timepoint. Notably, all methods of scoring and calculating AL demonstrated associations with adult cardiometabolic outcomes, suggesting that this childhood-to-adult association is robust to modest differences in how AL is coded. The composite z-score approach provided a slight improvement in the model r-squared, but this difference was not statistically significant. Prior studies have recommended against using simplistic dichotomous scoring approaches as continuous approaches capture a broader range of variability in the underlying biological constructs ( 32 ). Additionally, incorporating sex- and age-specific biomarker distributions, especially in adolescence, ensures that differences in developmental trajectories of biomarkers are accounted for ( 19 ). A single AL measurement in childhood or adolescence appears sufficient for predicting adult outcomes, as demonstrated through the maximum or oldest AL measurements. However, incorporating multiple timepoints may provide a more comprehensive view of physiological wear and tear, allowing researchers to track trajectories across development and identify when dysregulation becomes established, particularly at earlier ages. Incorporating earlier measurements in childhood could also help identify the mechanisms underlying resilience, shedding light on how some individuals are better positioned to cope with early life stressors and mitigate long-term health risks."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 24,
+      "chunk_id": "63ed6f89-2135-4e84-be20-9c8fc9c4d65f",
+      "cited_text": "Next, we tested whether observed results were affected by differential dropout and differential provision of blood samples. Values for AL indicators were imputed for childhood observations for which these values were not available either due to not having a bloodspot or due to not having funding to complete an assay. Values were also imputed for adult cardiometabolic indicators. Twenty datasets were imputed for these analyses with results synthesized using Rubin's formula ( 23 ). Imputed results (available in supplementary tables S4 – S6 ) were nearly identical to those obtained from the observed dataset."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 25,
+      "chunk_id": "0ec1a9cc-9dba-46e7-9982-c1869c51686e",
+      "cited_text": "Follow-up decomposition and subgroup analyses. A decomposition analysis tested the impact of individual markers that made up the childhood AL measure ( Figure 2 ). Each of the indicators was tested as a predictor of adult cardiometabolic score in a model that adjusted for race/ethnicity, pubertal stage, and childhood SES. BMI, DHEA-s and CRP were all significantly associated with adult cardiometabolic score with BMI and CRP having the strongest associations. Cortisol and EBV antibodies were not associated with adult cardiometabolic scores ( supplementary tables S7 – S8 )."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 26,
+      "chunk_id": "f4694cdf-5246-406e-8818-320400bc694a",
+      "cited_text": "When decomposing the AL index to assess how each individual biomarker in adolescence predicts adult cardiometabolic score, BMI, DHEA-S, and CRP were significantly associated with adult outcomes, while EBV antibodies and cortisol were not. This heterogeneity suggests that some biological markers may not impart lasting effects on health. Biomarkers change in response to perturbations in current functioning and then return to homeostasis when the perturbations abate. In a recent meta-analysis evaluating the association of individual biomarkers and various health outcomes in adults, McCrory et al. also found that scoring in the highest risk quartiles for BMI, DHEA-S, and CRP was related to poor self-rated health, but that cortisol was not associated with health outcomes longitudinally ( 18 ). It is possible that makers like cortisol and EBV may be more useful for studying short-term health rather than the long-term outcomes studied here. In interpreting the DHEA-S findings, we note that while the McCrory et al. and other studies investigating AL in adults typically identify low DHEA-S as a risk marker ( 3 , 18 ), evidence suggests that high DHEA-S may reflect physiological dysregulation in younger populations. Elevated DHEA-S during childhood has been associated with early adrenarche and pubertal development ( 27 – 29 ), and increased BMI and metabolic syndrome components ( 27 , 30 , 31 ). We treat high DHEA-S as a risk indicator at this developmental stage, identifying early deviations in neuroendocrine regulation that may signal the beginning of AL wear and tear, that over time, contribute to long-term dysregulation and health consequences. Future studies of AL in adolescence should carefully select biomarkers and measurement techniques that account for developmental patterns to improve the relevance of metrics that reflect multi-system function ( 26 ). Decomposition analyses should become standard practice in future studies to optimize the selection of biomarkers in AL indices, identifying those which reliably signal physiological status and those which demonstrate predictive utility over time."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 27,
+      "chunk_id": "23a82d6a-1d2e-4698-99b5-7d9f4fffcb35",
+      "cited_text": "Figure 2. Open in a new tab Effect size [95% confidence interval] of each biomarker included in allostatic load score (sum z-score method) on adult cardiometabolic score in a model adjusting for race/ethnicity, pubertal stage, and childhood SES. Finally, we tested whether the observed pattern of results differed for subgroups within the sample by sex and race/ethnicity. In each case, an interaction term between the subgroup variable (e.g., sex and race/ethnicity) and childhood AL was included in the model. Stratified results are also provided to enable pooled analyses with future studies. For sex, the interaction term was not statistically significant ( supplementary tables S9 – S10 ). This sample has a large subsample of American Indian participants that were compared to non-American Indian participants. Again, the interaction terms were not statistically significant, suggesting similar patterns of associations for American Indian and non-American Indian participants ( supplementary tables S11 – S12 ). AL is associated with adult physical health outcomes across both the broader sample and American Indian subgroup. This cross-cultural concordance strengthens the case for using AL as a holistic health measure."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 28,
+      "chunk_id": "0c107c69-cc4b-4a13-a33f-a9491648c9a4",
+      "cited_text": "Keywords: Allostatic load, cardiometabolic health, adolescence Introduction Stress is an inescapable part of life. In humans and other species, multiple physiological systems work to maintain stability in response to perceived environmental demands or stressors ( 1 ), but chronic exposure can cause prolonged activation and overtaxing of these allostatic responses, resulting in system-wide physiological dysregulation. Allostatic load (AL), a composite metric of biomarkers reflecting chronic activation of cardiovascular, metabolic, immune, and central nervous system responses to stress ( 2 , 3 ), has been shown to be a reliable predictor of morbidity and mortality in adults ( 4 – 8 ). Less clear is the life course trajectory of AL and the potential impact of elevated AL in early life on adult physiology and health."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 29,
+      "chunk_id": "cebc88bc-8776-4fe3-ac5d-ea31de5d32ec",
+      "cited_text": "Footnotes Competing Interest Statement: The authors declare no competing interests. References Sterling P, Eyer J, “Allostasis: A new paradigm to explain arousal pathology” in Handbook of Life Stress, Cognition and Health, (John Wiley & Sons, 1988), pp. 629–649. [ Google Scholar ] McEwen BS, Stress, Adaptation, and Disease: Allostasis and Allostatic Load. Annals of the New York Academy of Sciences 840, 33–44 (1998). [ DOI ] [ PubMed ] [ Google Scholar ] Seeman TE, Singer BH, Rowe JW, Horwitz RI, McEwen BS, Price of Adaptation—Allostatic Load and Its Health Consequences: MacArthur Studies of Successful Aging. Archives of Internal Medicine 157, 2259–2268 (1997). [ PubMed ] [ Google Scholar ] Seeman TE, McEwen BS, Rowe JW, Singer BH, Allostatic load as a marker of cumulative biological risk: MacArthur studies of successful aging. Proceedings of the National Academy of Sciences 98, 4770–4775 (2001). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Parker HW, Abreu AM, Sullivan MC, Vadiveloo MK, Allostatic load and mortality: a systematic review and meta-analysis. American Journal of Preventive Medicine 63, 131–140 (2022). [ DOI ] [ PubMed ] [ Google Scholar ] Mattei J, Demissie S, Falcon LM, Ordovas JM, Tucker K, Allostatic load is associated with chronic conditions in the Boston Puerto Rican Health Study. Soc Sci Med 70, 1988–1996 (2010). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Karlamangla AS, Singer BH, Seeman TE, Reduction in Allostatic Load in Older Adults Is Associated With Lower All-Cause Mortality Risk: MacArthur Studies of Successful Aging. Psychosomatic Medicine 68, 500 (2006). [ DOI ] [ PubMed ] [ Google Scholar ] Guidi J, Lucente M, Sonino N, Fava GA, Allostatic Load and Its Impact on Health: A Systematic Review. Psychotherapy and Psychosomatics 90, 11–27 (2020). [ DOI ] [ PubMed ] [ Google Scholar ] Hertzman C, Boyce T, How experience gets under the skin to create gradients in developmental health. Annu Rev Public Health 31, 329–347 3p following 347 (2010). [ DOI ] [ PubMed ] [ Google Scholar ] Misiak B, et al. , Adverse childhood experiences and low socioeconomic status with respect to allostatic load in adulthood: A systematic review. Psychoneuroendocrinology 136, 105602 (2022). [ DOI ] [ PubMed ] [ Google Scholar ] Finlay S, et al. , Adverse childhood experiences and allostatic load: A systematic review. Neurosci Biobehav Rev 136, 104605 (2022). [ DOI ] [ PubMed ] [ Google Scholar ] Evans GW, France KD, Childhood Poverty and Psychological Wellbeing: The Mediating Role of Cumulative Risk Exposure. Dev Psychopathol 34, 911–921 (2022). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Evans GW, Kim P, Childhood Poverty and Young Adults' Allostatic Load: The Mediating Role of Childhood Cumulative Risk Exposure. Psychol Sci 23, 979–983 (2012). [ DOI ] [ PubMed ] [ Google Scholar ] Fuller-Rowell TE, Evans GW, Ong AD, Poverty and Health: The Mediating Role of Perceived Discrimination. Psychol Sci 23, 734–739 (2012). [ DOI ] [ PubMed ] [ Google Scholar ] Duong MT, Bingham BA, Aldana PC, Chung ST, Sumner AE, Variation in the Calculation of Allostatic Load Score: 21 Examples from NHANES. J. Racial and Ethnic Health Disparities 4, 455–461 (2017). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Johnson SC, Cavallaro FL, Leon DA, A systematic review of allostatic load in relation to socioeconomic position: Poor fidelity and major inconsistencies in biomarkers employed. Social Science & Medicine 192, 66–73 (2017). [ DOI ] [ PubMed ] [ Google Scholar ] Juster R-P, McEwen BS, Lupien SJ, Allostatic load biomarkers of chronic stress and impact on health and cognition. Neuroscience & Biobehavioral Reviews 35, 2–16 (2010). [ DOI ] [ PubMed ] [ Google Scholar ] McCrory C, et al. , Towards a consensus definition of allostatic load: a multi-cohort, multi-system, multi-biomarker individual participant data (IPD) meta-analysis. Psychoneuroendocrinology 153, 106117 (2023). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 30,
+      "chunk_id": "649904c0-89ef-471d-9a3a-670ad209010c",
+      "cited_text": "High AL during sensitive developmental periods may have downstream effects on developmental processes and physiological functioning that reverberate through adulthood ( 9 ). However, to date, most studies investigating the long-term impact of childhood AL have relied on recalled childhood stress ( 10 , 11 ). These studies highlight the potential impact of early life adversity on adult health but are subject to recall bias and do not provide physiological measures of childhood AL. Longitudinal studies of AL in early life have been limited to childhood and adolescence. For example, Evans et al. found that exposure to childhood poverty predicts the trajectory of AL across adolescence and that perceived discrimination is associated with elevated AL among adolescents ( 12 – 14 ). These results point to the utility of AL as a measure of the physiological burden of psychosocial stress and to its potential lifelong impact, but lack the longitudinal measures needed to test whether the detrimental effects of elevated childhood AL persist into adulthood or are transient."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 31,
+      "chunk_id": "4d85f915-f684-43f9-a3bd-8f1c097e3854",
+      "cited_text": "Our findings align with previous research demonstrating that greater AL is associated with worse health outcomes in children (reviewed in 24 , 25 ), while advancing current work on the developmental origins of health and disease field by providing a longitudinal examination of measured AL in childhood and adult outcomes 20 years later. Prior research either tracked AL across childhood without adult follow-up or examined AL in adulthood and associated morbidity/mortality outcomes without incorporating early-life AL measurements. Here we show that elevated childhood AL is not merely a transient marker but a predictor of long-term health risk up to a decade and a half later. Integrating this longitudinal study with indicators of psychosocial and environmental stress will be an important step in future research to understand how biological mechanisms interact with stress exposure, context, and timing to influence susceptibility and resilience to dysregulation ( 26 )."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 32,
+      "chunk_id": "8f6a99c5-c70e-469e-8f6b-0a51166ebd0b",
+      "cited_text": "Carbone JT, Clift J, Alexander N, Measuring allostatic load: Approaches and limitations to algorithm creation. Journal of Psychosomatic Research 163, 111050 (2022). [ DOI ] [ PubMed ] [ Google Scholar ] Costello EJ, et al. , The Great Smoky Mountains Study of Youth: Goals, Design, Methods, and the Prevalence of DSM-III-R Disorders. Archives of General Psychiatry 53, 1129–1136 (1996). [ DOI ] [ PubMed ] [ Google Scholar ] Costello EJ, Copeland W, Angold A, The Great Smoky Mountains Study: developmental epidemiology in the southeastern United States. Social Psychiatry and Psychiatric Epidemiology 51, 639–646 (2016). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Choi J, Joseph L, Pilote L, Obesity and C-reactive protein in various populations: a systematic review and meta-analysis. Obesity Reviews 14, 232–244 (2013). [ DOI ] [ PubMed ] [ Google Scholar ] Rubin DB, “Multiple imputation” in Flexible Imputation of Missing Data, Second Edition, 2nd Ed., (Chapman and Hall/CRC, 2018). [ Google Scholar ] Lucente M, Guidi J, Allostatic Load in Children and Adolescents: A Systematic Review. Psychotherapy and Psychosomatics 92, 295–303 (2023). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Whelan E, O'Shea J, Hunt E, Dockray S, Evaluating measures of allostatic load in adolescents: A systematic review. Psychoneuroendocrinology 131 (2021). [ DOI ] [ PubMed ] [ Google Scholar ] Doan SN, Allostatic load: Developmental and conceptual considerations in a multi-system physiological indicator of chronic stress exposure. Developmental Psychobiology 63, 825–836 (2021). [ DOI ] [ PubMed ] [ Google Scholar ] Santos-Silva R, Fontoura M, Severo M, Santos AC, Dehydroepiandrosterone sulfate levels at 7 years old and cardio-metabolic factors at 10 and 13 years old - the generation XXI birth cohort. J Pediatr Endocrinol Metab 36, 568–576 (2023). [ DOI ] [ PubMed ] [ Google Scholar ] Sudman M, Stöger R, Bentley GR, Melamed P, Association of childhood dehydroepiandrosterone sulfate concentration, pubertal development, and DNA methylation at puberty-related genes. European Journal of Endocrinology 191, 623–635 (2024). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Pereira A, Iñiguez G, Corvalan C, Mericq V, High DHEAS Is Associated With Earlier Pubertal Events in Girls But Not in Boys. J Endocr Soc 1, 800–808 (2017). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Pereira A, et al. , High DHEAS in girls and metabolic features throughout pubertal maturation. Clinical Endocrinology 96, 419–427 (2022). [ DOI ] [ PubMed ] [ Google Scholar ] Utriainen P, Jääskeläinen J, Romppanen J, Voutilainen R, Childhood Metabolic Syndrome and Its Components in Premature Adrenarche. The Journal of Clinical Endocrinology & Metabolism 92, 4282–4285 (2007). [ DOI ] [ PubMed ] [ Google Scholar ] Beltran RS, Tarwater CE, Overcoming the pitfalls of categorizing continuous variables in ecology, evolution and behaviour. Proceedings B (2024). 10.1098/rspb.2024.1640. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Evans GW, A multimethodological analysis of cumulative risk and allostatic load among rural children. Developmental Psychology 39, 924–933 (2003). [ DOI ] [ PubMed ] [ Google Scholar ] Calcaterra V, et al. , Evaluation of Allostatic Load as a Marker of Chronic Stress in Children and the Importance of Excess Weight. Front. Pediatr 7 (2019). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Worthman CM, Stallings JF, Hormone measures in finger-prick blood spot samples: New field methods for reproductive endocrinology. American Journal of Physical Anthropology 104, 1–21 (1997). [ DOI ] [ PubMed ] [ Google Scholar ] McDade TW, et al. , Epstein-Barr Virus Antibodies in Whole Blood Spots: A Minimally Invasive Method for Assessing an Aspect of Cell-Mediated Immunity. Psychosomatic Medicine 62, 560 (2000). [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 33,
+      "chunk_id": "7c9ccf8b-2836-4661-bc6a-8cbc4536b9d1",
+      "cited_text": "The AL construct has also been criticized for inconsistent application across studies. Several reviews have identified extensive heterogeneity in the quantity and types of biomarkers sampled, as well as in the physiological systems the biomarkers represent ( 15 – 18 ). The analytical methods employed in calculating composite AL scores also vary widely, as researchers utilize different algorithms such as structural equation modeling, z-scoring, or summing dichotomous biomarkers based on clinical cut points ( 19 ). A systematic review and meta-analysis found that associations with mortality did not markedly differ based on how AL was constructed, and that AL scores incorporating multiple physiological systems generally outperform single biomarkers ( 5 ), but the debate around the utility and application of different AL score constructs remains unresolved."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 34,
+      "chunk_id": "85d66748-793b-4171-87f3-5b55b26b7f14",
+      "cited_text": "Copeland WE, Shanahan L, Worthman C, Angold A, Costello EJ, Cumulative Depression Episodes Predict Later C-Reactive Protein Levels: A Prospective Analysis. Biological Psychiatry 71, 15–21 (2012). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Costello EJ, Copeland WE, Shanahan L, Worthman CM, Angold A, C-reactive protein and substance use disorders in adolescence and early adulthood: A prospective analysis. Drug and Alcohol Dependence 133, 712–717 (2013). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Nehring SM, Goyal A, Patel BC, “C Reactive Protein” in StatPearls, (StatPearls Publishing, 2025). [ PubMed ] [ Google Scholar ] Emmanuel M, Bokor BR, “Tanner Stages” in StatPearls, (StatPearls Publishing, 2025). [ PubMed ] [ Google Scholar ] Timpson NJ, et al. , C-reactive protein levels and body mass index: Elucidating direction of causation through reciprocal Mendelian randomization. Int J Obes (Lond) 35, 300–308 (2011). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hedström AK, et al. , Overweight/obesity in young adulthood interacts with aspects of EBV infection in MS etiology. Neurol Neuroimmunol Neuroinflamm 8, e912 (2021). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Tong G, Li F, Allen AS, “Missing Data” in Principles and Practice of Clinical Trials, (Springer, Cham, 2022), pp. 1681–1701. [ Google Scholar ] van Buuren S, Groothuis-Oudshoorn K, mice: Multivariate Imputation by Chained Equations in R. Journal of Statistical Software 45, 1–67 (2011). [ Google Scholar ] R Core Team (2024). R: A Language and Environment for Statistical Computing . R Foundation for Statistical Computing, Vienna, Austria. < https://www.R-project.org/ >. [ Google Scholar ]"
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 35,
+      "chunk_id": "36f0c49b-f274-4581-8de2-c049bd50321d",
+      "cited_text": "Allostatic load is a powerful tool for identifying young individuals at risk for later adverse health outcomes and plays a key role in linking early stressful experiences with midlife health. Our results demonstrate the potential utility of AL measures for early, targeted interventions. For example, AL may represent a tool for pediatricians and family medicine doctors to screen children and adolescents who are at higher risk of adverse adult outcomes, enabling healthcare workers to treat those who are internally dysregulated and otherwise appear healthy. On a larger scale, public health interventions aimed at reducing stress may be able to use AL as an interim marker to see the efficacy of pediatric interventions without having to wait decades for the results to manifest. Future research should try to replicate these findings across different populations and investigate potential underlying biological and psychosocial mechanisms leading to allostatic load that may be targeted for intervention. Stress is inevitable, but our ability to return to baseline is essential to our long-term wellbeing. The enduring impact of chronic, severe childhood stress on lifelong health emphasizes the need for policies that address the root causes of early life stress to promote flourishing across the lifespan."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 36,
+      "chunk_id": "bd6c8647-1a5e-40f2-ac90-2bc504a4c4c2",
+      "cited_text": "Discussion Allostatic load has been shown to be a robust measure of the biological wear and tear of early life adversities. This study tested whether such wear and tear early in the lifespan is informative about long-term risk for chronic diseases of mid-life. In this cohort study, we tested multiple ways of calculating AL from a set of 5 different indicators. Regardless of how the measure was calculated or how the information was combined across multiple childhood observations, we observed a robust association of AL with cardiometabolic risk over a decade after the AL indicators were measured. These results suggest AL may be a useful metric for understanding future health status."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 37,
+      "chunk_id": "9e7917c2-29ec-472a-9c91-3023557b574d",
+      "cited_text": "Despite the strengths of our study, there are various limitations. The fluctuating nature of stress biomarkers presents challenges in consistently capturing AL over time, potentially leading to measurement error. While we included biomarkers from several systems based on what was available in our dataset, the chosen biomarkers may not completely capture the allostasis which chronic childhood stress imparts. The quantity and type of biomarkers used in constructing AL indices in childhood varies widely across studies, with some studies incorporating as few as six indicators ( 33 ) and others with up to 16 ( 34 ). Given the limited biomarkers available in this study and a lack of consensus on how to operationalize AL, our composite measure may be interpreted more broadly as an index of biological risk rather than a definitive representation of AL. Other commonly used AL biomarkers, such as childhood blood pressure or lipid panels, may also represent useful childhood predictors of adult physical health. Similarly, important risk factors for adult cardiometabolic disease, such as insulin sensitivity (HbA1c) and lipid dysregulation (LDL), were not measured in this study. Nevertheless, AL provides a meaningful lens through which to interpret early life predictors of adult health, and continued longitudinal studies will further refine the construct."
+    },
+    {
+      "source_id": "518b0cee-1196-40f0-9363-4dac4311691f",
+      "citation_number": 38,
+      "chunk_id": "e3ce8ad6-5064-4a1b-bfa6-9a6b3d053f67",
+      "cited_text": "This study included a representative regional sample from the Southeastern US that overrepresents American Indian participants and underrepresents Black participants as compared to the US population. This may limit its generalizability to other populations. To our knowledge, there are no other longitudinal studies that span childhood to adulthood with repeated biological measures like the current study, and the results here highlight the need to develop a similar study in a nationally representative sample. Lastly, this study shows various, robust long-term associations using a cohort study, but these associations cannot be used to determine causality."
+    }
+  ]
+}

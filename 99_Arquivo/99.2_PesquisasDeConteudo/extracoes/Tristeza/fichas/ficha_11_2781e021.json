@@ -1,0 +1,1059 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Wu Q, Miao X, Cao Y, Chi A, Xiao T [1, 2].\n- **Exact Full Title:** Heart rate variability status at rest in adult depressed patients: a systematic review and meta-analysis [1, 2].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Front. Public Health* (Frontiers in Public Health, Sec. Public Mental Health), 2023 (published 19 December 2023), 11(`[Not reported in source]`):1243213, doi: 10.3389/fpubh.2023.1243213, https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2023.1243213/full [2-4].\n- **Study Design:** Systematic review and meta-analysis of human case–control studies, conducted in accordance with PRISMA guidelines [5, 6].\n- **Population / Sample:** 43 case–control studies (22 in Chinese, 21 in English; published between 2000 and 2021; 24 involving Chinese participants and 19 involving participants from other countries) comprising 2,359 adult patients in the depression group and 3,547 individuals in the healthy control group [4, 7, 8]. Included studies used diagnostic criteria or scales including DSM-III-R, DSM-IV, DSM-V, ICD-10, CCMD-3, HAMD, SDS, BDI, EPDS, SCL-90, Zung, MINI, PHQ-9, CES-D, QD2A, or confirmed clinical depression, and excluded studies with serious somatic comorbidities (diabetes, hypertension, heart disease) or recent use of antidepressants or heart-rate-affecting medications [9-11].\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Indices, and Analytical Protocol:**\n  - The authors extracted resting heart rate variability (HRV) parameters across three time-domain indices—SDNN (standard deviation of R-R intervals), RMSSD (root mean square of the difference between adjacent R-R intervals), and PNN50 (RR50 divided by total RR intervals multiplied by 100)—and three frequency-domain indices—LF (low frequency power), HF (high frequency power), and LF/HF (low frequency power/high frequency power ratio) [9, 11].\n  - Literature quality was evaluated using the Effective Public Health Practice Project (EPHPP) scale: 41 studies were rated moderate in overall quality and 2 were rated weak, with all 43 studies rated weak on blinding [8, 12].\n  - Meta-analyses were performed in Stata 14.0 using random-effects models (Hedges' *g* from Mean ± SD), heterogeneity testing (*Q* test and *I²*), subgroup analyses (by age distribution and country of literature), sensitivity analyses (one-by-one elimination and random- vs. fixed-effects comparison), and publication bias assessment (funnel plots, Egger's test, and non-parametric trim-and-fill) [13-17].\n- **Primary Meta-Analytic Findings (Direction, Effect Size, and Significance):**\n  - **SDNN (26 studies):** Significantly lower in depressed patients compared to healthy controls with a large effect size (*Hedges' g* = −0.87, 95% CI [−1.14, −0.60], *Z* = −6.254, *p* < 0.001), accompanied by significant heterogeneity (*Q*₂₅ = 270.84, *p* < 0.001, *I²* = 90.8%) [8, 18].\n  - **RMSSD (28 studies):** Significantly lower in depressed patients compared to healthy controls with a moderate effect size (*Hedges' g* = −0.51, 95% CI [−0.69, −0.33], *Z* = −5.525, *p* < 0.001), with significant heterogeneity (*Q*₂₇ = 151.63, *p* < 0.001, *I²* = 82.2%) [8, 19].\n  - **PNN50 (13 studies):** Significantly lower in depressed patients compared to healthy controls with a small effect size (*Hedges' g* = −0.43, 95% CI [−0.59, −0.27], *Z* = −5.245, *p* < 0.001), with significant heterogeneity (*Q*₁₂ = 31.13, *p* = 0.002, *I²* = 61.4%) [8, 20].\n  - **LF (27 studies):** Significantly lower in depressed patients compared to healthy controls with a small effect size (*Hedges' g* = −0.34, 95% CI [−0.55, −0.13], *Z* = −3.104, *p* = 0.002), with significant heterogeneity (*Q*₂₆ = 181.54, *p* < 0.001, *I²* = 85.7%) [8, 21].\n  - **HF (31 studies):** Significantly lower in depressed patients compared to healthy controls with a moderate effect size (*Hedges' g* = −0.51, 95% CI [−0.69, −0.33], *Z* = −5.669, *p* < 0.001), with significant heterogeneity (*Q*₃₀ = 170.96, *p* < 0.001, *I²* = 82.5%) [8, 22].\n  - **LF/HF (31 studies):** No significant difference between depressed patients and healthy controls (*Hedges' g* = −0.05, 95% CI [−0.27, 0.18], *Z* = −0.410, *p* = 0.682), with significant heterogeneity (*Q*₃₀ = 266.69, *p* < 0.001, *I²* = 88.8%) [8, 23].\n- **Subgroup, Sensitivity, and Bias Findings:**\n  - **Age Subgroups:** SDNN, RMSSD, PNN50, and HF remained significantly lower in depressed patients across both youth and middle-aged/older adult subgroups (*p* ≤ 0.002) [14]. LF was significantly lower in depressed middle-aged and older adults (*Hedges' g* = −0.57, *p* = 0.003) but showed no significant difference in youth (*Hedges' g* = −0.2, 95% CI [−0.47, 0.07], *p* = 0.144) [14]. LF/HF showed a significant difference in youth (*Hedges' g* = 0.17, 95% CI [0.01, 0.34], *p* = 0.042; interpreted in the discussion as higher LF/HF in normal young people than depressed young people) and a non-significant difference in middle-aged/older adults (*Hedges' g* = −0.46, 95% CI [−0.94, 0.01], *p* = 0.054) [14, 24].\n  - **Country Subgroups:** In Chinese studies, SDNN, RMSSD, PNN50, LF, and HF were all significantly lower in depression (*p* ≤ 0.004), while LF/HF was non-significant (*p* = 0.159) [15]. In non-Chinese studies, SDNN (*p* = 0.045), RMSSD (*p* < 0.001), and HF (*p* < 0.001) were significantly lower—with non-significant heterogeneity for SDNN (*I²* = 31.4%, *p* = 0.20) and RMSSD (*I²* = 3.9%, *p* = 0.40)—whereas PNN50 (*p* = 0.229), LF (*p* = 0.185), and LF/HF (*p* = 0.078) were non-significant [15, 24].\n  - **Sensitivity & Publication Bias:** Removing Li et al. (2017) reduced PNN50 heterogeneity (*I²* = 43.5%, *p* = 0.053) while preserving significance (*Hedges' g* = −0.48, *p* < 0.001), and switching between random- and fixed-effects models did not materially alter any of the six indices [16, 25]. Egger's test indicated no publication bias for SDNN (*p* = 0.419), PNN50 (*p* = 0.416), LF (*p* = 0.511), HF (*p* = 0.108), or LF/HF (*p* = 0.263); RMSSD showed publication bias (*p* = 0.009), but trim-and-fill correction (8 simulated studies) did not reverse the finding (*Hedges' g* = −0.718, *p* < 0.001) [17].\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Epidemiology and Clinical Profile:** Depression is described as a condition marked by prolonged sadness, loss of interest, decreased appetite, unresponsiveness, physical discomfort, and suicidal ideation (Chakrabarti) [26, 27]. Global prevalence exceeds 300 million people (WHO), with depression ranking as the second most widespread medical condition globally by 2020 (Friedrich) and affecting an estimated 11.7% of people in China (Phillips et al.) [26-29]. It frequently co-occurs with anxiety disorders (Watson) and chronic somatic illnesses such as coronary heart disease and heart failure (Harshfield et al.) [28, 29].\n- **HRV Physiology and Autonomic Interpretation:** HRV measures fluctuations between adjacent R-R intervals to noninvasively index sympathetic and vagal tone balance (Cygankiewicz and Zareba; Zhu et al.) [27, 30]. SDNN is cited as a \"gold standard\" predictor of cardiac disease severity and mortality (Shaffer and Ginsberg) and general well-being (Tanwar et al.), while RMSSD and PNN50 reflect vagal mediation (modulated by age and sex per Togo and Takahashi), LF reflects sympathetic–vagal equilibrium, and HF reflects respiratory-regulated parasympathetic/vagal function [27, 29-31]. Billman argued that LF/HF does not accurately measure cardiac sympatho-vagal balance and may reflect respiratory and mechanical factors, prompting proposals for LF–HF scatter plots (von Rosenberg et al.) [24, 30, 32].\n- **Prior Meta-Analyses and Cohort Comparisons:** Koch et al. reported lower SDNN, RMSSD, LF, and HF in major depression, and Wang et al. reported lower RMSSD, PNN50, and HF [29, 31, 32]. Conversely, Kemp et al. (2010) found no LF difference, Brown et al. found lower LF without HF changes in older depressed adults, and Wu et al. (2015) noted decreased LF and increased HF in first-onset major depression [31-33]. Regarding LF/HF, Catrambone et al. found no difference in subclinically depressed females, whereas Udupa et al. (young adults) and Ngampramuan et al. (older adults) reported elevated LF/HF, and Minakuchi et al. linked LF/HF to Profile of Mood States (POMS) scores [24, 31, 32].\n- **Cardiovascular, Neuroendocrine, and Inflammatory Pathways:** Depression and cardiovascular disease (CVD) share a bidirectional relationship (Zhang et al., 2018; Penninx) [27, 31, 32, 34]. Reduced HRV is associated with higher CVD incidence and mortality (Fang et al.), and patients with depression plus coronary artery disease exhibit elevated plasma catecholamines, autonomic dysfunction, and greater HRV reductions than depression alone (Carney et al.) [28, 29]. Depressive symptoms increase heart failure risk (particularly in women) and predict poor prognosis in acute coronary syndromes (Lichtman et al.) [28, 29]. An overactive hypothalamic–pituitary–adrenal (HPA) axis is linked to depression (Pariante) and modulates cardiovascular function via autonomic nerves (Zhu et al.) [27-29]. Thayer and Sternberg proposed that parasympathetic/vagal tone regulates allostatic systems, linking reduced HRV to elevated fasting glucose, nocturnal urinary cortisol, and increased pro-inflammatory cytokines and acute-phase proteins [31, 32].\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:**\n  - The paper frames cardiac autonomic balance as dependent on the interplay between sympathetic and parasympathetic nervous systems; disruption of this balance reflects autonomic pathology [30]. Citing Thayer and Sternberg, the authors highlight vagal regulation of allostatic systems, noting that reduced HRV is correlated with elevated fasting glucose, nocturnal urinary cortisol, and augmented pro-inflammatory cytokines and acute-phase proteins [31, 32]. In depression, external stress is associated with central nervous system energy-supply disorders, heightened stimulus sensitivity, overactive HPA-axis modulation of autonomic nerves, increased sympathetic activity, and decreased parasympathetic/vagal tone [28, 31].\n- **1. Operational Definition:**\n  - Depression is operationally characterized as a mental health condition involving prolonged feelings of sadness and lack of interest in activities, alongside decreased appetite, unresponsiveness, physical discomfort, and suicidal thoughts, assessed via clinical diagnosis or validated depression scales [9, 26].\n- **2. Associated or Derived Emotions:**\n  - Depression is frequently accompanied by other psychiatric conditions, particularly anxiety disorders [28].\n- **3. Phenomenology & Subjective Pain:**\n  - Subjective and somatic features noted include prolonged feelings of sadness, lack of interest in activities, unresponsiveness, physical discomfort, and thoughts of suicide [26].\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - While no discrete cortical or subcortical brain regions are anatomically mapped in the text, the authors note that decreased SDNN implies disorders of the central nervous system's energy supply under external stress and heightened sensitivity to stimuli, alongside impaired vagal/parasympathetic neural modulation of cardiac dynamics [30, 31].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - Cited pathways include increased plasma catecholamines (in depression comorbid with coronary artery disease), elevated nocturnal urinary cortisol, and augmented pro-inflammatory cytokines and acute-phase proteins (correlated with reduced HRV) [28, 31].\n- **14. Systemic Physiological Responses:**\n  - **Autonomic & Cardiovascular:** Depressed adults exhibit significantly lower resting SDNN, RMSSD, PNN50, LF, and HF than healthy controls, reflecting decreased parasympathetic/vagal activity, increased sympathetic activity, autonomic nervous system damage, and potential mechanisms for arrhythmia [7, 31, 34].\n  - **Respiratory & Mechanical:** HF is influenced by respiratory regulation, and LF/HF may reflect respiratory parameters and mechanical factors [24, 30].\n  - **Metabolic & Immune:** Reduced HRV and parasympathetic tone are linked to impaired glucose regulation (increased fasting glucose) and elevated inflammatory markers (pro-inflammatory cytokines and acute-phase proteins) [31].\n- **15. Stress Axes Activation (HPA & SAM):**\n  - Literature cited in the discussion links depression to an overactive hypothalamic–pituitary–adrenal (HPA) axis that modulates the cardiovascular system via autonomic nerves, as well as elevated nocturnal urinary cortisol and sympathetic/catecholaminergic activation (increased plasma catecholamines in comorbid coronary artery disease) [28, 31].\n- **16. Associated Functional Complaints:**\n  - Descriptive complaints associated with depression include decreased appetite, physical discomfort, and unresponsiveness [26].\n- **18. Subtle or Latent Signs:**\n  - Resting-state HRV reductions across time-domain (SDNN, RMSSD, PNN50) and frequency-domain (LF, HF) indices represent noninvasive, subclinical/resting markers of autonomic nervous system dysfunction in depressed patients [7, 30, 34].\n- **20. Integrative Psychophysiological Loop:**\n  - The paper describes a bidirectional loop between depression and cardiovascular disease [34]: external stress and HPA-axis hyperactivity drive autonomic imbalance (sympathetic surge and vagal withdrawal), lowering HRV, which mediates psychological stress changes and correlates with glucose dysregulation, systemic inflammation, arrhythmia, and elevated risk of CVD and mortality [28, 31, 34].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - **Investigated Biomarkers:** Resting SDNN, RMSSD, PNN50, LF, HF, and LF/HF ratio [7, 9].\n  - **Descriptive Associations:** Depression, anxiety disorders, coronary heart disease/coronary artery disease, heart failure, acute coronary syndromes, and all-cause/cardiovascular mortality [28, 31, 34].\n\n### D. Author-Stated Methodological Limitations\n1. Potential omission of relevant studies despite comprehensive database searches, and exclusion of grey literature, which may affect the meta-analytic results [35].\n2. Subgroup analyses were restricted to age distribution (and literature country/source), leaving the potential effects of depression subtype, gender, and diagnostic criteria unexamined [35].\n3. Most included studies were clinical case–control designs, making random grouping and blinding difficult to achieve (all 43 studies were rated weak on blinding) [12, 35].\n4. Significant between-study heterogeneity was observed across all six HRV indices, and publication bias was detected for RMSSD (*p* = 0.009) [17-23].\n\n### E. Items Not Covered in This Source\n`4, 5, 6, 7, 8, 9, 10, 11, 17, 19` [24, 26, 28, 30, 31].",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Sadness\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "a3520c3a-b566-4e02-a2e5-af7351f6b7ec",
+  "sources_used": [
+    "2781e021-37ee-43e7-b336-6cb97564c3b5"
+  ],
+  "citations": {
+    "1": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "2": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "3": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "4": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "5": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "6": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "7": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "8": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "9": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "10": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "11": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "12": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "13": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "14": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "15": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "16": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "17": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "18": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "19": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "20": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "21": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "22": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "23": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "24": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "25": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "26": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "27": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "28": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "29": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "30": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "31": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "32": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "33": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "34": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+    "35": "2781e021-37ee-43e7-b336-6cb97564c3b5"
+  },
+  "references": [
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 1,
+      "chunk_id": "b960dbb3-5e81-467f-9457-beaffcbb1b4f",
+      "cited_text": "SYSTEMATIC REVIEW article Front. Public Health, 18 December 2023 Sec. Public Mental Health Volume 11 - 2023 | https://doi.org/10.3389/fpubh.2023.1243213 Heart rate variability status at rest in adult depressed patients: a systematic review and meta-analysis Q W Qianqian Wu 1 X M Xiangyang Miao 2 Y C Yingying Cao 1 A C Aiping Chi 1 * T X Tao Xiao 1 * School of Physical Education, Shaanxi Normal University, Xi'an, China Southwest University, Chongqing, China Article metrics View details"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 2,
+      "chunk_id": "f9d388c6-814a-4cc9-97db-39cc3c8ef456",
+      "cited_text": "Copy to clipboard Citation Wu Q, Miao X, Cao Y, Chi A and Xiao T (2023) Heart rate variability status at rest in adult depressed patients: a systematic review and meta-analysis. Front. Public Health 11:1243213. doi: 10.3389/fpubh.2023.1243213 Copy citation Export citation file BibTex EndNote Reference Manager Simple Text file Facebook X LinkedIn [](mailto:?subject=Interesting science article: Heart rate variability status at rest in adult depressed patients: a systematic review and meta-analysis&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"Heart rate variability status at rest in adult depressed patients: a systematic review and meta-analysis\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2023.1243213/full)[Email](mailto:?subject=Interesting science article: Heart rate variability status at rest in adult depressed patients: a systematic review and meta-analysis&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"Heart rate variability status at rest in adult depressed patients: a systematic review and meta-analysis\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2023.1243213/full) WeChat Table 1.docx Guidelines Author guidelines Services for authors Policies and publication ethics Editor guidelines Fee policy Explore Articles Research Topics Journals How we publish Outreach Frontiers Forum Frontiers Policy Labs Frontiers for Young Minds Frontiers Planet Prize Connect Help center Emails and alerts Contact us Submit Career opportunities"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 3,
+      "chunk_id": "5816daff-9a22-415b-a6ab-614e50c5e3aa",
+      "cited_text": "Articles Research Topics Editorial board About journal About journal Scope Field chief editors Mission & scope Facts Journal sections Open access statement Copyright statement Quality For authors Why submit? Article types Author guidelines Editor guidelines Publishing fees Submission checklist Contact editorial office Submit your research Search Login SYSTEMATIC REVIEW article Front. Public Health, 18 December 2023 Sec. Public Mental Health Volume 11 - 2023 | https://doi.org/10.3389/fpubh.2023.1243213"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 4,
+      "chunk_id": "99c9d2e2-56ec-4ed1-8627-22099aa3b5bd",
+      "cited_text": "Summary Keywords depression, heart rate variability, meta-analysis, case-control study, adult Citation Wu Q, Miao X, Cao Y, Chi A and Xiao T (2023) Heart rate variability status at rest in adult depressed patients: a systematic review and meta-analysis. Front. Public Health 11:1243213. doi: 10.3389/fpubh.2023.1243213 Received 27 June 2023 Accepted 30 November 2023 Published 19 December 2023 Volume 11 - 2023 Edited by Simone Messerotti Benvenuti, University of Padua, Italy Reviewed by Claudio Imperatori, European University of Rome, Italy; Paul M. Lehrer, Rutgers Robert Wood Johnson Medical School, Rutgers University, United States"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 5,
+      "chunk_id": "9ef67aa5-1383-4a70-bb88-6ab17730167a",
+      "cited_text": "Abstract Purposes: A meta-analysis was conducted to examine the differences in heart rate variability (HRV) between depressed patients and healthy individuals, with the purpose of providing a theoretical basis for the diagnosis of depression and the prevention of cardiovascular diseases. Methods: To search China National Knowledge Infrastructure (CNKI), WanFang, VIP, PubMed, Web of Science, Science Direct, and Cochrane Library databases to collect case–control studies on HRV in depressed patients, the retrieval date is from the establishment of the database to December 2022. Effective Public Health Practice Project (EPHPP) scale was used to evaluate literature quality, and Stata14.0 software was used for meta-analysis."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 6,
+      "chunk_id": "76495e3c-b915-4daf-916f-a8a80bc50443",
+      "cited_text": "2 Materials and methods 2.1 Search strategy This systematic review was conducted according to the Preferred Reporting of Systematic Reviews and Meta Analyses (PRISMA) guidelines ( 11 ). In this paper, two researchers searched PubMed, Science Direct, Web Of Science, Cochrane, CNKI, WanFang, and VIP databases by computer, using a mixed search of subject terms and free words in English and Chinese, and the search terms were mainly (Depression or Depression or Depressive Symptoms or Depressive Symptom or Symptom, Depressive or Emotional Depression or Depression, Emotional) and (Heart Rate Variability or HRV or autonomic nervous system or cycle length variability or RR variability or heart period variability or vagal or ANS). To make the search more comprehensive, we also performed a manual search from published meta-analyses to literature reviews. The search was conducted from the date of database creation to December, 2022. Take PubMed as an example, its specific search strategy was ((“Depression”[Mesh]) OR (((((Depressive Symptoms [Title/Abstract]) OR (Depressive Symptom [Title/Abstract])) OR (Symptom, Depressive [Title/Abstract])) OR (Emotional Depression [Title/Abstract])) OR (Depression, Emotional [Title/Abstract]))) AND (((((((Heart Rate Variability [Title/Abstract]) OR (HRV [Title/Abstract])) OR (autonomic nervous system [Title/Abstract] OR cycle length variability [Title/Abstract])) OR (RR variability [Title/Abstract])) OR (heart period variability [Title/Abstract])) OR (vagal [Title/Abstract])) OR (ANS [Title/Abstract]))."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 7,
+      "chunk_id": "71410db9-e626-4e04-a455-06f876fb876c",
+      "cited_text": "Results: This study comprised of 43 papers, 22 written in Chinese and 21 in English, that included 2,359 subjects in the depression group and 3,547 in the healthy control group. Meta-analysis results showed that compared with the healthy control group, patients with depression had lower SDNN [ Hedges' g = −0.87, 95% CI (−1.14, −0.60), Z = −6.254, p < 0.01], RMSSD [ Hedges' g = −0.51, 95% CI (−0.69,-0.33), Z = −5.525, p < 0.01], PNN50 [ Hedges' g = −0.43, 95% CI (−0.59, −0.27), Z = −5.245, p < 0.01], LF [ Hedges' g = −0.34, 95% CI (−0.55, − 0.13), Z = −3.104, p < 0.01], and HF [ Hedges' g = −0.51, 95% CI (−0.69, −0.33), Z = −5.669 p < 0.01], and LF/HF [ Hedges' g = −0.05, 95% CI (−0.27, 0.18), Z = −0.410, p = 0.682] showed no significant difference."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 8,
+      "chunk_id": "38e235b5-3e87-4b3c-8508-051f02a35b4a",
+      "cited_text": "Figure 1 Flow chart of literature search. 3.2 Research characteristics The basic information of all included literature was shown in Table 1 , a total of 43 papers were included, 22 ( 15 – 36 ) in Chinese and 21 ( 37 – 54 ) in English. However, 24 ( 15 – 36 , 42 , 51 ) of the studies involved Chinese people, and 19 ( 37 – 41 , 43 – 50 , 52 – 54 ) involved participants from countries other than China. Among them, 2,359 were in the depression group and 3,547 were in the healthy control group, and the years of publication were between 2000 and 2021. 26 ( 15 – 20 , 22 – 37 , 42 , 44 , 45 , 47 , 55 ) studies reported the outcome indicator SDNN. 28 ( 15 – 26 , 28 , 29 , 31 , 33 – 35 , 38 , 40 – 42 , 44 , 45 , 47 , 49 , 50 , 52 , 55 ) studies reported the outcome indicator RMSSD. 13 ( 14 , 15 , 22 , 25 – 27 , 29 , 31 , 33 – 35 , 42 , 48 , 50 ) studies reported the outcome indicator PNN50. The outcome indicator LF was reported in 27 ( 15 , 17 – 23 , 27 , 29 – 32 , 34 , 35 , 38 , 39 , 42 , 43 , 45 , 48 , 50 , 51 , 54 , 56 ) studies. 31 ( 15 , 17 – 23 , 27 , 29 – 32 , 34 , 38 – 43 , 45 – 51 , 54 – 56 ) studies reported the outcome indicator HF. 31 ( 15 , 17 – 19 , 21 – 24 , 28 – 32 , 34 – 36 , 38 – 46 , 48 – 57 ) studies reported the outcome indicator LF/HF. The overall quality of two ( 26 , 33 ) of the articles was weak, and the overall quality of the others was moderate ( 15 – 27 , 29 – 34 , 36 – 57 )."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 9,
+      "chunk_id": "822af094-a2d5-4202-a457-20ca895f5b6c",
+      "cited_text": "Inclusion criteria: (1) published journals, conference papers, and dissertations at home and abroad; (2) the experimental group was patients who met the assessment criteria of the depression scale or had been clinically diagnosed with depression, and the control group was the healthy general population; (3) the study type was a controlled trial; (4) the outcome indicators were SDNN, RMSSD, and PNN50 in the time domain, and LF, HF, and LF/HF in the frequency domain. Exclusion criteria: (1) Exclusion of review articles, animal experiment articles, and articles where full text and outcome indicators were not available; (2) Exclusion of articles with depression co-morbidities such as diabetes, hypertension, heart disease, and other serious physical diseases; (3) Excluded patients who had taken antidepressants or medications that affected heart rate in the recent past."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 10,
+      "chunk_id": "29db2d8e-c809-40df-b042-5734683167fb",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Author and year",
+            "Country",
+            "Diagnostic criteria",
+            "Depression group gender/Number of people/Age",
+            "Healthy control group gender/Number of people/Age",
+            "Ending indicators"
+          ],
+          [
+            "Guan et al. (2021) (",
+            "China",
+            "DSM-V/SDS",
+            "♂38♀49/87/23.59 ± 3.90",
+            "♂47♀37/84/22.74 ± 2.28",
+            "a, b, c, d, e, f"
+          ],
+          [
+            "Li et al. (2021) (",
+            "China",
+            "CCMD-3",
+            "♂9♀29/38/46.6 ± 16.8",
+            "♂14♀18/32/40.4 ± 14.6",
+            "a, b"
+          ],
+          [
+            "Wang (2021) (",
+            "China",
+            "HAMD",
+            "♂63♀83/146/44.47 ± 14.61",
+            "♂15♀24/39/45.36 ± 14.83",
+            "a, b, c, d, e, f"
+          ],
+          [
+            "Chen (2021) (",
+            "China",
+            "HAMD",
+            "♂42♀53/95/73.6 ± 7.88",
+            "♂29♀31/60/74.10 ± 8.10",
+            "a, b, d, e, f"
+          ],
+          [
+            "Wu et al. (2020) (",
+            "China",
+            "ICD-10",
+            "♂37♀21/48/39.21 ± 10.08",
+            "♂27♀22/49/39.24 ± 10.90",
+            "a, b, d, e, f"
+          ],
+          [
+            "Zhao (2020) (",
+            "China",
+            "BDI/SDS",
+            "♀/12/18.46 ± 0.51",
+            "♀/12/18.82 ± 0.36",
+            "a, b, d, e"
+          ],
+          [
+            "Liu (2020) (",
+            "China",
+            "CCMD-3/HAMD",
+            "♂8♀19/27/41.11 ± 13.24",
+            "♂9♀15/24/44.25 ± 12.57",
+            "d, e, f"
+          ],
+          [
+            "Kuang (2019) (",
+            "China",
+            "HAMD",
+            "♂58♀33/91/29.8 ± 10.0",
+            "♂58♀33/91/26.3 ± 4.2",
+            "a, b, c, d, e, f"
+          ],
+          [
+            "Liu et al. (2019) (",
+            "China",
+            "ICD-10/HAMD",
+            "♂11♀19/30/45.8 ± 4.0",
+            "♂18♀32/50/46.5 ± 4.8",
+            "a, b, d, e, f"
+          ],
+          [
+            "Fu et al. (2019) (",
+            "China",
+            "EPDS",
+            "♀/47/ 42.78 ± 5.44",
+            "♀243/ 42.53 ± 5.71",
+            "a, b, f"
+          ],
+          [
+            "Sun (2019) (",
+            "China",
+            "Patients with confirmed depression",
+            "♂46♀54/100/57.09 ± 16.29",
+            "♂48♀56/104/53.31 ± 10.18",
+            "a, b, c"
+          ],
+          [
+            "Zhang et al. (2018) (",
+            "China",
+            "Patients with confirmed depression",
+            "♀/35/26.58 ± 4.87",
+            "♀/30/25.88 ± 4.35",
+            "a, b, c"
+          ],
+          [
+            "Yang (2018) (",
+            "China",
+            "ICD-10",
+            "♂11♀32/43/31.2 ± 10.4",
+            "♂11♀32/43/32.5 ± 11.4",
+            "b, c, d, e"
+          ],
+          [
+            "Zhao and Zhao (2017) (",
+            "China",
+            "EPDS",
+            "♀/39/>20",
+            "♀/128/>20",
+            "a, b, f"
+          ],
+          [
+            "Li et al. (2017) (",
+            "China",
+            "SCL-90/ICD-10/HAMD",
+            "♂39♀69/108",
+            "119",
+            "a, b, c, d, e, f"
+          ],
+          [
+            "Wu et al. (2015) (",
+            "China",
+            "CCMD-3/SCL-90/Zung",
+            "♂15♀16/31/67.2 ± 5.6",
+            "♂14♀14/28/66.8 ± 5.3",
+            "a, d, e, f"
+          ],
+          [
+            "Shao et al. (2014) (",
+            "China",
+            "ICD-10/HAMD",
+            "♂14♀20/34/36 ± 12",
+            "♂14♀21/35/37 ± 10",
+            "a, b, c, d, e, f"
+          ],
+          [
+            "Xuan (2014) (",
+            "China",
+            "CCMD-3/HAMD",
+            "♂18♀21/39/39.32 ± 16.2",
+            "♂20♀21/41/42.64 ± 15.21",
+            "a, d, e, f"
+          ],
+          [
+            "Wang (2013) (",
+            "China",
+            "CCMD-3",
+            "♂36♀44/80/58.01 ± 17.03",
+            "♂38♀42/80/54.32 ± 11.09",
+            "a, b, c"
+          ],
+          [
+            "Zhang et al. (2008) (",
+            "China",
+            "CCMD-3",
+            "22/45.32 ± 15.46",
+            "♂109♀138/247/37.89 ± 14.16",
+            "a, b, c, d, e, f"
+          ],
+          [
+            "Feng and Feng (2007) (",
+            "China",
+            "CCMD-3",
+            "♂10女14/24/42 ~ 70",
+            "♂12♀11/23/45 ~ 65",
+            "a, b, d, f"
+          ],
+          [
+            "Li and Li (2007) (",
+            "China",
+            "CCMD-3/SDS",
+            "♂13♀18/31/36 ± 10.49",
+            "♂12♀19/31/36 ± 11.60",
+            "f"
+          ],
+          [
+            "Smith et al. (2020) (",
+            "United Kingdom",
+            "Patients with confirmed depression",
+            "♂4♀7/11/43.5 ± 9.8",
+            "♂5♀11/16/41.4 ± 12.4",
+            "a"
+          ],
+          [
+            "Lim et al. (2020) (",
+            "Korea",
+            "PHQ-9",
+            "♀/19/ 24.3 ± 4.0",
+            "♀/27/ 24.2 ± 3.8",
+            "b, d, e, f"
+          ],
+          [
+            "Tsujita et al. (2020) (",
+            "Japan",
+            "CES-D",
+            "♂14♀21/35/20.5 ± 2.1",
+            "35/20.3 ± 1.6",
+            "d, e, f"
+          ],
+          [
+            "Baik et al. (2019) (",
+            "Korea",
+            "DSM-V",
+            "38/42.24 ± 13.76",
+            "34/37.37 ± 13.28",
+            "b, e, f"
+          ],
+          [
+            "Caldwell and Steffen (2018) (",
+            "United States",
+            "MINI/BDI",
+            "♀/10/18–25",
+            "♀/10/18–25",
+            "b, e, f"
+          ],
+          [
+            "Chen et al. (2017) (",
+            "China",
+            "DSM-IV",
+            "♂25♀15/40/35.0 ± 12.4",
+            "♂25♀15/40/36.1 ± 9.6",
+            "a, b, c, d, e, f"
+          ],
+          [
+            "Shinba (2017) (",
+            "Japan",
+            "DSM-IV/SDS",
+            "♂7♀7/14/38.5 ± 10.0",
+            "♂18♀23/41/39.4 ± 11.9",
+            "d, e, f"
+          ],
+          [
+            "Schumann et al. (2017) (",
+            "Germany",
+            "BDI/HAMD",
+            "♂8♀21/29/37.8 ± 12.2",
+            "♂8♀21/29/36.9 ± 12.5",
+            "a, b, f"
+          ],
+          [
+            "Khandoker et al. (2016) (",
+            "United Arab Emirates",
+            "MINI/HAMD/BDI",
+            "♂3♀13/32.31 ± 6.95",
+            "♂12♀17/28.00 ± 6.35",
+            "a, b, d, e, f"
+          ],
+          [
+            "Shinba (2014) (",
+            "Japan",
+            "DSM-IV/SDS",
+            "♂10♀12/22/39.5 ± 10.6",
+            "♂21♀26/47/40.7 ± 12.2",
+            "e, f"
+          ],
+          [
+            "Brunoni et al. (2013) (",
+            "Brazil",
+            "MINI",
+            "♂38♀80/118/42.27 ± 12.6",
+            "♂38♀82/120/42.9 ± 13.17",
+            "b, e"
+          ],
+          [
+            "Dauphinot et al. (2012) (",
+            "France",
+            "QD2A",
+            "♂8♀44/52/ 65.62 ± 8.9",
+            "♂324♀388/712/65.65 ± 8.0",
+            "a, c, d, e"
+          ],
+          [
+            "Berger et al. (2012) (",
+            "Germany",
+            "DSM-IV/ HAMD/BDI",
+            "♂6♀12/18/ 43.83 ± 14.02",
+            "♂7♀11/18/42.22 ± 14.62",
+            "b, e, f"
+          ],
+          [
+            "Garcia et al. (2012) (",
+            "Colombia",
+            "Zung /DSM-IV",
+            "♀34/22.3 ± 5.1",
+            "♀34/23.5 ± 5.7",
+            "b, c, d, e, f"
+          ],
+          [
+            "Chang et al. (2011) (",
+            "China",
+            "DSM-IV/ HAMD",
+            "♂249♀249/498/39.13 ± 14.12",
+            "♂238♀224/462/40.66 ± 14.89",
+            "d, e, f"
+          ],
+          [
+            "Berger et al. (2011) (",
+            "Germany",
+            "DSM-IV/ HAMD",
+            "♂12♀18/30/34.37 ± 12.83",
+            "♂12♀18/30/ 33.13 ± 10.60",
+            "b, f"
+          ],
+          [
+            "Voss et al. (2011) (",
+            "Germany",
+            "DSM-IV/ HAMD/BDI",
+            "♂18♀18/36/25–41",
+            "♂18♀18/36/25–43",
+            "f"
+          ],
+          [
+            "Kikuchi et al. (2009) (",
+            "Japan",
+            "DSM-IV/ HAMD",
+            "♂9♀6/15/20–50",
+            "♂8♀7/15/21–59",
+            "d, e, f"
+          ],
+          [
+            "Udupa et al. (2007) (",
+            "India",
+            "DSM-IV/ HAMD",
+            "♂26♀14/40/30.58 ± 7.4",
+            "♂26♀14/40/30.73 ± 7.1",
+            "a, b, e, f"
+          ],
+          [
+            "Yeragani et al. (2002) (",
+            "India",
+            "DSM-III-R/ HAMD",
+            "♂3♀11/14/35.4 ± 6.2",
+            "♂8♀10/18/34.7 ± 7.1",
+            "d, e, f"
+          ],
+          [
+            "Yeragani et al. (2000) (",
+            "India",
+            "DSM-III-R",
+            "♂11♀25/36/31.7 ± 5.9",
+            "♂16♀18/30.2 ± 7.1",
+            "f"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 11,
+      "chunk_id": "5c94f55f-2458-4b6f-a3a9-35543988e79e",
+      "cited_text": "Basic information of the included literature. ♂ = male; ♀ = female; CCMD-3, Chinese Classification and Diagnostic Standard of Mental Disorders, 3rd Edition; HAMD, Hamilton Depression Scale; SDS, Self-Rating Depression Scale; ICD-10, International Classification of Diseases; SCL-90, Symptom Checklist90; Zung, Zung's Self-Rating Depression Scale; DSM-V, Diagnostic and Statistical Manual of Mental Disorders, 5th Edition; BDI, Beck Depression Inventory; EPDS, Edinburgh Postnatal Depression Scale; MINI, Mini International Neuropsychiatric Interview; PHQ-9, Patient Health Questionnaire-9; DSM-IV, Diagnostic and Statistical Manual of Mental Disorders, 4rd Edition; DSM-III-R, Psychiatry Diagnostic & Statistical Manual of Mental Disorders 3rd Edition; CES-D, Center for Epidemiological Survey, Depression Scale; a, SDNN (standard deviation of R-R intervals); b, RMSSD (root mean square of the difference between adjacent R-R intervals); c, PNN50 (RR50 divided by the total number of RR intervals multiplied by 100); d, LF (low frequency power); e, HF (high frequency power); f, LF/HF (low frequency power/high frequency power)."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 12,
+      "chunk_id": "bef5cf91-8db9-4351-a489-044d7fcc1cc9",
+      "cited_text": "3.3 Risk of bias estimation The results of the risk of bias assessment are shown in Table 2 . Table 2 <cited_table>",
+      "cited_table": {
+        "num_columns": 8,
+        "rows": [
+          [
+            "Included literature",
+            "Selection bias",
+            "Research design",
+            "Confounding factor",
+            "Blind method",
+            "Data collection method",
+            "Loss of follow-up and withdrawal",
+            "Overall quality"
+          ],
+          [
+            "Guan et al. (2021) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Li et al. (2021) (",
+            "Strong",
+            "Strong",
+            "Medium",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Wang (2021) (",
+            "Strong",
+            "Strong",
+            "Medium",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Chen (2021) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Wu et al. (2020) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Zhao (2020) (",
+            "Strong",
+            "Strong",
+            "Medium",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Liu (2020) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Kuang (2019) (",
+            "Strong",
+            "Strong",
+            "Medium",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Liu et al. (2019) (",
+            "Strong",
+            "Strong",
+            "Medium",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Fu et al. (2019) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Sun (2019) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Zhang et al. (2018) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Yang (2018) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Zhao and Zhao (2017) (",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Weak"
+          ],
+          [
+            "Li et al. (2017) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Wu et al. (2015) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Shao et al. (2014) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Xuan (2014) (",
+            "Strong",
+            "Strong",
+            "Medium",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Wang (2013) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Zhang et al. (2008) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Feng and Feng (2007) (",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Weak"
+          ],
+          [
+            "Li and Li (2007) (",
+            "Strong",
+            "Strong",
+            "Medium",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Smith et al. (2020) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Lim et al. (2020) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Tsujita et al. (2020) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Baik et al. (2019) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Caldwell and Steffen (2018) (",
+            "Strong",
+            "Strong",
+            "Medium",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Chen et al. (2017) (",
+            "Strong",
+            "Strong",
+            "Medium",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Shinba (2017) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Schumann et al. (2017) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Khandoker et al. (2016) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Shinba (2014) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Brunoni et al. (2013) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Dauphinot et al. (2012) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Berger et al. (2012) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Garcia et al. (2012) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Chang et al. (2011) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Berger et al. (2011) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Voss et al. (2011) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Kikuchi et al. (2009) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Udupa et al. (2007) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Yeragani et al. (2002) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ],
+          [
+            "Yeragani et al. (2000) (",
+            "Strong",
+            "Strong",
+            "Strong",
+            "Weak",
+            "Strong",
+            "Strong",
+            "Medium"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 13,
+      "chunk_id": "e25a51a3-8309-403a-a4eb-0f597be14e16",
+      "cited_text": "2.5 Statistical methods Data were statistically analyzed using Stata14.0 software, and effect sizes were calculated using mean and standard variance (Mean ± SD). The effect size employed was Hedges' g, which is a modification of Cohen's d to account for a small sample size. A Hedges' g value of 0.2 ~ 0.5 indicates a low effect, 0.5 ~ 0.8 indicates moderate effect, and greater than 0.8 indicates significant effect. Although the people included in this study were patients with depression, there were many types of depression, which were not subdivided in this study, so we chose the random effects model. Q test was used to examine the heterogeneity among the included references. In Q test, when p < 0.01, the heterogeneity was considered significant ( 13 ). However, since Q value cannot judge the degree of heterogeneity among studies, I 2 is further used to describe the proportion of variance between studies in the total variance. According to Cochrane systematic reviews, heterogeneity among studies can be ignored when I 2 is less than 50%. If I 2 is greater than 50%, heterogeneity between studies cannot be ignored ( 14 ). Subgroup analysis was used to explore the source of heterogeneity. Sensitivity analysis was carried out to check the stability of the results by using the one-by-one elimination method and model transformation. Publication bias was evaluated by Egger test and funnel plot. If there was publication bias, the effect value was corrected by non-parametric trim and fill procedure."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 14,
+      "chunk_id": "ff3bf7ec-6b5b-4bb2-89b9-54ae90536a75",
+      "cited_text": "Figure 7 Meta-analysis forest plot of indicator LF/HF. 3.5 Results of subgroup analysis In order to explore the source of heterogeneity, a subgroup analysis was conducted on the six indicators according to age distribution and literature sources, and the results are displayed in Tables 3 , 4 . Table 3 | Ending indicators | Age | Number of studies | Heterogeneity test ||| Estimated value of effect ||| | ^^ | ^^ | ^^ | Q | p | I 2 | Hedges' g(95%CI) | Z | p | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | SDNN | Youth | 12 | 26.90 | 0.005 | 59.1% | −0.50 (−0.71, −0.29) | −4.73 | <0.001  | | ^^ | Middle-aged and older adult | 14 | 200.27 | <0.001  | 93.5% | −1.16 (−1.58, −0.73) | −5.34 | <0.001 ** | | RMSSD | Youth | 14 | 27.82 | 0.01 | 53.3% | −0.43 (−0.60, −0.25) | −4.75 | <0.001 | | ^^ | Middle-aged and older adult | 14 | 123.62 | <0.001 | 89.5% | −0.61 (−0.92, −0.31) | −3.91 | <0.001 | | PNN50 | Youth | 7 | 13.10 | 0.042 * | 54.2% | −0.48 (−0.71, −0.25) | −4.12 | <0.001 | | ^^ | Middle-aged and older adult | 6 | 16.85 | 0.005 | 70.3% | −0.39 (−0.62, −0.15) | −3.16 | 0.002 | | LF | Youth | 17 | 82.24 | <0.001 | 80.5% | −0.2 (−0.47,0.07) | −1.46 | 0.144 | | ^^ | Middle-aged and older adult | 10 | 95.57 | <0.001 | 90.6% | −0.57 (−0.95, −0.19) | −2.93 | 0.003 | | HF | Youth | 16 | 48.72 | <0.001  | 69.2% | −0.53 (−0.75, −0.30) | −4.60 | <0.001  | | ^^ | Middle-aged and older adult | 15 | 112.51 | <0.001  | 87.6% | −0.50 (−0.77, −0.24) | −3.75 | <0.001  | | LF/HF | Youth | 18 | 37.89 | 0.003 | 55% | 0.17 (0.01, 0.34) | 2.04 | 0.042 * | | ^^ | Middle-aged and older adult | 13 | 217.57 | <0.001 ** | 94% | −0.46 (−0.94, 0.01) | −1.92 | 0.054 |"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 15,
+      "chunk_id": "7a3020aa-4b97-4183-8b73-cab89de5a108",
+      "cited_text": "Subgroup analysis of the 6 indicators by age distribution. p < 0.05; ** p < 0.001. Table 4 | Ending indicators | Country | Number of studies | Heterogeneity test ||| Estimated value of effect ||| | ^^ | ^^ | ^^ | Q | p | I 2 | Hedges' g(95%CI) | Z | p | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | SDNN | China | 20 | 217.83 | <0.001 | 91.3% | −1.01 (−1.31,-0.70) | −6.42 | <0.001 | | | Other countries | 6 | 7.29 | 0.20 | 31.4% | −0.26 (−0.52,-0.01) | −2.01 | 0.045 | | RMSSD | China | 19 | 138.32 | <0.001  | 87% | −0.63 (−0.88,-0.38) | −4.89 | <0.001  | | | Other countries | 9 | 8.33 | 0.40 | 3.9% | −0.31 (−0.45,-0.16) | −4.24 | <0.001 ** | | PNN50 | China | 11 | 26.81 | 0.003 | 62.7% | −0.48 (−0.66,-0.30) | −5.26 | <0.001 | | | Other countries | 2 | 1.45 | 0.23 | 31.2% | −0.19 (−0.51,-0.12) | −1.20 | 0.229 | | LF | China | 14 | 147.41 | <0.001 | 90.5% | −0.44 (−0.74,-0.14) | −2.91 | 0.004 | | | Other countries | 12 | 30.45 | 0.001 | 63.9% | −0.19 (−0.47,-0.09) | −1.32 | 0.185 | | HF | China | 16 | 138.76 | <0.001 | 89.2% | −0.65 (−0.92,-0.37) | −4.63 | <0.001 | | | Other countries | 15 | 30.31 | 0.007 * | 53.8% | −0.36 (−0.55,-0.16) | −3.62 | <0.001 | | LF/HF | China | 16 | 237.32 | <0.001 | 93.7% | −0.26 (−0.61,0.10) | −1.41 | 0.159 | | | Other countries | 15 | 23.49 | 0.05 | 40.4% | 0.17 (−0.02,0.35) | −1.76 | 0.078 |"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 16,
+      "chunk_id": "2dc6461d-659f-484e-9ec3-f8e73191af10",
+      "cited_text": "Subgroup analysis of the 6 indicators by literature sources. p < 0.05; ** p < 0.001. 3.6 Sensitivity analysis The included studies were eliminated one by one, and the effect size of the meta-analysis obtained after each elimination was compared to the total effect size to assess whether the results had significant changes. After using the one-by-one elimination method, it was found that after deleting Feng ( 35 ), Q = 76.84, p < 0.001, I 2 = 66%, Hedges' g = −0.45, 95%CI (−0.58, −0.32), although I 2 has decreased, there was still heterogeneity in RMSSD indicators. The results showed that after removing the article by Li ( 29 ), the heterogeneity of PNN50 index decreased significantly: Q = 19.45, p = 0.053, I 2 = 43.5%, and the merging result was stable: Hedges' g = −0.48, 95% CI (−0.62, −0.34), p < 0.001. No alterations were noticed in other indices after the one-by-one elimination method was implemented. Moreover, two effect models were also employed to assess the dependability of the meta-analysis' outcomes. Table 5 demonstrated that the six outcome indicators did not significantly vary when the effect model was altered, indicating that the results of the meta-analysis in this investigation were relatively consistent."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 17,
+      "chunk_id": "a70417ae-bd38-4536-9e77-dffe8b666da3",
+      "cited_text": "Comparative analysis of two effect models. p < 0.05; ** p < 0.001. 3.7 Bias analysis The six outcome indicators used in this study, each of which included more than 10 papers, can be tested for publication bias by means of funnel plots ( Figure 8 ). Since funnel plot method is a qualitative method to identify publication bias, we use the Egger' s method. The results of Egger' s method further showed that there was no publication bias for SDNN ( p = 0.419), PNN50 ( p = 0.416), LF ( p = 0.511), HF ( p = 0.108), and LF/HF ( p = 0.263). While RMSSD ( p = 0.009) had publication bias, eight research data were simulated by trim and fill procedure, Results were not significantly reversed before and after shear compensation analysis ( Hedges' g = −0.718, 95%CI : −0.907, 0.528, p < 0.001), suggesting that the meta-analysis results were stable."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 18,
+      "chunk_id": "c2753aa8-4bf1-47af-b46d-8cef9f2b3e29",
+      "cited_text": "Quality assessment of included studies according to the EPHPP. EPHPP, Effective Public Health Practice Project. 3.4 Results of meta-analysis 3.4.1 SDNN results The random effects model was used for meta-analysis of outcome index SDNN. Heterogeneity test results showed: Q 25 = 270.84, p < 0.001, I 2 = 90.8%, the heterogeneity between the studies was significant. Combined effect size: Hedges' g = −0.87, 95% CI (−1.14, −0.60), Z = −6.254, p < 0.001. The effect size was large. The forest plot ( Figure 2 ) showed that the horizontal line of the 95% CI for the indicator Hedges' g was to the left of the null line for the depressed and healthy control groups, indicating that the SDNN was significantly lower in the depressed group compared to the healthy control group."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 19,
+      "chunk_id": "35a0bc5d-ebd2-426f-bdb6-3aea1afa8d85",
+      "cited_text": "Figure 2 Meta-analysis forest plot of indicator SDNN. 3.4.2 RMSSD results The random effects model was used for meta-analysis of outcome index RMSSD. Heterogeneity test results showed: Q 27 = 151.63, p < 0.001, I 2 = 82.2%, the heterogeneity between the studies was significant. Combined effect size: Hedges' g = −0.51, 95% CI (−0.69, −0.33), Z = −5.525, p < 0.001. The effect size was moderate. The forest plot showed ( Figure 3 ) that the horizontal line of the 95% CI for the indicator Hedges' g was to the left of the null line in the depressed and healthy control groups, indicating a significantly lower RMSSD in the depressed group compared to the healthy control group."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 20,
+      "chunk_id": "d5536215-8c06-4c07-8ad1-652ed77c94da",
+      "cited_text": "Figure 3 Meta-analysis forest plot of indicator RMSSD. 3.4.3 PNN50 results The random effects model was used for meta-analysis of outcome index PNN50. Heterogeneity test results showed: Q 12 = 31.13, p = 0.002, I 2 = 61.4%, the heterogeneity between the studies was significant. Combined effect size: Hedges' g = −0.43, 95% CI (−0.59, −0.27), Z = −5.245, p < 0.001. The effect size was small. The forest plot showed ( Figure 4 ) that the horizontal line of the 95% CI for the indicator Hedges' g was to the left of the null line for the depressed and healthy control groups, indicating that the PNN50 was significantly lower in the depressed group compared to the healthy control group."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 21,
+      "chunk_id": "d50564a8-fbb2-47e0-bdf0-56773a4ce9f5",
+      "cited_text": "Figure 4 Meta-analysis forest plot of indicator PNN50. 3.4.4 LF results The random effects model was used for meta-analysis of outcome index LF. Heterogeneity test results showed: Q 26 = 181.54, p < 0.001 and I 2 = 85.7%, the heterogeneity between the studies was significant. Combined effect size: Hedges' g = −0.34, 95% CI (−0.55, −0.13), Z = −3.104, p = 0.002. The effect size was small. The forest plot showed ( Figure 5 ) that the horizontal line of the 95% CI for the indicator Hedges' g was to the left of the null line in the depressed and healthy control groups, indicating that LF was significantly lower in the depressed group compared to the healthy control group."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 22,
+      "chunk_id": "4d8a6897-4451-49cf-86f8-6531d6353a38",
+      "cited_text": "Figure 5 Meta-analysis forest plot of indicator LF. 3.4.5 HF results The random effects model was used for meta-analysis of outcome index HF. Heterogeneity test results showed: Q 30 = 170.96, p < 0.001, I 2 = 82.5%, the heterogeneity between the studies was significant. Combined effect size: Hedges' g = −0.51, 95% CI (−0.69, −0.33), Z = −5.669, p < 0.001. The effect size was moderate. The forest plot showed ( Figure 6 ) that the horizontal line of the 95% CI for the indicator Hedges' g was to the left of the null line in the depressed and healthy control groups, indicating that HF was significantly lower in the depressed group compared to the healthy control group."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 23,
+      "chunk_id": "5ed56c4f-b19f-4688-85f6-658b93d64bb8",
+      "cited_text": "Figure 6 Meta-analysis forest plot of indicator HF. 3.4.6 LF/HF results The random effects model was used for meta-analysis of outcome index LF/HF. Heterogeneity test results showed: Q 30 = 266.69, p < 0.001, I 2 = 88.8%. Combined effect size: Hedges' g = −0.05, 95% CI (−0.27,0.18), Z = −0.410, p = 0.682. The effect size was very small. The forest plot showed ( Figure 7 ) that the 95% CI horizontal line for the indicator Hedges' g between the depressed and healthy control groups was in the center of the null line, indicating that there was no significant difference between LF/HF in the depressed group compared to the healthy control group."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 24,
+      "chunk_id": "2f2d274f-4775-4b4a-9086-bf0ecae5aa24",
+      "cited_text": "The Q test results demonstrated a considerable degree of heterogeneity in the outcome indicators of this study, so we conducted subgroup analysis to determine the source of this heterogeneity. After conducting subgroup analysis according to age range, the LF/HF index of normal young people was found to be significantly higher than that of depressed young people, yet the heterogeneity in all indicators remained high, with no other notable changes. Ngampramuan's study revealed that the LF/HF ratio of older adult patients with major depression was significantly higher than that of normal subjects, which differs from the results of the present study ( 76 ). Udupa ( 55 ) discovered that the LF/HF ratio was significantly higher in young people with major depression than in healthy subjects, which implies a decrease in parasympathetic activity and an increase in sympathetic activity, which is in agreement with the results of the subgroup analysis in this study. The LF/HF index has been employed for a considerable amount of time, yet other research has indicated that the LF/HF ratio may be more associated with respiratory parameters and mechanical factors, and not with alterations in cardiac autonomic nervous regulation ( 77 ). Proposals to utilize the new analytical method LF-HF for analysis ( 78 ) have been made by some academics, yet many studies presently continue to use the LF/HF index, so our research can only be evaluated based on existing studies. In the future, empirical studies and theoretical innovations should be conducted to further explore the LF/HF results, and the interpretation of these results should be done with caution. We conducted a subgroup analysis on the sources of the literature, and the results indicated that when the subjects in SDNN, RMSSD, PNN50 and LF/HF were not Chinese, the heterogeneity was not significant. This may be attributed to the differences in experimental design, environmental region, and domestic and foreign diagnostic criteria. Perhaps in the future it will be possible to directly compare the differences in heart rate variability among depressed patients in different countries or regions."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 25,
+      "chunk_id": "66bff85c-4c73-4274-af77-2a137e9d0c8d",
+      "cited_text": "Table 5 | Ending indicators | Before |||| After |||| | ^^ | Model | Hedges' g | 95%CI | Q | Model | Hedges' g | 95%CI | Q | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | SDNN | Random | −0.87 | −1.14/−0.60 | 270.84** | Fixed | −0.80 | −0.88/−0.72 | 270.84** | | RMSSD | Random | −0.51 | −0.69/−0.33 | 151.63** | Fixed | −0.44 | −0.51/−0.36 | 151.63** | | PNN50 | Random | −0.43 | −0.59/−0.27 | 31.13* | Fixed | −0.41 | −0.51/−0.31 | 31.13* | | LF | Random | −0.34 | −0.55/−0.13 | 181.54** | Fixed | −0.27 | −0.34/−0.20 | 181.54** | | HF | Random | −0.51 | −0.69/−0.33 | 170.96** | Fixed | −0.40 | −0.47/−0.33 | 170.96** | | LF/HF | Random | −0.05 | −0.27/0.18 | 266.69** | Fixed | 0.03 | −0.04/0.10 | 266.69** |"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 26,
+      "chunk_id": "68a8ad6a-0b6a-4792-8aac-0d487a4461ea",
+      "cited_text": "Conclusion: This research revealed that HRV measures of depressed individuals were lower than those of the healthy population, except for LF/HF, suggesting that people with depression may be more at risk of cardiovascular diseases than the healthy population. 1 Introduction Depression is a mental health condition characterized by prolonged feelings of sadness and lack of interest in activities. People suffering from this disorder may have decreased appetite, be unresponsive, experience physical discomfort and even thoughts of suicide ( 1 ). With the world advancing, the rate of depression has been on the rise, with 11.7% of people in China estimated to be affected ( 2 ). By the year 2020, depression had become the second most widespread medical condition globally ( 3 ). Besides causing certain shared symptomatic responses, depression may also affect the autonomic performance of the heart ( 4 )."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 27,
+      "chunk_id": "f46cdc55-2905-4ad6-a518-4fd3ec5a3a1a",
+      "cited_text": "Supplementary material The Supplementary material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fpubh.2023.1243213/full#supplementary-material References Chakrabarti S. Bipolar disorder in the international classification of diseases-eleventh version: a review of the changes, their basis, and usefulness. World J Psychiatry . ( 2022) 12: 1335– 55. doi: 10.5498/wjp.v12.i12.1335 Pubmed Abstract CrossRef Google Scholar Friedrich MJ. Depression is the leading cause of disability around the world. JAMA . ( 2017) 317: 1517. doi: 10.1001/jama.2017.3826 CrossRef Google Scholar Phillips MR Zhang J Shi Q Song Z Ding Z Pang S et al. Prevalence, treatment, and associated disability of mental disorders in four provinces in China during 2001–05: an epidemiological survey. Lancet . ( 2009) 373: 2041– 53. doi: 10.1016/S0140-6736(09)60660-7 CrossRef Google Scholar Sgoifo A Carnevali L Pico Alfonso MA Amore M. Autonomic dysfunction and heart rate variability in depression. Stress . ( 2015) 18: 343– 52. doi: 10.3109/10253890.2015.1045868 Pubmed Abstract CrossRef Google Scholar Cygankiewicz I Zareba W. Heart rate variability. Handb Clin Neurol . ( 2013) 117: 379– 93. doi: 10.1016/B978-0-444-53491-0.00031-6 CrossRef Google Scholar Zhu J Ji L Liu C. Heart rate variability monitoring for emotion and disorders of emotion. Physiol Meas . ( 2019) 40: 064004. doi: 10.1088/1361-6579/ab1887 CrossRef Google Scholar Shaffer F Ginsberg JP. An overview of heart rate variability metrics and norms. Front Public Health . ( 2017) 5: 5. doi: 10.3389/fpubh.2017.00258 CrossRef Google Scholar Tanwar G Chauhan R Singh M Singh D. Pre-emption of affliction severity using HRV measurements from a smart wearable; case-study on SARS-Cov-2 symptoms. Sensors (Basel) . ( 2020) 20: 7068. doi: 10.3390/s20247068 CrossRef Google Scholar Mejía-Mejía E Budidha K Abay TY May JM Kyriacou PA. Heart rate variability (HRV) and pulse rate variability (PRV) for the assessment of autonomic responses. Front Physiol . ( 2020) 11: 779. doi: 10.3389/fphys.2020.00779 Pubmed Abstract CrossRef Google Scholar Zhang Y Chen Y Ma L. Depression and cardiovascular disease in elderly: current understanding. J Clin Neurosci . ( 2018) 47: 1– 5. doi: 10.1016/j.jocn.2017.09.022 CrossRef Google Scholar Liberati A Altman DG Tetzlaff J Mulrow C Gøtzsche PC Ioannidis JP et al. The PRISMA statement for reporting systematic reviews and meta-analyses of studies that evaluate healthcare interventions: explanation and elaboration. BMJ (Clinical research ed) . ( 2009) 339: b2700. doi: 10.1136/bmj.b2700 CrossRef Google Scholar Armijo-Olivo S Stiles CR Hagen NA Biondo PD Cummings GG. Assessment of study quality for systematic reviews: a comparison of the Cochrane collaboration risk of Bias tool and the effective public health practice project quality assessment tool: methodological research. J Eval Clin Pract . ( 2012) 18: 12– 8. doi: 10.1111/j.1365-2753.2010.01516.x Pubmed Abstract CrossRef Google Scholar Wu J Chen Z Zheng K Huang W Liu F Lin J et al. Benefits of Exergame training for female patients with fibromyalgia: a systematic review and Meta-analysis of randomized controlled trials. Arch Phys Med Rehabil . ( 2022) 103: 1192– 1200.e2. doi: 10.1016/j.apmr.2021.10.022 CrossRef Google Scholar Wu J Sun Y Zhang G Zhou Z Ren Z. Virtual reality-assisted cognitive behavioral therapy for anxiety disorders: a systematic review and Meta-analysis. Front Psych . ( 2021) 12: 575094. doi: 10.3389/fpsyt.2021.575094 CrossRef Google Scholar Guan QL Wu ZY Peng HJ Huang SJ Deng SM. Correlation between mental health status and autonomic nervous function in young depression patients. Guangdong Med J . ( 2021) 42: 691– 5. doi: 10.13820/j.cnki.gdyx.20202347 CrossRef Google Scholar Li HY Li ZG Guan PF. Analysis of electrocardiogram and heart rate variability in patients with moderate to severe depression. JMEP . ( 2021) 28: 23– 5. doi: 10.3969/j.issn.1672-0458.2021.01.005 CrossRef Google Scholar"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 28,
+      "chunk_id": "18bac0ce-1cf5-4790-b6bb-ae79eafee887",
+      "cited_text": "Figure 8 Funnel plot of publication bias. 4 Discussion The World Health Organization conducted a survey which showed that over 300 million people around the world are suffering from depression ( 58 ). Depression can have a significant influence on people's quality of life and is frequently accompanied by other psychiatric conditions, particularly anxiety disorders ( 59 ), as well as somatic chronic diseases such as coronary heart disease and heart failure ( 60 ). Research revealed that patients with depression combined with coronary artery disease had increased plasma catecholamines, autonomic dysfunction, and a decline in multiple HRV markers in comparison to those with depression alone ( 61 ). A meta-analysis demonstrated that a lower HRV was associated with a higher incidence of cardiovascular disease and mortality ( 62 ). A cohort study conducted in the United States revealed that depressive symptoms are linked to the risk of heart failure events, with women being at a greater risk. This finding was further corroborated in 2014 when the American Heart Association issued a statement on depression as a risk factor for a poor prognosis in patients with acute coronary syndromes ( 63 ). Meta-analysis has indicated that an overactive hypothalamic–pituitary–adrenal axis is connected to the development of depression ( 64 ), and it can also influence the cardiovascular system of humans by modulating autonomic nerves ( 6 ). Detecting autonomic function in depressed individuals can help to protect against cardiovascular disease."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 29,
+      "chunk_id": "fc3695b0-544f-41e2-89cd-55ccfd66787f",
+      "cited_text": "Chang H-A Chang C-C Chen C-L Kuo TBJ Lu R-B Huang S-Y. Major depression is associated with cardiac autonomic dysregulation. Acta Neuropsychiatr . ( 2012) 24: 318– 27. doi: 10.1111/j.1601-5215.2011.00647.x CrossRef Google Scholar Berger S Schulz S Kletta C Voss A Bär KJ. Autonomic modulation in healthy first-degree relatives of patients with major depressive disorder. Prog Neuro-Psychopharmacol Biol Psychiatry . ( 2011) 35: 1723– 8. doi: 10.1016/j.pnpbp.2011.05.018 Pubmed Abstract CrossRef Google Scholar Voss A Boettger MK Schulz S Gross K Bär KJ. Gender-dependent impact of major depression on autonomic cardiovascular modulation. Prog Neuro-Psychopharmacol Biol Psychiatry . ( 2011) 35: 1131– 8. doi: 10.1016/j.pnpbp.2011.03.015 Pubmed Abstract CrossRef Google Scholar Kikuchi M Hanaoka A Kidani T Remijn GB Minabe Y Munesue T et al. Heart rate variability in drug-Naïve patients with panic disorder and major depressive disorder. Prog Neuro-Psychopharmacol Biol Psychiatry . ( 2009) 33: 1474– 8. doi: 10.1016/j.pnpbp.2009.08.002 Pubmed Abstract CrossRef Google Scholar Udupa K Sathyaprabha TN Thirthalli J Kishore KR Lavekar GS Raju TR et al. Alteration of cardiac autonomic functions in patients with major depression: a study using heart rate variability measures. J Affect Disord . ( 2007) 100: 137– 41. doi: 10.1016/j.jad.2006.10.007 CrossRef Google Scholar Yeragani VK Rao KARK Smitha MR Pohl RB Balon R Srinivasan K. Diminished Chaos of heart rate time series in patients with major depression. Biol Psychiatry . ( 2002) 51: 733– 44. doi: 10.1016/S0006-3223(01)01347-6 Pubmed Abstract CrossRef Google Scholar Yeragani VK Pohl R Jampala VC Balon R Ramesh C Srinivasan K. Increased QT variability in patients with panic disorder and depression. Psychiatry Res . ( 2000) 93: 225– 35. doi: 10.1016/S0165-1781(00)00119-0 Pubmed Abstract CrossRef Google Scholar World Health Organization. Depression and other common mental disorder: Global Health estimates . Geneva: World Health Organization ( 2017). Google Scholar Watson D. Differentiating the mood and anxiety disorders: a quadripartite model. Annu Rev Clin Psychol . ( 2009) 5: 221– 47. doi: 10.1146/annurev.clinpsy.032408.153510 Pubmed Abstract CrossRef Google Scholar Harshfield EL Pennells L Schwartz JE Willeit P Kaptoge S Bell S et al. Association between depressive symptoms and incident cardiovascular diseases. JAMA . ( 2020) 324: 2396– 405. doi: 10.1001/jama.2020.23068 Pubmed Abstract CrossRef Google Scholar Carney RM Freedland KE Veith RC. Depression, the autonomic nervous system, and coronary heart disease. Psychosom Med . ( 2005) 67: S29– 33. doi: 10.1097/01.psy.0000162254.61556.d5 CrossRef Google Scholar Fang S-C Wu Y-L Tsai P-S. Heart rate variability and risk of all-cause death and cardiovascular events in patients with cardiovascular disease: a meta-analysis of cohort studies. Biol Res Nurs . ( 2020) 22: 45– 56. doi: 10.1177/1099800419877442 Pubmed Abstract CrossRef Google Scholar Lichtman JH Froelicher ES Blumenthal JA Carney RM Doering LV Frasure-Smith N et al. Depression as a risk factor for poor prognosis among patients with acute coronary syndrome: systematic review and recommendations: a scientific statement from the American Heart Association. Circulation . ( 2014) 129: 1350– 69. doi: 10.1161/CIR.0000000000000019 Pubmed Abstract CrossRef Google Scholar Pariante CM. Why are depressed patients inflamed? A reflection on 20 years of research on depression, glucocorticoid resistance and inflammation. Eur Neuropsychopharmacol . ( 2017) 27: 554– 9. doi: 10.1016/j.euroneuro.2017.04.001 Pubmed Abstract CrossRef Google Scholar Koch C Wilhelm M Salzmann S Rief W Euteneuer F. A Meta-analysis of heart rate variability in major depression. Psychol Med . ( 2019) 49: 1948– 57. doi: 10.1017/S0033291719001351 Pubmed Abstract CrossRef Google Scholar Togo F Takahashi M. Heart rate variability in occupational health ―a systematic review. Ind Health . ( 2009) 47: 589– 602. doi: 10.2486/indhealth.47.589 CrossRef Google Scholar"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 30,
+      "chunk_id": "5f8a6c90-5504-4e33-96a2-10d9b9578922",
+      "cited_text": "Heart rate variability (HRV), which refers to the magnitude of the difference in fluctuations between adjacent R-R intervals, is a noninvasive monitoring tool that can be used to assess the balance of sympathetic and vagal tone and autonomic activity in the heart ( 5 ). The combination of the sympathetic and parasympathetic nervous systems is essential for the maintenance of the autonomic balance of the heart, and if this balance is disrupted, HRV can be used to measure the degree of pathology ( 6 ). The SDNN index is deemed the “gold standard” for predicting the gravity of cardiac diseases and mortality rates ( 7 ), and it is feasible to evaluate an individual's well-being through prolonged testing of the SDNN index ( 8 ); RMSSD is indicative of alterations mediated by the vagus nerve; PNN50 is strongly associated with vagal nerve activity; The frequency domain index LF is thought to mirror the equilibrium between sympathetic and vagal nerves; HF is affected by respiratory regulation and may be indicative of parasympathetic activity and vagal function; Whether LF/HF is a reliable indicator of the balance between sympathetic and vagal nerves is still a matter of debate. Depression is a potential risk factor of cardiovascular disease, and the autonomous nervous system is believed to be connected to a wide range of physical and mental conditions."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 31,
+      "chunk_id": "a6ff627e-d9b5-47d0-b331-41a333088385",
+      "cited_text": "The findings of this study indicated that depressed patients displayed a significantly diminished SDNN, RMSSD, PNN50, LF, and HF in comparison to the healthy population. Additionally, Koch et al. 's ( 65 ) meta-analysis of HRV in patients with major depression revealed that depressed patients had notably diminished SDNN, RMSSD, LF, and HF indicators compared to the control group, which is in agreement with the current study's results. The decrease in SDNN indexes indicates that depressed patients experience an increase in sympathetic nerve activity and a decrease in parasympathetic nerve activity, implying that they have disorders of the central nervous system's energy supply due to external stress and heightened sensitivity to stimuli. RMSSD and PNN50 are primarily indicators of changes in vagal tone, and these can be influenced by age and gender ( 66 ). The analysis of bias revealed that there was publication bias in RMSSD, however, the results stayed nearly the same after the exclusion of the literature ( 35 ) that could have been the cause of the bias. After eliminating the study of Li ( 29 ), the heterogeneity of PNN50 index was significantly reduced, and the combined results were stable, still indicating abnormal parasympathetic activity in patients with depression. Wang et al. ( 67 ) conducted an analysis of HRV in patients with major depression and discovered that RMSSD, PNN50 and HF values were lower in the depressed group than in the control group. The imbalance in nerve activity in depressed patients, with a surge in sympathetic nerve activity and a decrease in parasympathetic nerve activity, could be the mechanism behind arrhythmia. According to Kemp et al. ( 68 ), there was no difference in LF between depressed and normal individuals. Additionally, Brown et al. ( 69 ) revealed a significant decrease in LF in older adult depressed patients when compared to healthy controls, yet no noteworthy alterations were seen in HF. For those with first-onset major depression, LF was likely to decrease and HF was likely to increase ( 30 ). The decrease in HRV predicts an imbalance in the body's autonomic nervous system and can serve as a mediator of other psychological stress changes in depression ( 70 ), anxiety disorders ( 71 ), etc. Depression has been linked to cardiovascular disease in many cases, which is one of the most prevalent somatic comorbidities ( 72 ). According to Thayer ( 73 ), the autonomic nervous system and parasympathetic tone are connected to glucose regulation and inflammatory response, while a reduction in HRV is correlated with increased fasting glucose, nocturnal urinary cortisol, and augmented pro-inflammatory cytokines and acute phase proteins. He proposed that identifying neuroendocrine regulatory systems may aid in understanding the pathways in which psychosocial factors have an effect on health. The results of the current study did not demonstrate any significant disparity between the two groups in terms of LF/HF index. Catrambone chose subclinically depressed female patients as participants, and the LF/HF ratio was not different from that of the control group, which is in line with the findings of this study. However, other studies have reported that the LF/HF ratio ( 74 ) was higher in depressed patients than in healthy individuals ( 63 ), and the LF/HF index was significantly correlated with the Profile of Mood States (POMS) questionnaire ( 75 )."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 32,
+      "chunk_id": "0a35d06b-5a77-4be3-bae5-8e90096701f8",
+      "cited_text": "Wang Y Zhao X O'Neil A Turner A Liu X Berk M. Altered cardiac autonomic nervous function in depression. BMC Psychiatry . ( 2013) 13: 187. doi: 10.1186/1471-244X-13-187 Pubmed Abstract CrossRef Google Scholar Kemp AH Quintana DS Gray MA Felmingham KL Brown K Gatt JM. Impact of depression and antidepressant treatment on heart rate variability: a review and Meta-analysis. Biol Psychiatry . ( 2010) 67: 1067– 74. doi: 10.1016/j.biopsych.2009.12.012 Pubmed Abstract CrossRef Google Scholar Brown L Karmakar C Gray R Jindal R Lim T Bryant C. Heart rate variability alterations in late life depression: a Meta-analysis. J Affect Disord . ( 2018) 235: 456– 66. doi: 10.1016/j.jad.2018.04.071 Pubmed Abstract CrossRef Google Scholar Kemp AH Koenig J Thayer JF. From psychological moments to mortality: a multidisciplinary synthesis on heart rate variability spanning the continuum of time. Neurosci Biobehav Rev . ( 2017) 83: 547– 67. doi: 10.1016/j.neubiorev.2017.09.006 CrossRef Google Scholar Friedman BH. An autonomic flexibility-Neurovisceral integration model of anxiety and cardiac vagal tone. Biol Psychol . ( 2007) 74: 185– 99. doi: 10.1016/j.biopsycho.2005.08.009 Pubmed Abstract CrossRef Google Scholar Penninx BWJH. Depression and cardiovascular disease: epidemiological evidence on their linking mechanisms. Neurosci Biobehav Rev . ( 2017) 74: 277– 86. doi: 10.1016/j.neubiorev.2016.07.003 CrossRef Google Scholar Thayer JF Sternberg E. Beyond heart rate variability: vagal regulation of allostatic systems. Ann N Y Acad Sci . ( 2006) 1088: 361– 72. doi: 10.1196/annals.1366.014 CrossRef Google Scholar Catrambone V Messerotti Benvenuti S Gentili C Valenza G. Intensification of functional neural control on heartbeat dynamics in subclinical depression. Transl Psychiatry . ( 2021) 11: 221. doi: 10.1038/s41398-021-01336-4 Pubmed Abstract CrossRef Google Scholar Minakuchi E Ohnishi E Ohnishi J Sakamoto S Hori M Motomura M et al. Evaluation of mental stress by physiological indices derived from finger plethysmography. J Physiol Anthropol . ( 2013) 32: 17. doi: 10.1186/1880-6805-32-17 Pubmed Abstract CrossRef Google Scholar Ngampramuan S Tungtong P Mukda S Jariyavilas A Sakulisariyaporn C. Evaluation of autonomic nervous system, saliva cortisol levels, and cognitive function in major depressive disorder patients. Depress Res Treat . ( 2018) 2018: 1– 8. doi: 10.1155/2018/7343592 Pubmed Abstract CrossRef Google Scholar Billman GE. The LF/HF ratio does not accurately measure cardiac sympatho-vagal balance. Front Physiol . ( 2013) 4: 26. doi: 10.3389/fphys.2013.00026 CrossRef Google Scholar von Rosenberg W Chanwimalueang T Adjei T Jaffer U Goverdovsky V Mandic DP. Resolving ambiguities in the LF/HF ratio: LF-HF scatter plots for the categorization of mental and physical stress from HRV. Front Physiol . ( 2017) 8: 360. doi: 10.3389/fphys.2017.00360 CrossRef Google Scholar"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 33,
+      "chunk_id": "c81a93b6-0c8c-4e18-86a2-6dcaf98eb54c",
+      "cited_text": "Wang JH. Research of depression state recognition based on heart rate variability . Jinan: Shandong University ( 2021). Google Scholar Chen DY. The state of anxiety and depression in elderly inpatients and its correlation with heart rate variability . Nanchong: North Sichuan Medical College ( 2021). Google Scholar Wu HL Wang S Huang WL Zhang YX Liu ZP. Study of heart rate variability in schizophrenia, bipolar disorder, depression and generalized anxiety disorder. Jiangxi Med J . ( 2020) 55: 517– 519+627. doi: 10.3969/j.issn.1006-2238.2020.05.007 CrossRef Google Scholar Zhao SG. The effect and physiological mechanism of 18 weeks physical activity on depression in college students . Xi'an: Shaanxi Normal University ( 2020). Google Scholar Liu Y. A study on the influence of depression emotions on viscera qi activity based on HRV features . Nanchang: Jiangxi University of Chinese Medicine ( 2020). Google Scholar Kuang DN. Assisted diagnosis Technology of Depression Using Heart Rate Variability . Guangzhou: South China University of Technology ( 2019). Google Scholar Liu ZP Wu HL Hu MR. Heart rate variability in patients with generalized anxiety disorder and depressive disorder. Chin Gen Prac . ( 2019) 22: 4069– 72. doi: 10.12114/j.issn.1007-9572.2019.00.597 CrossRef Google Scholar Fu ZX Zhang J Liu BZ. Correlation analysis between postpartum depression and autonomic nervous function and personality characteristics of elderly menthymus. Maternal Child Health Care China . ( 2019) 34: 4782– 5. doi: 10.7620/zgfybj.j.issn.1001–4411.2019.20.60 CrossRef Google Scholar Sun YP. Analysis of clinical diagnostic value of holter electrocardiogram in patients with depression. Electron J Clin Med Literat . ( 2019) 6: 134– 6. doi: 10.16281/j.cnki.jocml.2019.76.104 CrossRef Google Scholar Zhang T Zhang Y Cai TT. Change and clinical significance of heart rate variability in patients with postpartum depression. Maternal Child Health Care China . ( 2018) 33: 1945– 7. doi: 10.7620/zgfybj.j.issn.1001–4411.2018.09.07 CrossRef Google Scholar Yang H. Heart rate variability and endothelial function in depression. World Latest Medicine Information . ( 2018) 18: 103– 6. doi: 10.19613/j.cnki.1671-3141.2018.40.079 CrossRef Google Scholar Zhao HT Zhao J. The correlation analysis of autonomic nerve function and postpartum depression. Chinese J Pract Nervous Dis . ( 2017) 20: 86– 88+91. doi: 10.3969/j.issn.1673-5110.2017.16.027 CrossRef Google Scholar Li P Li RX Li N Peng Y. Heart rate variability in outpatient patients with depression of different genders. Modern Commun . ( 2017) 24: 25– 7. Google Scholar Wu B Wang T Li XL. Changes and significance of heart rate variability in senile depression. Chin J Gerontol . ( 2015) 35: 2021– 2. doi: 10.3969/j.issn.1005-9202.2015.08.003 CrossRef Google Scholar Shao YF Wu AH Xu BY Lu JJ. Correlation study of the level of hypersensitive C-reactive protein and the heart rate variability in patients with episode depressive disorder. China Med Herald . ( 2014) 11: 34– 7. Google Scholar Xuan JL. Clinical study of short route heart rate variability in 39 cases of depressive disorders. J Med Sci Yanbian Univ . ( 2014) 37: 200– 1. doi: 10.16068/j.1000-1824.2014.03.015 CrossRef Google Scholar Wang XY. Relationship between deceleration capacity of rate and heart rate variability in the patients with depression. J Clin Electrocardiol . ( 2013) 22: 354– 5. Google Scholar Zhang Q Luan T Shen J Wu AQ Pan NR Mei QY et al. Characteristics of heart rate variability in anxiety or depressive diseases. Suzhou Univ J Med Sci . ( 2008) 5: 804– 6. Google Scholar Feng YS Feng SH. The analysis of the depressive Patient's heart rate variability. West China Med J . ( 2007) 4: 806– 7. Google Scholar Li XJ Li DQ. Spectral decomposition of heart rate variability in patients with depressive disorders. Zhejiang Med J . ( 2007) 9: 916– 8. Google Scholar"
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 34,
+      "chunk_id": "8ef838c7-d089-4b5f-a3d8-757e4771073d",
+      "cited_text": "Research has indicated that there is a significant link between HRV and cardiovascular disorders, such as coronary heart disease and heart failure. Furthermore, a decrease in HRV is usually a sign of damage to the autonomic nervous system ( 9 ). Compared to healthy individuals, those suffering from depression have a greater risk of developing cardiovascular diseases, and those with CVD are more likely to experience depression than those without, forming a two-way relationship between depression and CVD ( 10 ). Due to the fact that HRV contains a wealth of data concerning cardiovascular regulation, it can be utilized to effectively monitor the cardiovascular functioning of individuals suffering from depression. In this study, we conducted a meta-analysis of published controlled experiments on HRV in depressed patients and healthy subjects in order to gain a better understanding of the changes in HRV in depressed patients via a systematic analysis, which is anticipated to provide an objective foundation for the diagnosis and treatment of depressed patients and the prevention of cardiovascular diseases."
+    },
+    {
+      "source_id": "2781e021-37ee-43e7-b336-6cb97564c3b5",
+      "citation_number": 35,
+      "chunk_id": "8f0795f0-dbc0-4f1e-a74d-567b9a9b6f71",
+      "cited_text": "There are some shortcomings in this study. First, although we have tried our best to find the literature related to this study, there is still a possibility of missing the examination. Some grey literature was not included in this study, which may have a certain impact on the results of this study. Secondly, we only performed subgroup analysis for the age distribution range, but whether the type of depression, gender, and diagnostic criteria may have an effect on the results also deserves more detailed exploration in the future. Finally, most of the literature included in this study is based on clinical case–control data, which makes it difficult to achieve random grouping and blinded implementation, and more high-quality articles related to heart rate variability in depressed patients are expected to be published in the future."
+    }
+  ]
+}

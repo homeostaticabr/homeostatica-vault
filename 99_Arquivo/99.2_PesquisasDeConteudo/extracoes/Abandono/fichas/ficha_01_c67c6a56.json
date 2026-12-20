@@ -1,0 +1,508 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Ikram N, Frost A, LeMasters K, Hagaman A, Baranov V, Gallis J, Sikander S, Scherer E, Maselko J [1-4].\n- **Exact Full Title:** Adverse childhood experiences and implications of perceived stress, anxiety and cortisol among women in Pakistan: a cross-sectional study [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *BMJ Open*, 2022 Apr 15;12(4):e052280. doi: 10.1136/bmjopen-2021-052280. URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9014037/ (PMCID: PMC9014037; PMID: 35428618) [1, 5, 6].\n- **Study Design:** Cross-sectional secondary analysis embedded within a longitudinal birth cohort (Bachpan cohort) and a cluster-randomised perinatal depression intervention trial [6-8].\n- **Population / Sample:** 889 human mothers residing in rural villages in Rawalpindi, Pakistan (north of Punjab Province), originally recruited during their third trimester of pregnancy (mean baseline age = 26.7 years, SD = 4.4) [6, 7, 9-11]. All 889 mothers provided ACEs and perceived stress data at 36 months post partum; 623 provided anxiety data at 36 months post partum (note: the text reports mean age = 20.6 years for the GAD sample vs. 26.7 in the PSS sample); and a randomly selected subsample of 90 mothers (out of 107 approached, 93 with valid samples) provided both hair cortisol (collected at 12 months post partum) and ACEs data [9, 12, 13].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Psychometric Tools, Biomarkers, and Statistical Models:**\n  - **Adverse Childhood Experiences (ACEs):** Assessed retrospectively at 36 months post partum via home interviews using an Urdu-translated, adapted 12-item WHO ACE International Questionnaire (sexual abuse items were removed due to privacy and stigma concerns) [14]. Modeled both as a continuous summed score (sample range 0–10; mean = 1.2, SD = 1.4) and as four dichotomous subdomains: **Neglect** (emotional neglect, physical neglect), **Family psychological distress** (household alcohol/drug misuse, incarcerated household member, chronically depressed/mentally ill/institutionalised/suicidal household member, one or no parents/parental separation or divorce), **Home violence** (physical abuse, emotional abuse—including being threatened/abandoned or thrown out by parents/guardian—and household member treated violently), and **Community violence** (bullying, witnessing community violence, collective violence) [14-17].\n  - **Perceived Stress:** Measured at 36 months post partum using the 10-item Cohen Perceived Stress Scale (PSS; range 0–40; α = 0.91; sample mean = 12.0, SD = 8.8) [9-11, 18].\n  - **Anxiety:** Measured at 36 months post partum using the Generalised Anxiety Disorder-7 (GAD-7; 4-point Likert scale, range 0–21, clinical cut-off ≥ 10; α = 0.93; sample mean = 4.0, SD = 5.4, with 101/623 [16.2%] scoring ≥ 10) [18-20].\n  - **Hair-Derived Cortisol:** Collected at 12 months post partum from ~200 hair strands cut from the posterior vertex (2 cm segment reflecting the prior 2 months of HPA-axis hormone output) [12, 19, 21]. Cortisol was extracted and quantified via liquid chromatography-mass spectrometry by Dresden LabService and reported in pg/mg (mean = 12.06 pg/mg, SD = 9.72; no outliers; no participant reported hair treatments, hair products, or oral/topical steroid use) [11, 21].\n  - **Analytical Approach & Covariates:** Generalised linear models with an identity link and cluster-robust standard errors (accounting for 40 village clusters) adjusted for maternal baseline age, educational attainment, natal family history of mental illness, baseline depression (PHQ-9), perinatal intervention allocation status, and 36-month assessor [8, 11, 21, 22].\n- **Sample ACE Prevalence (N=889):**\n  - 58.5% (520/889) reported at least one ACE [16, 20]. The most prevalent specific items were emotional abuse (33.1%), physical abuse (23.5%), emotional neglect (15.1%), household member treated violently (14.6%), and one or no parents/parental separation or divorce (10.9%) [16, 17]. Domain prevalence was 38.3% for home violence, 19.9% for neglect, 15.8% for family psychological distress, and 6.6% for community violence [16, 20].\n- **Direction of Significant vs. Non-Significant Effects:**\n  - **Intervention Group Effects:** Among women depressed at baseline, there were no significant differences between intervention and control groups for PSS (p = 0.38), GAD-7 (p = 0.23), or hair cortisol (p = 0.33) [23].\n  - **Perceived Stress (PSS, N=889):** Significant positive associations were found for continuous total ACE score (B = 1.0, 95% CI 0.7 to 1.3, p < 0.05), family psychological distress (B = 3.0, 95% CI 1.3 to 4.7, p < 0.05), home violence (B = 1.6, 95% CI 0.6 to 2.7, p < 0.05), and community violence (B = 3.0, 95% CI 1.1 to 4.9, p < 0.05) [23-25]. Neglect showed a non-significant association (B = 1.0, 95% CI −0.5 to 2.6) [24].\n  - **Anxiety (GAD-7, N=623):** Significant positive associations were found for continuous total ACE score (B = 0.4, 95% CI 0.04 to 0.8, p < 0.05) and family psychological distress (B = 1.6, 95% CI 0.3 to 2.9, p < 0.05) [24, 25]. Non-significant associations were observed for neglect (B = −0.8, 95% CI −2.3 to 0.8), home violence (B = 0.7, 95% CI −0.2 to 1.5), and community violence (B = 1.6, 95% CI −0.6 to 3.8) [24].\n  - **Hair-Derived Cortisol (pg/mg, N=90):** Significant positive associations (elevated cortisol) were found for continuous total ACE score (B = 1.8, 95% CI 0.6 to 3.0, p < 0.05), home violence (B = 6.7, 95% CI 2.7 to 10.8, p < 0.05), and community violence (B = 7.5, 95% CI 1.4 to 13.6, p < 0.05) [24, 26]. Non-significant associations were observed for neglect (B = 2.4, 95% CI −2.9 to 7.7) and family psychological distress (B = 0.2, 95% CI −6.2 to 6.6) [24]. Emotional abuse items were also not associated with cortisol [27].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **HPA-Axis Hyperactivation vs. Hypoactivation:** Prior literature indicates that ACEs affect stress regulation systems—specifically the hypothalamic-pituitary-adrenal (HPA) axis and its end product, cortisol—resulting in either hyperactivation (elevated cortisol) or hypoactivation (reduced cortisol) [28, 29]. Acute stress exposure leads to initial HPA-axis hyperactivation, whereas chronic, prolonged stress can lead to reduced HPA-axis activity (chronic suppression) via the HPA axis's negative feedback loop [29, 30]. Early-life violence is cited as having a particularly potent impact on reprogramming the HPA axis, and prior work in India similarly linked hair cortisol in children with adversity [31].\n- **Deprivation vs. Threat Dimensions:** Prior neurodevelopmental frameworks distinguish experiences of deprivation (e.g., neglect) from experiences of threat (e.g., abuse or violence exposure) [32]. Deprivation is associated with deficits in cognitive control and language development, whereas threat is more strongly linked to decreased emotion regulation, hypersensitivity to threat, and activated physiological/emotional outcomes [27, 32].\n- **Loss, Intolerance of Uncertainty, and Anxiety:** Cited literature links experiences of loss and intolerance of uncertainty (characteristic of family psychological distress such as parental separation or substance use) to the development of anxiety disorders, alongside potential genetic heritability of anxiety [33, 34].\n- **Home Violence & Internalising Pathways:** Literature cited in the discussion notes that interpersonal/home violence is linked to emotional consequences including isolation, fear, guilt, and low self-esteem, placing young girls in households with domestic violence at risk for internalising mental health issues [27, 35].\n- **Life Course Theory & Intergenerational Transmission:** Informed by life course theory, childhood psychosocial exposures increase adult disease risk and compound socioeconomic disadvantage (lower education, financial insecurity, fewer psychosocial resources, and stressful adult environments) [36-38]. Maternal ACEs may impair maternal mental health, interfering with the ability to provide safe, nurturing, and sensitive caregiving environments, thereby perpetuating intergenerational trauma [39].\n- **Domain-Specificity & Cultural Context:** Negriff found that in the USA, neglect (but not physical abuse) predicted adolescent anxiety, and child maltreatment was more predictive of mental health outcomes than household dysfunction [40]. Conversely, the authors' prior work in rural Pakistan found community violence correlated more strongly with maternal depression than neglect [40].\n- **Retrospective vs. Prospective Maltreatment Reports:** Newbury et al. found that while both prospective and retrospective maltreatment reports predicted psychopathology, retrospective reports showed the strongest associations and low concordance with prospective reports, suggesting that how an individual remembers and appraises ACEs is particularly relevant for adult outcomes [41, 42].\n- **Protective Factors:** Cited literature identifies social support, emotion regulation skills, and positive self-perceptions as protective factors buffering women from the harmful effects of ACEs [43].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:**\n  - The source frames early adversity within chronic stress and HPA-axis regulation: acute stress triggers initial HPA-axis hyperactivation, whereas chronic, prolonged stress can transition into reduced HPA-axis activity (chronic suppression) due to the HPA axis's negative feedback loop [29, 30]. In this cohort, cumulative ACEs and early violence exposure predicted elevated hair cortisol in adulthood, reflecting sustained HPA-axis hyperactivity [26, 31, 34]. Toxic stress embedded in social disadvantage and cumulative early adversity compounds across the life course, driving physiological and psychological dysregulation [36, 38, 44].\n- **1. Operational Definition:**\n  - Within the study's ACE framework, abandonment-related experiences are operationalised across specific subdomains: explicit threats of abandonment (\"threatened/abandoned, thrown out by parents/guardian\") are captured under *emotional abuse* within **Home violence**; caregiver unavailability/unresponsiveness (\"did not understand your problems/worries; did not know what you were doing with your free time\"; insufficient food/schooling or caregiver intoxication) is captured under **Neglect**; and caregiver absence/separation (\"one or no parents, parental separation or divorce\") is captured under **Family psychological distress** [15]. Psychological outcomes are operationally distinguished into *perceived stress* (short-term feelings of being overburdened) and *anxiety* (chronic worry and physiological dysregulation consistent with GAD) [45].\n- **2. Associated or Derived Emotions:**\n  - The paper links home violence (which encompasses threats of abandonment) to emotional consequences including fear, guilt, and low self-esteem [35]. Empirically and theoretically, early adversity and experiences of loss/separation are associated with chronic worry (anxiety) and feelings of being overburdened (perceived stress) [33, 45].\n- **3. Phenomenology & Subjective Pain:**\n  - All psychological measures in the study rely on subjective appraisal rather than objective event content, and the authors cite evidence that whether and how an individual remembers and appraises childhood adversity is critical for adult psychopathology [41, 42]. Subjectively, home violence is linked to feelings of isolation, fear, guilt, and low self-esteem [35], while perceived stress reflects feeling overburdened and anxiety reflects chronic worry [45].\n- **4. Phases / Temporal Progression:**\n  - Grounded in life course theory, early childhood exposures (ACEs) initiate a compounding trajectory across development: reduced educational attainment, financial insecurity, lower socioeconomic status, and heightened exposure to stressful adult environments [36-38]. These pathways manifest in adulthood as elevated perceived stress, anxiety, and altered HPA-axis activity (either initial/sustained hyperactivity or potential chronic suppression over prolonged exposure), which can subsequently perpetuate an intergenerational cycle of trauma to offspring [29, 30, 39].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:**\n  - The paper highlights intolerance of uncertainty (linked to experiences of loss in family psychological distress and GAD development) [33], hypersensitivity to threat (linked to threat-based ACEs) [32], low self-esteem [35], and subjective cognitive appraisal/memory of traumatic events (noting that re-appraising traumatic experiences may reinforce resilience) [41, 42, 46].\n- **10. Main Triggers:**\n  - No laboratory stress paradigms were used; instead, the study examines real-world early-life exposures—home violence (including physical/emotional abuse, threats of abandonment/being thrown out, and witnessing domestic violence), family psychological distress (parental separation/divorce, parental death, household mental illness, substance misuse, or incarceration), neglect, and community/collective violence [15]—alongside adult contextual stressors in rural LMIC settings (poverty, low female education/literacy, transportation barriers, and ongoing stressful adult environments) [36, 38, 47].\n- **11. Possible Systemic Origins:**\n  - Systemic origins span early-life maltreatment and household dysfunction (home violence, neglect, parental separation/loss, household mental illness/substance use), community/peer environments (bullying, community and collective violence), and broader socioeconomic and cultural structures in rural Pakistan (poverty, low education and literacy among women, transportation barriers, and social stigma around disclosing sensitive trauma such as sexual abuse in home settings) [14, 15, 36, 47].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - The sole biochemical/hormonal marker investigated is **cortisol**, an HPA-axis glucocorticoid hormone extracted from 2 cm posterior vertex hair segments via liquid chromatography-mass spectrometry (reflecting 2 months of cumulative hormonal output in pg/mg) [19, 21, 28]. No neurotransmitters, cytokines, or neuropeptides were measured.\n- **15. Stress Axes Activation (HPA & SAM):**\n  - The study specifically investigates **HPA-axis** functioning via hair cortisol [19, 28, 48]. Empirically, cumulative ACEs, home violence, and community violence were significantly associated with *increased* hair cortisol (HPA-axis hyperactivity) in adult mothers [26, 31, 34]. The discussion notes that while acute stress induces initial HPA-axis hyperactivation, chronic, prolonged stress can lead to hypoactivation/chronic suppression via negative feedback loops [29, 30]. The sympathetic-adrenal-medullary (SAM) axis is not addressed.\n- **17. Typical Relational Consequences:**\n  - The paper notes isolation as an emotional consequence of home violence [35] and emphasizes intergenerational relational consequences: mothers exposed to ACEs are more likely to experience mental health difficulties that interfere with providing safe, nurturing, and sensitive caregiving environments for their children, perpetuating intergenerational trauma [39].\n- **18. Subtle or Latent Signs:**\n  - Hair-derived cortisol (2 cm from the posterior vertex) serves as a latent biological marker of chronic HPA-axis output over the preceding 2 months, capturing physiological stress dysregulation that complements self-reported perceived stress and anxiety [19, 48, 49].\n- **19. Protective & Regulation Strategies:**\n  - The authors highlight emotion regulation skills, social support, and positive self-perceptions as protective factors that buffer women against the harmful effects of ACEs, as well as re-appraising traumatic experiences to reinforce resilience [37, 43, 46]. The overarching Bachpan cohort tested a peer-delivered perinatal intervention (behavioural activation, problem-solving, peer support), though no significant differences were observed between intervention and control groups on PSS, GAD-7, or hair cortisol at 36/12 months [8, 23].\n- **20. Integrative Psychophysiological Loop:**\n  - Early-life adversity—particularly threat-related exposures (home and community violence) and loss/uncertainty (family psychological distress)—shapes subjective trauma appraisal, heightens perceived stress and chronic worry (anxiety), and alters HPA-axis cortisol output [32, 33, 41, 50]. These psychological and biological alterations are highly correlated and embedded in compounding socioeconomic disadvantage (\"stress begets stress\"), impairing maternal emotion regulation and caregiving capacity and perpetuating intergenerational adversity [36, 38, 39, 50].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - The investigated biomarker is **hair-derived cortisol** (pg/mg), which showed positive associations with total ACEs, home violence, and community violence in this sample [24, 26]. In the broader literature cited, ACEs and stress-axis dysregulation are associated with generalised anxiety disorder (GAD), depression, and compromised adult physical and mental health [36, 45, 51].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Cross-sectional design:** Limits the ability to establish a temporal or causal link between ACE exposure and adult outcomes [52, 53].\n- **Small, underpowered cortisol subsample & timepoint mismatch:** The hair cortisol subanalysis had a small sample size (n = 90), was exploratory and not statistically powered, and was collected at 12 months post partum whereas PSS, GAD-7, and ACEs were collected at 36 months post partum [22, 53].\n- **Uncontrolled confounders:** The authors did not control for current depression (which is highly correlated with stress, anxiety, and hair cortisol and may confound retrospective recall or mediate outcomes), current stressful life events, current interpersonal/domestic violence, childhood socioeconomic status (using maternal education as a proxy), or hair cortisol confounders (maternal BMI, hair-washing frequency, recent stress exposure, and illness) [27, 30, 42, 51, 53].\n- **Retrospective recall bias & self-report subjectivity:** ACEs were reported retrospectively years or decades after occurrence and relied on subjective self-report appraisals rather than objective records [41, 51, 52].\n- **Exclusion of childhood sexual abuse items:** Sexual abuse questions were removed from the adapted ACE-IQ due to lack of privacy during home interviews and stigma concerns, preventing assessment of the full extent of early adversity and its specific effects [14, 44, 54].\n- **Wide confidence intervals & potential intervention priming:** Relatively wide confidence intervals warrant replication in larger samples, and the overarching perinatal depression trial could have had priming effects (though no intervention effects were found on PSS, GAD-7, or cortisol) [42, 54].\n\n---\n\n### E. Items Not Covered in This Source\n`6, 7, 8, 9, 12, 14, 16`\n\n---\n\n🔍 Would you like me to run the same extraction audit on another source in your notebook (such as the studies on attachment representations, allostatic load, or social rejection) to compare how abandonment-related mechanisms are covered across them?",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Abandonment\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "830f0480-6d72-4fb4-86bd-01596d2b3744",
+  "sources_used": [
+    "c67c6a56-fe31-4768-a900-d077a772534f"
+  ],
+  "citations": {
+    "1": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "2": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "3": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "4": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "5": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "6": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "7": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "8": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "9": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "10": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "11": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "12": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "13": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "14": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "15": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "16": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "17": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "18": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "19": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "20": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "21": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "22": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "23": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "24": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "25": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "26": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "27": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "28": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "29": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "30": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "31": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "32": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "33": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "34": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "35": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "36": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "37": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "38": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "39": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "40": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "41": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "42": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "43": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "44": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "45": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "46": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "47": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "48": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "49": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "50": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "51": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "52": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "53": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "54": "c67c6a56-fe31-4768-a900-d077a772534f"
+  },
+  "references": [
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 1,
+      "chunk_id": "3ec03fac-30ea-43df-8845-b97617273d65",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice BMJ Open . 2022 Apr 15;12(4):e052280. doi: 10.1136/bmjopen-2021-052280 Search in PMC Search in PubMed View in NLM Catalog Add to search Adverse childhood experiences and implications of perceived stress, anxiety and cortisol among women in Pakistan: a cross-sectional study Naira Ikram Naira Ikram 1 Department of Program II, Duke University, Durham, North Carolina, USA 2 Department of Epidemiology, University of North Carolina, Chapel Hill, North Carolina, USA"
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 2,
+      "chunk_id": "fa6088ea-fb2f-45c8-8453-15c95c68bc7d",
+      "cited_text": "Find articles by Naira Ikram 1, 2, ✉ , Allison Frost Allison Frost 2 Department of Epidemiology, University of North Carolina, Chapel Hill, North Carolina, USA Find articles by Allison Frost 2 , Katherine LeMasters Katherine LeMasters 2 Department of Epidemiology, University of North Carolina, Chapel Hill, North Carolina, USA Find articles by Katherine LeMasters 2 , Ashley Hagaman Ashley Hagaman 3 Department of Social and Behavioral Sciences, Yale University, New Haven, Connecticut, USA Find articles by Ashley Hagaman 3"
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 3,
+      "chunk_id": "b5a1735b-c23c-4fc6-9ccb-20dfbe965c40",
+      "cited_text": ", Victoria Baranov Victoria Baranov 4 Department of Economics, University of Melbourne, Melbourne, Victoria, Australia Find articles by Victoria Baranov 4 , John Gallis John Gallis 5 Department of Biostatistics & Bioinformatics, Duke University, Durham, North Carolina, USA Find articles by John Gallis 5 , Siham Sikander Siham Sikander 6 Department of Public Health, Human Development Research Foundation, Islamabad, Pakistan Find articles by Siham Sikander 6 , Elissa Scherer Elissa Scherer 7 RTI International, Research Triangle Park, North Carolina, USA"
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 4,
+      "chunk_id": "851a41f9-bca1-44f2-a2ec-6b201e7df768",
+      "cited_text": "Find articles by Elissa Scherer 7 , Joanna Maselko Joanna Maselko 2 Department of Epidemiology, University of North Carolina, Chapel Hill, North Carolina, USA Find articles by Joanna Maselko 2 Author information Article notes Copyright and License information 1 Department of Program II, Duke University, Durham, North Carolina, USA 2 Department of Epidemiology, University of North Carolina, Chapel Hill, North Carolina, USA 3 Department of Social and Behavioral Sciences, Yale University, New Haven, Connecticut, USA 4"
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 5,
+      "chunk_id": "8ae73a31-690f-490b-92f5-b2022eeb4e9c",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC9014037/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 6,
+      "chunk_id": "ed991806-27bc-46f4-9b63-8bc23c8fd1e6",
+      "cited_text": "PMC Copyright notice PMCID: PMC9014037 PMID: 35428618 Abstract Objectives Adverse childhood experiences (ACEs) are linked to poor maternal mental health. The goal of this study is to examine the associations between ACEs and multiple manifestations of stress (including perceived stress, anxiety and cortisol) among mothers in rural Pakistan. Design This study used a cross-sectional design. Mothers were originally recruited during their third trimester of pregnancy and followed until 36 months post partum. Cortisol was collected at 12 months post partum, and self-report data were collected at 36 months post partum."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 7,
+      "chunk_id": "409ce266-53f0-4044-85bd-4dfcc71dae07",
+      "cited_text": "Methods Study design and participants The data in the present analysis come from mothers of the Bachpan cohort, a longitudinal birth cohort of mother–child dyads in rural villages in Rawalpindi, Pakistan, which is north of the Punjab Province (Sikander et al , 2015). 45 In this study, we conducted a secondary analysis using data collected at the 36-month assessment. One of the purposes of the Bachpan cohort was to evaluate the impact of a peer-delivered, community-based perinatal depression intervention, embedded within the cohort, on maternal mental health and child development."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 8,
+      "chunk_id": "ce886e0e-ccaf-448c-a3a3-8ef019d4231a",
+      "cited_text": "46 Pregnant women from 40 village clusters were screened for depression and invited to participate in the study. Twenty of the 40 village clusters were randomised to receive both the perinatal intervention and enhanced usual care, while the other 20 clusters received enhanced usual care alone. The intervention consisted of both individual and group-based sessions focused on behavioural activation, problem-solving and peer support. Participants engaged in weekly sessions during the prenatal period, biweekly sessions between birth and 6 months and monthly sessions between 7 and 36 months. Past research has shown that those receiving the intervention showed reduced depressive symptoms at 6 months; however, the effects of the intervention weakened over time."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 9,
+      "chunk_id": "f3d6f04d-4062-481a-b066-a3671398b12c",
+      "cited_text": "Setting All participants reside in rural villages in Rawalpindi, Pakistan. The measures were administered at home visits by field interviewers. Participants Data were collected from 889 mothers. All mothers in the sample provided data on ACEs and perceived stress, 623 provided data on anxiety and 90 provided hair cortisol. Primary and secondary outcomes measures ACEs were captured retrospectively using an adapted version of the ACE International Questionnaire, and represented as a continuous variable and subdomains (neglect, home violence, family psychological distress, community violence). Primary outcomes included perceived stress measured with the Cohen Perceived Stress Scale (PSS) and anxiety measured with the Generalised Anxiety Disorder-7 scale (GAD-7). Hair-derived cortisol was included as a secondary outcome. Generalised linear models with cluster-robust SEs were used to estimate associations between ACEs and the outcome variables."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 10,
+      "chunk_id": "239f4d35-9bf5-407b-b4a2-997a28a628bd",
+      "cited_text": "Supplementary data bmjopen-2021-052280supp001.pdf (27.2KB,pdf) Patient and public involvement Patient collaborators were not directly involved in the design, recruitment or dissemination of this study. However, women in the recruitment populations have expressed a high degree of interest in the issue of maternal mental health. Results Descriptive statistics Our analytic sample consisted of 889 women who were interviewed at 36 months post partum. Baseline (third trimester of pregnancy) participant characteristics of these participants are displayed in table 2 . The majority (66.4%) received at least a fifth-grade education and had one to three children (62.5%); the mean age (SD) at baseline was 26.7 (4.4) years old. About 10% reported growing up in a household with a family number who had a mental health illness. The mean (SD) total score on the PSS-10 stress scale was 12.0 (8.8)."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 11,
+      "chunk_id": "95581963-dc36-4e50-97bd-5c5990e9d9b2",
+      "cited_text": "Table 2. Demographic features of mothers in the Bachpan cohort study | Descriptor | ACEs and PSS, n=889 || | ^^ | N/Mean | %/SD | | --- | --- | --- | | Baseline (third trimester of pregnancy) characteristics | | | | Age | 26.7 | 4.4 | | Education>5 th grade | 590 | 66.4% | | Living with mental health issue in the natal home | 96 | 10.80% | | Living children | | | | First pregnancy | 258 | 29.0% | | 1–3 children | 556 | 62.5% | | 4+ children | 75 | 8.4% | | Number of rooms, mean | 4.2 | 1.9 | | People per room, mean | 2.4 | 1.7 | | Socioeconomic status quintiles, mean | 2 | 0.05 | | Nuclear family | 113 | 12.7% | | Baseline PHQ-9 total | 8.4 | 6.7 | | Outcome variables from 36-month postnatal interview | | | | Total Perceived Stress Score (PSS), mean | 12 | 8.8 | | Total Generalised Anxiety Disorder Score (GAD), mean, N=623 | 4 | 5.4 | | Hair-derived cortisol, mean, N=90 (pg/mg) | 12.06 | 9.72 |"
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 12,
+      "chunk_id": "9ea63ac9-9492-4aac-aa00-e9756341aaf9",
+      "cited_text": "4748 In addition, an equal number of non-depressed pregnant women were recruited and followed in parallel as part of the Bachpan cohort to understand the degree to which the intervention could mitigate the risk of intergeneration transmission of poor mental health from mothers to their children. 47 Women were assessed at baseline (during their third trimester of pregnancy) and at an additional five timepoints: 3, 6, 12, 24 and 36 months post partum. At the 36-month assessment, participants completed questionnaires assessing ACEs, anxiety and perceived stress. In addition, a subsample of participants at the 12-month interview, were asked to provide hair for cortisol assay. Of the 1154 women included at baseline, 889 participated in the 36-month questionnaire, providing information on ACEs and perceived stress. Due to a delay in administering the anxiety assessment, 623 participants provided information on anxiety symptoms. We approached a randomly selected subsample of 107 women for hair cortisol collection, and of those, 93 provided valid samples. Finally, 90 mothers provided both hair cortisol and ACEs measurement. The outcomes were collected at home visits by field interviewers."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 13,
+      "chunk_id": "f8076220-f7a3-4df3-ae47-462c6213c334",
+      "cited_text": "There were no significant differences regarding descriptive characteristics between the three samples (N=889 for perceived stress, N=623 for anxiety, N=90 for cortisol). Compared with the PSS group, women in the GAD sample tended to be younger (M=26.7 in the PSS group, M=20.6 in the GAD group) ( online supplemental table 2 ). The mean number of ACEs was higher in the cortisol subsample; fewer experienced 0 ACEs (24.4% in the cortisol group, 41.5% in the PSS group) and more experienced 4 or more (12.2% in the cortisol group, 6.8% in the PSS group). The cortisol subsample also experienced home violence at a higher rate compared with the PSS sample (52.2% vs 38.3%)."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 14,
+      "chunk_id": "50a39186-9e7d-4805-a7c5-4b030e32b4ed",
+      "cited_text": "Measures Adverse childhood experiences ACEs were assessed retrospectively at the 36-month data collection period using an adapted 12-item ACE International Questionnaire (WHO, 2018). It has been validated in other LMIC settings, namely Malawi and Nigeria. 4950 The ACE International Questionnaire was adapted to the Pakistani context based on feedback from the local field team to remove the sexual abuse questions. This was mainly due to concerns around stigma. Data collection was conducted in participants' homes, where the team was not able to guarantee privacy and where respondents might feel uncomfortable disclosing information around childhood sexual abuse. The questionnaire was also translated into Urdu. To discern the impacts of different ACE subtypes and methods of representation, we created a summed score and indicators for the theorised domains: neglect, family psychological distress, home violence and community violence ( table 1 ). The domains are dichotomous, representing exposure to any of the ACEs comprising the domain."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 15,
+      "chunk_id": "962adb0b-77a0-42b8-8ba6-c446d5f23906",
+      "cited_text": "Table 1. Adverse childhood experience international domain and question definitions <cited_table>",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Description",
+            "Question"
+          ],
+          [
+            "Neglect",
+            ""
+          ],
+          [
+            "Emotional neglect",
+            "Caregiver did not understand your problems/worries; did not know what you were doing with your free time"
+          ],
+          [
+            "Physical neglect",
+            "Caregiver did not give you enough food or sending you to school even it could easily been done; too drunk/intoxicated by drugs to take care of you"
+          ],
+          [
+            "Family psychological distress",
+            ""
+          ],
+          [
+            "Alcohol and/or drug misuser in household",
+            "Lived with a household member who was a problem drinker, alcoholic or misused street/prescription drugs"
+          ],
+          [
+            "Incarcerated household member",
+            "Lived with a household member who ever sent to jail or prison"
+          ],
+          [
+            "Someone chronically depressed, mentally ill, institutionalised or suicidal",
+            "Lived with a household member who was depressed, mentally ill or suicidal"
+          ],
+          [
+            "One or no parents, parental separation or divorce",
+            "Parents ever separated/divorced, or father/mother/guardian died"
+          ],
+          [
+            "Home violence",
+            ""
+          ],
+          [
+            "Physical abuse",
+            "You being spanked/slapped/kicked/punched/beaten up; or being hit/cut with an object by parents/guardian"
+          ],
+          [
+            "Emotional abuse",
+            "You were yelled at/screamed at/sworn at/insulted or humiliated, or were threatened/abandoned, thrown out by parents/guardian"
+          ],
+          [
+            "Household member treated violently",
+            "Saw or heard a parent/household member being yelled at/screamed at/sworn at/insulted or humiliated; being slapped/kicked/punched/beaten up; or being hit/cut with an object"
+          ],
+          [
+            "Community violence",
+            ""
+          ],
+          [
+            "Bullying",
+            "Being bullied"
+          ],
+          [
+            "Community violence",
+            "See or hear someone being beaten up, stabbed, shot or being threatened with a knife or gun in real life"
+          ],
+          [
+            "Collective violence",
+            "Forced to go and live in other place; experienced disruption of home due to these events; you or family member or friend killed or beaten up by soldiers, police, gangs or militia"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 16,
+      "chunk_id": "1a2683e7-e3a9-447c-9f46-31dfbf1aff86",
+      "cited_text": "Open in a new tab ACE, adverse childhood experience; PSS, Perceived Stress Scale. Fifty-eight per cent of women experienced at least one ACE ( table 3 ), with a mean (SD; minimum, maximum) total number of ACEs of 1.2 (1.4; 0, 10). Among the 12 specific ACE items, emotional abuse (33.1%), physical abuse (23.5%) and emotional neglect (15.1%) were the most common. The most prevalent ACE domain was home violence (38.3%), followed by neglect (19.9%), family psychological distress (15.8%) and community violence (6.6%) ( table 3 ). The distribution of ACEs was similar across the GAD and cortisol subsamples."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 17,
+      "chunk_id": "e2a09a91-acae-4ced-b04b-2a8c833fcc75",
+      "cited_text": "Table 3. Maternal ACE characteristics in full sample <cited_table> <cited_table> <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Description",
+            "Sample, N=889",
+            ""
+          ],
+          [
+            "^^",
+            "N/Mean",
+            "%/SD"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 18,
+      "chunk_id": "c1ac2c60-c565-45b9-af19-122f3eaebc0b",
+      "cited_text": "Open in a new tab Perceived stress Perceived stress was measured using the Perceived Stress Scale (PSS). The PSS is a 10 item instrument that measures the degree to which life situations are appraised as stressful in the last month. 51 The summed score ranges from 0 to 40 and has demonstrated reliability and validity in South Asia. 5253 In the current sample, the PSS demonstrated high reliability (α=0.91). Anxiety Anxiety was measured using the seven-item version of the Generalised Anxiety Disorder-7 screening tool (GAD-7). The frequency of symptoms in the last 2 weeks is assessed on a 4-point Likert scale. The summed score ranges from 0 to 21, with a cut-off of 10 typically representing a clinically significant level to identify probable cases of genaeraliesd anxiety disorder."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 19,
+      "chunk_id": "fa74e7f1-face-495f-902a-3128f193dc42",
+      "cited_text": "54 The total summed GAD score was used in analyses. The GAD-7 measure has demonstrated reliability and validity in Pakistan. 55 In the current sample, this scale demonstrated high reliability (α=0.93). In the overarching study, the intervention did not show sustained effects on anxiety symptoms. 47 Cortisol Hair samples were collected using a standard protocol: approximately 200 strands of hair were cut from the posterior vertex. Research suggests that 1 cm of hair reflects hormonal output for the previous month."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 20,
+      "chunk_id": "4ee9d9f0-2378-4a1d-9369-73f6a5460510",
+      "cited_text": "<cited_table> <cited_table> Open in a new tab ACE, adverse childhood experience. Of the 623 women present at the 36-month wave that completed the GAD-7, the mean (SD) total score was 4.0 (5.4) and 101 of the 623 participants (16.2%) had a score above the clinically significant cut-off of 10, which indicates moderate anxiety and signifies clinically significant GAD cases ( online supplemental table 2 ).",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Domains",
+            "",
+            ""
+          ],
+          [
+            "Neglect",
+            "173",
+            "19.9%"
+          ],
+          [
+            "Family psychological distress",
+            "143",
+            "15.8%"
+          ],
+          [
+            "Home violence",
+            "349",
+            "38.3%"
+          ],
+          [
+            "Community violence",
+            "64",
+            "6.6%"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 21,
+      "chunk_id": "3d1ce460-d186-4909-8509-52ecafca6035",
+      "cited_text": "56 The present analysis uses 2 cm of hair, reflecting HPA-axis hormone output for the past 2 months. No participant reported hair treatment, hair product, oral or topical steroid usage. Cortisol was extracted and measured by Dresden LabService using standard liquid chromatography-mass spectrometry. 57 We did not observe any outliers. Levels are reported as pg/mg. Covariates Informed by existing literature, several variables were selected for the models to adjust for design characteristics and to identify potential confounders. These included maternal age, natal family's history of mental illness, participant level of educational attainment, baseline depression, peer-delivered perinatal intervention allocation status and assessor at 36 months."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 22,
+      "chunk_id": "baf25da6-0f57-4a45-9305-7f00a38da8fe",
+      "cited_text": "58 Statistical analysis For this cross-sectional analysis, a series of generalised linear models with an identity link were created to estimate coefficients for the total PSS and GAD scores as well for the maternal hair cortisol concentrations. All models used cluster-robust SEs to account for clustering at the village cluster level. The PSS and GAD models were adjusted for baseline depression and treatment allocation status, mother's age at baseline and education level, history of natal family mental health and assessor at 36 months. For each outcome (perceived stress, GAD and hair cortisol), we examined associations with: (1) the number of endorsed ACEs modelled as a continuous indicator and (2) dichotomous indicators for each domain of ACEs (neglect, family psychological distress, home violence and community violence). Since the cortisol subsample was included as an exploratory analysis, which we will build on in future work, the analyses were not statistically powered. Additionally, due to the mental health focus of the intervention, we examined differences in each outcome by intervention group. We also examined whether the association between ACEs and each outcome was moderated by intervention group ( online supplemental table 1 ). Stata V.16.1 was used for data analysis (StataCorp). All presented betas are unstandardised."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 23,
+      "chunk_id": "4972b3cc-016d-424e-830c-f96f28d8b90a",
+      "cited_text": "We also tested differences in the outcome variables by intervention group. Among women who were depressed at baseline, there were no significant differences in the PSS (p=0.38), GAD (p=0.23) or hair cortisol (p=0.33) based on whether they were assigned to the intervention or control group. Perceived stress The continuous total ACE indicator was associated with a higher PSS score ( table 4 , panel 1, model 1, B=1.0, 95% CI 0.7 to 1.3) at 36 months post partum, meaning that for every 1-point increase on the ACE scale (in other words, exposure to an additional adverse event), indicated a 1-point increase on the PSS. Higher scores on each of the ACE domains, family psychological distress, home violence and community violence, were associated with higher perceived stress."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 24,
+      "chunk_id": "ed40966d-6531-43d5-afad-9b1ca8ded84f",
+      "cited_text": "Table 4. Maternal ACEs and perceived stress, anxiety symptoms and hair cortisol levels at 36 months post partum | Model | Predictor | Panel 1 || Panel 2 || Panel 3 || | ^^ | ^^ | Stress (PSS), N=889 || Anxiety (GAD-7), N=623 || Hair-derived cortisol, N=90 || | ^^ | ^^ | B | 95% CI | B | 95% CI | B | 95% CI | | --- | --- | --- | --- | --- | --- | --- | --- | | 1 | ACE total | 1.0* | 0.7 to 1.3 | 0.4* | 0.04 to 0.8 | 1.8* | 0.6 to 3.0 | | 2 | Neglect | 1.0 | −0.5 to 2.6 | −0.8 | −2.3 to 0.8 | 2.4 | −2.9 to 7.7 | | 3 | Family psychological distress | 3.0* | 1.3 to 4.7 | 1.6* | 0.3 to 2.9 | 0.2 | −6.2 to 6.6 | | 4 | Home violence | 1.6* | 0.6 to 2.7 | 0.7 | −0.2 to 1.5 | 6.7* | 2.7 to 10.8 | | 5 | Community violence | 3.0* | 1.1 to 4.9 | 1.6 | −0.6 to 3.8 | 7.5* | 1.4 to 13.6 |"
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 25,
+      "chunk_id": "25180bb6-d61d-4465-a24d-9cc9be7827c3",
+      "cited_text": "Open in a new tab Models take into account clustering at the village cluster level using cluster robust SEs, and models are adjusted for mother age at baseline, education level, natal family history of mental health, baseline depression and treatment status, and assessor. *p<0.05. †B values are in comparison to 0 ACE level. ACE, adverse childhood experience; GAD-7, Generalised Anxiety Disorder-7; PSS, Perceived Stress Scale. Anxiety The continuous total ACE score was associated with higher anxiety symptoms on the GAD-7 at 36 months post partum ( table 4 , panel 2, model 1, B=0.4; 95% CI 0.04 to 0.8). Anxiety symptoms were most strongly associated with a history of family psychological distress (model 4, B=1.6; 95% CI 0.3 to 2.9)."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 26,
+      "chunk_id": "d24e28aa-b81a-41b0-a20d-dff034a9440b",
+      "cited_text": "Cortisol In the cortisol subsample, experiencing higher levels of ACEs was correlated with higher cortisol levels ( table 4 , panel 3). Of the specific ACEs domains, home violence (model 5, B=6.7; 95% CI 2.7 to 10.8) and community violence (model 6, B=7.5; 95% CI 1.4 to 13.6) were associated with increased hair cortisol. Discussion The purpose of this study was to examine the impact of retrospectively reported ACEs on self-reported perceived stress, anxiety symptoms and hair cortisol in a sample of mothers residing in rural Pakistan. Our results revealed that ACEs are associated with increased perceived stress and anxiety later in adult life. These findings contribute to previous work indicating that the number of ACEs an individual experiences predicts their psychological functioning in adulthood."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 27,
+      "chunk_id": "1163e669-0ebc-4732-9186-02c0f2a54347",
+      "cited_text": "73 Young girls living in households with domestic violence are at risk for developing internalising mental health issues. 74 Importantly, we did not control for current interpersonal violence, which might interact with earlier adverse exposures and mediate HPA axis activity. We also did not find associations between the emotional abuse items and cortisol. Threatening, violent behaviours lead to the activated kinds of outcomes we focused on compared with ones that stem from neglectful experiences, which tend to be emotional in nature."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 28,
+      "chunk_id": "5bdb726f-6b37-4c4f-9650-73fbced6eb22",
+      "cited_text": "24 A significant potential driver of different findings is the diversity of social, economic and cultural contexts in which the ACEs take place. Hence, studies from multiple geographic regions and population groups make important contributions towards better understanding of how various ACEs may differentially impact mental health. A second area of inquiry focuses on the biological stress-related pathways linking ACEs to various health outcomes. Specifically, there is evidence that ACEs impact stress regulation systems, including the hypothalamic pituitary adrenal (HPA) axis and its end product of cortisol."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 29,
+      "chunk_id": "3dd78ce1-c950-4234-9da3-03802f9b26a8",
+      "cited_text": "25–27 ACEs are associated with both hyperactivation and hypoactivation of the HPA axis, leading to elevated or reduced cortisol levels, respectively. 28–30 Some studies indicate that exposure to acute stress leads to initial hyperactivation of the HPA axis, while chronic, prolonged stress leads to reduced activity of the HPA axis. 3132 Salivary cortisol involves methodological disadvantages, stemming from high sensitivity to short-term confounds, such as circadian rhythm, compared with hair-derived cortisol."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 30,
+      "chunk_id": "0d15a9a8-f6b4-4b8e-ad84-5bdf4ac0b6a1",
+      "cited_text": "69 Chronic stress may lead to an initial increase of HPA axis activity followed by a decrease in activity due to the HPA axis' negative feedback loop. Our results would suggest that early exposure to violence is associated with increased activation of the HPA axis in adulthood. However, it is important to consider chronic suppression of the HPA axis as a potential outcome of early life stress. Furthermore, we did not control for additional factors that may contribute to hair cortisol concentration, including maternal BMI, hair-washing, recent stress exposure and illness. Future studies would benefit from a larger sample size to more fully investigate the relationship between ACE exposure and cortisol."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 31,
+      "chunk_id": "a7a150bd-f6e7-4613-bebc-f128d7c12896",
+      "cited_text": "2566 These results add to the body of evidence linking ACEs to HPA axis hyperactivity. Supporting our results, a study in India analysed hair cortisol in children and found it linked with adversity. 67 Other studies have shown that among early life experiences, violence particularly has a potent impact on re-programming the HPA axis. 68 Past research examining stress exposure and cortisol has been mixed, with studies indicating that both high and low levels of cortisol are associated with chronic stress exposure."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 32,
+      "chunk_id": "dd0eb861-2bf6-4ea0-8a21-6f80dc7bb291",
+      "cited_text": "75 Past research has suggested that experiences of deprivation (such as neglect) have distinct effects on development from experiences of threat (such as abuse or violence exposure). Specifically, researchers have found that deprivation experiences are associated with deficits in cognitive control and language development, whereas experiences of threat are more strongly associated with decreased emotion regulation and hypersensitivity to threat. 76–79 The outcomes measured in this study (stress, anxiety and cortisol) may be more strongly associated with threat experiences rather than deprivation. Future studies interested in capturing the full scope of the effects of ACEs may benefit from also including outcomes related to individuals' cognitive functioning."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 33,
+      "chunk_id": "678a649c-9f0c-4902-9b7b-b96fb66bceac",
+      "cited_text": "63 The continuous ACE score and the family psychological distress domain were associated with anxiety. These findings suggest that many domains of ACEs are associated with current perceptions of life stress, but only family psychological distress was linked to anxiety. The family psychological distress domain encompasses several ACEs (eg, parental separation, parental substance use) related to uncertainty and loss, which may be particularly impactful for the development of anxiety symptoms compared with the experience of stress. Indeed, experiences of loss and intolerance of uncertainty are indicated in the development of anxiety disorders."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 34,
+      "chunk_id": "fb275174-d764-4834-a3d4-f9945804027d",
+      "cited_text": "6465 In addition, these findings may reflect the heritability of anxiety disorders. Mothers whose parents suffered from anxiety may be more likely to have experienced family psychological distress as children, and may also be more likely to experience anxiety as adults. 6465 When examining the association between ACEs and hair cortisol, we found that the continuous ACE score or experiencing home violence were significant predictors of increased hair cortisol. This partially aligned with our hypothesis that early adversity is associated with increased HPA axis activity, and a subsequent increase in cortisol production."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 35,
+      "chunk_id": "d5a95075-a5d9-40d3-8c01-daeaba2cc14d",
+      "cited_text": "In LMICs, home violence in the form of interpersonal violence is particularly common, which is also reflected in our sample. 7071 Home violence was the only domain that significantly predicted cortisol, possibly because it is linked to consequences that are emotional in nature: isolation, fear, guilt, low self-esteem. 72 Violence experienced at home may be internalised to a greater extent because it is physical, occurring closer to the child with a large presence in the child's life. Domestic violence also increases the risk for other kinds of abuse."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 36,
+      "chunk_id": "3e99e272-cc9b-45a8-a716-cd76be6615b2",
+      "cited_text": "Objectives The prevalence of adverse childhood experiences (ACEs) is extremely high, with population estimates ranging from 50% to 70% in low/middle-income countries (LMICs). 1 A robust literature links ACEs with compromised physical health, mental health and overall functioning in adulthood. 2–6 Those exposed to ACEs are less likely to obtain high levels of education, leading to financial insecurity, lower socioeconomic status and a lack of psychosocial resources. 5 The compounding nature of adversity is especially impactful in LMICs where rates of ACEs are high and other stressors, such as poverty, may lead to and co-occur with ACEs."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 37,
+      "chunk_id": "229db1f4-5a1b-45d9-807d-0ce9e207c8db",
+      "cited_text": "16 Studies of ACEs and maternal mental health may inform early intervention supporting the mother in promoting her own emotion regulation as well as the well-being of her child. 17 Informed by life course theory's linkage of adult disease risk to psychosocial exposures stemming from childhood, understanding the associations between ACEs and adult health may offer important insights into preventing compounding health issues throughout life for both mothers and children. 18 While the overall literature linking ACEs to mental health is robust, several key questions are not well understood. The first is to what extent examining the unique effects of different types of ACEs is important for elucidating how early experiences impact adult functioning. Much of past work has focused on specific ACEs (eg, sexual abuse) or the cumulative effect of ACEs; often, domain-specific (eg, abuse, neglect, household dysfunction) results have either not been reported or have been ambiguous."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 38,
+      "chunk_id": "fc94c4ee-ec1a-4143-a834-1f2839c20500",
+      "cited_text": "960 Indeed, additional studies set in rural contexts were needed. This prevalence was comparable to samples in other LMICs. 6162 In our sample, the continuous ACEs score, as well as most ACEs domains (including family psychological distress, home violence and community violence) were associated with perceived stress. The accumulation of disadvantages (ie, a higher number of ACEs) increases the likelihood that individuals who were exposed to ACEs experience a stressful environment later in life, potentially explaining the predictive power of many domains of ACEs on perceived stress."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 39,
+      "chunk_id": "711cd7b4-9572-4247-876a-0b17ee3771f6",
+      "cited_text": "11–14 Assessing the effects of ACEs in this context is critical for understanding the global impact of ACEs exposure. The impact of ACEs on maternal mental health is of particular concern; maternal mental health may function as a mediator between maternal ACE exposure and child mental health. Mothers who experience ACEs may be more likely to suffer from mental health difficulties that interfere with their ability to provide safe, nurturing and sensitive environments for their children. 15 Children in such environments may then be more likely to develop mental health problems, perpetuating a cycle of intergenerational trauma."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 40,
+      "chunk_id": "b2344718-f90a-41e4-9aa2-1b6d7c8ad9c4",
+      "cited_text": "19–21 Nonetheless, multiple researchers have pointed to the utility of separating ACEs into distinct domains. There is a lack of consensus about which types of ACEs are related to women's mental health. 22 For instance, Negriff 23 found that in the USA, experiencing neglect, but not physical abuse, predicted anxiety symptoms in adolescence and ACEs related to child maltreatment were more predictive of mental health outcomes than ACEs related to household dysfunction. 23 In our team's prior work with a cohort of women in Pakistan at 36 months post partum, we have found that exposure to community violence was much more strongly correlated with maternal depression than other domains such as neglect."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 41,
+      "chunk_id": "fbe1c6b2-7e04-4c20-8c60-6ea5543c7da1",
+      "cited_text": "83 All measures were self-reported and focused on the appraisal of experiences rather than the actual objective content, providing another pathway to produce subjective results. 3784 Retrospective reporting may be limited because it relies on participants' memories of their childhood experiences; however, these reports may be relevant for understanding adult mental health. Newbury et al found that although both retrospective and prospective reports of maltreatment (which encompassed physical/emotional/sexual abuse and/or emotional/physical neglect) were associated with psychopathology, the strongest associations were discerned with the retrospective reports,"
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 42,
+      "chunk_id": "fe4e81fc-4137-4237-a434-eb21e087acac",
+      "cited_text": "83 a finding reinforced by other studies. 85–87 Furthermore, there was low concordance between prospectively and retrospectively reported cases of maltreatment. Understanding the mechanisms behind these differential results should be further investigated in future work as this study and others suggest that whether and how an individual remembers ACEs, rather than what ACEs were experienced, may be relevant for adult outcomes . A related limitation to the collection of data was that we did not measure childhood socioeconomic status and instead used participant education level as a proxy. We also did not include current stressful life events and violence exposure. The relatively wide confidence intervals indicate that our results warrant further follow-up with larger samples."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 43,
+      "chunk_id": "371cc1c4-2fbc-4ef3-b66f-8c31d54eb8af",
+      "cited_text": "17 Future research should centre on identifying potential moderators and mediators between ACEs and perceived stress and anxiety in order to create targeted interventions that support mental health among women who have experienced ACEs and reside in LMICs. For instance, social support, emotion regulation skills and positive self-perceptions are powerful protective factors that buffer women from the harmful effects of ACEs. In addition to exploring potential protective factors, it is important to investigate other unmeasured moderators, mediators and confounders impacting the relationship between ACEs and mental health. Furthermore, it would be insightful to disentangle the interplay among ACEs, adult stress and anxiety, and adult stress system functioning, which are not well understood in LMICs and has not been deeply explored in South Asia specifically."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 44,
+      "chunk_id": "2b06284d-eeea-407b-824b-a82be64b0ad8",
+      "cited_text": "88 Childhood sexual abuse survivors face a lifetime of psychological distress, with differing effects on mental health compared with other types of ACEs. 89 By excluding childhood sexual abuse from our study, we may not have captured the full extent of participants' exposure to early adversity, nor we were able to capture the unique association between childhood sexual abuse and adult outcomes in this sample. These results inform our understanding of how ACEs are associated with perceived stress, anxiety and HPA-axis functioning. ACEs were associated with heightened levels across all three domains of perceived stress, anxiety and cortisol, with varying precision and strength of estimates. Our study attempts to disentangle adversity into subtypes (neglect, home violence, family psychological distress, community violence) to pinpoint the impact of specific adverse events on HPA axis functioning, and therefore mental health conditions related to stress. Most studies of ACEs have focused on higher-income, well-educated populations, yet toxic stress tends to be embedded in social disadvantage and intergenerational adversity is often comorbid with other forms of maltreatment."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 45,
+      "chunk_id": "d612d91f-60b0-4727-a9e0-86c6b8db196f",
+      "cited_text": "38–40 increased risk for anxiety disorders 41–43 and altered cortisol 293044 in adulthood, although none of this work has been conducted in Pakistan. Perceived stress and anxiety capture related but distinct constructs associated with psychological stress, with perceived stress representing short-term feelings of being overburdened and anxiety representing chronic worry and physiological dysregulation consistent with generalised anxiety disorder (GAD). Cortisol represents a physiological correlate of stress. Understanding how ACEs may differentially relate to these outcomes can shed light on the nuanced associations between childhood experiences and women's well-being."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 46,
+      "chunk_id": "c2559238-f844-49d8-adcb-22f3c3e87037",
+      "cited_text": "92 Interventions targeting girls within community or school settings that harness these protective factors and prevent the consequences of ACEs have the potential to lessen HPA axis hyperactivity, prevent the intergenerational transmission of adversity and improve mental health outcomes in this population. As this study implies, understanding the differential impact of specific ACEs on perceived stress, anxiety and HPA-axis functioning can provide the foundation to then work on re-appraising traumatic experiences and reinforcing resilience."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 47,
+      "chunk_id": "ab44a12a-e606-4885-be81-67214ab934c8",
+      "cited_text": "78 One developing setting in which ACEs have been understudied is Pakistan. Of the few studies set in Pakistan, most broaden the definition of ACEs to include broadly negative life events like food insecurity and poor family support, 910 making it difficult to compare findings across ACEs studies in other contexts. In addition, while the majority of past studies on these topics sample well-educated, urban populations, the majority of Pakistani women have spent their life in rural areas, which are tied to unique stressors, such as low education and literacy of women and transportation barriers."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 48,
+      "chunk_id": "5109f872-cc6e-4a6d-99f3-243187701115",
+      "cited_text": "33–35 Therefore, HPA axis hormones extracted from hair samples capture chronic stress and HPA axis activity over the course of months, which may be an important mediator between early life experiences and later mental health. 3637 The majority of this research has also been conducted in high-income settings, further demonstrating the need for studies to be conducted in low-resource settings including Pakistan. In the current study, we examine how retrospectively reported ACEs are associated with multiple stress-related outcomes later in life including anxiety, perceived stress and hair-derived cortisol in a sample of mothers living in rural Pakistan. We hypothesise that ACEs in all domains will predict heightened levels of perceived stress, anxiety symptoms and hair cortisol. Studies have linked ACEs with experiences of perceived stress,"
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 49,
+      "chunk_id": "e4565707-998c-448c-8e57-5ebc2d315f1a",
+      "cited_text": "This study benefited from a number of strengths. In particular, we investigated the impact of ACEs both continuously and as domains (neglect, home violence, family psychological distress, community violence). In particular, few prior studies have examined childhood adversity in the form of neglect. 80 Neglect is the most common type of maltreatment, increasing the importance to explore it in research. 8081 Thus, we broke neglect into its subtypes of emotional and physical. The findings concerning neglect differed from the other domains, and future studies should examine neglect separately in addition to investigating its impact alongside other types of ACEs. In addition to modelling ACEs in multiple ways, we also approached the outcomes from two angles—perceived stress and anxiety—to discern nuances between the two seemingly similar yet ultimately distinct constructs. The results of our study point to their distinctive relationships with ACEs. Additionally, the inclusion of the cortisol subanalysis is another way to approach the study of stress and anxiety, with cortisol representing a biological contrast to behavioural self-report measures, PSS and GAD-7. Finally, our study was situated in an LMIC context, where ACEs have been understudied yet pose a significant public health burden."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 50,
+      "chunk_id": "ad356459-c7b4-4503-8be2-344bad6b3a6e",
+      "cited_text": "59091 Stress, anxiety and cortisol are highly correlated as individuals who experience high anxiety, or clinically significant GAD, may be more likely to report higher levels of perceived stress. Exploring how this leads to or is caused by altered cortisol levels would be beneficial to inform intervention and policy, which also requires an understanding of protective, buffering factors that mitigate the consequences of ACEs at the individual, household and community levels. This is especially relevant as ACEs have been found to be predictive on a population level rather than on an individual level."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 51,
+      "chunk_id": "919674fc-197a-42dc-95fa-6aaca738a68f",
+      "cited_text": "3537 In this study, we did not intend to test the effect of ACEs on stress, anxiety and cortisol distinct from other, often comorbid, mental health concerns, such as depression. However, depression may be important to consider in future studies as it may serve as a confounder influencing both retrospective self-report of childhood experiences and reports of stress. In addition, depression may be a mediator linking ACEs to later stress, anxiety and cortisol. Another limitation is that the ACEs questionnaire involved recall bias due to questions asking about events that occurred years, if not decades ago, although the measure we used was designed to be asked retrospectively."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 52,
+      "chunk_id": "22f77340-2f56-4e6e-8006-274cc6e90c17",
+      "cited_text": "Keywords: epidemiology, mental health, anxiety disorders, adult psychiatry, public health Strengths and limitations of this study. We investigated the impact of adverse childhood experiences (ACEs) in a low-income and middle-income country context, where ACEs have been understudied yet pose a significant public health burden. We modelled subdomains of ACEs to investigate the differential effects of varying types of adversity exposure, in addition to modeling the continuous ACEs score. We also studied multiple related outcomes—perceived stress, anxiety and hair cortisol—to discern nuances among them. The ACEs questionnaire involved recall bias due to questions asking about events that occurred years, if not decades ago, though the ACEs questionnaire was designed to be asked retrospectively. The study design was cross-sectional, limiting the potential to assess a temporal link between ACE exposure and the outcome variables."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 53,
+      "chunk_id": "8389a220-1036-4a2a-af1a-bd6f23d44f1f",
+      "cited_text": "82 These results should be interpreted in the context of several limitations. First, the study design was cross-sectional, limiting the potential to assess a temporal link between ACE exposure and the outcome variables. The cortisol subanalysis included a relatively small sample (n=90). Although this subanalysis was not able to be statistically powered, we intend to build on our findings to inform future work with this measure. Additionally, cortisol may not be as comparable to GAD-7 and PSS as it was measured at a different timepoint (12 months post partum vs 36 months post partum). We did not control for current depression in this sample as it is highly correlated with stress, anxiety and hair cortisol."
+    },
+    {
+      "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+      "citation_number": 54,
+      "chunk_id": "0b5782de-8fee-495d-8a37-df1a3939fe8a",
+      "cited_text": "One important consideration is the potential impact of the intervention on the study outcomes. The broader intervention that this study is embedded in could have had priming effects on the participants. However, we did not see effects of the intervention on perceived stress or anxiety in this sample, indicating that the relationship between ACE exposure and mental health was independent of the intervention ( online supplemental table 1 ). Due to the potential risk to respondents and under-reporting, we excluded the ACE questions related to sexual abuse, presenting an additional limitation. A meta-analysis reported increasing burden of childhood sexual abuse on adult-onset mental and physical health in LMICs, as well as the need to understand how to support individuals who have faced such trauma."
+    }
+  ]
+}

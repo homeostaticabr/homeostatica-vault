@@ -1,0 +1,618 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Hassamal S (printed as S H Sameer Hassamal) [1, 2].\n- **Exact Full Title:** Chronic stress, neuroinflammation, and depression: an overview of pathophysiological mechanisms and emerging anti-inflammatories [1, 2].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Frontiers in Psychiatry* (*Front. Psychiatry*, Sec. Molecular Psychiatry), 2023, Volume 14 (`[Issue: Not reported in source]`):1130989 (`[Pages: Not reported in source; article number 1130989]`), DOI: `10.3389/fpsyt.2023.1130989`, URL: `https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2023.1130989/full` [1-3].\n- **Study Design:** Narrative review / overview synthesizing preclinical animal models, *in vitro* cellular studies, human postmortem studies, observational and longitudinal clinical studies, molecular/functional/structural neuroimaging studies, randomized controlled trials (RCTs), and meta-analyses [4-14].\n- **Population / Sample:** Not applicable as a primary empirical sample; the review compiles evidence across human populations (patients with major depressive disorder [MDD], melancholic depression, treatment-resistant depression [TRD], suicide attempters/completers, hepatitis C virus [HCV] patients receiving interferon-alpha [IFN-α], individuals with adverse childhood experiences, combat-training soldiers, and patients with comorbid type II diabetes, obesity, metabolic syndrome, heart failure, stroke, psoriasis, rheumatoid arthritis, or multicentric Castleman's disease) as well as animal models (mice and rats exposed to chronic mild stress, chronic unpredictable mild stress, learned helplessness, repeated social defeat stress, restraint/acoustic stress, cumulative mild stress, lipopolysaccharide [LPS], streptozotocin-induced diabetes, high-fat diet, or post-stroke injury) [5-7, 9, 10, 13, 15-21].\n\n---\n\n### A. Empirical Measurements & Own Findings\nSkipped: this source is a narrative review/overview with no primary empirical data collected by the author [4, 5, 14].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n*Note on Target Construct:* This review examines **depression** (including melancholic phenotype, depressed mood, anhedonia, apathy, behavioral despair, sickness behavior, and suicidality) rather than acute, non-clinical **sadness** as an isolated emotion [4-6, 22, 23]. All mechanisms below are compiled from secondary literature cited by Hassamal [4, 5, 14]:\n\n- **HPA Axis & Glucocorticoid Signaling:** Chronic stress overstimulates the hypothalamic-pituitary-adrenal (HPA) axis, inducing glucocorticoid receptor (GR) resistance, impaired negative feedback, hypercortisolemia (including ~2-fold higher urinary free cortisol and ~70% dexamethasone suppression test [DST] non-suppression sensitivity in severe melancholic depression), and arginine-vasopressin (AVP)–V1b receptor (V1bR) overactivity [24, 25]. In preclinical models, adrenocortical activation mediates interleukin-1β (IL-1β)-induced depressive-like behavior and suppressed hippocampal neurogenesis, while deletion of astrocytic GR (*NR3C1*) downregulates ATP release via PI3K-AKT signaling and induces social avoidance (Lu et al.) [6]. In humans, adverse childhood experiences are linked to epigenetic *NR3C1* hypermethylation and heightened HPA axis stress sensitivity [6].\n- **DAMPs & PRR Signaling:** Stress triggers extracellular release of damage-associated molecular patterns (DAMPs)—including HMGB-1, extracellular ATP, purine metabolites, heat shock proteins (HSP70, HSP90, GRP78, GRP94), S100B, and galectin-3 (Gal-3)—which bind pattern-recognition receptors (PRRs) such as NLRP3 and Toll-like receptor-4 (TLR-4) on macrophages, dendritic cells, and microglia [7, 8, 16, 26-28]. NLRP3 inflammasome assembly activates caspase-1 to cleave pro-IL-1β and pro-IL-18 into active cytokines (Ferentinos et al.; Wu et al.) [9, 28]. TLR-4 homodimerization activates glycogen synthase kinase-3 (GSK-3) and NF-κB, driving IL-1β, TNF-α, IL-6, and CXCL10 production (Zhang et al.; Wang et al.; Munhoz et al.) [10, 22].\n- **Cytokines & Adaptive Immunity:** Meta-analyses show elevated serum pro-inflammatory cytokines (IL-1β, IL-2, IL-6, IL-12, TNF-α) and reduced anti-inflammatory cytokines (IL-4, IL-10, TGF-β1) in depressed patients [29]. Exogenous IFN-α induces major depression in ~30% of HCV patients within 3 months, mediated via HPA axis overactivity (Yamano et al.) [17]. Skewed T-cell differentiation increases Th1 (IL-2, IFN-γ) and Th17 (IL-17, driven by IL-23) populations while reducing Treg cells (Myint et al.; Kubera et al.; Schiweck et al.) [17, 18, 30].\n- **Blood-Brain Barrier (BBB) Disruption & Gliosis:** Pro-inflammatory cytokines and astrocytic VEGF-A downregulate endothelial tight-junction proteins (claudin-5, occludin, ZO-1/ZO-2), while invading macrophages secrete reactive oxygen species (ROS) and matrix metalloproteinases (MMP-1, MMP-2) [31]. Reduced claudin-5 in the nucleus accumbens permits peripheral IL-6 infiltration and depressive-like behavior (Menard et al.) [32]. Infiltrating monocytes/macrophages (recruited via MCP-1) and cytokines trigger gliosis, polarizing microglia toward the neurotoxic M1 phenotype (evidenced by an 18% increase in TSPO PET availability in meta-analysis) and reducing GFAP-immunoreactive astrocytes (Steinacker et al.) [11, 33, 34].\n- **Oxidative & Nitrosative Stress:** Excessive ROS overwhelm antioxidant defenses (vitamin E, zinc, coenzyme Q10, glutathione, superoxide dismutase [SOD-1]), elevating malondialdehyde, urinary oxidized DNA/RNA products, and IgM autoimmune responses against neoepitopes (Rybka et al.; Khanzode et al.) [35-37]. Reduced BDNF impairs Nrf2-mediated antioxidant transcription [37]. Concurrently, inducible/neuronal nitric oxide synthases (iNOS/nNOS) generate excess nitric oxide (NO), which reacts with superoxide to form peroxynitrite (\\\\(\\text{ONOO}^-\\\\)), increasing 3-nitrotyrosine (3-NT) and overstimulating NMDA receptors (Oliveira et al.; Bernstein et al.; Zhou et al.; Narsapur et al.; Nagele et al.) [38-40].\n- **Neurotransmitter Depletion, Kynurenine Pathway & E/I Imbalance:** Pro-inflammatory cytokines activate MAPK (increasing serotonin, norepinephrine, and dopamine reuptake transporters), deplete tetrahydrobiopterin (BH4, impairing serotonin and dopamine synthesis), and induce indoleamine 2,3-dioxygenase (IDO) via GSK-3β/IFN-γ [41, 42]. IDO shunts tryptophan into kynurenine and microglial quinolinic acid (QUIN), which overstimulates NMDA receptors and blocks astrocytic glutamate reuptake (Bay-Richter et al.; Verdonk et al.) [42, 43]. Loss of synaptic vesicle glycoprotein 2A (SV2A) and somatostatin-expressing GABAergic interneurons shifts cortical circuits toward glutamatergic hyperexcitability and an altered excitatory-to-inhibitory (E/I) ratio, disrupting salience and reward networks (Capuron et al.; Garcia-Oscos et al.) [23, 44-46].\n- **Anti-Inflammatory & Neurotrophic Interventions:** Compiled trials indicate adjunctive anti-inflammatories (NSAIDs/celecoxib, high-dose EPA omega-3s, lipophilic statins like simvastatin) and targeted anti-cytokine monoclonal antibodies (anti-TNF-α infliximab in CRP > 5 mg/L, anti-IL-6, anti-IL-17) reduce depressive symptoms, while TGF-β1 and BDNF/TrkB signaling restore synaptic plasticity (Kohler et al.; Chang et al.; Na et al.; Sun et al.; Zhang et al.; Caraci et al.; Rush et al.) [12, 13, 20, 21, 47-51].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n\n#### 0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context\n- **Allostatic Loading & Pro-Inflammatory Shift:** Persistent stress creates a disruptive cycle of allostatic loading, dysregulated glucocorticoid functioning, immune system overactivation, and excessive inflammatory mediator release, tilting physiological balance toward a chronic pro-inflammatory state [14].\n- **Failure of HPA Negative Feedback:** Under acute/normative conditions, cortisol suppresses inflammation; under chronic stress, sustained HPA overstimulation induces glucocorticoid receptor (GR) resistance, breaking the negative feedback loop and causing immune cells to release pro-inflammatory cytokines rather than resolving the stress response [24].\n- **Disruption of Cellular & Circuit Homeostasis:** Chronic neuroinflammation disrupts redox homeostasis (ROS production exceeding antioxidant detoxification capacity) [35], shifts microglial homeostasis from neuroprotective M2 to neurotoxic M1 polarization [11], overwhelms nitric oxide homeostasis (normally maintained by nitric oxide reductase converting NO to \\\\(\\text{N}_2\\text{O}\\\\)) [39], and disturbs resting membrane and synaptic excitatory/inhibitory (E/I) homeostasis [45, 52].\n\n#### 1. Operational Definition\n- **Neuroinflammatory Depression Subtype:** While the source does not define acute sadness, it defines **neuroinflammation** as activation of the central innate immune system, which affects up to 27% (approximately 1 in 4) of patients with MDD and is associated with a more severe, chronic, and treatment-resistant trajectory [4, 5, 53].\n- **Biomarker Threshold & Phenotype:** No unifying diagnostic criteria exist for inflammation-associated depression, but a peripheral C-reactive protein (CRP) level exceeding 3 mg/L (which strongly correlates with cerebrospinal fluid [CSF] CRP) is commonly used to subtype inflammation and is associated with a specific depressive phenotype resembling \"sickness behavior\" [5].\n\n#### 2. Associated or Derived Emotions\n- **Co-Occurring Affective States:** Within the depressive/neuroinflammatory phenotype, the source documents **apathy** (as part of sickness behavior) [5], **anhedonia** [5], **anxiety-like behaviors** (in mice exposed to chronic social defeat stress or cumulative mild stress) [10, 18], and **anxious and aggressive behaviors** (alleviated by GSK-3β inhibition in animal models) [43].\n\n#### 3. Phenomenology & Subjective Pain\n- **Sickness Behavior & Somatic-Affective Overlap:** Elevated peripheral CRP (>3 mg/L) is associated with a depressive phenotype resembling \"sickness behavior,\" characterized by anhedonia, apathy, decreased appetite, fatigue, sleepiness, pain, suicidality, and cognitive impairments [5].\n- **Motivational & Distress Correlates:** Cytokine-induced ventral striatal hypoactivity correlates with reduced motivation, fatigue, and depressed mood on the neurotoxicity rating scale [23], while elevated serum S100B during intense combat training correlates with greater subjective distress [7]. Preclinical models similarly exhibit \"behavioral despair\" [10, 40].\n\n#### 4. Phases / Temporal Progression\n- **Induction & Sensitization:** Adverse childhood experiences induce epigenetic *NR3C1* hypermethylation and a stress-sensitive HPA axis, priming individuals for chronic low-grade inflammation upon persistent adult stress [6, 54]. Exogenous IFN-α triggers major depression within the first 3 months in ~30% of HCV patients [17].\n- **Feed-Forward Amplification & Neuroprogression:** Extracellular DAMP release and DAMP-PRR signaling establish a self-perpetuating feed-forward loop that accelerates peripheral and central inflammation [4, 26]. Oxidative stress generates neoepitopes from damaged lipids, proteins, and DNA, triggering IgM-mediated autoimmune responses hypothesized to drive the \"neuroprogression of inflammation and depression\" [36]. Over time, glial activation, synaptic loss (reduced SV2A), and gray matter reduction consolidate into chronic, treatment-resistant depression [4, 5, 14, 44].\n\n#### 7. Compensatory Behavioral Patterns\n- **Withdrawal & Despair (Preclinical/Clinical Phenotypes):** Animal stress paradigms (repeated social defeat stress, chronic social defeat stress, astrocytic *NR3C1* deletion) consistently produce **social avoidance** and **behavioral despair** [6, 10, 40].\n- **Suicidality:** In humans, neuroinflammatory depression (CRP > 3 mg/L), elevated CSF S100B, reduced GFAP-immunoreactive astrocyte density, and elevated CSF quinolinic acid with decreased kynurenic acid are associated with suicidal ideation, suicide attempts, and completed suicide [5, 7, 18, 34, 42].\n\n#### 10. Main Triggers\n- **Real-World Psychosocial & Physiological Triggers:** Prolonged psychological strain (social isolation, global economic uncertainty, war in Europe), intense combat training, adverse childhood experiences/childhood maltreatment, COVID-19 infection, chronic systemic/metabolic/autoimmune diseases (diabetes, obesity, metabolic syndrome, heart failure, stroke, psoriasis, rheumatoid arthritis), post-stroke brain injury, exogenous IFN-α therapy, and endotoxin (LPS) exposure [6, 7, 9, 13, 15-17, 21, 22, 54].\n- **Laboratory & Preclinical Paradigms:** Chronic mild stress, chronic unpredictable mild stress (CUMS), learned helplessness, repeated social defeat stress (CSDS), repeated restraint or acoustic stress, cumulative mild stress, and (in human neuroimaging) a hedonic gambling reward task during PET scanning [6, 7, 10, 18, 23, 27].\n\n#### 11. Possible Systemic Origins\n- **Early-Life Adversity & Epigenetics:** Childhood maltreatment / adverse childhood experiences are associated with differential epigenetic hypermethylation of the glucocorticoid receptor gene (*NR3C1*)—creating a stress-sensitive HPA axis—and higher adult concentrations of TGF-β1 [6, 50, 54].\n- **Macro-Social & Systemic Medical Factors:** Pandemic-related social isolation and economic uncertainty [54], as well as chronic peripheral inflammatory and metabolic conditions (obesity, diabetes, metabolic syndrome, cardiovascular disease, autoimmune disorders), act as systemic origins priming neuroinflammation [13, 15, 16].\n\n#### 12. Neurobiology (Circuits & Brain Regions)\n- **Hippocampus:** MRI studies most consistently show reduced hippocampal volumes [4]. Preclinical and postmortem studies show elevated IL-1β, suppressed neurogenesis, elevated S100B, increased ER stress genes (*GRP78*, *GRP94*), increased TLR-4 and NF-κB, reduced claudin-5/occludin/ZO-1, increased TSPO uptake, reduced GFAP-immunoreactive astrocytes, increased CA1 nNOS immunoreactivity, elevated GSK-3β mRNA, QUIN-induced neurotoxicity, reduced SV2A binding, and loss of somatostatin-expressing interneurons increasing glutamate and glucocorticoid signaling [6, 7, 10, 11, 22, 27, 28, 32, 34, 40, 42-45].\n- **Prefrontal Cortex (PFC) & Anterior Cingulate Cortex (ACC):** Postmortem and imaging studies show increased *TLR-3* and *TLR-4* mRNA in the dorsolateral PFC (dlPFC) [10], increased NF-κB and reduced tight-junction proteins in the frontal cortex [22, 32], increased TSPO microglial uptake in PFC and ACC [11], decreased Nrf2 antioxidant expression in PFC [37], reduced SV2A synaptic density in dlPFC and ACC [44], reduced GABA in PFC and ACC [45], reduced somatostatin gene expression in subgenual ACC (sgACC) [45], and increased glutamatergic activity in ACC [23].\n- **Ventral Striatum, Basal Ganglia & Nucleus Accumbens:** Hypoactivation between the ventral striatum and ventromedial PFC (vmPFC) underlies the melancholic phenotype [4]. IFN-α reduces ventral striatal BOLD responses during reward processing [23], while IFN-α and TNF-α increase glutamatergic activity in the basal ganglia [23]. IL-17 exacerbates dopaminergic neuronal loss in basal ganglia circuits [18]. QUIN induces neurotoxicity in the striatum and pallidal formation [42]. Reduced claudin-5 and abnormal blood vessel morphology in the nucleus accumbens allow peripheral IL-6 infiltration [32].\n- **Amygdala, Cingulate, Temporal & Brainstem Regions:** Intra-amygdala IL-18 injection induces depressive-like behaviors [9]. Peripheral IL-18 correlates with left posterior cingulate gyrus degree centrality and decreased posterior cingulate–bilateral caudate connectivity [9]. Reduced gray matter is reported in frontotemporal and frontolimbic structures [14, 42], alongside reduced resting-state functional connectivity between the salience network and right/middle inferior temporal gyrus [46], reduced GABA in the occipital cortex [45], and reduced nNOS immunoreactivity in the locus coeruleus [40]. Leaky capillaries in circumventricular organs and the choroid plexus serve as BBB entry routes [31].\n\n#### 13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators\n- **HPA & Peptide Hormones:** Cortisol, ACTH, corticotropin-releasing hormone (CRH), arginine-vasopressin (AVP) via V1bR, and glucocorticoid receptors (*NR3C1*) [6, 17, 24, 25].\n- **DAMPs, PRRs & Intracellular Signaling:** HMGB-1, extracellular ATP, purines, HSP70, HSP90, GRP78, GRP94, S100B (neurogenic at nanomolar, inflammatory at micromolar concentrations), Gal-3, NLRP3 inflammasome, caspase-1, TLR-3, TLR-4, NF-κB, GSK-3β, PI3K-AKT, MAPK, p38 MAPK, IRE-1, sigma-1 receptor (sig-1R), PDE-4, COX-1/COX-2/PGE-2, and Nrf2 [6-8, 10, 16, 19, 22, 26-28, 33, 37, 42, 49].\n- **Cytokines & Chemokines:** Pro-inflammatory IL-1β, IL-2, IL-6, IL-12, IL-17, IL-18, IL-23, TNF-α, IFN-α, IFN-γ; anti-inflammatory IL-4, IL-10, TGF-β1; chemokines MCP-1 and CXCL10; vascular/matrix mediators VEGF-A, MMP-1, MMP-2 [10, 17, 18, 29-31, 33, 49].\n- **Oxidative/Nitrosative & Antioxidant Systems:** ROS, RONS, NO (synthesized from L-arginine by nNOS, iNOS, eNOS), superoxide (\\\\(\\text{O}_2^-\\\\)), peroxynitrite (\\\\(\\text{ONOO}^-\\\\)), 3-NT, malondialdehyde, vitamin E, ascorbic acid, zinc, CoQ10, glutathione, glutathione peroxidase, SOD-1, xanthine oxidase [35-39].\n- **Monoamines, Amino Acids & Ion Channels:** Serotonin, norepinephrine, dopamine (depleted via MAPK-upregulated reuptake transporters, BH4 depletion impairing tryptophan/tyrosine hydroxylase, and IDO-mediated tryptophan catabolism); kynurenine, kynurenic acid (KA), and quinolinic acid (QUIN); glutamate (excessive extracellular release and NMDA/AMPA excitotoxicity); GABA and somatostatin; SV2A; and Kv7.1–Kv7.5 potassium channels (M-current) [41, 42, 44-46, 52, 55].\n- **Neurotrophic & Metabolic Factors:** BDNF, NGF, NT (via TrkA/TrkB/TrkC, PKC, Ras/MAPK, PI3 pathways) [51], insulin, and GLP-1 [15, 16].\n- **Experimental / Pharmacological Modulation Pathways:** Monoamine antidepressants (SSRIs, fluoxetine, sertraline, paroxetine, venlafaxine, bupropion-SSRI, imipramine), lithium, antipsychotics (haloperidol, chlorpromazine), NMDA/glutamatergic modulators (ketamine, \\\\((R)\\\\)-ketamine, \\\\(\\text{N}_2\\text{O}\\\\), xenon), NO/nNOS modulators (methylene blue, 7-nitroindole), microglial/anti-inflammatory agents (minocycline, celecoxib/NSAIDs, EPA/DHA/specialized pro-resolving mediators, simvastatin/atorvastatin), anti-cytokine monoclonal antibodies (infliximab, adalimumab, etanercept, tocilizumab, sirukumab, siltuximab, ixekizumab, brodalumab), metabolic agents (pioglitazone, metformin, liraglutide/GLP-1 agonists), Nrf2 activators (sulforaphane), BDNF mimetics (*N*-monosuccinyl-L-seryl-L-lysine, 7,8-dihydroxyflavone), and intranasal TGF-β1 [7, 10-13, 15, 16, 18, 20, 21, 32, 37, 39, 40, 43, 47, 49, 56, 57].\n\n#### 14. Systemic Physiological Responses\n- **Peripheral Immune Hyperactivation:** Activation of macrophages, dendritic cells, neutrophils, NK cells, CD8+ T cells, B lymphocytes, and skewed CD4+ T-cell differentiation (elevated Th1 and Th17, decreased Treg) [17, 30, 58].\n- **BBB Breakdown & Neuro-Immune Trafficking:** Loss of claudin-5, occludin, and ZO-1 increases paracellular permeability, enabling peripheral immune cell infiltration via four routes: leaky capillaries in circumventricular organs/choroid plexus, direct CNS transport, vagal afferent binding, and direct cellular trafficking [31, 32].\n- **Metabolic & Autoimmune Responses:** Stress-induced insulin insensitivity, adipose tissue S100B secretion regulated by insulin, and IgM-mediated autoimmune responses against oxidatively damaged neoepitopes [6, 15, 36]. *(Autonomic HRV, respiratory, gastrointestinal motility, and sleep architecture are not detailed).*\n\n#### 15. Stress Axes Activation (HPA & SAM)\n- **HPA Axis Dynamics:** Chronic stress overstimulates the HPA axis, elevating serum cortisol and ACTH and doubling urinary free cortisol [24]. Sustained hypercortisolemia induces GR resistance and impairs negative feedback (evidenced by ~70% DST non-suppression sensitivity in severe melancholic depression) [24]. Overactive AVP-V1bR signaling further drives pituitary ACTH and cortisol release [25], while pro-inflammatory cytokines sensitize the HPA axis and perpetuate feedback disruption [4]. *(SAM axis dynamics are not addressed).*\n\n#### 16. Associated Functional Complaints\n- **Descriptive Symptom Cluster:** Neuroinflammation (CRP > 3 mg/L) is associated with a sickness behavior phenotype comprising fatigue, sleepiness, decreased appetite, pain, cognitive impairments, anhedonia, apathy, and suicidality [5], as well as somatic symptoms on the neurotoxicity rating scale (NRS) [48].\n\n#### 18. Subtle or Latent Signs\n- **Subclinical & Molecular Markers:** Chronic low-grade peripheral inflammation (CRP > 3 mg/L) in ~27% of depressed patients [4, 5]; epigenetic *NR3C1* hypermethylation in individuals with adverse childhood experiences [6]; elevated baseline NF-κB activity in PBMCs predicting post-endotoxin depressed mood [22]; and altered circulating/CSF/imaging markers including serum/CSF S100B, Gal-3, CSF/serum GFAP (130 pg/mL cutoff with 87% sensitivity and 70% specificity for distinguishing MDD from bipolar disorder and schizophrenia), urinary 3-NT, urinary oxidized DNA/RNA, and elevated brain TSPO uptake on PET [7, 11, 16, 34, 36, 38].\n\n#### 19. Protective & Regulation Strategies\n- **Nutritional & Metabolic:** A systematic review cited in the source reports that diets rich in antioxidant vitamins (A, C, E) and nutrients (beta-carotene, selenium, copper, zinc) reduce the risk of developing depression by ~33% [37]; high-dose omega-3 fatty acids (EPA/DHA, e.g., 4 g/day in inflamed overweight/obese patients) exert anti-inflammatory effects via specialized pro-resolving mediators [48, 56].\n- **Pharmacological & Experimental Pathways:** Monoamine antidepressants (which counter inflammation with delayed onset), systemic anti-inflammatories (celecoxib, simvastatin), anti-cytokine biologics, Nrf2 activators, NMDA/NO modulators, and neurotrophic/TGF-β1-enhancing strategies are reviewed [4, 12, 13, 37, 39, 49, 51]. *(Psychological regulation strategies such as breathing or mindfulness are not discussed in the text).*\n\n#### 20. Integrative Psychophysiological Loop\n- **Bidirectional Neuro-Immune Cascade:** Chronic psychological or physiological stress triggers HPA axis hyperactivation, GR resistance, and extracellular DAMP release [4, 24, 26]. DAMP-PRR (TLR-4, NLRP3) signaling initiates a feed-forward peripheral inflammatory cascade (IL-1β, IL-6, TNF-α, Th1/Th17), which further sensitizes the HPA axis and disrupts glucocorticoid negative feedback [4, 10, 17, 28]. Circulating cytokines and MMPs degrade BBB tight junctions (claudin-5, occludin), allowing peripheral immune cells and cytokines to enter the CNS and activate gliosis (M1 microglia and astrocyte injury) [31-34]. Activated glia release cytokines, ROS, RONS, and IDO-derived QUIN, which deplete monoamines, inhibit BDNF/Nrf2, impair GABAergic/SV2A inhibition, and cause glutamatergic excitotoxicity [35, 37, 41, 42, 44, 45]. The resulting E/I imbalance and frontolimbic/ventral striatal dysfunction manifest as depressive phenotypes (anhedonia, sickness behavior, despair), which reciprocally sustain stress and inflammation [4, 5, 14].\n\n#### 21. Biomarkers & Associations with Physical/Mental Conditions\n- **Investigated Biomarkers:** CRP (>3 mg/L peripheral/CSF; >5 mg/L in infliximab TRD response), IL-1β, IL-2, IL-6, IL-12, IL-17, IL-18, IL-23, TNF-α, IFN-γ, IL-4, IL-10, TGF-β1, S100B, HSP70, Gal-3, PBMC TLR-4/NF-κB, TSPO (PET), GFAP (CSF and serum 130 pg/mL cutoff), malondialdehyde, SOD-1, glutathione peroxidase, urinary oxidized DNA/RNA, IgM neoepitopes, urinary 3-NT, QUIN, KA, SV2A, cortisol/ACTH/DST/AVP [4, 5, 7-11, 13, 16, 18, 22, 24, 29, 34, 36, 38, 42, 44, 50, 58].\n- **Physical & Mental Conditions:** MDD, melancholic depression, TRD, suicidality, post-stroke depression, COVID-19, HCV (IFN-α-induced depression), type I and II diabetes, obesity, metabolic syndrome, hypertension, hypercholesterolemia, heart failure, stroke, psoriasis, rheumatoid arthritis, multicentric Castleman's disease, schizophrenia, and bipolar disorder [4, 5, 9, 13, 15-18, 21, 34, 54].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Observational Evidence / Non-Causality:** Evidence linking chronic stress, low-grade inflammation, S100B, and depression is largely observational and supports association rather than established causality [4, 7, 54].\n2. **Lack of Unifying Diagnostic Criteria:** There are no unifying diagnostic criteria for inflammation-associated depression [5].\n3. **Systemic Anti-Inflammatory Trial Limitations:** Interpretation is limited by a small number of studies, moderate-to-large heterogeneity, variations in diagnostic and treatment planning, and inclusion of patients without baseline evidence of inflammation [12].\n4. **HPA-Axis Drug Development Heterogeneity:** Efficacy of GR antagonists and cortisol-synthesis inhibitors has been hindered by phenotypic and genotypic diagnostic heterogeneities [25].\n5. **Paucity of Non-Autoimmune Anti-Cytokine Trials:** Targeted anti-cytokine monoclonal antibody trials have predominantly evaluated depression as a secondary outcome in patients with autoimmune or rheumatological conditions, leaving a paucity of safety and efficacy data in non-autoimmune TRD populations [13, 14, 21].\n6. **Inconsistent Biomarker Findings:** Clinical relationships between serum HSP70 and depression are imprecise/variable [8], and plasma TGF-β1 levels show inconsistent relationships with depression, requiring larger, well-designed studies [50].\n7. **Pharmacokinetic Limits of Exogenous Neurotrophins:** Direct administration of exogenous neurotrophic factors is constrained by poor BBB permeability, short half-life, rapid degradation, and pleiotropic off-target effects [57].\n8. **Delayed Onset of Current Therapies:** Monoamine-based antidepressants reduce inflammation but are limited by a delayed therapeutic onset [4, 14].\n\n---\n\n### E. Items Not Covered in This Source\n- **5, 6, 8, 9, 17** (Additionally, **14** lacks autonomic/HRV, respiratory, and sleep-architecture metrics; **15** covers HPA but not SAM axis dynamics; and **19** covers nutritional/pharmacological interventions rather than cognitive or behavioral emotion-regulation strategies).",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Sadness\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "04b3f308-34e5-4b4d-b14f-8921955790a6",
+  "sources_used": [
+    "1da951b9-4ccd-4928-95df-c4b6480ecbcb"
+  ],
+  "citations": {
+    "1": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "2": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "3": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "4": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "5": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "6": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "7": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "8": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "9": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "10": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "11": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "12": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "13": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "14": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "15": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "16": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "17": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "18": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "19": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "20": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "21": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "22": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "23": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "24": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "25": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "26": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "27": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "28": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "29": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "30": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "31": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "32": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "33": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "34": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "35": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "36": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "37": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "38": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "39": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "40": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "41": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "42": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "43": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "44": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "45": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "46": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "47": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "48": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "49": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "50": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "51": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "52": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "53": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "54": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "55": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "56": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "57": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+    "58": "1da951b9-4ccd-4928-95df-c4b6480ecbcb"
+  },
+  "references": [
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 1,
+      "chunk_id": "eba104b4-f7dd-49aa-b792-085a8bc64932",
+      "cited_text": "REVIEW article Front. Psychiatry, 10 May 2023 Sec. Molecular Psychiatry Volume 14 - 2023 | https://doi.org/10.3389/fpsyt.2023.1130989 Chronic stress, neuroinflammation, and depression: an overview of pathophysiological mechanisms and emerging anti-inflammatories S H Sameer Hassamal 1,2,3 * California University of Sciences and Medicine, Colton, CA, United States Clinicaltriallink, Los Angeles, CA, United States California Neuropsychiatric Institute, Ontario, CA, United States See more"
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 2,
+      "chunk_id": "f1a80ac0-3f9c-4ad8-8544-eb1ddeb03125",
+      "cited_text": "Summary Keywords depression, stress neuroinflammation, cortisol, HPA axis, neuroplasticity Glutamate, GABA Citation Hassamal S (2023) Chronic stress, neuroinflammation, and depression: an overview of pathophysiological mechanisms and emerging anti-inflammatories. Front. Psychiatry 14:1130989. doi: 10.3389/fpsyt.2023.1130989 Received 30 December 2022 Accepted 21 April 2023 Published 11 May 2023 Volume 14 - 2023 Edited by Stefania Schiavone, University of Foggia, Italy Reviewed by Karina S. MacDowell, Complutense University of Madrid, Spain; Anna Brancato, University of Palermo, Italy"
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 3,
+      "chunk_id": "ab07c80d-9201-454b-8801-bd154ac6cd8a",
+      "cited_text": "Articles Research Topics Editorial board About journal About journal Scope Field chief editors Mission & scope Facts Journal sections Open access statement Copyright statement Quality For authors Why submit? Article types Author guidelines Editor guidelines Publishing fees Submission checklist Contact editorial office Submit your research Search Login REVIEW article Front. Psychiatry, 10 May 2023 Sec. Molecular Psychiatry Volume 14 - 2023 | https://doi.org/10.3389/fpsyt.2023.1130989"
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 4,
+      "chunk_id": "f018d099-a220-4c6d-8393-da7a771880aa",
+      "cited_text": "Article metrics View details Abstract In a subset of patients, chronic exposure to stress is an etiological risk factor for neuroinflammation and depression. Neuroinflammation affects up to 27% of patients with MDD and is associated with a more severe, chronic, and treatment-resistant trajectory. Inflammation is not unique to depression and has transdiagnostic effects suggesting a shared etiological risk factor underlying psychopathologies and metabolic disorders. Research supports an association but not necessarily a causation with depression. Putative mechanisms link chronic stress to dysregulation of the HPA axis and immune cell glucocorticoid resistance resulting in hyperactivation of the peripheral immune system. The chronic extracellular release of DAMPs and immune cell DAMP-PRR signaling creates a feed forward loop that accelerates peripheral and central inflammation. Higher plasma levels of inflammatory cytokines, most consistently interleukin IL-1β, IL-6, and TNF-α, are correlated with greater depressive symptomatology. Cytokines sensitize the HPA axis, disrupt the negative feedback loop, and further propagate inflammatory reactions. Peripheral inflammation exacerbates central inflammation (neuroinflammation) through several mechanisms including disruption of the blood–brain barrier, immune cellular trafficking, and activation of glial cells. Activated glial cells release cytokines, chemokines, and reactive oxygen and nitrogen species into the extra-synaptic space dysregulating neurotransmitter systems, imbalancing the excitatory to inhibitory ratio, and disrupting neural circuitry plasticity and adaptation. In particular, microglial activation and toxicity plays a central role in the pathophysiology of neuroinflammation. Magnetic resonance imaging (MRI) studies most consistently show reduced hippocampal volumes. Neural circuitry dysfunction such as hypoactivation between the ventral striatum and the ventromedial prefrontal cortex underlies the melancholic phenotype of depression. Chronic administration of monoamine-based antidepressants counters the inflammatory response, but with a delayed therapeutic onset. Therapeutics targeting cell mediated immunity, generalized and specific inflammatory signaling pathways, and nitro-oxidative stress have enormous potential to advance the treatment landscape. Future clinical trials will need to include immune system perturbations as biomarker outcome measures to facilitate novel antidepressant development. In this overview, we explore the inflammatory correlates of depression and elucidate pathomechanisms to facilitate the development of novel biomarkers and therapeutics."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 5,
+      "chunk_id": "0b2f5227-3d15-4a7b-a1cf-40e99a2755bc",
+      "cited_text": "Neuroinflammation affects 1 in 4 patients with depression and is associated with a poor prognosis, treatment resistance, and a reduced health related quality of life. There is no unifying diagnostic criteria for depression associated with inflammation, however a peripheral C-reactive protein (CRP) level exceeding 3 mg/L is commonly used as a marker of subtyping inflammation ( 8 ). Peripheral CRP levels strongly correlate with CSF CRP levels and are a reliable marker of neuroinflammation ( 9 ). Peripheral CRP levels exceeding 3 mg/l are associated with a specific depressive phenotype resembling “sickness behavior”: anhedonia, apathy, decreased appetite, fatigue, sleepiness, pain, suicidality, and cognitive impairments ( 5 ). These symptoms are present across disorders suggesting neuroinflammation underlies the shared variance between neuropsychiatric disorders. Exploring the inflammatory correlates of depression will elucidate pathomechanisms and facilitate the development of novel biomarkers and therapeutics. In this overview, we summarize the literature on putative mechanisms underlying stress dysregulation of the immune system, neuroinflammation, and depression ( Figure 1 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 6,
+      "chunk_id": "b3601d53-0b1f-4ae0-9ea3-6ae63a6298cc",
+      "cited_text": "Figure 1 The vicious reciprocal relationship between chronic stress, inflammation, and depression. 2. The link between stress, inflammation, and depression Preclinical data laid the foundation for understanding the relationship between stress, inflammation, and depression. Various forms of stress exposure (chronic mild stress, learned helplessness, repeated social defeat stress) induce a melancholic phenotype of depression, increase insulin insensitivity and levels of pro-inflammatory cytokines. Peripheral levels of IL-1β, IL-6, and TNF-α are consistently upregulated in susceptible animal models ( 10 ). Hodes and colleagues found that peripheral levels of IL-6 were 27 times higher in susceptible compared to resilient mice after repeated social defeat stress. Administering an IL-6 monoclonal antibody 5 min prior to repeated social defeat stress prevented the development of social avoidance suggesting that IL-6 contributes to stress-induced vulnerability ( 11 ). In a similar study, stress susceptible mice exhibited depressive-like behaviors that were interrelated with adrenocortical activation, increased IL-1 β levels in the hippocampus, and reduced hippocampal neurogenesis. Removing the adrenal glands abolished the depressive behaviors. In contrast, administering corticosterone amplified the depressive behaviors and reduced neurogenesis in mice with and without the IL-1R. The data suggests that adrenocortical activation mediates the relationship between IL-1 and stress-induced depression ( 12 ). Additional preclinical studies have established a relationship between cortisol dysregulation and depression. Lu and colleagues found that deletion of the astrocytic glucocorticoid receptor NR3C1 gene induced social avoidance and downregulated ATP release via the PI3K-AKT signaling pathway. The PI3K-AKT signaling pathway regulates physiological processes important for cell survival ( 13 ). Translational research has demonstrated that differential epigenetic NR3C1 gene hypermethylation patterns in individuals with a history of adverse childhood experiences contributes to a stress sensitive HPA axis response ( 14 ). Overall, the data suggest that aberrant glucocorticoid signaling mediates the relationship between the stress response, inflammation, and depression ( 15 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 7,
+      "chunk_id": "9f72ccbb-215c-420f-a9ff-668bdbe3da10",
+      "cited_text": "4.1. S100B The S100B protein is highly expressed in neuronal cells, especially astrocytes. S100 B can either trigger trophic or inflammatory responses depending on the extracellular concentration. S100 B induces neurogenesis at nanomolar concentrations and inflammation at micromolar concentrations ( 25 ). Wang and colleagues reported that 43 days of chronic unpredictable mild stress increased hippocampal S100b expression in susceptible rats. Venlafaxine reduced hippocampal S100b expression and reversed depressive-like behavior suggesting that high levels of S100b predict the risk for depression and antidepressant response ( 26 ). In addition, S100B has been linked to suicide, and Dogan and colleagues found that CSF levels of S100B were higher in completed suicide autopsy cases compared to controls ( 27 ). Several clinical studies reported that serum levels of S100B are correlated with depression severity and recurrence. A study examining soldiers during intense combat training found that higher serum levels of S100 B correlated with greater distress levels and pro-inflammatory cytokines. The clinical data clearly support an association but not necessarily a causal link between S100 B, inflammation, and depression ( 28 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 8,
+      "chunk_id": "674c6db8-c7c9-4b3a-899c-de4f9618acbc",
+      "cited_text": "4.2. HSPs HSP's are a molecular class of chaperones that help client proteins fold correctly and are pivotal to maintaining cellular integrity during stress. HSPs are upregulated in response to stress and prevent intracellular proteins from misfolding and aggregating ( 33 ). Exogenous administration of HSP70 exerts neuroprotective effects and protects against neurodegeneration in animal models ( 34 ). However, under stressful conditions, HSP70 is passively and actively released into the extracellular space triggering inflammation ( 35 ). In vitro studies have demonstrated that HSP70 and HSP90 stimulate macrophages to release the inflammatory mediators IL-1β, TNF-α -, IL-12, and granulocyte-macrophage colony-stimulating factor. In clinical studies, the relationship between serum Hsp70 and depression is not precise with variable findings between serum levels of HSP70 and depressive symptoms ( 36 ). Based on the preclinical data, HSP70 appears to be a promising target for antidepressant therapeutic development."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 9,
+      "chunk_id": "25033521-6978-42d7-8413-a0d2da1b3d4d",
+      "cited_text": "In addition, IL-18 has been linked to inflammation and depression. IL-18 binds to the IL-18R and stimulates the production of IFN-γ and pro-inflammatory cytokines. IL-18 has been extensively studied in post-stroke mice with the evidence supporting that IL-18 predicts the risk of developing depression. Moreover, Wu and colleagues found that injecting recombinant mouse IL-18 into the amygdala increased depressive-like behaviors, which was reversed with an IL-18R antagonist ( 52 ). The preclinical data strongly support a central role for IL-18 in the development of depression post brain injury. A longitudinal study following post stroke patients reported that plasma levels of IL-18 were independently associated with the development of minor and major depression ( 53 ). The depressogenic effects of IL-18 might be secondary to disruption of functional neural networks. Peripheral levels of IL-18 correlate with degree centrality of the left posterior cingulate gyrus and decreased connectivity between the posterior cingulate cortex and the bilateral caudate in depressed patients ( 54 , 55 ) The imaging data support that IL-18 affects neural networks that modulate motivation and reward processing in depression."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 10,
+      "chunk_id": "11d59d71-5989-4e57-b166-9f2004e55f03",
+      "cited_text": "5.2. TLR-4 TLR-4 is a membrane bound receptor primarily found on macrophages and microglia. Homodimerization of TLR-4 receptors leads to the activation of the enzyme glycogen synthase kinase (GSK-3) and the transcription factor NF-κB, which induce the production of the pro-inflammatory cytokines IL-1β, TNF-α, IL-6, and CXCL10 ( 56 ). Repeated restraint or acoustic stress exposure activates the TLR-4 pathway and increases inflammatory cytokines in the prefrontal cortex of mice. Inhibiting TLR-4 prior to restraint or acoustic stress prevents activation of NF-κB and proinflammatory enzymes ( 57 ). Similarly, Zhang and colleagues found that chronic social defeat stress increased TLR-4 protein levels in the hippocampus and induced behavioral despair, social avoidance, and anxiety-like behaviors in susceptible mice. Administering fluoxetine reduced the expression of TLR-4 and reversed the depressive phenotype ( 58 ). Corroborating the preclinical data, observational studies have reported that depressed patients express higher levels of TLR-4 and NF-κB in peripheral blood mononuclear cells compared to non-depressed patients ( 59 ). Additionally, postmortem studies have found that mRNA expression of TLR-3 and TLR-4 is significantly increased in the dorsolateral prefrontal cortex of depressed patients compared to controls ( 60 ). These findings support that TLR-4 is a promising treatment target for inflammation in depressed patients ( Figure 3 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 11,
+      "chunk_id": "2d04ef16-b6ad-4f16-8d3f-ddc2eaade030",
+      "cited_text": "Depending on the phenotypic expression, microglia can either induce neurotoxicity (M1) or provide neuroprotection (M2). Therefore, the balance between M1 and M2 microglia is critical for maintaining homeostatic synaptic plasticity. During inflammation, microglia polarize toward the M1 phenotype, releasing proinflammatory cytokines and excessive glutamate ( 90 ). Translocator protein 18 kDa (TSPO) is expressed on the outer mitochondrial membrane of M1 microglia and is an indirect measure of microglial activation and neuroinflammation ( 91 ). PET imaging studies have found an increased uptake of TSPO ligands in the prefrontal cortex, anterior cingulate cortex, and the hippocampal formation in depressed compared to non-depressed patients indicating that microglial activation leads to neuroinflammation ( 92 ). Furthermore, a meta-analysis of molecular neuroimaging studies estimated that depressed patients had an 18% increase of TSPO availability compared to non-depressed patients ( 93 ). Minocycline, an antibiotic that reduces inflammation through inhibition of microglia, improves depression with effect sizes as high as 0.71 compared to placebo ( 94 ). Targeting M1 microglial activation may pave the way for the development of novel therapeutic interventions."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 12,
+      "chunk_id": "8a999952-b13a-43f7-a87c-e1bfad0f0ce4",
+      "cited_text": "Emerging inflammatory biomarkers and treatment targets for depression. 12. Systemic anti-inflammatories The efficacy and safety of systemic anti-inflammatories has been studied in depressive disorders. Limitations of data interpretation include the small number of studies, moderate to large heterogeneity, variations in diagnostic and treatment planning, and inclusion of patients without evidence of inflammation. Overall, the literature does support that NSAIDs, statins, omega-3 fatty acids, N-acetylcysteine, and COX-2 inhibitors have a small to moderate antidepressant effect sizes over the course of 4 to 12 weeks of treatment. Adjunctive treatment has a larger antidepressant effect size than monotherapy in part due to synergy between monoamine-based treatments and anti-inflammatories. Augmentation with an anti-inflammatory appears to be 52% more effective in reducing symptom severity compared to placebo. Of the anti-inflammatories, NSAIDs, omega-3 fatty acids, and statins, are the most effective at reducing depressive symptoms compared to placebo ( 157 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 13,
+      "chunk_id": "589854c8-4367-4b25-ab32-fc19727b0619",
+      "cited_text": "13. Anti-cytokine therapies A limitation of systemic anti-inflammatories is that they are not specific to cell mediated immunity. To address this limitation, the antidepressant efficacy of targeted monoclonal antibodies to inflammatory cytokines has been studied in randomized clinical trials primarily as a secondary outcome in patients with autoimmune and rheumatological conditions. A meta-analysis of seven randomized controlled trials reported that anti-cytokine treatment had a moderate effect size (Cohen's d = 0.40) on depression compared to placebo among patients with chronic inflammatory conditions independent of improvements in physical symptoms. Specifically, antibodies against TNF-alpha (Adalimumab, etanercept, infliximab) and IL-6 (tocilizumab) showed statistically significant improvements in depressive symptoms ( 173 ). Antibodies to TNF-α are the most studied anti-cytokine therapeutics in depression. A double-blind, placebo-controlled, randomized clinical trial in treatment resistant depression found that infusions of infliximab significantly reduced scores on the HAM-D at week 12 in patients with a baseline CRP concentration greater than 5 mg/L ( 154 ). The literature supports that anti-cytokine treatments might be useful as a treatment option for depression associated with an inflammatory component."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 14,
+      "chunk_id": "46b8c879-8dbc-4e07-abd2-630164bd40e9",
+      "cited_text": "Novel anti-inflammatory drug candidates for depression. 16. Conclusion Inflammation mediates the relationship between chronic stress and the evolution and progression of depression and comorbid conditions. Persistent stress creates a disruptive cycle between allostatic loading, dysregulated glucocorticoid functioning, overactivation of the immune system, and the excessive release of inflammatory molecules, tilting the balance toward a pro-inflammatory state. The extracellular release of DAMPs and DAMP-PRR signaling sets in motion a self-perpetuating cycle of inflammation. The perpetual flux of inflammatory mediators disrupts the blood–brain barrier allowing for cellular and cytokine trafficking into the CNS and activation of glial cells. Glial cell cross talk with peripheral immune cells and cytokines is vital for orchestrating a bi-directional inflammatory network between the periphery and central nervous system. The cascade of pro-inflammatory cytokines and oxidative stress induces neurotoxicity, perturbs neurotransmitter functioning, and globally disrupts the E/I balance within neural circuits related to depression. Reduced gray matter volumes in frontolimbic brain structures and aberrant functional connectivity in reward pathways underlie the biological basis of neuroinflammatory depression. Current monoamine-based treatments reduce neuroinflammation through multiple mechanisms however their effects are limited by delayed therapeutic responses. The diversity of cell mediated immunities, cytokines, and nitro-oxidative stress contributing to depression provides an opportunity to discover stable diagnostic and prognostic biomarkers for neuroinflammatory depressive phenotypes. The relationship between neuroinflammation and depression sets the stage for the development of novel pharmaceuticals. Randomized controlled trials have predominantly focused on the efficacy of systemic anti-inflammatories with preliminary findings demonstrating improvements in depressive symptoms. Systemic anti-inflammatories appear to be promising, however, tailoring treatments to the specific neurobiological mechanism has the potential to robustly improve antidepressant outcomes. Targeted therapies have been limited to animal models or patients with concomitant autoimmune and rheumatological conditions. Future clinical trials should focus on testing therapeutics that regulate the HPA axis, modulate immune cells responses, antagonize inflammatory cytokines, reduce nitro-oxidative stress, and mimic neurotrophic factors with the goal of restoring the E/I imbalance and neural circuitry functioning."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 15,
+      "chunk_id": "dd93e7e4-300e-4168-a67c-6a4f3a55a9d2",
+      "cited_text": "S100B is linked to comorbid inflammatory conditions, such as diabetes and metabolic syndrome. Adipose tissue contains S100B, which predisposes obese patients to depression. Diabetes, hypertension, high cholesterol, and metabolic syndrome ( 29 ). In a nested case–control study, patients with metabolic syndrome were 1.5 times more likely to use antidepressants compared to patients without metabolic syndrome ( 30 ). Higher levels of S100B are correlated with lower levels of serum-insulin one hour after an oral glucose tolerance test, suggesting that insulin tightly regulates S100B secretion from adipocytes ( 31 ). A 12-week randomized, placebo-controlled study found that pioglitazone, an insulin-sensitizing drug, improved glucose control and reduced chronic depression in patients with type II diabetes ( 28 ). Furthermore, emerging data supports that glucagon-like peptide-1 (GLP-1) agonists, such as liraglutide, have pro-cognitive, neuroprotective, and antidepressant effects ( 32 ). Overall, regulating S100B and glucose metabolism is likely to alleviate depression in patients with metabolic disorders."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 16,
+      "chunk_id": "2cced118-7577-4099-8267-76dbd4c4d4f7",
+      "cited_text": "4.3. Gal-3 Gal-3 is a multifunctional protein expressed in peripheral and central immune cells that regulates crucial cellular processes such as growth, proliferation, differentiation, and apoptosis. Gal-3 is released into the extracellular space during the differentiation of monocytes into macrophages ( 42 ). Gal-3 activates microglia and innate immune responses, accelerating the secretion of pro-inflammatory cytokines ( 43 ). The role of Gal-3 in depression has primarily been studied in patients with comorbid medical conditions. Observational studies in diabetic and obese patients have found that depression is linked to higher levels of gal-3, inflammatory cytokines, and parallel dysregulation of glucose metabolism ( 44 ). Moreover, King and colleagues reported that higher levels of Gal-3 were associated with greater depressive symptoms in a community-based sample of patients with heart failure and stroke ( 45 ). Emerging literature supports that treatment with hypoglycemic medications, such as metformin, are associated with reduced depressive symptoms and correspondingly lower levels of Gal-3. Moreover, in preclinical studies, glucagon-like peptide-1 agonists, which are utilized in the treatment of type 2 diabetes and obesity, have been shown to reduce Gal-3 and correspondingly ameliorate depression indirectly through neurogenesis ( 46 ). Based on the preliminary evidence, Gal-3 is a promising biomarker for monitoring and treating depression in chronic inflammatory states."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 17,
+      "chunk_id": "0971534d-5e7b-4478-993d-ba0bea8a00a9",
+      "cited_text": "Exogenous IFN-α induced depression provided the earliest support that cytokines contribute to clinical depression. Approximately 30% of patients with hepatitis C develop major depression within the first 3 months of receiving IFN-α ( 63 ). Yamano and colleagues reversed INF-α induced stress susceptibility in mice with a corticotropin-releasing hormone receptor antagonist in a dose dependent fashion, suggesting that overactivity of the HPA axis mediates the cytokine depression response ( 64 ). TNF-α is a potent proinflammatory cytokine secreted by activated macrophages directly. TNF-α is critical for activating a host of innate and adaptive immune responses. In particular, TNF-α induces cellular apoptosis and the extracellular release of DAMPs. DAMP-PRR signaling activates macrophages and microglial cells to release interleukins, chemokines, and reactive nitrogen and oxygen species ( 23 ). In addition, dendritic cells present DAMP associated antigens to T cell receptors differentiating naïve CD4 + T cells into T regulatory cells (Treg) and T helper cells (Th). Treg cells suppress the immune response whereas Th cells trigger immunological responses ( 65 ). Elevated serum levels of Th1 and Th17 cells along with a decrease in Treg cells have been reported in depression ( 66 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 18,
+      "chunk_id": "d6efac89-b68d-4335-b9c6-7c15d3951c68",
+      "cited_text": "Activated macrophages release IL-23, which stimulates the development and differentiation of Th17 cells. Serum levels of IL-17, the signature cytokine of Th17 cells, are higher in depressed patients compared to non-depressed patients, and positively correlate with depressive symptoms ( 70 ). IL-17 exacerbates neuronal loss in basal ganglia neuroanatomic circuits important for mood regulation in depression ( 71 ). Treatment with a bupropion-SSRI combination reverses dopaminergic neuronal loss and ameliorates depression indicating that IL-17 predicts bupropion-SSRI combination response ( 72 ). IL-17 is weakly linked to suicide based on results from the AMAGINE-1 and AMAGINE-2 studies which evaluated the safety and efficacy of Brodalumab, a monoclonal antibody targeting the IL-17RA, for psoriasis. Four patients receiving Brodalumab in the open-label treatment arm completed suicide leading to a black box warning for suicidal ideation and behavior. Schiweck and colleagues postulated that blocking the IL-17RA led to higher circulating IL-17 levels and an increased risk for suicidal behaviors ( 73 ). A thorough investigation later revealed there was no causal link between Brodalumab and suicidal behaviors ( 74 ). Treatments neutralizing IL-17 have the potential to reduce neurotoxicity and improve depression and suicidality. In animal models, anti-IL-17 treatment rescues depression and anxiety behaviors in mice exposed to cumulative mild stress ( 75 ). IL-17 and IL-23 are central neuroinflammatory mediators, and clinical trials are currently underway examining the efficacy and safety of monoclonal antibodies to IL-17 and 23 in treatment resistant depression."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 19,
+      "chunk_id": "5e3168c3-c154-4818-85c4-193635b1901a",
+      "cited_text": "12.1. NSAIDs COX-1 and COX-2 enzymes are necessary for the synthesis of prostaglandins involved in inflammation. Prostaglandins increase the release of pro-inflammatory cytokines, suppress Th2 cells, and induce the synthesis of chemokines ( 158 ). The COX 2 enzyme is largely induced in the CNS by LPS and proinflammatory cytokines. COX-2 overexpression increases PGE-2 resulting in glutamatergic excitability, stimulation of corticotropin-releasing hormone, and the release of pro-inflammatory cytokines ( 159 ). Preclinical studies confirm that chronic unpredictable stress increases the uptake of PET radioligands targeting the COX-2 enzyme and cerebral PGE-2 concentrations in susceptible compared to resilient mice ( 160 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 20,
+      "chunk_id": "1413fc39-0cbf-415c-8b28-45b8dec9b32f",
+      "cited_text": "12.3. Statins Inhibitors of 3-hydroxy-3-methylglutaryl-Coenzyme A (HMG-CoA) reductase commonly known as statins have been studied in depression due to their broad anti-inflammatory effects. Simvastatin treatment in high fat diet or streptozotocin-induced diabetic mice has been shown to rescue depressive-like behaviors, and restore the expression of 5-HT receptors, BDNF, and anti-inflammatory cytokines in the hippocampus ( 168 ). Similarly, Na and colleagues reported that administration of atorvastatin to streptozotocin-induced diabetic mice rescued depressive behaviors, attenuated microglial activation in the prefrontal cortex, and reduced the expression of IL-1β, TNF-α, and NF-κB p65 expression in the prefrontal cortex. Overall, the data in animal models supports that statins reduce stress induced depression through amelioration of inflammation ( 169 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 21,
+      "chunk_id": "4048ca55-828c-45e9-bc83-0ce2aa3aa467",
+      "cited_text": "Novel pipeline drugs focusing on antibodies to IL-6 and IL-17 show some promise. Sun and colleagues reported that antibodies to IL-6, sirukumab and siltuximab, significantly improved depressive symptoms in patients with rheumatoid arthritis or multicentric Castleman's disease even after adjusting for disease severity, pain, and physical functioning ( 174 ). A study analyzing the efficacy of 3 randomized, double-blind, controlled trials in patients with moderate-to-severe plaque psoriasis, found that ixekizumab, an anti-IL-17 antibody, reduced scores on the QIDS-SR-16 and improved depression at week 12. Moreover, 45% of patients treated with ixekizumab remitted compared to 18% on placebo. The improvement in depressive symptoms correlated with reductions in CRP and the psoriasis area index ( 175 ). To date, there is a paucity of published literature on the antidepressant efficacy of monoclonal antibodies to inflammatory cytokines in patients without autoimmune conditions. Additional safety and efficacy studies are needed in treatment resistant patients without a history of autoimmune and rheumatological conditions."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 22,
+      "chunk_id": "79aa53a7-0756-4928-a53f-03517b143766",
+      "cited_text": "NF-κB is a central pleiotropic mediator of inflammation and induces the expression of multiple cytokines and chemokines. NF-κB has dichotomous effects on inflammation, and depending on the phosphorylation activation site, can either promote or inhibit neuronal growth ( 76 ). Wang and colleagues found that chronic unpredictable mild stress increased NF-κB expression and pro-inflammatory cytokines in the frontal cortex and hippocampus of susceptible mice. The depressive-like behaviors were reversed with a TLR4 antagonist suggesting that hyperactive TLR4-NF-κB signaling is involved in the pathogenesis of depression ( 77 ). Similarly, Munhoz and colleagues found that chronic unpredictable stress increased LPS activated NF-κB binding in the frontal cortex and hippocampus. NF-κB signaling was blunted with a glucocorticoid receptor antagonist supporting the central proinflammatory role of glucocorticoids in depression ( 78 ). In clinical studies, post-endotoxin depressed mood is predicted by higher baseline activity of the NF- κB transcription factor in peripheral blood mononuclear cells ( 79 ). Modulation of NF-κB signaling is currently being investigated as an approach to treat major depression ( 80 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 23,
+      "chunk_id": "1817c1ab-80b4-43c9-986b-5e7fa95eedea",
+      "cited_text": "11.2. Neurotoxicity Pro-inflammatory cytokines disrupt neurocircuitry implicated in the pathogenesis of depression. fMRI studies have associated higher peripheral levels of IFN-α and TNF- α with increased glutamatergic activity in the basal ganglia and anterior cingulate cortex regions involved in emotion regulation and reward processing ( 139 ). Similarly, Capuron and colleagues examined PET changes in patients with HCV treated with IFN-α and found decreased blood-oxygen level dependent responses in the ventral striatal regions during a hedonic gambling reward task. Reduced activity in the ventral striatum was interrelated with reduced motivation, fatigue, and depressed mood on the neurotoxicity scale ( 140 ). These findings suggest that cytokines disrupt neurocircuitry likely involved in the pathogenesis of depression."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 24,
+      "chunk_id": "8afd0ed4-73c4-451f-9b94-8ecd20462842",
+      "cited_text": "3. Hypothalamic–pituitary–adrenal axis The initial mechanism linking chronic stress, inflammation, and depression can be explained by the dysregulation of the HPA axis and activation of immune response patterns. Typically, under normal conditions, cortisol decreases inflammation. However, persistent stress overstimulates the HPA axis causing an excess release of cortisol. Consequently, a dysregulation of the glucocorticoid negative feedback loop occurs due to glucocorticoid receptor resistance resulting in immune cell pro-inflammatory cytokine release ( 16 ). The dexamethasone suppression test (DST) is commonly used to assess HPA axis functioning. Low dose dexamethasone suppresses the release of cortisol and failure to do so is diagnostic of HPA axis hyperactivity and hypercortisolism ( 17 ). Dexamethasone fails to suppress adrenocorticotrophic hormone (ACTH) and cortisol in a subset of patients with melancholic depression suggesting underlying HPA axis dysfunction. Higher serum levels of cortisol and adrenocorticotrophic hormone (ACTH) have been reported in patients with severe and melancholic depression. In addition, urinary free cortisol levels are approximately two times higher in depressed patients compared to non-depressed patients ( 18 ). Overall, the sensitivity of the DST in diagnosing very severe cases of melancholic depression is approximately 70% ( 19 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 25,
+      "chunk_id": "944f6d76-dc7d-4096-aeb7-72a5ec18ea7b",
+      "cited_text": "Targeting HPA axis overactivity is a focus of antidepressant drug development. Pharmacotherapies antagonizing the GR and inhibiting cortisol synthesis have been developed, however, their efficacy has been stymied by phenotypic and genotypic diagnostic heterogeneities ( 20 ). More recent work has focused on arginine-vasopressin (AVP) and the vasopressin v1b receptor (V1BR) as primary factors contributing to HPA axis dysregulation. AVP-V1BR binding stimulates the pituitary release of ACTH and the secretion of cortisol. Multiple studies have reported that AVP levels are increased in the plasma and brain nuclei of depressed patients, indicating that overactivity of AVP-V1bR dysregulates the HPA axis ( 21 ). Thus far, the antidepressant effects of V1bR antagonists in small clinical trials are mixed but show efficacy signals in patients with overactive HPA activity ( 22 ) ( Figure 2 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 26,
+      "chunk_id": "12f4382c-00a4-48e8-9fa5-eb08a277f6b3",
+      "cited_text": "Figure 2 HPA-axis and inflammation. Created with BioRender.com . 4. Damage-associated molecular patterns Stress induces cells to release damage-associated molecular patterns (DAMPs), endogenous danger signals, into the extracellular space. DAMPs bind to pattern-recognition receptors (PRRs) on immune cells and activate the innate immune response. Several DAMPs have been implicated in depression, including high mobility group box-1 (HMGB-1), extracellular ATP, purine bases and metabolites, heat shock proteins (HSPs), S100 proteins, and galectin- 3 (Gal-3) ( 23 ). Studies have focused on S100 proteins, HSPs, and Gal-3 because of their pathogenic immunoregulatory roles in comorbid inflammatory diseases ( 24 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 27,
+      "chunk_id": "a328ffd9-6d09-46a6-9448-b41ef9325fc0",
+      "cited_text": "The unfolded protein response (UPR) plays a prominent role in the etiopathogenesis of depression. The function of the endoplasmic reticulum (ER) is to properly fold proteins and traffic them to various organelles and the cell membrane ( 37 ). Stress increases the accumulation of unfolded and misfolded proteins in the ER and in response the UPR signals HSPs, such as Grp94 and GRP78, to refold the proteins. IRE-1 detects when these mechanisms are insufficient to recover protein folding and activates apoptotic and NF-κB signaling pathways leading to the transcription of inflammatory cytokines ( 38 ). Timberlake and colleagues found that cortisol levels and GRP78 and GRP94 gene expression were higher in the hippocampus of rats with learned helplessness compared to rats without learned helplessness ( 39 ). Moreover, Kim and colleagues found that macrophage cell lines treated with tunicamycin increased the expression of ER stress markers, GRP94 and GRP78, and secretion of IL-6 ( 40 ). The preclinical data supports that stress induced activation of the UPR system in the ER is associated with inflammatory cytokines and depressive behaviors. Drug development targeting ER stress has the potential to ameliorate depression. ER membranes express sigma-1 receptors (sig-1R), and preliminary preclinical data suggest that induction of sig-1R alleviates ER stress and represses apoptotic signaling pathways ( 41 ). Therapeutics directed at sig-1R are currently under development for a variety of neuropsychiatric disorders."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 28,
+      "chunk_id": "5fba0f81-9c5b-40d5-8aab-0569fe21bf9c",
+      "cited_text": "5. Pattern-recognition receptors Pattern-recognition receptors (PRRs) are proteins expressed primarily on macrophages, dendritic cells, and microglial cells. Immune cells expressing PRRs detect DAMPs and activate peripheral and neuroinflammation. DAMP-PRR signaling is central to the initiation and perpetuation of the innate immune system. Several PRRs, toll-like receptor-4 (TLR-4) and NLR family pyrin domain containing 3 (NLRP3), have been implicated in depression ( 47 ). 5.1. NLRP3 NLRP3 is an intracellular PRR that activates downstream signaling cascades leading to activation of inflammasome components. Activated NLRP3 oligomerizes with adaptor proteins and pro-caspase-1 resulting in the formation of the NLRP3 inflammasome ( 48 ). The NLR3P inflammasome mediates proteolytic cleave of pro-caspase-1 leading to activation of caspase-1, which cleaves pro-interleukin 1β and 18 into their active cytokine forms ( 47 ). IL-1β cytokines have a role in stress responses and depression. IL-1β inhibits hippocampal neurogenesis and contributes to diminishing hedonic responses in susceptible animal models ( 49 ). Reversing the effects of IL-1β by means of antagonizing the IL-1R restores hippocampal neurogenesis and reduces depressive-like behaviors ( 50 ). Clinical studies have corroborated that depressed patients have higher serum levels of IL-1β compared to non-depressed patients. Moreover, Ferentinos and colleagues reported that depression severity correlated with higher serum levels of IL-1β ( 51 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 29,
+      "chunk_id": "4dfc6f6d-9f5d-4f35-bc84-2f0eb1546873",
+      "cited_text": "Figure 3 DAMP-PRR signaling. Created with BioRender.com . 6. Cytokines Activation of the innate and adaptive immune system has been described in depressed patients. Accumulating evidence implicates cytokines in the pathogenesis of depression particularly in patients with chronic systemic conditions. Cytokines are signaling molecules that regulate the immune system and can either activate or inhibit inflammation. Pro-inflammatory cytokines cross the BBB or are produced by neuronal cells dysregulating neurotransmission and neurocircuitry ( 61 ). An imbalance between pro- and anti-inflammatory cytokines represents a distinct pathway for depression. A meta-analysis reported higher levels of serum pro-inflammatory cytokines (IL-1β, IL-2, IL-6, IL-12, TNF-α) and reduced anti-inflammatory cytokines (IL-4, IL-10, transforming growth factor [TGF]-β1) in depressed compared to non-depressed patients ( 62 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 30,
+      "chunk_id": "aded2695-568d-4359-be25-0d60069f4eb8",
+      "cited_text": "Th1 cells release IL-2 and IFN-γ initiating a constellation of inflammatory responses through activation of macrophages, CD8+ T cells, and B lymphocytes. Observational studies have reported an increase in circulating Th1 cells in patients with depression, and effective antidepressant treatment is associated with a reduction in circulating Th1 cells ( 67 ). Moreover, Myint and colleagues reported higher ratios of the Th1 cytokine IFN-γ/Il-4 and IFN-γ / TGF-β1 in depressed patients compared to non-depressed patients ( 68 ). Therapeutics downregulating IFN-γ have the potential to ameliorate inflammation and depression. Kubera and colleagues reported that monoamine-based antidepressants increased IL-10, a negative immunoregulator of IFN-γ, suggesting that the therapeutic efficacy of antidepressants may be related to their immunoregulatory effects on pro-inflammatory cytokines ( 69 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 31,
+      "chunk_id": "d34d32a8-baaa-4dca-9083-51c432b3c171",
+      "cited_text": "7. Blood brain barrier Proinflammatory cytokine mediated disruption of the BBB is the primary link connecting peripheral and neuroinflammation ( 81 ). Under normal conditions, peripheral inflammatory molecules are unable to pass through the blood–brain barrier (BBB). However, during chronic stress and inflammation, the BBB becomes increasingly permeable to immune cells, cytokines, and nitro-oxidative stress molecules. The BBB primarily consists of brain microvascular endothelial cells (BMECs) and astrocytic end feet. BMECs are connected to each other by tight junctions, GAP junctions, and adherens junctions ( 82 ). Claudin and occludin are the major transmembrane proteins of tight junctions and are connected to the actin cytoskeleton with zo 1 and zo 2 adaptor proteins. Pro-inflammatory cytokines and astrocytic release of VEGF-A decrease the expression and assembly of claudin and occludin and increase the paracellular permeability of peripheral immune cells ( 83 ). Invading macrophages secrete reactive oxygen species (ROS) and matrix metalloproteinases (MMP-1 and MMP-2) further degrading the BBB and perpetuating the cycle of immune cell migration and inflammation. Several pathways to cross the BBB have been described: (1) Entering the brain parenchyma through leaky capillaries in the circumventricular organs and choroid plexus, (2) Direct transportation into the CNS, (3) Binding to vagal afferents and entering the brain, and (4) Direct cellular trafficking ( 84 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 32,
+      "chunk_id": "a610be41-a4d0-4f46-aa80-389dda9a7335",
+      "cited_text": "The neurobiology of BBB permeability was first elucidated in animal models. Menard and colleagues found reduced expression of claudin-5, an endothelial cell tight junction protein, and abnormal blood vessel morphology in the nucleus accumbens promoted the passage of IL-6 across the BBB. The infiltration of peripheral IL-6 into the brain parenchyma led to the development of depression-like behaviors. Chronic administration of imipramine normalized claudin-5 mRNA expression in the nucleus accumbens and reversed depressive behaviors in stress susceptible mice ( 81 ). Similarly, confirmatory studies reported that the expression of claudin-5, occludin, and zo-1 were reduced in the frontal cortex and hippocampus of stress susceptible rats ( 85 ). These findings support that claudin-5 is the major gate keeper of the BBB. Treatment with lithium, haloperidol and chlorpromazine significantly increase levels of claudin-5 protein in mice brain microvascular endothelial cells suggesting that psychotropic efficacy might be in part due to improvements in BBB integrity ( 86 ) ( Figure 4 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 33,
+      "chunk_id": "b9d415d6-5fd4-49e7-9647-e062047297c0",
+      "cited_text": "Figure 4 Neuroinflammation and depression. Created with BioRender.com . 8. Gliosis The infiltrating peripheral immune cells release inflammatory cytokines and monocyte chemotactic protein-1 (MCP-1) inducing the migration of macrophages and monocytes into the CNS. Macrophages produce phosphodiesterase-4 (PDE4) leading to the production of pro-inflammatory cytokines ( 87 ). The proinflammatory cytokines and chemokines trigger gliosis, a neuro-immune response manifested by the proliferation and hypertrophy of glial cells (astrocytes, microglia, and oligodendrocytes) ( 88 ). Mounting evidence supports that gliosis is associated with increased levels of proinflammatory cytokines and reactive oxygen and nitrogen species (RONS) in subcortical limbic brain regions implicated in depression ( 89 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 34,
+      "chunk_id": "623c54a3-a532-49d4-ae60-ed975e616faa",
+      "cited_text": "M1 microglia induced astrocytic neurotoxicity is a critical factor contributing to depression. Astrocytes in the hippocampus are crucial for regulating glucocorticoid-mediated feedback to the HPA axis and maintaining cortisol tone. Glial fibrillary acidic protein (GFAP), an astrocytic structural intermediate filament protein, is commonly measured to distinguish astrocytic activity from other glial cells. Mice exposed to chronic daily social defeat expressed reduced GFAP in stress-related brain regions associated with depressive-like behaviors ( 95 ). Administering fluoxetine reversed the loss of GFAP-positive astrocytes and ameliorated depressive behaviors ( 96 ). Similarly, postmortem studies have confirmed a reduced density of GFAP-immunoreactive astrocytes in brain tissues of patients with a history of MDD or who have completed suicide compared to controls ( 97 ). The preliminary data support that astrocytic dysfunction is associated with depression and suicide. Furthermore, a retrospective study found increased GFAP concentrations in the CSF of patients with unipolar depression compared to controls, indicative of astroglia injury ( 98 ). Steinacker and colleagues found that serum GFAP levels, at a cut off 130 pg./ml, distinguished MDD from bipolar disorder and schizophrenia with a sensitivity and specificity of 87 and 70%, respectively ( 99 ). Therefore, serum GFAP levels might be a useful biomarker candidate to distinguish and monitor the severity of major depressive disorder."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 35,
+      "chunk_id": "fbe1b56a-0c2c-4137-a6d8-6f6b628efa72",
+      "cited_text": "9. Oxidative stress In addition to IL mediated inflammation, an imbalance between free radicals and antioxidants has been implicated in depression. The brain's high consumption of oxygen makes it particularly vulnerable to oxidative stress compared to other organs and tissues ( 100 ). Activated macrophages and microglia release ROS that disrupt cell membranes, cellular DNA, and protein synthesis ( 101 ). The high levels of ROS overwhelm the capacity of antioxidant enzymes and disturb redox homeostasis. In addition to the overproduction of ROS, reduced detoxification capacity accelerates cellular damage. Reduced plasma levels of antioxidants (vitamin E, zinc, coenzyme Q10, glutathione) and enzymes (xanthine oxidase and superoxide dismutase) are interrelated with worsening depressive symptoms ( 102 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 36,
+      "chunk_id": "3f532201-5c9a-4a76-96c0-003edc6c3cc8",
+      "cited_text": "Evidence of a pro-oxidative state has been validated in patients with depression. Studies have reported higher levels of oxidative stress byproducts and lower levels of antioxidant enzymes ( 103 ). Moreover, correlative studies have found a positive interrelation between oxidative stress by products and pro-inflammatory cytokines suggesting a bidirectional association with the progression of depression. Rybka and colleagues found higher concentrations of malondialdehyde and IL-6 and lower levels of glutathione peroxidase and erythrocyte superoxide dismutase (SOD-1) in depressed compared to non-depressed patients. The authors concluded that the oxidative inflammatory cytokine response represents a molecular pathway underpinning depression ( 104 ). Moreover, greater symptoms of depression are positively correlated with higher urinary levels of oxidatively damaged DNA and RNA products ( 105 ). Oxidative associated depression is also characterized by IgM-related autoimmune responses directed against neoepitopes from damaged lipids, proteins, and DNA. These autoimmune responses dysregulate key cellular functions and are thought to play a role in the neuroprogression of inflammation and depression ( 106 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 37,
+      "chunk_id": "03b60a6d-4934-400e-bf5e-e99d92f40f6d",
+      "cited_text": "Effective antidepressant treatment reverses the effects of oxidative damage. Khanzode and colleagues reported that SSRIs reduced serum levels of malondialdehyde and increased plasma ascorbic acid levels, which correlated with improvements on the Hamilton Depression Rating Scale ( 107 ). Brain Derived Neurotrophic Factor (BDNF) regulates the antioxidant gene transcription factor erythroid 2-related factor 2 (Nrf2) ( 108 ). Reduced BDNF inhibits Nrf2 transcription of antioxidant enzymes and increases susceptibility to depressive behaviors in animal models ( 109 ). Correspondingly, post-mortem studies have found decreased expression of Nrf2 in the prefrontal cortex of depressed compared to non-depressed patients ( 110 ). Administering nrf-2 activators, such as sulforaphane, reduces serum corticosterone, IL-6, and TNF-α, and subsequently, reverses depressive behaviors in mice ( 111 ). Therefore, increasing the antioxidant capacity is an effective strategy to reduce inflammation and ameliorate depression. A systematic review reported that diets rich in antioxidant vitamins (A, C, and E) and nutrients (beta carotene, selenium, copper, zinc) reduced the risk of developing depression by about 33% ( 112 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 38,
+      "chunk_id": "2a7c50bb-c6ac-49f9-bd13-245a6f5c11be",
+      "cited_text": "10. Reactive nitrogen species Nitrosative stress occurs when there is an abnormal increase in the level of nitric oxide (NO) produced by the inducible isoenzymes of NO synthase: neuronal, inducible, and endothelial ( 113 ). NO reacts rapidly with superoxide (O 2 − ) to produce peroxynitrite (ONOO − ), a potent ER stress oxidant inducing agent. ONOO − inhibits energy metabolism, damages DNA, alters cytoskeletal organization, and impairs cell signal transduction ( 114 ). ONOO − nitrates tyrosine residues on proteins, generating 3-nitrotyrosine (3-NT), a biomarker of NO-dependent nitrosative stress. Urine levels of 3-NT are higher in depressed compared to non-depressed patients, implying that nitrosative stress is a major contributor to cytokine induced depression ( 115 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 39,
+      "chunk_id": "71140746-dddb-4293-a53b-c866d1dde1c1",
+      "cited_text": "NO is synthesized from oxygen dependent l-arginine by nNOS in glial cells ( 116 ). NO is a second messenger with pleiotropic effects, and at excessive concentrations, overstimulates the NMDA receptor precipitating excitotoxicity ( 117 ). Narsapur and colleagues reported that treatment with methylene blue, a NO scavenger, improved depressive symptoms in patients resistant to lithium ( 118 ). Similarly, paroxetine inhibits nNOS and subsequently reduces serum levels of NO and improves depression ( 119 ). To maintain homeostasis, the enzyme nitric oxide reductase (NOR) inactivates and catalyzes NO to nitrous oxide (N 2 O). Preliminary evidence supports that inhaled N 2 O improves treatment-resistant depressive symptoms ( 120 ). Therefore, modulation of NO signaling is a potential therapeutic target for MDD. Nagele and colleagues found that inhaled N 2 O at a concentration of either 25% or 50% significantly reduced scores on the Hamilton Depression Rating Scale (HDRS) at week 2 in patients with treatment resistant depression. The antidepressant effects of N 2 O are mediated through antagonism of the metabotropic glutamatergic NMDA receptors ( 121 ). Similarly, preliminary findings in animal models support that inhalation of sub-anesthetic doses of xenon, a potent antiglutamatergic anesthetic, reduces the severity of depressive disorders ( 122 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 40,
+      "chunk_id": "01fe90e4-5c7b-42d8-a2d4-00943dd8073c",
+      "cited_text": "nNOS is differentially expressed throughout the brain in patients with MDD. Oliveira and colleagues found increased nNOS CA1 hippocampal immunoreactivity whereas Bernstein and colleagues found reduced nNOS locus coeruleus immunoreactivity in postmortem samples of depressed patients ( 123 ). The data suggest that an imbalance in nNOS activity is associated with depression. Preclinical work supports that administration of nNOS inhibitors, such as 7-nitroindole, reduces depressive-like behaviors in obese mice ( 124 ). Moreover, Zhou and colleagues found that mice exposed to chronic stress exhibited behavioral despair, which correlated with nNOS overexpression and impaired neurogenesis in the hippocampus. Administering inhibitors of nNOS reversed the effects of chronic stress and increased neurogenesis ( 125 ). The data suggest that inhibition of nNOS is a promising novel antidepressant target."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 41,
+      "chunk_id": "69411216-3656-46fc-afef-6c55214e6acd",
+      "cited_text": "11. Neurotransmitters Pro-inflammatory cytokines reduce the bioavailability of neurotransmitters critical for synaptic communication ( 61 ). Pro-inflammatory cytokines decrease monoamine availability through induction of mitogen activated protein kinase (MAPK) signaling, depletion of the cofactor Tetrahydrobiopterin (BH4), and activation of indolamine 2,3 dioxygenase (IDO). Activation of MAPK increases the expression of reuptake pumps for serotonin, norepinephrine, and dopamine, subsequently decreasing the availability of monoamines at the synaptic cleft ( 126 ). Inflammatory cytokines also increase the utilization of BH4, a cofactor necessary for nNOS to produce NO. Decreased availability of BH4, a cofactor for the rate limiting enzymes tryptophan hydroxylase and tyrosine hydroxylase, reduces the synthesis of dopamine and serotonin ( 127 ). In addition, IDO metabolizes tryptophan, an amino acid precursor to serotonin, thus depleting the availability of serotonin ( 128 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 42,
+      "chunk_id": "f3ae1668-9eab-460a-9b16-9b8a4eece9f4",
+      "cited_text": "11.1. Quinolinic acid Activated microglia upregulate IL-18, which increases glycogen synthase kinase (GSK-3β) and IFNγ-dependent IDO expression in glial cells ( 129 ). IDO catabolizes tryptophan, a serotonin precursor, to kynurenine. Kynurenine is further converted to either kynurenic acid (KA) or quinolinic acid (QUIN) in astrocytes or microglia, respectively ( 130 ). QUIN has neurotoxic effects, and at high concentrations, overstimulates the NMDA receptor resulting in glutamatergic excitotoxicity ( 131 ). Moreover, QUIN increases the release and blocks the reuptake of glutamate in astrocytes, thus increasing glutamatergic extracellular concentrations ( 132 ). Bay-Richter and colleagues found increased CSF levels of QUIN and decreased levels of KA in suicide attempters. As expected, lower KA levels correlated with severe depressive symptoms and higher IL-6 levels suggesting dysregulation of the kynurenine pathway increases the risk for suicidality ( 133 ). QUIN induces neurotoxicity primarily in the striatum, the pallidal formation and the hippocampus ( 134 ). This is consistent with morphological and functional findings demonstrating decreased grey matter in the frontotemporal area and reduced connectivity between brain regions linked to reward processing ( 135 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 43,
+      "chunk_id": "0a548a37-2b8e-4341-b11a-18c997abffaa",
+      "cited_text": "Meta-analyses have confirmed elevated plasma levels of QUIN in depressed patients compared to non-depressed patients ( 136 ). Similarly, post-mortem studies have reported elevated GSK-3β mRNA levels in the hippocampus of patients with major depression. Treatment with GSK-3β inhibitors reduces the production of QUIN and subsequently alleviates depressive, anxious, and aggressive behaviors in animal models ( 137 ). Moreover, Verdonk and colleagues reported that decreases in QUIN after a ketamine infusion strongly predicted improvements in MADRS scores in patients with treatment resistant depression ( 138 ). The data support that QUIN mediates inflammatory neurotoxicity and disrupts neural circuitry in depression."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 44,
+      "chunk_id": "32b9d8a2-729d-4494-bac3-449626286573",
+      "cited_text": "Neuroinflammatory induced synaptic loss and functional connectivity deficits are considered a final common pathway for depression. The synaptic vesicle glycoprotein 2A (SV2A), a membrane protein expressed primarily in GABAergic containing neurons, is a proxy for estimating synaptic density. Greater symptoms of depression are associated with reduced radioligand binding to SV2A in the dorsolateral prefrontal cortex, anterior cingulate cortex, and hippocampal regions ( 141 ). Furthermore, the severity of depression is inversely correlated with neuronal SV2A density and reduced GABAergic inhibitory neurotransmission ( 142 ). Garcia-Oscos and colleagues found that administration of IL-6 to cortical rat slice preparations decreased GABAergic inhibition shifting the balance to glutamatergic central hyperexcitability ( 143 ). Altered cortical inhibition is implicated in depressive disorders."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 45,
+      "chunk_id": "8b938608-1684-4a1e-9e80-5718b87e30bc",
+      "cited_text": "Neuronal loss of SV2A results in a global imbalance between glutamatergic excitation and GABAergic inhibition. GABAergic neurons constitute 15 to 25% of the total neuronal population and reduced densities in the prefrontal cortices of mice is associated with major depression ( 144 ). Specifically, reduced dendritic inhibition from somatostatin expressing GABAergic interneurons is linked to glutamatergic overexcitability and treatment resistant major depressive disorder. Furthermore, proton magnetic resonance spectroscopy shows reductions of GABA in the occipital cortex, anterior cingulate, and prefrontal cortex in patients with treatment resistant depression ( 145 ). Confirmatory post-mortem studies in depressed patients have found reduced somatostatin gene expression in the subgenual anterior cingulate cortex ( 146 ). Somatostatin regulates ACTH secretion and loss of somatostatin-expressing interneurons increases glucocorticoid signaling and glutamate neurotransmission in the hippocampus ( 147 ). Synchronization of the excitatory to inhibitory (E/I) ratio is important for balancing the signal-to-noise ratio in neural circuits, and reduced inhibition leads to noisier circuits and less efficient information processing ( 148 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 46,
+      "chunk_id": "692d971c-a474-4098-bfc8-ebcefca73ec0",
+      "cited_text": "Neuronal circuits are composed of a combination of excitatory and inhibitory neurons. Most neurons are excitatory, and their function is to propagate depolarizing electrical signals to activate downstream neurons. Alternatively, inhibitory neurons hyperpolarize neurons and constrain excitatory neurotransmission ( 149 ). Excitatory and inhibitory neurotransmission is critical for regulating the transmission of information between brain areas that control behavior, thought, and emotion. An imbalance between cortical E/I neurotransmission leads to asynchronous and irregular network functioning related to depression. Resting-state functional magnetic resonance imaging has demonstrated reduced functional connectivity between the salience network and right and middle inferior temporal gyrus in depressed patients compared to non-depressed patients. The salience network is important for regulating emotion and cognition, and functional deficits correlate with impairments of cognition and emotion regulation in depression ( 150 ). Newer treatments are focusing on restoring the glutamate and GABAergic neurotransmission balance ( 151 ). SV2A antidepressant ligand treatments are currently under development to restore the GABAergic tone ( 152 ). Similarly, drug discovery is focusing on developing differentiated Kv7 potassium channel openers that generate a hyperpolarizing M-current and reduce hyperexcitability ( 153 ) ( Table 1 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 47,
+      "chunk_id": "a2beea13-ce4d-463c-bc6d-789beea711bb",
+      "cited_text": "These findings have led to an increasing amount of research on the potential role of COX-2 inhibitors in the treatment of depression ( 161 ). Administering celecoxib, a COX-2 inhibitor, reverses the effects of chronic unpredictable stress and reduces COX-2 expression in a dose-dependent manner ( 162 ). A randomized, double-blind, placebo-controlled trial found that the addition of celecoxib to sertraline over 4 weeks improved response and remission rates suggesting a synergistic relationship between celecoxib and sertraline ( 163 ). Similarly, Kohler and colleagues found that patients prescribed celecoxib compared to placebo were 7 times more likely to respond to an antidepressant with no increased risks of GI or CV effects ( 155 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 48,
+      "chunk_id": "bf123c1a-e069-4989-b890-99f7138338f8",
+      "cited_text": "Clinical studies have validated the relationship between omega-3 fatty acids and depression. Chang and colleagues found that depressed patients with hepatitis C treated with IFN- α had lower serum EPA levels and higher scores on neurotoxicity rating scale (NRS) for somatic symptoms compared to non-depressed patients ( 166 ). Pretreatment with EPA may reduce the risk of developing depression in patients with hepatitis C treated with INF- α ( 167 ). A dose finding study comparing 1 g, 2 g, or 4 g of omega-fatty acid capsules with a 4:1 ratio of EPA:DPA reported that high-doses (4 g/per day) were required for antidepressant efficacy in overweight or obese patients with inflammation ( 156 ). Overall, the data indicate that high doses of EPA are required to achieve anti-depressant efficacy."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 49,
+      "chunk_id": "72c377f5-69a4-4243-817b-84e3a6a6e2ff",
+      "cited_text": "14. Transforming growth factor beta (TGF- β) TGF-β is a multifunctional set of pleiotropic cytokines that control cell proliferation, differentiation, and motility of neural cells. Canonical TGF-β signaling exerts anti-inflammatory neuroprotection and influences memory formation and synaptic plasticity ( 176 ). TGF-β exists in three isoforms, of which TGFB 1 is the most widely studied in depression. TGFβ 1 binds to the TGF beta receptor 1 (TGFBR1) on microglial cells and inhibits the production and release of cytokines, chemokines, adhesion molecules, and ROS through activation of p38 MAPK and Akt phosphorylation ( 176 ). Silencing the TGFBR1 in microglia abolishes the neuroprotective and anti-inflammatory properties of TGF-β1 in animal models. Moreover, a study found that inhibiting p38 MAPK prevented TGF-β1 from inhibiting microglial activation and 1-methyl-4-phenylpyridinium (MPP + )-induced dopaminergic neuronal toxicity. The preclinical data suggest that impaired TGFβ 1 signaling increases microglial activation and inflammation in depression ( 177 ). Moreover, a growing body of research suggests that the antidepressant effects underlying r-ketamine are dependent on microglial TGFβ 1 . Zhang and colleagues reported that administering neutralizing antibodies to TGF-β1 blocked the antidepressant effects of ( R )-ketamine in chronic social defeat stress mouse models ( 178 ). Further supporting the immunoregulatory role of TGFβ, pre-clinical research has found that inhalation of recombinant TGF-β1 elicits neurogenesis and reduces depressive behaviors in chronic social defeat stress (CSDS) models ( 179 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 50,
+      "chunk_id": "b4b53053-0af4-4824-8a8c-98ed5c8b0d7b",
+      "cited_text": "More recent developments have focused on understanding the clinical application of TGFβ 1 in depression. Studies have not shown a consistent relationship between plasma levels of TGFβ 1 and depression, nonetheless, TGFβ 1 appears to regulate inflammatory processes underlying MDD. Preliminary evidence supports that childhood maltreatment mediates a higher concentration of TGFβ 1 in adults with major depressive disorder suggesting an epigenetic role for TGFβ 1 in stress related disorders ( 180 ). Caraci and colleagues reported that TGF-β1 plasma levels were reduced in patients with major depression and correlated with depression severity and treatment resistance. Administering sertraline and venlafaxine increased serum levels of TGF-β1 and reduced depression ( 181 ). In contrast, despite a response, Rush and colleagues found that ECT did not normalize reduced levels of TGF-β in patients with melancholic depression ( 182 ). Larger and well-designed studies are needed to determine the prognostic and therapeutic potential of TGF-B1 in depression."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 51,
+      "chunk_id": "2312028f-30bd-4f1f-9bd4-7140aee289b9",
+      "cited_text": "15. Neurotrophic factors Neurotrophic factors are key molecules that play important functions in the regulation of immune cell activation and neuro-survival. The primary neurotrophic factors (BDNF, NGF, and NT) reduce neuroinflammation through activation of specific tyrosine kinase receptors (TrkA TrkB, TrkC) and downstream signaling of the PKC pathway, Ras/MAPK pathway, and PI3 pathway resulting in neuronal remodeling and formation of novel synapses ( 183 ). The activation of these multiple signaling cascades results in neuronal remodeling and adaptive circuitry functioning countering inflammation mediated neurotoxicity ( 184 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 52,
+      "chunk_id": "71d8f778-3e4d-4057-ac90-a24c079bcb28",
+      "cited_text": "Table 2 <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Anti-Inflammatory Mediators",
+            "Anti-inflammatory Role",
+            "Emerging therapeutics"
+          ],
+          [
+            "TGF-β1 (",
+            "TGF-β1 promotes neurogenesis and plasticity",
+            "Intranasal administration of recombinant TGF-β1"
+          ],
+          [
+            "Superoxide dismutase (",
+            "Superoxide dismutase is an antioxidant enzyme that catalyzes the dismutation of superoxide radicals to either molecular oxygen or hydrogen peroxide.",
+            "Antioxidant enzyme mimetics"
+          ],
+          [
+            "Nrf2–ARE signaling (",
+            "Nrf2–ARE signaling regulates the expression of genes that encode for proteins involved in antioxidant defense and detoxification.",
+            "Nrf2 activators"
+          ],
+          [
+            "PI3K-AKT pathway (",
+            "Regulates inflammation by upregulating key anti-inflammatory cytokines (IL-10) and inhibiting proinflammatory cytokines",
+            "Flavanone modification of PI3K-AKT signaling"
+          ],
+          [
+            "SV2A (",
+            "SV2A is a membrane bound protein that induces GABA neurotransmitter release and restores the E/I imbalance",
+            "SV2A receptor ligands"
+          ],
+          [
+            "K",
+            "K",
+            "Kv7.2–7.5 potassium channel agonists."
+          ],
+          [
+            "Claudin-5 (",
+            "Claudin-5 is a critical tight junction protein in the blood brain barrier",
+            "Antidepressants that restore claudin-5 expression."
+          ],
+          [
+            "Pro-resolving mediators (",
+            "Pro-resolving mediators are enzymatically derived from essential fatty acids and serve as a novel class of immunoresolvents.",
+            "EPA supplementation"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 53,
+      "chunk_id": "26ffebf3-d0c2-47ee-96a6-9a2213d386a0",
+      "cited_text": "Stress induced hyperactivation of immunological processes represents a distinct pathway underlying depression. Innate and adaptive immune responses compromise the integrity of the blood brain barrier propagating bidirectional inflammatory signals between the periphery and central nervous system ( 4 ). Neuroinflammation, defined as activation of the central innate immune system, results in a depressive phenotype manifested with severe symptomatology and greater morbidity and mortality ( 5 ). A large body of evidence supports a positive association between higher serum and cerebrospinal fluid (CSF) concentrations of inflammatory cytokines, depression severity, and treatment resistance ( 6 ). Normalizing immune signaling, cytokine expression, and the nitro-oxidative balance reduces the severity of depression ( 7 ). The precise mechanistic pathways linking inflammation and depression remains to be elucidated, however, a plausible explanation is the disruption of neurotransmitters and neural networks distinct to depression."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 54,
+      "chunk_id": "e381e537-8fe9-4dbf-9eeb-52e501e925e7",
+      "cited_text": "1. Introduction Depression is quickly becoming a public health crisis despite advances in diagnostics and therapeutics. At the height of the COVID-19 pandemic, the prevalence of depression tripled from 10 to 30% in the U.S. ( 1 ). The sharp rise in depression has been attributed to chronic stress stemming from social isolation and global economic uncertainty amid the largest land war in Europe since World War Two ( 2 ). Moreover, COVID-19 infection itself triggers an inflammatory cascade leaving the population primed for the development of neuroinflammation by an interplay between physiologic and psychological stress. Persistent stress exposure particularly among susceptible individuals with adverse childhood experiences induces chronic low-grade inflammation and increases the risk for emotional disturbances. Several lines of evidence support a link between chronic stress, low-grade inflammation, and depressive symptoms ( 3 ). Thus far, the evidence has been observational in nature and does not necessarily establish causality."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 55,
+      "chunk_id": "22ef7113-4bf4-4ad4-9c4c-77874279554d",
+      "cited_text": "Neurotrophic factors and downstream signaling effects play a critical role in synaptogenesis and plasticity. Therefore, modulating neurotrophic cascade signaling is an effective strategy to ameliorate symptoms of depression rapidly and effectively. As such, innovative treatments to boost neurotrophic factors have been developed to counteract stress and inflammation. To date, drug discovery has primarily focused on indirectly boosting endogenous neurotrophic factors by antagonizing N-methyl-D-aspartate (NMDA) or potentiating alpha-amino-3-hydroxy-5-methyl-4-isoxazole propionic acid (AMPA) ( 185 , 186 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 56,
+      "chunk_id": "dd9052f0-de4c-4128-8db3-a0082f0ae836",
+      "cited_text": "12.2. Omega-3 fatty acids Omega-3 fatty acids, specifically, eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA), have been studied in depression. EPA and DHA ameliorate inflammation by inhibiting leukocyte chemotaxis, adhesion molecule expression, and the production of inflammatory cytokines and prostaglandins ( 164 ). The anti-inflammatory effects are mediated by the production of a distinct class of metabolites known as specialized pro-resolving mediators. Intracranial injection of specialized pro-resolving mediators in mice exposed to chronic unpredictable stress or LPS inhibits astrocyte and microglia activation, reduces the expression of IL-1β and TNF-α in the hippocampus, and reduces the degradation of synapsin ( 165 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 57,
+      "chunk_id": "0e8734ae-db02-401a-b783-2578e61e8134",
+      "cited_text": "Direct administration of exogenous neurotrophic factors has been limited by pharmacokinetic factors as well as safety and efficacy concerns. Exogenous administration of neurotrophic factors is limited by blood–brain-barrier (BBB) permeability, poor half-life, and rapid degradation ( 183 ). Moreover, the preliminary data has been inconsistent as neurotrophic factors exert multiple pleiotropic off-target effects potentially interfering with restoration of synaptogenesis. To overcome these limitations, low molecular weight dimeric dipeptides that mimic BDNF loop 4 have been designed to specifically activate the tyrosine kinase B receptor. Two BDNF mimickers currently under investigation are dipeptide N -monosuccinyl-L-seryl-L-lysine and 7,8-Dihydroxyflavone ( 187 ). Novel therapeutics specific to the neurotrophic downstream signaling cascade effects are currently under development for depression ( Table 2 )."
+    },
+    {
+      "source_id": "1da951b9-4ccd-4928-95df-c4b6480ecbcb",
+      "citation_number": 58,
+      "chunk_id": "bd3fe7f3-1e96-4bde-b9ac-2543ffaf4334",
+      "cited_text": "Table 1 <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Inflammatory mediators",
+            "Inflammatory role",
+            "Emerging therapeutics"
+          ],
+          [
+            "HPA-axis (",
+            "Overproduction of glucocorticoids",
+            "Vasopressin 1 b receptor antagonists Cortisol lowering agents"
+          ],
+          [
+            "CRP (",
+            "CRP is an acute-phase inflammatory protein that activates the complement system",
+            "CRP blockers"
+          ],
+          [
+            "NF-κB (",
+            "NFκB controls the transcription of DNA and cytokines and is a central regulator of the",
+            "NF-κB signaling inhibitors"
+          ],
+          [
+            "IFN",
+            "IFN",
+            "IFN"
+          ],
+          [
+            "TNF-α (",
+            "TNF-α directly induces cellular apoptosis and the release of DAMPs amplifying the release of proinflammatory cytokines.",
+            "Monoclonal antibodies to TNF-α"
+          ],
+          [
+            "IL-1β (",
+            "IL-1β increases the release of TNF-α and IL-6",
+            "IL-1β receptor antagonists"
+          ],
+          [
+            "IL-2 (",
+            "IL-2 differentiates Th1 and Th2 effector cells",
+            "IL-2 antibodies"
+          ],
+          [
+            "IL-6 (",
+            "IL-6 increases the production of acute phase proteins and neutrophils and differentiates B an T cell proliferation",
+            "Anti-IL-6 receptor antibodies"
+          ],
+          [
+            "IL-12 (",
+            "IL-12 promotes T-cell proliferation and increases the production of",
+            "IL-12 monoclonal antibodies"
+          ],
+          [
+            "IL-17 (",
+            "IL-17 activates astrocytes, microglia, and endothelial cells to release cytokines and chemokines.",
+            "IL-17 monoclonal antibodies"
+          ],
+          [
+            "IL-23 (",
+            "IL-23 stimulates the development and differentiation of Th17 cells",
+            "IL-23 monoclonal antibodies"
+          ],
+          [
+            "PDE-4 (",
+            "PDE-4 hydrolyzes and inactivates intracellular cAMP, which is a second messenger that suppresses the production of pro-inflammatory cytokines",
+            "PDE-4 inhibitors"
+          ],
+          [
+            "MMP-1 and MMP-2 (",
+            "MMP-1 and MMP-2 degrade components of the blood brain barrier",
+            "Tissue inhibitors of the metalloproteinases 1–4"
+          ],
+          [
+            "MCP-1 (",
+            "MCP-1 is a chemokine that regulates migration and infiltration of monocytes/macrophages into the CNS",
+            "Monoclonal antibody to MCP-1"
+          ],
+          [
+            "CXCL10 (",
+            "CXCL10 promotes monocytes, macrophages, T-cell, and NK cell chemotaxis",
+            "Anti-CXCL10 monoclonal antibody therapy"
+          ],
+          [
+            "ROS (",
+            "ROS disrupt cell membranes, cellular DNA, and protein synthesis",
+            "Increasing the total antioxidant capacity"
+          ],
+          [
+            "RNS (",
+            "NO is a second messenger with pleiotropic effects, and at excessive concentrations overstimulates the NMDA receptor precipitating excitotoxicity",
+            "NO scavengers"
+          ],
+          [
+            "nNOS (",
+            "nNOS synthesizes",
+            "nNOS inhibitors"
+          ],
+          [
+            "TLR-4 (",
+            "TLR-4 is a PRR that activates the transcription factor NF-κB",
+            "TLR-4 antagonists"
+          ],
+          [
+            "Gal-3",
+            "Gal-3 induces",
+            "Gal-3 inhibitors"
+          ],
+          [
+            "HSP70 (",
+            "HSP70 helps client proteins fold correctly and are pivotal to maintaining cellular integrity during stress",
+            "Exogenous HSP70 administration"
+          ],
+          [
+            "NLRP3 inflammasome (",
+            "NLRP3 mediates proteolytic cleave of procaspase-1 leading to activation of caspase 1, IL-1β and IL-18",
+            "Inhibitors of the NLRP3 inflammasome components"
+          ],
+          [
+            "GSK-3 β (",
+            "GSK-3 β promotes IFN-γ dependent IDO enzyme expression",
+            "Selective GSK-3 β inhibitors"
+          ],
+          [
+            "IDO (",
+            "IDO catabolizes tryptophan to kynurenine and QUIN, which has potent neurotoxic effects.",
+            "IDO enzyme inhibitors"
+          ],
+          [
+            "QUIN (",
+            "Overstimulates the NMDA receptor resulting in glutamatergic excitotoxicity",
+            "GSK-3β inhibitors"
+          ],
+          [
+            "COX-2 (",
+            "COX-2 increases PGE-2 resulting in glutamatergic excitability, stimulation of CRF, and the release of pro-inflammatory cytokines",
+            "COX-2 inhibitors"
+          ],
+          [
+            "Proteoglycans (",
+            "Reactive astrocytes produce inhibitory factors, such as proteoglycans, which limit the regrowth and formation of new synapses.",
+            "Enzymes that cleave the proteoglycan polysaccharide chains."
+          ],
+          [
+            "M1 Microglia (",
+            "M1 Microglia activate the central innate immune system",
+            "Inhibitors of M1 polarization, such as, minocycline EPA, and simvastatin"
+          ]
+        ]
+      }
+    }
+  ]
+}

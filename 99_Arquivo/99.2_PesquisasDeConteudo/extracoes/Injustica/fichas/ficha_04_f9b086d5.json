@@ -1,0 +1,312 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Titova OE, Baron JA, Michaëlsson K, Larsson SC [1, 2].\n- **Exact Full Title:** Anger frequency and risk of cardiovascular morbidity and mortality [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Eur Heart J Open*. 2022 Aug 6;2(4):oeac050. doi: 10.1093/ehjopen/oeac050; PMCID: PMC9472789; PMID: 36117950; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9472789/ [1, 3, 4]. (Electronic article identifier `oeac050`; traditional page numbers `[Not reported in source]`).\n- **Study Design:** Population-based prospective longitudinal cohort study (human observational cohort) [4-6].\n- **Population / Sample:** 47,077 Swedish adults (21,442 women and 25,635 men) from the SIMPLER infrastructure (Cohort of Swedish Men [COSM] and Swedish Mammography Cohort [SMC]), aged 56–94 years (mean baseline age 70.0 years, SD 8.1), without a prior diagnosis of the specific cardiovascular disease (CVD) outcome under analysis at baseline (1 January 2009), followed for up to 9 years through 31 December 2017 [4, 5, 7, 8].\n\n---\n\n### A. Empirical Measurements & Own Findings\n*Note: This source investigates **self-reported frequency of strong anger** rather than perceived injustice directly [4, 9].*\n\n- **Exposure Assessment:** Frequency of strong anger was assessed in 2008–2009 using a single structured questionnaire item without a specified time frame: *\"How often do you feel strong anger?\"*, with options for times per day/week, \"never,\" or \"seldom\" [9]. For Cox proportional hazards regression, exposure was dichotomized into experiencing strong anger **at least once a week** (\\\\(n = 4,266\\\\); 9% of cohort) versus **never/seldom** (\\\\(n = 42,811\\\\)) [8-11].\n- **Covariates & Cardiometabolic Risk Factors:** Assessed via 2008–2009 questionnaires and national registries, including age (underlying time scale), sex (stratification variable), education, employment status, cigarette smoking, alcohol consumption, walking/bicycling, exercise, body mass index (BMI), and history of hypercholesterolaemia, depression, hypertension, and diabetes (ascertained via ICD-8/9/10 codes, self-report, glucose-lowering prescriptions in the Swedish Prescribed Drug Register, and the National Diabetes Register) [9, 10].\n- **Outcomes & Registry Linkage:** Incident CVD events and mortality were ascertained via linkage to the Swedish National Patient Register and Cause of Death Register using ICD-10 codes: acute myocardial infarction (MI: I21), heart failure (HF: I50, I11.0), atrial fibrillation (AF: I48), aortic valve stenosis (AVS: I35.0, I35.2), abdominal aortic aneurysm (AAA: I71.3, I71.4), and CVD mortality (I00–I99, primary cause of death) [7].\n- **Baseline Characteristics:** Participants reporting strong anger at least once a week had a higher prevalence of a history of depression (17.3% vs. 7.5%) and were slightly younger (mean 67.9 vs. 70.2 years), with modest differences in education (>12 years: 26.1% vs. 20.8%), employment (33.4% vs. 26.1%), smoking, alcohol intake, BMI, physical activity, diabetes (11.8% vs. 10.7%), and hypercholesterolaemia (27.0% vs. 25.2%) [8, 11].\n- **Significant Positive Associations (Multivariable Cox Models, ≥1/week vs. never/seldom):**\n  - **Heart failure (HF):** 19% higher risk (HR = 1.19; 95% CI, 1.04–1.37; 2,640 incident HF events across 377,406 person-years) [12, 13].\n  - **Atrial fibrillation (AF):** 16% higher risk (HR = 1.16; 95% CI, 1.06–1.28) [12, 13].\n  - **CVD mortality:** 23% higher risk (HR = 1.23; 95% CI, 1.09–1.40) [12, 13]. In a sensitivity analysis excluding participants with any baseline CVD (\\\\(n = 39,452\\\\); 1,811 cases), the association remained significant (multivariable HR = 1.28; 95% CI, 1.08–1.53) [14].\n- **Significant Effect Modifications (Interactions):**\n  - **Sex × Anger on HF:** Statistically significant interaction (\\\\(P = 0.04\\\\), basic model); multivariable analyses showed a significant association in **men** (HR = 1.30; 95% CI, 1.10–1.54) and a **null association in women** (HR = 1.02; 95% CI, 0.81–1.29) [15].\n  - **Diabetes History × Anger on HF:** Statistically significant interaction (\\\\(P = 0.048\\\\), basic model); the association was more pronounced in participants with a **history of diabetes** (multivariable HR = 1.39; 95% CI, 1.06–1.84) than in those without diabetes [15].\n- **Non-Significant / Null Findings:**\n  - No independent association was found between anger frequency and **MI**, **AVS**, or **AAA** [12, 13].\n  - No significant interactions were observed between strong anger and **age** (\\\\(P > 0.60\\\\), basic model), **BMI**, **hypertension**, or **hypercholesterolaemia** (\\\\(P > 0.10\\\\), basic model) for any CVD outcome [15].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Acute vs. Chronic Cardiovascular Risk (Human Observational Studies & Meta-Analyses):**\n  - Anxiety, depression, and chronic psychosocial stress are linked to increased CVD risk (Emdin et al., 2016; Nicholson et al., 2006; Öhlin et al., 2004) [16, 17].\n  - A meta-analysis of 9 case-crossover studies (Mostofsky et al., 2014) reported increased risk of MI, acute coronary syndromes, stroke, and ventricular arrhythmia within 2 hours following anger outbursts [16, 17].\n  - Long-term cohort findings are mixed: positive associations were cited for total CVD (Tezuka et al., 2020), AF in men (Eaker et al., 2004), coronary heart disease (Kawachi et al., 1996; Williams et al., 2000), HF in men with high trait anger (26% higher risk in 13,171 US adults, null in women; Kucharska-Newton et al., 2014), and CVD mortality (17% higher risk over 20 years in 17,352 men; Trudel-Fitzgerald et al., 2021) [16-19]. Conversely, null associations were reported in MESA for HF (Ogilvie et al., 2016) and AF (Garg et al., 2019), a meta-analysis on AF (Fu et al., 2020), and for MI (Kawachi et al., 1996; Stürmer et al., 2006) [16-21]. Moderate \"anger-out\" expression was associated with reduced non-fatal MI risk in 23,522 male health professionals (Eng et al., 2003), whereas other cohorts linked hostility/anger to elevated acute MI risk (Everson et al., 1997; Chang et al., 2002) [16, 17, 20, 21].\n- **Conceptual Distinctions (Smith et al., 2004; Spielberger et al., 1995):**\n  - **Hostility** is defined as a cognitive characteristic involving a negative aggressive attitude toward others (denigration, enmity, ill will) [20, 21]. **Anger** is a negative emotion of varying intensity (and as a trait, the tendency to experience frequent episodes), while **aggression** is verbal and physical attacking or destructive behavior [20, 21]. Anger expression is further distinguished into **anger-in** (suppression directed inward) and **anger-out** (outward expression toward others) [22, 23].\n- **Sex Differences & Diabetes Comorbidity:**\n  - Stronger CVD associations in men (Davidson & Hall, 1995; Doster et al., 2009; Chida & Steptoe, 2009) may reflect sex differences in anger expression, coping styles, sex hormones in the cardiovascular system (dos Santos et al., 2014), lifestyle, and comorbidities [21, 24].\n  - Diabetes is associated with higher prevalence of anxiety and depression (Roy & Lloyd, 2012; Khuwaja et al., 2010), mood changes linked to blood glucose fluctuations/glycemic variability (Gonder-Frederick et al., 1989; Penckofer et al., 2012), and anger/hostility accompanying depression; relationships with psychosocial factors are likely bidirectional (Mezuk et al., 2008; Hackett & Steptoe, 2016), and prediabetes/diabetes carry high HF prevalence (Lehrke & Marx, 2017) [23, 24].\n- **Neuroendocrine, Autonomic & Inflammatory Pathways:**\n  - Psychosocial stress activates the sympathetic–adrenal–medullary (SAM) system and hypothalamic–pituitary–adrenal (HPA) cortical axis, releasing adrenaline, noradrenaline, and cortisol and elevating heart rate and blood pressure (Ulrich-Lai & Herman, 2009) [23, 25].\n  - Anger and fear exhibit distinct biological profiles, with anger and hostility linked to elevated cortisol (Moons et al., 2010) [23, 25]. Elevated cortisol is associated with metabolic syndrome components (Fraser et al., 1999), AF (Mendelian randomization; Larsson et al., 2021), CVD morbidity (Crawford et al., 2019), and CVD mortality (Vogelzangs et al., 2010) [23, 25]. Inflammation and unfavorable lifestyle behaviors are also cited as potential mediating pathways [25].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Empirically operationalized as the self-reported frequency of experiencing \"strong anger\" (at least once a week vs. never/seldom) [9, 10]. In the Discussion, anger is defined as a negative emotion of varying intensity—and as a personality trait, the tendency to experience frequent episodes—distinct from hostility (cognitive attitude of denigration, enmity, and ill will) and aggression (verbal/physical attacking and destructive behavior) [20].\n- **2. Associated or Derived Emotions:** Irritability and anger can emerge as consequences of acute or chronic stress, and anger and hostility frequently accompany depression (including in patients with diabetes) [24, 25]. Empirically, participants with frequent strong anger had more than twice the baseline prevalence of a history of depression compared with those who never/seldom experienced strong anger (17.3% vs. 7.5%) [8, 11]. Anxiety and fear are also referenced in the cited literature [16, 24, 25].\n- **7. Compensatory Behavioral Patterns:** The Discussion distinguishes **anger-in** (suppressing anger and directing it toward oneself) from **anger-out** (outwardly expressive behavior directed toward others), as well as verbal/physical aggression [20, 22]. Unfavorable lifestyle and behavioral choices are cited as a potential pathway linking anger to CVD [25].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Cited mechanisms involve stress-induced release of **adrenaline**, **noradrenaline**, and **cortisol** [25]. **Sex hormones** are cited as potential modifiers of cardiovascular risk in sex-specific HF associations, and **blood glucose** fluctuations in insulin-dependent diabetes are noted to relate to mood changes [24].\n- **14. Systemic Physiological Responses:** Cited physiological responses to stress and anger include increased **heart rate**, elevated **blood pressure**, **inflammation**, and **metabolic syndrome** components [25]. Empirically, frequent strong anger was prospectively associated with increased incidence of **heart failure**, **atrial fibrillation**, and **CVD mortality** [12, 13].\n- **15. Stress Axes Activation (HPA & SAM):** The Discussion states that psychosocial stress activates both the **sympathetic–adrenal–medullary (SAM) system** and the **hypothalamic–pituitary–adrenal (HPA) cortical axis**, driving catecholamine and cortisol release alongside heart rate and blood pressure elevation, and notes prior links between anger/hostility and elevated cortisol levels [25].\n- **20. Integrative Psychophysiological Loop:** The Discussion outlines bidirectional and multi-pathway interactions: acute or chronic stress and blood glucose variability can provoke irritability, anger, and mood changes, while psychosocial factors/anger may reciprocally increase diabetes risk and activate SAM/HPA stress axes, inflammation, and unfavorable lifestyle behaviors that contribute to CVD morbidity and mortality [24, 25].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Empirically, frequent strong anger (≥1/week) was associated with **heart failure** (HR 1.19; stronger in men [HR 1.30] and individuals with diabetes [HR 1.39]), **atrial fibrillation** (HR 1.16), and **CVD mortality** (HR 1.23; sensitivity HR 1.28), with null associations for **myocardial infarction**, **aortic valve stenosis**, and **abdominal aortic aneurysm**, and higher baseline **depression** prevalence (17.3% vs. 7.5%) [8, 11-15]. Secondary literature links **plasma and urinary cortisol** to anger/hostility, metabolic syndrome, AF, CVD morbidity, and CVD mortality [23, 25].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Unmeasured pharmacological treatments:** Medications used to treat metabolic conditions were not accounted for and could influence both anger expression and CVD risk [22].\n2. **Single-item anger assessment:** Measuring anger with a single question (without a specified time period) prevented distinguishing between \"anger-in\" and \"anger-out\" behaviors [9, 22].\n3. **Absence of baseline clinical diagnostic testing:** Although prevalent CVDs were excluded via ICD codes, participants did not undergo baseline clinical diagnostic investigations, so undiagnosed pre-existing CVD cannot be excluded [22].\n4. **Multiple interaction testing:** Several interaction analyses were performed across multiple outcomes, meaning observed interactions (sex, diabetes) could represent chance findings [22].\n5. **Limited ethnic generalizability:** The cohort comprised mainly northern European men and women, limiting generalizability to other ethnic populations [22].\n6. **Observational design:** Residual and unmeasured confounding cannot be ruled out [22].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 3, 4, 5, 6, 8, 9, 10, 11, 12, 16, 17, 18, 19`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Injustice\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "3feb123c-dc1c-42c0-a8e3-aadd1949efe7",
+  "sources_used": [
+    "f9b086d5-177e-4605-8621-cf8075b1bc17"
+  ],
+  "citations": {
+    "1": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "2": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "3": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "4": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "5": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "6": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "7": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "8": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "9": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "10": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "11": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "12": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "13": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "14": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "15": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "16": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "17": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "18": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "19": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "20": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "21": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "22": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "23": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "24": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+    "25": "f9b086d5-177e-4605-8621-cf8075b1bc17"
+  },
+  "references": [
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 1,
+      "chunk_id": "f80d146f-e07c-4c75-91c7-1e4c1faf2732",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Eur Heart J Open . 2022 Aug 6;2(4):oeac050. doi: 10.1093/ehjopen/oeac050 Search in PMC Search in PubMed View in NLM Catalog Add to search Anger frequency and risk of cardiovascular morbidity and mortality Olga E Titova Olga E Titova 1 Department of Surgical Sciences, Unit of Medical Epidemiology, Uppsala University, Uppsala, Sweden Find articles by Olga E Titova 1, ✉ , John A Baron John A Baron 2 Department of Surgical Sciences, Unit of Medical Epidemiology, Uppsala University, Uppsala, Sweden 3"
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 2,
+      "chunk_id": "a8c3d879-f9c4-4e60-9c9b-5b71c7b6b887",
+      "cited_text": "Department of Medicine, University of North Carolina School of Medicine, Chapel Hill, NC, USA 4 Department of Epidemiology, Gillings School of Global Public Health, University of North Carolina, Chapel Hill, NC, USA Find articles by John A Baron 2, 3, 4 , Karl Michaëlsson Karl Michaëlsson 5 Department of Surgical Sciences, Unit of Medical Epidemiology, Uppsala University, Uppsala, Sweden Find articles by Karl Michaëlsson 5 , Susanna C Larsson Susanna C Larsson 6 Department of Surgical Sciences, Unit of Medical Epidemiology, Uppsala University, Uppsala, Sweden 7"
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 3,
+      "chunk_id": "808089a6-964d-4a3f-bcff-6ffa3812a09e",
+      "cited_text": "Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC9472789/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 4,
+      "chunk_id": "6bc58b6e-33a1-4410-95c3-849ac72a185a",
+      "cited_text": "PMC Copyright notice PMCID: PMC9472789 PMID: 36117950 Abstract Aims Anger may increase the risk of cardiovascular diseases (CVDs) but previous findings are inconclusive and large prospective studies are needed. We investigated whether frequency of strong anger is associated with the incidence of specific CVDs and CVD mortality, and if sex, age, and cardiometabolic risk factors modify these associations. Methods and results We used data from a population-based cohort of 47 077 Swedish adults (56–94 years of age) who completed questionnaires regarding their experience of anger, lifestyle habits, and health characteristics. Participants were followed for incident cardiovascular outcomes and death up to 9 years through linkage to the Swedish National Patient and Death Registers. Hazard ratios and confidence intervals adjusted for potential confounders were assessed."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 5,
+      "chunk_id": "900d9a41-ffbf-48c3-bad1-ea31f76317a0",
+      "cited_text": "Here we report the findings from a population-based cohort study of 47 077 middle-aged and elderly men and women in which we investigated whether the self-reported frequency of episodes of strong anger is associated with the later occurrence of specific CVDs, including MI, HF, AF, AVS, AAA, as well as with overall CVD mortality. In addition, we investigated whether age, sex, and a history of cardiometabolic CVD risk factors modify these associations. Methods Study population We used data from the national research infrastructure SIMPLER (Swedish Infrastructure for Medical Population-based Life-course Environmental Research) that include the Cohort of Swedish Men (COSM) and the Swedish Mammography Cohort (SMC). COSM and SMC are population-based longitudinal cohorts which were designed to investigate the link between dietary exposures, lifestyle, and disease outcomes. 14 Details of the study cohorts have been reported elsewhere. 14 Briefly, the SMC was established between 1987 and 1990, when all women living in Västmanland and Uppsala counties and born between 1914 and 1948 received a questionnaire on dietary habits and other characteristics (90 303 women invited, 74% response rate). The COSM was established in 1997 and included men living in Västmanland and Örebro counties, born between 1918 and 1952 (100 303 men invited, 49% response rate). 14 In 1997, the 56 030 participants of SMC who were still alive and resided in the study area received an expanded diet and lifestyle questionnaire similar to one sent to COSM participants (70% respond rate). 14 Questionnaire sent to the participants in 1997 did not include questions related to experience of anger. Therefore, information on lifestyle and health characteristics for the present study was obtained with structured questionnaires in 2008 and 2009 supplemented with national registry information. In the present analysis, we excluded individuals who died or had a specific CVD endpoint prior to 1 January 2009, as verified through linkage to the Swedish National Patient and Death Registers. In addition, we excluded those who had missing information on anger (see Supplementary material online , Figure S1 ). This left 47 077 eligible participants (21 442 women and 25 635 men) with a mean baseline age of 70 (56–94) years. In the statistical analysis of each CVD outcome, we excluded individuals with a diagnosis of the corresponding specific CVD before start of a follow up (e.g. those who received diagnosis of AF before baseline were excluded from the analysis of AF), as determined through linkage to the Swedish National Patient Register and based on the International Classification of Diseases (ICD) codes. The number of prevalent CVD cases excluded in each analysis is shown in Supplementary material online , Figure S1 . The study was conducted following the Helsinki declaration, and has been approved by the Swedish Ethical Review Authority. Participants provided written informed consent."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 6,
+      "chunk_id": "b23134fe-9070-4ad7-ad7c-f565a6455fe8",
+      "cited_text": "Associated Data This section collects any data citations, data availability statements, or supplementary materials included in this article. Supplementary Materials oeac050_Supplementary_Data Click here for additional data file. (35.3KB,docx) Data Availability Statement The data that support findings of this prospective cohort study are available upon application to the Swedish Infrastructure for Medical Population-based Life-course Environmental Research (SIMPLER; https://www.simpler4health.se ). Articles from European Heart Journal Open are provided here courtesy of Oxford University Press on behalf of the European Society of Cardiology"
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 7,
+      "chunk_id": "efb178cd-fe88-404a-82fe-10d8c04ec8f1",
+      "cited_text": "Identification of incident cardiovascular disease outcomes, cardiovascular disease–related mortality and follow up Information regarding specific CVDs and death were obtained by linkage to the Swedish National Patient Register and the Cause of Death Register using the unique personal identification number assigned to all Swedish residents. The Patient Register contains information on all inpatient diagnosis since 1987 and outpatient specialist care since 2001. 15 Incident cases were classified according to the ICD 10th revision codes as follows: acute MI (I21), HF (I50 and I11.0), AF (I48), AVS (I35.0 and I35.2), AAA (I71.3 and I71.4), and CVD mortality (I00–I99, primary cause of death). Participants were followed up from 1 January 2009 to the date of diagnosis of CVD or CVD mortality, death from any cause, or 31 December 2017, whichever occurred first."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 8,
+      "chunk_id": "e4dbab8a-f1fa-413c-81fe-08df7780fdef",
+      "cited_text": "Table 1. Baseline characteristics of the study participants according to reports of strong anger <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Characteristics",
+            "",
+            "Frequency of strong anger",
+            ""
+          ],
+          [
+            "",
+            "All",
+            "Never/seldom",
+            "At least once a week"
+          ],
+          [
+            "Number of participants",
+            "47 077",
+            "42 811",
+            "4266"
+          ],
+          [
+            "Age at baseline, years, mean (SD)",
+            "70.0 (8.1)",
+            "70.2 (8.1)",
+            "67.9 (7.4)"
+          ],
+          [
+            "Men, %",
+            "54.5",
+            "54.8",
+            "51.3"
+          ],
+          [
+            "Education >12 years, %",
+            "21.3",
+            "20.8",
+            "26.1"
+          ],
+          [
+            "Full-time or part-time employed, %",
+            "26.7",
+            "26.1",
+            "33.4"
+          ],
+          [
+            "Cigarette smoking, %",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Former smokers",
+            "36.6",
+            "36.1",
+            "41.1"
+          ],
+          [
+            "Current smokers",
+            "8.5",
+            "8.4",
+            "9.6"
+          ],
+          [
+            "Alcohol intake ≥15 drinks/week, %",
+            "3.4",
+            "3.3",
+            "4.4"
+          ],
+          [
+            "Walking/bicycling >40 min/day, %",
+            "33.3",
+            "33.5",
+            "31.6"
+          ],
+          [
+            "Exercise ≥2 h/week, %",
+            "15.0",
+            "15.0",
+            "15.6"
+          ],
+          [
+            "Body mass index, kg/m 2, %",
+            "",
+            "",
+            ""
+          ],
+          [
+            "25.0–29.9",
+            "41.6",
+            "41.6",
+            "41.0"
+          ],
+          [
+            "≥30.0",
+            "13.3",
+            "13.0",
+            "15.9"
+          ],
+          [
+            "History of depression, %",
+            "8.4",
+            "7.5",
+            "17.3"
+          ],
+          [
+            "History of hypertension, %",
+            "42.1",
+            "42.1",
+            "42.3"
+          ],
+          [
+            "History of hypercholesterolaemia, %",
+            "25.4",
+            "25.2",
+            "27.0"
+          ],
+          [
+            "History of diabetes, %",
+            "10.8",
+            "10.7",
+            "11.8"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 9,
+      "chunk_id": "d308c903-0864-4f1a-bdb8-8961391ae04f",
+      "cited_text": "Exposure and cardiometabolic risk factor assessment In 2008–9, participants completed questionnaires that included information on how often they experienced strong anger. Frequency of feelings of strong anger was assessed by a single question without a specified period of time: 'How often do you feel strong anger?' A similar single question has been used in previous studies to evaluate anger frequency. 10 , 13 Participants indicated how many times per day or week they generally experience strong anger. 'Never' or 'seldom' was also possible responses. Individuals were divided into two groups: those who never or seldom felt strong anger and those who indicated generally having feelings of strong anger at least once a week. Educational attainment, employment status, smoking, alcohol consumption, weight, height, physical activity, and history of diabetes, depression, hypertension, and hypercholesterolaemia were assessed with structured questionnaires. A history of diabetes was defined based on the first available record of any type of diabetes mellitus (based on the ICD 8th, 9th, and 10th revision codes) before start of baseline, self-reported diabetes at baseline, glucose-lowering drug prescription (based on the Swedish Prescribed Drug Register), and information from the National Diabetes Register."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 10,
+      "chunk_id": "6b91feb4-cf14-46fa-bf8a-29a8bb0fbfb9",
+      "cited_text": "Statistical analysis Descriptive data are presented as mean (standard deviation) or as percentages. Cox proportional hazards regression models were used to estimate hazard ratios (HRs) and corresponding 95% confidence intervals (CIs) for specific CVDs. The main exposure variable, frequency of the experience of strong anger, was treated as a binary variable (at least once a week vs. never/seldom). A basic model incorporated age (as the time scale) and sex (as a stratification variable). In the first multivariable model, we added social and lifestyle factors as covariates including education (less than high school, high school, or university), employment status (working or not working), cigarette smoking (never, former, or current smokers), alcohol consumption (never drinkers; past or current drinkers of <1 drink/week; <7 drinks/week; 7 to <15 drinks/week; 15–21 drinks/week; or >21 drinks/week), walking/bicycling (never/seldom; <20 min/day; 20–40 min/day; or >40 min/day), and exercise (almost never; <1 h/week; 1 h/week; 2–3 h/week; 4–5 h/week; or ≥5 h/week). In the second multivariable model, we additionally adjusted for body mass index (weight divided by the square of height; <22.5, 22.5–24.9, 25.0–29.9, or ≥30 kg/m 2 ), and history of hypercholesterolaemia (no/yes), depression (no/yes), diabetes (no/yes), and hypertension (no/yes). Potential confounders were selected using directed acyclic graphs 16 based on our knowledge of the relationships among potential confounders, intermediate variables, exposure, and outcome variables, as well as on existing information regarding factors associated with CVD and anger."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 11,
+      "chunk_id": "7f0827b9-a998-46dc-a01e-75c189ee0331",
+      "cited_text": "Results In total, 4266 participants (9%) reported experiencing strong anger once a week or more often. Baseline characteristics of study participants according to frequency of anger episodes are shown in Table 1 and Supplementary material online , Table S1 . Compared with participants who seldom or never experienced strong anger, those who indicated frequent episodes were more likely to report a history of depression, but there were only modest differences in age, sex, educational level, employment status, smoking status, alcohol intake, body stature, leisure time physical activity, prevalence of diabetes, and hypercholesterolaemia ( Table 1 )."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 12,
+      "chunk_id": "50371b14-7b0e-4f4d-a5d6-a3e2025d5273",
+      "cited_text": "In multivariable analyses, frequent episodes of strong anger were associated with an increased risk of heart failure, atrial fibrillation, and CVD mortality [hazard ratios (95% confidence intervals) = 1.19 (1.04–1.37), 1.16 (1.06–1.28), and 1.23 (1.09–1.40), respectively]. The link between anger frequency and heart failure was more pronounced in men and participants with a history of diabetes. No evidence of an independent association of anger frequency with risk of myocardial infarction, aortic valve stenosis, and abdominal aortic aneurysm was found."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 13,
+      "chunk_id": "7cc4e85d-550c-48cf-aa6f-21ad274e19b0",
+      "cited_text": "Open in a new tab SD, standard deviation. The numbers of incident CVD events during up to 9 years of follow up can be found in Figures 1 and 2 and see Supplementary material online , Table S2 . For example, there were 2640 incident HF events identified in this cohort during 377 406 person-years of follow up. In the final multivariable model, frequent episodes of strong anger were associated with a 19% higher risk of HF (HR, 1.19; 95% CI, 1.04–1.37). In addition, a 16% higher risk of AF and 23% higher risk of CVD mortality were found in participants who reported frequent episodes of strong anger (HR, 1.16; 95% CI, 1.06–1.28; and HR, 1.23; 95% CI, 1.09–1.40, respectively; Figure 1 , see Supplementary material online , Table S2 and Graphical abstract). We found no link between frequency of self-reported anger and risk of MI, AVS, or AAA ( Figure 1 , see Supplementary material online , Table S2 and Graphical abstract)."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 14,
+      "chunk_id": "cb6d5f73-e730-46a6-a326-9e54f1b65793",
+      "cited_text": "In a sensitivity analysis, the findings for CVD mortality were similar after additional exclusion of participants with any CVD before baseline (multivariable HR, 1.28; 95% CI, 1.08–1.53; n = 39 452, number of cases = 1811). Discussion In our large cohort study, we found positive associations of the frequency of the experience of strong anger with the incidence of HF, AF, and CVD mortality. There was some evidence that the link between frequent episodes of strong anger at baseline and risk of HF varied by sex and history of diabetes. Thus, our findings demonstrate that men as well as participants with a history of diabetes at baseline who experienced frequently strong anger are at particular risk of HF. No evidence of an association of anger frequency with risk of MI, AVS, and AAA was found."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 15,
+      "chunk_id": "e7f43636-71a2-4cdc-a19d-da76834d82fc",
+      "cited_text": "No interaction between frequent experience of strong anger and age was found for any CVD outcome ( P for interaction >0.60, basic model; in this model, age was added as a covariate, not as the time scale). However, a statistically significant interaction with sex was observed in relation to incidence of HF only ( P for interaction = 0.04, basic model; in this model, sex was added as a covariate). Subsequent multivariable analyses revealed a significant association of anger frequency and incidence of HF in men (HR, 1.30; 95% CI, 1.10–1.54) but not among women (HR, 1.02; 95% CI, 0.81–1.29; Figure 2 ). In addition, there was a significant interaction of anger with diabetes history in relation to HF ( P for interaction = 0.048, basic model). The association was more pronounced in participants with a history of diabetes (multivariable HR, 1.39; 95% CI, 1.06–1.84) than in those without a diabetes history ( Figure 2 ). No significant interaction of strong anger with BMI, history of hypertension, or hypercholesterolaemia in relation to any CVD outcome was observed ( P > 0.10, basic model)."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 16,
+      "chunk_id": "24c8d7cb-1b73-41e2-81fa-cee8b5a42978",
+      "cited_text": "Conclusion Our findings indicate that anger may contribute to the development of specific CVDs and CVD mortality, especially heart failure in men and in those with diabetes. Keywords: Cardiovascular disease, Cardiovascular mortality, Anger, Sex, Cohort, Diabetes Graphical Abstract Graphical abstract. Open in a new tab Introduction As the major cause of severe long-term disability and pre-mature death, cardiovascular diseases (CVDs) impose a large burden on healthcare systems and society. In addition to traditional risk factors for CVDs (e.g. obesity, Type 2 diabetes, hypertension, and smoking), psychological factors, such as anxiety, depression, and stress, have been associated with an increased risk of some CVDs. 1–3 Negative emotions, including strong anger, may also influence the risk of CVDs. A meta-analysis of nine case-crossover studies found an increased risk of myocardial infarction (MI), acute coronary syndromes, stroke, and ventricular arrhythmia in the 2 h following outbursts of anger. 4 While there is evidence that strong anger may trigger acute cardiovascular events, the long-term influence of anger on CVD events has scarcely been investigated and the scarce available data are inconsistent. Several cohort studies have indicated that anger (higher anger expression, frequent episodes of anger, or trait anger) is linked to higher risk of total CVD, 5 atrial fibrillation (AF), 6 coronary heart disease (CHD), 7 , 8 heart failure (HF), 9 and CVD mortality, 10 but other cohort studies and meta-analyses showed no such associations 11 , 12 or demonstrated an inverse relationship with some CVDs such as MI and stroke. 13 There appear to be no cohort studies of anger and the incidence of aortic valve stenosis (AVS) or abdominal aortic aneurysm (AAA). Moreover, it remains unclear whether age, sex, and modifiable factors for CVDs (e.g. metabolic disorders) modify these associations."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 17,
+      "chunk_id": "cd17dee5-c3f8-4fa6-bd86-b3616079014c",
+      "cited_text": "References Emdin CA, Odutayo A, Wong CX, Tran J, Hsiao AJ, Hunn BH. Meta-analysis of anxiety as a risk factor for cardiovascular disease. Am J Cardiol 2016;118:511–519. [ DOI ] [ PubMed ] [ Google Scholar ] Nicholson A, Kuper H, Hemingway H. Depression as an aetiologic and prognostic factor in coronary heart disease: a meta-analysis of 6362 events among 146 538 participants in 54 observational studies. Eur Heart J 2006;27:2763–2774. [ DOI ] [ PubMed ] [ Google Scholar ] Öhlin B, Nilsson PM, Nilsson JA, Berglund G. Chronic psychosocial stress predicts long-term cardiovascular morbidity and mortality in middle-aged men. Eur Heart J 2004;25:867–873. [ DOI ] [ PubMed ] [ Google Scholar ] Mostofsky E, Penner EA, Mittleman MA. Outbursts of anger as a trigger of acute cardiovascular events: a systematic review and meta-analysis. Eur Heart J 2014;35:1404–1410. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Tezuka K, Kubota Y, Ohira T, Shimizu Y, Yamagishi K, Umesawa M, Sankai T, Imano H, Okada T, Kiyama M, Iso H, Investigators C. Anger expression and the risk of cardiovascular disease among urban and rural Japanese residents: the circulatory risk in communities study. Psychosom Med 2020;82:215–223. [ DOI ] [ PubMed ] [ Google Scholar ] Eaker ED, Sullivan LM, Kelly-Hayes M, D'Agostino RB Sr, Benjamin EJ. Anger and hostility predict the development of atrial fibrillation in men in the Framingham offspring study. Circulation 2004;109:1267–1271. [ DOI ] [ PubMed ] [ Google Scholar ] Kawachi I, Sparrow D, Spiro A 3rd, Vokonas P, Weiss ST. A prospective study of anger and coronary heart disease. The normative aging study. Circulation 1996;94:2090–2095. [ DOI ] [ PubMed ] [ Google Scholar ] Williams JE, Paton CC, Siegler IC, Eigenbrodt ML, Nieto FJ, Tyroler HA. Anger proneness predicts coronary heart disease risk: prospective analysis from the atherosclerosis risk in communities (ARIC) study. Circulation 2000;101:2034–2039. [ DOI ] [ PubMed ] [ Google Scholar ] Kucharska-Newton AM, Williams JE, Chang PP, Stearns SC, Sueta CA, Blecker SB, Mosley TH. Anger proneness, gender, and the risk of heart failure. J Card Fail 2014;20:1020–1026. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Trudel-Fitzgerald C, Reduron LR, Kawachi I, Kubzansky LD. Specificity in associations of anger frequency and expression with different causes of mortality over 20 years. Psychosom Med 2021;83:402–409. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ogilvie RP, Everson-Rose SA, Longstreth WT Jr, Rodriguez CJ, Diez-Roux AV, Lutsey PL. Psychosocial factors and risk of incident heart failure: the multi-ethnic study of atherosclerosis. Circ Heart Fail 2016;9:e002243. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Fu Y, He W, Ma J, Wei B. Relationship between psychological factors and atrial fibrillation: a meta-analysis and systematic review. Medicine (Baltimore) 2020;99:e19615. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Eng PM, Fitzmaurice G, Kubzansky LD, Rimm EB, Kawachi I. Anger expression and risk of stroke and coronary heart disease among male health professionals. Psychosom Med 2003;65:100–110. [ DOI ] [ PubMed ] [ Google Scholar ] Harris H, Håkansson N, Olofsson C, Stackelberg O, Julin B, Åkesson A, Wolk A. The Swedish mammography cohort and the cohort of Swedish men: study design and characteristics of 2 population-based longitudinal cohorts. OA Epidemiol 2013;1:16. [ Google Scholar ] Ludvigsson JF, Andersson E, Ekbom A, Feychting M, Kim J-L, Reuterwall C, Heurgren M, Olausson PO. External review and validation of the Swedish national inpatient register. BMC Public Health 2011;11:450. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Textor J, Hardt J, Knüppel S. DAGitty: a graphical tool for analyzing causal diagrams. Epidemiology 2011;22:745. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 18,
+      "chunk_id": "affd751e-e32f-4851-a37e-c6484e9fd918",
+      "cited_text": "Our findings of a positive association between anger and incident HF agrees with the results from a cohort of 13 171 middle-aged men and women in the USA, which indicated a 26% increased risk of HF in men with high trait anger compared with low trait anger. No evidence of the association of anger-proneness and risk of HF was observed in women in this study. 9 In contrast, a multiethnic population-based study of 6782 initially healthy individuals (242 total incident HF cases) did not find an association of anger and other psychosocial factors with risk of incident HF. 11 The observed inconsistency of these findings with the others could be related to the smaller sample size and relatively small number of cases in the latter study. 11"
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 19,
+      "chunk_id": "1d66a8e7-d0bd-422a-b4e1-a7157672f774",
+      "cited_text": "Prospective cohort studies evaluating the association of anger and risk of AF are limited and inconsistent. Our analysis indicates that frequent episodes of anger may increase the risk of AF. Another cohort study of 3873 men and women (age range 18–77 years) also demonstrated a relationship of measures of anger and hostility and increased risk of AF in men. 6 However, no association of anger and AF risk was observed in a multiethnic study of 6644 participants. 17 Several studies investigated the link of different anger-related measures, mainly hostility, and all-cause mortality risk, indicating a positive association 6 , 18 , 19 or null findings. 10 , 20 In addition, a recent cohort study of 17 352 men reported that frequent episodes of anger are associated with a 17% increased risk of CVD death over the 20-year follow-up period. 10 Our study, which included women as well as men, confirms these findings."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 20,
+      "chunk_id": "bbe6a0bd-8baa-4974-9943-509b3a5a6cb6",
+      "cited_text": "Our results on anger and MI support findings of other cohort studies that did not find a significant association of measures of anger and risk of MI 7 , 21 but our estimates cannot rule out modestly strong associations. Other cohort studies in men have reported that high levels of hostility or anger are associated with a considerably elevated risk of acute MI. 22 , 23 Interestingly, a study of 23 522 male health professionals (aged 50–85 years) demonstrated a reduced risk of non-fatal MI during a 2-year follow up in participants with moderate levels of anger-out expression (outwardly expressive behaviour in response to feeling angry), whereas no association of high levels of anger expression and incidence of MI was observed. 13 The conceptual difference between anger, cynical hostility, and aggression used as exposure variables in different studies could explain discrepancies between findings of the studies' in relation to MI. For example, hostility is considered as a cognitive characteristic, a negative aggressive attitude towards other people consisting of denigration, enmity, and ill will. 24 Anger, on the other hand, is a negative emotion of different intensity and as a personality trait, it refers to the tendency to experience frequent episodes of this emotion. 24 Aggression is described as a verbal and physical behaviour involving attacking and destructive actions. 24 We are unaware of any study of anger measures in relation to risk of AVS and AAA."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 21,
+      "chunk_id": "4b2a0e7f-ddbf-4518-bb29-edc79063f9df",
+      "cited_text": "Garg PK, O'Neal WT, Diez-Roux AV, Alonso A, Soliman EZ, Heckbert S. Negative affect and risk of atrial fibrillation: MESA. J Am Heart Assoc 2019;8:e010603. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Appleton KM, Woodside JV, Arveiler D, Haas B, Amouyel P, Montaye M, Ferrieres J, Ruidavets JB, Yarnell JW, Kee F, Evans A, Bingham A, Ducimetiere P, Patterson CC. A role for behavior in the relationships between depression and hostility and cardiovascular disease incidence, mortality, and all-cause mortality: the prime study. Ann Behav Med 2016;50:582–591. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Boscarino JA, Figley CR. The impact of repression, hostility, and post-traumatic stress disorder on all-cause mortality: a prospective 16-year follow-up study. J Nerv Ment Dis 2009;197:461–466. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hearn MD, Murray DM, Luepker RV. Hostility, coronary heart disease, and total mortality: a 33-year follow-up study of university students. J Behav Med 1989;12:105–121. [ DOI ] [ PubMed ] [ Google Scholar ] Stürmer T, Hasselbach P, Amelang M. Personality, lifestyle, and risk of cardiovascular disease and cancer: follow-up of population based cohort. BMJ 2006;332:1359. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Everson SA, Kauhanen J, Kaplan GA, Goldberg DE, Julkunen J, Tuomilehto J, Salonen JT. Hostility and increased risk of mortality and acute myocardial infarction: the mediating role of behavioral risk factors. Am J Epidemiol 1997;146:142–152. [ DOI ] [ PubMed ] [ Google Scholar ] Chang PP, Ford DE, Meoni LA, Wang NY, Klag MJ. Anger in young men and subsequent premature cardiovascular disease: the precursors study. Arch Intern Med 2002;162:901–906. [ DOI ] [ PubMed ] [ Google Scholar ] Smith TW, Glazer K, Ruiz JM, Gallo LC. Hostility, anger, aggressiveness, and coronary heart disease: an interpersonal perspective on personality, emotion, and health. J Pers 2004;72:1217–1270. [ DOI ] [ PubMed ] [ Google Scholar ] Moller J, Hallqvist J, Diderichsen F, Theorell T, Reuterwall C, Ahlbom A. Do episodes of anger trigger myocardial infarction? A case-crossover analysis in the Stockholm Heart Epidemiology Program (SHEEP). Psychosom Med 1999;61:842–849. [ DOI ] [ PubMed ] [ Google Scholar ] Mostofsky E, Maclure M, Tofler GH, Muller JE, Mittleman MA. Relation of outbursts of anger and risk of acute myocardial infarction. Am J Cardiol 2013;112:343–348. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Denollet J, Gidron Y, Vrints CJ, Conraads VM. Anger, suppressed anger, and risk of adverse events in patients with coronary artery disease. Am J Cardiol 2010;105:1555–1560. [ DOI ] [ PubMed ] [ Google Scholar ] Lampert R, Burg MM, Jamner LD, Dziura J, Brandt C, Li F, Donovan T, Soufer R. Effect of beta-blockers on triggering of symptomatic atrial fibrillation by anger or stress. Heart Rhythm 2019;16:1167–1173. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Frasure-Smith N, Lesperance F. Depression and other psychological risks following myocardial infarction. Arch Gen Psychiatry 2003;60:627–636. [ DOI ] [ PubMed ] [ Google Scholar ] Davidson K, Hall P. What does potential for hostility measure? Gender differences in the expression of hostility. J Behav Med 1995;18:233–247. [ DOI ] [ PubMed ] [ Google Scholar ] dos Santos RL, da Silva FB, Ribeiro RF Jr, Stefanon I. Sex hormones in the cardiovascular system. Horm Mol Biol Clin Investig 2014;18:89–103. [ DOI ] [ PubMed ] [ Google Scholar ] Doster JA, Purdum MB, Martin LA, Goven AJ, Moorefield R. Gender differences, anger expression, and cardiovascular risk. J Nerv Ment Dis 2009;197:552–554. [ DOI ] [ PubMed ] [ Google Scholar ] Chida Y, Steptoe A. The association of anger and hostility with future coronary heart disease: a meta-analytic review of prospective evidence. J Am Coll Cardiol 2009;53:936–946. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 22,
+      "chunk_id": "3320474d-7a25-46bb-bf29-d602d4925b85",
+      "cited_text": "Strength and limitations There are several strengths of our study, including a large sample size providing a large number of cases of a broad range of CVD outcomes, complete case identification with no loss to follow up, adjustment for potential confounders, and inclusion of both women and men. We cannot exclude that pharmacological agents used to treat metabolic conditions and not considered in the present analysis, could affect the expression of anger and risk of CVDs. In addition, as anger was measured with a single question, we cannot distinguish between 'anger-in' (anger suppression and direction it towards themselves) and 'anger-out' (anger expression directed towards others) behaviours. 47 Furthermore, although we excluded individuals with prevalent specific CVDs based on the ICD codes, participants did not undergo clinical diagnostic investigations at baseline, and therefore we cannot rule out any pre-existing but undiagnosed forms of CVD. We conducted several interaction analyses for several outcomes, and we cannot rule out that the observed interactions are chance findings. Since our study included women and men of mainly northern European origin, our findings might be not generalizable to other ethnic groups. Finally, due to the observational nature of this study, we cannot exclude residual and unmeasured confounding."
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 23,
+      "chunk_id": "2e6376fc-257e-4e16-b94d-2db9f500e24c",
+      "cited_text": "Roy T, Lloyd CE. Epidemiology of depression and diabetes: a systematic review. J Affect Disord 2012;142:S8–S21. [ DOI ] [ PubMed ] [ Google Scholar ] Khuwaja AK, Lalani S, Dhanani R, Azam IS, Rafique G, White F. Anxiety and depression among outpatients with type 2 diabetes: a multi-centre study of prevalence and associated factors. Diabetol Metab Syndr 2010;2:72. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Gonder-Frederick LA, Cox DJ, Bobbitt SA, Pennebaker JW. Mood changes associated with blood glucose fluctuations in insulin-dependent diabetes mellitus. Health Psychol 1989;8:45–59. [ DOI ] [ PubMed ] [ Google Scholar ] Penckofer S, Quinn L, Byrn M, Ferrans C, Miller M, Strange P. Does glycemic variability impact mood and quality of life? Diabetes Technol Ther 2012;14:303–310. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Mezuk B, Eaton WW, Albrecht S, Golden SH. Depression and type 2 diabetes over the lifespan: a meta-analysis. Diabetes Care 2008;31:2383–2390. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hackett RA, Steptoe A. Psychosocial factors in diabetes and cardiovascular risk. Curr Cardiol Rep 2016;18:95. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lehrke M, Marx N. Diabetes Mellitus and heart failure. Am J Cardiol 2017;120:S37–S47. [ DOI ] [ PubMed ] [ Google Scholar ] Ulrich-Lai YM, Herman JP. Neural regulation of endocrine and autonomic stress responses. Nat Rev Neurosci 2009;10:397–409. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Moons WG, Eisenberger NI, Taylor SE. Anger and fear responses to stress have different biological profiles. Brain Behav Immun 2010;24:215–219. [ DOI ] [ PubMed ] [ Google Scholar ] Fraser R, Ingram MC, Anderson NH, Morrison C, Davies E, Connell JM. Cortisol effects on body mass, blood pressure, and cholesterol in the general population. Hypertension 1999;33:1364–1368. [ DOI ] [ PubMed ] [ Google Scholar ] Larsson SC, Lee W-H, Burgess S, Allara E. Plasma cortisol and risk of atrial fibrillation: a Mendelian randomization study. J Clin Endocrinol Metab 2021;106:e2521–e2526. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Crawford AA, Soderberg S, Kirschbaum C, Murphy L, Eliasson M, Ebrahim S, Davey Smith G, Olsson T, Sattar N, Lawlor DA, Timpson NJ, Reynolds RM, Walker BR. Morning plasma cortisol as a cardiovascular risk factor: findings from prospective cohort and Mendelian randomization studies. Eur J Endocrinol 2019;181:429–438. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Vogelzangs N, Beekman ATF, Milaneschi Y, Bandinelli S, Ferrucci L, Penninx BWJH. Urinary cortisol and six-year risk of all-cause and cardiovascular mortality. J Clin Endocrinol Metab 2010;95:4959–4964. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Spielberger CD, Reheiser EC, Sydeman SJ. Measuring the experience, expression, and control of anger. Issues Compr Pediatr Nurs 1995;18:207–232. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 24,
+      "chunk_id": "8282672d-b3a1-4f3a-a2ec-187a6920d31d",
+      "cited_text": "The sex-specific association of anger with HF observed in our study may be related to different ways of anger expression and coping style among women and men, 30 biological (e.g. levels of sex hormones) 31 and lifestyle differences, and comorbidities. Several previous studies and meta-analyses have also reported sex-specific relationship of anger measures with CVD events and cardiometabolic risk factors, and demonstrated a stronger association in men than in women. 32 , 33 There is still uncertainty in the findings of anger and specific CVDs risk, and factors other than sex and age may influence these associations. Besides sex differences, we have found that the association of anger frequency and risk of HF is stronger in participants with a history of diabetes, suggesting that diabetes may modify this association. Evidence suggests that the prevalence of anxiety and depression is higher in individuals with diabetes mellitus than in healthy controls, 34 , 35 and mood changes associated with fluctuations of blood glucose levels in participants with insulin-dependent diabetes mellitus have been previously reported. 36 Mood changes such as anger and hostility often accompany depression including patients with diabetes. 37 However, these relationships are likely bidirectional, and psychosocial factors may increase the risk of diabetes. 38 In addition, diabetes is associated with a higher risk of CVDs and CVD mortality. 39 For example, epidemiological and clinical studies report a high prevalence of HF in patients with prediabetes or diabetes. 40"
+    },
+    {
+      "source_id": "f9b086d5-177e-4605-8621-cf8075b1bc17",
+      "citation_number": 25,
+      "chunk_id": "e5bb78ed-f163-4afa-bdbc-07ddab90b232",
+      "cited_text": "Although the exact biological mechanism by which anger may increase the risk of specific CVDs remains unknown, several potential pathways may explain the role of anger in the development of CVDs such as exposure to stress and physiological response to stress (e.g. increased heart rate and blood pressure), inflammation, unfavourable lifestyle, and behaviour choices. Irritability and anger can appear as a consequence of acute or chronic stress. Psychosocial stress activates neuroendocrine stress–response systems, the sympathetic–adrenal–medullary system, and hypothalamus–pituitary–adrenal–cortical axis system, which results in release of adrenaline, noradrenaline, and cortisol as well as increased heart rate and blood pressure. 41 For example, anger and hostility have been linked to elevated cortisol levels, 42 which have been associated with cardiometabolic risk factors such as metabolic syndrome components 43 as well as with AF, 44 CVD morbidity 45 and mortality. 46"
+    }
+  ]
+}

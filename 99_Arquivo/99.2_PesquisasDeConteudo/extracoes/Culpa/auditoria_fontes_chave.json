@@ -1,0 +1,1600 @@
+[
+  {
+    "ref": "8",
+    "autor": "Oh et al. (2023)",
+    "uuid": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "categoria_risco": "causalidade_simples",
+    "afirmacao_relatorio": "O relatório afirma na Seção 2.1 (e 1.2) que, em um modelo de equações estruturais com 403 universitários, a discrepância entre eu real e eu obrigatório (actual/ought) previu culpa (β = 0.31, p < 0.001), a qual mediou totalmente o caminho até a ansiedade de estado (β = 0.12, p < 0.05), e na Seção 1.2 afirma correlação r = 0.11 com ansiedade de estado.",
+    "titulo_manifesto": "Frontiers | The differential roles of shame and guilt in the relationship between self-discrepancy and psychological maladjustment",
+    "pergunta": "No artigo de Oh et al. (2023): (1) O desenho do estudo é transversal ou longitudinal (ou seja, permite falar em 'previsão' temporal/causal ou apenas associação transversal em SEM)? (2) A culpa realmente mediou TOTALMENTE (full mediation) a relação entre discrepância actual/ought e ansiedade de estado, ou houve mediação parcial / ausência de efeito direto específico? (3) Os valores β = 0.31, β = 0.12 e r = 0.11 constam exatamente assim nos resultados empíricos próprios?",
+    "resposta": "### (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho\n\n* **Desenho e causalidade (Pergunta 1):** Estudo transversal (*cross-sectional data*) baseado em questionário online único, analisado por correlações e modelagem de equações estruturais (SEM) com *item parceling* e *bootstrapping* (5.000 amostras) [1-5]. Não houve prova causal nem previsão temporal longitudinal: os autores declaram explicitamente nas limitações que, por usarem dados transversais, **não foi possível determinar relações causais** entre as variáveis preditoras e os desfechos psicológicos, apontando a necessidade de estudos longitudinais e experimentais [5].\n* **Amostra e variáveis:** *N* = 403 estudantes universitários sul-coreanos (190 homens, 213 mulheres), com idade igual ou superior a 19 anos (*M* = 21.93, *DP* = 1.82) [2]. Mediram autodiscrepância actual/ideal e actual/ought (*Selves-Questionnaire* adaptado), vergonha e culpa (*TOSCA-3*), depressão (*CES-D*) e ansiedade de estado (20 itens de estado do *K-STAI*) [6-9].\n* **Mediação da culpa vs. mediação parcial (Pergunta 2):** Na comparação de modelos aninhados, o modelo global selecionado foi o de **mediação parcial** (Δχ²(2) = 12.165, *p* < 0.01; AIC = 525.840 contra 534.008 do modelo de mediação total) [10]. Especificamente na via da ansiedade de estado, o efeito direto da autodiscrepância actual/ought sobre a ansiedade **não foi estatisticamente significativo** após a inclusão da culpa (*B* = 0.03, *SE* = 0.02, β = 0.06, *t* = 1.11) [11-13], enquanto o efeito indireto via culpa foi significativo (*B* = 0.016, *SE* = 0.008, IC 95% corrigido por viés = 0.001 a 0.033) [4, 14]. Assim, os autores descrevem no resumo que a culpa mediou totalmente (*fully mediated*) a associação entre autodiscrepância actual/ought e ansiedade [1], embora o modelo estrutural final retido no artigo seja o de mediação parcial devido à via direta significativa da autodiscrepância actual/ideal para a depressão (β = 0.20, *t* = 3.50, *p* < 0.001) [10-12].\n* **Valores exatos e direção dos efeitos (Pergunta 3):**\n  * **β = 0.31:** Consta exatamente na Tabela 2 e no texto para a associação positiva significativa entre autodiscrepância actual/ought e culpa (*B* = 0.17, *SE* = 0.03, β = 0.31, *t* = 5.40, *p* < 0.001; *R*² = 0.096) [11, 12].\n  * **β = 0.12:** Consta exatamente na Tabela 2 e no texto para a associação positiva significativa entre culpa e ansiedade (*B* = 0.10, *SE* = 0.05, β = 0.12, *t* = 2.12, *p* < 0.05) [11, 12].\n  * **r = 0.11:** Consta exatamente na Tabela 1 como a correlação positiva significativa entre culpa e ansiedade (*r* = 0.11, *p* < 0.05) [15].\n  * **Demais resultados principais:** Na Tabela 1, todas as variáveis correlacionaram-se positivamente, exceto culpa e depressão (*r* = 0.08, não significativo) [15, 16]. Na Tabela 2, a autodiscrepância actual/ideal associou-se positivamente à vergonha (β = 0.43, *p* < 0.001) e à depressão (β = 0.20, *p* < 0.001), e a vergonha associou-se positivamente à depressão (β = 0.29, *p* < 0.001; efeito indireto *B* = 0.058, IC 95% = 0.036 a 0.086) [4, 11, 12, 14].\n\n### (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão\n\n* A fundamentação teórica de que discrepâncias actual/ideal geram emoções de abatimento e discrepâncias actual/ought geram emoções de agitação (Higgins, 1987; Higgins et al., 1986; Strauman e Higgins, 1988) [14, 17].\n* A diferenciação funcional e fenomenológica entre vergonha (desvalorização global do self e retraimento) e culpa (foco em comportamentos específicos e tendências de aproximação/reparação) (Lewis, 1971, 1987; Tangney, 1993; Tangney et al., 2007; Frijda et al., 1989; Sabini e Silver, 1997; Schmader e Lickel, 2006; Tracy e Robins, 2004, 2007) [14, 18, 19].\n* Achados anteriores sobre a relação entre autodiscrepâncias, depressão e ansiedade (Mason et al., 2019; Dickson et al., 2019; Tangney et al., 1998; Bruch et al., 2000; Boldero et al., 2005) [17, 20] e a atuação de moderadores não testados neste estudo, como medo de avaliação negativa, clareza emocional, regulação emocional, resiliência e autoaceitação (Higgins, 1999; Liss et al., 2013; Won e Kim, 2019; Gürcan-Yıldırım e Gençöz, 2020; Park e Chang, 2017) [13, 21].\n\n### (C) VEREDITO PADRONIZADO\n\n* **Veredito:** `Parcial`\n* **Justificativa:** Os valores empíricos exatos (β = 0.31, β = 0.12 e *r* = 0.11) e a ausência de efeito direto significativo da autodiscrepância actual/ought sobre a ansiedade de estado com mediação indireta significativa via culpa são confirmados nos resultados, mas o estudo é estritamente transversal (sem prova causal ou previsão temporal) e o modelo estrutural final selecionado foi o de mediação parcial [1, 5, 10-12, 15].",
+    "raw": {
+      "answer": "### (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho\n\n* **Desenho e causalidade (Pergunta 1):** Estudo transversal (*cross-sectional data*) baseado em questionário online único, analisado por correlações e modelagem de equações estruturais (SEM) com *item parceling* e *bootstrapping* (5.000 amostras) [1-5]. Não houve prova causal nem previsão temporal longitudinal: os autores declaram explicitamente nas limitações que, por usarem dados transversais, **não foi possível determinar relações causais** entre as variáveis preditoras e os desfechos psicológicos, apontando a necessidade de estudos longitudinais e experimentais [5].\n* **Amostra e variáveis:** *N* = 403 estudantes universitários sul-coreanos (190 homens, 213 mulheres), com idade igual ou superior a 19 anos (*M* = 21.93, *DP* = 1.82) [2]. Mediram autodiscrepância actual/ideal e actual/ought (*Selves-Questionnaire* adaptado), vergonha e culpa (*TOSCA-3*), depressão (*CES-D*) e ansiedade de estado (20 itens de estado do *K-STAI*) [6-9].\n* **Mediação da culpa vs. mediação parcial (Pergunta 2):** Na comparação de modelos aninhados, o modelo global selecionado foi o de **mediação parcial** (Δχ²(2) = 12.165, *p* < 0.01; AIC = 525.840 contra 534.008 do modelo de mediação total) [10]. Especificamente na via da ansiedade de estado, o efeito direto da autodiscrepância actual/ought sobre a ansiedade **não foi estatisticamente significativo** após a inclusão da culpa (*B* = 0.03, *SE* = 0.02, β = 0.06, *t* = 1.11) [11-13], enquanto o efeito indireto via culpa foi significativo (*B* = 0.016, *SE* = 0.008, IC 95% corrigido por viés = 0.001 a 0.033) [4, 14]. Assim, os autores descrevem no resumo que a culpa mediou totalmente (*fully mediated*) a associação entre autodiscrepância actual/ought e ansiedade [1], embora o modelo estrutural final retido no artigo seja o de mediação parcial devido à via direta significativa da autodiscrepância actual/ideal para a depressão (β = 0.20, *t* = 3.50, *p* < 0.001) [10-12].\n* **Valores exatos e direção dos efeitos (Pergunta 3):**\n  * **β = 0.31:** Consta exatamente na Tabela 2 e no texto para a associação positiva significativa entre autodiscrepância actual/ought e culpa (*B* = 0.17, *SE* = 0.03, β = 0.31, *t* = 5.40, *p* < 0.001; *R*² = 0.096) [11, 12].\n  * **β = 0.12:** Consta exatamente na Tabela 2 e no texto para a associação positiva significativa entre culpa e ansiedade (*B* = 0.10, *SE* = 0.05, β = 0.12, *t* = 2.12, *p* < 0.05) [11, 12].\n  * **r = 0.11:** Consta exatamente na Tabela 1 como a correlação positiva significativa entre culpa e ansiedade (*r* = 0.11, *p* < 0.05) [15].\n  * **Demais resultados principais:** Na Tabela 1, todas as variáveis correlacionaram-se positivamente, exceto culpa e depressão (*r* = 0.08, não significativo) [15, 16]. Na Tabela 2, a autodiscrepância actual/ideal associou-se positivamente à vergonha (β = 0.43, *p* < 0.001) e à depressão (β = 0.20, *p* < 0.001), e a vergonha associou-se positivamente à depressão (β = 0.29, *p* < 0.001; efeito indireto *B* = 0.058, IC 95% = 0.036 a 0.086) [4, 11, 12, 14].\n\n### (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão\n\n* A fundamentação teórica de que discrepâncias actual/ideal geram emoções de abatimento e discrepâncias actual/ought geram emoções de agitação (Higgins, 1987; Higgins et al., 1986; Strauman e Higgins, 1988) [14, 17].\n* A diferenciação funcional e fenomenológica entre vergonha (desvalorização global do self e retraimento) e culpa (foco em comportamentos específicos e tendências de aproximação/reparação) (Lewis, 1971, 1987; Tangney, 1993; Tangney et al., 2007; Frijda et al., 1989; Sabini e Silver, 1997; Schmader e Lickel, 2006; Tracy e Robins, 2004, 2007) [14, 18, 19].\n* Achados anteriores sobre a relação entre autodiscrepâncias, depressão e ansiedade (Mason et al., 2019; Dickson et al., 2019; Tangney et al., 1998; Bruch et al., 2000; Boldero et al., 2005) [17, 20] e a atuação de moderadores não testados neste estudo, como medo de avaliação negativa, clareza emocional, regulação emocional, resiliência e autoaceitação (Higgins, 1999; Liss et al., 2013; Won e Kim, 2019; Gürcan-Yıldırım e Gençöz, 2020; Park e Chang, 2017) [13, 21].\n\n### (C) VEREDITO PADRONIZADO\n\n* **Veredito:** `Parcial`\n* **Justificativa:** Os valores empíricos exatos (β = 0.31, β = 0.12 e *r* = 0.11) e a ausência de efeito direto significativo da autodiscrepância actual/ought sobre a ansiedade de estado com mediação indireta significativa via culpa são confirmados nos resultados, mas o estudo é estritamente transversal (sem prova causal ou previsão temporal) e o modelo estrutural final selecionado foi o de mediação parcial [1, 5, 10-12, 15].",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nNo artigo de Oh et al. (2023): (1) O desenho do estudo é transversal ou longitudinal (ou seja, permite falar em 'previsão' temporal/causal ou apenas associação transversal em SEM)? (2) A culpa realmente mediou TOTALMENTE (full mediation) a relação entre discrepância actual/ought e ansiedade de estado, ou houve mediação parcial / ausência de efeito direto específico? (3) Os valores β = 0.31, β = 0.12 e r = 0.11 constam exatamente assim nos resultados empíricos próprios?",
+      "conversation_id": "97bacaf0-72a1-4845-b1d8-d44ef9c6af1e",
+      "sources_used": [
+        "35dd0f6b-1667-4ddc-91c6-87be7a807625"
+      ],
+      "citations": {
+        "1": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "2": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "3": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "4": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "5": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "6": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "7": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "8": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "9": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "10": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "11": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "12": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "13": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "14": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "15": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "16": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "17": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "18": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "19": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "20": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+        "21": "35dd0f6b-1667-4ddc-91c6-87be7a807625"
+      },
+      "references": [
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 1,
+          "chunk_id": "93101e58-fe3a-4778-b862-dc861dd72ea8",
+          "cited_text": "Article metrics View details Abstract The self-discrepancy theory proposes that having inconsistent self-representations can trigger feelings of shame and guilt, leading to experiences of depression and anxiety. The aim of this study was to determine the distinct characteristics of each shame and guilt in relation to the connection between actual/ideal self-discrepancy and depression, as well as actual/ought self-discrepancy and anxiety. A total of 403 participants completed an online questionnaire assessing their self-discrepancy, shame, guilt, depression, and anxiety. Correlational analysis and structural equation modeling (SEM) analysis were used to assess the goodness of fit of the proposed model and the structural relationships between the variables. The key findings were as follows: (1) There were positive correlations among actual/ideal self-discrepancy, actual/ought self-discrepancy, shame, guilt, depression, and anxiety; (2) Shame partially mediated the association between actual/ideal self-discrepancy and depression; and (3) Guilt fully mediated the association between actual/ought self-discrepancy and anxiety. These outcomes uphold the self-discrepancy theory by confirming a distinct intra-psychological process involving shame and guilt. Each type of self-discrepancy was related to experiences of depression and anxiety. Our data suggest that researchers and practitioners should prioritize shame and guilt when examining individuals' self-discrepancy and related mental health challenges."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 2,
+          "chunk_id": "fd2715db-2697-4386-9d76-e4443aa08373",
+          "cited_text": "A total of 403 Korean college students ( 190 men, 213 women) aged 19 or over participated in this study ( M = 21.93, SD = 1.82). Data were collected via an online survey platform, dataSpring. The participants provided informed consent online before starting the survey. Those who completed the survey were rewarded with points that were converted into cash. All research methods and procedures were approved by the university's institutional review board (IRB approval number: 7001988-202102-HR-990-06)."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 3,
+          "chunk_id": "54e5b975-638b-4585-a939-d58bb1865114",
+          "cited_text": "Data analysis Statistical analyses were conducted to examine the structural relationships among self-discrepancies (actual/ideal and actual/ought), shame, guilt, depression, and anxiety using structural equation modeling (SEM) in the AMOS program. As the “unidimensionality” of all variable structures is established, the item parceling approach was adopted to test the proposed model ( Russell et al., 1998 ; Bandalos, 2002 ). Following the suggestion that subgroups are formed through item parceling by calculating the mean scores of each item ( Little et al., 2013 ), we parceled each latent variable into three subgroups with the factor loading of each item. We aimed to balance the factor loading of each item parcel by pairing higher factor loaded items with lower factor loaded items ( Seo, 2010 ). The goodness of fit of the proposed model was assessed using the Root Mean Squared Error Approximation (RMSEA) index, Comparative Fit Index (CFI), and Tucker-Lewis Index (TLI). Bootstrapping was used to examine the total and indirect effects ( Shrout and Bolger, 2002 ). The parameters reported in the path analyses are obtained using maximum likelihood estimation method. Bootstrapping was used only to confirm the indirect and overall effects of the models tested."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 4,
+          "chunk_id": "811e5132-8ae5-4651-adeb-3991877a3bbb",
+          "cited_text": "Finally, for the estimation of indirect effects and the calculation of 95% confidence intervals (CIs) for each effect, a bootstrapping procedure with 5,000 samples was conducted ( Shrout and Bolger, 2002 ). This nonparametric resampling technique was utilized for the mediation analysis to determine indirect effects ( Preacher and Hayes, 2008 ). The results of the bootstrapped mediation analyses are presented in Table 3 . Notably, the indirect effect of actual/ideal self-discrepancy on depression through shame was statistically significant (B = 0.058, 95% Bias-corrected CI = 0.036~0.086), as was the indirect effect of actual/ought self-discrepancy on anxiety through guilt (B = 0.016, 95% Bias-corrected CI = 0.001~0.033). Therefore, the mediating effects of shame and guilt were unequivocally confirmed."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 5,
+          "chunk_id": "a41e6940-9287-47f4-b0ba-fdd570fe59e6",
+          "cited_text": "Lastly, as our mediation models were tested using cross-sectional data, we could not determine causal relationships between the predictive variables and psychological outcomes. Longitudinal and experimental studies are needed to advance our understanding of self-discrepancy in relation to depression and anxiety. Statements Data availability statement The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation. Author contributions The research reported in the paper is derived from the first author's master thesis submitted to Yonsei University under the supervision of the corresponding author. HO and D-gL contributed to the conception and design of the study. D-gL supervised and reviewed the manuscript. HC organized the database, performed the statistical analysis, and wrote the first draft of the manuscript. All authors contributed to the article and approved the submitted version."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 6,
+          "chunk_id": "3db24078-06db-4f27-8e02-3888e97759b5",
+          "cited_text": "Measures Self-discrepancy was measured using Seo's (1996) adaption of the Selves-Questionnaire, originally developed by Higgins et al. (1985) . It consists of 22 opposite adjectival pairs that consider three domains of the self (actual, ideal, and ought) from two perspectives (own and other). Here, we consider the three domains in relation to the self and self-view. The questions were rated using 9-point Likert-type scales with a center point of 0 (0 = not at all; 4 = strongly agree). The internal consistency reliability estimates (Cronbach's alpha) for the actual, ideal, and ought selves were 0.87, 0.90, and 0.93, respectively ( Seo, 1996 ), and those for this study were 0.88, 0.95, and 0.95, respectively. Among the 22 total items, 15 items in the “evaluative factor,” 2 items in the “potency factor,” and 2 items in the “active factor” exhibited distinctly high factor loadings and the other 3 items showed similar levels of factor loadings in both the evaluative and potency factors, establishing convergent validity ( Osgood et al., 1957 )."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 7,
+          "chunk_id": "e4418a0a-c29c-4525-beba-d0aebe0cafb7",
+          "cited_text": "The Test of Self-Conscious Affect (TOSCA-3; Song, 2008 ), originally developed by Tangney et al. (1989) , was used to measure shame and guilt. Using a scenario-based approach, the TOSCA-3 consists of 16 questions to which participants respond with what they would do in a series of everyday situations, followed by responses including shame, guilt, detachment/unconcern, externalization, and alpha and beta pride. Responses to each scenario were rated using a 5-point Likert scale (1 = not likely; 5 = very likely). In this study, items related to shame and guilt were used. The internal consistency of the TOSCA-3 was 0.81, and shame and guilt were 0.78 and 0.70, respectively ( Song, 2008 ). In this study, the internal consistency was 0.85 for shame and 0.79 for guilt. The scenarios related to each shame and guilt showed convergent validity and construct validity. Also, both emotions were related but, distinct from each other, supporting the discriminant validity ( Lacerenza et al., 2020 )."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 8,
+          "chunk_id": "d3e32e26-bace-49dd-8d3d-ba53d0db1702",
+          "cited_text": "The Center for Epidemiological Studies Depression Scale (CES-D; Radloff, 1977 ) is widely used to measure depression. The Korean version of the CES-D, compiled by Chon et al. (2001) , was used to measure depression. It consists of 20 items rated on a 4-point Likert scale (0 = almost never; 3 = almost all of the time). The internal consistency of the Korean version of the scale was 0.91 for Chon et al. (2001) and 0.92 for this study. Also, the results of factor analysis showed that a four-factor solution had an acceptable fit with 58.7% of the variability ( Chon et al., 2001 )."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 9,
+          "chunk_id": "7e5421bb-cbde-4154-99e1-ff72132d15a4",
+          "cited_text": "Anxiety was assessed using the Korean version of the State–Trait Anxiety Inventory (K-STAI; Hahn et al., 1996 ), developed from the original version of the STAI-Y ( Spielberger, 1983 ). The K-STAI includes 40 items, 20 of which assess traits and the state of anxiety. Only 20 items assessing the state of anxiety were included in this study. Participants indicated whether they felt anxious using a 4-point Likert scale (1 = strongly disagree; 4 = strongly agree). The internal consistency reliability estimate of the K-STAI was 0.92 in Hahn et al.'s (1996) study, and 0.94 in this study. Furthermore, the concurrent validity of the K-STAI with the Manifest Anxiety Scale (MAS; Taylor, 1953 ), which measures anxiety as a personality trait and the Maudsley Medical Questionnaire (MMQ, Eysenck, 1952 ) was found to be 0.50 and 0.45, respectively ( Hahn et al., 1996 )."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 10,
+          "chunk_id": "eca9fd4d-b960-4e9b-a25f-80bcf0adef95",
+          "cited_text": "The findings showed that both the partial and full mediation models showed a good fit (TLI > 0.90, CFI > 0.90, RMSEA < 0.08). The respective overall chi-squared values for the partial mediation model and the full mediation model were 401.843 and 414.008. When comparing the model fit between the nested models, a chi-square difference test revealed a significant difference between the two models. Consequently, the partial mediation model with additional direct pathways from the two self-discrepancies to depression and anxiety was selected as the final model ( Δ χ 2 p a r t i a l m e d i a t i o n m o d e l− f u l l m e d i a t i o n m o d e l( 2)= 12.165, p< 0.01 Δ χ 2 p a r t i a l m e d i a t i o n m o d e l - f u l l m e d i a t i o n m o d e l ( 2 ) = 12.165 , p < 0.01 ). The path coefficients of the final model are presented in Table 2 , and the standardized path coefficients and their significance are shown in Figure 1 . Additionally, the AIC values for the partial and full mediation models were 525.840 and 534.008, respectively, indicating a better model fit for the partial mediation model."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 11,
+          "chunk_id": "af2a7626-874e-4aeb-be5b-bda2e5557bc9",
+          "cited_text": "Table 2 <cited_table> Regression coefficients of final model (partial mediation model). *",
+          "cited_table": {
+            "num_columns": 8,
+            "rows": [
+              [
+                "Predictors",
+                "",
+                "",
+                "B",
+                "SE",
+                "β",
+                "t",
+                "R 2 R 2"
+              ],
+              [
+                "Actual/ideal self-discrepancy",
+                "→",
+                "Shame",
+                "0.27",
+                "0.04",
+                "0.43",
+                "7.60",
+                "0.184"
+              ],
+              [
+                "Actual/ought self-discrepancy",
+                "→",
+                "Guilt",
+                "0.17",
+                "0.03",
+                "0.31",
+                "5.40",
+                "0.096"
+              ],
+              [
+                "Actual/ideal self-discrepancy",
+                "→",
+                "Depression",
+                "0.09",
+                "0.03",
+                "0.20",
+                "3.50",
+                "0.175"
+              ],
+              [
+                "Shame",
+                "→",
+                "^^",
+                "0.21",
+                "0.04",
+                "0.29",
+                "5.18",
+                ""
+              ],
+              [
+                "Actual/ought self-discrepancy",
+                "→",
+                "Anxiety",
+                "0.03",
+                "0.02",
+                "0.06",
+                "1.11",
+                "0.023"
+              ],
+              [
+                "Guilt",
+                "→",
+                "^^",
+                "0.10",
+                "0.05",
+                "0.12",
+                "2.12",
+                ""
+              ],
+              [
+                "Actual/ideal self-discrepancy",
+                "↔",
+                "Actual/ought self-discrepancy",
+                "0.69",
+                "0.06",
+                "0.83",
+                "11.38",
+                "-"
+              ],
+              [
+                "Depression",
+                "↔",
+                "Anxiety",
+                "0.08",
+                "0.01",
+                "0.51",
+                "7.71",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 12,
+          "chunk_id": "92a82463-43c8-47fa-adcf-7b4f6eae2d08",
+          "cited_text": "p < 0.05, *** p < 0.001. Figure 1 Standardized path coefficients of the final model (partial mediation model). p < 0.05, ** p < 0.001. Only the pathways between the latent and non-observed variables are presented. Statistically significant pathways are marked by solid lines and an insignificant pathway from actual/ought self-discrepancy to anxiety is marked by a dotted line. Regarding the mediating variables, shame was significantly positively associated with actual/ideal self-discrepancy ( β= 0.43, t= 7.60, p< 0.001 β = 0.43 , t = 7.60 , p < 0.001 ) and guilt was significantly positively associated with actual/ought self-discrepancy ( β= 0.31, t= 5.40, p< 0.001 β = 0.31 , t = 5.40 , p < 0.001 ). In relation to the criterion variables, depression was significantly positively associated with both actual/ideal self-discrepancy ( β= 0.20, t= 3.50, p< 0.001 β = 0.20 , t = 3.50 , p < 0.001 ) and shame ( β= 0.29, t= 5.18, p< 0.001 β = 0.29 , t = 5.18 , p < 0.001 ). However, anxiety was only significantly positively associated with guilt ( β= 0.12, t= 2.12, p< 0.05 β = 0.12 , t = 2.12 , p < 0.05 ) and not to actual/ought self-discrepancy. Next, residuals of actual/ideal- and actual/ought self-discrepancy ( β= 0.83, t= 11.38, p< 0.001 β = 0.83 , t = 11.38 , p < 0.001 ), and residuals of depression and anxiety ( β= 0.51, t= 7.71, p< 0.001 β = 0.51 , t = 7.71 , p < 0.001 ) were significantly positively correlated."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 13,
+          "chunk_id": "39dc9810-0054-448a-87b3-945a09fe124f",
+          "cited_text": "Third, the direct pathway between actual and ought self-discrepancy and anxiety was not statistically significant after guilt was included as a mediator. This suggests that potential moderator(s) affect the relationship between actual/ought self-discrepancy and anxiety. Indeed, Higgins (1999) argues that possible moderators are important when considering how different self-discrepancies relate to emotional vulnerabilities. For example, in one study, both emotion regulation and resilience moderated the relationship between ought self-discrepancy and anxiety ( Gürcan-Yıldırım and Gençöz, 2020 ). In another study, self-acceptance was found to moderate the relationship between actual/ought self-discrepancy and interpersonal anxiety, suggesting that self-acceptance may play a protective role in shielding oneself from the negative ramifications of one's perceived discrepancy regarding anxiety ( Park and Chang, 2017 ). Future studies should focus on the proposed relationship between ought self-discrepancy and anxiety to further identify contributing factors."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 14,
+          "chunk_id": "8283f164-05fe-434b-b961-89791d2dc338",
+          "cited_text": "Table 3 | Effect | Estimate | SE | 95% confidence intervals (bias-corrected bootstrap) || | ^^ | ^^ | ^^ | Lower CI | Upper CI | | --- | --- | --- | --- | --- | | Actual/ideal self-discrepancy → shame → depression | 0.058 | 0.013 | 0.036 | 0.086 | | Actual/ought self-discrepancy → guilt → anxiety | 0.016 | 0.008 | 0.001 | 0.033 | Summary of results of bootstrapped mediation analyses. Estimates are unstandardized. Size of bootstrap sample is 5,000. Discussion We proposed two hypotheses grounded in Higgins (1987) self-discrepancy theory and Lewis (1987) findings regarding the distinctive functions of shame and guilt: shame mediates the relationship between actual/ideal self-discrepancy and depression (Hypothesis 1), while guilt mediates the relationship between actual/ought self-discrepancy and anxiety (Hypothesis 2). These hypotheses were supported empirically and theoretically. Despite the suggestion that two types of self-discrepancies could potentially predict depression and anxiety ( Strauman and Higgins, 1988 ), existing research on self-discrepancy has not thoroughly illuminated the distinct mechanisms through which each type relates to specific psychological problems. We believe that much can be understood by fully examining self-discrepancy and psychological problems at the conceptual and theoretical levels. Accordingly, within an integrated single model, we empirically tested Higgins (1987) theoretical framework of self-discrepancy, identifying actual/ideal self-discrepancy and actual/ought self-discrepancy as discrete predictors of psychological vulnerabilities: actual/ideal self-discrepancy and actual/ought self-discrepancy being associated with depression and anxiety, respectively."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 15,
+          "chunk_id": "9d031cf7-1dff-4a62-bedb-bdd6a274629e",
+          "cited_text": "Table 1 <cited_table> Descriptive statistics and scale intercorrelations. * p < 0.05, *** p < 0.001. N = 403. Next, confirmatory factor analysis of the measurement models and an assessment of the proposed model's fit were performed using the observed variables created through item parceling, following the two-step approach ( Anderson and Gerbing, 1988 ). The results indicated a good model fit (CFI = 0.956, TLI = 0.944, RMSEA = 0.065, 90% CI: 0.057–0.074; Hu and Bentler, 1999 ). The factor loadings (β) of the observed variables ranged from 0.75 to 0.90, indicating a good factor loading state of over 0.50 ( Hair et al., 2010 ). Having confirmed the fit of the measurement model in the initial stage, the theoretical relationship structure was further tested.",
+          "cited_table": {
+            "num_columns": 9,
+            "rows": [
+              [
+                "",
+                "M",
+                "SD",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              [
+                "1. Actual/ideal self-discrepancy",
+                "1.95",
+                "1.00",
+                "-",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "2. Actual/ought self-discrepancy",
+                "1.81",
+                "0.93",
+                "0.75",
+                "-",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "3. Shame",
+                "2.89",
+                "0.69",
+                "0.37",
+                "0.33",
+                "-",
+                "",
+                "",
+                ""
+              ],
+              [
+                "4. Guilt",
+                "3.78",
+                "0.52",
+                "0.32",
+                "0.25",
+                "0.32",
+                "-",
+                "",
+                ""
+              ],
+              [
+                "5. Depression",
+                "1.08",
+                "0.58",
+                "0.39",
+                "0.41",
+                "0.48",
+                "0.08",
+                "-",
+                ""
+              ],
+              [
+                "6. Anxiety",
+                "2.39",
+                "0.62",
+                "0.38",
+                "0.41",
+                "0.47",
+                "0.11",
+                "0.77",
+                "-"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 16,
+          "chunk_id": "1c2cd77a-012f-4a49-ac3c-ecadd58c76e0",
+          "cited_text": "Results Descriptive statistics and correlations between actual/ideal self-discrepancy, actual/ought self-discrepancy, shame, guilt, depression, and anxiety are shown in Table 1 . All variables exhibited significant positive correlations, except for guilt and depression. Given that all variables were constructed with a single-factor structure, three observation variables were generated as sub-factors for each variable using the item parceling approach in preparation for testing the proposed model ( Russell et al., 1998 ). To ensure the fulfillment of normality assumptions, skewness and kurtosis were assessed, and all variables met the relevant criteria (skewness ≤ ± ≤ ± 2, kurtosis ≤ ± ≤ ± 7; West et al., 1995 )."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 17,
+          "chunk_id": "bb5e0034-7530-4b3d-a335-2faf825e5897",
+          "cited_text": "In the self-discrepancy theory, Higgins (1987) posits that different self-discrepancies are related to different types of psychological vulnerability. Specifically, discrepancies between actual and ideal self-images are associated with dejection-related emotion (e.g., sadness, frustration, and disappointment), which corresponds to the absence of positive outcomes, such as love and approval. In contrast, conflicts between actual and ought self-state representations are associated with emotional discomfort in the presence of negative results, triggering agitation-related emotion (e.g., tension, guilt, and fear). In accordance with Higgins's proposition, a sizable body of research has supported distinct associations between different self-discrepancies and psychological problems ( Higgins et al., 1986 ; Strauman, 1989 ; Scott and O'Hara, 1993 ); however, other researchers have returned contrasting results. For example, a recent meta-analysis revealed that actual/ideal and actual/ought self-discrepancies were related to both depression and anxiety ( Mason et al., 2019 ). Other researchers have found that actual/ideal self-discrepancy is associated with both depressive and anxiety symptoms, whereas actual/ought self-discrepancy is only associated with anxiety symptoms ( Dickson et al., 2019 ). Given the large gap in understanding the relationship between specific self-discrepancies and depression and anxiety, it is necessary to explore the underlying intra-psychological processes in which mismatches in self-concept may lead to specific psychological distress ( Boldero et al., 2005 )."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 18,
+          "chunk_id": "418c8d0a-e968-4166-9e4d-efde49e555f9",
+          "cited_text": "Shame and guilt are self-conscious and secondary emotions associated with more complicated cognitive processes, such as self-reflection and self-assessment, than primary emotions, including basic and immediate responses (e.g., fear of threatening situations and sadness after a loss; Lewis et al., 1992 ; Tracy and Robins, 2007 ). These emotions rely on a sophisticated cognitive apparatus demanding advanced self-evaluative skills ( Lewis et al., 1992 ). While the terms shame and guilt have often been used interchangeably ( Dearing et al., 2005 ), extensive theoretical work has established precise conceptual and functional distinctions between these emotions ( Tangney et al., 2007 ; Zhu et al., 2019 ). Lewis (1971) highlighted “the self” in differentiating between shame and guilt. Specifically, different foci of devaluation are critical in delineating shame and guilt and the existence of the self vs. the behavior of the self. People who experience shame are likely to direct their focus inward, and “the entire self” becomes a target for devaluation (the “bad self”). They perceive themselves as “small,” “defective,” and “worthless,” especially when they fail to achieve their ideal self-presentation. Experiencing shame also comes with the feeling of being exposed, leading to behavioral withdrawal ( Sabini and Silver, 1997 ). For the experience of guilt vis-à-vis shame, the localization of negative valuation originates in specific behaviors or a lack thereof. Thus, in a guilt state, certain activities of the self become an object of reproach ( Schmader and Lickel, 2006 ), resulting in more “approaching” phenomena (e.g., apology, reparation, confession) to rectify devalued behaviors ( Frijda et al., 1989 ). Although people may feel bad for themselves when they engage in offensive behavior, their sense of global identity is retained, unimpaired, and integrated ( Lindsay-Hartz, 1984 ; Niedenthal et al., 1994 ). Because the target of negative evaluation is specific behavior, one's sense of global identity is retained, unimpaired, and integrated ( Lindsay-Hartz, 1984 ; Niedenthal et al., 1994 ). Thus, shame is more likely to be painful than guilt, as it strikes at the heart of one's identity ( Tangney, 1993 )."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 19,
+          "chunk_id": "32a6af93-5c93-4077-a60f-d399972a7d8c",
+          "cited_text": "According to Higgins's self-discrepancy theory, shame is associated with a mismatch between perceived actual/ideal selves, whereas guilt can result from actual/ought self-discrepancy. Prior studies have revealed that shame and guilt are related differently to specific psychological problems ( Orth et al., 2006 ; Jeong and Shin, 2014 ); however, the association between guilt and anxiety remains poorly understood ( Song, 2008 ; Gürcan-Yıldırım and Gençöz, 2020 ). Supporting the self-discrepancy theory (1987), the process model of self-conscious emotions illustrates that shame and guilt emerge when a widening gap between one's actual and ideal or ought self-states is perceived ( Tracy and Robins, 2004 ). Being aware of this gap can lead to tension and feelings of being flawed, inadequate, and sinful ( Piers and Singer, 1971 ; Wurmser, 1981 ; Morrison, 1989 ; Barnett et al., 2017 )."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 20,
+          "chunk_id": "70f2ef46-5565-40cf-84cf-48b1333d5786",
+          "cited_text": "Furthermore, the mediating roles of shame and guilt in the relationship between the two self-discrepancies and psychological distress were substantiated. While previous studies have employed the self-discrepancy theory to explicate the distinct impacts of varying self-discrepancies on psychological maladjustment, some findings have exhibited variability ( Tangney et al., 1998 ; Bruch et al., 2000 ). Boldero et al. (2005) suggested that an exploration of mediating or moderating variables in the self-discrepancy and psychological maladjustment relationship might be crucial. In line with this, the present study posited two distinct pathways through which actual/ideal self-discrepancy predicts depression, with shame as a mediator. Moreover, actual/ought self-discrepancy predicts anxiety with guilt as a mediator between the two variables."
+        },
+        {
+          "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+          "citation_number": 21,
+          "chunk_id": "e0cfe3f0-9dc0-4729-823e-442da6eefd5e",
+          "cited_text": "However, it is important to note that negative emotions like shame and guilt are not always accompanied by self-discrepancy ( Petrocelli and Smith, 2005 ; Chung and Cho, 2018 ). Not everyone experiencing self-discrepancy will necessarily feel shame or guilt. This raises questions about potential moderating variables that may explain when and for whom self-discrepancy triggers these negative emotions ( Higgins, 1999 ; Boldero et al., 2005 ). For example, individuals with a high fear of social evaluation exhibit a strong positive link between self-discrepancy and shame, whereas those with low fear of negative evaluation from others do not exhibit the same pattern. This suggests that the fear of being judged in social situations could moderate the relationship between self-discrepancy and negative emotion of shame ( Liss et al., 2013 ). Additionally, emotional clarity acts as a possible protective factor, moderating the relationship between actual/ideal self-discrepancy and shame ( Won and Kim, 2019 )."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "10",
+    "autor": "Borges et al. (2024)",
+    "uuid": "0e560341-ebd6-433e-867f-1114b2861bb1",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 1.4 (e 1.2) que, em enfermeiras da linha de frente durante a COVID-19, a culpa retrospectiva (hindsight guilt) relacionada ao sofrimento moral no Tempo 1 mediou a progressão para ideação suicida 3 meses depois (OR = 1.39, p = 0.03), correlacionou-se com sintomas depressivos no baseline (r = 0.41) e em 3 meses (r = 0.33), e que trabalhos longitudinais anteriores mostram que o sofrimento moral prediz aumento de culpa ao longo de 7 meses.",
+    "titulo_manifesto": "Guilt, not Shame, Mediates the Longitudinal Relationship between Moral Distress and Suicidal Ideation Among Frontline Nurses during COVID-19 - PMC",
+    "pergunta": "No artigo de Borges et al. (2024): (1) A mediação longitudinal da relação entre sofrimento moral no Tempo 1 e ideação suicida 3 meses depois via hindsight guilt (OR = 1.39, p = 0.03) e as correlações com depressão (r = 0.41 no baseline e r = 0.33 aos 3 meses) são achados empíricos próprios do estudo? (2) A afirmação de que o sofrimento moral prediz aumento de culpa ao longo de 7 meses é achado próprio ou citação secundária da introdução/discussão?",
+    "resposta": "### (A) O que os autores mediram e testaram empiricamente\n\n* **Identificação dos autores e referência:** A autoria do artigo é de **Cenkner, Burton, Jenkins, Chan e Zalta** (publicação online em 2025, edição de 2026), e não de Borges et al. (2024) [1-4]. A referência \"Borges et al. (2024)\" **NÃO CONSTA NA FONTE** [5].\n* **Desenho e amostra:** Trata-se de um **estudo observacional longitudinal (prospectivo)** com duas coletas por autorrelato online separadas por **3 meses** (Tempo 1 entre maio e agosto de 2021; Tempo 2 entre agosto e novembro de 2021) [6, 7]. A amostra foi composta por **N = 96 enfermeiros registrados** na Califórnia (humanos, 88,5% mulheres, idade média de 37,48 anos, DP = 9,57) que cuidaram diretamente de pacientes com COVID-19 por pelo menos 3 meses e relataram ter vivenciado ou testemunhado evento que contrariou sua moral ou valores [7-9].\n* **Variáveis avaliadas:** O preditor foi o sofrimento moral no Tempo 1 (MMD-HP, α = 0,92) [10, 11]. Os mediadores paralelos, ambos medidos também no Tempo 1, foram a **culpa retrospectiva relacionada ao sofrimento moral** (subescala de viés retrospectivo/responsabilidade do TRGI, α = 0,85) e a **vergonha internalizada relacionada ao sofrimento moral** (subescala do TRSI, α = 0,94) [11-14]. Os desfechos no Tempo 2 foram **ideação suicida** no último mês (item 1 da SIDAS, dicotomizado) e **sintomas depressivos** nas últimas duas semanas (PHQ-8, α = 0,92 no T1 e 0,94 no T2), controlados pelos respectivos escores basais (e por idade no modelo de ideação suicida) [14-16].\n* **Resultados empíricos significativos versus não significativos (Ponto 1):**\n  * **Mediação na ideação suicida (Tempo 2):** A culpa retrospectiva no Tempo 1 mediou significativamente a relação entre sofrimento moral no Tempo 1 e ideação suicida no Tempo 2 (**OR = 1,39; IC 95% [1,05; 2,58]; *p* = 0,03**), em modelo com ajuste R²_MF = 0,48 [6, 17]. O efeito direto do sofrimento moral sobre a ideação suicida no Tempo 2 foi **não significativo** (OR = 1,42; IC 95% [0,62; 3,26]; *p* = 0,40), assim como a mediação pela vergonha internalizada (**OR = 0,84; IC 95% [0,39; 1,28]; *p* = 0,40**) [6, 17].\n  * **Correlações da culpa retrospectiva com depressão:** Na matriz de correlações bivariadas (Tabela 2), a culpa retrospectiva no Tempo 1 apresentou correlação positiva significativa com **depressão no Tempo 1 / baseline (*r* = 0,41; *p* < 0,001; n = 95)** e com **depressão no Tempo 2 / após 3 meses (*r* = 0,33; *p* = 0,001; n = 95)** [16, 18].\n  * **Mediação na depressão (Tempo 2):** No modelo de mediação para sintomas depressivos (*F*(4, 87) = 18,74; *p* < 0,001; R² = 0,46), houve efeito direto positivo significativo do sofrimento moral no Tempo 1 sobre depressão no Tempo 2 (B = 0,20; *p* = 0,03), porém **nem a culpa retrospectiva (B = 0,03; *p* = 0,75) nem a vergonha internalizada (B = −0,05; *p* = 0,59)** mediaram essa relação [6, 19].\n* **Natureza da evidência (causalidade vs. associação):** **Não há prova causal**, apenas associação estatística prospectiva e mediação estatística em estudo observacional por autorrelato [6, 7, 20]. Os próprios autores destacam como limitação que o preditor (sofrimento moral) e os mediadores (culpa e vergonha) foram medidos no mesmo ponto temporal (Tempo 1), impossibilitando estabelecer temporalidade verdadeira entre eles [20].\n\n---\n\n### (B) O que é apenas citação secundária de outros autores\n\n* **Aumento de culpa ao longo de 7 meses (Ponto 2):** A afirmação de que maiores níveis de sofrimento moral predizem aumento nos níveis de culpa relacionada ao sofrimento moral ao longo de **7 meses** é **exclusivamente uma citação secundária na Introdução**, referente ao estudo de **Fischer et al. (2022)** com uma coorte de 786 profissionais de saúde durante o pico inicial da pandemia de COVID-19 [21, 22]. O estudo presente acompanhou os participantes por 3 meses e não testou o aumento da culpa ao longo de 7 meses [6, 7, 20].\n* **Outras menções a Borges:** Na Introdução, o artigo cita **Borges et al. (2021)** (e não 2024) apenas como referência secundária de que eventos moralmente angustiantes em enfermeiros pioram o funcionamento psicossocial e aumentam o risco de depressão e ideação suicida [5, 23].\n\n---\n\n### (C) Veredito Padronizado\n\n**`Parcial`**\n\nOs achados estatísticos do item (1) são resultados empíricos próprios deste estudo (cujos autores são Cenkner et al., e não Borges et al., 2024, que **NÃO CONSTA NA FONTE**), enquanto a afirmação do item (2) sobre o aumento de culpa ao longo de 7 meses é apenas uma citação secundária de Fischer et al. (2022) na Introdução [1, 2, 5, 6, 16-18, 21, 22].\n\n🔍 Se precisar auditar os detalhes originais do estudo de Fischer et al. (2022) ou verificar o artigo de Borges et al. (2021), posso pesquisar na web para localizar as fontes primárias e verificar se deseja importá-las ao notebook.",
+    "raw": {
+      "answer": "### (A) O que os autores mediram e testaram empiricamente\n\n* **Identificação dos autores e referência:** A autoria do artigo é de **Cenkner, Burton, Jenkins, Chan e Zalta** (publicação online em 2025, edição de 2026), e não de Borges et al. (2024) [1-4]. A referência \"Borges et al. (2024)\" **NÃO CONSTA NA FONTE** [5].\n* **Desenho e amostra:** Trata-se de um **estudo observacional longitudinal (prospectivo)** com duas coletas por autorrelato online separadas por **3 meses** (Tempo 1 entre maio e agosto de 2021; Tempo 2 entre agosto e novembro de 2021) [6, 7]. A amostra foi composta por **N = 96 enfermeiros registrados** na Califórnia (humanos, 88,5% mulheres, idade média de 37,48 anos, DP = 9,57) que cuidaram diretamente de pacientes com COVID-19 por pelo menos 3 meses e relataram ter vivenciado ou testemunhado evento que contrariou sua moral ou valores [7-9].\n* **Variáveis avaliadas:** O preditor foi o sofrimento moral no Tempo 1 (MMD-HP, α = 0,92) [10, 11]. Os mediadores paralelos, ambos medidos também no Tempo 1, foram a **culpa retrospectiva relacionada ao sofrimento moral** (subescala de viés retrospectivo/responsabilidade do TRGI, α = 0,85) e a **vergonha internalizada relacionada ao sofrimento moral** (subescala do TRSI, α = 0,94) [11-14]. Os desfechos no Tempo 2 foram **ideação suicida** no último mês (item 1 da SIDAS, dicotomizado) e **sintomas depressivos** nas últimas duas semanas (PHQ-8, α = 0,92 no T1 e 0,94 no T2), controlados pelos respectivos escores basais (e por idade no modelo de ideação suicida) [14-16].\n* **Resultados empíricos significativos versus não significativos (Ponto 1):**\n  * **Mediação na ideação suicida (Tempo 2):** A culpa retrospectiva no Tempo 1 mediou significativamente a relação entre sofrimento moral no Tempo 1 e ideação suicida no Tempo 2 (**OR = 1,39; IC 95% [1,05; 2,58]; *p* = 0,03**), em modelo com ajuste R²_MF = 0,48 [6, 17]. O efeito direto do sofrimento moral sobre a ideação suicida no Tempo 2 foi **não significativo** (OR = 1,42; IC 95% [0,62; 3,26]; *p* = 0,40), assim como a mediação pela vergonha internalizada (**OR = 0,84; IC 95% [0,39; 1,28]; *p* = 0,40**) [6, 17].\n  * **Correlações da culpa retrospectiva com depressão:** Na matriz de correlações bivariadas (Tabela 2), a culpa retrospectiva no Tempo 1 apresentou correlação positiva significativa com **depressão no Tempo 1 / baseline (*r* = 0,41; *p* < 0,001; n = 95)** e com **depressão no Tempo 2 / após 3 meses (*r* = 0,33; *p* = 0,001; n = 95)** [16, 18].\n  * **Mediação na depressão (Tempo 2):** No modelo de mediação para sintomas depressivos (*F*(4, 87) = 18,74; *p* < 0,001; R² = 0,46), houve efeito direto positivo significativo do sofrimento moral no Tempo 1 sobre depressão no Tempo 2 (B = 0,20; *p* = 0,03), porém **nem a culpa retrospectiva (B = 0,03; *p* = 0,75) nem a vergonha internalizada (B = −0,05; *p* = 0,59)** mediaram essa relação [6, 19].\n* **Natureza da evidência (causalidade vs. associação):** **Não há prova causal**, apenas associação estatística prospectiva e mediação estatística em estudo observacional por autorrelato [6, 7, 20]. Os próprios autores destacam como limitação que o preditor (sofrimento moral) e os mediadores (culpa e vergonha) foram medidos no mesmo ponto temporal (Tempo 1), impossibilitando estabelecer temporalidade verdadeira entre eles [20].\n\n---\n\n### (B) O que é apenas citação secundária de outros autores\n\n* **Aumento de culpa ao longo de 7 meses (Ponto 2):** A afirmação de que maiores níveis de sofrimento moral predizem aumento nos níveis de culpa relacionada ao sofrimento moral ao longo de **7 meses** é **exclusivamente uma citação secundária na Introdução**, referente ao estudo de **Fischer et al. (2022)** com uma coorte de 786 profissionais de saúde durante o pico inicial da pandemia de COVID-19 [21, 22]. O estudo presente acompanhou os participantes por 3 meses e não testou o aumento da culpa ao longo de 7 meses [6, 7, 20].\n* **Outras menções a Borges:** Na Introdução, o artigo cita **Borges et al. (2021)** (e não 2024) apenas como referência secundária de que eventos moralmente angustiantes em enfermeiros pioram o funcionamento psicossocial e aumentam o risco de depressão e ideação suicida [5, 23].\n\n---\n\n### (C) Veredito Padronizado\n\n**`Parcial`**\n\nOs achados estatísticos do item (1) são resultados empíricos próprios deste estudo (cujos autores são Cenkner et al., e não Borges et al., 2024, que **NÃO CONSTA NA FONTE**), enquanto a afirmação do item (2) sobre o aumento de culpa ao longo de 7 meses é apenas uma citação secundária de Fischer et al. (2022) na Introdução [1, 2, 5, 6, 16-18, 21, 22].\n\n🔍 Se precisar auditar os detalhes originais do estudo de Fischer et al. (2022) ou verificar o artigo de Borges et al. (2021), posso pesquisar na web para localizar as fontes primárias e verificar se deseja importá-las ao notebook.",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nNo artigo de Borges et al. (2024): (1) A mediação longitudinal da relação entre sofrimento moral no Tempo 1 e ideação suicida 3 meses depois via hindsight guilt (OR = 1.39, p = 0.03) e as correlações com depressão (r = 0.41 no baseline e r = 0.33 aos 3 meses) são achados empíricos próprios do estudo? (2) A afirmação de que o sofrimento moral prediz aumento de culpa ao longo de 7 meses é achado próprio ou citação secundária da introdução/discussão?",
+      "conversation_id": "6d18df5b-fad6-43c4-be87-e18ee438a374",
+      "sources_used": [
+        "0e560341-ebd6-433e-867f-1114b2861bb1"
+      ],
+      "citations": {
+        "1": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "2": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "3": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "4": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "5": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "6": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "7": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "8": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "9": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "10": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "11": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "12": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "13": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "14": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "15": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "16": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "17": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "18": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "19": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "20": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "21": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "22": "0e560341-ebd6-433e-867f-1114b2861bb1",
+        "23": "0e560341-ebd6-433e-867f-1114b2861bb1"
+      },
+      "references": [
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 1,
+          "chunk_id": "adf121de-26d0-41c1-8fb4-f366eeebce6b",
+          "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC13098317/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice J Clin Psychol . Author manuscript; available in PMC: 2026 Apr 22. Published in final edited form as: J Clin Psychol. 2025 Oct 21;82(2):189–197. doi: 10.1002/jclp.70056 Search in PMC Search in PubMed View in NLM Catalog Add to search"
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 2,
+          "chunk_id": "879986fc-459d-42c9-b38c-995e0ded1aef",
+          "cited_text": "Guilt, not Shame, Mediates the Longitudinal Relationship between Moral Distress and Suicidal Ideation Among Frontline Nurses during COVID-19 David P Cenkner David P Cenkner 1 Department of Psychological Science, University of California, Irvine, Irvine, California Find articles by David P Cenkner 1 , Candace W Burton Candace W Burton 2 School of Nursing, University of Nevada, Las Vegas, Las Vegas, Nevada Find articles by Candace W Burton 2 , Danisha Jenkins Danisha Jenkins 3 School of Nursing, San Diego State University"
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 3,
+          "chunk_id": "349c71fb-8319-40e2-92ee-5be90ea6a082",
+          "cited_text": "Find articles by Danisha Jenkins 3 , Garrett K Chan Garrett K Chan 4 HealthImpact, Oakland, California 5 Department of Physiological Nursing, University of California, San Francisco, San Francisco, California Find articles by Garrett K Chan 4, 5 , Alyson K Zalta Alyson K Zalta 1 Department of Psychological Science, University of California, Irvine, Irvine, California Find articles by Alyson K Zalta 1 Author information Article notes Copyright and License information 1 Department of Psychological Science, University of California, Irvine, Irvine, California 2"
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 4,
+          "chunk_id": "391e11f1-ca01-4507-9b15-8f39e799dfad",
+          "cited_text": "School of Nursing, University of Nevada, Las Vegas, Las Vegas, Nevada 3 School of Nursing, San Diego State University 4 HealthImpact, Oakland, California 5 Department of Physiological Nursing, University of California, San Francisco, San Francisco, California * Correspondence concerning this paper should be addressed to Alyson K. Zalta, University of California, Irvine, 4556 Social and Behavioral Sciences Gateway, Irvine, CA 92697. azalta@uci.edu Issue date 2026 Feb. PMC Copyright notice PMCID: PMC13098317 NIHMSID: NIHMS2155775 PMID: 41117444"
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 5,
+          "chunk_id": "f875d171-31b5-40ee-8c8a-f021d4d03582",
+          "cited_text": "Borges LM, Holliday R, Barnes SM, Bahraini NH, Kinney A, Forster JE, & Brenner LA (2021). A longitudinal analysis of the role of potentially morally injurious events on COVID-19-related psychosocial functioning among healthcare providers. PLOS ONE, 16(11), e0260033. 10.1371/journal.pone.0260033 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bryan CJ, Bryan AO, Roberge E, Leifker FR, & Rozek DC (2018). Moral injury, posttraumatic stress disorder, and suicidal behavior among National Guard personnel. Psychological Trauma: Theory, Research, Practice, and Policy, 10, 36–45. 10.1037/tra0000290 [ DOI ] [ PubMed ] [ Google Scholar ]"
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 6,
+          "chunk_id": "87948f63-bbd3-4efc-91b1-d8d72bb20130",
+          "cited_text": "Methods: Registered nurses ( N = 96) who directly cared for COVID-19 patients completed self-report assessments at two time points over three months between May and November of 2021. Results: Time 1 guilt (OR = 1.39, p = .03) mediated the relationship between Time 1 moral distress and Time 2 suicidal ideation, controlling for Time 1 suicidal ideation. By contrast, Time 1 shame was not a significant mediator (OR = 0.84, p = .40). Neither guilt (B = 0.03, p = .75) nor shame (B = −0.05, p = .59) at Time 1 mediated the relationship between Time 1 moral distress and Time 2 depression symptoms, controlling for Time 1 depression symptoms. However, there was a significant direct effect of Time 1 moral distress on Time 2 depression symptoms (B = 0.20, p = .03) in this model."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 7,
+          "chunk_id": "64d92541-2ebd-4df4-844d-12932d13811e",
+          "cited_text": "Open in a new tab Procedures Participants were recruited through professional organization email listservs. Within the advertisements, participants were able to select a link that sent them to the study consent form. If participants consented to study participation, they were then directed to the online survey. Overall, participants completed two online 30-minute Qualtrics surveys, and were compensated with a $30 gift card for their time. The first survey was completed between May and August of 2021 and the second was completed three months later between August and November of 2021. To identify participants who encountered an event that caused moral distress, participants were asked, “While working with COVID-19 patients, have you ever experienced or witnessed an event that went against your own morals or values?” Participants who responded “yes” to this question were asked to provide a description of the event (see Burton et al., (2023b) for a detailed description of the events reported). Participants were asked to think about this event when completing measures of moral distress-related hindsight guilt and moral distress-related internalized shame. Only participants who responded “yes” to encountering a moral distress-related event at the first time point of data collection and passed 4 of 5 attention checks that were included in both Time 1 and Time 2 surveys were included in the analyses reported here. The current study was approved by the University of California, Irvine institutional review board."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 8,
+          "chunk_id": "0aa29546-d608-4a7d-97d8-caad63ba7fe3",
+          "cited_text": "Methods Participants The current sample ( N = 96) consisted of registered licensed nurses in the state of California who directly cared for patients with COVID-19 for at least 3 months. The current sample represents a subsample of nurses taken from a larger dataset and published elsewhere ( N = 319; Burton et al., 2023b ). The participants had a mean age of 37.48 ( SD = 9.57), were majority female (89%), and the racial breakdown was 65% White, 14% Asian, 10% Mixed, and 11% comprised of other races. Table 1 provides further demographic and nursing characteristic information."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 9,
+          "chunk_id": "3c4fb837-ecc4-4bd3-ae22-abf17bc88a18",
+          "cited_text": "Table 1. Participant demographic characteristics Variable M ( SD ) <cited_table> <cited_table> <cited_table>",
+          "cited_table": {
+            "num_columns": 2,
+            "rows": [
+              [
+                "",
+                ""
+              ],
+              [
+                "Age",
+                "37.48 (9.57)"
+              ],
+              [
+                "Years worked as a nurse",
+                "9.91 (8.31)"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 10,
+          "chunk_id": "ba905d18-ed94-4885-aa30-13eb44044625",
+          "cited_text": "Measures Moral Distress during COVID-19 The Measure of Moral Distress for Health Care Professionals (MMD-HP; Epstein et al., 2019 ) is a 27-item scale that assesses causes of moral distress among health care professionals at the patient, unit, and system level. Participant instructions for the MMD-HP were slightly modified to ask participants to think specifically about their workplace during the COVID-19 pandemic. Specifically, in the instructions we added, “Please indicate how frequently you have experienced each item during the COVID-19 pandemic.” Participants answered questions on a 5-point Likert scale to assess for how frequently a morally distressing event occurred (0 = never; 4 = very frequently) and how distressing the event was at that time (0 = none; 4 = very distressing). Participants' frequency scores were multiplied by their distress score to create a composite score. Higher scores indicate higher levels of moral distress. In the current study, the MMD-HP had high internal reliability (α = .92)."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 11,
+          "chunk_id": "6705f345-8e90-4c86-ac90-07405f46f315",
+          "cited_text": "Data Analysis All analyses were conducted using SPSS version 28. Bivariate correlations were first conducted to analyze the relationships between the predictor variable (moral distress at Time 1), the mediators (moral distress-related internalized shame and moral distress-related hindsight guilt at Time 1), and the outcome variables (suicidal ideation and depression symptoms at Time 1 and 2). Age and years employed as a nurse (collected at Time 1) were examined as potential covariates by examining their relationship with the outcome variables (suicidal ideation and depression symptoms at Time 2). Only variables that were found to be significantly correlated with the outcome variables at p < .05 were included in the subsequent models."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 12,
+          "chunk_id": "a34a32d7-eb9c-449f-a724-175c8bceafa0",
+          "cited_text": "Moral Distress-Related Shame The Trauma Related Shame Inventory (TRSI; Øktedalen et al., 2014 ) is a 24-item scale that assesses shame in response to a traumatic event. In the current study, the TRSI was used to assess feelings of shame related to the participant's endorsed moral distress-related event when working with COVID-19 patients. Specifically, participants were given the instructions of, “Please take a few moments to think about the event that you wrote about earlier (i.e., the event that most strongly went against your morals or values and caused you the most distress.) Then read each statement carefully and decide how much it applies to you.” Because the TRSI is a trauma-related measure, some questions contain the word “traumatic experience.” For the current study, the word traumatic experience was replaced with the word “event” to be consistent with the participant's endorsed moral distress-related event. For example, item number one on the TRSI states, “As a result of my traumatic experience, I have lost respect for myself.” In the current study, this was adapted to ask, “As a result of the event, I have lost respect for myself.” Participants answered questions on a 4-point Likert scale (0 = not at all correct about me; 3 = completely correct about me) with higher scores indicating greater shame. Only the 12-item internalized shame subscale was administered to reduce participant burden. In the current study, the TRSI internalized subscale had high internal reliability (α = .94)."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 13,
+          "chunk_id": "ecb6903c-e9e0-452c-8e33-34ed86692bad",
+          "cited_text": "Moral Distress-Related Guilt The Trauma-Related Guilt Inventory (TRGI; Kubany et al., 1996 ) is a 32-item scale that assesses feelings of guilt in response to a traumatic event. In the current study, the TRGI was used to assess feelings of guilt related to the participant's endorsed moral distress-related event when working with COVID-19 patients. Participants answered questions on a 5-point Likert scale (0 = not at all true; 4 = extremely true) with higher scores indicating greater guilt. Only the 7-item hindsight bias/responsibility subscale was used to represent the guilt variable because questions from this subscale asked individuals to rate their behavioral responsibility in relation to their moral distress-related event, which aligns more closely with how individuals experience guilt in theories of moral injury ( Litz et al., 2009 ). Because the TRGI is a trauma-related measure, the instructions were adapted to assess for feelings of guilt related to the participant's endorsed moral distress-related event when working with COVID-19 patients. Specifically, participants were given the instructions of, “Please take a few moments to think about the event that you wrote about earlier (i.e., the event that most strongly went against your morals or values and caused you the most distress). All of the following statements ask about that experience. Choose the answer that matches how well the statement describes how you feel about the experience.” Within the TRIG hindsight bias/responsibility subscale, no question mentions the word “trauma,” thus no adaption within each question was needed. In the current study, the TRGI hindsight bias/responsibility subscale had good internal reliability (α = .85)."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 14,
+          "chunk_id": "1368fe78-62a8-4dc4-b6c5-6e9476cc3567",
+          "cited_text": "Two mediation models were then conducted using SPSS PROCESS macro model 4 with 5,000 bootstrapped samples ( Hayes, 2017 ). The use of a bootstrapped sample size of 5,000 was chosen to help reduce bias and improve the precision of the estimates, particularly when working with smaller sample sizes ( Preacher & Hayes, 2008 ). In both mediation models, moral distress-related internalized shame and moral distress-related hindsight guilt were entered as parallel mediators. The first model examined how Time 1 moral distress-related internalized shame and Time 1 moral distress-related hindsight guilt mediated the relationship between Time 1 moral distress-related events and Time 2 suicidal ideation with Time 1 suicidal ideation included as a covariate. Given that the outcome variable of suicidal ideation was dichotomized, all results are expressed as odds ratios. The second model examined how Time 1 moral distress-related internalized shame and Time 1 moral distress-related hindsight guilt mediated the relationship between Time 1 moral distress-related events and Time 2 depression symptoms with Time 1 depression symptoms included as a covariate. Given that the variable of depression symptoms was continuous, all results are expressed as standardized beta coefficients."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 15,
+          "chunk_id": "914a115d-aa17-4556-b936-1177caee7c1d",
+          "cited_text": "Suicidal Ideation The Suicide Ideation Attributes Scale (SIDAS; van Spijker et al., 2014 ) is a 5-item self-report measure that assesses for suicidal ideation over the past month. Participants rated the frequency of suicidal ideation on a 10-point Likert scale (0 = never; 10 = always). Item 1 of the SIDAS at both Time 1 and Time 2 were coded as binary variables to indicate past month suicidal ideation (history of past month suicidal ideation = 1; no history of past month suicidal ideation = 0). Depression Symptoms The Patient Health Questionnaire-8 (PHQ-8; Kroenke et al., 2009 ) assesses depression symptoms over the past two weeks on a 4-point Likert Scale (0 = not at all; 3 = nearly every day). Item 9 on the PHQ that asked participants about suicidal ideation was not administered to participants because the current study used the SIDAS to capture suicidal ideation. Higher scores on the PHQ-8 indicate a greater severity of depression symptoms. In the current study, the PHQ-8 had high internal reliability at both Time 1 and Time 2 (Time 1 α = .92; Time 2 α = .94)."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 16,
+          "chunk_id": "7681dbb6-b9d0-409b-9a64-8bfe23a7138b",
+          "cited_text": "Results Age was significantly correlated with Time 2 suicidal ideation ( r = −.27; p < .01) and non-significantly correlated with Time 2 depression symptoms ( r = −.09; p = .41). Therefore, age was retained and included as a covariate in the mediation model with Time 2 suicidal ideation as the outcome variable. Of the 96 participants, 20 (20.8%) endorsed past month suicidal ideation at Time 1 and 29 (30.2%) endorsed past month suicidal ideation at Time 2. Table 2 presents the means, standard deviations, and correlations between all variables. Notably, the correlations between Time 1 moral distress and Time 2 suicidal ideation ( r = .23; p = .03) and Time 2 depression symptoms ( r = .44; p <.001) were of small-medium and medium-large effect sizes, respectively. Moral distress-related internalized shame at Time 1 was correlated with Time 2 suicidal ideation (r = .29; p = .005) and Time 2 depression symptoms ( r = .29; p = .004) with a medium effect size. Finally, moral distress-related hindsight guilt at Time 1 was correlated with Time 2 suicidal ideation ( r = .38; p < .001) at a medium-large effect size and Time 2 depression symptoms ( r = .33; p = .001) at a medium effect size."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 17,
+          "chunk_id": "06f4bd38-8bde-4867-956e-5e021f4e5abc",
+          "cited_text": "Open in a new tab Note. N = 92–96 due to missing data. Values above the diagonal represent the number of participants for each correlation. Values below the diagonal represent the correlational values. T1 = Time 1; T2 = Time 2; Int. = Internalized; SI = Suicidal Ideation; SD = Standard deviation. * p < 0.05; ** p < 0.01; *** p < 0.001. Figure 1 presents the mediation model with Time 2 suicidal ideation as the outcome variable. Results revealed a McFadden pseudo-R-squared R 2 MF = 0.48. McFadden values above 0.4 have been deemed to have an excellent model fit ( McFadden, 1979 ). Further, results revealed a non-significant direct effect between Time 1 moral distress and Time 2 suicidal ideation (OR = 1.42, 95% CI [0.62, 3.26], p = .40). However, moral distress-related hindsight guilt had a significant indirect effect (OR = 1.39, 95% CI [1.05, 2.58], p = .03) and mediated the relationship between moral distress assessed at Time 1 and suicidal ideation assessed at Time 2, covarying for age and suicidal ideation assessed at Time 1. Moral distress-related internalized shame was not a significant mediator in this model (OR = 0.84, 95% CI [0.39, 1.28], p = .40)."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 18,
+          "chunk_id": "558dd131-3f95-44a3-9c9f-4ed47069654d",
+          "cited_text": "Table 2. Bivariate correlations. 1 2 3 4 5 6 7 8 9 <cited_table>",
+          "cited_table": {
+            "num_columns": 10,
+            "rows": [
+              [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "1. Age",
+                "-",
+                "95",
+                "92",
+                "94",
+                "95",
+                "95",
+                "95",
+                "95",
+                "95"
+              ],
+              [
+                "2. Years Worked",
+                ".77",
+                "-",
+                "93",
+                "95",
+                "96",
+                "96",
+                "96",
+                "96",
+                "96"
+              ],
+              [
+                "3. Moral Distress",
+                "−.16",
+                "−.16",
+                "-",
+                "92",
+                "93",
+                "93",
+                "93",
+                "93",
+                "93"
+              ],
+              [
+                "4. Hindsight Guilt",
+                "−.15",
+                "−.08",
+                ".41",
+                "-",
+                "95",
+                "95",
+                "95",
+                "95",
+                "95"
+              ],
+              [
+                "5. Int. Shame",
+                "−.01",
+                ".07",
+                ".39",
+                ".55",
+                "-",
+                "96",
+                "96",
+                "96",
+                "96"
+              ],
+              [
+                "6. T1 SI",
+                "−.20",
+                "−.15",
+                ".14",
+                ".29",
+                ".38",
+                "-",
+                "96",
+                "96",
+                "96"
+              ],
+              [
+                "7. T1 Depression",
+                "−.23",
+                "−.24",
+                ".43",
+                ".41",
+                ".44",
+                ".53",
+                "-",
+                "96",
+                "96"
+              ],
+              [
+                "8. T2 SI",
+                "−.27",
+                "−.16",
+                ".23",
+                ".38",
+                ".29",
+                ".67",
+                ".51",
+                "-",
+                "96"
+              ],
+              [
+                "9. T2 Depression",
+                "−.09",
+                "−.08",
+                ".44",
+                ".33",
+                ".29",
+                ".33",
+                ".65",
+                ".56",
+                "-"
+              ],
+              [
+                "Mean",
+                "37.48",
+                "9.91",
+                "178.12",
+                "5.08",
+                "4.13",
+                "-",
+                "6.94",
+                "-",
+                "8.71"
+              ],
+              [
+                "SD",
+                "9.57",
+                "8.31",
+                "84.08",
+                "5.51",
+                "6.08",
+                "-",
+                "6.34",
+                "-",
+                "6.92"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 19,
+          "chunk_id": "5522afa7-084b-4673-853e-f73bf7088bd9",
+          "cited_text": "Figure 2 presents the mediation model with Time 2 depression symptoms as the outcome variable. Results revealed the overall model was significant F (4, 87) = 18.74, p < .001; R 2 = 0.46). Further, results revealed a significant direct effect between Time 1 moral distress and Time 2 depression symptoms (B = 0.20, p = .03), covarying for depression symptoms at Time 1. However, neither moral distress-related hindsight guilt (B = 0.03, p = .75) or moral distress-related internalized shame (B = −0.05, p = .59) mediated the relationship between Time 1 moral distress and Time 2 depression symptoms in this model."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 20,
+          "chunk_id": "3e667f71-29d3-42ff-ad4b-6361861d2607",
+          "cited_text": "The present study has several limitations to consider when interpreting the results. First, our sample was majority female (89%), all were nurses, and individuals self-selected into the study. Therefore, we are unsure if the findings would adequately generalize to male nurses, other healthcare workers, or a random sample of nurses. Second, the data were collected via self-report increasing the potential for participant error or underreporting of symptoms. Third, our predictor variable of moral distress-related events and our mediator variables of moral distress-related internalized shame and moral distress-related hindsight guilt were both assessed at the same time point. Thus, we are unable to ascertain true temporality between these variables. Fourth, we were unable to include depression at Time 1 as a covariate in the suicidal ideation model due to concerns about multicollinearity in a small sample size. Future research may want to include depression as a covariate when examining suicidal ideation as an outcome. Finally, we only assessed for changes in variables over a 3-month period when the pandemic was already well underway (first assessment May – August 2021 and second assessment August 2021 – November 2021). Therefore, it is not clear whether the same results would be found at different time periods during the pandemic and whether the relationships found would be stable over a longer period. Future research should aim to replicate our findings using a larger sample size, use prospective designs, test other emotional mediators common to moral distress including anger, and aim to examine subgroup analyses (e.g., age, gender, or years of experience) to uncover which specific nurses may be at highest risk for suicidal ideation after experiencing morally distressing events. In addition to other emotional mediators, future research may want to test how depression symptoms mediate the relationship between moral distress and suicidal ideation."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 21,
+          "chunk_id": "b6225971-db2d-493d-8e23-4396ea5399bf",
+          "cited_text": "The moral emotions of guilt and shame resulting from moral distress may explain the relationships between moral distress and suicidal ideation and moral distress and depression symptoms. According to Litz and colleagues' (2009) theory, when individuals are faced with internal conflict and dissonance from potentially morally distressing events, negative moral emotions, such as guilt and shame, typically occur. Moral distress has been empirically linked to guilt and shame in both nursing and non-nursing populations ( Barr, 2020 ; Bryan et al., 2018 ; Cenkner et al., 2023 ; Dehkordi et al., 2024 ; Deschenes et al., 2020 ). Guilt is a moral emotion that involves feelings of remorse or responsibility over an action that the individual has either perceived to have committed, or actually committed ( Tangney and Dearing, 2003 ). Shame is a moral emotion that involves an extreme negative evaluation of the self with feelings of worthlessness or inadequacy ( Tangney and Dearing, 2003 ). Outside the context of encountering moral distress-related workplace events, previous research has found guilt and shame to have different strengths of associations with depression and suicidal ideation. For example, a meta-analytic review found shame to be more strongly associated with depression symptoms when compared to guilt ( Kim et al., 2011 ), whereas multiple cross-sectional empirical studies have found guilt to be more strongly associated with suicidal ideation compared to shame ( Bryan et al., 2013 ; Kealy et al., 2021 ). However, little to no research has been conducted on the associations between guilt and shame related to a morally distressing event (i.e., moral distress-related guilt / moral distress-related shame) with depression and suicidal ideation. For example, one study that examined a cohort of 786 healthcare workers assessed twice over a 7-month period during the initial peak of the COVID-19 pandemic, found that greater levels of moral distress predicted increased levels of moral distress-related guilt ( Fischer et al., 2022 ). However, research on moral distress-related shame among healthcare workers is understudied ( Riedel et al., 2022 ) and no study to date has examined how moral distress-related guilt and moral distress-related shame may longitudinally mediate the relationships between moral distress and depression and suicidal ideation in a sample of frontline nurses during COVID-19."
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 22,
+          "chunk_id": "84daecda-b8b6-4021-8f0e-abf738935664",
+          "cited_text": "Epstein EG, Whitehead PB, Prompahakul C, Thacker LR, & Hamric AB (2019). Enhancing Understanding of Moral Distress: The Measure of Moral Distress for Health Care Professionals. AJOB Empirical Bioethics, 10(2), 113–124. 10.1080/23294515.2019.1586008 [ DOI ] [ PubMed ] [ Google Scholar ] Fischer IC, Norman SB, Feder A, Feingold JH, Peccoralo L, Ripp J, & Pietrzak RH (2022). Downstream consequences of moral distress in COVID-19 frontline healthcare workers: Longitudinal associations with moral injury-related guilt. General Hospital Psychiatry, 79, 158–161. 10.1016/j.genhosppsych.2022.11.003 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Groves S, Lascelles K, & Hawton K (2023). Suicide, self-harm, and suicide ideation in nurses and midwives: A systematic review of prevalence, contributory factors, and interventions. Journal of Affective Disorders, 331, 393–404. 10.1016/j.jad.2023.03.027 [ DOI ] [ PubMed ] [ Google Scholar ] Haddad LM, Annamaraju P, & Toney-Butler TJ (2023). Nursing Shortage. In StatPearls. StatPearls Publishing. http://www.ncbi.nlm.nih.gov/books/NBK493175/ [ PubMed ] [ Google Scholar ] Hamric AB, Borchers CT, & Epstein EG (2012). Development and Testing of an Instrument to Measure Moral Distress in Healthcare Professionals. AJOB Primary Research, 3(2), 1–9. 10.1080/21507716.2011.65233726137345 [ DOI ] [ Google Scholar ] Hayes AF (2017). Introduction to Mediation, Moderation, and Conditional Process Analysis, Second Edition: A Regression-Based Approach. Guilford Publications. [ Google Scholar ] Hossain F, & Clatty A (2021). Self-care strategies in response to nurses' moral injury during COVID-19 pandemic. Nursing Ethics, 1, 23–32. 10.1177/0969733020961825 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Jameton A (1993). Dilemmas of moral distress: Moral responsibility and nursing practice. AWHONN's Clinical Issues in Perinatal and Women's Health Nursing, 4(4), 542–551. [ PubMed ] [ Google Scholar ] Kealy D, Treeby MS, & Rice SM (2021). Shame, guilt, and suicidal thoughts: The interaction matters. British Journal of Clinical Psychology, 60(3), 414–423. 10.1111/bjc.12291 [ DOI ] [ PubMed ] [ Google Scholar ] Kim S, Thibodeau R, & Jorgensen RS (2011). Shame, guilt, and depressive symptoms: A meta-analytic review. Psychological Bulletin, 137, 68–96. 10.1037/a0021466 [ DOI ] [ PubMed ] [ Google Scholar ] Kroenke K, Strine TW, Spitzer RL, Williams JBW, Berry JT, & Mokdad AH (2009). The PHQ-8 as a measure of current depression in the general population. Journal of Affective Disorders, 114(1–3), 163–173. 10.1016/j.jad.2008.06.026 [ DOI ] [ PubMed ] [ Google Scholar ] Kubany ES, Haynes SN, Abueg FR, Manke FP, Brennan JM, & Stahura C (1996). Development and validation of the Trauma-Related Guilt Inventory (TRGI). Psychological Assessment, 8(4), 428–444. 10.1037/1040-3590.8.4.428 [ DOI ] [ Google Scholar ] Lake ET, Narva AM, Holland S, Smith JG, Cramer E, Rosenbaum KEF, French R, Clark RRS, & Rogowski JA (2022). Hospital nurses' moral distress and mental health during COVID-19. Journal of Advanced Nursing, 78(3), 799–809. 10.1111/jan.15013 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Litam SDA, & Balkin RS (2021). Moral injury in health-care workers during COVID-19 pandemic. Traumatology, 27, 14–19. 10.1037/trm0000290 [ DOI ] [ Google Scholar ] Litz BT, Stein N, Delaney E, Lebowitz L, Nash WP, Silva C, & Maguen S (2009). Moral injury and moral repair in war veterans: A preliminary model and intervention strategy. Clinical Psychology Review, 29(8), 695–706. 10.1016/j.cpr.2009.07.003 [ DOI ] [ PubMed ] [ Google Scholar ] Litz BT, & Kerig PK (2019). Introduction to the Special Issue on Moral Injury: Conceptual Challenges, Methodological Issues, and Clinical Applications. Journal of Traumatic Stress, 32(3), 341–349. 10.1002/jts.22405 [ DOI ] [ PubMed ] [ Google Scholar ]"
+        },
+        {
+          "source_id": "0e560341-ebd6-433e-867f-1114b2861bb1",
+          "citation_number": 23,
+          "chunk_id": "ed39033e-dd52-44eb-9ebc-9d9bf9229280",
+          "cited_text": "Conclusions: Our findings suggest the importance of educating the nursing workforce on the psychological consequences of workplace moral distress. Intervening on feelings of guilt may reduce suicidal ideation in nurses endorsing moral distress. Keywords: Moral Injury, Suicide, COVID-19, Healthcare workers, Prospective, Nursing workforce Introduction Moral distress has been defined as an emotional state that healthcare workers may experience when they are requested to provide care that is not in line with their professional morals or values ( Jameton, 1993 ). Research has identified different situations and constraints that healthcare workers may face that cause moral distress. For example, Hamric et al., (2012) highlight some examples of these situations including clinical situations such as providing apparently false hope to patients and families, internal constraints such as perceived powerlessness, and external constraints such as lack of administrative support or inadequate staffing. Encountering some of these situations that may contradict a person's moral compass of right and wrong may create internal conflict and dissonance. According to Litz et al., (2009) theory when individuals encounter these morally contradicting situations and face cognitive dissonance, moral distress may occur. This moral distress is characterized by the psychological consequences of moral emotions, such as guilt and shame, and rumination over the event. Moral Distress was frequently experienced by nurses during the COVID-19 pandemic ( Burton et al., 2023b ). Nurses reported dealing with medical resource scarcity, risk of COVID transmission to family members, and caring for dying patients without family or clergy present (Lake et al., 2021; Silverman et al., 2021 ). The result of these morally distressing events among the nursing population has been found to worsen psychosocial functioning and increase risk of depression symptoms and suicidal ideation ( Amsalem et al., 2021 ; Borges et al., 2021 )."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "21",
+    "autor": "George et al. (2025)",
+    "uuid": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório afirma nas Seções 0, 4.2 e 5.2 que a ativação persistente do eixo HPA sob estresse crônico causa retração dendrítica hipocampal e pré-frontal (prejudicando o feedback negativo), que o cortisol elevado suprime o BDNF, aumenta a expressão de SERT, reduz triptofano plasmático e sensibiliza receptores 5-HT2C, e que a carga alostática crônica envolve excitotoxicidade glutamatérgica no PFC e hipocampo.",
+    "titulo_manifesto": "The cortisol axis and psychiatric disorders: an updated review - PMC",
+    "pergunta": "Na revisão de George et al. (2025): (1) As evidências de retração dendrítica hipocampal e pré-frontal, aumento de expressão de SERT, sensibilização de receptores 5-HT2C e excitotoxicidade glutamatérgica no PFC/hipocampo descritas no texto provêm de estudos pré-clínicos em modelos animais (ex.: roedores) ou de estudos diretos em humanos? (2) O artigo faz ressalva explícita de espécie ao discutir esses mecanismos?",
+    "resposta": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n* **Desenho do estudo:** Revisão narrativa da literatura científica sobre o eixo HPA, cortisol e transtornos psiquiátricos, sem coleta ou análise de dados empíricos originais [1-3].\n* **Espécie / Amostra (N):** NÃO CONSTA NA FONTE (os autores compilaram dados de artigos de pesquisa e outras revisões, sem amostra própria e sem geração ou análise de conjuntos de dados) [3, 4].\n* **Variáveis, números exatos e direção dos efeitos:** NÃO CONSTA NA FONTE (nenhuma variável foi testada empiricamente pelos autores) [3].\n* **Causalidade vs. associação:** NÃO CONSTA NA FONTE (não houve teste experimental ou estatístico próprio para estabelecer prova causal ou associação) [3].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n* **Retração dendrítica hipocampal e pré-frontal:** Citada secundariamente como efeito do cortisol crônico elevado, descrevendo perda neuronal e atrofia dendrítica no hipocampo [5, 6] e retração dendrítica com redução do número de espinhos dendríticos no córtex pré-frontal (PFC) [7]. No texto principal da revisão, os autores não especificam se essas alterações estruturais provêm de modelos animais ou de humanos [5, 7], embora uma das referências citadas na tabela sobre o hipocampo seja um estudo em ratos [6, 8].\n* **Aumento de expressão de SERT (transportador de serotonina):** Citado secundariamente a partir de estudos em humanos, relatando que o cortisol aumenta a expressão do gene do transportador de serotonina e a captação de serotonina em linfócitos do sangue periférico, além de correlação significativa entre cortisol e captação de serotonina em pacientes com estresse crônico e depressão [9] e associação com ligação do transportador de serotonina pré-frontal em 32 voluntários saudáveis [10].\n* **Sensibilização de receptores 5-HT2C:** Citada secundariamente a partir de um artigo de revisão, afirmando que o cortisol elevado pode aumentar a sensibilidade de receptores de serotonina como o 5-HT2C [11, 12]. O texto não informa se essa evidência provém de modelos pré-clínicos animais ou de estudos diretos em humanos [11].\n* **Excitotoxicidade glutamatérgica no PFC/hipocampo:** NÃO CONSTA NA FONTE (o texto menciona propriedades neurotóxicas do cortisol no hipocampo [5, 13], mas não cita glutamato, via glutamatérgica ou excitotoxicidade).\n* **Ressalva explícita de espécie (Pergunta 2):** NÃO CONSTA NA FONTE (embora a introdução mencione que a revisão integra ensaios clínicos e modelos experimentais [2] e outras seções citem roedores ou modelos animais [14-16], o artigo não faz ressalva explícita de espécie ao discutir retração dendrítica, transportador de serotonina ou receptores 5-HT2C [5, 7, 9, 11]).\n\n**(C) VEREDITO PADRONIZADO**\n**`Parcial`** — A revisão de George et al. (2025) descreve apenas por citação secundária a retração dendrítica, a modulação do transportador de serotonina em humanos e a sensibilização de 5-HT2C sem ressalva explícita de espécie, enquanto a excitotoxicidade glutamatérgica não consta no texto [5, 7, 9, 11].",
+    "raw": {
+      "answer": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n* **Desenho do estudo:** Revisão narrativa da literatura científica sobre o eixo HPA, cortisol e transtornos psiquiátricos, sem coleta ou análise de dados empíricos originais [1-3].\n* **Espécie / Amostra (N):** NÃO CONSTA NA FONTE (os autores compilaram dados de artigos de pesquisa e outras revisões, sem amostra própria e sem geração ou análise de conjuntos de dados) [3, 4].\n* **Variáveis, números exatos e direção dos efeitos:** NÃO CONSTA NA FONTE (nenhuma variável foi testada empiricamente pelos autores) [3].\n* **Causalidade vs. associação:** NÃO CONSTA NA FONTE (não houve teste experimental ou estatístico próprio para estabelecer prova causal ou associação) [3].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n* **Retração dendrítica hipocampal e pré-frontal:** Citada secundariamente como efeito do cortisol crônico elevado, descrevendo perda neuronal e atrofia dendrítica no hipocampo [5, 6] e retração dendrítica com redução do número de espinhos dendríticos no córtex pré-frontal (PFC) [7]. No texto principal da revisão, os autores não especificam se essas alterações estruturais provêm de modelos animais ou de humanos [5, 7], embora uma das referências citadas na tabela sobre o hipocampo seja um estudo em ratos [6, 8].\n* **Aumento de expressão de SERT (transportador de serotonina):** Citado secundariamente a partir de estudos em humanos, relatando que o cortisol aumenta a expressão do gene do transportador de serotonina e a captação de serotonina em linfócitos do sangue periférico, além de correlação significativa entre cortisol e captação de serotonina em pacientes com estresse crônico e depressão [9] e associação com ligação do transportador de serotonina pré-frontal em 32 voluntários saudáveis [10].\n* **Sensibilização de receptores 5-HT2C:** Citada secundariamente a partir de um artigo de revisão, afirmando que o cortisol elevado pode aumentar a sensibilidade de receptores de serotonina como o 5-HT2C [11, 12]. O texto não informa se essa evidência provém de modelos pré-clínicos animais ou de estudos diretos em humanos [11].\n* **Excitotoxicidade glutamatérgica no PFC/hipocampo:** NÃO CONSTA NA FONTE (o texto menciona propriedades neurotóxicas do cortisol no hipocampo [5, 13], mas não cita glutamato, via glutamatérgica ou excitotoxicidade).\n* **Ressalva explícita de espécie (Pergunta 2):** NÃO CONSTA NA FONTE (embora a introdução mencione que a revisão integra ensaios clínicos e modelos experimentais [2] e outras seções citem roedores ou modelos animais [14-16], o artigo não faz ressalva explícita de espécie ao discutir retração dendrítica, transportador de serotonina ou receptores 5-HT2C [5, 7, 9, 11]).\n\n**(C) VEREDITO PADRONIZADO**\n**`Parcial`** — A revisão de George et al. (2025) descreve apenas por citação secundária a retração dendrítica, a modulação do transportador de serotonina em humanos e a sensibilização de 5-HT2C sem ressalva explícita de espécie, enquanto a excitotoxicidade glutamatérgica não consta no texto [5, 7, 9, 11].",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nNa revisão de George et al. (2025): (1) As evidências de retração dendrítica hipocampal e pré-frontal, aumento de expressão de SERT, sensibilização de receptores 5-HT2C e excitotoxicidade glutamatérgica no PFC/hipocampo descritas no texto provêm de estudos pré-clínicos em modelos animais (ex.: roedores) ou de estudos diretos em humanos? (2) O artigo faz ressalva explícita de espécie ao discutir esses mecanismos?",
+      "conversation_id": "9acab223-60c5-431d-b025-aeb4a82f621b",
+      "sources_used": [
+        "913d56b6-6be7-4971-bdc2-548613a89e2b"
+      ],
+      "citations": {
+        "1": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "2": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "3": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "4": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "5": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "6": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "7": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "8": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "9": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "10": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "11": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "12": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "13": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "14": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "15": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+        "16": "913d56b6-6be7-4971-bdc2-548613a89e2b"
+      },
+      "references": [
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 1,
+          "chunk_id": "0748d10c-bc21-4a06-b5f6-868768600a52",
+          "cited_text": "PMC Copyright notice PMCID: PMC12647353 PMID: 40956392 Abstract Cortisol, a key hormone in the body's stress response, plays a complex role in the development and progression of various psychiatric illnesses. Elevated or dysregulated cortisol levels are linked to mood disorders, including anxiety and depression, where both high and low cortisol can impair cognitive function and emotional stability. In children, chronic stress and high cortisol exposure can lead to long-term behavioral problems, affecting memory, decision-making, and emotional regulation, especially when early-life adversity is present. Similarly, in adults, prolonged cortisol dysregulation often contributes to cognitive decline, mood instability, and an increased vulnerability to psychiatric conditions like major depressive disorder and bipolar disorder. Structural changes in stress-sensitive brain regions, such as the hippocampus and amygdala, are common, as chronic cortisol exposure can cause atrophy in these areas, affecting memory, fear responses, and executive function. This relationship underscores the critical role of managing stress and cortisol levels to prevent or alleviate psychiatric symptoms across the lifespan. In this review, the authors highlight the latest findings regarding the cortisol-psychiatric illness relationship and the available treatment options involving this target."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 2,
+          "chunk_id": "353233b9-0bcb-42fa-aef0-1ea3665744ac",
+          "cited_text": "Fig. 1. Open in a new tab Cortisol structure (8S,10 R,11S,13S)-9,11,12,12-tetradeuterio-11,17-dihydroxy-17-(2-hydroxyacetyl)-10,13-dimethyl-1,2,6,7,8,14,15,16-octahydrocyclopenta[a]phenanthren-3-one Since the dysregulation of HPA axis activity and elevated cortisol levels according to many studies are strongly associated with the onset and progression of major mental disorders, including depression, bipolar disorder, and psychosis and others, this review article seeks to gather current knowledge regarding cortisol's complex function in psychiatric pathophysiology, while suggesting specific therapy techniques by evaluating useful pharmaceutical agents, analyzing HPA dysregulation mechanisms, and creating cortisol-guided treatment algorithms by merging clinical trial data with experimental models. This review consolidates and examines the evident impact of cortisol on psychiatric disorders, as well as the research conducted on targeting the cortisol pathway and the HPA axis in the treatment of the associated psychiatric illnesses."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 3,
+          "chunk_id": "854a8a86-a0af-4ac8-95b1-3b5c209b4fa3",
+          "cited_text": "Funding Open access funding provided by The Science, Technology & Innovation Funding Authority (STDF) in cooperation with The Egyptian Knowledge Bank (EKB). The authors declare that no funds, grants, or other support were received during the preparation of this manuscript. Data availability No datasets were generated or analysed during the current study. Declarations Ethics approval and consent to participate Not applicable. Consent for publication Not applicable. Competing interests The authors declare no competing interests."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 4,
+          "chunk_id": "1b2715d2-b9f2-4ae1-b787-08686648fd64",
+          "cited_text": "GABA Gamma-aminobutyric acid GR Glucocorticoid receptor HCC Hair cortisol concentrations HPA Hypothalamic pituitary adrenal MDD Major depressive disorder MPH Methylphenidate MR Mineralocorticoid receptor MRI Magnetic resonance imaging NSSI Non-suicidal self-injury PFC Prefrontal cortex PTSD Post-traumatic stress disorder SCL Salivary cortisol levels SHR Spontaneously hypertensive rats SNPs Single-nucleotide polymorphisms SSRIs Selective serotonin reuptake inhibitors Author contributions SF contributed by finding the review idea. SF, MY, SS, and DE contributed to collecting the data from research articles and other review articles; SF collected data about cortisol and its role in psychiatric illnesses and the depression part, MY collected data for ADHD and OCD sections, SS for the BD and psychosis sections, and DE for the ASD and anxiety sections. SF contributed to establishing the tables and figures. The final manuscript was written and approved by all authors."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 5,
+          "chunk_id": "18a5909f-1751-4d29-a2a6-ca950f4094b5",
+          "cited_text": "Higher levels of cortisol are associated with smaller hippocampal volume, both at baseline and over time. This negative relationship between cortisol and hippocampal volume has been observed in both healthy older adults and patients with mild cognitive impairment or Alzheimer's disease. Specifically, individuals with higher cortisol levels show faster rates of hippocampal atrophy compared to those with lower cortisol. The faster hippocampal volume decline associated with higher cortisol is linked to poorer memory performance and cognitive deficits over time [ 21 , 22 ]. However, the relationship between cortisol, hippocampal volume, and cognition is complex [ 23 ], as some studies have not found a direct link between cortisol levels and cognitive impairment. The detrimental effects of cortisol on the hippocampus may be due to its neurotoxic properties, leading to neuronal loss and dendritic atrophy. Chronic exposure to high cortisol levels can disrupt the normal functioning of the HPA axis, perpetuating a cycle of stress and cortisol release. High cortisol levels are associated with changes in the amygdala, which is involved in emotional processing and fear responses. Chronic stress and elevated cortisol can lead to functional atrophy of the amygdala, impairing emotional regulation and fear responses. The limbic system, which includes the hippocampus and amygdala, is particularly sensitive to cortisol. High cortisol levels lead to structural and functional changes in these regions [ 7 ], contributing to cognitive and emotional impairments. Cortisol partially mediated the effects of genetic variation and life stress on left amygdala volume. Stress-related genetic and early environmental factors contribute to individual differences in stress cortisol reactivity and limbic brain volumes in children, which are phenotypes associated with depression risk in adulthood [ 24 ] (Table 1 ). ELS is associated with increased volume and hyperactivity of the amygdala. The earlier the onset of maltreatment or adversity, the greater the magnitude of amygdala hyperactivity observed. ELS may lead to precocious maturation and increased synaptic plasticity in the amygdala, particularly in males. The structural and functional changes in the amygdala due to ELS are linked to an enhanced vulnerability to developing anxiety, depression, and other psychopathologies later in life [ 27 – 29 ]. In addition to the amygdala, ELS has also been shown to reduce the volume of the hippocampus. The reduced hippocampal volume contributes to the cognitive deficits and emotional dysregulation observed in individuals with a history of early adversity. The effects of ELS on the amygdala and hippocampus may be mediated by stress-induced changes in neurotransmitter systems, synaptic plasticity, and structural connectivity within the corticolimbic circuitry. Genetic and epigenetic factors can also influence the magnitude and persistence of the structural and functional changes in these brain regions following ELS."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 6,
+          "chunk_id": "20865944-dc99-43c9-aa09-91e39b154010",
+          "cited_text": "Table 1. Effect of cortisol on different brain regions [ 25 , 26 ] <cited_table>",
+          "cited_table": {
+            "num_columns": 2,
+            "rows": [
+              [
+                "Brain region",
+                "Effect of cortisol"
+              ],
+              [
+                "Hippocampus",
+                "Smaller hippocampal volume, both at baseline and over time"
+              ],
+              [
+                "^^",
+                "Faster hippocampal atrophy and poorer memory performance"
+              ],
+              [
+                "^^",
+                "Neuronal loss and dendritic atrophy"
+              ],
+              [
+                "^^",
+                "Cortisol boosts connectivity within the hippocampus to enhance emotional memory encoding"
+              ],
+              [
+                "Dentate gyrus",
+                "Neurogenesis suppression and subsequent atrophy"
+              ],
+              [
+                "Amygdala",
+                "Functional atrophy impairing emotional regulation"
+              ],
+              [
+                "^^",
+                "Cortisol mediates effects of genetic variation and life stress on amygdala volume"
+              ],
+              [
+                "Frontal lobe",
+                "Functional atrophy impairing thought processing and executive function"
+              ],
+              [
+                "Orbitofrontal cortex",
+                "Reduced grey matter volume in this region with high chronic stress over 20 years"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 7,
+          "chunk_id": "b1dd17cb-955e-4439-9276-dc64ec0cb9a7",
+          "cited_text": "Chronic stress and elevated cortisol levels can have detrimental effects on the structure and function of the PFC, impairing its ability to make optimal decisions [ 31 ]. Chronic high cortisol leads to dendritic retraction and reduced spine number in the PFC. Acute stress reduces PFC function by disrupting intracellular signaling pathways. It reduces cognitive flexibility facilitated by the PFC, increasing perseverance. It also increases amygdala and striatal control over PFC, facilitating habit-directed learning. Chronic stress is associated with reduced PFC volumes [ 32 ]. Elevated cortisol boosts risky decision-making behavior. Men tend to engage in more risk-taking when cortisol levels are high, while in females, in contrast, cortisol does not appear to enhance risk-taking. Some studies suggest that increased cortisol may even diminish risk-taking behavior in females, potentially due to decreased reward responsiveness under stress [ 33 ]."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 8,
+          "chunk_id": "8f7b787a-ea1c-4497-80cd-920a56d06c3e",
+          "cited_text": "Spijker A, Van Rossum E. Glucocorticoid sensitivity in mood disorders. Neuroendocrinology. 2012;95(3):179–86. [ DOI ] [ PubMed ] [ Google Scholar ] Dronse J, Ohndorf A, Richter N, Bischof GN, Fassbender R, Behfar Q, et al. Serum cortisol is negatively related to hippocampal volume, brain structure, and memory performance in healthy aging and Alzheimer's disease. Front Aging neurosci. 2023;15:1154112. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] White S, Mauer R, Lange C, Klimecki O, Huijbers W, Wirth M. The effect of plasma cortisol on hippocampal atrophy and clinical progression in mild cognitive impairment. Alzheimers Dement (amst). 2023;15(3):e12463. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] O'Brien JT, Lloyd A, McKeith I, Gholkar A, Ferrier N. A longitudinal study of hippocampal volume, cortisol levels, and cognition in older depressed subjects. Am J Psychiatry. 2004;161(11):2081–90. [ DOI ] [ PubMed ] [ Google Scholar ] Pagliaccio D, Luby JL, Bogdan R, Agrawal A, Gaffrey MS, Belden AC, et al. Stress-system genes and Life stress predict cortisol levels and Amygdala and hippocampal volumes in children. Neuropsychopharmacology. 2014;39(5):1245–53. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Brummelte S, Galea LA. Chronic high corticosterone reduces neurogenesis in the dentate gyrus of adult male and female rats. Neuroscience. 2010;168(3):680–90. [ DOI ] [ PubMed ] [ Google Scholar ] JNd S-T, M-F M, Sindi S, Lupien SJ. Effects of stress hormones on the brain and cognition: evidence from normal to pathological aging. Dement Neuropsychol. 2011;5(1):8–16. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Coplan JD, Fathy HM, Jackowski AP, Tang CY, Perera TD, Mathew SJ, et al. Early life stress and macaque amygdala hypertrophy: Preliminary evidence for a role for the serotonin transporter gene. Front Behav Neurosci. 2014;8. [ DOI ] [ PMC free article ] [ PubMed ] Guadagno A, Belliveau C, Mechawar N, Walker CD. Effects of early life stress on the developing Basolateral amygdala-prefrontal cortex circuit: the emerging role of local inhibition and perineuronal nets. Front Hum neurosci. 2021;15:669120. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Malter Cohen M, Jing D, Yang RR, Tottenham N, Lee FS, Casey B. Early-life stress has persistent effects on amygdala function and development in mice and humans. Proc Natl Acad Sci. 2013;110(45):18274–78. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lin TY, Hanna J, Ishak WW. Psychiatric symptoms in Cushing's syndrome: a systematic review. Innov Clin neurosci. 2020;17(1–3):30. [ PMC free article ] [ PubMed ] [ Google Scholar ] Pabst S, Brand M, Wolf OT. Stress and decision making: A few minutes make all the difference. Behav Brain Res. 2013;250:39–45. [ DOI ] [ PubMed ] [ Google Scholar ] Woo E, Sansing LH, Arnsten AF, Datta D. Chronic stress weakens connectivity in the prefrontal cortex: architectural and molecular changes. Chronic Stress. 2021;5:24705470211029254. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Kluen LM, Agorastos A, Wiedemann K, Schwabe L. Cortisol boosts risky decision-making behavior in men but not in women. Psychoneuroendocrinology. 2017;84:181–89. [ DOI ] [ PubMed ] [ Google Scholar ] El Ghamry RH, Mohamed MM, Azzam HM, Elhabiby MM, Hasan HM, Hashish AF, et al. Aggression in ADHD: relation to salivary cortisol. Middle East Curr Psychiatry. 2021;28(1):25. [ Google Scholar ] Pauli-Pott U, Skoluda N, Nater UM, Becker K, Derz F, Kaspar E, et al. Long-term cortisol secretion in attention deficit hyperactivity disorder: Roles of sex, comorbidity, and symptom presentation. Eur Child Adolesc Psychiatry. 2024;33(2):569–79. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 9,
+          "chunk_id": "63faff0f-0795-4e3c-bae6-f64ac5a19acd",
+          "cited_text": "Elevated cortisol can lead to a deficiency in serotonin, a neurotransmitter that plays a critical role in mood regulation. Chronic high cortisol levels can disrupt the production and function of serotonin, leading to symptoms commonly associated with depression, such as anxiety, insomnia, and apathy [ 108 ]. Cortisol has been shown to enhance the expression of the gene coding for the serotonin transporter, leading to increased uptake of serotonin in peripheral blood lymphocytes [ 109 ]. This effect suggests that elevated cortisol levels can influence serotonin dynamics, potentially altering its availability in the brain. In studies involving patients with chronic stress and depression, a significant correlation was observed between cortisol levels and serotonin uptake, indicating that high cortisol may modulate serotonin transport mechanisms [ 110 ]."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 10,
+          "chunk_id": "bfd20af1-8085-4ef7-b5e8-92bf9245e269",
+          "cited_text": "<cited_table>",
+          "cited_table": {
+            "num_columns": 5,
+            "rows": [
+              [
+                "Ref.",
+                "Sample size",
+                "Study design",
+                "Measured outcomes",
+                "Limitation"
+              ],
+              [
+                "[",
+                "129 children with ADHD, aged 6–12 years; 80 healthy controls",
+                "Cross-sectional, case–control observational study",
+                "Basal salivary cortisol levels",
+                "Cross-sectional design prevents inference of causality between ADHD and salivary cortisol"
+              ],
+              [
+                "[",
+                "98 children with ADHD, aged 6–11 years [61boys, 37 girls); 107 healthy controls [48boys, 59 girls)",
+                "Cross sectional, case-control study",
+                "Primary:",
+                "Cross-sectional design prevents inference of causality between ADHD and cortisol"
+              ],
+              [
+                "[",
+                "Cortisol studies: 19 studies, 916 ADHD youth, 947 healthy controls; Inflammatory biomarker studies: 4 studies, total 404 youth (257 in TNF-α subgroup)",
+                "Systematic review and meta-analysis of case-control studies",
+                "Primary:",
+                "High heterogeneity across included studies (different methods, sample characteristics, and biomarkers assessed) limits generalizability"
+              ],
+              [
+                "[",
+                "19 studies including participants children and adolescents with ADHD, some with comorbid CD/ODD or MDD",
+                "Systematic review",
+                "Primary:",
+                "Heterogeneity in study designs, stress protocols, and participant characteristics across included studies limits comparability and generalizability."
+              ],
+              [
+                "[",
+                "96 adults with ADHD (38 inattentive, 58 combined); 25 healthy controls",
+                "Case-control",
+                "Primary:",
+                "Small control group ("
+              ],
+              [
+                "[",
+                "128 male children with ADHD, aged 6–14 years; 30 healthy male controls",
+                "Case-control",
+                "Primary:",
+                "Only male participants were included, limiting generalizability to female ADHD populations"
+              ],
+              [
+                "[",
+                "20 children with autism (11 males, 9 females), aged 3–10 years; 28 controls (15 males, 13 females), aged3–12",
+                "Case-control",
+                "Primary:",
+                "Small sample size limits statistical power and generalizability"
+              ],
+              [
+                "[",
+                "32 males with ASD, aged 9–18 years",
+                "Cross-sectional (experimental stress protocol with stressor vs non-stressor tasks)",
+                "Primary:",
+                "All-male sample limits generalizability to females with ASD"
+              ],
+              [
+                "[",
+                "119 children undergoing EGD with propofol, aged 5–18 years; 85 healthy controls",
+                "Observational, case-control study",
+                "Primary:",
+                "Single-center design, limiting generalizability"
+              ],
+              [
+                "[",
+                "31 clinical high-risk patients for psychosis (21 males; 10 females)",
+                "Cross-sectional observational study",
+                "Salivary cortisol concentration upon clinic entry",
+                "Small sample size limits statistical power and generalizability"
+              ],
+              [
+                "[",
+                "Forty-one case-control studies included; mixed ages and illness phases.",
+                "Systematic review, meta-analysis, and meta-regression",
+                "Primary:",
+                "Heterogeneity in study methods and participant characteristics"
+              ],
+              [
+                "[",
+                "196 heterosexual dating couples, aged 18–21 years",
+                "Cross-sectional observational study",
+                "Primary:",
+                "Study focused on dating couples, limiting generalizability to other populations"
+              ],
+              [
+                "[",
+                "32 healthy volunteers, aged (19.7–81.7 years)",
+                "Observational, cross-sectional",
+                "Primary:",
+                "Small sample size and wide age range may limit generalizability and statistical power."
+              ],
+              [
+                "[",
+                "54 drug-naïve adults with Major Depression (32 males); divided into three groups: antidepressants only (",
+                "Interventional, parallel-group clinical study",
+                "Primary:",
+                "Small sample size and short follow-up (3 months) limit generalizability and long-term conclusions."
+              ],
+              [
+                "[",
+                "19 studies in the systematic review; 18 studies in the meta-analysis",
+                "Systematic review and meta-analysis of case-control studies",
+                "Cortisol levels in OCD patients versus healthy controls.",
+                "Heterogeneity across studies in sampling times, measurement methods, and participant characteristics."
+              ],
+              [
+                "[",
+                "18 OCD patients, aged ≥18 years and 18 healthy controls",
+                "Observational, cross-sectional case-control study.",
+                "Primary:",
+                "Small sample size and lack of longitudinal follow-up to assess causality."
+              ],
+              [
+                "[",
+                "13 female in-patients with eating disorders (Anorexia and Bulimia nervosa), aged 18–29 years; 22 female healthy controls, aged 18–46 years.",
+                "Observational, longitudinal case-control study with pre- and post-treatment assessments",
+                "Primary:",
+                "Small sample size limits statistical power and generalizability"
+              ],
+              [
+                "[",
+                "43 patients with eating disorders: 22 with anorexia nervosa and 21 with bulimia nervosa, aged 18–60 years.",
+                "Observational, cross-sectional survey",
+                "Primary:",
+                "Cross-sectional design prevents causal inference between cortisol, REE, and eating psychopathology."
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 11,
+          "chunk_id": "0413f61f-c402-439b-898e-c631641431ee",
+          "cited_text": "Cortisol can also lower plasma levels of tryptophan, the precursor to serotonin. This reduction in tryptophan availability may subsequently lead to decreased serotonin synthesis [ 111 ]. Elevated cortisol levels, particularly following stressful life events, have been linked to lower plasma tryptophan levels in individuals, which can contribute to diminished serotonin production and function [ 112 ]. It may also interact with serotonin receptors. Elevated cortisol can increase the sensitivity of certain serotonin receptors, such as the 5-HT 2C receptor, which could alter serotonergic signaling pathways. This modulation can have complex effects on mood and emotional regulation, potentially contributing to depressive symptoms [ 113 ]."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 12,
+          "chunk_id": "95202a7f-34d0-4fa5-b397-92e04cfe6918",
+          "cited_text": "Ding Y, Wei Z, Yan H, Guo W. Efficacy of treatments targeting hypothalamic-pituitary-adrenal systems for major depressive disorder: a meta-analysis. Front Pharmacol. 2021;12:732157. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Chojnowska S, Ptaszyńska-Sarosiek I, Kępka A, Knaś M, Waszkiewicz N. Salivary biomarkers of stress, anxiety and depression. J Clin Med. 2021;10(3):517. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sachar EJ, Hellman L, Fukushima DK, Gallagher TF. Cortisol production in depressive illness: a clinical and biochemical clarification. Arch Gen Psychiatry. 1970;23(4):289–98. [ DOI ] [ PubMed ] [ Google Scholar ] Saveanu RV, Nemeroff CB. Etiology of depression: Genetic and environmental factors. Psychiatr Clin N Am. 2012;35(1):51–71. [ DOI ] [ PubMed ] [ Google Scholar ] Powers SI, Laurent HK, Gunlicks-Stoessel M, Balaban S, Bent E. Depression and anxiety predict sex-specific cortisol responses to interpersonal stress. Psychoneuroendocrinology. 2016;69:172–79. [ DOI ] [ PubMed ] [ Google Scholar ] Mikulska J, Juszczyk G, Gawrońska-Grzywacz M, Herbet M. HPA axis in the pathomechanism of depression and schizophrenia: New therapeutic strategies based on its participation. Brain Sci. 2021;11(10):1298. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Pariante CM, Lightman SL. The HPA axis in major depression: classical theories and new developments. Trends neurosci. 2008;31(9):464–68. [ DOI ] [ PubMed ] [ Google Scholar ] Hantsoo L, Jagodnik KM, Novick AM, Baweja R, di Scalea TL, Ozerdem A, et al. The role of the hypothalamic-pituitary-adrenal axis in depression across the female reproductive lifecycle: Current knowledge and future directions. Front Endocrinol (lausanne). 2023;14:1295261. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Leonard BE. HPA and immune axes in stress: Involvement of the serotonergic system. Neuroimmunomodulation. 2006;13(5–6):268–76. [ DOI ] [ PubMed ] [ Google Scholar ] Beikmann BS. Serotonin transporter function in peripheral blood cells as a biomarker for depression treatment Responsiveness 2014. Frokjaer VG, Erritzoe D, Holst KK, Jensen PS, Rasmussen PM, Fisher PM, et al. Prefrontal serotonin transporter availability is positively associated with the cortisol awakening response. Eur neuropsychopharmacol. 2013;23(4):285–94. [ DOI ] [ PubMed ] [ Google Scholar ] Gibson EL. Tryptophan supplementation and serotonin function: Genetic variations in behavioural effects. Proc Nutr Soc. 2018;77(2):174–88. [ DOI ] [ PubMed ] [ Google Scholar ] Michels N, Clarke G, Olavarria-Ramirez L, Gómez-Martínez S, Díaz LE, Marcos A, et al. Psychosocial stress and inflammation driving tryptophan breakdown in children and adolescents: a cross-sectional analysis of two cohorts. Psychoneuroendocrinology. 2018;94:104–11. [ DOI ] [ PubMed ] [ Google Scholar ] Chagraoui A, Thibaut F, Skiba M, Thuillez C, Bourin M. 5-HT2C receptors in psychiatric disorders: A review. Prog Neuropsychopharmacol Biol Psychiatry. 2016;66:120–35. [ DOI ] [ PubMed ] [ Google Scholar ] Tafet GE, Idoyaga-Vargas VP, Abulafia DP, Calandria JM, Roffman SS, Chiovetta A, et al. Correlation between cortisol level and serotonin uptake in patients with chronic stress and depression. Cogn Affect Behav neurosci. 2001;1:388–93. [ DOI ] [ PubMed ] [ Google Scholar ] Amasi-Hartoonian N, Sforzini L, Cattaneo A, Pariante CM. Cause or consequence? Understanding the role of cortisol in the increased inflammation observed in depression. Curr Opin Endocr Metab Res. 2022;24:100356. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] D-D Q, Rizak J, X-L F, S-C Y, L-B L, Pan L, et al. Prolonged secretion of cortisol as a possible mechanism underlying stress and depressive behaviour. Sci Rep. 2016;6(1):1–9. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 13,
+          "chunk_id": "d70a3e3a-27d8-4535-9247-975238ed65b8",
+          "cited_text": "In individuals experiencing chronic stress or depression, the capacity for cortisol to further increase serotonin uptake may become limited. Research indicates that while cortisol can initially enhance serotonin transporter activity, this effect may plateau or diminish in hypercortisolemic patients, suggesting a form of desensitization or dysregulation in serotonin transport mechanisms under prolonged stress conditions [ 114 ]. Cortisol is known to have neurotoxic effects, particularly on the hippocampus, a brain region crucial for memory and emotional regulation. Prolonged exposure to high cortisol levels can result in hippocampal atrophy, which is associated with cognitive deficits and emotional disturbances seen in depression [ 115 , 116 ]. This damage may impair the brain's ability to process emotions and stress, increasing vulnerability to depressive episodes."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 14,
+          "chunk_id": "59dc3447-146d-4aa3-92ca-996c27c8ee9e",
+          "cited_text": "The HPA axis is a regulatory system that integrates neuronal and endocrine functions. It comprises the hypothalamus, pituitary, and adrenal cortex tissues, and their associated inputs, releasing factors, and hormones. The paraventricular nucleus of the hypothalamus secretes CRH and arginine vasopressin (AVP), triggering the release of ACTH from the anterior lobe of the pituitary [ 2 ]. ACTH stimulates the release of cortisol from the adrenal cortex, which has various central and peripheral effects. It coordinates circadian events, aids in stress coping and recovery, and promotes learning and memory processes. Cortisol is the final product of the HPA axis, and its effects are regulated by two specialized intracellular steroid receptor family subtypes [ 16 ]: type I mineralocorticoid receptor (MR) and type II glucocorticoid receptor (GR). Cortisol diffuses through the cellular membrane, binding to receptors, promoting their translocation to the nucleus. Within the nucleus, activated receptors interact with transcription factors and DNA, promoting gene expression [ 17 ]. Hypersecretion of CRH may be due to impaired feedback mechanisms from reduced number or function of GRs, as demonstrated in post-mortem studies of patients with severe mood disorders and in mice with acquired forebrain-specific disruption of GR, which mimics major depressive disorder (MDD), and some of these abnormalities are normalized by chronic treatment with imipramine [ 18 ]. Furthermore, glucocorticoid sensitivity in mood disorders, particularly MDD and bipolar disorder (BD), was studied. Individuals with mood disorders showed a higher cortisol awakening response/rise (CAR), indicating hyperactivity of the HPA axis. Also, challenge tests using the dexamethasone suppression test (DST) or dexamethasone/CRH revealed mild resistance to glucocorticoids during mood episodes. Higher mean cortisol levels in hair samples were observed in mood disorders [ 19 ], providing a retrospective measure of chronic cortisol exposure. Despite elevated cortisol levels, individuals with mood disorders exhibited mild resistance to glucocorticoids. This resistance can be linked to genetic polymorphisms in genes encoding receptors and proteins involved in HPA axis regulation, such as the GR, MR, and CRH receptor-1. Epigenetic changes, along with genetic factors, influence the set-point and regulation of the HPA axis. Early life stress (ELS) [ 20 ], such as childhood trauma, and influences during fetal development appear to be important factors in determining an individual's glucocorticoid sensitivity and risk of developing mood disorders."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 15,
+          "chunk_id": "438eeab4-2695-4fb2-aa54-3841828e6486",
+          "cited_text": "Children and adolescents with ADHD typically show lower basal morning cortisol, compared to the corresponding controls. The lower activity of the HPA axis and the blocked diurnal cortisol rhythm are linked to physiological under-arousal and may contribute to symptoms such as fatigue and delayed awakening. The stimulant drugs may occasionally normalize cortisol levels, but they tend to revert after long-term treatment [ 38 ]. Maternal stress during pregnancy is linked to adverse effects on fetal development and can lead to psychiatric issues in children, including ADHD. Increased cortisol levels in mothers are associated with dysregulation of the HPA axis, which affects both maternal and infant health. Jeon et al. [ 44 ] found that administering corticosterone (20 mg/kg/day) to pregnant rats exhibited significantly higher cortisol levels compared to control groups, in both moms and their pups. Moreover, pups displayed hyperactivity and impulsivity, characteristic of ADHD, as evidenced by increased activity in the forced swimming and open field tests, greater exploration in the open arms of the elevated plus maze test, and longer swimming distances in the Morris water maze test, indicating cognitive impairments. In addition, it was found that cortisol-induced pups revealed lower body weight compared to the control ones, suggesting that maternal cortisol exposure adversely affected fetal growth."
+        },
+        {
+          "source_id": "913d56b6-6be7-4971-bdc2-548613a89e2b",
+          "citation_number": 16,
+          "chunk_id": "5454f2b1-922b-4ccd-ac23-412a6e5216e1",
+          "cited_text": "Overall, robust evidence indicates significant HPA axis dysregulation and cortisol abnormalities across the spectrum of eating disorders, particularly in AN, and to a variable extent in BN. These neuroendocrine alterations have important implications for our understanding of the pathophysiology and clinical management of eating disorders. Neural substrates underlying these effects, brain regions and neural circuits Godsil et al. [ 171 ] found that patients with psychosis exhibit structural anomalies such as hippocampal volume loss and cortical thinning in the PFC. There is a marked reduction in white matter integrity within the hippocampus, PFC, and anterior cingulate cortex—a critical hub connecting limbic and cortical regions. These microstructural changes extend to the fornix, a principal white matter tract through which the hippocampus communicates with other brain areas, including the PFC. Resting-state and task-related functional MRI studies revealed aberrant functional coupling between the hippocampus and medial PFC, notably dysfunction within the brain's default mode network, which is crucial for internally directed cognition. Neural oscillations in the theta frequency band (4–8 Hz), which normally synchronize hippocampal and prefrontal neuronal activity during working memory tasks, are disrupted in psychosis. This aberrant oscillatory synchrony is linked to cognitive deficits. Animal models simulating psychosis through maternal immune activation show decreased hippocampal-PFC theta coherence, which can be pharmacologically ameliorated by antipsychotic agents like clozapine. Dysfunction in the H-PFC pathway contributes to impaired contextual recall of fear extinction, which may underlie emotional dysregulation, delusions, and psychosis. Hippocampal overactivity may dysregulate downstream dopaminergic circuits in the nucleus accumbens, further impairing PFC function, exacerbating symptomatology. MDD is characterized by reduced hippocampal volume and metabolic abnormalities in the medial PFC, especially the subgenual anterior cingulate cortex (Cg25; part of the ventromedial PFC). This region is hyperactive during depressive episodes and normal sadness but normalizes following antidepressant treatment, placebo, or deep brain stimulation targeted to white matter beneath Cg25. Functional connectivity between the hippocampus and Cg25 is altered in depressed patients and differs between those who respond and do not respond to antidepressants, highlighting the importance of this circuit for treatment efficacy. Post-traumatic stress disorder (PTSD) patients exhibit volumetric reductions in the hippocampus, amygdala, and anterior cingulate cortex (ACC), all crucial nodes in emotional and contextual memory processing circuits. During fear extinction tasks, PTSD patients show decreased activation in the hippocampus and medial PFC but increased activity in the dorsal ACC, implicating impaired regulation within the corticolimbic fear circuitry. Alterations in amygdala and mPFC activation correspond with symptom severity, while dynamic changes in hippocampus and subgenual ACC activation relate to recovery trajectories. PTSD involves disturbed resting-state connectivity between the amygdala and ACC, as well as amygdala and hippocampus, consistent with rodent findings on the interaction of hippocampus, PFC, and amygdala in emotional regulation."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "22",
+    "autor": "Piretti et al. (2023)",
+    "uuid": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 4.1 que, em uma meta-análise ALE de 22 estudos fMRI/PET de culpa (N = 571), Piretti et al. (2023) identificaram convergência na ínsula anterior esquerda/IFGorb (1.656 mm³, único cluster de conjunção com vergonha e constrangimento de 1.000 mm³) e na TPJ esquerda / MTG-STG posterior / giro angular (904 mm³, que não sobreviveu ao contraste estatístico direto contra vergonha/constrangimento), além de maior recrutamento do ACC esquerdo por vergonha/constrangimento do que por culpa no contraste direto.",
+    "titulo_manifesto": "The Neural Signatures of Shame, Embarrassment, and Guilt: A Voxel-Based Meta-Analysis on Functional Neuroimaging Studies - PMC",
+    "pergunta": "No artigo de Piretti et al. (2023): todos os elementos citados (22 estudos / N = 571 para culpa, cluster na ínsula anterior esquerda/IFGorb de 1.656 mm³, conjunção de 1.000 mm³, cluster na TPJ esquerda de 904 mm³ não sobrevivendo ao contraste direto, e maior recrutamento do ACC esquerdo para vergonha/constrangimento vs. culpa no contraste meta-analítico direto) constam exatamente como achados próprios da meta-análise?",
+    "resposta": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n\n* **Desenho:** Meta-análise quantitativa baseada em coordenadas utilizando o método *Activation Likelihood Estimation* (ALE, software GingerALE v3.0.2) sobre estudos de neuroimagem funcional (fMRI ou PET) com análises de cérebro inteiro (*whole-brain*) relacionadas a tarefas [1, 2].\n* **Espécie e amostra (N):** Humanos adultos saudáveis [1]. Na seção de Materiais e Métodos e na Tabela 2, o conjunto de culpa (*guilt*) incluiu **22 estudos** (134 focos, **N = 571** participantes no total, após exclusão de 1 estudo por ausência de resultado significativo no contraste de interesse), enquanto o conjunto de vergonha/constrangimento (*shame/embarrassment*) incluiu 18 estudos (188 focos, N = 439) [3, 4]. *(Nota: o Resumo do artigo menciona 17 estudos para cada conjunto [5], divergindo dos 18 e 22 estudos detalhados em Métodos e Tabela 2 [3, 4]).*\n* **Variáveis e parâmetros estatísticos:** Coordenadas em espaço MNI (convertidas de Talairach quando necessário) de contrastes entre culpa ou vergonha/constrangimento e condições neutras ou outras emoções [1, 6]. As meta-análises individuais usaram correção FWE em nível de cluster (*p* < 0,001 não corrigido por voxel, 1.000 permutações, limiar de cluster *p* < 0,05), e as análises de contraste direto usaram correção FDR (*p* < 0,05, 1.000 permutações) [6].\n* **Efeitos significativos vs. não significativos (números exatos):**\n  * **Meta-análise de culpa:** 2 clusters significativos [7, 8]. Cluster 1 na ínsula anterior esquerda / *pars orbitalis* do giro frontal inferior (**Insula/IFGorb esquerda**, BA 13), volume de **1.656 mm³** (MNI: −32, 18, −10; ALE = 24,88 × 10⁻³) [7, 8]. Cluster 2 na parte posterior do giro temporal médio esquerdo estendendo-se ao giro angular / junção temporoparietal (**TPJ esquerda**, rotulada na Tabela 4 como STG/giro angular, BA 18), volume de **904 mm³** (MNI: −46, −58, 20; ALE = 18,78 × 10⁻³) [7, 8].\n  * **Meta-análise de vergonha/constrangimento:** 5 clusters significativos na ínsula anterior esquerda/IFGorb (3.592 mm³), ACC esquerdo/giro frontal medial (1.984 mm³), IFGtri direito (1.008 mm³), giro pré-central direito (840 mm³) e tálamo esquerdo (760 mm³) [9, 10].\n  * **Análise de conjunção (vergonha/constrangimento e culpa):** 1 cluster compartilhado significativo na ínsula anterior dorsal esquerda / IFGorb (BA 13), com volume de **1.000 mm³** (MNI: −36, 20, −6) [11, 12].\n  * **Contraste direto (vergonha/constrangimento > culpa):** 2 clusters significativos no **ACC esquerdo** (*Anterior cingulate cortex*), com volumes de **80 mm³** (MNI: −6, 29, 40) e **32 mm³** (MNI: −5, 20, 33) [11, 12].\n  * **Contraste direto (culpa > vergonha/constrangimento):** **Nenhum resultado significativo** [11, 12]. Na Discussão, os autores confirmam explicitamente que a associação entre culpa e a TPJ não atingiu nível de significância nas análises de contraste direto [13].\n* **Causalidade vs. associação:** Não houve prova causal; o método ALE avalia apenas associação estatística (convergência espacial probabilística de focos de ativação entre estudos) [2]. Os próprios autores destacam que os resultados podem referir-se a processos que são causa ou consequência da experiência emocional [13].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n\n* **Fundamentação conceitual e modelos prévios:** O modelo *event-feature-emotion complexes* (EFEC) de integração pré-frontal, temporal e límbica, bem como as diferenciações psicológicas e comportamentais entre vergonha, constrangimento e culpa (por exemplo, tendência à inibição/ocultação vs. reparação e empatia) [14-16].\n* **Revisões e meta-análises anteriores:** Os achados de Bastin et al. (2016) e da meta-análise prévia de Gifuni et al. (2017) sobre correlatos neurais de culpa, vergonha e constrangimento (como ACC ventral/dorsal, pré-cúneo, dmPFC, dlPFC e vlPFC) [13, 15, 17, 18].\n* **Atribuições funcionais na Discussão:** Evidências neuropsicológicas e de neuroimagem de terceiros sobre lesões no ACC dorsal em dor refratária e TOC, papel dos núcleos talâmicos mediais na dor física/apego, papel do IFG direito e córtex pré-motor na inibição motora/fala e reconhecimento de autoface, papel da TPJ na teoria da mente, papel da ínsula anterior na interocepção, alerta emocional e assimbolia à dor, e impacto de lesões no mPFC sobre autorreferência [13, 18-21].\n\n**(C) VEREDITO PADRONIZADO**\n\n**Confirmado**\n\n**Justificativa:** Todos os elementos auditados (os 22 estudos e N = 571 na seção de Métodos/Tabela 2 para culpa, o cluster de 1.656 mm³ na ínsula/IFGorb esquerda, a conjunção de 1.000 mm³, o cluster de 904 mm³ na TPJ esquerda sem significância no contraste direto e o maior recrutamento do ACC esquerdo no contraste vergonha/constrangimento vs. culpa) constam exatamente como achados empíricos próprios da meta-análise de Piretti et al. (2023) [3, 8, 12, 13].",
+    "raw": {
+      "answer": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n\n* **Desenho:** Meta-análise quantitativa baseada em coordenadas utilizando o método *Activation Likelihood Estimation* (ALE, software GingerALE v3.0.2) sobre estudos de neuroimagem funcional (fMRI ou PET) com análises de cérebro inteiro (*whole-brain*) relacionadas a tarefas [1, 2].\n* **Espécie e amostra (N):** Humanos adultos saudáveis [1]. Na seção de Materiais e Métodos e na Tabela 2, o conjunto de culpa (*guilt*) incluiu **22 estudos** (134 focos, **N = 571** participantes no total, após exclusão de 1 estudo por ausência de resultado significativo no contraste de interesse), enquanto o conjunto de vergonha/constrangimento (*shame/embarrassment*) incluiu 18 estudos (188 focos, N = 439) [3, 4]. *(Nota: o Resumo do artigo menciona 17 estudos para cada conjunto [5], divergindo dos 18 e 22 estudos detalhados em Métodos e Tabela 2 [3, 4]).*\n* **Variáveis e parâmetros estatísticos:** Coordenadas em espaço MNI (convertidas de Talairach quando necessário) de contrastes entre culpa ou vergonha/constrangimento e condições neutras ou outras emoções [1, 6]. As meta-análises individuais usaram correção FWE em nível de cluster (*p* < 0,001 não corrigido por voxel, 1.000 permutações, limiar de cluster *p* < 0,05), e as análises de contraste direto usaram correção FDR (*p* < 0,05, 1.000 permutações) [6].\n* **Efeitos significativos vs. não significativos (números exatos):**\n  * **Meta-análise de culpa:** 2 clusters significativos [7, 8]. Cluster 1 na ínsula anterior esquerda / *pars orbitalis* do giro frontal inferior (**Insula/IFGorb esquerda**, BA 13), volume de **1.656 mm³** (MNI: −32, 18, −10; ALE = 24,88 × 10⁻³) [7, 8]. Cluster 2 na parte posterior do giro temporal médio esquerdo estendendo-se ao giro angular / junção temporoparietal (**TPJ esquerda**, rotulada na Tabela 4 como STG/giro angular, BA 18), volume de **904 mm³** (MNI: −46, −58, 20; ALE = 18,78 × 10⁻³) [7, 8].\n  * **Meta-análise de vergonha/constrangimento:** 5 clusters significativos na ínsula anterior esquerda/IFGorb (3.592 mm³), ACC esquerdo/giro frontal medial (1.984 mm³), IFGtri direito (1.008 mm³), giro pré-central direito (840 mm³) e tálamo esquerdo (760 mm³) [9, 10].\n  * **Análise de conjunção (vergonha/constrangimento e culpa):** 1 cluster compartilhado significativo na ínsula anterior dorsal esquerda / IFGorb (BA 13), com volume de **1.000 mm³** (MNI: −36, 20, −6) [11, 12].\n  * **Contraste direto (vergonha/constrangimento > culpa):** 2 clusters significativos no **ACC esquerdo** (*Anterior cingulate cortex*), com volumes de **80 mm³** (MNI: −6, 29, 40) e **32 mm³** (MNI: −5, 20, 33) [11, 12].\n  * **Contraste direto (culpa > vergonha/constrangimento):** **Nenhum resultado significativo** [11, 12]. Na Discussão, os autores confirmam explicitamente que a associação entre culpa e a TPJ não atingiu nível de significância nas análises de contraste direto [13].\n* **Causalidade vs. associação:** Não houve prova causal; o método ALE avalia apenas associação estatística (convergência espacial probabilística de focos de ativação entre estudos) [2]. Os próprios autores destacam que os resultados podem referir-se a processos que são causa ou consequência da experiência emocional [13].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n\n* **Fundamentação conceitual e modelos prévios:** O modelo *event-feature-emotion complexes* (EFEC) de integração pré-frontal, temporal e límbica, bem como as diferenciações psicológicas e comportamentais entre vergonha, constrangimento e culpa (por exemplo, tendência à inibição/ocultação vs. reparação e empatia) [14-16].\n* **Revisões e meta-análises anteriores:** Os achados de Bastin et al. (2016) e da meta-análise prévia de Gifuni et al. (2017) sobre correlatos neurais de culpa, vergonha e constrangimento (como ACC ventral/dorsal, pré-cúneo, dmPFC, dlPFC e vlPFC) [13, 15, 17, 18].\n* **Atribuições funcionais na Discussão:** Evidências neuropsicológicas e de neuroimagem de terceiros sobre lesões no ACC dorsal em dor refratária e TOC, papel dos núcleos talâmicos mediais na dor física/apego, papel do IFG direito e córtex pré-motor na inibição motora/fala e reconhecimento de autoface, papel da TPJ na teoria da mente, papel da ínsula anterior na interocepção, alerta emocional e assimbolia à dor, e impacto de lesões no mPFC sobre autorreferência [13, 18-21].\n\n**(C) VEREDITO PADRONIZADO**\n\n**Confirmado**\n\n**Justificativa:** Todos os elementos auditados (os 22 estudos e N = 571 na seção de Métodos/Tabela 2 para culpa, o cluster de 1.656 mm³ na ínsula/IFGorb esquerda, a conjunção de 1.000 mm³, o cluster de 904 mm³ na TPJ esquerda sem significância no contraste direto e o maior recrutamento do ACC esquerdo no contraste vergonha/constrangimento vs. culpa) constam exatamente como achados empíricos próprios da meta-análise de Piretti et al. (2023) [3, 8, 12, 13].",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nNo artigo de Piretti et al. (2023): todos os elementos citados (22 estudos / N = 571 para culpa, cluster na ínsula anterior esquerda/IFGorb de 1.656 mm³, conjunção de 1.000 mm³, cluster na TPJ esquerda de 904 mm³ não sobrevivendo ao contraste direto, e maior recrutamento do ACC esquerdo para vergonha/constrangimento vs. culpa no contraste meta-analítico direto) constam exatamente como achados próprios da meta-análise?",
+      "conversation_id": "1abf6dde-eec5-40ff-a739-5c7ec7ec3fed",
+      "sources_used": [
+        "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c"
+      ],
+      "citations": {
+        "1": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "2": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "3": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "4": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "5": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "6": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "7": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "8": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "9": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "10": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "11": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "12": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "13": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "14": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "15": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "16": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "17": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "18": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "19": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "20": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+        "21": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c"
+      },
+      "references": [
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 1,
+          "chunk_id": "221027fa-ada0-45f5-b929-cc0daee1ce4c",
+          "cited_text": "Subsequently, we refined our research by applying the following criteria: (1) Papers originally published in English; (2) fMRI or PET studies including task-related whole brain analyses. Studies reporting a region of interest (ROI analyses, resting-state fMRI analyses, diffusion tensor imaging (DTI), or voxel-based morphometry (VBM)) were excluded; (3) Participants were healthy adults: in the case of studies involving neurological or psychiatric patients, children, or adolescents, we considered only contrasts involving healthy controls, if reported; (4) Studies investigating the neural underpinnings of shame and guilt were included into two different sets, for two distinct meta-analyses. Specifically, we included studies contrasting shame/embarrassment vs. neutral or other emotional conditions, and guilt vs. neutral or other emotional conditions. Studies failing to distinguish embarrassment/shame and guilt were excluded."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 2,
+          "chunk_id": "bc18a26a-e7c9-4192-9281-4f58b1e9aa97",
+          "cited_text": "Open in a new tab Statistical Analysis Analyses were conducted using the software GingerALE v3.0.2 (URL = http://brainmap.org/ accessed on 13 February 2023). The activation likelihood estimation method, implemented in the software [ 75 , 76 , 77 ], uses probability theory to define the spatial convergence of foci reported in the selected studies. Specifically, a Gaussian blur with an empirically-derived full width half maximum (dependent on the number of participants included in the study) is applied to each focus from a single study. Then, all the foci from a single study are represented in a modelled activation map and voxel-wise ALE scores are computed combining all the individual maps. To distinguish between true convergence of foci from random noise, a permutation test is applied. We adopted the method described by Turkeltaub et al. [ 77 ] that minimises within-study effects, preventing the summation of foci from the same experiment that are placed close to each other. For studies reporting between-subjects contrasts, we used the number of participants included in the smallest group as the total number of study participants."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 3,
+          "chunk_id": "7e9be707-94df-4b40-b9e4-8ee452983929",
+          "cited_text": "Since the difference between shame and embarrassment is not clear-cut, as they can be classified according to different criteria, since they elicit the same physiological reactions and the same action tendencies, and since their distinction is still a matter of debate, we decided to include both shame and embarrassment in the same set. This method allowed us to identify 18 studies for the shame/embarrassment set (188 foci, 439 total subjects) and 22 studies (one study was excluded in both sets because the contrast of interest did not show any significant result) for the guilt set (134 foci, 571 total subjects) (see Table 2 ). The most used paradigm in the studies analysed was emotion induction through verbal scripts (shame/embarrassment = 6, guilt = 8), pictures (shame/embarrassment = 5), both scripts and pictures (guilt = 3), vignettes (shame/embarrassment = 5), or movies (guilt = 1), while a few studies used the recollection of autobiographical memories through verbal scripts (shame/embarrassment = 1; guilt = 3), interpersonal games (shame/embarrassment = 1, guilt = 5), obedience paradigm (guilt = 1), or implicit association task (guilt = 1)."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 4,
+          "chunk_id": "5457fe92-2623-4b36-bfed-59ded0ca52cb",
+          "cited_text": "Table 2. Studies investigating shame/embarrassment and guilt brain processing. <cited_table>",
+          "cited_table": {
+            "num_columns": 7,
+            "rows": [
+              [
+                "Subset",
+                "Authors",
+                "Paradigm",
+                "Stimulus Type",
+                "Contrasts",
+                "Foci",
+                "Subjects (Females)"
+              ],
+              [
+                "Shame/ embarrassment",
+                "Bas-Hogendam et al., 2017 [",
+                "Induction",
+                "Verbal scripts",
+                "Unintentional violations > neutral",
+                "5",
+                "21 (15)"
+              ],
+              [
+                "^^",
+                "Bastin et al., 2021 [",
+                "Induction",
+                "Verbal scripts",
+                "Shame during reflection",
+                "None",
+                "42 (42)"
+              ],
+              [
+                "^^",
+                "Berthoz et al., 2002 [",
+                "Induction",
+                "Verbal scripts",
+                "Unintentional violations > normal",
+                "15",
+                "12 (0)"
+              ],
+              [
+                "^^",
+                "Finger et al., 2006 [",
+                "Induction",
+                "Verbal scripts",
+                "Moral and social with audience > social and neutral without audience",
+                "2",
+                "16 (-)"
+              ],
+              [
+                "^^",
+                "Krach et al., 2011 [",
+                "Induction",
+                "Vignettes",
+                "Vicarious embarrassment > neutral",
+                "9",
+                "32 (17)"
+              ],
+              [
+                "^^",
+                "Krach et al., 2015 [",
+                "Induction",
+                "Vignettes",
+                "Social pain > social neutral",
+                "17",
+                "16 (0)"
+              ],
+              [
+                "^^",
+                "Laneri et al., 2017 [",
+                "Induction",
+                "Vignettes",
+                "Empathic embarrassment > neutral",
+                "14",
+                "51 (21)"
+              ],
+              [
+                "^^",
+                "Melchers et al., 2015 [",
+                "Induction",
+                "Pictures",
+                "Vicarious embarrassment > neutral",
+                "6",
+                "60 (39)"
+              ],
+              [
+                "^^",
+                "Mayer et al., 2020 [",
+                "Induction",
+                "Vignettes",
+                "([allo: shared > neutral + non-shared > neutral] ∩ [ego: shared > neutral + non-shared > neutral]).",
+                "13",
+                "48 (26)"
+              ],
+              [
+                "^^",
+                "Michl et al., 2012 [",
+                "Induction",
+                "Verbal scripts",
+                "Shame > neutral",
+                "10",
+                "14 (7)"
+              ],
+              [
+                "^^",
+                "Moll et al., 2008 [",
+                "Induction",
+                "Verbal scripts",
+                "Embarrassment > neutral",
+                "5",
+                "12 (6)"
+              ],
+              [
+                "^^",
+                "Morita et al., 2008 [",
+                "Induction",
+                "Self- and other-faces",
+                "Self-face > other-face",
+                "9",
+                "19 (10)"
+              ],
+              [
+                "^^",
+                "Morita et al., 2012 [",
+                "Induction",
+                "Self- and other-faces",
+                "Self-face > other-face",
+                "29",
+                "15 (2)"
+              ],
+              [
+                "^^",
+                "Morita et al., 2013 [",
+                "Induction",
+                "Self- and other-faces",
+                "Self-face > other-face",
+                "17",
+                "32 (16)"
+              ],
+              [
+                "^^",
+                "Morita et al., 2016 [",
+                "Induction",
+                "Self- and other-faces",
+                "Self-face > other-face",
+                "13",
+                "18 (0)"
+              ],
+              [
+                "",
+                "Stroth et al., 2019 [",
+                "Induction",
+                "Vignettes",
+                "f-cg: (sks + nks) > ns",
+                "2",
+                "9 (9)"
+              ],
+              [
+                "",
+                "Takahashi et al., 2004 [",
+                "Induction",
+                "Verbal scripts",
+                "Embarrassment > neutral",
+                "10",
+                "19 (9)"
+              ],
+              [
+                "",
+                "Wagner et al., 2011 [",
+                "Recollection",
+                "Verbal scripts",
+                "Shame > neutral",
+                "10",
+                "15 (15)"
+              ],
+              [
+                "",
+                "Zhu et al., 2018 [",
+                "Interpersonal game",
+                "Pictorial stimuli (dots)",
+                "Shame > happiness",
+                "2",
+                "30 (17)"
+              ],
+              [
+                "Guilt",
+                "Basile et al., 2010 [",
+                "Induction",
+                "Verbal and facial stimuli",
+                "Guilt > anger and sadness",
+                "3",
+                "22 (13)"
+              ],
+              [
+                "",
+                "Bastin et al., 2021 [",
+                "Induction",
+                "Verbal scripts",
+                "Guilt during reflection",
+                "None",
+                "42 (42)"
+              ],
+              [
+                "",
+                "Cheng et al., 2021 [",
+                "Obedience paradigm",
+                "Movie",
+                "Positive correlation of guilt ratings in the harm > neutral condition",
+                "10",
+                "61 (32)"
+              ],
+              [
+                "",
+                "Dominguez et al., 2018 [",
+                "Induction",
+                "Pictures",
+                "Incorrect versus correct shooting decisions",
+                "2",
+                "48 (35)"
+              ],
+              [
+                "",
+                "Finger et al., 2006 [",
+                "Induction",
+                "Verbal scripts",
+                "Moral > social and neutral",
+                "5",
+                "16 (-)"
+              ],
+              [
+                "",
+                "Fourie et al., 2014 [",
+                "Implicit association task",
+                "Verbal and facial stimuli",
+                "Prejudice feedback > neutral feedback",
+                "5",
+                "22 (22)"
+              ],
+              [
+                "",
+                "Gilead et al., 2016 [",
+                "Induction",
+                "Verbal scripts",
+                "Guilt > anger, joy, pride",
+                "10",
+                "19 (14)"
+              ],
+              [
+                "",
+                "Gradin et al., 2016 [",
+                "Interpersonal game",
+                "Verbal",
+                "Defection > cooperation",
+                "6",
+                "25 (17)"
+              ],
+              [
+                "",
+                "Green et al., 2012 [",
+                "Induction",
+                "Verbal scripts",
+                "Guilt > indignation (within HC)",
+                "7",
+                "22 (18)"
+              ],
+              [
+                "",
+                "Kedia et al., 2008 [",
+                "Induction",
+                "Verbal scripts",
+                "Guilt > self-anger",
+                "4",
+                "29 (14)"
+              ],
+              [
+                "",
+                "Li et al., 2020 [",
+                "Interpersonal game",
+                "Pictorial stimuli (dots)",
+                "Out-group_ Commit > Out-group_ Observe",
+                "2",
+                "31 (19)"
+              ],
+              [
+                "",
+                "Michl et al., 2012 [",
+                "Induction",
+                "Verbal scripts",
+                "Guilt > neutral",
+                "19",
+                "14 (7)"
+              ],
+              [
+                "",
+                "Moll et al., 2008 [",
+                "Induction",
+                "Verbal scripts",
+                "Guilt > neutral",
+                "6",
+                "12 (6)"
+              ],
+              [
+                "",
+                "Molenberghs et al., 2015 [",
+                "Induction",
+                "Video",
+                "Civilians > Soldiers",
+                "3",
+                "48 (24)"
+              ],
+              [
+                "",
+                "Morey et al., 2012 [",
+                "Induction",
+                "Verbal scripts",
+                "Positive correlation of guilt",
+                "6",
+                "16 (0)"
+              ],
+              [
+                "",
+                "Nihonsugi et al., 2021 [",
+                "Interpersonal game",
+                "Pictorial stimuli (cross)",
+                "",
+                "6",
+                "52 (26)"
+              ],
+              [
+                "",
+                "Peth et al., 2015 [",
+                "Recollection",
+                "Verbal",
+                "Guilty action > neutral",
+                "10",
+                "20 (6)"
+              ],
+              [
+                "",
+                "Shin et al., 2000 [",
+                "Recollection",
+                "Verbal scripts",
+                "Guilt > neutral",
+                "8",
+                "8 (0)"
+              ],
+              [
+                "",
+                "Takahashi et al., 2004 [",
+                "Induction",
+                "Verbal scripts",
+                "Guilt > neutral",
+                "5",
+                "19 (9)"
+              ],
+              [
+                "",
+                "Ty et al., 2017 [",
+                "Induction",
+                "Verbal and pictorial stimuli",
+                "Restitution > harm",
+                "1",
+                "18 (9)"
+              ],
+              [
+                "",
+                "Wagner et al., 2011 [",
+                "Recollection",
+                "Verbal scripts",
+                "Guilt > neutral",
+                "10",
+                "15 (15)"
+              ],
+              [
+                "",
+                "Yu et al., 2013 [",
+                "Interpersonal game",
+                "Pictorial stimuli (dots)",
+                "Self-incorrect > both incorrect",
+                "1",
+                "24 (11)"
+              ],
+              [
+                "",
+                "Zhu et al., 2019 [",
+                "Interpersonal game",
+                "Pictorial stimuli (dots)",
+                "Guilt > happiness",
+                "5",
+                "30 (17)"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 5,
+          "chunk_id": "e3fc19c8-0d5f-4a2f-a8db-a0c557992e05",
+          "cited_text": "Correspondence: alessandro.grecucci@unitn.it Roles David E Fleck : Academic Editor Received 2022 Dec 30; Revised 2023 Mar 10; Accepted 2023 Mar 16; Collection date 2023 Apr. © 2023 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( https://creativecommons.org/licenses/by/4.0/ ). PMC Copyright notice PMCID: PMC10136704 PMID: 37190524 Abstract Self-conscious emotions, such as shame and guilt, play a fundamental role in regulating moral behaviour and in promoting the welfare of society. Despite their relevance, the neural bases of these emotions are uncertain. In the present meta-analysis, we performed a systematic literature review in order to single out functional neuroimaging studies on healthy individuals specifically investigating the neural substrates of shame, embarrassment, and guilt. Seventeen studies investigating the neural correlates of shame/embarrassment and seventeen studies investigating guilt brain representation met our inclusion criteria. The analyses revealed that both guilt and shame/embarrassment were associated with the activation of the left anterior insula, involved in emotional awareness processing and arousal. Guilt-specific areas were located within the left temporo-parietal junction, which is thought to be involved in social cognitive processes. Moreover, specific activations for shame/embarrassment involved areas related to social pain (dorsal anterior cingulate and thalamus) and behavioural inhibition (premotor cortex) networks. This pattern of results might reflect the distinct action tendencies associated with the two emotions."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 6,
+          "chunk_id": "04a707f7-0675-4312-878b-9e15da5e1768",
+          "cited_text": "The analyses were performed on the studies' coordinates in MNI space. So, in the case of studies reporting coordinates in Talairach space, we converted them to MNI space using the coordinate converter of the GingerALE software, while we kept the same coordinates in studies reporting results in MNI space. For each set of studies, we performed the meta-analysis applying a cluster-level family-wise error correction using an uncorrected p -value < 0.001 for individual voxels, 1000 permutations, and a cluster-level threshold of p < 0.05, as suggested by Eickhoff and collaborators [ 78 ]. Finally, we performed further analyses to show possible overlaps or differences among the two emotions. We ran (1) a conjunction analysis aiming to elucidate common neural activations of shame/embarrassment and guilt; and (2) contrast analyses in order to highlight specific neural activations of either shame/embarrassment or guilt. Contrast analyses were performed subtracting one of the outputs of the previous analyses (ALE images) to the other (i.e., Shame/Embarrassment vs. Guilt, Guilt vs. Shame/Embarrassment). Then, simulations on data created by pooling the original data of both study groups into two new groups (same sample size as the original groups) were performed. Subsequently, a new subtraction map was computed with the two new datasets (subtracting one to the other) and it was compared to the true data. After 1000 permutations, a voxel-wise p -value image revealed, for each voxel, where the real data is located in the distribution of all the possible values (for that specific voxel). Values were converted into z-scores. We adopted an FDR correction (FDR pN in GingerALE) with p < 0.05 [ 76 , 79 , 80 ]. The specific contribution of each study to cluster formation can be found in the Supplementary Materials . Results are visualised using SurfICE (URL = https://www.nitrc.org/projects/surfice/ accessed on 1 March 2023)."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 7,
+          "chunk_id": "5a7f7425-4150-4296-86ef-d2b4c8307015",
+          "cited_text": "Open in a new tab Note: the table shows the results of the meta-analysis on shame/embarrassment neural correlates. BA = Brodmann's area, IFGorb = inferior frontal gyrus pars orbitalis , IFGtri = inferior frontal gyrus pars triangularis . Coordinates reported are in MNI space. 3.2. Guilt The meta-analysis on guilt revealed two significant clusters (see Figure 2 and Table 4 ). One cluster was located at the level of the insula, involving also the orbital part of IFG (cluster 1). The other cluster was located on the posterior part of the left middle temporal gyrus, extending also to the angular gyrus at the junction between the temporal and parietal lobe (cluster 2)."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 8,
+          "chunk_id": "259bb253-b4c4-43fc-89f5-b2dbb333f53f",
+          "cited_text": "Figure 2. Open in a new tab Results of the meta-analysis on guilt neural correlates. Bars represent ALE scores. Table 4. Results of the meta-analysis on guilt processing. | Cluster | Cluster Size (mm 3 ) | Coordinates ||| ALE Value (^10 3 ) | Lateralisation | Anatomical Label | BA | | ^^ | ^^ | x | y | z | ^^ | ^^ | ^^ | ^^ | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 1 | 1656 | −32 | 18 | −10 | 24.88 | Left | Insula/IFGorb | 13 | | 2 | 904 | −46 | −58 | 20 | 18.78 | Left | STG/angular gyrus | 18 |"
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 9,
+          "chunk_id": "7579d0ab-581d-4150-9483-32e4c430d273",
+          "cited_text": "3. Results 3.1. Shame/Embarrassment The meta-analysis on shame/embarrassment revealed five significant clusters (see Figure 1 and Table 3 ). One cluster included the left anterior insula and the pars orbitalis of the left inferior frontal gyrus (cluster 1), while three clusters were located within the frontal lobes and included the left anterior cingulate cortex (cluster 2), the right inferior frontal gyrus (IFG, cluster 3), and the right precentral gyrus (cluster 4). It is worth noting that clusters 3 and 4 received an important contribution from studies contrasting self- vs. other-face stimuli (see Supplementary Materials ). The other clusters were located within the medial portion of the left thalamus (cluster 5)."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 10,
+          "chunk_id": "d1f41f4b-6ca6-408b-91c1-7062deaf41cd",
+          "cited_text": "Figure 1. Open in a new tab Results of the meta-analysis on shame/embarrassment neural correlates. Bars represent ALE scores. Table 3. Results of the meta-analysis on shame/embarrassment processing. | Cluster | Volume (mm 3 ) | Coordinates ||| ALE Value (^10 3 ) | Lateralisation | Anatomical Label | BA | | ^^ | ^^ | x | y | z | ^^ | ^^ | ^^ | ^^ | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 1 | 3592 | −32 | 24 | 0 | 25.70 | Left | Insula | 13 | | | | −38 | 20 | −18 | 15.48 | | IFGorb | 47 | | 2 | 1984 | −10 | 28 | 28 | 21.26 | Left | Anterior cingulate gyrus | 32 | | | | −6 | 24 | 40 | 20.42 | | Medial frontal gyrus | 8 | | 3 | 1008 | 48 | 36 | 6 | 24.95 | Right | IFGtri | 46 | | 4 | 840 | 50 | 8 | 28 | 19.80 | Right | Precentral gyrus | 9/6 | | 5 | 760 | −4 | −8 | 6 | 21.64 | Left | Thalamus | |"
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 11,
+          "chunk_id": "f91e9d7e-6cf8-40ec-813a-76c52e4340c9",
+          "cited_text": "Open in a new tab Note: the table shows the results of the meta-analysis on guilt neural correlates. BA = Brodmann's area, IFGorb = inferior frontal gyrus pars orbitalis, STG = superior temporal gyrus. Coordinates are in MNI space. 3.3. Contrast Analyses Conjunction analyses (see Figure 3 and Table 5 ) showed that both shame/embarrassment and guilt shared the activation of one cluster located within the left dorsal anterior insula and the pars orbitalis of the left inferior frontal gyrus. Contrast analyses (see Figure 3 and Table 5 ) revealed two significant clusters for the contrast 'shame/embarrassment vs. guilt', both at the level of the anterior cingulate cortex. The contrast 'guilt vs. shame/embarrassment' yielded no significant result."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 12,
+          "chunk_id": "bd7aefbd-9022-4e39-b9f9-24e0c3b03ac1",
+          "cited_text": "Figure 3. Open in a new tab Contrast analysis results. In purple, conjunction analysis (shame/embarrassment and guilt); in yellow, specific activations of shame/embarrassment vs. guilt. Table 5. Contrast analyses results. <cited_table> <cited_table> <cited_table>",
+          "cited_table": {
+            "num_columns": 8,
+            "rows": [
+              [
+                "Cluster",
+                "Cluster Size (mm",
+                "Coordinates",
+                "",
+                "",
+                "Lateralisation",
+                "Anatomical Label",
+                "BA"
+              ],
+              [
+                "",
+                "",
+                "x",
+                "y",
+                "z",
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 13,
+          "chunk_id": "79d56cfd-aedf-46bb-9e30-1776cb05bd4b",
+          "cited_text": "4.2. The Guilt Network Differently from shame and embarrassment, guilt is thought to be associated with social abilities, such as empathy and theory of mind, which were proposed to be specifically related to guilt generation [ 19 , 93 ]. In our meta-analysis, we found an association between guilt processing and TPJ, which was reliably found as a crucial area for distinguishing self- and other-actions, and representing other individuals' mental and affective states, see [ 94 ] for a meta-analysis. Although the association between guilt and TPJ did not reach the significance level in the contrast analyses (i.e., guilt vs. shame/embarrassment), considering the convergence with a previous meta-analysis of guilt processing [ 40 ] and the associations between guilt processing and theory of mind, and theory of mind and TPJ, we believe that TPJ should be taken into consideration as a crucial area in the processing of guilt. However, the association between guilt, empathy, and theory of mind is not univocal. On the one hand, guilt is thought to increase the understanding of others' affective and mental states [ 18 ]; on the other, taking others' perspective and empathising with others seem to be crucial in order to experience guilt [ 95 ]. Hence, our results might refer to functions that are cause or consequence of the emotional experience."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 14,
+          "chunk_id": "a1edab2a-bf65-464f-b8f4-71b10927bef2",
+          "cited_text": "Keywords: self-conscious emotions, shame, embarrassment, guilt, moral emotions, anterior insula 1. Introduction Moral emotions are crucial in regulating social interactions, as they promote the welfare of society or of other people [ 1 ] Indeed, they provide the emotional drive to properly behave in social interactions [ 2 , 3 , 4 ], forcing individuals to implement strategies that are optimal over a long period, even though they do not appear functional in the short period [ 5 , 6 ]. It has been proposed that moral cognition depends on the prefrontal, temporal, and limbic circuits, and is associated with the integration of context-independent and -dependent information and with the accompanying emotional reactions (event-feature-emotion complexes model, EFEC) [ 7 , 8 ]. Specifically, the prefrontal cortex seems to be responsible for representing context-dependent knowledge of event sequences [ 9 , 10 ], the temporal lobes for perceiving social cues and for representing context-independent social semantic knowledge [ 11 , 12 , 13 ], and the limbic system for the generation of emotional and motivational states [ 14 ]. Hence, according to the EFEC model, the generation of moral emotions, including self-conscious emotions, relies on the integrity of a network including prefrontal, temporal, and limbic areas [ 7 , 8 ]."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 15,
+          "chunk_id": "3fdef21c-4435-4a9b-911e-30d604940f4e",
+          "cited_text": "Open in a new tab Adapted from Grecuccu et al., 2021 [ 4 ] and Tangney et al., 2007 [ 18 ]. While the EFEC model might explain the cognitive processes underlying all self-conscious emotions, which are all induced by moral and social norm violation [ 19 ], it does not make any prediction about the different processes that might occur in different types of emotions such as the negative self-conscious emotions. Indeed, even though shame, embarrassment, and guilt are often (but culpably) used interchangeably, they appear to be substantially different [ 20 ]. Shame is typically elicited by the belief that the individual's violation of standards of morality, aesthetics, or competence defines who the individual is [ 21 ]. Hence, it involves the way the individual perceives themselves and how they believe other people see them and their inadequacy to fulfil social standards [ 22 ]. The distinction between shame and embarrassment is still a matter of debate (for review see [ 23 ]). If, on the one hand, embarrassment might be considered a dimension of shame [ 24 ], on the other, it might represent a distinct emotional entity [ 25 , 26 ]. Embarrassment seems related to trivial social transgressions, occurring suddenly and in public contexts, especially in the presence of individuals with equal or higher hierarchical social status [ 1 , 26 , 27 , 28 , 29 ]. Conversely, shame emerges when one personally perceives the serious violation of a moral norm, which might be also experienced in private situations [ 26 , 29 ]. Furthermore, shame and embarrassment also differ in intensity (i.e., shame is more intense than embarrassment) [ 30 ], in duration (i.e., shame is more persistent than embarrassment) [ 31 ], and in the focus of attention (i.e., shame affects the self, embarrassment affects the persona, the apparent self). However, these two emotions also have some features in common. They are associated with the same specific physiological reactions (e.g., blushing) [ 32 ] and the same action tendency, leading people to hide and reduce their social presence, making movement and speech more difficult and less likely [ 25 , 26 , 33 , 34 ]. However, it has also been reported that, differently from shame, embarrassment leads to reparative behaviours to re-gain social approval [ 25 , 35 , 36 ]. At the neural level, shame has been selectively associated with the dorso-lateral prefrontal cortex (dlPFC), the posterior cingulate cortex, and the sensory-motor cortex, whereas embarrassment has been associated with the ventro-lateral prefrontal cortex (vlPFC), the amygdala, and occipital areas, and both emotions with the hippocampus and midbrain [ 19 ]. However, it must be acknowledged that, since the distinction between shame and embarrassment is not sharp, being classified according to the private-public, moral-conventional, or low-high intensity dimensions, it is not easy to establish which brain areas are involved in processing these emotions, and which areas might selectively process one of the two emotions."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 16,
+          "chunk_id": "7b7a25de-3ebb-45ba-b28f-52d06ff08e95",
+          "cited_text": "If the difference between shame and embarrassment is not as clear-cut, the distinction between guilt and the other two emotions is more evident. Guilt occurs when the violation of social norms induces harm or suffering to other individuals [ 3 , 4 , 37 ], typically in a relationship or among members of the same group [ 38 ]. Differently from shame and embarrassment, in which the self and the persona, respectively, are perceived as defective, in guilt, a specific action is typically perceived as wrong [ 34 , 37 , 39 ]. The occurrence of guilt induces remorse and behavioral responses that aim to repair the wrong action [ 18 ]. This difference in the focus of shame and guilt, self-oriented and other-oriented, respectively, has important consequences on empathy for other people: while guilt tends to increase the empathic concern towards other people, empathic responses seem to be disrupted by the self-oriented distress associated with shame [ 18 ]."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 17,
+          "chunk_id": "cfb2772e-2f99-41c7-94fd-455499ccf87d",
+          "cited_text": "In a review, Bastin and collaborators [ 19 ] suggested that guilt processing was selectively associated with the ventral anterior cingulate cortex (ACC), the precuneus, and premotor and posterior temporal areas. In addition, both guilt and shame processing were associated with the anterior insula and the dorsal ACC, and both guilt and embarrassment processing were associated with the dorsomedial prefrontal cortex (dmPFC), the vlPFC, and the anterior temporal lobe (ATL) [ 19 ]. Moreover, a recent meta-analysis [ 40 ] partially confirmed the guilt neural substrates proposed by Bastin and collaborators (2014), reporting the activation of the precuneus, the dorsal ACC, the dmPFC, and posterior temporal areas in association with guilt processing [ 40 ]."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 18,
+          "chunk_id": "e04b422a-e987-4c43-bf86-3f57377b3c1e",
+          "cited_text": "Our conjunction analysis did not show the involvement of the mPFC in representing both shame/embarrassment and guilt. Although our meta-analysis on shame/embarrassment revealed the activation of the ACC and the left mPFC (cluster 2), the same analysis on guilt did not show this cluster of activation. It is worth noting that these clusters of activation overlap with the results of a previous meta-analysis on guilt processing [ 40 ]. The mPFC represents a high-level integration area and is thought to support different aspects of social and affective processing [ 102 , 103 ] ranging from self-reflection [ 104 ], person perception [ 105 ], affective appraisal [ 106 , 107 ], theory of mind [ 108 ], learning, and predicting actions outcomes [ 109 ]. Moreover, the same area was found to be active in functional neuroimaging studies investigating moral judgement when moral evaluations were contrasted with non-moral or neutral baselines [ 110 ]. If, on the one hand, it has been proposed that the mPFC associates external stimuli (e.g., context-based information) with their socio-emotional value through a connection with anterior temporal lobes [ 8 ], on the other, it might be involved in self-referential processing (e.g., representation of traits, abilities, attitudes, and behaviours regarding the self), which is necessary in order to generate self-conscious emotions. This latter hypothesis seems to be confirmed by neuropsychological studies showing that patients with damage in the mPFC were impaired in self-referential memory [ 111 ]), self-evaluation [ 112 ], and self-referential verbal production [ 113 ]."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 19,
+          "chunk_id": "30f54a07-c85e-49c3-8d4b-724ec84419a4",
+          "cited_text": "4.1. The Shame/Embarrassment Network The occurrence of self-emotional distress in association with shame/embarrassment [ 4 , 18 , 81 ] might explain the association of the processing of these emotions with the dorsal ACC (cluster 2), the left anterior insula (cluster 1), and the medial nuclei of the thalami (cluster 5). Neuropsychological studies have highlighted that patients with dorsal ACC lesions, typically made in order to treat drug-resistant pain [ 82 ], are still able to perceive and correctly localise painful sensations, but such sensations are not distressing anymore [ 83 ]. Moreover, it is worth noting that the surgical lesion of the dorsal ACC also leads to a reduced concern about the opinions or the social judgement of other people [ 84 ], and can be used in the treatment of drug-resistant obsessive-compulsive disorder, a psychiatric syndrome which is often associated with extremely intense shame experiences [ 85 ]. Medial thalamic nuclei are thought to be involved in affective aspects of physical pain perception and attachment-related processes [ 86 ]. This set of areas is highly overlapping with those involved in the processing of both physical and social pain [ 87 ]. Social pain is the unpleasant experience associated with damage to social bonds or to social values (e.g., rejection, negative social evaluations, bereavement), and is thought to be processed by part of the neural circuit involved in processing physical pain [ 88 ]. Shame and embarrassment are thought to be important aspects of social pain, since they might signal that the social standards of others are not met [ 88 ]."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 20,
+          "chunk_id": "db7023a2-a2f4-4cc8-b913-692825011f09",
+          "cited_text": "The meta-analysis on shame/embarrassment also revealed clusters within the right premotor area (cluster 4) and right IFG (cluster 3), which have been associated with motor and speech inhibition [ 89 , 90 ], and which is consistent with the action tendencies associated with shame/embarrassment. Indeed, in contrast with guilt, which is often associated with pro-social behaviour aiming to repair the transgression that has occurred [ 18 ], shame and embarrassment lead to a reduction of social presence, speech, and movements [ 25 , 33 ], which could explain the activation of areas involved in motor and speech inhibition in shame/embarrassment processing. Hence, the presentation of shameful or embarrassing stimuli might automatically activate behavioral motor scripts aiming to reduce social presence. However, it is worth noting that studies contrasting self- vs. other-faces were important contributors to the generation of these clusters, as previous meta-analyses on neuroimaging studies on self-face recognition have reported [ 91 , 92 ]. Their relevance in the self-face processing network, especially for the right IFG, might be associated with the ability to differentiate self from other information [ 92 ]."
+        },
+        {
+          "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+          "citation_number": 21,
+          "chunk_id": "39ff602c-1734-4492-a075-4d0b34e124a3",
+          "cited_text": "4.3. Common Areas The anterior insula was found in association with a wide variety of tasks, see [ 96 ]. Among the cognitive functions associated with the anterior insula that also include interoception, pain perception, and body awareness, it is worth mentioning its role in emotional awareness [ 96 ], arousal, and self-reflection, e.g., [ 97 , 98 ]. In addition, the lesion of this area is associated with pain asymbolia [ 99 ], a condition in which patients are still able to localise a painful stimulation and to identify it as pain but they lose all the unpleasant aspects (e.g., bodily, emotional, and behavioural signs) of pain [ 100 ]. The same type of patients showed reduced arousal ratings and an attenuated valence rating to emotional stimuli compared to both pathological and healthy controls [ 101 ]. The interpretation of these findings is not univocal. If, on the one hand, they might reflect the impairment in arousal processing, on the other they might also be caused by a deficit in emotional awareness. In addition, functional neuroimaging studies on healthy individuals investigating self-referential processing found anterior insula activation, e.g., [ 97 , 98 ]. Given that in our meta-analysis a high number of the studies included contrasted shame/embarrassment or guilt vs. neutral baselines, their common association with the anterior insula might simply reflect their arousal. Hence, the association between negative self-conscious emotion processing and the activation of the left anterior insula in functional neuroimaging studies might reflect their intensity, the awareness of the subjective experience of shame/embarrassment and guilt, or self-directed evaluation processes that are necessary in order to generate both guilt and shame experiences."
+        }
+      ]
+    }
+  }
+]

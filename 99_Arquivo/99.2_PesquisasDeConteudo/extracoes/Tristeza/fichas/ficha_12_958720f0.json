@@ -1,0 +1,1142 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Krempel L, Stricker J, Martin A [1-3].\n- **Exact Full Title:** Heart Rate Variability, Autonomic Reactivity, and Emotion Regulation during Sadness Induction in Somatic Symptom Disorder [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Int J Behav Med*. 2023 Oct 31;32(2):227–237 (Issue date 2025; Accepted 2023 Oct 24). doi: 10.1007/s12529-023-10238-2. URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12031997/ [1, 4].\n- **Study Design:** Human experimental case-control / cross-sectional study with a within-subjects laboratory sadness-induction paradigm (resting baseline, emotion induction, and recovery) [5-7]. The somatic symptom disorder (SSD) participants were part of a pilot randomized controlled trial for heart rate variability (HRV) biofeedback, with the experimental assessment conducted prior to the intervention [8].\n- **Population / Sample:** Initially enrolled sample (Abstract): 44 persons with DSM-5 SSD (79.5% female, *M* age = 45.7, *SD* = 14.7) and 41 non-SSD controls matched for age and gender (78% female, *M* age = 44.2, *SD* = 14.7) [5, 8]. Complete datasets for HRV, baseline questionnaires, and Visual Analog Scales (VAS) comprised *N* = 84 (*n* = 43 SSD, *M* age = 45.35, *SD* = 14.78, 79.55% female; *n* = 41 non-SSD, *M* age = 44.17, *SD* = 14.72, 78.05% female) [9, 10]. For Self-Assessment Manikin (SAM) analyses, *n* = 42 SSD and *n* = 39 non-SSD are reported in the Statistical Analysis text (Table 5 header lists *n* = 43 SSD and *n* = 36 non-SSD) [9, 11]. After excluding participants taking cardiovascular medication (*n* = 4 SSD, *n* = 2 non-SSD), HRV reactivity and recovery analyses included *n* = 39 SSD and *n* = 39 non-SSD [9, 12]. In the SSD group, mean symptom duration was 9.14 years (*SD* = 9.70), 77% met the DSM-5 predominantly pain specifier, and 52.3% had a comorbid mental disorder [13].\n\n---\n\n### A. Empirical Measurements & Own Findings\n\n#### Constructs, Psychometric Tools, Physiological Parameters, and Experimental Tasks\n- **Experimental Paradigm:** Following a 5-minute adaptation phase, participants underwent a 5-minute resting baseline (viewing a blank screen with a fixation cross, breathing normally), a sadness-induction phase via one of two randomized soundless film clips (*Walk the Line*, 2:14 min; *Oscar et la dame rose*, 3:06 min), and a 5-minute resting recovery phase [7, 14, 15]. Participants abstained from vigorous physical activity on the assessment day and from nicotine, caffeine, and alcohol for 4 hours prior [7].\n- **Physiological Recording & HRV Parameters:** Electrocardiogram (ECG) was sampled at 1024 Hz (NEXUS-4, Biotrace software) and respiration at 32 Hz via chest and abdomen strain gauges [14, 16]. Interbeat intervals were processed in Kubios with automatic artifact correction and visual inspection [16]. Fast Fourier transformation quantified frequency-domain low-frequency power (LF: 0.04–0.15 Hz, reflecting parasympathetic and sympathetic activity) and high-frequency power (HF: 0.15–0.40 Hz, reflecting parasympathetic activity), alongside time-domain SDNN (overall variability) and RMSSD (vagally mediated HRV) [16]. All HRV metrics were natural-log transformed (`ln`) [9]. Baseline resting analyses used the full 5-minute baseline; reactivity and recovery analyses used 2-minute windows (last 2 min of baseline, 2 min of emotion induction, first 2 min of recovery) [16].\n- **Psychometric & State Self-Report Measures:**\n  - *State Affect & Arousal:* Self-Assessment Manikin (SAM; 9-point scales for valence and arousal) and 100-mm Visual Analog Scales (VAS; 0–100) for tension (\"I feel tense.\"), energy (\"I feel energized and active.\"), and sadness (\"I feel sad.\") administered before, during, and after emotion induction [7, 17].\n  - *Habitual Emotion Regulation:* Heidelberg Form for Emotion Regulation Strategies (HFERST; 28 items, 4-week recall, α = 0.77–0.88) assessing adaptive (reappraisal, social support, problem-solving, acceptance) and maladaptive (rumination, experience suppression, expressive suppression, avoidance) strategies [18].\n  - *Psychopathology:* Screening for Somatoform Disorders (SOMS-7T; α = 0.94), Patient Health Questionnaire-15 (PHQ-15), Somatic Symptom Disorder-12 Scale (SSD-12; DSM-5 B-criteria, α = 0.95), Patient Health Questionnaire-9 (PHQ-9; depression, α = 0.89), and Generalized Anxiety Disorder Scale (GAD-7; anxiety, α = 0.89) [8, 10, 18, 19].\n\n#### Primary Empirical Results (Significant vs. Non-Significant Directions)\n- **Baseline Group Characteristics:** Groups did not differ on age, gender, BMI, partnership status, employment, cardiac medication, psychopharmacological medication, or comorbid somatic disease (all *p*s ≥ 0.08), except tobacco consumption was significantly higher in SSD (30.2% vs. 9.8%, χ²(1) = 5.45, *p* = .02) [10, 20]. The SSD group scored significantly higher on SOMS-7 (*p* = .001), PHQ-15 (*p* = .001), SSD-12 (*p* = .001), PHQ-9 (*p* < .001), and GAD-7 (*p* = .001) [10, 13].\n- **Habitual Emotion Regulation (MANOVA: *F*(8, 76) = 10.21, Λ = 0.01, *p* < .001, ηp² = 0.52):** The SSD group reported significantly higher **rumination** (*F*(1, 82) = 20.48, *p* = .00, ηp² = 0.23) and **expressive suppression** (*F*(1, 82) = 4.56, *p* = .04, ηp² = 0.05), and significantly lower **reappraisal** (*F*(1, 82) = 6.45, *p* = .01, ηp² = 0.07) and **acceptance** (*F*(1, 82) = 32.92, *p* = .00, ηp² = 0.29) [21]. No significant group differences emerged for problem-solving (*p* = .35), experience suppression (*p* = .21), avoidance (*p* = .12), or social support (*p* = .24) [21].\n- **Resting-State HRV (Age-Adjusted ANCOVAs):** **Null findings** across all parameters: no significant differences between SSD and non-SSD in lnRMSSD (*p* = .14), lnSDNN (*p* = .09), lnLF (*p* = .20), or lnHF (*p* = .10), and excluding male participants did not alter these results [22, 23].\n- **Sadness Induction Manipulation Check:** VAS sadness increased significantly from baseline in both groups (SSD: *z* = -3.23, *p* = .001; non-SSD: *z* = -5.21, *p* < .001), with no difference between the two film clips (*z* = -1.28, *p* = .20) [15].\n- **HRV Reactivity and Recovery (2 × 3 Mixed ANCOVAs Adjusted for Age, Bonferroni α = 0.01):**\n  - **lnSDNN:** Significant main effect of time (*F*(2, 150) = 3.17, *p* = .045, ηp² = 0.04) and significant group × time interaction (*F*(2, 150) = 3.33, *p* = .04, ηp² = 0.04) [12]. In non-SSD controls, lnSDNN decreased from baseline to induction (*t*(38) = 2.00, *p* = .03, *d* = 0.32; non-significant at α = 0.01) and increased significantly from induction to recovery (*t*(38) = -2.50, *p* = .008, *d* = -0.40), returning to baseline (*p* = .42) [9, 24]. In contrast, the SSD group showed no significant change from baseline to induction (*t*(38) = -0.93, *p* = .18, *d* = -0.15) or from induction to recovery (*t*(38) = -2.21, *p* = .02, *d* = -0.35), but exhibited a significant increase from baseline to recovery (*t*(38) = -3.70, *p* < .001, *d* = -0.59) [24]. When male participants were excluded, no significant HRV reactivity/recovery effects remained [24].\n  - **Null HRV Findings:** No significant time, group, or group × time interaction effects were found for **lnRMSSD** (*p*s = .47, .26, .08), **lnLF** (*p*s = .06, .19, .17), or **lnHF** (*p*s = .20, .15, .25) [12].\n- **Subjective Emotional Reactivity and Recovery (SAM & VAS):**\n  - *Valence (SAM):* Significant time effect (*p* < .001; decrease during induction, increase at recovery) and group effect (*F*(1, 77) = 25.95, *p* < .001, ηp² = 0.25; SSD more negative across all three time points, *p*s ≤ 0.003), with no group × time interaction (*p* = .17) [11, 25].\n  - *Arousal (SAM):* Significant time effect (*p* < .001; increase during induction, decrease at recovery), with no group effect (*p* = .30) or interaction (*p* = .19) [11, 25].\n  - *Tension (VAS):* Significant time effect (*p* < .001) and group effect (*p* = .04), with no interaction (*p* = .38) [11, 26]. Non-SSD controls showed a significant tension increase from baseline to induction (*p* = .001), whereas SSD showed no significant change (*p* = .05 at α = 0.01); both groups decreased from induction to recovery (SSD *p* = .005; non-SSD *p* < .001) [9, 26]. Excluding participants on cardiovascular medication rendered the tension group effect non-significant (*p* = .09) [26].\n  - *Energy (VAS):* Significant time effect (*p* < .001) and group effect (*p* = .008), with no interaction (*p* = .27) [11, 26]. The SSD group had significantly lower energy during recovery than non-SSD (*p* = .001) and showed a progressive decline in energy from baseline through induction to recovery (*p*s ≤ 0.001), whereas non-SSD showed no significant change over time (*p*s > 0.11) [26].\n- **Correlations Between Resting HRV and Psychopathology (Spearman's ρ):**\n  - In SSD: SOMS-7 correlated negatively with lnSDNN (ρ = -0.36, *p* = .02) and lnLF (ρ = -0.39, *p* = .01); PHQ-15 correlated negatively with lnSDNN (ρ = -0.36, *p* = .02) and lnLF (ρ = -0.40, *p* = .01) [27].\n  - In non-SSD: SOMS-7 correlated negatively with lnRMSSD (ρ = -0.48, *p* = .002) and lnHF (Table 6 reports ρ = -0.43, *p* < .01; text prints ρ = 0.43, *p* = .007) [27].\n  - **Null Correlations:** Neither SSD-12, PHQ-9, nor GAD-7 correlated significantly with any resting HRV parameter in either group [27, 28].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **SSD Epidemiology & Nosology:** DSM-5 SSD replaces former somatoform disorders and overlaps with functional somatic syndromes (FSS) and pain conditions (Dimsdale et al., 2013), exhibiting high chronicity and prevalence (e.g., 8.9% in Germany; Toussaint et al., 2021) [29, 30].\n- **Emotion Regulation (ER) in SSD and Pain:** Systematic reviews (Okur Güney et al., 2019; Schnabel, Petzke, & Witthöft, 2022) and empirical studies (Erkic et al., 2018; Mazaheri, 2015) link SSD to reduced emotional awareness, rigid emotional attention, increased maladaptive ER (rumination, suppression), and decreased adaptive ER (acceptance, reappraisal) [31-34]. Maladaptive ER contributes to somatic symptom worsening (Mazaheri, 2015), whereas adaptive ER (cognitive restructuring, acceptance) reduces pain perception (Kohl et al., 2014; Connelly et al., 2007) [31, 34, 35].\n- **Experimental Emotion Induction Literature:** Prior human induction studies in SSD/FSS yielded mixed findings: one fibromyalgia study reported higher arousal and negative affect to mood-inducing film clips (Rosselló et al., 2015), whereas others found no differences in emotional reactivity between SSD and controls (Arnold et al., 2008; Schnabel, Schulz, & Witthöft, 2022) [31, 35, 36]. Sadness-inducing film clips demonstrate greater emotion-specificity than fear inductions, which often co-trigger disgust and surprise (Stange et al., 2017; Opwis, 2015) [6, 37].\n- **Neurovisceral Integration & Vagal Tank Models:** According to the Model of Neurovisceral Integration (Thayer & Lane, 2000, 2009; Lane et al., 2009; Mather & Thayer, 2018), HRV—particularly vagal tone—indexes autonomic nervous system (ANS) regulatory capacity and ER [36, 38, 39]. The prefrontal cortex modulates parasympathetic activity by inhibiting sympathoexcitatory mechanisms; low HRV reflects withdrawn prefrontal inhibition and uninhibited sympathetic emergence, serving as a transdiagnostic biomarker of psychopathology (Beauchaine & Thayer, 2015; Thayer et al., 2012) [37, 38, 40].\n- **Resting & Phasic HRV in Healthy and Clinical Samples:** In healthy individuals, sadness-inducing film clips elicit phasic HRV decreases, while healthy individuals with reduced vagal tone and ER deficits show blunted HRV reactivity and delayed vagal recovery (Stange et al., 2017; Berna et al., 2014) [37, 41]. A meta-analysis (Cheng, Huang, & Huang, 2020) and chronic pain reviews (Tracy et al., 2016; Koenig et al., 2016) reported lower resting HRV and lower HRV reactivity to physical (e.g., cold pressor) and psychological (e.g., Stroop) stressors in SSD/FSS/pain, though individual studies show inconsistent parameter-specific or null findings (Lee et al., 2018, 2020; Huang et al., 2017, 2019, 2021; Malfliet et al., 2018; van den Houte et al., 2018; Waring et al., 2004) [37, 40-43].\n- **Cited Interventions:** Cognitive-behavioral therapy complemented with ER training (ENCERT; Kleinstäuber et al., 2019) improved ER in persistent physical symptoms, and HRV biofeedback (Krempel & Martin, 2023) improved ER skills and HRV in SSD [37, 44, 45].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Sadness is operationalized as a discrete negative affective state induced via validated film clips and measured on a 100-mm VAS (\"I feel sad.\") alongside SAM valence and arousal [15, 17]. Sadness induction is noted to exhibit clearer emotion-specificity than fear induction [6].\n- **2. Associated or Derived Emotions:** In experimental paradigms, fear inductions often co-trigger disgust and surprise, whereas sadness inductions are more emotion-specific [6]. Clinically, the SSD sample exhibited elevated comorbid depressive (PHQ-9) and anxiety (GAD-7) symptoms, higher overall negative valence, and elevated tension compared to non-SSD controls [10, 11, 13, 25].\n- **3. Phenomenology & Subjective Pain:** Persons with SSD reported significantly more negative valence across baseline, sadness induction, and recovery [11, 25]. They also experienced progressive subjective energy depletion from baseline through sadness induction into recovery, interpreted by the authors as reflecting greater effort required to regulate emotions [26, 46]. Somatic pain was prominent (77% of SSD participants met the predominantly pain specifier), with literature indicating that maladaptive ER worsens somatic symptoms while adaptive ER reduces pain perception [13, 31].\n- **4. Phases / Temporal Progression:** The study tracks three acute experimental phases: resting baseline (5 min), sadness induction (2–3 min), and recovery (5 min) [7, 15, 16]. In non-SSD controls, lnSDNN dipped during induction and rebounded during recovery, whereas SSD participants showed no significant induction dip and instead exhibited an lnSDNN increase from baseline to recovery alongside a continuous decline in subjective energy into the recovery phase [24, 26]. Chronically, SSD participants had a mean illness duration of 9.14 years [13].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Literature cited and empirical HFERST data highlight reduced emotional awareness, rigid emotional attention, elevated habitual **rumination**, and reduced **cognitive reappraisal** and **acceptance** in SSD [21, 31, 32].\n- **7. Compensatory Behavioral Patterns:** Empirical HFERST findings show significantly higher **expressive suppression** in SSD compared to controls, whereas avoidance, experience suppression, problem-solving, and social support did not differ significantly [21]. Tobacco consumption was also significantly higher in the SSD group [10, 20].\n- **10. Main Triggers:** Laboratory sadness induction was triggered via soundless film clips (*Walk the Line*, 2:14 min; *Oscar et la dame rose*, 3:06 min) [15]. Cited literature also notes physical stressors (cold pressor test), cognitive stressors (Stroop task), and somatic distress scripts, and the authors suggest autobiographical memories as personally relevant triggers [41, 47].\n- **12. Neurobiology (Circuits & Brain Regions):** Grounded in the Model of Neurovisceral Integration, the **prefrontal cortex** modulates parasympathetic cardiac activity by inhibiting sympathoexcitatory mechanisms [38]. Low HRV reflects withdrawn prefrontal inhibition and the emergence of sympathetic activity [38].\n- **14. Systemic Physiological Responses:** Autonomic cardiac regulation was assessed via ECG-derived HRV (SDNN, RMSSD, LF, HF) with concurrent respiratory monitoring [14, 16]. Healthy sadness induction typically elicits phasic HRV reduction [41]; in this study, SSD participants showed blunted lnSDNN reactivity during sadness induction followed by an lnSDNN increase from baseline to recovery, while lnRMSSD, lnLF, and lnHF showed no significant group or reactivity differences [12, 24].\n- **15. Stress Axes Activation (HPA & SAM):** HPA axis dynamics are not addressed in this source. Sympathetic–parasympathetic autonomic balance is examined via HRV: HF and RMSSD index parasympathetic (vagal) activity, LF captures both parasympathetic and sympathetic activity, and withdrawn prefrontal inhibition permits sympathetic emergence [16, 38].\n- **16. Associated Functional Complaints:** Somatic symptom severity (SOMS-7, PHQ-15), predominantly pain (77% of SSD sample), chronic symptom duration (mean 9.14 years), and progressive subjective energy depletion/fatigue during and after sadness induction [10, 13, 26].\n- **18. Subtle or Latent Signs:** Resting-state HRV parameters (lnSDNN, lnRMSSD, lnLF, lnHF) did not differ significantly between groups at rest, yet correlated negatively with somatic symptom severity (SOMS-7, PHQ-15), suggesting resting HRV may serve as a latent physiological indicator of somatic psychopathology severity [22, 27, 48].\n- **19. Protective & Regulation Strategies:** Adaptive ER strategies assessed include cognitive reappraisal, acceptance, problem-solving, and social support (with reappraisal and acceptance significantly lower in SSD) [18, 21]. Cited interventions targeting these pathways include CBT with ER training (ENCERT) and HRV biofeedback [44].\n- **20. Integrative Psychophysiological Loop:** Habitual reliance on maladaptive ER (rumination, expressive suppression) and underuse of adaptive strategies (reappraisal, acceptance) increase regulatory effort during sadness induction, which manifests as progressive subjective energy depletion and an altered autonomic pattern (lnSDNN increase from baseline to recovery), reinforcing somatic symptom burden [26, 31, 32, 46].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** HRV is framed as a transdiagnostic biomarker of psychopathology and ER [38]. Empirically, lower resting lnSDNN and lnLF correlated with higher somatic symptom severity (SOMS-7, PHQ-15) in SSD, and lower lnRMSSD and lnHF correlated with SOMS-7 in non-SSD controls, whereas HRV showed no significant associations with SSD-12 psychobehavioral criteria, depression (PHQ-9), or anxiety (GAD-7) [27, 28].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Limited Statistical Power:** Sample size yielded post-hoc statistical power (α = 0.05) of 1-β = 0.50 for small effects and 1-β = 0.99 for medium effects [48].\n2. **Inability to Control for Sex Differences:** Due to the sample size and predominance of female participants (~79%), sex differences could not be controlled for; excluding male participants eliminated the significant HRV reactivity/recovery effects, and prior literature indicates sex-specific HRV reactivity patterns [10, 24, 48].\n3. **High Psychiatric Comorbidity:** Approximately half (52.3%) of the SSD group had at least one comorbid mental disorder, limiting isolation of SSD-specific mechanisms [13, 48].\n4. **Short Paradigm and Single-Emotion Focus:** Film clips lasted only 2–3 minutes and targeted only sadness, whereas altered HRV reactivity in SSD may emerge with longer paradigms, other negative emotions, symptom-related stimuli, physical/mental stressors, or autobiographical memories [47].\n5. **Lack of Ambulatory/Ecological Assessment:** Absence of longitudinal 24-hour HRV monitoring combined with ecological momentary assessment (EMA) in daily life [47].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 6, 8, 9, 11, 13, 17`\n\n---\n🔍 *If you'd like to continue extracting the remaining excluded sources in this notebook using the same protocol, just select the next source and send it over.*",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Sadness\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "c53b1c01-d846-4002-a001-6e972c206cb1",
+  "sources_used": [
+    "958720f0-7c43-4ac5-a099-0037b8508b7e"
+  ],
+  "citations": {
+    "1": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "2": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "3": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "4": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "5": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "6": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "7": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "8": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "9": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "10": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "11": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "12": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "13": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "14": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "15": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "16": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "17": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "18": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "19": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "20": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "21": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "22": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "23": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "24": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "25": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "26": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "27": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "28": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "29": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "30": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "31": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "32": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "33": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "34": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "35": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "36": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "37": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "38": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "39": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "40": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "41": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "42": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "43": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "44": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "45": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "46": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "47": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+    "48": "958720f0-7c43-4ac5-a099-0037b8508b7e"
+  },
+  "references": [
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 1,
+      "chunk_id": "400da46f-66db-4011-be06-33c50801cd41",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC12031997/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Int J Behav Med . 2023 Oct 31;32(2):227–237. doi: 10.1007/s12529-023-10238-2 Search in PMC Search in PubMed View in NLM Catalog Add to search Heart Rate Variability, Autonomic Reactivity, and Emotion Regulation during Sadness Induction in Somatic Symptom Disorder Laura Krempel"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 2,
+      "chunk_id": "0cae5cfb-bde9-4079-b0ec-396b29e1b044",
+      "cited_text": "Laura Krempel 1 Department of Clinical Psychology and Psychotherapy, Institute of Psychology, School of Human and Social Sciences, University of Wuppertal, Gaußstraße 20, Wuppertal, 42119 Germany Find articles by Laura Krempel 1, ✉ , Johannes Stricker Johannes Stricker 1 Department of Clinical Psychology and Psychotherapy, Institute of Psychology, School of Human and Social Sciences, University of Wuppertal, Gaußstraße 20, Wuppertal, 42119 Germany Find articles by Johannes Stricker 1 , Alexandra Martin"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 3,
+      "chunk_id": "72028128-fb49-45ae-8037-eb5fb6051841",
+      "cited_text": "Alexandra Martin 1 Department of Clinical Psychology and Psychotherapy, Institute of Psychology, School of Human and Social Sciences, University of Wuppertal, Gaußstraße 20, Wuppertal, 42119 Germany Find articles by Alexandra Martin 1 Author information Article notes Copyright and License information 1 Department of Clinical Psychology and Psychotherapy, Institute of Psychology, School of Human and Social Sciences, University of Wuppertal, Gaußstraße 20, Wuppertal, 42119 Germany ✉ Corresponding author."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 4,
+      "chunk_id": "78c22f4e-83e6-4951-85d9-880d39ba2a8a",
+      "cited_text": "Accepted 2023 Oct 24; Issue date 2025. © The Author(s) 2023 Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/ ."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 5,
+      "chunk_id": "937f14ea-0bb5-4f8e-8a36-cbdd84c2d19f",
+      "cited_text": "Methods The sample comprised 44 persons with SSD (DSM-5; 79.5% female, M age = 45.7, SD = 14.7) and 41 persons without SSD (non-SSD; 78% female, M age = 44.2, SD = 14.7). We assessed the participants' somatic symptom severity, ER, and control variables (e.g., depressive symptoms). Frequency and time domain HRV by ECG and subjective emotional states were measured at rest, under sadness induction, and during recovery periods. We evaluated baseline between-group differences with t -tests, and HRV and emotional reactivity and recovery with repeated measures ANOVAs."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 6,
+      "chunk_id": "e715779d-536b-4ebb-b372-6a8f3e1ae97c",
+      "cited_text": "This study examined ER in reaction to sadness-inducing films on the subjective (self-report) and objective (HRV) level in persons with and without SSD. Film clips were used because it is a valid method for inducing emotion [ 27 , 33 ]. Sadness-inducing films show a clearer triggering of sadness (emotion-specifity) while induction of fear additionally often trigger disgust and surprise [ 27 , 33 ]. Using an experimental design to assess HRV reactivity and recovery during emotional challenges provides essential insight into the relationship between autonomic activity and ER in SSD. Specifically, this study had three central aims. First, we aimed to compare baseline ER strategies and resting state HRV between persons with and without SSD. We expected stronger maladaptive ER techniques and fewer adaptive ER techniques (assessed via self-report) (Hypothesis 1) and lower HRV [lower root mean square of successive differences (RMSSD), lower Standard Deviation of the NN Interval (SDNN), lower low-frequency power (LF), lower high-frequency power (HF)] at rest in persons with SSD (Hypothesis 2). Second, we aimed to examine HRV and subjective emotional states during (HRV reactivity) and after (HRV recovery) sadness-inducing film clips. We expected a lower HRV (lower RMSSD, lower SDNN, lower LF, lower HF) and emotional (lower valence and energy, higher tension and arousal) reactivity during (Hypothesis 3) and delayed recovery after (Hypothesis 4) a sadness-inducing film clip in persons with SSD than in persons without SSD. Third, we aimed to explore the associations of psychopathological variables, primarily somatic symptom burden, with HRV. According to the Model of Neurovisceral Integration [ 18 ] we hypothesized that lower HRV is associated with more pronounced psychopathology (Hypothesis 5)."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 7,
+      "chunk_id": "d3edcced-66d0-4f6f-999a-e16dbcda68c3",
+      "cited_text": "Experimental Procedure The experimental procedure is illustrated in Fig. 1 . After completing a psychometric test battery and an adaptation phase of five minutes, participants' baseline HRV was assessed for five minutes. During this period, participants looked at a blank screen with a fixation cross (baseline). Participants then completed the SAM and VAS. Afterward, participants viewed a film clip while HRV was recorded (emotion induction) and completed the SAM and VAS. Then, five minutes of rest followed (recovery), and participants completed the SAM and VAS again. Participants were asked not to do strong physical activity on the day of the assessment and not to consume nicotine, caffeine, or alcohol four hours before."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 8,
+      "chunk_id": "32546617-638f-4772-9c5b-149ca054c591",
+      "cited_text": "Methods Procedures The study was conducted at the Department of Clinical Psychology and Psychotherapy of a University in Germany. The local ethics committee approved this study (MS/BBL 190,327). The sample comprised participants diagnosed with SSD and controls without SSD (non-SSD). SSD participants were part of a pilot randomized controlled trial for HRV biofeedback ( https://drks.de/search/de/trial/DRKS00017099 ) [ 34 ]. After the experiment, intervention followed. Recruitment and diagnostic procedures of the SSD group took place between March 2019 and February 2021 and have been described in detail elsewhere [ 34 ]. Controls were matched to the SSD group in terms of age and gender and were recruited between November 2020 and August 2021 through flyers, the university's newsletter, and social media. Exclusion criteria for all participants were age younger than 18 or older than 65 years, pacemaker, no stable medication within the last four weeks, acute heart disease (e.g., myocarditis), BMI (Body Mass Index) > 30, diabetes, rheumatism, substance use disorder and psychotic symptoms in the past. For controls, additional exclusion criteria were physical illness (e.g. migraine), a score in the Patient Health Questionnaire 15 (PHQ-15, [ 35 ]) ≥ 9, and a score in the Somatic Symptom Disorder Scale (SSD-12, [ 36 ]) ≥ 23 [ 37 ]. All participants in the control group were first screened for age, PHQ-15, and SSD-12 scores via online questionnaires. In the next step, further exclusion criteria (e.g. medication, physical illness) were screened and a structured interview for DSM-5 for SSD diagnosis [ 37 ] was conducted in a telephone call by trained psychologists. Participants were informed not to engage in vigorous physical activity (e.g., doing exercises or bicycling to the examination) beginning the evening before the assessment. All eligible participants provided written informed consent and were invited for the assessment."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 9,
+      "chunk_id": "5efba4a2-76b0-4b28-a2ac-c69ee42e613d",
+      "cited_text": "Fig. 1. Open in a new tab Procedure of the experiment HRV = heart rate variability; SAM = self-assessment manikin; VAS = visual analogue scale Statistical Analysis We conducted the analyses with IBM SPSS 28 (SPSS Inc, Chicago, IL). Complete data sets for the HRV, baseline questionnaires, and VAS were available for n = 43 SSD and n = 41 non-SSD participants; for the SAM n = 42 for SSD and n = 39 for non-SSD. We excluded individuals with cardiovascular medication from HRV analyses (SSD: n = 4; non-SSD: n = 2). We identified three outliers in SAM and VAS data with boxplots (three standard deviations from the mean). The normal distribution of all data was checked with the Shapiro-Wilk test. Group differences at baseline in demographic, health, and psychological variables were tested with t -tests for continuous and χ² -test for categorical variables. For non-normal distributed questionnaire data, we used U - tests. For HRV parameters with non-normal distribution, data were transformed with a natural logarithm. To identify emotion regulation strategy (HFERST) differences between groups (SSD/non-SSD), we conducted a multivariate analysis of variance (MANOVA) with post hoc univariate analyses of variance (ANOVAs). For resting activity at baseline, HRV parameters (lnRMSSD, lnSDNN, lnLF, lnHF) were compared between SSD and non-SSD groups by using ANCOVAs adjusting for age. For evaluating HRV reactivity and recovery and subjective states, we used 2 (group: SSD, non-SSD) x 3 (time: baseline, emotion induction, recovery) mixed ANCOVAs adjusting for age and Bonferroni corrected post hoc t -tests, adjusting the alpha level to 0.01. We conducted a sensitivity analysis in which we excluded male participants from the HRV analyses, as gender may interfere with HRV [ 47 ]. Finally, we computed the bivariate correlations between the HRV parameters at baseline and psychological variables. We computed bivariate correlations between HRV parameters and possible influencing variables (age, gender, tobacco consumption, medical condition, see Supplementary Material Table S1 )."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 10,
+      "chunk_id": "03a63443-2373-4759-b464-a533da8e5aee",
+      "cited_text": "| | total (n = 84) || | SSD ( n = 43) || | Non-SSD ( n = 41) || | <cited_table>",
+      "cited_table": {
+        "num_columns": 10,
+        "rows": [
+          [
+            "^^",
+            "M/N",
+            "SD/%",
+            "",
+            "M/N",
+            "SD/%",
+            "",
+            "M/N",
+            "SD/%",
+            "test statistics"
+          ],
+          [
+            "age",
+            "44.77",
+            "14.67",
+            "",
+            "45.35",
+            "14.78",
+            "",
+            "44.17",
+            "14.72",
+            "U ="
+          ],
+          [
+            "gender (female)",
+            "67",
+            "78.82",
+            "",
+            "35",
+            "79.55",
+            "",
+            "32",
+            "78.05",
+            "χ²"
+          ],
+          [
+            "BMI",
+            "23.70",
+            "3.05",
+            "",
+            "23.97",
+            "3.40",
+            "",
+            "23.55",
+            "2.75",
+            "U ="
+          ],
+          [
+            "partnership/married",
+            "52",
+            "61.9",
+            "",
+            "27",
+            "62.8",
+            "",
+            "25",
+            "60.9",
+            "χ²"
+          ],
+          [
+            "employment status",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "χ²"
+          ],
+          [
+            "employed",
+            "60",
+            "71.4",
+            "",
+            "26",
+            "60.4",
+            "",
+            "34",
+            "82.9",
+            ""
+          ],
+          [
+            "in training",
+            "10",
+            "11.9",
+            "",
+            "7",
+            "16.3",
+            "",
+            "3",
+            "7.3",
+            ""
+          ],
+          [
+            "unemployed/retired",
+            "14",
+            "16.7",
+            "",
+            "10",
+            "23.3",
+            "",
+            "4",
+            "9.8",
+            ""
+          ],
+          [
+            "tobacco consumption",
+            "17",
+            "20.2",
+            "",
+            "13",
+            "30.2",
+            "",
+            "4",
+            "9.8",
+            "χ²"
+          ],
+          [
+            "cardiac medication",
+            "6",
+            "7.1",
+            "",
+            "4",
+            "9.3",
+            "",
+            "2",
+            "4.9",
+            "χ²"
+          ],
+          [
+            "psychopharmacological medication",
+            "7",
+            "8.3",
+            "",
+            "6",
+            "7.1",
+            "",
+            "1",
+            "1.2",
+            "χ²"
+          ],
+          [
+            "comorbid somatic disease",
+            "26",
+            "30.9",
+            "",
+            "10",
+            "23",
+            "",
+            "16",
+            "39",
+            "χ²"
+          ],
+          [
+            "SOMS-7",
+            "19.22",
+            "21.7",
+            "",
+            "32.05",
+            "20.84",
+            "",
+            "4.14",
+            "3.91",
+            "U ="
+          ],
+          [
+            "PHQ-15",
+            "8.13",
+            "5.88",
+            "",
+            "13.00",
+            "4.11",
+            "",
+            "3.27",
+            "2.19",
+            "t"
+          ],
+          [
+            "SSD-12",
+            "16.81",
+            "12.99",
+            "",
+            "27.42",
+            "8.55",
+            "",
+            "5.68",
+            "5.09",
+            "U ="
+          ],
+          [
+            "PHQ-9",
+            "5.86",
+            "5.88",
+            "",
+            "9.26",
+            "5.81",
+            "",
+            "2.29",
+            "1.76",
+            "U ="
+          ],
+          [
+            "GAD-7",
+            "5.15",
+            "4.84",
+            "",
+            "8.39",
+            "4.62",
+            "",
+            "1.76",
+            "1.76",
+            "U ="
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 11,
+      "chunk_id": "922e3ec1-59c2-4106-b43b-1f765fbbfbeb",
+      "cited_text": "Table 5. Subjective ratings (SAM and VAS) at baseline, in the emotion induction phase, and at the recovery period for the SSD and non-SSD groups | | SSD ( n = 43) || | Non-SSD ( n = 36) || || <cited_table>",
+      "cited_table": {
+        "num_columns": 8,
+        "rows": [
+          [
+            "^^",
+            "M",
+            "SD",
+            "",
+            "M",
+            "SD",
+            "ANOVA test statistics",
+            ""
+          ],
+          [
+            "valence (SAM)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BL",
+            "5.26",
+            "1.75",
+            "",
+            "7.08",
+            "1.13",
+            "F",
+            ""
+          ],
+          [
+            "EI",
+            "3.86",
+            "1.60",
+            "",
+            "5.19",
+            "1.90",
+            "^^",
+            "^^"
+          ],
+          [
+            "REC",
+            "5.21",
+            "1.47",
+            "",
+            "6.28",
+            "1.63",
+            "^^",
+            "^^"
+          ],
+          [
+            "arousal (SAM)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BL",
+            "3.21",
+            "2.15",
+            "",
+            "2.47",
+            "1.25",
+            "F",
+            ""
+          ],
+          [
+            "EI",
+            "3.98",
+            "1.91",
+            "",
+            "3.75",
+            "1.86",
+            "^^",
+            "^^"
+          ],
+          [
+            "REC",
+            "2.62",
+            "1.40",
+            "",
+            "2.58",
+            "1.65",
+            "^^",
+            "^^"
+          ],
+          [
+            "tension (VAS)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BL",
+            "29.60",
+            "25.89",
+            "",
+            "20.05",
+            "19.12",
+            "F",
+            ""
+          ],
+          [
+            "EI",
+            "36.00",
+            "25.49",
+            "",
+            "30.42",
+            "25.13",
+            "^^",
+            "^^"
+          ],
+          [
+            "REC",
+            "25.86",
+            "24.43",
+            "",
+            "13.55",
+            "17.56",
+            "^^",
+            "^^"
+          ],
+          [
+            "energy (VAS)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BL",
+            "30.88",
+            "28.29",
+            "",
+            "41.79",
+            "24.45",
+            "F",
+            ""
+          ],
+          [
+            "EI",
+            "24.30",
+            "21.81",
+            "",
+            "37.45",
+            "26.37",
+            "^^",
+            "^^"
+          ],
+          [
+            "REC",
+            "21.23",
+            "21.96",
+            "",
+            "38.58",
+            "27.63",
+            "^^",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 12,
+      "chunk_id": "c18cd631-b49e-4d01-8a00-99a79e9d5dbd",
+      "cited_text": "All p values are calculated with the analysis of covariance (ANCOVA) after adjusting for age HRV and Emotional Reactivity and Recovery HRV A series of ANCOVAs revealed significant time effect and group x time effect for the lnSDNN only, ( ps ≤ 0.05) indicating autonomic changes during the experiment (see Table 4 & Supplementary Material Figure S1 ). Table 4. HRV at baseline, during the emotion induction and the recovery period for the SSD and non- SSD groups <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "SSD (",
+            "",
+            "",
+            "Non-SSD (",
+            "",
+            ""
+          ],
+          [
+            "Variable",
+            "M",
+            "SD",
+            "",
+            "M",
+            "SD",
+            "ANCOVA test statistics for each variable"
+          ],
+          [
+            "lnRMSSD",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BL",
+            "3.27",
+            "0.72",
+            "",
+            "3.52",
+            "0.76",
+            "F"
+          ],
+          [
+            "EI",
+            "3.39",
+            "0.75",
+            "",
+            "3.55",
+            "0.66",
+            "^^"
+          ],
+          [
+            "REC",
+            "3.40",
+            "0.72",
+            "",
+            "3.54",
+            "0.69",
+            "^^"
+          ],
+          [
+            "lnSDNN",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BL",
+            "3.38",
+            "0.63",
+            "",
+            "3.66",
+            "0.65",
+            "F"
+          ],
+          [
+            "EI",
+            "3.41",
+            "0.61",
+            "",
+            "3.56",
+            "0.55",
+            "^^"
+          ],
+          [
+            "REC",
+            "3.52",
+            "0.61",
+            "",
+            "3.66",
+            "0.60",
+            "^^"
+          ],
+          [
+            "lnLF",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BL",
+            "5.86",
+            "1.34",
+            "",
+            "6.41",
+            "1.44",
+            "F"
+          ],
+          [
+            "EI",
+            "5.88",
+            "1.22",
+            "",
+            "6.03",
+            "1.17",
+            "^^"
+          ],
+          [
+            "REC",
+            "5.98",
+            "1.29",
+            "",
+            "6.31",
+            "1.26",
+            "^^"
+          ],
+          [
+            "lnHF",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "BL",
+            "5.66",
+            "1.48",
+            "",
+            "6.23",
+            "1.64",
+            "F"
+          ],
+          [
+            "EI",
+            "5.87",
+            "1.43",
+            "",
+            "6.20",
+            "1.38",
+            "^^"
+          ],
+          [
+            "REC",
+            "5.76",
+            "1.44",
+            "",
+            "6.22",
+            "1.56",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 13,
+      "chunk_id": "385e703e-6ebf-4d6e-814f-72e709890efc",
+      "cited_text": "Open in a new tab Note. SSD = somatic symptom disorder; BMI = body mass index; SOMS- 7 = Screening for Somatoform Disorders; PHQ-15 = Patient Health Questionnaire 15; SSD-12 = Somatic Symptom Disorder Scale- 12; PHQ-9 = Patient Health Questionnaire; GAD-7 = Generalized Anxiety Disorder Scale p < .05 ** p < .01 *** p < .001 SSD participants reported a mean symptom duration of 9.14 years (SD = 9.70). Of those with SSD, 77% had predominantly pain (DSM-5 specifier) and 52.3% showed a comorbid mental disorder. SSD group had significantly higher scores on all psychopathological variables (PHQ-15, SSD-12, PHQ-9, GAD-7) than the non-SSD group (all p's < 0.001). Table S2 (Supplementary Material) shows an overview of medical conditions reported in our sample."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 14,
+      "chunk_id": "443c7815-0d83-4cf3-b096-e65fc4048ca0",
+      "cited_text": "Heart Rate Variability HRV was measured with an electrocardiogram recording with 1024 Hz sampling by attaching electrodes on the right or left clavicle, under the left or right costal arch (active electrodes), and on the right arm (ground electrode). Respiration was measured with 32 samples per second with strain gauges around the chest and abdomen. After an adaptation period of five minutes, resting state HRV was measured for five minutes (baseline). Participants sat on a chair while viewing a blank screen with a fixation cross. They were instructed to breathe normally (with no indication to relax). Afterward, the brief film clip was administered (emotion induction; reactivity). The resting-state HRV was recorded again after the film clip for five minutes (recovery)."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 15,
+      "chunk_id": "5b95b2f3-8421-4acb-beb4-261f3f3ae754",
+      "cited_text": "Emotion Induction We induced negative affect by presenting one of two brief film clips without sound. Film clip assignments were randomized within each group. We used two different film clips to control for specific film effects. Thus, using two film clips provides a broader base for induction and allows more broadly generalizing the findings for the emotion of sadness. The films contained either a sequence of the movie “Walk the line” (the USA, 2005) with a duration of 2:14 min or a sequence of the movie “Oscar et la dame rose” (France, 2009) with a duration of 3:06 min. Both clips were validated to induce sadness [ 33 ]. In our study, U -tests for VAS sadness revealed a significant increase in sadness from baseline for both groups (SSD: z = -3.23, p = .001; non-SSD: z = -5.21, p < .001). Film clips did not differ in their induced sadness level ( z = -1.28, p =. 20). Therefore, negative emotion induction was successful."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 16,
+      "chunk_id": "9e6252e2-fad3-4233-8b53-5fa9a97259a3",
+      "cited_text": "Electrocardiogram signals were assessed with the NEXUS-4 through Biotrace software (Mindmedia) and analyzed with Kubios software [ 38 ]. The interbeat intervals of the electrocardiograms were exported for the three periods (baseline, emotion induction, recovery) from Biotrace and imported into Kubios for further analyses. After the automatic artifact correction algorithm of Kubios [ 39 ], we carefully checked visually for artifacts. A fast Fourier transformation was performed and the power was quantified in two frequency-domain measures: low-frequency power (LF, 0.04–0.15 Hz), and high-frequency power (HF, 0.15–0.40 Hz). HF is associated with parasympathetic activity, whereas LF captures parasympathetic and sympathetic activity [ 40 ]. We also calculated time-domain-based HRV parameters: SDNN and RMSSD. SDNN represents the overall variability, and RMSSD represents the vagally mediated changes in HRV [ 40 ]. For the baseline resting state measure, we used the entire five minutes interval. Because the emotion induction lasted only two minutes, the measurement periods for the reactivity and recovery analyses were adjusted (the last two minutes of the baseline period and emotion induction period, and the first two minutes of the recovery period)."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 17,
+      "chunk_id": "b1ddd08a-9cf0-43ab-8bda-a86230e14548",
+      "cited_text": "Psychometric Measurements State Valence and Arousal We assessed state valence and arousal with the Self-Assessment Manikin (SAM, [ 41 ]). This instrument is a picture-oriented nine-point scale that contains five pictures of a manikin on each of its two subscales. Higher scores indicate higher (positive) valence and higher arousal. It was assessed before, during, and after the emotion induction in paper-pencil format. Subjective State Tension, Energy, and Sadness We used visual analog scales (VAS, [ 42 ]) to assess subjective emotional response before, during, and after the emotion induction on three dimensions: tension (“I feel tense.“), energy (“I feel energized and active.”), sadness (“I feel sad.”). The VAS had a length of ten centimeters ranging from “not at all” (0) to “absolutely” (100; one millimeter representing one point). Participants were instructed to rate their present feeling for every dimension by making a stroke on the respective line."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 18,
+      "chunk_id": "7b685627-0365-427b-8f0e-c1a0059f22b9",
+      "cited_text": "Emotion Regulation Emotion regulation was measured with the Heidelberg Form for Emotion Regulation Strategies (HFERST, [ 43 ]) before the experiment. It assesses adaptive (reappraisal, social support, problem-solving, acceptance) and maladaptive (rumination, experience suppression, expressive suppression, avoidance) ER strategies over the last four weeks with 28 items on a 5-point Likert scale. Internal consistencies for the subscales ranged from α = 0.77 to α = 0.88. Psychopathology Participants completed several instruments assessing psychopathology before the emotion induction. The Screening for Somatoform Disorders (SOMS-7T, [ 44 ]) is a 53-item self-report questionnaire that assesses somatic symptom severity in the last week on a 5-point Likert scale (not at all to very strong, sum score 0–208). The German SOMS-7T has frequently displayed good reliability and validity [ 44 ]. In this study, the internal consistency was α = 0.94."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 19,
+      "chunk_id": "bebd649e-84a3-48f0-b282-4581d349ab48",
+      "cited_text": "The Somatic Symptom Disorder 12 Scale (SSD-12, [ 36 ]) assesses the psychobehavioral aspects of SSD according to the B-criteria of DSM-5 with 12 items on a 5-point Likert scale (“never” to “very often”, sum score 0–48) and satisfactory internal consistency in this study ( α = 0.95). The Patient Health Questionnaire 9 (PHQ-9, [ 45 ]) measures the severity of depression through nine items on a 4-point Likert scale. The sum score ranges from 0 to 27 with higher scores indicating a higher severity degree of depression. In this study, internal consistency was α = 0.89. Anxiety was measured with the Generalized Anxiety Disorder Scale (GAD-7, [ 46 ]) through 7 items on a 4-point Likert scale (sum score 0–21) with higher scores indicating a higher degree of anxiety. Internal consistency was good ( α = 0.89)."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 20,
+      "chunk_id": "d4d24692-3f52-49aa-967d-e247efd2c0d5",
+      "cited_text": "Results Demographic Characteristics and Psychopathology Table 1 shows the demographic data, health-related and psychological variables. The mean age of the SSD group was 45.4 years (SD = 14.8) and that of the control group was 44.1 years (SD = 14.7). Both groups did not differ in any sociodemographic variable (all ps ≥ 0.08) except for tobacco consumption. SSD participants were more likely to smoke than non-SSD participants ( χ² (1) = 5.45, p = .02). Table 1. Demographic, health, and psychological variables data for persons with and without Somatic Symptom Disorder"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 21,
+      "chunk_id": "30678676-f118-48ab-8bd0-8b411282e042",
+      "cited_text": "Self-reported Emotion Regulation Strategies The MANOVA for HFERST revealed a significant multivariate group effect ( F (8, 76) = 10.21, Λ = 0.01, p < .001, η p ² = 0.52; see Table 2 ). The SSD group displayed significantly higher rumination and expressive suppression and lower reappraisal and acceptance than the non-SSD group (4.5 > F's < 32, ps < 0.05). Table 2. Emotion regulation characteristics assessed with HFERST in participants with SSD and non- SSD <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "SSD (",
+            "",
+            "",
+            "Non-SSD (",
+            "",
+            ""
+          ],
+          [
+            "Variable",
+            "M",
+            "SD",
+            "",
+            "M",
+            "SD",
+            "ANOVA test statistics"
+          ],
+          [
+            "rumination",
+            "3.75",
+            "0.91",
+            "",
+            "2.76",
+            "0.93",
+            "F"
+          ],
+          [
+            "reappraisal",
+            "2.85",
+            "0.92",
+            "",
+            "3.38",
+            "0.97",
+            "F"
+          ],
+          [
+            "acceptance",
+            "2.85",
+            "0.85",
+            "",
+            "3.80",
+            "0.65",
+            "F"
+          ],
+          [
+            "problem solving",
+            "4.14",
+            "0.77",
+            "",
+            "4.00",
+            "0.58",
+            "F"
+          ],
+          [
+            "expressive suppression",
+            "3.19",
+            "1.07",
+            "",
+            "2.75",
+            "0.77",
+            "F"
+          ],
+          [
+            "experience suppression",
+            "2.47",
+            "0.93",
+            "",
+            "2.24",
+            "0.71",
+            "F"
+          ],
+          [
+            "avoidance",
+            "3.12",
+            "0.96",
+            "",
+            "2.81",
+            "0.85",
+            "F"
+          ],
+          [
+            "social support",
+            "3.41",
+            "1.12",
+            "",
+            "3.70",
+            "1.11",
+            "F"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 22,
+      "chunk_id": "d9530872-ce0d-4ad2-a93f-57c4211e1dc0",
+      "cited_text": "Open in a new tab Note. SSD = somatic symptom disorder; HFERST = Heidelberg Form for Emotion Regulation Strategies Score range HFERST: 1 (“never”) – 5 (”always”) p < .05 ** p < .01 Rest HRV at Baseline There were no statistically significant differences between the SSD and non-SSD group in any HRV parameter (lnRMSSD, lnSDNN, lnLF, lnHF) at baseline, 0.09 ≤ ps ≤ 0.14; see Table 3 ). When excluding male individuals from the analyses, the above reported results did not change. Table 3. Test statistics for the baseline HRV t-tests assessing differences between the SSD and non-SSD groups"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 23,
+      "chunk_id": "b7244cf2-b29d-4d5c-aaa4-545a9323b15a",
+      "cited_text": "| Baseline HRV parameter | SSD | | | Non-SSD | | ANCOVA test statistics | <cited_table> Open in a new tab Note. SSD = somatic symptom disorder; ln = natural logarithm; RMSSD = Root mean square of successive differences; SDNN = Standard Deviation of the NN Interval; LF = low frequency; HF = high frequency",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "^^",
+            "M",
+            "SD",
+            "",
+            "M",
+            "SD",
+            "^^"
+          ],
+          [
+            "lnRMSSD",
+            "3.35",
+            "0.73",
+            "",
+            "3.58",
+            "0.73",
+            "F"
+          ],
+          [
+            "lnSDNN",
+            "3.46",
+            "0.63",
+            "",
+            "3.69",
+            "0.63",
+            "F"
+          ],
+          [
+            "lnLF",
+            "6.04",
+            "1.30",
+            "",
+            "6.41",
+            "1.23",
+            "F"
+          ],
+          [
+            "lnHF",
+            "5.74",
+            "1.49",
+            "",
+            "6.29",
+            "1.57",
+            "F"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 24,
+      "chunk_id": "fea2e36b-7f87-43fd-b70a-e2a8b1b1fa63",
+      "cited_text": "Open in a new tab Note. SSD = somatic symptom disorder; ln = natural logarithm; RMSSD = Root mean square of successive differences; SDNN = Standard Deviation of the NN Interval; LF = low frequency; HF = high frequency; BL = baseline; EI = emotion induction; REC = recovery period All p values are calculated with the analysis of covariance (ANCOVA) after adjusting for age p < .05 The SSD and non-SSD groups showed a differential reactivity and recovery in lnSDNN. As expected, the non-SSD group showed a decrease from baseline to emotion induction ( t (38) = 2.00, p = .03, d = 0.32), and a significant increase from the emotion induction to the recovery period ( t (38) = -2.50, p = .008, d = .-0.40). In contrast, the SSD group showed no significant change from baseline to emotion induction ( t (38) = -0.93, p = .18, d = − 0.15) and from emotion induction to the recovery period ( t (38) = -2.21, p = .02, d = − 0.35). The SSD group had an increase in lnSDNN from baseline to recovery period ( t (38) = -3.70, p < .001, d = − 0.59) while the non-SSD group showed no significant difference ( t (38) = 0.42, p = .42, d = 0.22). When excluding male individuals from the analyses, we did not find any significant effects (see Supplementary Material Table S3 )."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 25,
+      "chunk_id": "3906d8ee-b98a-4b3f-b17c-639f303ee047",
+      "cited_text": "State Valence and Arousal A series of ANOVAs indicated significant time effects for affect and arousal ( ps < 0.001; see Table 5 & Supplementary Material Figure S2 ). For valence, there was also a significant group effect ( p's < 0.001). The SSD group showed significantly more negative valence levels across all three time points than the non-SSD group ( ps ≤ 0.003). The groups did not differ in their reactivity and recovery concerning valence and arousal (decrease from baseline to emotion induction and an increase in recovery, p's < 0.001). Table S4 shows the results for the reduced sample without individuals taking cardiovascular medication. Results did not change."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 26,
+      "chunk_id": "09fc8106-2148-406b-86ec-9c078efe1b97",
+      "cited_text": "Open in a new tab Note. SSD = somatic symptom disorder; VAS = visual analogue scale; SAM = self-assessment manikin; BL = baseline; EI = emotion induction; REC = recovery period Score range SAM: 1–9; score range: VAS: 0–100 p < .05 ** p < .01 *** p < .001 State Tension and Energy We found significant time ( ps < 0.01) and group effects ( ps < 0.05) for tension and energy (see Table 5 & Supplementary Material Figure S2 ). For tension reactivity, the SSD group showed no change from baseline to the emotion induction phase ( t (42) = -1.66, p = .05, d = − 0.25) whereas the non-SSD group showed a significant increase, t (37) = -3.22, p = .001, d = − 0.52. The groups showed no differences in the change from the emotion induction to the recovery phase (SSD: t (42) = 2.94, p = .005, d = 0.45; non-SSD: t (37) = 5.43, p < .001, d = 0.88). The SSD group showed significantly lower energy level in the recovery period than the-SSD group ( t (79) = -3.14, p = .001, d = − 0.70). Additionally, the SSD group reported significantly decreasing energy levels from baseline over emotion induction to recovery ( ps ≤ 0.001). The non-SSD group showed no significant change in energy over the three measurement points ( ps > 0.11). Table S4 shows the results for the reduced sample without individuals taking cardiovascular medication. The results did not change, except for tension ( p = .09)."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 27,
+      "chunk_id": "19bfa5d4-e9b1-4797-b38c-f87a42fb84d9",
+      "cited_text": "Association of HRV and Psychopathology We observed significant correlations between somatic symptom severity (SOMS-7) and lnSDNN ( ρ = − 0.36, p = .02) and lnLF ( ρ = − 0.39, p = .01) in SSD group, and between SOMS-7 and lnRMSSD ( ρ = − 0.48, p = .002) and lnHF ( ρ = 0.43, p = .007) in non-SSD group (see Table 6 ). Table 6. Bivariate correlations (Spearman) between HRV parameters at rest and psychopathology variables for each group separately <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Variable",
+            "Group",
+            "SOMS-7",
+            "PHQ-15",
+            "SSD-12",
+            "PHQ-9",
+            "GAD-7"
+          ],
+          [
+            "lnSDNN",
+            "SSD",
+            "− 0.36*",
+            "− 0.36*",
+            "− 0.05",
+            "− 0.18",
+            "− 0.27"
+          ],
+          [
+            "^^",
+            "Non-SSD",
+            "− 0.28",
+            "− 0.13",
+            "− 0.21",
+            "0.06",
+            "− 0.19"
+          ],
+          [
+            "lnRMSSD",
+            "SSD",
+            "− 0.22",
+            "− 0.26",
+            "− 0.03",
+            "− 0.10",
+            "− 0.23"
+          ],
+          [
+            "^^",
+            "Non-SSD",
+            "− 0.48**",
+            "− 0.12",
+            "− 0.21",
+            "0.03",
+            "− 0.11"
+          ],
+          [
+            "lnLF",
+            "SSD",
+            "− 0.39*",
+            "− 0.40*",
+            "− 0.05",
+            "− 0.16",
+            "− 0.31"
+          ],
+          [
+            "^^",
+            "Non-SSD",
+            "− 0.00",
+            "− 0.13",
+            "− 0.19",
+            "0.14",
+            "− 0.16"
+          ],
+          [
+            "lnHF",
+            "SSD",
+            "− 0.21",
+            "− 0.23",
+            "− 0.02",
+            "− 0.10",
+            "− 0.22"
+          ],
+          [
+            "^^",
+            "Non-SSD",
+            "− 0.43**",
+            "0.02",
+            "− 0.16",
+            "0.06",
+            "− 0.08"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 28,
+      "chunk_id": "08bd5887-12ca-4332-800e-5bdab39a78cb",
+      "cited_text": "Open in a new tab Note. SSD = somatic symptom disorder; SOMS-7 = Screening for Somatoform Disorders; PHQ-15 = Patient Health Questionnaire 15; SSD-12 = Somatic Symptom Disorder Scale- 12; PHQ-9 = Patient Health Questionnaire; GAD-7 = Generalized Anxiety Disorder Scale; ln = natural logarithm; SDNN = standard deviation of the NN interval; RMSSD = root mean square of successive differences; LF = low frequency; HF = high frequency p < .05 ** p < .01 Discussion The present study is the first to investigate ER, autonomic and emotional reactivity, and autonomic and emotional recovery in SSD in response to sadness-induction. As expected, participants with SSD used maladaptive ER strategies more frequently and adaptive ER strategies less frequently than non-SSD participants (Hypothesis 1 supported). Yet, the groups did not differ in resting HRV (Hypothesis 2 not supported). Regarding reactions to the emotion induction, we only found different HRV activity patterns for lnSDNN in the form of an increase from baseline to recovery. For emotional reactivity and recovery, the groups only showed differences in energy levels: in the SSD group, the energy level decreased even during the recovery period (Hypotheses 3 and 4 partially supported). Concerning hypotheses 5, reduced vagal control was associated with higher somatic symptom severity but not with psychobehavioral aspects of SSD, depression or anxiety."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 29,
+      "chunk_id": "0ed4807d-1b83-4e46-a226-3a1298d3a4ee",
+      "cited_text": "Supplementary Information The online version contains supplementary material available at 10.1007/s12529-023-10238-2. Keywords: Autonomic reactivity, Emotion induction, Emotion regulation, Heart rate variability, Somatic symptom disorder Introduction Somatic symptom disorder (SSD) is characterized by one or more somatic symptoms accompanied by psychological distress, leading to impairment and suffering in daily life (see DSM-5; [ 1 ]). It replaces the former diagnoses of somatoform disorders and overlaps with several functional somatic syndromes (FSS) and pain conditions [ 2 ]. This disorder is characterized by high prevalence rates (e.g. 8.9% in Germany, [ 3 ]) and chronicity. However, little is known about the underlying mechanisms of SSD. As insights into psychopathological processes are vital for informing treatment, this study sought to investigate the role of emotion regulation (ER) and autonomic imbalance in SSD."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 30,
+      "chunk_id": "c4b3e5ff-6b3b-49dc-b48d-183bc91a4587",
+      "cited_text": "Footnotes Publisher's Note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations. References American Psychiatric Association. Diagnostic and statistical Manual of Mental disorders. DSM-5; 2013. Dimsdale JE, Creed F, Escobar J, Sharpe M, Wulsin L, Barsky A, et al. Somatic symptom disorder: an important change in DSM. J Psychosom Res. 2013;75:223–8. 10.1016/j.jpsychores.2013.06.033 [ DOI ] [ PubMed ] [ Google Scholar ] Toussaint AC, Hüsing P, Kohlmann S, Brähler E, Löwe B. Excessiveness in symptom-related thoughts, feelings, and behaviors: an investigation of somatic symptom disorders in the general population. Psychosom Med. 2021;83:164–70. 10.1097/PSY.0000000000000903 [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 31,
+      "chunk_id": "f035a2c0-bdaf-437d-8d23-3540fff5fb3e",
+      "cited_text": "Preliminary findings suggest a deficit in ER as an important maintaining and aggravating factor in SSD [ 4 ]. Specifically, SSD has been associated with reduced emotional awareness, rigid emotional attention, and altered habitual ER strategy selection [ 5 , 6 ]. Previous research shows that persons with SSD use more maladaptive (e.g., rumination) and fewer adaptive ER strategies (e.g. reappraisal) than persons without SSD [ 5 – 7 ]. Whereas maladaptive ER contributes to worsening of somatic symptoms [ 8 ], adaptive ER may reduce pain perceptions [ 9 , 10 ]. Due to the impairments in ER, reactivity to emotional stimuli might be more intense and effortful in persons with SSD [ 6 , 11 ]. So far, research into this question using experimental emotion induction tasks has yielded inconsistent findings [ 6 ]. For example, after presenting mood-inducing film clips, one study found higher arousal and more negative affect in persons with fibromyalgia than in healthy controls [ 11 ]. Yet, other studies found no differences in response to emotion induction between persons with and without SSD [ 12 , 13 ]."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 32,
+      "chunk_id": "3900425a-2e4f-4c88-ab8a-d811fd95f28a",
+      "cited_text": "Our study dovetails with previous work on self-reported ER [ 5 , 6 ], indicating ER deficits in persons with SSD. Two recent reviews [ 5 , 6 ] conclude that persons with SSD use more suppression and less acceptance than healthy controls. This aligns with the results of our study in which persons with SSD also reported significantly more rumination and expressive suppression and less reappraisal and acceptance than healthy subjects. Accordingly, these results showed that the SSD group had a different use of habitual strategies than healthy subjects and therefore may have lacked appropriate ER strategy selection."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 33,
+      "chunk_id": "7bcb7755-a33d-4650-8fc4-b15a50f73406",
+      "cited_text": "Henningsen P, Zipfel S, Sattel H, Creed FH. Management of functional somatic syndromes and bodily distress. Psychother Psychosom. 2018;87:12–31. 10.1159/000484413 [ DOI ] [ PubMed ] [ Google Scholar ] Okur Güney ZE, Sattel H, Witthöft M, Henningsen P. Emotion regulation in patients with somatic symptom and related disorders: a systematic review. PLoS ONE. 2019;14. 10.1371/journal.pone.0217277. Article e0217277. [ DOI ] [ PMC free article ] [ PubMed ] Schnabel K, Petzke TM, Witthöft M. The emotion regulation process in somatic symptom disorders and related conditions - A systematic narrative review. Clin Psychol Rev. 2022;97:Article102196. 10.1016/j.cpr.2022.102196 [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 34,
+      "chunk_id": "a9e242c4-293d-4cd2-aacc-7ffd15d4825d",
+      "cited_text": "Erkic M, Bailer J, Fenske SC, Schmidt SNL, Trojan J, Schröder A, et al. Impaired emotion processing and a reduction in trust in patients with somatic symptom disorder. Clin Psychol Psychother. 2018;25:163–72. 10.1002/cpp.2151 [ DOI ] [ PubMed ] [ Google Scholar ] Mazaheri M. Difficulties in emotion regulation and mindfulness in psychological and somatic symptoms of functional gastrointestinal disorders. Iran J Psychiatry Behav Sci. 2015;9. 10.17795/ijpbs-954. Article e954. [ DOI ] [ PMC free article ] [ PubMed ]"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 35,
+      "chunk_id": "c5432ffe-6871-4957-bee7-529f2b01bf71",
+      "cited_text": "Kohl A, Rief W, Globiewski JA. Do fibromyalgia patients benefit from cognitive restructuring and acceptance? An experimental study. J Behav Ther Exp Psychiatry. 2014;45:467–74. [ DOI ] [ PubMed ] [ Google Scholar ] Connelly M, Keefe FJ, Affleck G, Lumley MA, Anderson T, Waters S. Effects of day-to-day affect regulation on the pain experience of patients with rheumatoid arthritis. Pain. 2007;131:162–70. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rosselló F, Muñoz MA, Duschek S. Affective modulation of brain and autonomic responses in patients with fibromyalgia. Psychosom Med. 2015;77:721–32. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 36,
+      "chunk_id": "c9757d7c-4e37-40a6-8c19-9df18c97ed9e",
+      "cited_text": "Arnold BS, Alpers GW, Süss H, Friedel E, Kosmützky G, Geier A, Pauli P. Affective pain modulation in fibromyalgia, somatoform pain disorder, back pain, and healthy controls. Eur J Pain. 2008;12:329–38. 10.1016/j.ejpain.2007.06.007 [ DOI ] [ PubMed ] [ Google Scholar ] Schnabel K, Schulz SM, Witthöft M. Emotional reactivity, emotion regulation, and regulatory choice in somatic symptom disorder. Psychosom Med. 2022;84:1077–86. [ DOI ] [ PubMed ] [ Google Scholar ] Lane RD, McRae K, Reiman EM, Chen K, Ahern GL, Thayer JF. Neural correlates of heart rate variability during emotion. NeuroImage. 2009;44:213–22. 10.1016/j.neuroimage.2008.07.056 [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 37,
+      "chunk_id": "ac429a19-bca7-4396-8ef7-a47e512ebad4",
+      "cited_text": "Beauchaine TP, Thayer JF. Heart rate variability as a transdiagnostic biomarker of psychopathology. Int J Psychophysiol. 2015;98:338–50. 10.1016/j.ijpsycho.2015.08.004 [ DOI ] [ PubMed ] [ Google Scholar ] Tracy LM, Ioannou L, Baker KS, Gibson SJ, Georgiou-Karistianis N, Giummarra MJ. Meta-analytic evidence for decreased heart rate variability in chronic pain implicating parasympathetic nervous system dysregulation. Pain. 2016;157:7–29. 10.1097/j.pain.0000000000000360 [ DOI ] [ PubMed ] [ Google Scholar ] Koenig J, Falvay D, Clamor A, Wagner J, Jarczok MN, Ellis RJ, et al. Pneumogastric (vagus) nerve activity indexed by heart rate variability in chronic pain patients compared to healthy controls: a systematic review and meta-analysis. Pain Physician. 2016;19:E55–E78. 10.36076/ppj/2016.19.E55 [ PubMed ] [ Google Scholar ] Cheng Y-C, Huang Y-C, Huang W-L. Heart rate variability in patients with somatic symptom disorders and functional somatic syndromes: a systematic review and meta-analysis. Neurosci Biobehav Rev. 2020;112:336–44. 10.1016/j.neubiorev.2020.02.007 [ DOI ] [ PubMed ] [ Google Scholar ] Lee JH, Jang YE, Park HY. Reduced heart rate variability in somatic symptom disorder: associations with alexithymia. Korean J Psychosom Med. 2020;28:89–97. 10.22722/KJPM.2020.28.1.89 [ Google Scholar ] Lee D, Kim SJ, Cheon J, Hwang EH, Jung Y-C, Kang J. Characteristics of autonomic activity and reactivity during rest and emotional processing and their clinical correlations in somatic symptom disorder. Psychosom Med. 2018;80:690–7. 10.1097/PSY.0000000000000622 [ DOI ] [ PubMed ] [ Google Scholar ] Huang W-L, Liao S-C, Yang CCH, Kuo TBJ, Chen T-T, Chen I-M, Gau SS-F. Measures of heart rate variability in individuals with somatic symptom disorder. Psychosom Med. 2017;79:34–42. 10.1097/PSY.0000000000000362 [ DOI ] [ PubMed ] [ Google Scholar ] Stange JP, Hamilton JL, Fresco DM, Alloy LB. Flexible parasympathetic responses to sadness facilitate spontaneous affect regulation. Psychophysiology. 2017;54:1054–69. 10.1111/psyp.12856 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Kreibig SD. Autonomic nervous system activity in emotion: a review. Biol Psychol. 2010;84:394–421. 10.1016/j.biopsycho.2010.03.010 [ DOI ] [ PubMed ] [ Google Scholar ] Berna G, Ott L, Nandrino J-L. Effects of emotion regulation difficulties on the tonic and phasic cardiac autonomic response. PLoS ONE. 2014;9. 10.1371/journal.pone.0102971. Article e102971. [ DOI ] [ PMC free article ] [ PubMed ] Malfliet A, Pas R, Brouns R, Wien de J, Hatem SM, Meeus M, et al. Cerebral blood Flow and Heart Rate Variability in Chronic Fatigue Syndrome: a randomized cross-over study. Pain Physician. 2018;21:E13–E24. [ PubMed ] [ Google Scholar ] Huang W-L, Liao S-C, Tu Y-K, Yang CCH, Kuo TBJ, Gau SS-F. Autonomic reactivity during reading of a somatic distress script in patients with somatic symptom disorder. J Psychosom Res. 2019;123:Artikel109729. 10.1016/j.jpsychores.2019.05.007 [ DOI ] [ PubMed ] [ Google Scholar ] Huang W-L, Liao S-C, Gau SS-F. Association between Stroop tasks and heart rate variability features in patients with somatic symptom disorder. J Psychiatr Res. 2021;136:246–55. 10.1016/j.jpsychires.2021.02.002 [ DOI ] [ PubMed ] [ Google Scholar ] Gitzen H. Stressor-related reactivity and emotion regulation in somatic symptom disorder [dissertation]. Wuppertal: Bergische Universität Wuppertal; 2021. [ Google Scholar ] Opwis M. Emotionsspezifität unter Berücksichtigung verschiedener Kontextfaktoren und die Auswirkungen habitueller Emotionsregulationsstrategien [dissertation]. Wuppertal: Bergische Universität Wuppertal; 2015. [ Google Scholar ] Krempel L, Martin A. Efficacy of heart rate variability biofeedback for somatic symptom disorder: a pilot randomized controlled trial. Psychosom Med. 2023;85:61–70. 10.1097/PSY.0000000000001143 [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 38,
+      "chunk_id": "41b84e60-d7fb-4a0c-a547-1075f8ec5a8b",
+      "cited_text": "Heart rate variability (HRV) is often used as a proxy for the regulatory processes of the autonomic nervous system (ANS) and is assumed as a physiological marker for ER [ 14 , 15 ]. Therefore, resting state HRV and phasic HRV during challenging tasks are crucial for determining ER deficits [ 16 ]. According to the Model of Neurovisceral Integration, lower HRV, especially reduced vagal tone, is associated with self-regulation problems and reduced ER capacity [ 17 , 18 ]. The modulation of parasympathetic activity by the prefrontal cortex through inhibition of sympathoexcitatory mechanisms is central to this association. Thus, low HRV results from withdrawn inhibition processes and the emergence of sympathetic activity, and is viewed as a transdiagnostic marker for psychopathology [ 17 – 19 ]."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 39,
+      "chunk_id": "2627b452-6071-4932-a1fd-45f9ec725fba",
+      "cited_text": "Mather M, Thayer J. How heart rate variability affects emotion regulation brain networks. Curr Opin Behav Sci. 2018;19:98–104. 10.1016/j.cobeha.2017.12.017 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Laborde S, Mosley E, Mertgen A. Vagal tank theory: the three rs of cardiac vagal control functioning - resting, reactivity, and recovery. Front Neurosci. 2018;12:458. 10.3389/fnins.2018.00458 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Thayer JF, Lane RD. Claude Bernard and the heart-brain connection: further elaboration of a model of neurovisceral integration. Neurosci Biobehav Rev. 2009;33:81–8. 10.1016/j.neubiorev.2008.08.004 [ DOI ] [ PubMed ] [ Google Scholar ] Thayer JF, Lane RD. A model of neurovisceral integration in emotion regulation and dysregulation. J Affect Disord. 2000;61:201–16. 10.1016/S0165-0327(00)00338-4 [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 40,
+      "chunk_id": "4e4d521e-6631-4ba4-bec1-f81bf417ab55",
+      "cited_text": "Kroenke K, Spitzer RL, Williams JB. The PHQ-15: validity of a new measure for evaluating the severity of somatic symptoms. Psychosom Med. 2002;64:258–66. [ DOI ] [ PubMed ] [ Google Scholar ] Toussaint AC, Murray AM, Voigt K, Herzog A, Gierk B, Kroenke K, et al. Development and validation of the somatic Symptom Disorder-B criteria scale (SSD-12). Psychosom Med. 2016;78:5–12. 10.1097/PSY.0000000000000240 [ DOI ] [ PubMed ] [ Google Scholar ] Toussaint AC, Hüsing P, Kohlmann S, Löwe B. Detecting DSM-5 somatic symptom disorder: criterion validity of the Patient Health Questionnaire-15 (PHQ-15) and the somatic Symptom Scale-8 (SSS-8) in combination with the somatic Symptom disorder - B criteria scale (SSD-12). Psychol Med. 2020;50:324–33. 10.1017/S003329171900014X [ DOI ] [ PubMed ] [ Google Scholar ] Tarvainen MP, Niskanen J-P, Lipponen JA, Ranta-aho PO, Karjalainen PA. Kubios HRV – Heart rate variability analysis software. Comput Methods Programs Biomed. 2014;113:210–20. [ DOI ] [ PubMed ] [ Google Scholar ] Lipponen JA, Tarvainen MP. A robust algorithm for heart rate variability time series artefact correction. J Med Eng Technol. 2019;43:173–81. [ DOI ] [ PubMed ] [ Google Scholar ] Shaffer F, Ginsberg JP. An Overview of Heart Rate Variability Metrics and Norms. Front Public Health. 2017;5. 10.3389/fpubh.2017.00258. :Article 258. [ DOI ] [ PMC free article ] [ PubMed ] Bradley MM, Lang PJ. Measuring emotion: the self-assessment manikin and the semantic differential. J Behav Ther Exp Psychiatry. 1994;25:49–59. 10.1016/0005-7916(94)90063-9 [ DOI ] [ PubMed ] [ Google Scholar ] Scott J, Huskisson EC. Graphic representation of pain. Pain. 1976;2:175–84. [ PubMed ] [ Google Scholar ] Izadpanah S, Barnow S, Neubauer AB, Holl J. Development and validation of the Heidelberg Form for Emotion Regulation Strategies (HFERST): factor structure, reliability, and validity. Assessment. 2017;26:1–27. 10.1177/1073191117720283 [ DOI ] [ PubMed ] [ Google Scholar ] Rief W, Hiller W. Das Screening für Somatoforme Störungen (SOMS).: 2., vollständig überarbeitete und neu normierte Auflage. Bern: Huber; 2008. [ Google Scholar ] Kroenke K, Spitzer RL. The PHQ-9: a New Depression Diagnostic and Severity measure. Psychiatric Annals. 2002;32:509–15. [ Google Scholar ] Spitzer RL, Kroenke K, Williams JBW. Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med. 2006;166:1092–7. [ DOI ] [ PubMed ] [ Google Scholar ] Laborde S, Mosley E, Thayer JF. Front Psychol. 2017;8:Article213. 10.3389/fpsyg.2017.00213. Heart Rate Variability and Cardiac Vagal Tone in Psychophysiological Research - Recommendations for Experiment Planning, Data Analysis, and Data Reporting. [ DOI ] [ PMC free article ] [ PubMed ] van den Houte M, van Oudenhove L, van Diest I, Bogaerts K, Persoons P, de Bie J, van den Bergh O. Negative affectivity, depression, and resting heart rate variability (HRV) as possible moderators of endogenous pain modulation in functional somatic syndromes. Front Psychol. 2018;9. 10.3389/fpsyg.2018.00275. Artcile e275. [ DOI ] [ PMC free article ] [ PubMed ] Waring WS, Chui M, Japp A, Nicol EF, Ford MJ. Autonomic cardiovascular responses are impaired in women with irritable bowel syndrome. J Clin Gastroenterol. 2004;38:658–63. 10.1097/01.mcg.0000135362.35665.49 [ DOI ] [ PubMed ] [ Google Scholar ] Thayer JF, Ahs F, Fredrikson M, Sollers JJ, Wager TD. A meta-analysis of heart rate variability and neuroimaging studies: implications for heart rate variability as a marker of stress and health. Neurosci Biobehav Rev. 2012;36:747–56. 10.1016/j.neubiorev.2011.11.009 [ DOI ] [ PubMed ] [ Google Scholar ] Löwe B, Spitzer RL, Williams JBW, Mussell M, Schellberg D, Kroenke K. Depression, anxiety and somatization in primary care: syndrome overlap and functional impairment. Gen Hosp Psychiatry. 2008;30:191–9. 10.1016/j.genhosppsych.2008.01.001 [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 41,
+      "chunk_id": "330436c7-3296-493a-8e0f-0e4bb2021dde",
+      "cited_text": "Regarding phasic HRV during emotionally challenging tasks, recent studies showed that HRV reactivity is characterized by HRV decrease during sad film clips in healthy subjects [ 26 , 27 ]. In contrast, healthy individuals with reduced vagal tone and ER deficits showed lower HRV reactivity and delayed vagal control recovery [ 26 , 28 ]. Concerning SSD, most research examined HRV during physical tasks (e.g., cold pressor test) but not during psychological challenges (e.g., Stroop task). There is initial evidence for lower HRV reactivity in SSD in both task types compared to healthy controls [ 22 ]. However, other studies showed no abnormalities in HRV reactivity in fibromyalgia and chronic fatigue syndrome compared to healthy subjects [ 11 , 29 ]. Particularly studies using psychological challenges indicated lower HRV reactivity in SSD compared to healthy controls but results for the different parameters are, again, inconsistent [ 24 , 30 – 32 ]. In summary, HRV abnormalities and emotional reactivity in SSD (based on the new DSM-5 criteria) have seldom been studied. The existing studies primarily investigate resting state HRV and reactivity and seldom HRV recovery in experimental designs. Preliminary findings do not provide a clear picture, and studies involving emotional reactivity are still lacking. Nevertheless, based on the preliminary findings on ER deficits in SSD, it can be assumed that altered HRV response occurs in emotionally demanding situations."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 42,
+      "chunk_id": "9566dc13-5b3f-4f1e-b4da-5fe7d4d6542d",
+      "cited_text": "To, date, initial evidence suggests autonomic imbalance in form of reduced HRV in somatoform disorders, pain conditions, and FSS [ 20 , 21 ]. These disorders are highly similar to SSD. Thus, reduced HRV should also be present in persons with SSD. A recent meta-analysis revealed resting-state HRV to be lower in SSD compared to healthy controls [ 22 ]. However, this meta-analysis primarily included studies on former diagnoses of somatoform disorders, pain conditions, and FSS. Specifics of HRV in SSD (based on the new DSM-5 criteria) have seldom been studied. A few existing studies suggest reduced parasympathetic activity in SSD, but there is no consistent evidence for the different HRV parameters [ 23 – 25 ]. Whereas some studies found lower levels in time-domain parameters [ 24 ], others found lower levels in frequency-domain parameters [ 24 , 25 ] or no differences in persons with SSD compared to healthy controls [ 23 – 25 ]."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 43,
+      "chunk_id": "488f7daa-0e35-4a38-8aaf-1b54ad2ae82b",
+      "cited_text": "We did not find differences in HRV at rest between persons with and without SSD. This finding contrasts with previous work reporting lower HRV in persons with SSD [ 23 – 25 ] but aligns with other studies that found no abnormalities in HRV [ 48 , 49 ]. Thus, the findings on HRV in SSD remain inconsistent, even though the recently published meta-analysis points to lower levels of HRV in SSD [ 22 ]. The HRV values in our study were higher than in previous studies on SSD [ 23 – 25 , 30 , 31 ]. Other sample characteristics, such as symptom burden, comorbidity, and illness duration were comparable to previous studies [ 25 , 30 ]. Further potential influencing factors, such as individual differences (e.g., age, gender, BMI, medication) and situational factors (e.g., room temperature) were carefully controlled for and comparable in both groups. Thus, further research into moderators of the HRV – SSD association is needed to clarify the current heterogeneity in findings."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 44,
+      "chunk_id": "e7f2b096-26ad-44f7-b0c2-dafbcb57a92e",
+      "cited_text": "Conclusion In sum, this study demonstrated ER deficits in persons with SSD. Thus, it appears recommendable to include ER techniques in interventions for SSD. For instance, the intervention program ENCERT included ER training in cognitive-behavioral therapy for SSD which resulted in better ER after therapy [ 52 ]. Also, HRV biofeedback improved ER skills and HRV in patients with SSD [ 34 ]. Yet, this study found only inconsistent evidence for an association of altered HRV or emotional reactivity and recovery with SSD. Therefore, the link of SSD with HRV requires further research using larger samples and different paradigms."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 45,
+      "chunk_id": "d4025a93-c52f-4efc-a9e7-31b564239b49",
+      "cited_text": "Kleinstäuber M, Allwang C, Bailer J, Berking M, Brünahl C, Erkic M, et al. Cognitive behaviour therapy complemented with emotion regulation training for patients with persistent physical symptoms: a randomised clinical trial. Psychother Psychosom. 2019;88:287–99. 10.1159/000501621 [ DOI ] [ PubMed ] [ Google Scholar ] Associated Data This section collects any data citations, data availability statements, or supplementary materials included in this article. Supplementary Materials Supplementary Material 1 (144.2KB,docx)"
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 46,
+      "chunk_id": "4f6a262f-9195-434f-b505-235cc3eb8506",
+      "cited_text": "Our analyses revealed differential reactivity and recovery in lnSDNN between persons with and without SSD. This result aligns with a previous study on SSD [ 24 ]. According to the Model of Neurovisceral Integration, HRV increase is associated with ER strategy implementation. Therefore the increase of lnSDNN in the present study could reflect the increased use of ER strategies, e.g., rumination in the SSD group [ 50 ]. In that sense, the decrease in the energy level in the SSD group from baseline to recovery might reflect a higher effort to regulate emotions (see [ 13 ]). This higher effort could be explained by the observation that the SSD group used less adaptive ER strategies (e.g., rumination) than the non-SSD group."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 47,
+      "chunk_id": "abc8bc37-98af-45e9-9fe5-76021186a127",
+      "cited_text": "Regarding responses during emotion induction, we found no clear evidence for altered HRV reactivity or recovery in SSD. Interestingly, both groups also did not differ in their self-reported emotional reactivity and recovery. This finding is in line with some previous work [ 24 ] but contrasts with the conclusion of the recent meta-analysis on HRV in SSD [ 22 ]. This may be due to methodological differences between our and previous research. Most studies included in the meta-analysis used physical stressors or mentally challenging tasks. Our approach focused on evoking negative affect. It is possible that altered HRV reactivity and recovery would occur in reaction to symptom-related stimuli [ 30 ] and physical or mentally challenging tasks [ 22 ]. Moreover, the film sequences in the present study were shorter (two to three minutes) than emotion induction paradigms in previous research and only referred to one emotion (sadness). In future it is necessary to examine HRV reactivity in combination with other (negative) emotions. Future studies may benefit from using autobiographical memories as emotion induction as these have a stronger personal relevance and may produce longer-lasting reactions. Future research could also use longitudinal HRV measures (e.g., 24 h) combined with ecological momentary assessments to evaluate autonomic activity to stressors in daily life."
+    },
+    {
+      "source_id": "958720f0-7c43-4ac5-a099-0037b8508b7e",
+      "citation_number": 48,
+      "chunk_id": "95b6e839-04db-436f-aef1-1175ad73af54",
+      "cited_text": "Besides the conclusions based on group comparisons and within-group changes, our correlational analyses provided further insights into the association between HRV and SSD. For example, the link of symptom burden with lower HRV indicates that altered HRV could be a potential indicator of the severity psychopathology in SSD [ 19 ]. Finally, this study has noteworthy strengths and weaknesses. This is the first study assessing autonomic reactivity and recovery after emotion induction in participants diagnosed with SSD according to the DSM-5 criteria. We used a clinical interview and matched control group, which attests to the validity of our approach. Moreover, controlling for various potential confounders and thorough HRV artifact correction resulted in a good HRV data quality. There were also several limitations of the study. First, the sample size limits statistical power. Post-hoc power analyses ( α = 0.05) showed that statistical power for a small effect was 1- β = 0.50 and for a medium effect 1- β = 0.99. Some previous studies in the research field showed comparable sample sizes (e.g. [ 23 , 24 , 30 ]). Unfortunately, we could not control for sex differences due to the sample and large proportion of female participants. However, sensitivity analyses did not provide evidence for a potential impact of gender on HRV results. As previous research suggests different HRV reactivity patterns in women and men, future studies with large and diverse samples are needed. Almost half of the participants in the SSD group reported at least one comorbidity, which is typical for SSD [ 51 ], but highlights the need to differentiate between mechanisms that are unique to SSD in future research."
+    }
+  ]
+}

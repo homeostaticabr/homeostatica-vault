@@ -1,0 +1,1166 @@
+[
+  {
+    "ref": "5",
+    "autor": "Konlan et al. (2022)",
+    "uuid": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 7.2 que há forte evidência ligando estresse laboral crônico e burnout à carga alostática, citando 'AOR = 17.59 in N = 1,264 health workers (5)'.",
+    "titulo_manifesto": "Burnout and allostatic load among health workers engaged in human resourced-constrained hospitals in Accra, Ghana - PMC",
+    "pergunta": "O relatório afirma que o estudo encontrou AOR = 17.59 em N = 1,264 profissionais de saúde ligando burnout à carga alostática. Esse número (AOR = 17.59) e o N = 1,264 constam exatamente como achado empírico próprio do artigo? Qual é a variável exata de exposição e desfecho associada a esse AOR = 17.59 (ex.: burnout alto vs. baixo, subescala específica ou outro preditor)? O delineamento é estritamente transversal?",
+    "resposta": "**(A) O que os autores mediram e testaram empiricamente**\n\n* **Desenho e causalidade:** Estudo observacional **estritamente transversal** (*hospital-based cross-sectional study*) realizado entre março e novembro de 2020 em três hospitais públicos de Acra, Gana (níveis primário, secundário e terciário) [1-4]. Os autores declaram explicitamente que o estudo **não estabelece causalidade**, apenas associações [5, 6].\n* **Amostra (*N*):** **1.264 profissionais de saúde** humanos (taxa de resposta de 84,10%; abaixo do cálculo amostral mínimo planejado de 1.366), divididos em **703 clínicos** (55,62%) e **561 não clínicos** (44,38%), com idade média de 40,81 ± 8,33 anos [1, 6-8].\n* **Variáveis medidas:**\n  * **Exposição (Burnout):** Versão modificada e validada de 22 itens do *Maslach Burnout Inventory Human Services Survey* (MBI-HSS), avaliando Exaustão Emocional (EE, 9 itens), Despersonalização (DP, 5 itens) e Realização Pessoal (PA, 8 itens) [9]. O diagnóstico de burnout global exigiu escores altos em EE e DP e escore baixo em PA [10]. A prevalência de burnout global foi de **20,57%** (*n* = 260), maior em não clínicos (26,74%) do que em clínicos (15,65%; *p* < 0,001; o resumo grafa 15,64%) [11, 12].\n  * **Desfecho (Carga alostática elevada / *allostatic overload*):** Índice somado (0 a 11 pontos) a partir de **11 biomarcadores** dicotomizados (0/1) de quatro sistemas — neuroendócrino (cortisol plasmático), cardiovascular (pressão arterial sistólica média, diastólica média e frequência cardíaca), antropométrico (IMC e relação cintura-quadril) e metabólico (HDL, LDL, colesterol total, triglicerídeos e glicemia plasmática de jejum) — dicotomizado pela mediana (≥ 5,5 = carga alostática alta) [13]. A prevalência de carga alostática alta foi de **26,27%** (*n* = 332) [11, 12].\n  * **Covariáveis de ajuste na regressão logística multivariável:** Idade, sexo, nível de resiliência (*Brief Resilience Scale*), turno de trabalho habitual e histórico familiar de doenças cardiovasculares [4, 14, 15].\n* **Números exatos e direção dos efeitos (desfecho: carga alostática alta):**\n  * **Burnout global (variável exata: `Yes` vs. `No` [referência] na Tabela 5 e nos Resultados; no Resumo é descrito textualmente como aumento de uma unidade):** **Associação positiva significativa** — OR bruto = 14,38 (IC 95%: 10,44–19,81; *p* < 0,001) e **AOR = 17,59 (IC 95%: 11,7–26,4; *p* < 0,001)** [11, 16, 17].\n  * **Exaustão Emocional (`Low` como referência):** Nível **Alto** apresentou **associação positiva significativa** (AOR = 17,90; IC 95%: 11,57–27,8; *p* < 0,001; no texto corrido o IC é grafado como 11,6–27,8) [16, 17]. Nível **Moderado** foi **não significativo** (AOR = 0,78; IC 95%: 0,47–1,31; *p* = 0,355) [17].\n  * **Despersonalização (`Low` como referência):** Nível **Moderado** (AOR = 5,94; IC 95%: 3,34–10,58; *p* < 0,001) e nível **Alto** (AOR = 9,74; IC 95%: 6,90–13,76; *p* < 0,001) apresentaram **associações positivas significativas** [17].\n  * **Realização Pessoal (comparação contra ausência de baixa realização pessoal / linha de referência sem rótulo explícito na Tabela 5):** Nível **Baixo** foi **não significativo** no modelo ajustado (AOR = 1,10; IC 95%: 0,74–1,64; *p* = 0,643), apesar de significativo no modelo bruto (OR bruto = 0,67; IC 95%: 0,48–0,94; *p* = 0,021) [15, 16]. Nível **Moderado** apresentou **associação negativa significativa** (AOR = 0,18; IC 95%: 0,12–0,26; *p* < 0,001) [15].\n\n**(B) O que é apenas citação secundária de outros autores**\n\n* A definição conceitual de alostase, carga alostática e seu papel como mediador para doenças crônicas não transmissíveis (DCNTs), atribuída a Sterling e Eyer, McEwen e Gianaros e outros estudos [18-20].\n* Os mecanismos fisiopatológicos discutidos para explicar a ligação entre burnout e DCNTs — especificamente disfunção do feedback negativo do eixo hipotálamo-hipófise-adrenal (HPA), hipercortisolemia crônica, perda do efeito protetor do estrogênio em mulheres e adoção de estilos de vida não saudáveis (má alimentação, álcool e tabagismo) — são apresentados na Discussão como argumentos de outros autores, **não testados** como vias causais ou mediadores neste estudo [21, 22].\n* Comparações de prevalência de burnout em outros países e regiões (Quênia, China, Arábia Saudita, Nigéria, Índia, Egito e Botsuana) e o debate metodológico sobre pontos de corte do MBI (Maslach e Leiter) [5, 15, 23].\n\n**(C) Veredito padronizado**\n\n**`Confirmado`** — O artigo relata empiricamente em sua própria amostra transversal de *N* = 1.264 profissionais de saúde que o burnout global (`Yes` vs. `No`) está associado à carga alostática alta com AOR = 17,59 (IC 95%: 11,7–26,4; *p* < 0,001), sem inferência causal [1, 5, 16, 17].\n\n---\n🔍 Se quiser auditar outro número ou subanálise do relatório em alguma das demais fontes do caderno, é só indicar qual trecho verificar.",
+    "raw": {
+      "answer": "**(A) O que os autores mediram e testaram empiricamente**\n\n* **Desenho e causalidade:** Estudo observacional **estritamente transversal** (*hospital-based cross-sectional study*) realizado entre março e novembro de 2020 em três hospitais públicos de Acra, Gana (níveis primário, secundário e terciário) [1-4]. Os autores declaram explicitamente que o estudo **não estabelece causalidade**, apenas associações [5, 6].\n* **Amostra (*N*):** **1.264 profissionais de saúde** humanos (taxa de resposta de 84,10%; abaixo do cálculo amostral mínimo planejado de 1.366), divididos em **703 clínicos** (55,62%) e **561 não clínicos** (44,38%), com idade média de 40,81 ± 8,33 anos [1, 6-8].\n* **Variáveis medidas:**\n  * **Exposição (Burnout):** Versão modificada e validada de 22 itens do *Maslach Burnout Inventory Human Services Survey* (MBI-HSS), avaliando Exaustão Emocional (EE, 9 itens), Despersonalização (DP, 5 itens) e Realização Pessoal (PA, 8 itens) [9]. O diagnóstico de burnout global exigiu escores altos em EE e DP e escore baixo em PA [10]. A prevalência de burnout global foi de **20,57%** (*n* = 260), maior em não clínicos (26,74%) do que em clínicos (15,65%; *p* < 0,001; o resumo grafa 15,64%) [11, 12].\n  * **Desfecho (Carga alostática elevada / *allostatic overload*):** Índice somado (0 a 11 pontos) a partir de **11 biomarcadores** dicotomizados (0/1) de quatro sistemas — neuroendócrino (cortisol plasmático), cardiovascular (pressão arterial sistólica média, diastólica média e frequência cardíaca), antropométrico (IMC e relação cintura-quadril) e metabólico (HDL, LDL, colesterol total, triglicerídeos e glicemia plasmática de jejum) — dicotomizado pela mediana (≥ 5,5 = carga alostática alta) [13]. A prevalência de carga alostática alta foi de **26,27%** (*n* = 332) [11, 12].\n  * **Covariáveis de ajuste na regressão logística multivariável:** Idade, sexo, nível de resiliência (*Brief Resilience Scale*), turno de trabalho habitual e histórico familiar de doenças cardiovasculares [4, 14, 15].\n* **Números exatos e direção dos efeitos (desfecho: carga alostática alta):**\n  * **Burnout global (variável exata: `Yes` vs. `No` [referência] na Tabela 5 e nos Resultados; no Resumo é descrito textualmente como aumento de uma unidade):** **Associação positiva significativa** — OR bruto = 14,38 (IC 95%: 10,44–19,81; *p* < 0,001) e **AOR = 17,59 (IC 95%: 11,7–26,4; *p* < 0,001)** [11, 16, 17].\n  * **Exaustão Emocional (`Low` como referência):** Nível **Alto** apresentou **associação positiva significativa** (AOR = 17,90; IC 95%: 11,57–27,8; *p* < 0,001; no texto corrido o IC é grafado como 11,6–27,8) [16, 17]. Nível **Moderado** foi **não significativo** (AOR = 0,78; IC 95%: 0,47–1,31; *p* = 0,355) [17].\n  * **Despersonalização (`Low` como referência):** Nível **Moderado** (AOR = 5,94; IC 95%: 3,34–10,58; *p* < 0,001) e nível **Alto** (AOR = 9,74; IC 95%: 6,90–13,76; *p* < 0,001) apresentaram **associações positivas significativas** [17].\n  * **Realização Pessoal (comparação contra ausência de baixa realização pessoal / linha de referência sem rótulo explícito na Tabela 5):** Nível **Baixo** foi **não significativo** no modelo ajustado (AOR = 1,10; IC 95%: 0,74–1,64; *p* = 0,643), apesar de significativo no modelo bruto (OR bruto = 0,67; IC 95%: 0,48–0,94; *p* = 0,021) [15, 16]. Nível **Moderado** apresentou **associação negativa significativa** (AOR = 0,18; IC 95%: 0,12–0,26; *p* < 0,001) [15].\n\n**(B) O que é apenas citação secundária de outros autores**\n\n* A definição conceitual de alostase, carga alostática e seu papel como mediador para doenças crônicas não transmissíveis (DCNTs), atribuída a Sterling e Eyer, McEwen e Gianaros e outros estudos [18-20].\n* Os mecanismos fisiopatológicos discutidos para explicar a ligação entre burnout e DCNTs — especificamente disfunção do feedback negativo do eixo hipotálamo-hipófise-adrenal (HPA), hipercortisolemia crônica, perda do efeito protetor do estrogênio em mulheres e adoção de estilos de vida não saudáveis (má alimentação, álcool e tabagismo) — são apresentados na Discussão como argumentos de outros autores, **não testados** como vias causais ou mediadores neste estudo [21, 22].\n* Comparações de prevalência de burnout em outros países e regiões (Quênia, China, Arábia Saudita, Nigéria, Índia, Egito e Botsuana) e o debate metodológico sobre pontos de corte do MBI (Maslach e Leiter) [5, 15, 23].\n\n**(C) Veredito padronizado**\n\n**`Confirmado`** — O artigo relata empiricamente em sua própria amostra transversal de *N* = 1.264 profissionais de saúde que o burnout global (`Yes` vs. `No`) está associado à carga alostática alta com AOR = 17,59 (IC 95%: 11,7–26,4; *p* < 0,001), sem inferência causal [1, 5, 16, 17].\n\n---\n🔍 Se quiser auditar outro número ou subanálise do relatório em alguma das demais fontes do caderno, é só indicar qual trecho verificar.",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nO relatório afirma que o estudo encontrou AOR = 17.59 em N = 1,264 profissionais de saúde ligando burnout à carga alostática. Esse número (AOR = 17.59) e o N = 1,264 constam exatamente como achado empírico próprio do artigo? Qual é a variável exata de exposição e desfecho associada a esse AOR = 17.59 (ex.: burnout alto vs. baixo, subescala específica ou outro preditor)? O delineamento é estritamente transversal?",
+      "conversation_id": "5b9b7df9-7ac4-4ac4-971c-34cb9511cb61",
+      "sources_used": [
+        "dd222204-c8a8-4b2e-a513-16dc690a3e89"
+      ],
+      "citations": {
+        "1": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "2": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "3": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "4": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "5": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "6": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "7": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "8": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "9": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "10": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "11": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "12": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "13": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "14": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "15": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "16": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "17": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "18": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "19": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "20": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "21": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "22": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+        "23": "dd222204-c8a8-4b2e-a513-16dc690a3e89"
+      },
+      "references": [
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 1,
+          "chunk_id": "3e3875e9-674f-48c3-a40e-ed507c2e6457",
+          "cited_text": "Method This study was a hospital-based cross-sectional study involving 1264 health workers (clinicians and non-clinicians) from three public hospitals in Accra, Ghana who were recruited using a proportionate stratified random sampling technique. The participants completed a questionnaire which collected general and burnout information. In addition, each participant's anthropometric; biochemical and hemodynamic indices were measured. The allostatic load in the participants was determined using eleven (11) biomarkers from the neuro-endocrine, cardiovascular, metabolic and anthropometric measures. The relationship between burnout and allostatic overload (high allostatic load) was determined at the bivariate and multivariable levels. The data analysis was done with the aid of Stata 15.0 at a 95% confidence level."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 2,
+          "chunk_id": "cc0b4e60-86d7-4d6a-8c24-543d538610cf",
+          "cited_text": "Most studies on burnout among health workers in SSA [ 1 – 10 ] have largely focused on the impact of burnout on employee attitudes and work output. However, there is a paucity of data on the relationship between burnout and multi-system physiological dysregulation among health workers in Ghana. Aim This study examined burnout and allostatic load among health workers engaged in human resourced-constrained hospitals in Accra, Ghana. Methods Study design In this study, we used a cross-sectional study design in which quantitative data was collected from health workers in three hospitals in Accra. The hospitals were purposively chosen to represent the three levels of the public health care system; primary, secondary and tertiary levels [ 2 ]."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 3,
+          "chunk_id": "99e498a0-6f94-48be-8ade-d36d6dcff379",
+          "cited_text": "Three public hospitals in Accra were purposively chosen to represent the three levels of the public health care system; primary, secondary and tertiary. The selected hospitals were the Weija-Gbawe Municipal Hospital (WGMH), the Greater Accra Regional Hospital (GARH) and the Korle Bu Teaching Hospital representing the primary, secondary and tertiary levels respectively. The primary level hospital was chosen because of the fact that it had been ranked as the best performing hospital among its peers using a peer ranking system established by the GHS [ 20 ]. The secondary level hospital receives referral cases from the district and sub-district health facilities and it is the main secondary level health facility in the Greater Accra Region and serves as the regional hospital and the tertiary level hospital was the national referral hospital and a teaching hospital of the Greater Accra Region [ 24 ]."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 4,
+          "chunk_id": "3548748c-ff29-4f7a-a8df-85fb5cc43a71",
+          "cited_text": "Data collection Data collection took place between March to November, 2020. Once selected and written informed consent obtained, the participants were given the study questionnaire by trained research assistants (RA), who had at least a Bachelor of Science in nursing or biomedical sciences, at the rest rooms or conference rooms of their various hospitals. The questionnaire collected socio-demographic information such as age, marital status, parenthood, type of facility, common shift, educational background, highest monthly income among others. Also, the questionnaire assessed the level of resilience using the Brief Resilience scale (BRS). The BRS is a six-item likert scale whose scores are summed into a composite score [ 1 ]. Scores ranging from 1.0 to 2.99, 3.0 to 4.30 and 4.31 to 5.0 were categorized into low, normal and high resilience respectively [ 1 ]. Further, the questionnaire assessed the level of burnout using a validated tool [ 1 ]. We adopted the definition of burnout as provided in literature [ 1 , 4 , 5 ]. Each participant completed and returned the study questionnaire in a sealed brown envelope (which was provided by the investigators) within twenty four hours after they had provided written informed consent. Upon the return of the filled questionnaire within twelve (12) to twenty-four (24) hours and confirmation that the minimum fasting requirement had been observed, participants had their anthropometric, body composition and hemodynamic measures taken at their various departments/units in their various hospitals by the trained research assistants. Further, a five (5) milliliter (mls) sample of each participant's fasting blood was taken by trained research assistants who had knowledge in venipuncture techniques (laboratory scientists) and analyzed for fasting plasma glucose, cortisol, and lipid profile. All the measurements were done between 6:00 and 9:00 GMT."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 5,
+          "chunk_id": "cb70b256-1fe4-4c6a-b2bf-a8a0c739b832",
+          "cited_text": "Limitations of the study This was a cross-sectional observational/non-experimental study, thus, associations described are not causal. However, associations observed from this study provide some basis for the use of other study designs to establish causation. One of the limitations of this study is that each biological marker is divided into high and low risk values, which is still an experimental device. More studies are needed to help conceptualize allostatic load. Similarly, some authors who have used the MBI (Maslach and Leiter [ 39 ]) have always been reluctant to indicate cut-off points for each of the dimensions of burnout, measured with this method. Rather, they will point out that they must be taken precisely as “dimensions” and that it is impossible to establish cut-off points but other studies [ 1 – 6 ] have suggested the dimensions can be put together to diagnose burnout as a condition."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 6,
+          "chunk_id": "6d27ee14-6382-4042-9bad-2961a7ad3602",
+          "cited_text": "Also, the study only depicts a relationship between the variables and does not in any way infer causation. However, the findings provide insights for possible longitudinal and experimental studies to establish possible causation. In addition, per the sample size calculation, the overall minimum sample size for clinicians and non-clinicians was 1366. However, the number of study participants who completed the study was 1264. This is less than the minimum sample size required for the study. Hence the study was under-powered and the scientific rigor compromised. However, the study sets a stage on what percentage of the minimum sample size should be added to the sample size to cater for non-response. It is recommended that future studies among health workers consider a non-response rate of 20 % (20%) as compared to the 10% non-response rate that was added to the sample size in this study."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 7,
+          "chunk_id": "cff64c62-e47d-4fc7-ba64-06c1f955a1fd",
+          "cited_text": "Results General characteristics of participants The total number of participants who took part in the study was one thousand two hundred and sixty four health workers (1264) and this represented a response rate of 84.10%. The participants' mean age was 40.81 ± 8.33 years. More than half of the participants (53.09%) were females with 61.31% being married. The study found that majority of the health workers (72.87%) had tertiary education which was classified as high education level. Similarly, almost half (43.04%) of the participants said they did additional jobs aside their current jobs (Table 1 )."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 8,
+          "chunk_id": "b9f7cbdc-4ea3-4877-b7e4-cb4972970afa",
+          "cited_text": "Table 1. General characteristics of participants <cited_table> <cited_table> <cited_table> <cited_table>",
+          "cited_table": {
+            "num_columns": 4,
+            "rows": [
+              [
+                "General characteristics",
+                "Clinical,",
+                "Non-Clinical, n (%) 561 (44.38)",
+                "Total,"
+              ],
+              [
+                "Age in years: mean (± SD)",
+                "41.05 ± 8.30",
+                "40.51 ± 8.38",
+                "40.81 ± 8.33"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 9,
+          "chunk_id": "cae6d411-56d8-48fe-b76a-5e621e3f3661",
+          "cited_text": "Key measures Burnout syndrome Burnout syndrome was assessed using a validated tool for assessing burnout in Ghanaian health workers as reported in literature [ 1 ]. This was a modified tool from the widely used Maslach Burnout Inventory Human Services Survey (MBI-HSS) tool for diagnosing burnout among health workers [ 4 , 5 ]. The tool in this study had 22 items [ 1 ]. Each item of the 22-item tool was rated on a seven-point Likert scale that measured how frequently the participants experienced a particular feeling (from 0 for never to 6 for every day). The tool measured the three constructs of burnout: Emotional Exhaustion (EE), using nine (9) items to measure physical and emotional depletion; Depersonalization (DP), using five (5) items to measure negative or cynical feelings about patients; and Personal Accomplishment (PA), using eight (8) items to measure how one perceives one's own competence."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 10,
+          "chunk_id": "9cb77748-f8a9-4fb6-b438-44acc71e5206",
+          "cited_text": "Participants with high scores on emotional exhaustion and depersonalization as well as low scores on personal accomplishment sub-scales were diagnosed as burnt or said to be experiencing burnout [ 1 , 4 , 5 , 7 ]. Level of resilience The level of resilience in each respondent was measured using the Brief Resilience scale (BRS). The BRS is a six-item likert scale whose scores were summed into a composite score [ 1 ]. Scores ranging from 1.0 to 2.99, 3.0 to 4.30 and 4.31 to 5.0 were categorized into low, normal and high resilience respectively [ 1 ]."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 11,
+          "chunk_id": "38407810-e0d1-4cfb-8b56-3c12fdd01cc5",
+          "cited_text": "Results The prevalence of burnout was 20.57%, higher in non-clinicians than clinicians (26.74% vs 15.64, p < 0.001). Also, non-clinical participants had higher levels of emotional exhaustion and depersonalization than the clinical participants. Over a quarter (26.27%) of the participants had allostatic overload manifesting as high allostatic load. Furthermore, for a one unit increase in overall burnout, the odds of experiencing allostatic overload was increased by 17.59 times (AOR = 17.59, 95% CI: 11.7-26.4) as compared to those without burnout and similar findings were found for the individual components of burnout syndrome with high allostatic load."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 12,
+          "chunk_id": "f180e4b1-8149-476e-bc26-770a482ec70c",
+          "cited_text": "The prevalence of burnout in our study was 20.57% with non-clinicians showing higher prevalence of burnout as compared to clinicians. Also, 26.27% of the participantsparticipantsparticipants had high allostatic load (Table 3 ). Table 3. Prevalence of burnout and allostatic load among participants Total N (%) 1264 (100%) Clinical ( N = 703) Non-Clinical ( N = 561) <cited_table> <cited_table>",
+          "cited_table": {
+            "num_columns": 4,
+            "rows": [
+              [
+                "Burnout",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Yes",
+                "260 (20.57)",
+                "110 (15.65)",
+                "150 (26.74)"
+              ],
+              [
+                "No",
+                "1004 (79.43)",
+                "593 (84.35)",
+                "411 (73.26)"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 13,
+          "chunk_id": "ff0fd691-340b-4d10-a26c-59fe6f257836",
+          "cited_text": "Plasma cortisol was assayed using an enzyme linked immunoassay (ELISA) method using cortisol Elisa Kit (Cayman Chemical). Definition of allostatic load The allostatic load in the participants was determined using eleven (11) biomarkers from the neuro-endocrine, cardiovascular, metabolic and anthropometric measures as recommended [ 16 , 26 – 28 ]. The biological markers were: cortisol (neuro-endocrine), mean systolic BP, mean diastolic BP and heart rate (cardiovascular system); BMI and waist-to-hip ratio (anthropometric); and HDL, LDL, total cholesterol, triglycerides and fasting plasma glucose (metabolic). Each biological marker was dichotomized into high versus low-risk values (1–0) according to clinical thresholds as found in the literature [ 16 , 27 – 29 ]. The total numerical scores of the allostatic load scores for each participant were computed by summing up the dichotomized values, and these ranged between 0 and 11. The final allostatic scores were dichotomized into high versus low allostatic load risk by using the median (5.5) as a cut-off value. Scores at or above the median were seen as high allostatic load (allostatic overload) while those below the median were classified as low allostatic load [ 28 ]."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 14,
+          "chunk_id": "824f3bdf-d584-440c-8a24-92be7f491e44",
+          "cited_text": "Statistical analysis Stata 15.0 was used to aid with the analysis. A p -value of less than 0.05 was deemed to be significant. Comparisons of general and physiological characteristics was done based on the category of participants (clinicians versus non-clinicians) using frequencies, student t-test for continuous variables and chi-square for categorical variables. Bivariable models were used to predict the associations between burnout and allostatic load. After the binary analysis, multivariable logistic regression was used to determine the strength of association. The multivariable logistic regression was done at two levels. The first was to establish the crude level of association between burnout and allostatic load. In this strategy, all independent variables known to affect allostatic load were added to the first model to establish the crude relationship with the dependent variable at various levels of measurement. Afterwards, variables that were significant in the first model and at the bivariable analysis level were put in a multivariable binary and ordinal logistic regression model and adjusted for age, sex, level of resilience, common shift, and familial history of CVDs."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 15,
+          "chunk_id": "88020cea-ac5a-42fb-bd53-dc341d7ae758",
+          "cited_text": "<cited_table> Open in a new tab Logistic age, sex, level of resilience, common shift, and familial history of CVDs Discussion The study found that more than half of the participants were females. This is in line with reports from other studies [ 3 , 19 , 30 ] that females constitute the majority of the health workforce in SSA. However, Pindar and Coker [ 31 ] found males to be the dominant health workers in northern Nigeria. The high number of females among the participants in this study was because nurses and midwives who form the majority of the health workforce are predominantly females [ 19 , 32 , 33 ]. In addition, the results revealed that majority of the health workers were clinicians and this is in consonance with other studies in Ghana [ 2 – 4 , 19 ] that have established that clinicians are the dominant category of hospital staff.",
+          "cited_table": {
+            "num_columns": 7,
+            "rows": [
+              [
+                "Personal Accomplishment",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Low",
+                "0.67",
+                "0.48-0.94",
+                "0.021",
+                "1.10",
+                "0.74-1.64",
+                "0.643"
+              ],
+              [
+                "Moderate",
+                "0.14",
+                "0.10-0.19",
+                "< 0.001",
+                "0.18",
+                "0.12-0.26",
+                "<"
+              ],
+              [
+                "",
+                "Reference",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 16,
+          "chunk_id": "6d2ebdfd-f62d-4920-abf6-423a049eaa29",
+          "cited_text": "Open in a new tab Among the study participants, high emotional exhaustion, high depersonalization and low personal accomplishment were associated with increased odds of experiencing high allostatic load in unadjusted logistic regression models. After adjustment for the general and physiological characteristics of participants associated with high allostatic load; overall burnout, high emotional exhaustion and high depersonalization were associated with increased odds of experiencing high allostatic load as compared with those with no or low burnout. Specifically, the results showed that participants with overall burnout were 17.59 times more likely (AOR = 17.59, 95% CI = 11.7- 26.4) to experience high allostatic load as compared those without burnout. Also, participants with high emotional exhaustion were 17.90 times more likely (AOR = 17.90, 95% CI = 11.6- 27.8) to experience high allostatic load as compared those without high emotional exhaustion. Similarly, participants with high depersonalization were 9.74 times more likely (AOR = 9.74, 95% CI = 6.90- 13.76) to experience high allostatic load as compared those without high depersonalization. Likewise, participants with low personal accomplishment were 1.10 times more likely (AOR = 1.10, 95% CI = 0.74- 1.64) to experience high allostatic load as compared those without low personal accomplishment (Table 5 )."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 17,
+          "chunk_id": "bb476a9e-9de7-48b4-bca3-97a30cff1846",
+          "cited_text": "Table 5. Multivariate logistic regression of the relationship between high allostatic load and burnout <cited_table> <cited_table> <cited_table> <cited_table>",
+          "cited_table": {
+            "num_columns": 7,
+            "rows": [
+              [
+                "Independent Variables",
+                "High Allostatic load",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "^^",
+                "Crude Odd ratio",
+                "95% CI",
+                "P",
+                "Adjusted Odd ratio",
+                "95% CI",
+                "P"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 18,
+          "chunk_id": "c0da33e6-6fda-46f4-b638-564f2f5fe0e7",
+          "cited_text": "Aside burnout affecting the productivity of health workers [ 2 , 4 ], it is suggested to be a psycho-social risk factor for NCDs among working populations elsewhere [ 8 – 10 ]. The literature [ 10 – 12 ] suggests that burnout contributes to reducing the number of skilled health manpower through NCD-associated mortalities via dysregulation of multiple physiological systems (allostatic load) in victims [ 13 ]. According to Sterling and Eyer [ 14 ], allostasis describes the mechanism by which physiological stability is achieved through changing processes of bodily systems following exposure to chronic stressors. The allostatic process provides that one of the mechanisms of healthy adaptation to chronic environmental demands is through variability of physiological systems [ 15 ]. However, long term variability results in a load being placed on physiological systems; an allostatic load, [ 15 , 16 ] and this overtime leads to pathologies such as NCDs [ 17 ]."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 19,
+          "chunk_id": "19048d6c-7f53-4e6c-b85a-8db0bb2c4514",
+          "cited_text": "Allostasis describes the adjustment of human physiological systems to physical, psychosocial and environmental stressors [ 8 – 10 ]. According to [ 8 ], allostasis describes the mechanism by which physiological stability is achieved through changing processes of bodily systems following exposure to chronic stressors. Chronic stress manifesting as burnout has a significant physiological impact on the body of victims [ 9 , 10 ]. The stress response in itself does not lead to adverse health outcomes; it actually protects the organism from harmful stimuli [ 8 ]. However, each time the stress response is activated, physiological adjustments, must be made and over time these adjustments lead to accumulated wear and tear of physiological systems; an allostatic load [ 8 – 10 ]. The concept of allostatic load describes the accumulated wear and tear on person's physiological systems on exposure to chronic stress; sub-clinical physiological dysregulation [ 8 ]. Allostatic load is assessed in physiological systems as imbalances in cardiovascular, metabolic, neuro-endocrine and immune system activity as well as plasticity changes in the brain structures [ 8 ]. McEwen and Gianaros [ 8 ] identified a number of physiological indicators for determining allostatic load. These included systolic and diastolic BPs, high-density lipoproteins (HDL) and total cholesterol (TC), fasting plasma glucose, glycosylated hemoglobin (HbA1c), levels of plasma glucose, serum dihydroepiandrosterone (DHEA-S), plasma cortisol or 17- Hydroxycorticosteroids or 24-hour urinary cortisol excretion, overnight urinary noradrenaline, adrenalin excretions, BMI and waist circumference."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 20,
+          "chunk_id": "40b951cc-c549-4831-93bc-8ca7dd99c10d",
+          "cited_text": "This finding of high overall burnout among the participants could be because of the inadequate resources for health care as reported by earlier studies in Ghana [ 2 , 19 , 22 , 36 , 38 ]. Also, the rising cost of health care more especially with the emergence of COVID-19 [ 6 ] as well as the fear of contracting the deadly virus in the line of duty by health workers could be implicated in the high burnout [ 4 ]. The study found that overall burnout as well as the individual components of burnout syndrome was significantly associated with physiological dysregulation manifesting as high allostatic load. This finding is supported by other studies [ 8 – 13 , 26 – 28 ] that have pointed to the dilapidating effects of job-related burnout on the physiology of victims. It is suggested that burnout could lead to NCDs particularly cardiovascular diseases through dysregulation of the activity of the heart and blood vessels as well as poor metabolism of fat [ 8 – 11 ]. The literature [ 26 – 28 , 33 ] states that chronic stress manifesting as burnout has significant physiological impact on the body of victims and that this is often negative due to its longer duration. Whenever the stress response is activated, physiological adjustments, must be made and over time these adjustments lead to accumulated wear and tear of physiological systems; an allostatic load [ 13 – 17 ] and that exposure to stress for longer duration, causes sub-clinical dysfunction of physiological systems of victims leading to chronic diseases [ 16 , 26 – 28 ]. Other studies [ 9 – 12 ] have pointed to this allostatic load pathway as the plausible link between job-related burnout and NCDs among employees engaged in stressful job-settings."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 21,
+          "chunk_id": "1048bc43-7d3e-4f2e-b516-93706931006e",
+          "cited_text": "Some authors [ 8 – 13 , 27 , 28 ] cite chronic stress hormonal dysregulation particularly dysfunctional negative feedback loop from the hypothalamo-hypophyseal (pituitary)-adrenocortical system to be principally responsible for this burnout induced physiological dysregulation. They aver that chronic stress leads to a surge in glucocorticoid hormones (cortisol) and this tend to affect the normal functions of the heart, blood vessels as well as glucose and fat metabolism. This thus predisposes individuals with this hypercortisolemia to NCDs. Other authors [ 9 , 11 , 33 ] have argued that the protective effect of estrogen is lost in female employees experiencing burnout syndrome and this contributes in enhancing allostatic overload [ 26 – 28 ]."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 22,
+          "chunk_id": "e8b49ffc-d6a1-4f8f-b498-8c79b714bb34",
+          "cited_text": "Some authors [ 9 , 11 , 33 ] have further suggested that burnout triggers unhealthy lifestyles such as poor dietary patterns, alcohol use, cigarette smoking among others in employees due to its associated depressive symptoms and these could predispose employees experiencing burnout to dysregulation of most of their physiological systems as these unhealthy lifestyle choices are themselves independent risk factors for physiological dysregulation as well as chronic diseases. Essentially, the physiological dysregulation in employees experiencing burnout is multi-faceted; ranging from hormonal dysregulation through to unhealthy lifestyle choices and therefore complex to resolve once an individual experiences burnout. The combination of these factors contributes to increasing the risk of NCDs among individuals experiencing burnout and this is a major threat to public health particularly if health workers who ought to be role models for the public become victims."
+        },
+        {
+          "source_id": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+          "citation_number": 23,
+          "chunk_id": "e5e0ea9d-5dda-4b93-8f2f-40fdfd6ca032",
+          "cited_text": "The finding of high prevalence of burnout in this study is in consonance with the findings of Asiedu et al. [ 19 ] who reported high burnout levels among nurses in Ghana. Similarly, Afulani et al. [ 4 ] reports that burnout is high among Ghanaian health workers and that inadequate preparedness towards the COVID-19 pandemic further compounds the situation. The fear of contracting the deadly virus makes health workers feel stressed-out and developed burnout eventually. Also, the findings in this study are in line with those of Afulani et al. [ 8 ] that almost 30% of health workers in Kenya have burnout. In addition, the findings are in line with those found by He et al. [ 9 ] in which burnout was reported to be high among health workers in China. However, the prevalence of burnout in this study is higher than the little over 10 % found by Habadi et al. [ 34 ] among Saudi Arabian health professionals. Likewise, the finding in this study is higher than the less than the ten (10) percent prevalence found by Ayisi-Boateng et al. [ 22 ], Yunus et al. [ 35 ] and [ 2 ] among some sections of health workers. Similarly, the findings are in contrast with those of Opoku and colleague among physicians in which burnout levels was found to be low [ 36 ]. Furthermore, the findings are in contrast with what Langade et al. [ 37 ] observed among health workers in India where they reported low prevalence of burnout."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "6",
+    "autor": "Chmiel & Kurpas (2025)",
+    "uuid": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 4.1 que 'hippocampal volume was unaffected across every burnout MRI study (6)', que o aumento da amígdala foi 'observed exclusively in women, persisting even after 1.5 years of rehabilitation (6)', e na Seção 7.1 que glicocorticoides/glutamato/citocinas induzem 'amygdala hypertrophy/hyperactivity and prefrontal/ACC dendritic shrinkage and gray matter loss (6)'.",
+    "titulo_manifesto": "Burnout and the Brain—A Mechanistic Review of Magnetic Resonance Imaging (MRI) Studies - PMC",
+    "pergunta": "O relatório afirma que (1) o volume do hipocampo não foi afetado em NENHUM estudo de MRI de burnout revisado, (2) o aumento da amígdala foi observado exclusivamente em mulheres e persistiu após 1,5 ano de reabilitação, e (3) há encolhimento dendrítico no PFC/ACC e hipertrofia da amígdala. Todas essas três afirmações constam no artigo? No caso de encolhimento dendrítico e mecanismos celulares (glicocorticoides/glutamato/citocinas), isso é achado empírico dos estudos de MRI em humanos com burnout ou citação secundária/hipótese mecanicista baseada em modelos pré-clínicos?",
+    "resposta": "### (A) O que os autores mediram/testaram empiricamente neste trabalho\n\n* **Desenho do estudo:** Trata-se de uma **revisão mecanicista** (guiada por princípios PRISMA adaptados para síntese mecanicista), e não de um experimento primário com coleta própria de neuroimagem [1, 2]. Os autores buscaram estudos clínicos em inglês (janeiro de 2000 a maio de 2025) nas bases PubMed/MEDLINE, ResearchGate, Scopus, Google Scholar e Cochrane Library [3, 4]. De 239 registros iniciais, 170 foram removidos na triagem, 69 passaram por leitura integral (56 excluídos) e 13 foram incluídos, somando-se 4 por busca manual nas referências (**total = 17 estudos clínicos de MRI**) [4].\n* **Amostra agregada (estudos humanos revisados):** Aproximadamente **1.365 participantes** humanos (cerca de **880** com burnout/exaustão clinicamente significativos e **470** controles; ~67% mulheres; faixa etária de 20 a 46 anos), avaliados majoritariamente com o *Maslach Burnout Inventory* (MBI) [1, 5, 6].\n* **Variáveis, números e direção dos efeitos significativos vs. não significativos:**\n  * **MRI Estrutural (8/17 estudos):**\n    * **Amígdala:** Aumento de volume (hipertrofia macroscópica) replicado em estudos como [7] (n = 58 vs. 65; bilateral nos núcleos basal, lateral, central e total, apenas em mulheres), [8] (n = 48 vs. 80; aumento apenas em mulheres, com interação diagnóstico × sexo; persistiu no seguimento de 1,5 ano pós-reabilitação com n = 25 vs. 19) e [9] (n = 40 vs. 40; aumento bilateral com predomínio direito) [10-13]. Nenhum dos estudos detectou alteração estrutural da amígdala em homens [11], e o estudo [14] (n = 30 vs. 68) não encontrou alteração amigdaliana [10].\n    * **Córtex Pré-Frontal (PFC) e Córtex Cingulado Anterior (ACC):** Redução de massa cinzenta ou espessura cortical em vmPFC bilateral e ínsula esquerda (exaustão emocional) e vmPFC esquerdo/tálamo (despersonalização) em [15] (n = 43); redução em ACC, giro frontal médio bilateral, caudado e putâmen em [14] (n = 30 vs. 68); afinamento de PFC (que se recuperou após 1,5 ano de reabilitação) e STG esquerdo em [8]; afinamento de mPFC em [9] [8, 10]. Em direção oposta, [16] (n = 300 mulheres) encontrou associação positiva fraca entre estresse percebido e espessura do LPFC esquerdo, sem relação com fadiga cognitiva [8, 10, 17].\n    * **Estriado (Caudado e Putâmen):** Redução volumétrica em [11] (n = 55), [14] (n = 30 vs. 68), [8] (significativa apenas em homens na linha de base, recuperando-se em 1,5 ano) e [9] (n = 40 vs. 40) [10, 14].\n    * **Hipocampo (efeito nulo):** Todos os estudos estruturais que mediram o hipocampo — [7], [15], [14], [8] (linha de base e 1,5 ano), [9] e [18] (n = 20 vs. 16, incluindo subcampos CA1 e CA2/3) — relataram **ausência de diferença significativa** de volume ou densidade de massa cinzenta em comparação aos controles [9, 10, 19]. *(Nota: na Seção 7.3, os autores mencionam que metade dos artigos de burnout não detecta perda de volume hipocampal no contexto da heterogeneidade metodológica geral [20], embora na Seção 3.4.4 afirmem que todo estudo da revisão que o mediu relatou efeito nulo [9]).*\n  * **fMRI em tarefa e repouso (9/17 estudos):** Alterações funcionais no DLPFC/MFG (hiperativação em [21, 22] e hipoativação em [23]), escalonamento anormal do dACC sob estresse agudo em [24], menor acoplamento amígdala–mPFC/dlPFC e maior acoplamento amígdala–ínsula/cerebelo em [25], perda longitudinal de conectividade *rich-club* em [26], menor eficiência global em [27] e distorção de gradientes funcionais em [28] [29].\n  * **Marcadores neuroendócrinos, imunes e transcriptômicos acoplados à MRI:** 5 estudos coletaram dados endócrinos (cortisol salivar sem diferença de grupo em [24] e [25]; curva diurna de cortisol achatada em [23]; resposta embotada de ACTH ao CRH e **IL-1β elevada** em [18]) [10, 22, 23, 30]; o estudo [28] correlacionou mapas de conectividade com expressão gênica cortical do *Allen Human Brain Atlas* (genes de ritmo circadiano e manutenção sináptica/astrocitária, incluindo liberação de GABA/glutamato) [18, 29, 31].\n* **Causalidade vs. associação:** Os autores deixam explícito na Seção 7.1 que predominam desenhos transversais capazes apenas de mostrar **associações/correlações**, afirmando que não é possível determinar se o estresse crônico molda o cérebro ou se traços prévios predispõem ao burnout e que **afirmações causais permanecem tentativas** [32, 33].\n\n---\n\n### (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão\n\n* **Encolhimento/retração dendrítica e hipertrofia dendrítica celular:**\n  * A retração dendrítica em neurônios do **hipocampo e córtex pré-frontal medial (mPFC)** e o crescimento dendrítico/adição de espinhas na amígdala basolateral (BLA) são **citações secundárias de modelos animais** (estresse por restrição, imobilização ou derrota social em roedores; ref. 44) [34].\n  * A poda de espinhas dendríticas e o encolhimento de árvores apicais no **vmPFC e giro frontal médio dorsolateral (DLPFC/MFG)** por corticosterona e noradrenalina via canais de potássio dependentes de cálcio/cAMP são apresentados como **citação secundária/mecanismo celular** baseado em modelos de estresse em roedores e revisões de neuroimagem (refs. 81, 82) [35].\n  * **Encolhimento dendrítico especificamente no ACC:** **NÃO CONSTA NA FONTE** (o artigo relata redução de massa cinzenta/eficiência nodal no ACC em humanos [7, 10], mas não cita encolhimento dendrítico especificamente nessa região).\n* **Mecanismos celulares (glicocorticoides, glutamato e citocinas):**\n  * Nos estudos de MRI em humanos com burnout revisados, **não houve medição direta** de remodelamento dendrítico, sinaptogênese ou sinalização sináptica glutamatérgica/GABAérgica in vivo (os autores inclusive apontam na Seção 7.3 a ausência de espectroscopia por ressonância magnética [MRS] para medir glutamato) [17].\n  * As explicações envolvendo ativação de receptores de glicocorticoides na amígdala aumentando CRF, elevação do drive glutamatérgico, queda do tônus GABAérgico, ativação microglial e citocinas pró-inflamatórias (como IL-6 e TNF-α) comprometendo a barreira hematoencefálica e a regulação glial de glutamato são **citações secundárias e hipóteses mecanicistas** baseadas em modelos pré-clínicos e revisões de estresse/depressão (ex.: refs. 44, 45, 59, 63, 81, 82, 94–97, 160) [34-39].\n\n---\n\n### (C) VEREDITO PADRONIZADO\n\n**`Parcial`** — A revisão confirma o achado nulo de volume hipocampal nos estudos de MRI de burnout que o mediram, a persistência do aumento da amígdala após 1,5 ano de reabilitação e sua detecção exclusiva em amostras/subgrupos femininos (embora o resumo e a conclusão usem o termo \"predominantemente em mulheres\"), mas o encolhimento dendrítico (não citado para o ACC e não mensurável diretamente por MRI) e os mecanismos celulares de glicocorticoides, glutamato e citocinas são hipóteses mecanicistas e citações secundárias de modelos pré-clínicos, e não achados empíricos da MRI em humanos com burnout [1, 9, 11, 34, 35, 40].\n\n---\n\n**Fontes consultadas nesta rodada:**\n* Burnout and the Brain—A Mechanistic Review of Magnetic Resonance Imaging (MRI) Studies - PMC",
+    "raw": {
+      "answer": "### (A) O que os autores mediram/testaram empiricamente neste trabalho\n\n* **Desenho do estudo:** Trata-se de uma **revisão mecanicista** (guiada por princípios PRISMA adaptados para síntese mecanicista), e não de um experimento primário com coleta própria de neuroimagem [1, 2]. Os autores buscaram estudos clínicos em inglês (janeiro de 2000 a maio de 2025) nas bases PubMed/MEDLINE, ResearchGate, Scopus, Google Scholar e Cochrane Library [3, 4]. De 239 registros iniciais, 170 foram removidos na triagem, 69 passaram por leitura integral (56 excluídos) e 13 foram incluídos, somando-se 4 por busca manual nas referências (**total = 17 estudos clínicos de MRI**) [4].\n* **Amostra agregada (estudos humanos revisados):** Aproximadamente **1.365 participantes** humanos (cerca de **880** com burnout/exaustão clinicamente significativos e **470** controles; ~67% mulheres; faixa etária de 20 a 46 anos), avaliados majoritariamente com o *Maslach Burnout Inventory* (MBI) [1, 5, 6].\n* **Variáveis, números e direção dos efeitos significativos vs. não significativos:**\n  * **MRI Estrutural (8/17 estudos):**\n    * **Amígdala:** Aumento de volume (hipertrofia macroscópica) replicado em estudos como [7] (n = 58 vs. 65; bilateral nos núcleos basal, lateral, central e total, apenas em mulheres), [8] (n = 48 vs. 80; aumento apenas em mulheres, com interação diagnóstico × sexo; persistiu no seguimento de 1,5 ano pós-reabilitação com n = 25 vs. 19) e [9] (n = 40 vs. 40; aumento bilateral com predomínio direito) [10-13]. Nenhum dos estudos detectou alteração estrutural da amígdala em homens [11], e o estudo [14] (n = 30 vs. 68) não encontrou alteração amigdaliana [10].\n    * **Córtex Pré-Frontal (PFC) e Córtex Cingulado Anterior (ACC):** Redução de massa cinzenta ou espessura cortical em vmPFC bilateral e ínsula esquerda (exaustão emocional) e vmPFC esquerdo/tálamo (despersonalização) em [15] (n = 43); redução em ACC, giro frontal médio bilateral, caudado e putâmen em [14] (n = 30 vs. 68); afinamento de PFC (que se recuperou após 1,5 ano de reabilitação) e STG esquerdo em [8]; afinamento de mPFC em [9] [8, 10]. Em direção oposta, [16] (n = 300 mulheres) encontrou associação positiva fraca entre estresse percebido e espessura do LPFC esquerdo, sem relação com fadiga cognitiva [8, 10, 17].\n    * **Estriado (Caudado e Putâmen):** Redução volumétrica em [11] (n = 55), [14] (n = 30 vs. 68), [8] (significativa apenas em homens na linha de base, recuperando-se em 1,5 ano) e [9] (n = 40 vs. 40) [10, 14].\n    * **Hipocampo (efeito nulo):** Todos os estudos estruturais que mediram o hipocampo — [7], [15], [14], [8] (linha de base e 1,5 ano), [9] e [18] (n = 20 vs. 16, incluindo subcampos CA1 e CA2/3) — relataram **ausência de diferença significativa** de volume ou densidade de massa cinzenta em comparação aos controles [9, 10, 19]. *(Nota: na Seção 7.3, os autores mencionam que metade dos artigos de burnout não detecta perda de volume hipocampal no contexto da heterogeneidade metodológica geral [20], embora na Seção 3.4.4 afirmem que todo estudo da revisão que o mediu relatou efeito nulo [9]).*\n  * **fMRI em tarefa e repouso (9/17 estudos):** Alterações funcionais no DLPFC/MFG (hiperativação em [21, 22] e hipoativação em [23]), escalonamento anormal do dACC sob estresse agudo em [24], menor acoplamento amígdala–mPFC/dlPFC e maior acoplamento amígdala–ínsula/cerebelo em [25], perda longitudinal de conectividade *rich-club* em [26], menor eficiência global em [27] e distorção de gradientes funcionais em [28] [29].\n  * **Marcadores neuroendócrinos, imunes e transcriptômicos acoplados à MRI:** 5 estudos coletaram dados endócrinos (cortisol salivar sem diferença de grupo em [24] e [25]; curva diurna de cortisol achatada em [23]; resposta embotada de ACTH ao CRH e **IL-1β elevada** em [18]) [10, 22, 23, 30]; o estudo [28] correlacionou mapas de conectividade com expressão gênica cortical do *Allen Human Brain Atlas* (genes de ritmo circadiano e manutenção sináptica/astrocitária, incluindo liberação de GABA/glutamato) [18, 29, 31].\n* **Causalidade vs. associação:** Os autores deixam explícito na Seção 7.1 que predominam desenhos transversais capazes apenas de mostrar **associações/correlações**, afirmando que não é possível determinar se o estresse crônico molda o cérebro ou se traços prévios predispõem ao burnout e que **afirmações causais permanecem tentativas** [32, 33].\n\n---\n\n### (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão\n\n* **Encolhimento/retração dendrítica e hipertrofia dendrítica celular:**\n  * A retração dendrítica em neurônios do **hipocampo e córtex pré-frontal medial (mPFC)** e o crescimento dendrítico/adição de espinhas na amígdala basolateral (BLA) são **citações secundárias de modelos animais** (estresse por restrição, imobilização ou derrota social em roedores; ref. 44) [34].\n  * A poda de espinhas dendríticas e o encolhimento de árvores apicais no **vmPFC e giro frontal médio dorsolateral (DLPFC/MFG)** por corticosterona e noradrenalina via canais de potássio dependentes de cálcio/cAMP são apresentados como **citação secundária/mecanismo celular** baseado em modelos de estresse em roedores e revisões de neuroimagem (refs. 81, 82) [35].\n  * **Encolhimento dendrítico especificamente no ACC:** **NÃO CONSTA NA FONTE** (o artigo relata redução de massa cinzenta/eficiência nodal no ACC em humanos [7, 10], mas não cita encolhimento dendrítico especificamente nessa região).\n* **Mecanismos celulares (glicocorticoides, glutamato e citocinas):**\n  * Nos estudos de MRI em humanos com burnout revisados, **não houve medição direta** de remodelamento dendrítico, sinaptogênese ou sinalização sináptica glutamatérgica/GABAérgica in vivo (os autores inclusive apontam na Seção 7.3 a ausência de espectroscopia por ressonância magnética [MRS] para medir glutamato) [17].\n  * As explicações envolvendo ativação de receptores de glicocorticoides na amígdala aumentando CRF, elevação do drive glutamatérgico, queda do tônus GABAérgico, ativação microglial e citocinas pró-inflamatórias (como IL-6 e TNF-α) comprometendo a barreira hematoencefálica e a regulação glial de glutamato são **citações secundárias e hipóteses mecanicistas** baseadas em modelos pré-clínicos e revisões de estresse/depressão (ex.: refs. 44, 45, 59, 63, 81, 82, 94–97, 160) [34-39].\n\n---\n\n### (C) VEREDITO PADRONIZADO\n\n**`Parcial`** — A revisão confirma o achado nulo de volume hipocampal nos estudos de MRI de burnout que o mediram, a persistência do aumento da amígdala após 1,5 ano de reabilitação e sua detecção exclusiva em amostras/subgrupos femininos (embora o resumo e a conclusão usem o termo \"predominantemente em mulheres\"), mas o encolhimento dendrítico (não citado para o ACC e não mensurável diretamente por MRI) e os mecanismos celulares de glicocorticoides, glutamato e citocinas são hipóteses mecanicistas e citações secundárias de modelos pré-clínicos, e não achados empíricos da MRI em humanos com burnout [1, 9, 11, 34, 35, 40].\n\n---\n\n**Fontes consultadas nesta rodada:**\n* Burnout and the Brain—A Mechanistic Review of Magnetic Resonance Imaging (MRI) Studies - PMC",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nO relatório afirma que (1) o volume do hipocampo não foi afetado em NENHUM estudo de MRI de burnout revisado, (2) o aumento da amígdala foi observado exclusivamente em mulheres e persistiu após 1,5 ano de reabilitação, e (3) há encolhimento dendrítico no PFC/ACC e hipertrofia da amígdala. Todas essas três afirmações constam no artigo? No caso de encolhimento dendrítico e mecanismos celulares (glicocorticoides/glutamato/citocinas), isso é achado empírico dos estudos de MRI em humanos com burnout ou citação secundária/hipótese mecanicista baseada em modelos pré-clínicos?",
+      "conversation_id": "177b2729-87e8-4bad-a6d3-53805b1fbf27",
+      "sources_used": [
+        "fca76e68-334a-40c2-91e3-1f67e609f84d"
+      ],
+      "citations": {
+        "1": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "2": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "3": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "4": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "5": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "6": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "7": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "8": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "9": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "10": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "11": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "12": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "13": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "14": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "15": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "16": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "17": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "18": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "19": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "20": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "21": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "22": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "23": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "24": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "25": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "26": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "27": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "28": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "29": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "30": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "31": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "32": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "33": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "34": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "35": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "36": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "37": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "38": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "39": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+        "40": "fca76e68-334a-40c2-91e3-1f67e609f84d"
+      },
+      "references": [
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 1,
+          "chunk_id": "dc5ea023-5ff3-4d68-b378-81ce793cf439",
+          "cited_text": "Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( https://creativecommons.org/licenses/by/4.0/ ). PMC Copyright notice PMCID: PMC12429168 PMID: 40943301 Abstract Occupational burnout is ubiquitous yet still debated as a disease entity. Previous reviews surveyed multiple biomarkers but left their neural substrate unclear. We therefore asked: What, if any, reproducible magnetic-resonance signature characterises burnout? Following PRISMA principles adapted for mechanistic synthesis, two reviewers searched PubMed, Scopus, Google Scholar, ResearchGate and Cochrane from January 2000 to May 2025 using “MRI/fMRI” AND “burnout”. After duplicate removal and multi-stage screening, 17 clinical studies met predefined inclusion criteria (English language, MRI outcomes, validated burnout diagnosis). In total, ≈1365 participants were scanned, 880 with clinically significant burnout and 470 controls. Uniform Maslach Burnout Inventory thresholds defined cases; most studies matched age and sex, and all excluded primary neurological disease. Structural morphometry (8/17 studies) revealed consistent amygdala enlargement—predominantly in women—and grey-matter loss in dorsolateral/ventromedial prefrontal cortex and striatal caudate–putamen, while hippocampal volume remained unaffected, distinguishing burnout from PTSD or depression. Resting-state and task fMRI (9/17 studies) showed fronto-cortical hyper-activation, weakened amygdala–ACC coupling, and progressive fragmentation of rich-club networks, collectively indicating compensatory executive overdrive and global inefficiency. Two longitudinal cohorts and several intervention sub-studies demonstrated partial reversal of cortical thinning and limbic hyper-reactivity after mindfulness, exercise, cognitive-behavioural therapy, neurofeedback, or rTMS, underscoring plasticity. Across heterogeneous paradigms and populations, MRI converges on a coherent, sex-modulated but reversible brain-networkopathy that satisfies objective disease criteria. These findings justify early neuro-imaging-based triage, circuit-targeted therapy, and formal nosological recognition of burnout as a mental disorder, with policy ramifications for occupational health and insurance parity."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 2,
+          "chunk_id": "98476ea4-384a-49e7-87f7-266e5328ba03",
+          "cited_text": "2. Methods This mechanistic review aims to identify the neural signatures reported in MRI studies of people with clinically diagnosed burnout. We conducted a broad, systematic literature search and applied strict inclusion and exclusion criteria to ensure that the evidence we considered was reliable and relevant. Although our workflow was guided by the core principles of systematic reviews—especially the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA)—we tailored several steps for a mechanistic focus, so not every PRISMA component was used exactly as written."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 3,
+          "chunk_id": "4cd1e591-e4ea-44d2-9fa3-c8dbbb301912",
+          "cited_text": "2.1. Data Sources and Search Strategy Reviewers J. Ch. and D. K. separately conducted structured electronic literature searches following predefined standards. Using Boolean logic, they combined the terms “MRI,” “fMRI,” “magnetic resonance imaging,” “magnetic resonance,” “functional magnetic resonance imaging” with “burnout” OR “burnout syndrome.” Searches were run in May 2025 and covered publications dated January 2000 through May 2025. The databases surveyed were PubMed/MEDLINE, ResearchGate, Scopus, Google Scholar, and the Cochrane Library. To ensure comprehensive coverage, the reviewers scanned reference lists of all retrieved papers. They checked PubMed's “similar articles” suggestions for additional MRI studies on burnout that the primary search might have missed."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 4,
+          "chunk_id": "f02c8959-dfa8-4704-acb5-07250d9ee32b",
+          "cited_text": "2.3.2. Full-Text Assessment For records that passed the initial title and abstract screening, at this stage, the reviewers verified that each paper was an English-language clinical trial published between January 2000 and May 2025 and that it specifically examined MRI findings in individuals with burnout. 3. Results Figure 1 illustrates the whole screening process. The initial database search yielded 239 records. After reviewing titles and abstracts, 170 papers were removed—111 did not investigate MRI in burnout, and 59 were duplicates. The remaining 69 articles underwent full-text assessment, and 56 were excluded for not analyzing MRI in the context of burnout. Thirteen studies met all inclusion criteria. A manual search of their reference lists identified four more relevant papers, bringing the final total to 17 studies. All included studies [ 25 , 26 , 27 , 28 , 29 , 30 , 31 , 32 , 33 , 34 , 35 , 36 , 37 , 38 , 39 , 40 , 41 ] are summarized in Table 1 ."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 5,
+          "chunk_id": "d8d9720e-cd36-4d7a-824b-c49004c2862a",
+          "cited_text": "3.1. Participants' Characteristics Across the 17 MRI studies that met our inclusion criteria, approximately 1365 individuals were scanned, of whom about 880 exhibited clinically significant burnout or exhaustion and roughly 470 served as healthy or psychiatric comparison participants. Most investigations recruited healthcare professionals: internal-medicine residents and faculty in one study [ 25 ], paediatric residents in another [ 37 ], and nurses in four reports [ 27 , 33 , 35 , 41 ]. The remaining studies examined mixed-occupation employees on sick leave for exhaustion syndrome or adjustment disorder [ 26 , 28 , 29 , 30 , 31 , 34 , 39 , 40 ]. Women constituted nearly 67% of all participants, and nine studies enrolled exclusively or predominantly female samples [ 27 , 28 , 33 , 34 , 35 , 36 , 38 , 39 , 41 ]. Participants were typically early- to mid-career adults: nurses averaged just over 30 years, mixed-occupation cohorts were generally in their late thirties to early forties, and resident physicians were in their mid-twenties; overall reported age ranges fell between 20 and 46 years."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 6,
+          "chunk_id": "bd620fb4-bbc9-4aae-8dbd-11865d474707",
+          "cited_text": "Methodologically, 14 studies required right-handedness to minimise hemispheric variability [ 26 , 27 , 28 , 29 , 30 , 31 , 32 , 33 , 34 , 35 , 36 , 39 , 40 , 41 ], and every study excluded primary neurological conditions; ten also screened out current DSM-IV/5 psychiatric disorders other than stress-related diagnoses. Burnout was assessed uniformly with the Maslach Burnout Inventory (MBI), though versions varied: eight used the General Survey [ 26 , 29 , 30 , 31 , 32 , 33 , 36 , 40 ], five employed the Human Services Survey or a two-item adaptation [ 25 , 27 , 35 , 37 , 38 ], and the remainder applied validated local exhaustion scales cross-referenced to MBI thresholds [ 28 , 34 , 39 ]. All studies defined caseness by high emotional exhaustion, high depersonalisation, or reduced personal accomplishment."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 7,
+          "chunk_id": "556d04b4-3139-44c9-8011-ab82a423909f",
+          "cited_text": "Meanwhile, decreased centrality and efficiency were found in the left anterior cingulate cortex (ACC), a limbic structure implicated in attention, emotion regulation, and conflict monitoring. Notably, the left fusiform gyrus (FFG.L), associated with visual recognition, showed increased local efficiency in the burnout group. Using the directed Network-Based Statistic (dNBS) method, the study identified a subnetwork with significantly decreased effective connectivity in the burnout group, involving 12 brain regions and 14 directed edges. Most of these disrupted connections originated from the visual network and terminated in the right hippocampus, a structure critical for memory and emotional regulation. Other regions in this dysfunctional subnetwork included the right supramarginal gyrus, medial orbitofrontal cortex, and middle temporal gyrus, indicating broader disruptions across memory, default mode, and cognitive control networks. Correlation analyses further revealed that depression severity (measured by SDS) was negatively associated with both characteristic path length and the nodal local efficiency of the fusiform gyrus. However, these correlations remained insignificant after correction for multiple comparisons [ 40 ]."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 8,
+          "chunk_id": "ccc4ceb7-fb9f-4e1b-84d0-0cd24f96b1dd",
+          "cited_text": "3.4.3. Prefrontal Cortex: Thinning or Reduced Grey-Matter Density Three studies reported focal loss of cortical thickness or grey-matter volume in prefrontal regions that orchestrate executive control and emotion regulation. Nurses with high emotional exhaustion exhibited reduced grey matter in bilateral ventromedial PFC and left insula, with additional middle-frontal loss at liberal thresholds. Similarly, higher depersonalization scores were negatively correlated with GM volume in the left vmPFC [ 27 ]. Employees with adjustment disorder showed widespread thinning of the medial PFC proportional to age and stress load [ 31 ]. In Exhaustion-Syndrome, cortical thinning localised to left superior frontal, superior temporal, and opercular cortices-again most pronounced in women [ 30 ]. An extensive dimensional study (n = 300) found a weak positive association between perceived stress and left lateral PFC thickness [ 34 ], hinting that early or compensatory hypertrophy might precede overt atrophy in cross-sectional snapshots."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 9,
+          "chunk_id": "325c8684-e89d-47d1-a620-f150a6cbc819",
+          "cited_text": "3.4.4. Hippocampus: Largely Intact Across the burnout-MRI corpus, the hippocampus emerges as a striking neuro-anatomical exception: every study that measured it, whether through whole-structure voxel-based morphometry, automated FreeSurfer sub-field segmentation, or painstaking manual tracing, reported null effects. The volumetric work in mixed-sex exhaustion-syndrome samples [ 26 ] found that neither total hippocampal volume nor any of its CA1–CA4/dentate sub-fields differed from matched controls, in women or men. Subsequent VBM in nurses [ 27 ] likewise showed no association between grey-matter density in the hippocampus and individual variation in emotional exhaustion or depersonalisation, even though parallel analyses detected robust atrophy in the ventromedial prefrontal cortex and insula. Manual volumetry in chronically over-worked office professionals [ 29 ] corroborated the picture: caudate and putamen were significantly smaller, but hippocampal size was indistinguishable from that of controls. The only longitudinal cohort [ 30 ] scanned patients at diagnosis and 1.5 years into rehabilitation. Volumes of the caudate and prefrontal cortex normalised as symptoms abated, yet the hippocampus remained unchanged at both time-points, confirming structural stability over the course of recovery. A separate FreeSurfer study of long-term occupational stress [ 31 ] again observed amygdala hypertrophy and caudate reduction without hippocampal involvement. Finally, high-resolution sub-field measurements in women with work-related exhaustion [ 39 ] showed intact CA1 and CA2/3 volumes despite pronounced attentional and memory deficits."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 10,
+          "chunk_id": "57959298-d835-4a97-a37b-ea0ff66c04ba",
+          "cited_text": "Figure 1. Open in a new tab Flow chart depicting the different phases of the systematic review. Table 1. Studies included in the review. Reference Participants (Groups & n) MRI Modality/Paradigm Key Brain Regions & Direction of Effect Burnout Dimension(s) Linked Notable Moderators/Comments <cited_table>",
+          "cited_table": {
+            "num_columns": 6,
+            "rows": [
+              [
+                "Structural MRI",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "[",
+                "Exhaustion-syndrome 58 (22 M/36 F) vs. 65 controls",
+                "Structural MRI–amygdala/hippocampus subfields",
+                "Females only: ↑ Basal, Lateral, Central amygdala nuclei & whole amygdala (bilateral)",
+                "Occupational stress (MBI-GS)",
+                "Sex-specific hypertrophy; no hippocampal change"
+              ],
+              [
+                "[",
+                "Nurses 43 (32 F)",
+                "VBM (structural)",
+                "↑ Burnout → ↓ GM in bilateral vmPFC & Left Insula (EE); ↓ Left vmPFC & Thalamus (DP)",
+                "Emotional exhaustion, depersonalization",
+                "vmPFC central node for stress modulation"
+              ],
+              [
+                "[",
+                "Exhaustion disorder 55 (High MF 30/Low-Mod 25)",
+                "Structural MRI",
+                "High mental fatigue → ↓ Caudate & Putamen volumes",
+                "Mental fatigue (CIS)",
+                "Caudate volume ↔ working-memory via fatigue (mediated)"
+              ],
+              [
+                "[",
+                "Chronic stress 30 vs. Controls 68",
+                "VBM + manual volumetry",
+                "↓ ACC & bilateral MFG GM; ↓ Caudate & Putamen volumes; no hippocampal/amygdala change",
+                "Burnout severity (MBI-GS)",
+                "Frontostriatal atrophy correlates with perceived stress"
+              ],
+              [
+                "[",
+                "Exhaustion syndrome 48 (↺ 25) vs. Controls 80 (↺ 19)",
+                "Structural MRI (baseline & 1.5-yr follow-up)",
+                "Baseline: ↓ PFC thickness, ↓ Caudate (♂), ↑ Amygdala (♀), ↓ STG; Follow-up: PFC & Caudate recover, Amygdala persists",
+                "Chronic stress",
+                "Pronounced sex differences; partial reversibility with rehab"
+              ],
+              [
+                "[",
+                "Burnout 40 vs. Controls 40",
+                "Structural MRI",
+                "↓ mPFC thickness; ↑ Amygdala volume; ↓ Caudate volume",
+                "Perceived stress/exhaustion",
+                "mPFC thinning ages faster under stress"
+              ],
+              [
+                "[",
+                "ED women 300",
+                "Structural MRI–LPFC thickness",
+                "Small positive relation: stress ↑ ↔ thicker LPFC; LPFC unrelated to cognitive fatigue",
+                "Perceived stress; cognitive weariness",
+                "LPFC thickness neither mediates nor moderates stress–fatigue link"
+              ],
+              [
+                "[",
+                "Exhaustion women 20 vs. Controls 16",
+                "Structural MRI–Hippocampal volumetry",
+                "No hippocampal change; cognitive deficits linked to blunted ACTH (not cortisol) & ↑ IL-1β",
+                "Burnout",
+                "Personality (↑ Harm avoidance) moderates vulnerability"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 11,
+          "chunk_id": "74572020-86b7-4b1f-80a6-5bca48e28175",
+          "cited_text": "3.4.1. Amygdala: Hypertrophy, Female-Specific Across five independent cohorts, the amygdala is the single most replicated site of structural enlargement. In two Swedish Exhaustion-Syndrome datasets, women showed bilateral expansion of the basolateral and central nuclei, and positive correlations with perceived stress [ 26 , 30 ]. A voxel-based morphometry study of mixed-sex employees likewise reported right-predominant amygdala hypertrophy [ 31 ]. Crucially, none of these studies detected amygdala change in men, and one documented a significant diagnosis × sex interaction [ 30 ], supporting a hormone-modulated vulnerability model."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 12,
+          "chunk_id": "d36f118b-5b59-4cd8-8bbb-8db401319613",
+          "cited_text": "3.5.3. Striato-Frontal Control of Mental Fatigue, Memory, and Reward Smaller caudate and putamen volumes correlated negatively with subjective fatigue in high-fatigue ED patients [ 28 ] and mixed-occupation stress samples [ 29 , 31 ]. In study [ 28 ], mental-fatigue scores mediated the link between caudate size and working-memory accuracy. Longitudinal data showed that caudate volume recovered after multimodal therapy, and this recovery paralleled normalisation of emotion-regulation reflexes, whereas persistent amygdala enlargement accompanied lingering anxiety [ 30 ]. Sex specificity was apparent: striatal shrinkage was strongest in men [ 30 ], whereas amygdala hypertrophy tracked stress only in women [ 26 , 30 ]."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 13,
+          "chunk_id": "3031dd5d-ab5e-4f31-ab6e-513eeef11f28",
+          "cited_text": "4.1. Amygdala Volume, Stress, HPA Imbalance Studies [ 26 , 30 , 31 ] showed increased amygdala volume, which may depend on gender; in women, the amygdala volume was larger. In [ 31 ], the stressed group showed a bilateral amygdala enlargement, with the right side particularly affected. The amygdala, known for its role in processing fear and emotional salience, was positively correlated with perceived stress levels, meaning the higher the stress score, the larger the amygdala. The amygdala sits at the centre of the brain's stress network. Sensory, contextual and pre-frontal inputs converge on the basolateral amygdala (BLA), whose excitatory output drives the central and medial nuclei and, through them, the hypothalamic–pituitary–adrenal (HPA) axis and sympathetic responses that characterise the physiological stress state [ 42 ]. Functional imaging confirms that this circuitry becomes over-reactive in stress-related disorders such as PTSD, anxiety, and depression, and the degree of hyper-activation parallels symptom severity [ 42 ]. Pre-frontal regions usually dampen the amygdala, but chronic stress weakens that top-down control, and females in particular show stronger amygdala-PFC engagement when processing negative cues, highlighting a vital sex difference in the stress network [ 43 ]."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 14,
+          "chunk_id": "8521ad6b-e5f2-41e7-94db-579083776ba2",
+          "cited_text": "3.4.2. Striatum: Caudate and Putamen Atrophy, Male-Biased Reductions in dorsal striatal volume are almost as robust as amygdala enlargement but show the opposite sex gradient. Manual volumetry and VBM revealed bilaterally smaller caudate and putamen in chronically stressed employees [ 29 , 31 ], while in the considerable Exhaustion-Syndrome cohort, caudate shrinkage reached significance only in men [ 30 ]. High mental fatigue in rehabilitation patients was likewise linked to diminished caudate and putamen volumes after controlling for depression [ 28 ]. These convergent findings implicate fronto-striatal circuitry—central to effort–reward calibration—as a structural target of occupational stress, particularly in males."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 15,
+          "chunk_id": "ea8568ae-629a-4240-90e0-8e5ae647cccb",
+          "cited_text": "Manifold-learning gradients further reveal left-hemispheric expansion of functional eccentricity in somatomotor and visual networks; the spatial pattern aligns with cortical expression of genes governing circadian rhythm (positive association) and astrocytic synaptic maintenance (negative), linking connectome distortion to molecular stress pathways [ 41 ]. 3.4. Structural MRI Outcomes The morphometric literature describes a relatively consistent pattern of stress-related change centred on three neuroanatomical axes—(i) limbic hypertrophy of the amygdala, (ii) striatal and prefrontal atrophy, and (iii) selective sex- and time-dependent reversibility—while in striking contrast to trauma research, the hippocampus is largely spared."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 16,
+          "chunk_id": "97106fd0-7d24-4e54-b4a3-3900f0f7cf75",
+          "cited_text": "3.5.2. Limbic Dysregulation of Emotion and Empathy Weakened amygdala–ACC/mPFC coupling predicted larger startle responses and poorer self-rated success when down-regulating negative emotion [ 36 ]. In the ScanSTRESS paradigm, burnout severity did not alter mean response but abolished the normal decline of dorsal-ACC activity over repeated stress blocks-exhausted participants showed a paradoxical escalation [ 8 ]. Empathy data showed the “emotional-dissonance” paradox: nurses with higher exhaustion and depersonalisation but self-declared high empathy exhibited blunted anterior-insula/IFG and TPJ responses to others' pain; the greater the self–other distress gap, the lower the neural response [ 35 ]."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 17,
+          "chunk_id": "60a4f187-6ca1-44e7-9efd-e41db51eeccc",
+          "cited_text": "The lateral prefrontal cortex illustrates a second puzzle: many cohorts report cortical thinning that scales with exhaustion, reinforcing ideas of glutamate-mediated dendritic loss, yet the most significant sample to date shows thicker LPFC in the most stressed individuals, a finding that completely flips the prevailing story. Without quantitative MRI to parse myelin and iron content or MRS to measure neurotransmitters, it is impossible to judge whether “thickening” is genuine growth, reactive gliosis, oedema, or simply registration error. Meanwhile, the striatum—especially the caudate and putamen—oscillates between shrinkage, swelling, or stasis depending on the study, even though every team agrees these nuclei are central to motivation and cognitive control. One plausible explanation is a non-linear trajectory: early burnout might provoke dopaminergic hyperactivity and transient hypertrophy, whereas prolonged exhaustion leads to synaptic pruning and volume loss, but testing that idea requires longitudinal imaging at multiple disease stages, which almost no one has attempted."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 18,
+          "chunk_id": "c75dc80c-562d-43db-9d06-c14660e28f1b",
+          "cited_text": "The gradient-mapping investigation in nurses [ 41 ] spatially matched functional-connectome distortions to cortical gene-expression maps from the Allen Human Brain Atlas. Two gene sets emerged: a PLS + cluster enriched for circadian-rhythm genes whose high expression overlapped somatomotor areas showing eccentricity expansion, and a PLS − cluster enriched for astrocytic synaptic-maintenance genes whose low expression colocalised with connectivity loss. These patterns imply that shift-work-driven circadian disruption and impaired glial support may jointly sculpt burnout-related network re-organisation."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 19,
+          "chunk_id": "f1ce3101-2413-4f47-b6d3-20ecec49f4c5",
+          "cited_text": "4.12. No Changes in the Hippocampus Despite cognitive deficits and HPA abnormalities, hippocampal volumes—including subfields CA1 and CA2/3—did not differ between groups [ 39 ]. This suggests that cognitive dysfunction is likely functional rather than structural in origin, or that hippocampal atrophy has not yet developed in this patient population. 4.13. Connectomic Disintegration in Burnout The whole-brain graph profile seen in burnout [ 40 ]-longer characteristic path length, higher λ, and lower global efficiency-maps onto the “de-integrated” connectome already described in late-life depression, where reduced worldwide efficiency and prolonged path length track the severity of affective and cognitive slowing [ 166 ]. Post-traumatic stress disorder shows a complementary pattern of topological disruption, with altered path length and efficiency that likewise betrays a loss of the normal small-world balance between segregation and integration, underlining that chronic stress states of different origins converge on a common failure of economic information transfer [ 167 ]. Clinically, such global detours help explain why individuals with burnout report thought fatigue and difficulty orchestrating complex tasks: messages must traverse extra relay nodes before pre-frontal hubs can coordinate a response."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 20,
+          "chunk_id": "4d8be196-78ce-42e0-97f5-7177ce1fe040",
+          "cited_text": "7.3. Converging vs. Diverging Structural Markers A decade of burnout MRI has produced a collage of partially overlapping, partially contradictory structural findings. Specific motifs repeat often enough to feel robust-the ventromedial prefrontal cortex almost always turns up thinner, the amygdala usually larger, the caudate frequently smaller, yet when the field tries to stitch these pieces into a single pathophysiological narrative, the seams do not align. Nowhere is this tension more evident than in the hippocampus: classical stress biology predicts atrophy here, but half of the burnout papers detect no volume loss, and several find entirely normal subfields even when emotional exhaustion is severe. Methodological heterogeneity is the obvious suspect-voxel-based morphometry at 1.5 T versus subfield segmentation at 3 T, manual tracing versus automated Bayesian inference, and whole-head versus limbic-restricted masks. Still, even studies that share platforms and pipelines diverge, hinting that biological moderators (sex, duration of stress, sleep debt, inflammatory load) are confounding the picture."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 21,
+          "chunk_id": "aae16bc1-6035-40ce-8567-9883c5e52e5d",
+          "cited_text": "Longitudinal rich-club mapping in nurses shows global loss of connection strength-rich-hub, feeder, and local alike-after burnout emerges, with mid- and long-range edges most affected and a vulnerable sub-network centred on precuneus and basal ganglia that tracks worsening emotional exhaustion [ 33 ]. Both the burnout and control groups exhibited small-world organization for global topology, a balance between local specialization and global integration commonly seen in healthy brain networks. However, participants with burnout showed significantly increased characteristic path length (Lp) and normalized path length (k), along with decreased global efficiency (Eglob), suggesting a disruption in global network integration and a shift toward a more regular (less efficient) brain network structure. At the nodal level, significant differences emerged in regions primarily within the visual network and in the auditory and limbic networks. The burnout group demonstrated increased degree centrality and nodal efficiency in the bilateral cuneus and left superior occipital gyrus, indicating heightened local connectivity in visual areas. Increased betweenness centrality was observed in the right superior temporal gyrus, an auditory region involved in language and stress processing."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 22,
+          "chunk_id": "0c4f7af7-563d-49e1-b995-46ab57e029b2",
+          "cited_text": "3.6. Neuro-Endocrine and Molecular Correlates A complementary thread running through the imaging literature links the observed brain alterations to stress-hormone signalling, immune activation, and transcriptomic signatures, suggesting that burnout's neural footprint is embedded in a broader biological cascade. 3.6.1. HPA-Axis Markers Five studies collected endocrine data in parallel with MRI. The ScanSTRESS paradigm triggered typical salivary-cortisol rises in a large non-clinical burnout sample. Yet, neither the peak nor the recovery slope differed from controls [ 32 ], implying that neural dysregulation can precede frank HPA-axis change. By contrast, women on long-term sick leave showed a flattened diurnal cortisol curve, especially a blunted early-morning drop, without gross hyper- or hypo-cortisolaemia [ 38 ]. More fine-grained pharmacological probes reveal subtler dysfunction: patients with Exhaustion Syndrome exhibited a blunted ACTH surge to CRH but normal dexamethasone suppression and Synacthen responses [ 39 ], pointing to reduced pituitary drive rather than adrenal failure."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 23,
+          "chunk_id": "5a76a3a4-32ed-4181-a30b-7ad9f581d9de",
+          "cited_text": "3.6.2. Immune and Inflammatory Signals Elevated IL-1β and low-grade systemic inflammation characterised the same Exhaustion-Syndrome cohort [ 39 ]. They coincided with smaller prefrontal volumes and poorer visuospatial memory, dovetailing with pre-clinical data in which pro-inflammatory cytokines disrupt synaptic plasticity. Although imaging-wide neuro-immune mapping remains sparse, these findings suggest chronic work stress may engage a cytokine-mediated route to grey-matter loss. 3.6.3. Transcriptomic Alignment"
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 24,
+          "chunk_id": "b84a99d8-e364-4a25-a253-ad672288c06a",
+          "cited_text": "Taken together, these convergent null findings—spanning scanner strengths, segmentation methods, clinical populations, and cross-sectional as well as longitudinal designs—indicate that chronic occupational burnout does not produce the hippocampal atrophy so characteristic of post-traumatic stress disorder or major depression. Burnout's structural signature instead centres on prefrontal, striatal, and (in women) amygdalar circuits, suggesting a pathophysiology that spares medial-temporal integrity. Whether subtler micro-architectural or connectivity changes exist remains an open question for ultra-high-field imaging and diffusion techniques. Still, current morphometric evidence portrays the hippocampus as structurally resilient in prolonged work-related stress."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 25,
+          "chunk_id": "dfcd45b6-9945-4eef-ab24-346f16d15c45",
+          "cited_text": "3.5.4. Network Integrity as a Barometer of Clinical Course In nurses followed for 18 months, the steepest losses in mid- and long-range functional connectivity centred on the precuneus and basal ganglia correlated almost one-to-one with rises in emotional-exhaustion and anxiety [ 33 ]. Whole-brain graph metrics linked higher depression scores with longer characteristic path length and lower global efficiency [ 40 ]. Manifold-learning gradients showed that expansion of functional “eccentricity” in left somatomotor cortex scaled with depersonalisation and emotional exhaustion [ 41 ]."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 26,
+          "chunk_id": "e875b408-0d94-4331-8912-84d8c73451a5",
+          "cited_text": "Early-stage burnout is typically managed by pushing the executive network harder. Internal-medicine residents with higher emotional-exhaustion scores showed larger BOLD responses in the right middle-frontal gyrus and posterior cingulate while answering diagnostic questions, yet achieved no accuracy gain [ 25 ]. Paediatric residents displayed a linear rise in right-DLPFC activation during Stroop conflict as the joint emotional-exhaustion + depersonalisation score increased; the strongest signal was coupled with the slowest responses, revealing neural inefficiency [ 37 ]. By contrast, women on long-term sick leave for exhaustion recruited left ventro-/dorsolateral PFC less during a 2-back task, and lower activation predicted slower reactions, indicating under-mobilisation once burnout becomes chronic [ 38 ]."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 27,
+          "chunk_id": "c56bbb38-d40f-4754-8096-66574f64371e",
+          "cited_text": "4. Discussion Burnout is a condition characterized by decreased productivity, depressed mood, increased stress, cynicism, and many other unpleasant symptoms. This complex kaleidoscope of symptoms rightly raises the suspicion that individuals with burnout have altered brain function, and perhaps even structure. Medicine and neuroscience utilize advanced tools such as magnetic resonance imaging (MRI) to study the brain in various contexts. This study aimed to identify and analyze all MRI studies to assess individuals with burnout."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 28,
+          "chunk_id": "641b38cb-7f36-4f18-b621-aee7159bb9ea",
+          "cited_text": "A general review of the studies reveals several facts. First, 17 studies demonstrate that burnout is attracting the scientific community's attention, which is not afraid of bearing the economic costs of studying a condition not recognized as a disease in disease classifications. The number of studies allowed for collecting a total group of over 1000 patients with burnout, a significant number that allows for the formulation of reliable conclusions and observations. Second, the studies do not focus solely on neuroimaging measurements but utilize neurochemical, cardiac, and other measures. This approach allows for obtaining more comprehensive health data on participants and correlating them with brain scan results. Third, and most importantly, the brain of a person with burnout differs significantly from that of a healthy person, both functionally and structurally. These differences are discussed in greater detail in the following sections, and mechanistic explanations for the pathophysiology of burnout are provided. Evidence from neuroimaging studies, a robust form of collecting data on brain function, provides evidence that burnout is characterized by cortical and subcortical brain dysfunction. It should finally be recognized as a disease and adequately funded for its research, diagnosis, treatment, and prevention. Below, we discuss the findings from MRI studies, attempting to elucidate the pathophysiological mechanisms and place the results in a broader clinical context."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 29,
+          "chunk_id": "ef69dbc6-46ea-43c6-bace-58971a1f5721",
+          "cited_text": "<cited_table>",
+          "cited_table": {
+            "num_columns": 6,
+            "rows": [
+              [
+                "Functional MRI",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "[",
+                "Burnout 55 vs. Healthy 61",
+                "Task-fMRI–ScanSTRESS",
+                "No mean activation differences; dACC: BO ↑, HC ↓ across time (exposure-time effect)",
+                "Burnout severity",
+                "dACC “neuro-inflexibility” may precede clinical burnout"
+              ],
+              [
+                "[",
+                "Physicians: Residents (10) vs. Faculty (17)",
+                "Task-fMRI–clinical reasoning (answer → read; reflect → read)",
+                "- ↑ Right MFG (BA 6) & PCC (BA 31) during answering - ↓ Bilateral Precuneus (BA 7) & Right DLPFC (BA 9) during reflecting",
+                "Emotional exhaustion ↑ activity; depersonalization ↓ activity",
+                "Effects only in residents → greater cognitive load & inefficiency"
+              ],
+              [
+                "[",
+                "Nurses (♀) 39 baseline → follow-up",
+                "Longitudinal rs-fMRI",
+                "Post-burnout: ↓ Rich-club, Feeder, Local connectivity (esp. mid/long range); weakened precuneus–basal-ganglia links",
+                "Emotional exhaustion; anxiety",
+                "Connectivity decline tracks symptom progression"
+              ],
+              [
+                "[",
+                "Nurses 25",
+                "Task-fMRI–Empathy for pain",
+                "Higher burnout → ↓ AI/IFG & TPJ activation to pain",
+                "Emotional exhaustion, depersonalization",
+                "Supports emotional-dissonance (not compassion-fatigue) model"
+              ],
+              [
+                "[",
+                "Work-stress 40 vs. Controls 70",
+                "rs-fMRI + EMG",
+                "Burnout: weaker amygdala → mPFC/dlPFC connectivity; stronger amygdala → Insula/Cerebellum; impaired down-regulation of negative affect",
+                "MBI-GS",
+                "Connectivity with ACC predicts emotion-regulation success"
+              ],
+              [
+                "[",
+                "Pediatric residents 28",
+                "Task-fMRI–Stroop",
+                "Burnout ↑ → ↑ Right MFG/DLPFC activation (incongruent > congruent)",
+                "EE + DP composite",
+                "Indicates reduced cognitive efficiency under burnout"
+              ],
+              [
+                "[",
+                "Women: LTSL 10 vs. MDD 10 vs. Controls 10",
+                "Task-fMRI–2-back & CVMT",
+                "LTSL group: hypoactivation in Left VLPFC & Right DLPFC (2-back); flattened diurnal cortisol",
+                "Work-stress burnout",
+                "Distinct from MDD despite similar symptoms"
+              ],
+              [
+                "[",
+                "Burnout 32 vs. Controls 30",
+                "rs-fMRI + Graph theory",
+                "Burnout: ↑ Path length, ↓ Global efficiency; nodal ↑ Cuneus/Occipital, ↓ ACC centrality; ↓ Effective connectivity visual → Right Hippocampus",
+                "Full MBI",
+                "Suggests impaired global integration & sensory-memory loops"
+              ],
+              [
+                "[",
+                "Female nurses 33 vs. 32",
+                "rs-fMRI + Gradient mapping + Transcriptomics",
+                "Burnout: distorted functional gradients (↑ eccentricity) in somatomotor & visual networks; linked to genes for circadian rhythm (↑) & synaptic function (↓)",
+                "EE & DP severity",
+                "Connectome changes map onto cell-type-specific gene sets"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 30,
+          "chunk_id": "7f771ab6-bafd-4763-8703-58d97e415567",
+          "cited_text": "No significant group differences in cortisol levels were observed at any of the seven sampling points throughout the day. This supports conflicting findings about cortisol in burnout and suggests that neural markers might be more sensitive indicators of stress-related dysfunction. The findings indicate a functional disconnection in emotion-regulating circuits in individuals suffering from long-term work-related stress, especially affecting the amygdala's regulatory coupling with the mPFC and ACC [ 128 ]. The strengthened connectivity with the insula and cerebellum may represent compensatory or maladaptive mechanisms. Notably, the cerebellum, typically involved in motor functions [ 152 ], is also implicated in emotional and stress processing [ 153 , 154 , 155 ] and may play a role in HPA axis regulation via its connections with the hypothalamus [ 156 , 157 ]. The study concludes that burnout is characterized by a specific impairment in down-regulating negative emotions, not a general inability to regulate emotions. This dysfunction may increase vulnerability to depressive symptoms and explain the comorbidity between chronic stress and mood disorders."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 31,
+          "chunk_id": "2878cb18-635f-48b1-a3a5-62eb5c96976f",
+          "cited_text": "Gradient-linked genes that were down-regulated (PLS − ) are enriched for synaptic vesicle trafficking, GABA/glutamate release machinery, and metal-ion binding. A growing body of work indicates that chronic psychosocial or restraint stress in rodents drives an excitatory/inhibitory (E/I) shift and pre-synaptic vesicle depletion, partly via zinc and copper dys-homeostasis in corticolimbic synapses [ 178 , 179 ]. Parallel human data show that iron, manganese, and copper imbalance potentiate oxidative stress and neurotransmission failure across neuropsychiatric spectra, including depression and neurodegenerative disorders [ 180 , 181 ]. Thus, the PLS − signal in burnout likely captures a broader “metallomic-synaptic” axis of vulnerability that could be tractable with nutritional or chelation strategies under investigation in mood and neurodegenerative trials."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 32,
+          "chunk_id": "23f96438-f557-47ba-96bd-935989e0b249",
+          "cited_text": "7. Open Questions 7.1. Causality and Temporal Dynamics Single-scan, cross-sectional snapshots still dominate the neuroimaging literature on burnout. Those slices of time can reveal associations—a thinner ventromedial prefrontal cortex (vmPFC) here, an enlarged amygdala there—but they leave the field guessing about the proper direction of influence. Does chronic overload sculpt the brain, or do pre-existing neural traits predispose someone to buckle under pressure? At present, the answer is opaque because almost every dataset enrolls people after exhaustion is already entrenched."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 33,
+          "chunk_id": "b822d6f4-a3a0-4a48-84c5-bea7165744bc",
+          "cited_text": "Finally, temporal dynamics matter for prediction. Cross-sectional correlates seldom translate into actionable risk scores, but slopes and inflection points might. A nurse whose rich-club efficiency drops 5% in three months could be flagged for early intervention long before self-reported exhaustion peaks. Achieving that vision will require federated, multi-center consortia using harmonized pipelines and Bayesian growth-curve modelling to distinguish signal from site noise. In short, until neuroimaging moves from static portraits to cinematic storytelling—capturing brains before, during, and after burnout—causal claims will remain tentative, and prevention strategies will continue to fly blind."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 34,
+          "chunk_id": "626d5a6c-2b15-4913-a098-0049fd0ef4d5",
+          "cited_text": "Long-lasting stress reshapes the amygdala at every biological level. In animal models, repeated restraint, immobilisation, or social defeat triggers exuberant dendritic growth and persistent spine addition in BLA principal neurons, whereas hippocampal and medial-prefrontal neurons simultaneously retract [ 44 ]. These structural changes are accompanied by a shift in synaptic balance: glutamatergic drive onto BLA cells increases. At the same time, GABAergic tone falls, creating a chronic excitation–inhibition imbalance that leaves the network hypersensitive to subsequent threats. Sustained glucocorticoid exposure is a key trigger. Activating glucocorticoid receptors in the amygdala upregulates corticotropin-releasing factor, disrupts GABA signalling, and further potentiates HPA output, establishing a feed-forward loop between the amygdala and endocrine stress system [ 45 ]. Many studies have shown that people with burnout have an HPA imbalance and elevated cortisol levels [ 46 , 47 , 48 , 49 , 50 , 51 , 52 , 53 , 54 , 55 , 56 , 57 , 58 ]. Parallel neuro-immune changes-microglial activation and pro-inflammatory cytokines-reinforce excitatory synaptic scaling and may contribute additional volume to the tissue [ 59 ]. Neuroinflammation has also been demonstrated in burnout [ 60 , 61 , 62 ]."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 35,
+          "chunk_id": "de79f33e-2980-451c-a3ad-7338b43ff8bd",
+          "cited_text": "4.3. Volumes of vmPFC, Insula, and Thalamus The study [ 27 ] showed a decrease in the ventromedial prefrontal cortex (vmPFC) volume. Chronic occupational burnout can be thought of as a slow-motion stress experiment run on the human brain daily. The first domino to fall is neuroendocrine: repeated feelings of demand outstripping control keep the hypothalamic-pituitary-adrenal axis humming, bathing the cortex in glucocorticoids and catecholamines. In pyramidal neurons of the vmPFC and dorsolateral middle frontal gyrus, high corticosterone and noradrenergic drive open calcium- and cAMP-gated potassium channels that silence synapses; with chronic exposure, the same signalling cascade prunes dendritic spines, shrinks apical arbors and ultimately erodes regional gray-matter volume-changes documented in both rodent stress models and human neuroimaging [ 81 , 82 ]. The voxel-based morphometry study shows exactly this footprint: higher emotional-exhaustion scores track linearly with smaller vmPFC volumes, and an exploratory threshold reveals parallel loss in the left middle frontal gyrus, confirming that structural attrition progresses along the prefrontal control hierarchy."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 36,
+          "chunk_id": "d8818c43-449c-4c85-a119-ca00b46bef6e",
+          "cited_text": "These mechanisms explain why magnetic-resonance studies of occupational burnout—essentially a model of chronic, uncontrollable psychosocial stress—reveal larger total amygdala volumes that correlate with higher exhaustion and perceived-stress scores. Dendritic hypertrophy, ongoing synaptogenesis, and glial swelling collectively enlarge grey-matter volume [ 63 ], while persistent hyper-excitability locks the network into an energy-demanding state that sustains negative affect and vigilance [ 59 ]. Sex hormones modulate this plasticity: oestrogen and progesterone both amplify brain-derived neurotrophic factor–dependent spine formation [ 64 , 65 , 66 ], and women exhibit more vigorous stress-evoked amygdala activity than men [ 67 ], providing a plausible substrate for the more pronounced volumetric increase reported in female burnout sufferers. An enlarged, hyper-responsive amygdala has several clinical consequences. Sending stronger excitatory projections to the paraventricular hypothals prolongs cortisol release, delaying physiological recovery from daily hassles. Within cognitive–emotional circuits, the same hyperactivity biases attention towards threat, impairs executive control, and accelerates the spiral of fatigue, cynicism, and inefficacy that defines burnout. The sex-specific structural differences identified in the amygdala have direct behavioral and clinical correlates. This pattern may help explain epidemiological data showing higher burnout prevalence and stress-related affective symptoms in female healthcare professionals [ 68 , 69 , 70 ]."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 37,
+          "chunk_id": "04161e5d-f92e-4d5b-b288-811d65af9f65",
+          "cited_text": "A second, complementary pathway runs through the anterior insula. This cortex integrates interoceptive signals with social-emotional context, generating the visceral “feel” of another person's state [ 91 , 92 , 93 ]. The study [ 27 ] results link higher exhaustion scores to reduced left-insula volume. Mechanistically, the insula is rich in interleukin receptors and microglia [ 94 , 95 ]; chronic allostatic load upregulates inflammatory cascades here, accelerating synaptic stripping as much as it does in systemic inflammatory pain disorders [ 96 ]. When the insula's granular layers lose cells and connections, clinicians report exactly what the MRI predicts: dulled interoception (skipped meals and unnoticed tachycardia) and a colder empathic stance toward patients."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 38,
+          "chunk_id": "85a7706d-e835-46a4-9259-b3f6642833ff",
+          "cited_text": "The third node, the thalamus, acts as the brain's sensory relay and arousal modulator. Elevated depersonalization on the Maslach inventory correlates with smaller left thalamic volume in the dataset, echoing rodent work in which a single-prolonged stress paradigm produces bilateral thalamic atrophy accompanied by microglial activation [ 97 ]. The vmPFC, insula, and thalamus are densely interconnected hubs within cortico–subcortical control networks, linked by long-range white-matter pathways that integrate salience detection, interoceptive awareness, and executive regulation [ 98 , 99 ]. The thalamus is a master regulator of cortical communication, modulating activity within and between large-scale networks [ 100 ]. In contrast, the insula relays viscerosensory input from thalamic nuclei to prefrontal regions, enabling adaptive switching between internal and external task demands [ 99 ]. Disruption of this “regulatory triangle” will likely impair global network efficiency and top-down control. In burnout, such disconnection is mirrored by reductions in frontal and midline alpha-band coherence on EEG—a rhythm strongly implicated in attentional gating and working-memory maintenance [ 90 , 101 ]. This loss of synchronized alpha activity is associated with slower decision-making, reduced cognitive flexibility, and the working-memory lapses and decision fatigue that can precipitate prolonged occupational disengagement and sick leave."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 39,
+          "chunk_id": "c460ef6e-2af9-44d8-94ea-ade77854a005",
+          "cited_text": "A second, complementary mechanism is stress-related neuroinflammation. Chronic psychological stress is now known to upregulate peripheral and central cytokines (e.g., IL-6, TNF-α); these cytokines cross or compromise the blood–brain barrier, alter glial regulation of glutamate, and further disrupt prefrontal signal-to-noise ratios [ 160 ]. In practical terms, an inflamed, catecholamine-saturated DLPFC resembles a “noisy” control tower: it can still direct traffic but with slower, more error-prone guidance."
+        },
+        {
+          "source_id": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+          "citation_number": 40,
+          "chunk_id": "1a012e4a-e8bc-4303-ba47-75db847c0912",
+          "cited_text": "Taking burnout imaging from bench to bedside will demand prospective prediction models, phenotype-guided treatment algorithms, real-time monitoring platforms, and biomarker-anchored trials—all built on large, harmonised datasets and tested in pragmatic, frontline settings. Only then will the elegant maps of exhausted brains translate into fewer exhausted people. 8. Conclusions The 17 MRI studies synthesised in this mechanistic review converge on a coherent neural signature of occupational burnout. Structurally, chronic work stress enlarges the amygdala—predominantly in women—and erodes striatal (caudate/putamen) and prefrontal grey matter, particularly in men; the hippocampus, by contrast, remains strikingly intact. Functionally, the brain responds to the loss of long-range “rich-club” highways by driving executive hubs harder, producing the well-documented mix of frontal hyper-activation, limbic dys-regulation, and global network inefficiency that underlies fatigue, emotional volatility, and decision-making lapses at the bedside or workstation."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "10",
+    "autor": "Coelho et al. (2023)",
+    "uuid": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "categoria_risco": "causalidade_simples",
+    "afirmacao_relatorio": "O relatório afirma na Seção 5.1 que 'Poor sleep health (RU-SATED) is strongly associated with emotional exhaustion even in healthcare workers without anxiety or depression (adjusted OR = 2.50 for good sleep health protecting against EE) (10)' e na Seção 7.2 classifica como 'Strong evidence' o 'protective effect of good sleep health against emotional exhaustion (10)'.",
+    "titulo_manifesto": "Emotional Exhaustion, a Proxy for Burnout, Is Associated with Sleep Health in French Healthcare Workers without Anxiety or Depressive Symptoms: A Cross-Sectional Study - PMC",
+    "pergunta": "O relatório afirma 'adjusted OR = 2.50 for good sleep health protecting against EE' e fala em 'protective effect' com 'Strong evidence'. No artigo, o adjusted OR = 2.50 refere-se a boa saúde do sono protegendo contra exaustão emocional ou a má saúde do sono aumentando a chance de exaustão emocional (ou vice-versa)? Além disso, o estudo é estritamente transversal (sem teste longitudinal ou de intervenção que sustente efeito protetor causal)?",
+    "resposta": "### (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho\n\n* **Desenho:** Estudo observacional **transversal** (*cross-sectional*) por questionário online, conduzido entre junho e outubro de 2020 (após o primeiro *lockdown* da COVID-19 na França, de 17 de março a 11 de maio de 2020), sem acompanhamento longitudinal nem grupo de intervenção [1-3].\n* **Espécie e Amostra (\\\\(N\\\\)):** Humanos — **1.069 profissionais de saúde** (*healthcare workers*, HCWs) do Hospital Universitário de Bordeaux, França (taxa de resposta de 13,0% dos 8.211 elegíveis; idade média de \\\\(39,2 \\pm 11,3\\\\) anos; 900 [84,2%] mulheres; 866 [81,0%] enfermeiros e 203 [19,0%] médicos) [3-5].\n* **Variáveis medidas:**\n  * *Variável explicativa principal:* Saúde do sono pela escala francesa **RU-SATED v2.0** (escore de 0 a 12; dicotomizado na mediana em boa saúde do sono \\\\(> 8\\\\)), abrangendo 6 dimensões (*Regularity, Satisfaction, Alertness, Timing, Efficiency, Duration*) [1, 6].\n  * *Variável dependente:* **Ausência de exaustão emocional (EE)** (usada como *proxy* de burnout geral), medida pelo item único do *Maslach Burnout Inventory* (\"*I feel burned out from my work*\"; presença definida como frequência \\\\(\\ge\\\\) \"uma vez por semana\") [7, 8].\n  * *Estratificação e covariáveis:* Sintomas de ansiedade e depressão (PHQ-4, ponto de corte \\\\(\\ge 3\\\\)), idade, sexo, categoria profissional, status socioeconômico percebido, esquema de trabalho (fixo ou em turnos), trabalho noturno, teletrabalho, atuação em unidade COVID-19 e saúde autopercebida [3, 8-10].\n* **Números exatos e direção dos efeitos (modelo modelou boa saúde do sono \\\\(\\rightarrow\\\\) ausência de EE, com OR \\\\(> 1\\\\) para facilitar a interpretação) [8]:**\n  * *Prevalências:* 474 (44,3%) apresentaram boa saúde do sono (média RU-SATED \\\\(7,9 \\pm 2,4\\\\)) e 143 (13,4%) relataram EE (38 [8,0%] entre os com boa saúde do sono vs. 105 [17,6%] entre os com má saúde do sono) [1, 5, 11, 12].\n  * *Efeitos significativos:*\n    * Boa saúde do sono associou-se a menor chance de EE (isto é, maior chance de ausência de EE) na análise bruta (\\\\(\\text{OR} = 2,46\\\\) [IC 95%: \\\\(1,66\\text{–}3,64\\\\)], \\\\(p < 0,001\\\\)) e na análise **ajustada** (**\\\\(\\text{OR} = 2,50\\\\)** [IC 95%: \\\\(1,61\\text{–}3,88\\\\)], \\\\(p < 0,001\\\\)) [12].\n    * Na análise de sensibilidade contínua, o escore RU-SATED correlacionou-se inversamente com a EE (\\\\(\\beta = -0,12\\\\) [\\\\(-0,16; -0,08\\\\)], \\\\(p < 0,001\\\\)) [12].\n    * Nas análises estratificadas ajustadas, a associação manteve-se significativa em profissionais **sem** sintomas de ansiedade (\\\\(n = 685\\\\); \\\\(\\text{OR} = 2,66\\\\) [\\\\(1,20\\text{–}5,89\\\\)], \\\\(p = 0,014\\\\)) e **sem** sintomas depressivos (\\\\(n = 902\\\\); \\\\(\\text{OR} = 2,56\\\\) [\\\\(1,47\\text{–}4,46\\\\)], \\\\(p < 0,001\\\\)), bem como ao incluir ansiedade, depressão e seu termo de interação como covariáveis (\\\\(\\text{OR} = 2,35\\\\) [\\\\(1,10\\text{–}5,04\\\\)], \\\\(p = 0,028\\\\)) [13].\n    * Entre as dimensões individuais (ajustadas), apenas **Satisfação** (menor chance de EE em \\\\(\\sim 2\\text{x}\\\\) para *às vezes* e \\\\(\\ge 5\\text{x}\\\\) para *geralmente/sempre* satisfeitos) e **Alerta** (menor chance de EE em \\\\(\\sim 2\\text{x}\\\\) para *geralmente/sempre* alertas) foram significativas na amostra total; em análise *post hoc*, **Regularidade** associou-se a burnout entre trabalhadores noturnos (\\\\(n = 199\\\\)) [14-16].\n    * Sexo masculino, categoria de enfermeiro (vs. médico) e status socioeconômico confortável (vs. difícil) tiveram menor chance de EE no modelo ajustado [12].\n  * *Efeitos não significativos:*\n    * Associação não significativa nos subgrupos **com** sintomas de ansiedade (\\\\(n = 384\\\\); \\\\(\\text{OR} = 1,52\\\\) [\\\\(0,83\\text{–}2,77\\\\)], \\\\(p = 0,166\\\\)) e **com** sintomas depressivos (\\\\(n = 167\\\\); \\\\(\\text{OR} = 1,24\\\\) [\\\\(0,50\\text{–}3,12\\\\)], \\\\(p = 0,641\\\\)) [13].\n    * Trabalho em turnos e trabalho noturno nos modelos multivariados para EE, além das outras quatro dimensões do RU-SATED (*Regularity, Timing, Efficiency, Duration*) na análise ajustada principal [12, 14].\n* **Causalidade vs. Associação:** Houve **apenas associação transversal**; os autores afirmam explicitamente que nenhuma inferência causal pode ser feita devido ao desenho transversal e que estudos longitudinais são necessários [1, 17, 18].\n* **Termos e testes específicos auditados:**\n  * Uso das expressões literais *\"protective effect\"* e *\"Strong evidence\"*: **NÃO CONSTA NA FONTE**.\n  * Teste longitudinal ou de intervenção neste estudo: **NÃO CONSTA NA FONTE**.\n\n---\n\n### (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão\n\n* Definição tridimensional de burnout (Maslach et al., 1996) e sua associação com mortalidade, morbidade cardiometabólica, depressão, suicídio e comprometimento cognitivo [19].\n* Prevalências globais de burnout em médicos (6,0%) e enfermeiros (11,2%) e aumento de exaustão, insônia, ansiedade e depressão durante a pandemia de COVID-19 [19, 20].\n* Arcabouço teórico da saúde do sono como dimensão positiva e modificável (Buysse, 2014), validações da escala RU-SATED/SATED e associações prévias com risco cardiometabólico, acidentes automobilísticos, mortalidade em homens e depressão incidente em mulheres [16, 20, 21].\n* Resultados prévios sobre interação entre sono, saúde mental e EE em bombeiros (\\\\(n = 6.307\\\\)) ou variabilidade da frequência cardíaca em adultos (\\\\(n = 84\\\\)) [20].\n* Modelo demanda-controle (Karasek) e eficácia variável de intervenções comportamentais no sono conforme a dimensão-alvo (Albakri et al., 2021) [16, 21].\n\n---\n\n### (C) VEREDITO PADRONIZADO\n\n**Parcial** — O artigo confirma o \\\\(\\text{OR ajustado} = 2,50\\\\) (\\\\(1,61\\text{–}3,88\\\\)) para a associação entre boa saúde do sono e a ausência de exaustão emocional (menor chance de EE, e não má saúde do sono aumentando a EE), porém trata-se de estudo estritamente transversal que proíbe inferência causal e não emprega os termos *\"protective effect\"* nem *\"Strong evidence\"* [8, 12, 17].\n\n---\n\n🔍 Posso auditar outra referência do relatório usando o mesmo protocolo se você quiser verificar os demais números ou afirmações.",
+    "raw": {
+      "answer": "### (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho\n\n* **Desenho:** Estudo observacional **transversal** (*cross-sectional*) por questionário online, conduzido entre junho e outubro de 2020 (após o primeiro *lockdown* da COVID-19 na França, de 17 de março a 11 de maio de 2020), sem acompanhamento longitudinal nem grupo de intervenção [1-3].\n* **Espécie e Amostra (\\\\(N\\\\)):** Humanos — **1.069 profissionais de saúde** (*healthcare workers*, HCWs) do Hospital Universitário de Bordeaux, França (taxa de resposta de 13,0% dos 8.211 elegíveis; idade média de \\\\(39,2 \\pm 11,3\\\\) anos; 900 [84,2%] mulheres; 866 [81,0%] enfermeiros e 203 [19,0%] médicos) [3-5].\n* **Variáveis medidas:**\n  * *Variável explicativa principal:* Saúde do sono pela escala francesa **RU-SATED v2.0** (escore de 0 a 12; dicotomizado na mediana em boa saúde do sono \\\\(> 8\\\\)), abrangendo 6 dimensões (*Regularity, Satisfaction, Alertness, Timing, Efficiency, Duration*) [1, 6].\n  * *Variável dependente:* **Ausência de exaustão emocional (EE)** (usada como *proxy* de burnout geral), medida pelo item único do *Maslach Burnout Inventory* (\"*I feel burned out from my work*\"; presença definida como frequência \\\\(\\ge\\\\) \"uma vez por semana\") [7, 8].\n  * *Estratificação e covariáveis:* Sintomas de ansiedade e depressão (PHQ-4, ponto de corte \\\\(\\ge 3\\\\)), idade, sexo, categoria profissional, status socioeconômico percebido, esquema de trabalho (fixo ou em turnos), trabalho noturno, teletrabalho, atuação em unidade COVID-19 e saúde autopercebida [3, 8-10].\n* **Números exatos e direção dos efeitos (modelo modelou boa saúde do sono \\\\(\\rightarrow\\\\) ausência de EE, com OR \\\\(> 1\\\\) para facilitar a interpretação) [8]:**\n  * *Prevalências:* 474 (44,3%) apresentaram boa saúde do sono (média RU-SATED \\\\(7,9 \\pm 2,4\\\\)) e 143 (13,4%) relataram EE (38 [8,0%] entre os com boa saúde do sono vs. 105 [17,6%] entre os com má saúde do sono) [1, 5, 11, 12].\n  * *Efeitos significativos:*\n    * Boa saúde do sono associou-se a menor chance de EE (isto é, maior chance de ausência de EE) na análise bruta (\\\\(\\text{OR} = 2,46\\\\) [IC 95%: \\\\(1,66\\text{–}3,64\\\\)], \\\\(p < 0,001\\\\)) e na análise **ajustada** (**\\\\(\\text{OR} = 2,50\\\\)** [IC 95%: \\\\(1,61\\text{–}3,88\\\\)], \\\\(p < 0,001\\\\)) [12].\n    * Na análise de sensibilidade contínua, o escore RU-SATED correlacionou-se inversamente com a EE (\\\\(\\beta = -0,12\\\\) [\\\\(-0,16; -0,08\\\\)], \\\\(p < 0,001\\\\)) [12].\n    * Nas análises estratificadas ajustadas, a associação manteve-se significativa em profissionais **sem** sintomas de ansiedade (\\\\(n = 685\\\\); \\\\(\\text{OR} = 2,66\\\\) [\\\\(1,20\\text{–}5,89\\\\)], \\\\(p = 0,014\\\\)) e **sem** sintomas depressivos (\\\\(n = 902\\\\); \\\\(\\text{OR} = 2,56\\\\) [\\\\(1,47\\text{–}4,46\\\\)], \\\\(p < 0,001\\\\)), bem como ao incluir ansiedade, depressão e seu termo de interação como covariáveis (\\\\(\\text{OR} = 2,35\\\\) [\\\\(1,10\\text{–}5,04\\\\)], \\\\(p = 0,028\\\\)) [13].\n    * Entre as dimensões individuais (ajustadas), apenas **Satisfação** (menor chance de EE em \\\\(\\sim 2\\text{x}\\\\) para *às vezes* e \\\\(\\ge 5\\text{x}\\\\) para *geralmente/sempre* satisfeitos) e **Alerta** (menor chance de EE em \\\\(\\sim 2\\text{x}\\\\) para *geralmente/sempre* alertas) foram significativas na amostra total; em análise *post hoc*, **Regularidade** associou-se a burnout entre trabalhadores noturnos (\\\\(n = 199\\\\)) [14-16].\n    * Sexo masculino, categoria de enfermeiro (vs. médico) e status socioeconômico confortável (vs. difícil) tiveram menor chance de EE no modelo ajustado [12].\n  * *Efeitos não significativos:*\n    * Associação não significativa nos subgrupos **com** sintomas de ansiedade (\\\\(n = 384\\\\); \\\\(\\text{OR} = 1,52\\\\) [\\\\(0,83\\text{–}2,77\\\\)], \\\\(p = 0,166\\\\)) e **com** sintomas depressivos (\\\\(n = 167\\\\); \\\\(\\text{OR} = 1,24\\\\) [\\\\(0,50\\text{–}3,12\\\\)], \\\\(p = 0,641\\\\)) [13].\n    * Trabalho em turnos e trabalho noturno nos modelos multivariados para EE, além das outras quatro dimensões do RU-SATED (*Regularity, Timing, Efficiency, Duration*) na análise ajustada principal [12, 14].\n* **Causalidade vs. Associação:** Houve **apenas associação transversal**; os autores afirmam explicitamente que nenhuma inferência causal pode ser feita devido ao desenho transversal e que estudos longitudinais são necessários [1, 17, 18].\n* **Termos e testes específicos auditados:**\n  * Uso das expressões literais *\"protective effect\"* e *\"Strong evidence\"*: **NÃO CONSTA NA FONTE**.\n  * Teste longitudinal ou de intervenção neste estudo: **NÃO CONSTA NA FONTE**.\n\n---\n\n### (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão\n\n* Definição tridimensional de burnout (Maslach et al., 1996) e sua associação com mortalidade, morbidade cardiometabólica, depressão, suicídio e comprometimento cognitivo [19].\n* Prevalências globais de burnout em médicos (6,0%) e enfermeiros (11,2%) e aumento de exaustão, insônia, ansiedade e depressão durante a pandemia de COVID-19 [19, 20].\n* Arcabouço teórico da saúde do sono como dimensão positiva e modificável (Buysse, 2014), validações da escala RU-SATED/SATED e associações prévias com risco cardiometabólico, acidentes automobilísticos, mortalidade em homens e depressão incidente em mulheres [16, 20, 21].\n* Resultados prévios sobre interação entre sono, saúde mental e EE em bombeiros (\\\\(n = 6.307\\\\)) ou variabilidade da frequência cardíaca em adultos (\\\\(n = 84\\\\)) [20].\n* Modelo demanda-controle (Karasek) e eficácia variável de intervenções comportamentais no sono conforme a dimensão-alvo (Albakri et al., 2021) [16, 21].\n\n---\n\n### (C) VEREDITO PADRONIZADO\n\n**Parcial** — O artigo confirma o \\\\(\\text{OR ajustado} = 2,50\\\\) (\\\\(1,61\\text{–}3,88\\\\)) para a associação entre boa saúde do sono e a ausência de exaustão emocional (menor chance de EE, e não má saúde do sono aumentando a EE), porém trata-se de estudo estritamente transversal que proíbe inferência causal e não emprega os termos *\"protective effect\"* nem *\"Strong evidence\"* [8, 12, 17].\n\n---\n\n🔍 Posso auditar outra referência do relatório usando o mesmo protocolo se você quiser verificar os demais números ou afirmações.",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nO relatório afirma 'adjusted OR = 2.50 for good sleep health protecting against EE' e fala em 'protective effect' com 'Strong evidence'. No artigo, o adjusted OR = 2.50 refere-se a boa saúde do sono protegendo contra exaustão emocional ou a má saúde do sono aumentando a chance de exaustão emocional (ou vice-versa)? Além disso, o estudo é estritamente transversal (sem teste longitudinal ou de intervenção que sustente efeito protetor causal)?",
+      "conversation_id": "0f52fab8-a214-455e-8db0-489c9b6877d7",
+      "sources_used": [
+        "38b234a9-6ad4-4fa8-92a1-5aaef58e8739"
+      ],
+      "citations": {
+        "1": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "2": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "3": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "4": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "5": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "6": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "7": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "8": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "9": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "10": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "11": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "12": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "13": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "14": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "15": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "16": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "17": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "18": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "19": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "20": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+        "21": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739"
+      },
+      "references": [
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 1,
+          "chunk_id": "53530f75-41ca-4423-ad4d-1e30ee6fbe96",
+          "cited_text": "PMC Copyright notice PMCID: PMC10004252 PMID: 36902682 Abstract Burnout is frequent among healthcare workers, and sleep problems are suspected risk factors. The sleep health framework provides a new approach to the promotion of sleep as a health benefit. The aim of this study was to assess good sleep health in a large sample of healthcare workers and to investigate its relationship with the absence of burnout among healthcare workers while considering anxiety and depressive symptoms. A cross-sectional Internet-based survey of French healthcare workers was conducted in summer 2020, at the end of the first COVID-19 lockdown in France (March to May 2020). Sleep health was assessed using the RU-SATED v2.0 scale (RegUlarity, Satisfaction, Alertness, Timing, Efficiency, Duration). Emotional exhaustion was used as a proxy for overall burnout. Of 1069 participating French healthcare workers, 474 (44.3%) reported good sleep health (RU-SATED > 8) and 143 (13.4%) reported emotional exhaustion. Males and nurses had a lower likelihood of emotional exhaustion than females and physicians, respectively. Good sleep health was associated with a 2.5-fold lower likelihood of emotional exhaustion and associations persisted among healthcare workers without significant anxiety and depressive symptoms. Longitudinal studies are needed to explore the preventive role of sleep health promotion in terms of the reduction in burnout risk."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 2,
+          "chunk_id": "7c78d838-bac4-4f3f-9114-63398f8387b2",
+          "cited_text": "Thus, we used the RU-SATED questionnaire to (1) assess sleep health in a large population of HCWs (physicians and nurses) in a French public hospital at the end of the first COVID-19 lockdown (17 March–11 May 2020) and (2) investigate the relationship between the RU-SATED score and burnout. We hypothesized that good sleep health would be associated with a lesser likelihood of burnout. We also determined the consistency of the results among the six sleep health dimensions and evaluated the roles of anxiety and depressive symptoms in any such association."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 3,
+          "chunk_id": "0f6b6034-88bd-4c22-9893-e757359bcac0",
+          "cited_text": "2. Materials and Methods This observational cross-sectional study was conducted from June to October 2020. The 8211 HCWs in Bordeaux University Hospital were asked to complete an Internet-based questionnaire. They were informed of the research objective (i.e., to evaluate sleep health). The STROBE (Strengthening the Reporting of Observational Studies in Epidemiology) statement was used to report this study [ 28 ]. The following sociodemographic data were collected: age, sex (male, female), job category (physician, nurse), and perceived socioeconomic status (comfortable, adequate, difficult)."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 4,
+          "chunk_id": "51b11f3b-0d8d-4ca8-9589-0f7eb7c79219",
+          "cited_text": "To determine the consistency of associations among the six sleep health dimensions, we performed a secondary analysis of the association between each dimension and the absence of EE. For all tests, the accepted significance level was 5%. The data analyses were conducted using R v. 4.1.2. 3. Results 3.1. Characteristics of the Study Population The sample comprised 1069 HCWs, or 13.0% of the 8211 HCWs at Bordeaux University Hospital. The mean age was 39.2 ± 11.3 years, 900 (84.2%) participants were female, and 866 (81.0%) participants were nurses. A total of 514 (48.1%) HCWs had shift schedules and 199 (18.6%) were engaged in night work. Anxiety and depressive symptoms were present in 384 (35.9%) and 167 (15.6%) HCWs, respectively. Further descriptive data are presented in Table 1 ."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 5,
+          "chunk_id": "99032afb-5a85-40ec-817d-3fa64098ad15",
+          "cited_text": "Table 1. Characteristics of the study population and their distributions according to sleep health and emotional exhaustion. | | Total n = 1069 | | Sleep Health a ||| Emotional Exhaustion b |||| <cited_table>",
+          "cited_table": {
+            "num_columns": 10,
+            "rows": [
+              [
+                "^^",
+                "^^",
+                "Good",
+                "Poor",
+                "Statistic",
+                "p",
+                "Yes",
+                "No",
+                "Statistic",
+                "p"
+              ],
+              [
+                "Age (years)",
+                "39.2 ± 11.3",
+                "39.8 ± 10.8",
+                "39.8 ± 11.7",
+                "t = 1.41",
+                "0.159",
+                "40.4 ± 10.8",
+                "39.1 ± 11.4",
+                "t = 1.39",
+                "0.167"
+              ],
+              [
+                "Sex  - - Male - - Female",
+                "169 (15.8%) 900 (84.2%)",
+                "80 (16.9%) 394 (83.1%)",
+                "89 (15.0%) 506 (85.0%)",
+                "X",
+                "0.393",
+                "12 (8.4%) 131 (91.6%)",
+                "157 (17.0%) 769 (83.0%)",
+                "X",
+                "0.009"
+              ],
+              [
+                "Job category  - - Nurses - - Physicians",
+                "866 (81.0%) 203 (19.0%)",
+                "332 (70.0%) 142 (30.0%)",
+                "534 (89.8%) 61 (10.2%)",
+                "X",
+                "<0.001",
+                "116 (81.1%) 27 (18.9%)",
+                "750 (81.0%) 176 (19.0%)",
+                "X",
+                "0.972"
+              ],
+              [
+                "Perceived socioeconomic status  - - Comfortable - - Adequate - - Difficult",
+                "501 (46.9%) 501 (46.9%) 67 (6.3%)",
+                "287 (60.6%) 172 (36.3%) 15 (3.2%)",
+                "214 (36.0%) 329 (55.3%) 52 (8.7%)",
+                "X",
+                "<0.001",
+                "56 (39.2%) 67 (46.9%) 20 (14.0%)",
+                "445 (48.1%) 434 (46.9%) 47 (5.1%)",
+                "X",
+                "<0.001"
+              ],
+              [
+                "Work schedule:  - - Shift - - Fixed",
+                "514 (48.1%) 555 (51.9%)",
+                "192 (40.5%) 282 (59.5%)",
+                "322 (54.1%) 273 (45.9%)",
+                "X",
+                "<0.001",
+                "67 (46.9%) 76 (53.2%)",
+                "447 (48.3%) 479 (51.7%)",
+                "X",
+                "0.821"
+              ],
+              [
+                "Night work:  - - Yes - - No",
+                "199 (18.6%) 870 (81.4%)",
+                "50 (10.6%) 424 (89.4%)",
+                "149 (25.0%) 446 (75.0%)",
+                "X",
+                "<0.001",
+                "22 (15.4%) 121 (84.6%)",
+                "177 (19.1%) 749 (80.9%)",
+                "X",
+                "0.342"
+              ],
+              [
+                "Telecommuting: Yes",
+                "168 (15.7%)",
+                "81 (17.1%)",
+                "87 (14.6%)",
+                "X",
+                "0.271",
+                "24 (16.8%)",
+                "144 (15.6%)",
+                "X",
+                "0.706"
+              ],
+              [
+                "Work in a COVID-19 unit: Yes",
+                "234 (21.9%)",
+                "90 (19.0%)",
+                "144 (24.2%)",
+                "X",
+                "0.041",
+                "30 (21.0%)",
+                "204 (22.0%)",
+                "X",
+                "0.777"
+              ],
+              [
+                "Self-perceived health: Poor",
+                "163 (15.3%)",
+                "32 (6.8%)",
+                "131 (22.0%)",
+                "X",
+                "<0.001",
+                "44 (30.8%)",
+                "119 (12.9%)",
+                "X",
+                "<0.001"
+              ],
+              [
+                "Anxiety symptoms: Yes",
+                "384 (35.9%)",
+                "98 (20.7%)",
+                "286 (48.1%)",
+                "X",
+                "<0.001",
+                "110 (76.9%)",
+                "274 (29.6%)",
+                "X",
+                "<0.001"
+              ],
+              [
+                "Depressive symptoms: Yes",
+                "167 (15.6%)",
+                "34 (7.2%)",
+                "133 (22.4%)",
+                "X",
+                "<0.001",
+                "65 (45.5%)",
+                "102 (11.0%)",
+                "X",
+                "<0.001"
+              ],
+              [
+                "Sleep health: Good",
+                "474 (44.3%)",
+                "",
+                "",
+                "",
+                "",
+                "38 (26.6%)",
+                "436 (47.1%)",
+                "X",
+                "<0.001"
+              ],
+              [
+                "Emotional exhaustion: Yes",
+                "143 (13.4%)",
+                "38 (8.0%)",
+                "105 (17.7%)",
+                "X",
+                "<0.001",
+                "",
+                "",
+                "",
+                "<0.001"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 6,
+          "chunk_id": "3f40f10d-3aa3-48f0-a00e-17603b096fba",
+          "cited_text": "Sleep health was measured using the French version of the RU-SATED v2.0 scale [ 18 ], a self-administered questionnaire evaluating the six dimensions of sleep health: sleep “Regularity” (bedtimes and wake times occurring within a 1-h period across days), sleep “Satisfaction” (subjective assessment of “good” or “poor” sleep), “Alertness” during waking hours (awake all day without dozing), appropriate “Timing” (asleep or trying to sleep between 2:00 and 4:00 a.m.), “Efficiency” (<30 min wake time during the night), and adequate “Duration” (6–8 h/day). Items are rated on a 3-point Likert frequency scale (0, “rarely/never”; 1, “sometimes”; 2, “usually/always”). The total score, obtained by summing the item scores, ranges from 0 to 12; higher scores indicate better sleep health. In the absence of a validated cut-off, the total score was dichotomized based on the median, with scores > 8 indicating good sleep health, as in previous studies [ 23 , 32 ]."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 7,
+          "chunk_id": "20de03ba-da84-4813-aa82-45ebbf922587",
+          "cited_text": "Emotional exhaustion, measured by the single-item version of the Maslach Burnout Inventory, was used as a proxy for overall burnout [ 33 ]. It consists of a single statement (“I feel burned out from my work”) rated on a 7-point Likert-scale ranging from “never” to “daily.” This item correlates strongly with the global score for EE (r ≥ 0.76), has good external validity in association with workplace well-being outcomes (suicidality, serious thoughts of dropping out, perceived major medical error) [ 34 ], and has greater predictive power for burnout than does depersonalization [ 35 ]. Responses of “once a week” or more frequently were considered to indicate the presence of EE as suggested in the original validation study [ 33 ]. Conversely, responses of “a few times per month” or less frequently were considered to indicate the absence of EE."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 8,
+          "chunk_id": "2e1c395c-5802-4e91-b46e-a13fb486d3c6",
+          "cited_text": "Descriptive statistics (frequencies for categorical variables, means, and standard deviations for continuous variables) were calculated. Univariate associations with EE were assessed using the chi-squared test for categorical variables and Student's t -test for continuous variable. Multivariable logistic regression analysis was performed to estimate adjusted odds ratios (ORs) with 95% confidence intervals (CIs) for the association between good sleep health (the main explanatory variable) and the absence of EE (the dependent variable). Odds ratios were displayed as >1 for ease of interpretation. We selected confounding factors according to a review of the literature for factors influencing both sleep and burnout (age, sex, job category, work schedule, night work, telecommuting, work in a COVID-19 unit, and self-perceived health) [ 13 , 36 , 37 , 38 ]. The perceived socioeconomic status was also included, as it was associated with sleep health and EE at the 0.20 threshold in univariate analyses. The linearity hypothesis for quantitative variables was verified using fractional polynomials [ 39 ], and analysis of the residuals was conducted to confirm the suitability of the model. To explore the dose–response relationship, a sensitivity analysis was performed with sleep health represented as a continuous variable in a linear regression model. Covariate interactions with sleep health were examined, and no result was significant at the 0.20 threshold [ 40 ]. Sleep health interacted significantly with anxiety ( p = 0.152) and depressive symptoms ( p = 0.037) in relation to EE. Thus, stratified analyses were conducted to explore whether the relationship between good sleep health and the absence of EE was persistent and similar in HCWs according to the presence or absence of anxiety and depressive symptoms."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 9,
+          "chunk_id": "d8b865dd-3507-450d-ab67-c02cba20b563",
+          "cited_text": "The following data on work conditions, related to sleep–wake rhythms, were collected: work schedule (fixed or shift), night work (defined as >3 h work between 9 p.m. and 6 a.m. two times per week or more) [ 29 ], and telecommuting (yes, no). The study was conducted during the COVID-19 pandemic; therefore, we collected data concerning COVID-19 exposure (work in a COVID-19 unit; yes, no). Self-perceived health was assessed using a single item from the Minimum European Health Module [ 30 ]: “How is your health in general?” rated on a 4-point Likert scale ranging from 0 (“very good”) to 3 (“very bad”). We considered that participants who responded “bad” or “very bad” had poor self-perceived health."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 10,
+          "chunk_id": "0ad280e6-cff6-4749-a263-bf0c7c3fc686",
+          "cited_text": "Anxiety and depressive symptoms were measured using the Patient Health Questionnaire-4, a reliable and valid four-item tool to which responses regarding the previous 2 weeks are provided on a 3-point Likert scale [ 31 ]. Responses to the first two items (feeling nervous, anxious, or on edge and not being able to stop or control worrying) are summed to obtain the anxiety score and those to the last two items (little interest or pleasure in doing things and feeling down, depressed, or hopeless) are summed to obtain the depressive symptom score. Cronbach's alpha values for the anxiety and depressive symptom subscales were 0.82 and 0.81, respectively. Scores ≥ 3 were considered to indicate significant anxiety or depressive symptoms."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 11,
+          "chunk_id": "dde8a7e9-5467-43c8-850c-53e134991527",
+          "cited_text": "Open in a new tab a Measured by the RU-SATED with good sleep health defined as a score > 8; b measured by the single-item version of the Maslach Burnout Inventory with emotional exhaustion defined as a frequency of once a week or more; the student t -test was used for continuous variables, while the chi-square test was used for categorical variables to test the univariate associations of each characteristic with good sleep health and the absence of emotional exhaustion. The mean RU-SATED score was 7.9 ± 2.4, with 474 (44.3%) HCWs reporting good sleep health. Good sleep health was more common among physicians, those with comfortable socioeconomic status, and HCWs on fixed schedules. Conversely, poor sleep health was more common among night workers and those who worked in a COVID-19 unit and/or had poor self-perceived health, anxiety, and/or depressive symptoms."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 12,
+          "chunk_id": "2ad4c506-1d5f-4ae5-bfdf-37b7351f7f23",
+          "cited_text": "A total of 143 (13.4%) HCWs reported EE. This condition was more common among females, those in difficult socioeconomic status, and those with poor self-perceived health, anxiety, and/or depressive symptoms. 3.2. Association between EE and Sleep Health HCWs reporting good sleep health had a two-fold lower likelihood of EE ( n = 38 [8.0%]) than those reporting poor sleep health ( n = 105 [17.6%]; OR = 2.46 [1.66–3.64], p < 0.001). In the analysis adjusted for age, sex, job category, perceived socioeconomic status, work schedule, night work, telecommuting, work in a COVID-19 unit, and self-perceived health, good sleep health remained associated with a lesser likelihood of EE (OR = 2.50 [1.61–3.88], p < 0.001). Males, nurses, and those with a comfortable socioeconomic status had lesser likelihoods of EE than females, physicians, and those with difficult socioeconomic status, respectively. Shift work and night work were not associated with EE in the multivariate models ( Figure 1 ). Sensitivity analyses showed similar results using sleep health and EE as continuous variables (ß = −0.12 [−0.16; −0.08], p < 0.001; Figure S1 )."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 13,
+          "chunk_id": "e8428e34-f943-4305-8c0d-08486d4f2b10",
+          "cited_text": "Figure 1. Open in a new tab Adjusted associations between the absence of emotional exhaustion and socio-demographic data, working condition, and sleep health. Forest plot of the associations with the absence of emotional exhaustion after adjustment for age, sex, job category, perceived socioeconomic status, work schedule, night work, telecommuting, work in a COVID-19 unit, self-perceived health, and sleep health. 3.3. Association between EE and Sleep Health According to ANXIETY and Depressive Symptoms In adjusted analyses, EE was less common in HCWs with good sleep health among those without anxiety ( n = 685; OR = 2.66 [1.20–5.89], p = 0.014) and without depressive symptoms ( n = 902; OR = 2.56 [1.47–4.46], p < 0.001). Among HCWs with anxiety ( n = 384) and those with depressive symptoms ( n = 167), associations were not significant, and estimates were closer to 1 (OR = 1.52 [0.83–2.77], p = 0.166 and OR = 1.24 [0.50–3.12], p = 0.641, respectively; Figure 2 ). Sensitivity analyses showed similar results when including anxiety and depressive symptoms and their interaction term as covariates in the multivariate model (OR = 2.35 [1.10–5.04], p = 0.028; Figure S2 )."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 14,
+          "chunk_id": "60520a7b-0ccf-47e0-8c08-513d9a059938",
+          "cited_text": "Figure 2. Open in a new tab Adjusted associations between sleep health and the absence of emotional exhaustion (EE) according to anxiety and depressive symptoms. Forest plot of the associations with the absence of emotional exhaustion (EE) after adjustment for age, sex, job category, perceived socioeconomic status, work schedule, night work, telecommuting, work in a COVID-19 unit, self-perceived health, and sleep health, stratified for anxiety and depressive symptoms. 3.4. Associations between EE and Sleep Health Dimensions In adjusted analyses, HCWs reporting that they were sometimes and usually/always satisfied with their sleep had two- and five-fold lesser likelihoods of EE, respectively, than those reporting that they were rarely/never satisfied. Similarly, HCWs reporting that they were usually/always alert had a two-fold lesser likelihood of EE than those reporting that they were rarely/never alert. The other sleep health dimensions were not associated with EE ( Figure 3 )."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 15,
+          "chunk_id": "7be55a23-afbc-404c-a0c5-175cb026dcd5",
+          "cited_text": "Figure 3. Open in a new tab Adjusted associations between each sleep health dimension and the absence of emotional exhaustion (EE). Forest plot of the associations with the absence of emotional exhaustion (EE) after adjustment for age, sex, job category, perceived socioeconomic status, work schedule, night work, telecommuting, work in a COVID-19 unit, self-perceived health, and sleep health. 4. Discussion 4.1. Key Results Good sleep health was associated with a two-fold lesser likelihood of EE, a proxy for burnout, during the COVID-19 health crisis in a sample of 1069 French HCWs. Males, nurses, and HCWs in comfortable socioeconomic status had lower likelihood of EE. None of these covariates explained the association between sleep health and EE in an adjusted analysis; neither did age, work schedule, night work, telecommuting, work in a COVID-19 unit, or self-perceived health. The sleep health dimensions of “Satisfaction” and “Alertness” were associated with low likelihoods of EE, as indicated by the at least five-fold lesser likelihood of EE among HCWs reporting that they were usually/always satisfied with their sleep than among those reporting that they were rarely/never satisfied. These associations were also significant among HCWs without anxiety or depressive symptoms. The overlap between burnout and depression [ 41 ], associated with decreased power in subgroup analyses, might explain the lack of a significant association among HCWs with anxiety or depressive symptoms."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 16,
+          "chunk_id": "d031c25b-8ae2-4e5a-8bf6-4f854979c40b",
+          "cited_text": "Previous studies have involved the exploration of relationships between separate sleep health dimensions and mental health. The RU-SATED scale dimensions of “Regularity” and “Satisfaction” had the strongest estimated associations with depression, and the “Timing” and “Efficiency” dimensions had the weakest associations [ 47 ]. The inclusion of night schedule data in our models may explain the lack of association between “Regularity” and burnout. A post hoc analysis showed that “Regularity” was associated with burnout among night workers ( n = 199). The “Satisfaction”, “Alertness”, and “Efficiency” dimensions of the Spanish version of the SATED scale (the RU-SATED instrument without “Regularity”) correlated strongly with anxiety and depression [ 17 ]. In another assessment of the same five sleep health dimensions, “Satisfaction” and “Alertness” had the strongest estimated longitudinal associations with incident depression and “Duration” had the weakest association [ 22 ]. Overall, the “Satisfaction” and “Alertness” dimensions appear to be important for mental health, as suggested in a study conducted to validate the French version of the RU-SATED scale [ 18 ]. Thus, they could be used to assess sleep health in relation to burnout. The discrepancy in association strength among the six sleep health dimensions suggests the need for a better understanding of the concept of sleep health and the distinction between sleep quality dimensions (“Alertness” and “Satisfaction”) and sleep behavior dimensions (“Regularity”, “Timing”, and “Duration”) [ 18 ]. Each dimension (except for “Satisfaction”) can also be measured objectively [ 48 ] and each is related to physiological processes that may have different implications for health [ 14 ]. Indeed, “Regularity”, “Timing”, “Efficiency”, and “Duration” showed the strongest associations with mortality, whereas “Satisfaction” was borderline significant and “Alertness” was not significant in a study of 2887 men followed during 11 years [ 49 ]. This point is important because behavioral sleep interventions have different efficacies, depending on the dimension targeted [ 50 ]. Thus, the relationships of sleep health dimensions to other burnout dimensions need to be investigated. Indeed, as described by the job demand–control model, personal accomplishment could compensate for situations with high levels of EE and depersonalization [ 51 ]. Future studies should assess the relationship of sleep health to the other two dimensions of burnout (depersonalization and personal accomplishment) using a suitable questionnaire."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 17,
+          "chunk_id": "5d3c06ae-7fdb-4264-9164-658cb1452fae",
+          "cited_text": "4.3. Limitations This study has several limitations. First, participants were included on a voluntary basis, leading to a low response rate (13.0%) and a probable over-representation of persons interested in sleep. However, the sample was representative of Bordeaux University Hospital HCWs in terms of age (mean, 42.5 years in the Bordeaux University Hospital population and 39.2 years in our sample), sex (83.3% and 84.2% female), and job category (87.7% and 81.0% nurses). Moreover, the mean RU-SATED score (7.9) was comparable to that from an international study conducted during the COVID-19 lockdown (8.1) [ 32 ]. The rates of anxiety and depressive symptoms were high (35.9% and 15.6%, respectively), but comparable to those reported for the post–COVID-19 lockdown period (27.8% and 26.9%, respectively) [ 52 ]. Except for mental health, there were no effect-modifying factors for the association between sleep health and burnout in the literature and no interactions were found in our data. Therefore, a selection bias that could alter the association between sleep health and burnout was unlikely. The lack of representativeness of this sample should not hinder the interpretation of associations between variables of interest [ 53 ]. Second, objective sleep measurements were not taken in this study. Thus, the presence or absence of sleep disorders (e.g., obstructive sleep apnea syndrome, chronic insomnia disorder, and restless legs syndrome) were not assessed, although they constitute risk factors for poor sleep heath and burnout. Further studies should explore the relationship between sleep health and burnout while considering sleep disorders in order to distinguish general and clinical population. Third, we used a single-item scale to assess EE, a proxy for burnout, which may seem to be insufficient to identify burnout with precision. However, the scale has been validated [ 33 , 34 ], and the burnout rate among nurses in our sample (13.4%) is consistent with that obtained in an international meta-analysis (11.2%) [ 4 ]. Moreover, mental health assessment did not rely on a clinical diagnosis of anxiety and depression disorders, but used a short self-reported scale (PHQ-4) that is a valid and reliable tool to evaluate the severity of the anxiety and depressive symptoms. Fourth, the study was conducted during the COVID-19 health crisis with a population of HCWs with increased psychological distress. Indeed, sleep health and workplace well-being were disturbed during this period [ 11 , 13 ]. However, working in a COVID-19 unit had no impact on the results of this study, probably because it was conducted at the end of the first lockdown in a region relatively spared by the outbreak and in a period with few health restrictions and no saturation of the healthcare system. Replication of this study should confirm that the findings can be extrapolated to other health contexts. Fifth, the study was limited by its cross-sectional design. No causal inference can be made between burnout and sleep health. Due to the entanglement of many associated factors in this relationship, longitudinal approaches using structural equation modeling based on documented mechanistic assumptions are needed."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 18,
+          "chunk_id": "8942f230-8ffc-48af-850e-317da80a11d0",
+          "cited_text": "5. Conclusions Although the cross-sectional design of this study hampered the drawing of causal inferences, our findings suggest: (1) that sleep health, and in particular the “Satisfaction” and “Alertness” RU-SATED dimension scores, are associated with HCW burnout; (2) that sleep health alteration could constitute a risk factor of HCW burnout; and (3) that sleep health promotion should be investigated as a strategy to reduce HCW burnout and could be used to complement work organization–centered strategies."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 19,
+          "chunk_id": "b3cda558-3bdd-4705-b0ef-d91236e59b8a",
+          "cited_text": "Keywords: sleep health, burnout, healthcare workers, cross-sectional 1. Introduction Burnout, first described by Maslach et al. [ 1 ], is a state of psychological, emotional, and physical stress in response to prolonged exposure to an occupational trigger. It encompasses feelings of emotional exhaustion (EE, depletion of emotional resources), depersonalization (developing cynical attitudes about others, such as patients), and reduced professional accomplishment (negative evaluation of oneself). Burnout is related to adverse health outcomes, including mortality, cardiometabolic morbidity, depression and suicide, cognitive impairment, and reduced work performance [ 2 ]. The frequency of burnout among healthcare workers (HCWs) is high [ 3 ]. Recent meta-analyses yielded 6.0% and 11.2% burnout prevalence rates among physicians and nurses, respectively, worldwide [ 4 , 5 ]. Indeed, HCWs are consistently subjected to emotionally draining stressors in the provision of complex patient care and treatment [ 6 ], including heavy workloads, time pressure, and conflicts of value associated with low rewards, contradictory demands, and the lack of resources [ 7 ]. For instance, during the period of work overload due to the 2019 coronavirus (COVID-19) pandemic, HCWs reported increased exhaustion, anxiety, and depressive symptoms, as well as insomnia [ 8 ]. Sleep alterations due to the disturbance of sleep–wake rhythms by stress and work conditions (i.e., atypical work schedule with frequent night shifts and on-call duties) are also implicated in the development of burnout in HCWs [ 9 , 10 ]."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 20,
+          "chunk_id": "2cd7a44f-0aa6-4d03-ba7b-7fe194e55c95",
+          "cited_text": "The COVID-19 health crisis aggravated HCWs' critical situation by massively disrupting their sleep [ 11 ] and mental health [ 8 , 12 ], worsening their work conditions, and increasing the prevalence of burnout [ 13 ]. Beyond facilitating the study of sleep alterations and their causes and consequences, the sleep health framework provides a new approach to the promotion of sleep as a positive dimension for the benefit of health [ 14 ]. It constitutes a privileged dimension for interventions that attempt to improve the sleep and workplace well-being of HCWs. A short, practical self-reported scale (RU-SATED) was recently developed and validated in a variety of languages [ 15 , 16 , 17 , 18 , 19 ], and it is a reliable and valid tool that has shown promise for the rapid evaluation of sleep health. It is a six-item self-reported questionnaire exploring the six sleep health dimensions (“Regularity”, “Satisfaction”, “Alertness”, “Timing”, “Efficiency”, and “Duration”). Good sleep health has been associated with several positive health outcomes, such as good cardiometabolic markers [ 20 ], a low risk of motor vehicle accidents [ 18 ], good physical [ 21 ] and mental health [ 22 ], and good self-perceived health status [ 23 ]. To date, good sleep health and its relationship with the absence of burnout have not been studied among HCWs. Burnout [ 24 ], anxiety, and depressive symptoms are closely associated with sleep [ 25 ]; therefore, they deserve particular attention in studies of the relationship between sleep and burnout. A study of 6307 firefighters revealed no interaction between insomnia and self-reported diagnoses of anxiety and depression in relation to EE [ 26 ], whereas a study conducted with 84 adults revealed an interaction between sleep quality and mental health in association with heart-rate variability, an objective indicator of chronic stress [ 27 ]."
+        },
+        {
+          "source_id": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+          "citation_number": 21,
+          "chunk_id": "7264e813-7cd8-42d3-bdea-8682d662b439",
+          "cited_text": "4.2. Interpretation Our findings are consistent with previous findings on relationships between sleep alterations and burnout [ 9 , 10 ]. The confirmation of this relationship using the RU-SATED scale was important from an interventional perspective. In the sleep health framework, sleep is a positive dimension including measurable sleep quality and modifiable sleep behaviors [ 14 ]. Thus, improvement of the sleep health of individuals, independently of the presence or absence of sleep disorders, may benefit their workplace well-being [ 14 ]. Work is an important contributor to the societal and social constraints that limit sleep opportunities for individuals [ 42 , 43 ]; thus, employers and HCWs should be aware of this framework and use it to prevent burnout. Nevertheless, further studies should consider other work characteristics, such as those measured by the Job Content Questionnaire (i.e., psychological demands, emotional demands, job control, social support) [ 44 ], that are important contributors to burnout [ 45 ]. Taking these numerous and highly correlated factors into account will likely require structural equation modeling to explore interactions with sleep health, burnout, and mental health [ 46 ], as for sleep duration [ 7 ]. Such studies could lead to the identification of organizational characteristics that are detrimental or beneficial to sleep and workplace well-being, enabling recommendations for organizational changes. At the same time, individual factors such as mental health and socioeconomic status are also crucial contributors to burnout. The implementation of support systems, including psychological evaluation, could facilitate early diagnosis and thus improve the prognosis of sleep alterations and their consequences [ 8 ]."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "21",
+    "autor": "Khammissa et al. (2022)",
+    "uuid": "f70178a4-dde4-4121-881e-b3d96b614bed",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório cita (21) na Seção 4.1 para redução de arborização dendrítica, densidade de espinhos e densidade sináptica no PFC/ACC no burnout clínico, na Seção 4.2 para redução de ligação ao receptor 5-HT1A em estruturas límbicas/hipocampo/ACC, e na nota da Seção 4.2 para mindfulness e compaixão associados a mudanças estruturais/funcionais positivas no PFC, amígdala e hipocampo.",
+    "titulo_manifesto": "khammissa-et-al-2022-burnout-phenomenon-neurophysiological-factors-clinical-features-and-aspects-of-management.pdf",
+    "pergunta": "O relatório atribui à fonte (21) achados de redução de arborização dendrítica/espinhos/sinapses no PFC/ACC no burnout clínico, redução de ligação 5-HT1A no hipocampo/ACC e mudanças estruturais/funcionais por mindfulness/compaixão. Na revisão (21), esses dados vêm de estudos empíricos em humanos com burnout (quais métodos, ex. PET/MRI) ou são citações secundárias de modelos animais/roedores de estresse crônico extrapolados para burnout?",
+    "resposta": "### (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho\n* **Desenho:** Revisão narrativa (*narrative review*) de artigos previamente publicados; os autores explicitam que não realizaram revisão sistemática nem metanálise [1-3].\n* **Espécie/Amostra (N):** Nenhum participante humano ou animal foi envolvido no estudo [2].\n* **Variáveis, números exatos, direção dos efeitos e causalidade:** NÃO CONSTA NA FONTE — por ser uma revisão narrativa sem coleta ou análise de dados primários, os autores não mediram variáveis, não testaram hipóteses empiricamente e não produziram prova causal nem associação estatística própria [2, 3].\n\n---\n\n### (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão\n* **Redução de arborização dendrítica, espinhos dendríticos e densidade sináptica no PFC/ACC:** Apresentada apenas como citação secundária (referências 8, 41, 47 e 48), afirmando que o *burnout* clínico persistente está associado à redução do volume de substância cinzenta no córtex cingulado anterior (ACC) e no córtex pré-frontal dorsolateral (além de caudado e putâmen), com redução da arborização dendrítica, do número de espinhos dendríticos e da densidade sináptica [4].\n* **Redução da ligação ao receptor 5-HT1A no hipocampo e ACC:** Apresentada apenas como citação secundária (referência 49), associando o *burnout* persistente à redução na ligação do receptor 5-HT1A em estruturas límbicas, hipocampo e ACC, além de disfunção regulatória entre amígdala, ACC e córtex pré-frontal medial [4, 5].\n* **Mudanças estruturais e funcionais por *mindfulness* (e não por compaixão):** Apresentadas apenas como citação secundária (referências 57 e 59), associando a melhora da regulação emocional, atencional e comportamental induzida por *mindfulness* a mudanças estruturais e funcionais positivas no córtex pré-frontal, amígdala e hipocampo [6]. Sobre **compaixão**, o texto cita apenas (referências 57 e 58) que a reavaliação cognitiva via *mindfulness* permite encontrar senso de significado, compaixão e autoidentidade diante de experiências adversas, sem atribuir alterações cerebrais estruturais/funcionais a uma intervenção de compaixão [7].\n* **Métodos (ex.: PET/MRI) e espécie/modelo (humanos com *burnout* vs. modelos animais/roedores de estresse crônico) dos estudos citados:** NÃO CONSTA NA FONTE. O texto da revisão não descreve os métodos de neuroimagem (como PET ou MRI) nem especifica se os achados citados (referências 8, 41, 47, 48, 49, 57 e 59) provêm de estudos em humanos com *burnout* ou de modelos animais/roedores de estresse crônico extrapolados para *burnout* [4-6].\n\n---\n\n### (C) VEREDITO PADRONIZADO\n`Citação secundária` — Khammissa et al. (2022) é uma revisão narrativa sem dados empíricos próprios [2, 3] que reproduz os achados neurobiológicos e de *mindfulness* exclusivamente por citações secundárias, sem especificar os métodos (PET/MRI) ou modelos (humanos vs. roedores) dos estudos originais e sem atribuir mudanças estruturais/funcionais à compaixão [4, 5, 7]",
+    "raw": {
+      "answer": "### (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho\n* **Desenho:** Revisão narrativa (*narrative review*) de artigos previamente publicados; os autores explicitam que não realizaram revisão sistemática nem metanálise [1-3].\n* **Espécie/Amostra (N):** Nenhum participante humano ou animal foi envolvido no estudo [2].\n* **Variáveis, números exatos, direção dos efeitos e causalidade:** NÃO CONSTA NA FONTE — por ser uma revisão narrativa sem coleta ou análise de dados primários, os autores não mediram variáveis, não testaram hipóteses empiricamente e não produziram prova causal nem associação estatística própria [2, 3].\n\n---\n\n### (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão\n* **Redução de arborização dendrítica, espinhos dendríticos e densidade sináptica no PFC/ACC:** Apresentada apenas como citação secundária (referências 8, 41, 47 e 48), afirmando que o *burnout* clínico persistente está associado à redução do volume de substância cinzenta no córtex cingulado anterior (ACC) e no córtex pré-frontal dorsolateral (além de caudado e putâmen), com redução da arborização dendrítica, do número de espinhos dendríticos e da densidade sináptica [4].\n* **Redução da ligação ao receptor 5-HT1A no hipocampo e ACC:** Apresentada apenas como citação secundária (referência 49), associando o *burnout* persistente à redução na ligação do receptor 5-HT1A em estruturas límbicas, hipocampo e ACC, além de disfunção regulatória entre amígdala, ACC e córtex pré-frontal medial [4, 5].\n* **Mudanças estruturais e funcionais por *mindfulness* (e não por compaixão):** Apresentadas apenas como citação secundária (referências 57 e 59), associando a melhora da regulação emocional, atencional e comportamental induzida por *mindfulness* a mudanças estruturais e funcionais positivas no córtex pré-frontal, amígdala e hipocampo [6]. Sobre **compaixão**, o texto cita apenas (referências 57 e 58) que a reavaliação cognitiva via *mindfulness* permite encontrar senso de significado, compaixão e autoidentidade diante de experiências adversas, sem atribuir alterações cerebrais estruturais/funcionais a uma intervenção de compaixão [7].\n* **Métodos (ex.: PET/MRI) e espécie/modelo (humanos com *burnout* vs. modelos animais/roedores de estresse crônico) dos estudos citados:** NÃO CONSTA NA FONTE. O texto da revisão não descreve os métodos de neuroimagem (como PET ou MRI) nem especifica se os achados citados (referências 8, 41, 47, 48, 49, 57 e 59) provêm de estudos em humanos com *burnout* ou de modelos animais/roedores de estresse crônico extrapolados para *burnout* [4-6].\n\n---\n\n### (C) VEREDITO PADRONIZADO\n`Citação secundária` — Khammissa et al. (2022) é uma revisão narrativa sem dados empíricos próprios [2, 3] que reproduz os achados neurobiológicos e de *mindfulness* exclusivamente por citações secundárias, sem especificar os métodos (PET/MRI) ou modelos (humanos vs. roedores) dos estudos originais e sem atribuir mudanças estruturais/funcionais à compaixão [4, 5, 7]",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nO relatório atribui à fonte (21) achados de redução de arborização dendrítica/espinhos/sinapses no PFC/ACC no burnout clínico, redução de ligação 5-HT1A no hipocampo/ACC e mudanças estruturais/funcionais por mindfulness/compaixão. Na revisão (21), esses dados vêm de estudos empíricos em humanos com burnout (quais métodos, ex. PET/MRI) ou são citações secundárias de modelos animais/roedores de estresse crônico extrapolados para burnout?",
+      "conversation_id": "95ae7fa6-ba72-4cab-9aae-d4770235ce6c",
+      "sources_used": [
+        "f70178a4-dde4-4121-881e-b3d96b614bed"
+      ],
+      "citations": {
+        "1": "f70178a4-dde4-4121-881e-b3d96b614bed",
+        "2": "f70178a4-dde4-4121-881e-b3d96b614bed",
+        "3": "f70178a4-dde4-4121-881e-b3d96b614bed",
+        "4": "f70178a4-dde4-4121-881e-b3d96b614bed",
+        "5": "f70178a4-dde4-4121-881e-b3d96b614bed",
+        "6": "f70178a4-dde4-4121-881e-b3d96b614bed",
+        "7": "f70178a4-dde4-4121-881e-b3d96b614bed"
+      },
+      "references": [
+        {
+          "source_id": "f70178a4-dde4-4121-881e-b3d96b614bed",
+          "citation_number": 1,
+          "chunk_id": "4ce0f992-6966-4907-80b8-ee515a0e61b1",
+          "cited_text": "Because the WHO does not recognize burn-out as a medical condition and does not include it in its classification of diseases, documentation and accumulation of epide-miological information about what the WHO regards as a “phenomenon” is hin-dered, creating an obstacle in terms of plan-ning preventive and interventional policies to address this highly prevalent and poten-tially disabling condition. The objectives of this narrative review were to discuss the clinical manifestations and causes of burn-out and to outline the principles of its management."
+        },
+        {
+          "source_id": "f70178a4-dde4-4121-881e-b3d96b614bed",
+          "citation_number": 2,
+          "chunk_id": "a2a34e4a-9580-4fdb-b724-113582882ea6",
+          "cited_text": "Ethical considerations This is a review of previously published articles. No humans or animals were 2 Journal of International Medical Research involved; therefore, no ethical approval or informed consent was needed. Clinical and epidemiological features It is nearly impossible to accurately deter- mine the incidence and prevalence of burn- out for several reasons, including 1) the diagnostic criteria of burnout are equivocal, vague, and open to interpretation; 2) differ- ent and sometimes conflicting diagnostic"
+        },
+        {
+          "source_id": "f70178a4-dde4-4121-881e-b3d96b614bed",
+          "citation_number": 3,
+          "chunk_id": "33e6dda1-9f75-4615-96a3-21cf13e37de6",
+          "cited_text": "Discussion A limitation of this study is that we con-ducted neither a meta-analytical nor a sys-tematic review but rather a narrative review addressing important neurophysiological factors, clinical features, and management aspects of burnout. At present, there are no standardized and internationally accept-ed diagnostic criteria for burnout, and the incidence and prevalence of burnout vary from country to country; therefore, it is not possible to determine the global epidemiolog- ical features of burnout.27 Nevertheless, it is"
+        },
+        {
+          "source_id": "f70178a4-dde4-4121-881e-b3d96b614bed",
+          "citation_number": 4,
+          "chunk_id": "b29e4c76-215c-4e00-beb0-70f8588187d0",
+          "cited_text": "Chronic exposure to psychosocial stres-sors may cause actual structural and func-tional alterations with consequent aberrant neural activity in the prefrontal cortex, lead-ing to maladaptive responses. However, the genetic, developmental, cellular, or molecu-lar factors that determine either resilience or susceptibility to psychosocial stressors, with an adaptive or maladaptive behavioral phe-notype, are poorly understood.45,46 Persistent clinical burnout is associated with a reduction in the volume of gray matter of the anterior cingulate cortex and dorsolateral prefrontal cortex as well as in the volume of the caudate and putamen structures, with reduced dendritic arboriza-tion and number of dendritic spines and reduced synaptic density.8,41,47,48 Persistent burnout is also related to an increase in the structural volume of the amygdala;47 a reduction in 5-HT1A receptor binding in"
+        },
+        {
+          "source_id": "f70178a4-dde4-4121-881e-b3d96b614bed",
+          "citation_number": 5,
+          "chunk_id": "562e18c4-525f-4724-8983-7480a7afb936",
+          "cited_text": "the limbic structures, hippocampus, and anterior cingulate cortex; and with inter-connective dysfunctional regulatory activity between the amygdala, anterior cingulate cortex, and medial prefrontal cortex.49 Physiologically, when stimulated by glu-tamatergic neural pathways, the medial pre-frontal cortex and anterior cingulate cortex, via GABAergic neural pathways to the amygdala, send inhibitory signals that reg-ulate the interpretation of psychosocial or work-related stressors in the amygdala. However, under circumstances of persistent chronic stress as in clinical burnout, the chronic stress-induced excessive release of glutamate, and possibly of glucocorticoids in the prefrontal cortex, mediate excitotoxic changes and neurotoxic damage in the pre-frontal cortex. This disturbs the inhibitory effect of the prefrontal cortex on the amyg-dala, rendering it hyperactive, resulting in maladaptive responses to psychosocial or work stressors.8,47,48 As mentioned earlier, the volume of the amygdala is increased, and its enlargement is associated with an increase in dendritic arborization and spine density and with higher measurable levels of perceived stress.47"
+        },
+        {
+          "source_id": "f70178a4-dde4-4121-881e-b3d96b614bed",
+          "citation_number": 6,
+          "chunk_id": "895a0777-7d86-42b9-bd70-89e211de2bb1",
+          "cited_text": "personal mental energy, self-control, satis- faction, conscientiousness, empathy, and competence as well as with positive struc- tural and functional changes in regions of the brain (prefrontal cortex, amygdala, hip- pocampus) that regulate executive function- ing, learning, and responses to stress.57,59 Khammissa et al. 7 In the context of burnout, mindfulness-mediated positive reappraisal of work stres-sors and of the cognitive-affective responses to these stressors (emotional exhaustion and cognitive weariness), through mentally assigning them a more benign connotation, may promote self-understanding of the burnout experience, thus enhancing mental resilience and restoring a sense of meaning despite the adversarial circumstances that caused burnout.57,60"
+        },
+        {
+          "source_id": "f70178a4-dde4-4121-881e-b3d96b614bed",
+          "citation_number": 7,
+          "chunk_id": "01c871c6-031e-4d8f-bc7a-d10841a15521",
+          "cited_text": "control negative internal experiences to therefore positively engage with the immedi- ate environment.55 This can pave the way for a shift in cognitive perception, with reap- praisal of negative emotions and life events, allowing finding of some sense of meaning, compassion, and self-identity in relation to adverse experiences and to consequently modify maladaptive behaviours.57,58 Improvement in emotional, attentional, and behavioral regulation induced by mind- fulness is associated with increased levels of"
+        }
+      ]
+    }
+  }
+]

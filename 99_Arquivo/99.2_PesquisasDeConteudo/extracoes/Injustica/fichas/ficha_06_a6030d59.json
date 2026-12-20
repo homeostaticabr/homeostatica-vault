@@ -1,0 +1,696 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Tian S, Chen S, Cui Y [1-3].\n- **Exact Full Title:** Belief in a Just World and Mental Toughness in Adolescent Athletes: The Mediating Mechanism of Meaning in Life [1-3].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Frontiers in Psychology* (*Front. Psychol.*), 2022, Volume 13 (`[Not reported in source]` for issue), Article 901497, doi: 10.3389/fpsyg.2022.901497, URL: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.901497/full [2-5].\n- **Study Design:** Human cross-sectional questionnaire survey study using cluster sampling and regression-based parallel mediation modeling [6-8].\n- **Population / Sample:** 1,578 adolescent athletes were recruited from five sports schools and sports project management centers in Yantai city and Qingdao city, Shandong Province, China; after excluding 34 incomplete questionnaires, the final analyzed sample was \\\\(N = 1,544\\\\) (97.85% effective rate), comprising 852 males and 692 females aged 10–19 years (\\\\(M = 14.43\\\\), \\\\(SD = 1.92\\\\)) [6]. Athletes represented 22 sports (1,130 individual-sport athletes; 414 team-sport athletes), including 12 master sportsman athletes, 138 first-level athletes, 366 second-level athletes, and 1,028 non-level athletes, with 640 having changed their sports project [6].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Instruments:**\n  - *Personal Belief in a Just World*: Measured using the 13-item Chinese version of the Just World Belief Scale (compiled by Dalbert, 1999; revised by Su et al., 2012) on a 6-point Likert scale (1 = \"strongly disagree\" to 6 = \"strongly agree\"), summed score (\\\\(\\alpha = 0.888\\\\)) [9].\n  - *Meaning in Life*: Measured using the 10-item Chinese version of the Meaning in Life Questionnaire (compiled by Steger et al., 2006; revised by Liu and Gan, 2010) on a 7-point Likert scale (1 = \"absolutely untrue\" to 7 = \"absolutely true\", with 1 reverse-scored item), comprising two 5-item subscales: Search for Meaning (\\\\(\\alpha = 0.772\\\\)) and Presence of Meaning (\\\\(\\alpha = 0.809\\\\)), with total scale \\\\(\\alpha = 0.775\\\\) [10].\n  - *Mental Toughness*: Measured using the 8-item Chinese version of the Mental Toughness Inventory (compiled by Gucciardi et al., 2016) as a unidimensional construct on a 7-point Likert scale (1 = \"false 100% of the time\" to 7 = \"true 100% of the time\"), summed score (\\\\(\\alpha = 0.907\\\\)) [11].\n  - *Demographic Covariates*: Age, gender (male/female), athletic level (master sportsman, first-level, second-level, non-level), training experience (years), sports project (individual vs. team event), and whether the sports project was changed (yes/no) [12].\n  - *Common Method Bias & Statistical Protocol*: Harman's single-factor test identified five factors with eigenvalues > 1, with the first factor accounting for 28.726% of covariance (below the 40% threshold) [13]. Parallel mediation was tested using Hayes's (2018) PROCESS macro (version 3.0) in SPSS 24.0 with standardized variables and 5,000 bootstrap samples (95% bias-corrected CIs), controlling for demographic covariates [7].\n\n- **Bivariate Correlations & Descriptive Statistics:**\n  - All primary variables were significantly and positively intercorrelated (\\\\(P < 0.01\\\\)): belief in a just world (\\\\(M = 56.400, SD = 9.978\\\\)) correlated with total meaning in life (\\\\(r = 0.386\\\\)), search for meaning (\\\\(r = 0.210\\\\)), presence of meaning (\\\\(r = 0.387\\\\)), and mental toughness (\\\\(r = 0.406\\\\)) [14, 15].\n  - Total meaning in life (\\\\(M = 52.422, SD = 9.030\\\\)) correlated with search for meaning (\\\\(r = 0.768\\\\)), presence of meaning (\\\\(r = 0.789\\\\)), and mental toughness (\\\\(r = 0.521\\\\)) [15].\n  - Search for meaning (\\\\(M = 26.137, SD = 5.678\\\\)) correlated with presence of meaning (\\\\(r = 0.212\\\\)) and mental toughness (\\\\(r = 0.242\\\\)), while presence of meaning (\\\\(M = 26.286, SD = 5.918\\\\)) correlated with mental toughness (\\\\(M = 43.186, SD = 7.885\\\\), \\\\(r = 0.563\\\\)) [15].\n\n- **Demographic Group Differences & Associations:**\n  - *Age*: Negatively correlated with belief in a just world (\\\\(r = -0.158, P < 0.01\\\\)), presence of meaning (\\\\(r = -0.069, P < 0.01\\\\)), and mental toughness (\\\\(r = -0.078, P < 0.01\\\\)), with non-significant correlations for total meaning in life (\\\\(r = -0.048\\\\)) and search for meaning (\\\\(r = -0.004\\\\)) [12, 16].\n  - *Gender*: Female athletes scored significantly lower than male athletes on belief in a just world (\\\\(55.441 \\pm 10.217\\\\) vs. \\\\(57.180 \\pm 9.715, P < 0.001\\\\)), total meaning in life (\\\\(51.340 \\pm 9.247\\\\) vs. \\\\(53.302 \\pm 8.757, P < 0.001\\\\)), search for meaning (\\\\(25.660 \\pm 5.554\\\\) vs. \\\\(26.523 \\pm 5.751, P < 0.01\\\\)), presence of meaning (\\\\(25.679 \\pm 6.040\\\\) vs. \\\\(26.778 \\pm 5.773, P < 0.001\\\\)), and mental toughness (\\\\(42.327 \\pm 7.791\\\\) vs. \\\\(43.884 \\pm 7.896, P < 0.001\\\\)) [12, 16].\n  - *Athletic Level*: Master sportsman (\\\\(29.500 \\pm 5.179, P < 0.05\\\\)) and first-level athletes (\\\\(26.587 \\pm 5.279, P < 0.05\\\\)) showed higher search for meaning than non-level athletes (\\\\(26.104 \\pm 5.564\\\\)), with no significant difference between master sportsman and first-level athletes (\\\\(P > 0.05\\\\)) and no significant differences across levels on the remaining variables [12, 16].\n  - *Training Experience*: Positively correlated with total meaning in life (\\\\(r = 0.066, P < 0.01\\\\)) and presence of meaning (\\\\(r = 0.056, P < 0.05\\\\)), with non-significant correlations for belief in a just world (\\\\(r = -0.043\\\\)), search for meaning (\\\\(r = 0.046\\\\)), and mental toughness (\\\\(r = 0.015\\\\)) [12, 16].\n  - *Sports Project & Project Change*: No significant differences were observed between individual and team sports [16]. Athletes who changed their sports project had significantly lower belief in a just world (\\\\(55.414 \\pm 9.927\\\\) vs. \\\\(57.098 \\pm 9.960, P < 0.001\\\\)), with non-significant differences on meaning in life and mental toughness [12, 16].\n\n- **Regression & Parallel Mediation Effects (Controlling for Demographics):**\n  - *Total Effect*: Belief in a just world significantly predicted mental toughness (\\\\(\\beta = 0.402, t = 16.903, P < 0.001\\\\); \\\\(R^2 = 0.175, F = 46.408\\\\); 95% CI: 0.355, 0.449) [17-19].\n  - *Paths to Mediators*: Belief in a just world significantly predicted search for meaning (\\\\(\\beta = 0.217, t = 8.533, P < 0.001\\\\); \\\\(R^2 = 0.0581, F = 13.537\\\\)) and presence of meaning (\\\\(\\beta = 0.383, t = 16.008, P < 0.001\\\\); \\\\(R^2 = 0.1649, F = 43.316\\\\)) [17, 18].\n  - *Direct & Mediator Paths to Mental Toughness* (\\\\(R^2 = 0.3704, F = 100.292, P < 0.001\\\\)): Belief in a just world (\\\\(\\beta = 0.205, t = 9.029, P < 0.001\\\\); 95% CI: 0.161, 0.250; 51.00% of total effect), search for meaning (\\\\(\\beta = 0.097, t = 4.597, P < 0.001\\\\)), and presence of meaning (\\\\(\\beta = 0.459, t = 20.539, P < 0.001\\\\)) all positively predicted mental toughness [17-20].\n  - *Indirect Effects*: The total indirect effect via meaning in life was 0.197 (Bootstrap \\\\(SE = 0.016\\\\), 95% CI: 0.166, 0.230; 49.00% of total effect) [19, 20]. Both search for meaning (indirect effect = 0.021, 95% CI: 0.011, 0.033; 5.22% relative mediation effect) and presence of meaning (indirect effect = 0.176, 95% CI: 0.147, 0.207; 43.78% relative mediation effect) acted as significant partial mediators [19, 20].\n  - *Mediation Contrast*: Presence of meaning exerted a significantly stronger mediating effect than search for meaning (\\\\(C_1 = -0.155\\\\), Bootstrap \\\\(SE = 0.016\\\\), 95% CI: -0.188, -0.123) [19, 20].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Just World Theory & Coping Mechanisms:** Belief in a just world is defined as the conviction that people live in a just world where everyone gets what they deserve (Lerner and Miller, 1978) [21]. Under the personal resource hypothesis, it functions as a positive psychological resource shaping cognitive bias (Wu and Li, 2014) and a coping mechanism supporting mental health (Furnham, 2003) [21]. Individuals with strong just-world beliefs rationalize adverse events, reduce perceived injustice, and avoid ruminating on why they must suffer injustice (Dalbert, 2002) [22]. They also show greater trust in their efficacy and social environment, compensating for workplace stress and reducing exhaustion (Otto and Schmidt, 2007), lower school-life stress (Dalbert and Stoeber, 2006), sustained goal-directed effort (Kong et al., 2021), and stronger sense of control, certainty, and belonging (Tian, 2019; Igou et al., 2021) [21-24]. Conversely, when just-world belief is severely damaged, individuals undervalue delayed rewards and prefer smaller, immediate rewards (Callan et al., 2009) [8]. Lerner (1980) classified responses to unjust situations into four strategies: rational (preventing unfair events and compensating affected individuals), irrational (cognitive reinterpretation of attribution), protective (believing in ultimate future justice), and defensive (cynical self-protection believing the world is inherently unjust) [25].\n- **Meaning in Life & Meaning-Making:** Meaning in life reflects perceptions of self-existence, importance, purpose, and value (Heintzelman and King, 2016) and is described as a fundamental human motivation (Frankl, 1963) [26]. In the meaning-making model (Park and George, 2013), core beliefs form schemas for interpreting life experiences and generating meaning [26]. Belief in a just world fosters positive self-evaluation and long-term goal motivation, supporting meaning in life (Dalbert, 1999; Hafer, 2000), which in turn promotes self-efficacy, accurate attribution, and perseverance (Heintzelman and King, 2014) [26]. Meaning in life comprises two independent dimensions—search for meaning (motivation/drive) and presence of meaning (subjective experience of a meaningful life) (Steger et al., 2006)—whose relationship is uncertain (Steger et al., 2008) and whose effects on psychological functioning and affect differ (Yek et al., 2017; Barnett et al., 2018; Soucase et al., 2021; Park and Baumeister, 2017) [23, 24, 27, 28].\n- **Mental Toughness & Athletic Development:** Mental toughness is a sport psychology construct enabling athletes to maintain concentration and confidence, pursue goals under stress, overcome adversity, and perform under challenging conditions (Guillén and Laborde, 2014; Gucciardi et al., 2015) [29]. It promotes training investment and helps prevent burnout (Lou et al., 2014; Cowden, 2016; Ye et al., 2016; Madigan and Nicholls, 2017) and varies by gender, age, sports experience (Nicholls et al., 2009), team culture, social support, coping strategy, stress-hardy personality (Lou et al., 2014), basic psychological needs satisfaction (Mahoney et al., 2014), and personal belief systems (Yang, 2006) [29, 30]. In interpreting demographic differences, the authors cite the emphasis on \"geniuses\" in sport (Lacerda and Mumford, 2010), physiological performance plateaus (Corso, 2018), over-investment in sport limiting non-sport life skills and elevating hopelessness/depression risk (Sun et al., 2020), female self-evaluation modesty (Rudman, 1998), masculinity stereotypes in competitive sport (Clément-Guillotin and Fontayne, 2011), and cognitive dissonance reduction (Festinger and Carlsmith, 1959) [31, 32].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Belief in a just world is defined as the conviction that people live in a just world where everyone gets what they deserve, acting as a positive psychological resource and coping mechanism [21]. In contrast, when confronted with unjust situations, adopting a defensive cynical posture—believing the world is inherently unjust—represents a collapse of just-world belief that undermines meaning in life and mental toughness [25].\n- **2. Associated or Derived Emotions:** Secondary literature cited in the text links belief in a just world to buffering against anger (Dalbert, 2002) [22, 33]. In the discussion of adolescent athletes, the authors note feelings of abandonment when changing sports projects [32], worry about being ill-equipped for life outside competitive sports [31], and hopelessness and depression associated with psychological strain in athletes (citing Sun et al., 2020) [31, 34].\n- **3. Phenomenology & Subjective Pain:** Adolescent athletes who change sports projects may feel abandoned by their team and perceive the world as unjust [32]. With increasing age, athletes may confront the cruelty of competitive sports, feel they have over-invested in sport without developing other life skills, and experience diminished presence of meaning [31]. Athletes with long training experience also face conflict between the pain of training and persistence [32].\n- **4. Phases / Temporal Progression:** Age was negatively correlated with belief in a just world, presence of meaning, and mental toughness, which the authors interpret as reflecting accumulated life experience, reflection on whether the world is just, and reaching physiological performance plateaus [12, 31]. Conversely, longer training experience was positively correlated with total meaning in life and presence of meaning [12, 32].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Belief in a just world operates as a core belief system and cognitive schema shaping cognitive bias and interpretation of life events [21, 26, 30]. Strong belief in a just world promotes rationalization of adverse experiences, reduces perceived injustice, decreases rumination on negative thoughts (\"asking why they have to suffer injustice\"), and fosters control, certainty, and belonging [22, 23]. Conversely, when belief in a just world is damaged, individuals underestimate delayed rewards and favor smaller, immediate rewards (Callan et al., 2009) [8]; athletes experiencing training pain versus persistence may also adjust beliefs to avoid cognitive dissonance [32].\n- **7. Compensatory Behavioral Patterns:** Lerner's (1980) four strategies for responding to unjust situations are detailed: rational (preventing unfair events and compensating victims), irrational (cognitive reinterpretation of attribution), protective (believing future justice will compensate for present injustice), and defensive (cynical self-protection believing the world is inherently unjust) [25]. Strong just-world beliefs support sustained effort toward long-term goals and positive coping in training and competition [21, 22], whereas damaged just-world beliefs shift behavior toward immediate rather than delayed rewards [8].\n- **10. Main Triggers:** Real-world athletic triggers discussed include changing sports projects [12, 32], physiological performance plateaus [31], the cruelty of competitive sports and emphasis on \"geniuses\" [31], and ongoing training and competition pressures [22, 35], alongside cited school and workplace stressors [24].\n- **11. Possible Systemic Origins:** Competitive sport institutions (sports schools and sports project management centers) [6], masculinity stereotypes in competitive sport yielding greater social support for male athletes [31], gender-linked modesty in self-evaluation [31], and team culture/social support [30] are identified as contextual factors.\n- **16. Associated Functional Complaints:** Burnout in junior athletes (cited as avoided via mental toughness) [29], workplace exhaustion (cited as mitigated by belief in a just world) [21], and training pain [32] are briefly referenced.\n- **17. Typical Relational Consequences:** Changing sports projects is associated with lower belief in a just world and potential feelings of abandonment by the team [12, 32]. Team culture and social support influence mental toughness [30], gender stereotypes shape differential social support [31], and coaches and managers are identified as key figures for protecting and cultivating athletes' just-world beliefs and meaning in life [25, 35].\n- **19. Protective & Regulation Strategies:** Maintaining and cultivating belief in a just world (using rational, cognitive-reinterpretation/irrational, and ultimate-justice/protective strategies while avoiding cynical defensive strategies) and enhancing meaning in life—particularly the *presence of meaning*—serve as protective psychological resources that reduce perceived injustice and rumination while strengthening mental toughness [20, 22, 25].\n- **20. Integrative Psychophysiological Loop:** Only a cognitive-motivational-behavioral loop (without physiological measurement) is supported: belief in a just world enhances meaning in life (especially presence of meaning, alongside search for meaning), which supports positive self-evaluation, control, certainty, belonging, and reduced rumination, thereby fostering mental toughness and sustained goal pursuit under competitive pressure [20, 22, 23, 26].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Cross-sectional design:** The study cannot establish causal relationships among belief in a just world, meaning in life, and mental toughness [8].\n2. **Restricted mediating model:** Only meaning in life was examined as a mediator, leaving other potential mediating and moderating variables (such as cognitive evaluation of delayed vs. immediate rewards) untested [8].\n3. **Cultural generalizability:** The sample consisted exclusively of Chinese adolescent athletes, so applicability to athletes from other cultural backgrounds remains to be tested [8].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 6, 8, 9, 12, 13, 14, 15, 18, 21`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Injustice\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "9d7616f9-3c5e-460d-ac7b-26e9c473666a",
+  "sources_used": [
+    "a6030d59-cd50-4f87-a5a7-eeea2c3141d2"
+  ],
+  "citations": {
+    "1": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "2": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "3": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "4": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "5": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "6": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "7": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "8": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "9": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "10": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "11": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "12": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "13": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "14": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "15": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "16": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "17": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "18": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "19": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "20": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "21": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "22": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "23": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "24": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "25": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "26": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "27": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "28": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "29": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "30": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "31": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "32": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "33": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "34": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+    "35": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2"
+  },
+  "references": [
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 1,
+      "chunk_id": "ede2d489-553d-48ba-b45c-0d1691cd2615",
+      "cited_text": "ORIGINAL RESEARCH article Front. Psychol., 09 June 2022 Sec. Positive Psychology Volume 13 - 2022 | https://doi.org/10.3389/fpsyg.2022.901497 Belief in a Just World and Mental Toughness in Adolescent Athletes: The Mediating Mechanism of Meaning in Life S T Siyu Tian 1 S C Si Chen 2 * Y C Yuming Cui 3 * School of Physical Education, Shandong University, Jinan, China School of Nursing and Rehabilitation, Cheeloo College of Medicine, Shandong University, Jinan, China Shandong Sports Rehabilitation Research Center, Jinan, China See more"
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 2,
+      "chunk_id": "7c4d5ed7-e49a-4e5d-bb61-bf6b7dae6eb6",
+      "cited_text": "Summary Keywords just world theory, life meaning theory, mental toughness, athletes, positive psychology Citation Tian S, Chen S and Cui Y (2022) Belief in a Just World and Mental Toughness in Adolescent Athletes: The Mediating Mechanism of Meaning in Life. Front. Psychol. 13:901497. doi: 10.3389/fpsyg.2022.901497 Received 22 March 2022 Accepted 10 May 2022 Published 10 June 2022 Volume 13 - 2022 Edited by Chee-Seng Tan, Universiti Tunku Abdul Rahman, Malaysia Reviewed by Yujiro Kawata, Juntendo University, Japan; Sahar Zarei, University of Tehran, Iran"
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 3,
+      "chunk_id": "2292962b-559f-4d2a-91ca-29c6bfa3bc01",
+      "cited_text": "Copy to clipboard Citation Tian S, Chen S and Cui Y (2022) Belief in a Just World and Mental Toughness in Adolescent Athletes: The Mediating Mechanism of Meaning in Life. Front. Psychol. 13:901497. doi: 10.3389/fpsyg.2022.901497 Copy citation Export citation file BibTex EndNote Reference Manager Simple Text file Facebook X LinkedIn [](mailto:?subject=Interesting science article: Belief in a Just World and Mental Toughness in Adolescent Athletes: The Mediating Mechanism of Meaning in Life&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"Belief in a Just World and Mental Toughness in Adolescent Athletes: The Mediating Mechanism of Meaning in Life\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.901497/full)[Email](mailto:?subject=Interesting science article: Belief in a Just World and Mental Toughness in Adolescent Athletes: The Mediating Mechanism of Meaning in Life&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"Belief in a Just World and Mental Toughness in Adolescent Athletes: The Mediating Mechanism of Meaning in Life\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.901497/full) WeChat Guidelines Author guidelines Services for authors Policies and publication ethics Editor guidelines Fee policy Explore Articles Research Topics Journals How we publish Outreach Frontiers Forum Frontiers Policy Labs Frontiers for Young Minds Frontiers Planet Prize Connect Help center Emails and alerts Contact us Submit Career opportunities"
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 4,
+      "chunk_id": "396c3dfd-b398-4351-9fcd-183b2baeb650",
+      "cited_text": "All journals All articles Submit your research Search Login Frontiers in Psychology Sections Sections Addictive Behaviors Auditory Cognitive Neuroscience Cognition Cognitive Science Comparative Psychology Consciousness Research and Mindfulness Cultural Psychology Decision Neuroscience Eating Behavior Educational Psychology Emotion Science Environmental Psychology Evolutionary Psychology Forensic and Legal Psychology Health Psychology Human Developmental Psychology Media Psychology Movement Science Neuropsychology Organizational Psychology Pediatric Psychology Perception Science Performance Science Personality and Social Psychology Positive Psychology Psycho-Oncology Psychology for Clinical Settings Psychology of Aging Psychology of Language Psychopathology Quantitative Psychology and Measurement Sport Psychology Theoretical and Philosophical Psychology"
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 5,
+      "chunk_id": "9e827920-7de8-4536-b5f1-b8fe50b0e459",
+      "cited_text": "Articles Research Topics Editorial board About journal About journal Scope Field chief editors Mission & scope Facts Journal sections Open access statement Copyright statement Quality For authors Why submit? Article types Author guidelines Editor guidelines Publishing fees Submission checklist Contact editorial office Submit your research Search Login ORIGINAL RESEARCH article Front. Psychol., 09 June 2022 Sec. Positive Psychology Volume 13 - 2022 | https://doi.org/10.3389/fpsyg.2022.901497"
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 6,
+      "chunk_id": "161553a5-691f-4369-981a-156cce6489c6",
+      "cited_text": "Hypothesis I: Belief in a just world has a positive relation with adolescent athletes' mental toughness. Hypothesis II: The search for meaning in life has a mediating effect between belief in a just world and adolescent athletes' mental toughness. Hypothesis III: The presence of meaning in life has a mediating effect between belief in a just world and adolescent athletes' mental toughness. Materials and Methods Participants and Data Collection Procedures A total of 1,578 adolescent athletes were recruited to participate in this study to complete paper questionnaires. They were recruited by contacting the principals and managers of five sports schools and sports project management centers in Yantai city and Qingdao city of Shandong Province following cluster sampling. Sports schools and sports project management centers are the official institutions for the management of adolescent athletes. We took the full completion of the questionnaire as the standard and excluded 34 responses that did not meet the requirements. The final sample size used for analysis was 1,544, with an effective rate of 97.85%. The final sample consisted of 852 male adolescent athletes and 692 female adolescent athletes, with a mean age of 14.43 ( SD = 1.92) and an age range of 10–19 years. The study enrolled athletes of 22 sports, including basketball, volleyball, football, athletics, swimming, rugby, weightlifting, judo, shooting, and rock climbing. Among them, 1,130 athletes participated in individual sports, and 414 athletes participated in team sports. Based on the criteria of the Chinese State General Administration of Sports, there were 12 master sportsman athletes, 138 first-level athletes, 366 second-level athletes, and 1,028 non-level athletes. Among them, 640 young athletes had changed their sports project."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 7,
+      "chunk_id": "951d7f3e-85b2-40a2-9b94-6ae1f3c0bf94",
+      "cited_text": "Statistical Analysis The original data were inputted and checked using Excel, while SPSS 24.0 (IBM, Armonk, NY, USA) was used for statistical analysis. Descriptive statistical tests include calculating the mean and standard deviation to describe the distribution of variables. Pearson's correlation was used to calculate the correlation between each pair of variables, while independent t -tests and chi-square tests were used to test the group differences among different demographic categories. Hayes ( 2018 ) PROCESS macro (version 3.0), based on regression analysis, was used to conduct mediation analysis with demographic variables as covariates, belief in a just world as an independent variable, mental toughness as the dependent variable, and search for meaning and presence of meaning as mediating variables. Based on 5000 bootstrapping samples, direct, indirect, and total effects and the difference between the two mediation effects were calculated using PROCESS, and 95% bias-corrected confidence intervals (CIs) were estimated. The CIs did not contain zero when direct or indirect effects were considered significant. The significance level of all variables was set to α = 0.05. Before entering the mediation model, all variables were standardized."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 8,
+      "chunk_id": "5777734d-c238-4515-899e-9228e8af7ed0",
+      "cited_text": "Limitations and Future Research Directions This study had some limitations: First, it was designed as a cross-sectional study, so it cannot provide accurate causal evidence of a relationship among belief in a just world, meaning in life, and mental toughness. Second, the study only focused on the mediating mechanism of meaning in life in the relationship between belief in a just world and mental toughness, which cannot rule out the existence of other mediating and moderating variables. Third, because this study was conducted on athletes in the context of Chinese culture, it remains to be tested whether the research results are applicable to athletes from other cultural backgrounds. Based on the limitations of the current study, future research could provide strong evidence of a causal relationship between belief in a just world, meaning in life, and mental toughness through longitudinal tracking of the experimental intervention. Future research could also explore other intermediary variables in the relationship between belief in a just world and mental toughness. For example, Callan et al. ( 2009 ) once pointed out that when individuals' belief in a just world is damaged more seriously, they will underestimate the value of delayed rewards and be more willing to accept smaller but immediate rewards, instead of larger but delayed rewards. Future studies may test the mediating role of cognitive evaluation between belief in a just world and mental toughness based on this view. In addition, future research could enhance the cultural applicability of the research model structure by investigating athletes from additional cultural backgrounds."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 9,
+      "chunk_id": "7acdf715-7148-4956-8512-114153183073",
+      "cited_text": "With the approval of the university research ethics committee, all participants were fully informed about the purpose and methodology of the study and were given the right to agree or refuse to participate before filling in the questionnaires. Instruments Just World Belief Scale Personal belief in a just world was measured by the Chinese version of the Just World Belief Scale compiled by Dalbert ( 1999 ) and revised by Su et al. ( 2012 ), which consists of 13 items. A six-point Likert scale was used to measure the responses (ranging from 1 “strongly disagree” to 6 “strongly agree”). The responses to the 13 questions were summed to calculate the Just World Belief Scale score. The higher the scale score, the stronger the belief in a just world. In the present study, Cronbach's α coefficient value for the Just World Belief Scale was 0.888."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 10,
+      "chunk_id": "76b44836-83f6-42a2-9c95-a44d9cadeca6",
+      "cited_text": "Meaning in Life Questionnaire The sense of meaning in life was measured by the Chinese version of the Meaning in Life Questionnaire compiled by Steger et al. ( 2006 ) and revised locally by Liu and Gan ( 2010 ). This scale comprises two sub-scales: search for meaning and presence of meaning. Each of the sub-scales is measured by five items. The items are rated using a seven-point Likert scale, ranging from 1 “absolutely untrue” to 7 “absolutely true.” One of the 10 items is a reverse scoring question, in which the item is reversed before summing the scores. The higher the sub-scale score, the higher the degree of meaning in life. Cronbach's α coefficient was 0.775 for the total scale, 0.772 for the search for meaning sub-scale, and 0.809 for the presence of meaning sub-scale."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 11,
+      "chunk_id": "587855d1-21d8-4048-bf58-de484c3b4665",
+      "cited_text": "Mental Toughness Inventory Mental toughness was measured using the Chinese version of the Mental Toughness Inventory compiled by Gucciardi et al. ( 2016 ). The scale also showed good reliability and validity in the study of Chinese athletes (Fan and Wang, 2020 ). In the scale, mental toughness is conceptualized as a unidimensional construct, and eight items are used to obtain the Mental Toughness Index. Participants responded to each item on a seven-point Likert scale (1 = “false 100% of the time” to 7 = “true 100% of the time”). The eight items were summed to obtain the scale's total score, and higher scores denoted a more robust mental toughness. Cronbach's α coefficient value for the Mental Toughness Inventory was 0.907."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 12,
+      "chunk_id": "3772bbe6-97bb-4d87-bc46-3e08c4b3b988",
+      "cited_text": "Table 2 shows the association of demographic variables with adolescent athletes' belief in a just world, meaning in life, and mental toughness. The demographic information collected included age, gender (male/female), athletic level (master sportsman/first-level/second-level/non-level), training experience (years), sports project (individual event/team event), and whether the sports project was changed or not. The results indicated that age was negatively correlated with adolescent athletes' belief in a just world, presence of meaning, and mental toughness. Female adolescent athletes demonstrated significantly lower values than male adolescent athletes for belief in a just world, meaning in life, and mental toughness. Compared to the non-level athletes, the master sportsman and first-level athletes showed a greater search for meaning. However, there was no significant difference between the master sportsman and first-level athletes ( P > 0.05). Adolescent athletes with more training experience had a stronger perceived meaning in life, mainly in the presence of meaning. Adolescent athletes who changed their sports projects showed lower levels of belief in a just world."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 13,
+      "chunk_id": "747543c1-df38-43cd-ab27-1e66031043bf",
+      "cited_text": "Results Common Method Bias Testing Harman's single-factor test was employed to estimate the common method bias. By taking the three questionnaires into an exploratory factor analysis and examining the unrotated factor solution, we found that there were five factors with eigenvalues >1, and the first factor could account for 28.726% covariance among the measures, less than the critical value of 40% (Tang and Wen, 2020 ). The results demonstrated that there was no significant issue with common method bias in the current study."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 14,
+      "chunk_id": "6ee2fe24-01bb-4410-9777-cdd50afe2fd3",
+      "cited_text": "Correlation Analysis of Adolescent Athletes' Belief in a Just World, Meaning in Life, and Mental Toughness Table 1 presents the means, standard deviations, and a correlation matrix for belief in a just world, meaning in life, and mental toughness. Belief in a just world was positively correlated with the mental toughness of adolescent athletes. The total score of the Meaning in Life Questionnaire and its dimensions was positively correlated with the belief in a just world and mental toughness of adolescent athletes. A significant correlation between variables ( P < 0.01) provided a better foundation for the subsequent research hypothesis and mediation testing."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 15,
+      "chunk_id": "55006f96-5799-43a9-9970-f823a66559ce",
+      "cited_text": "Table 1 <cited_table> Descriptive statistics and correlation matrix for belief in a just world, meaning in life, and mental toughness in adolescent athletes. M, mean; SD, standard deviation; ** P < 0.01 . The Association of Demographic Variables With Belief in a Just World, Meaning in Life, and Mental Toughness in Adolescent Athletes",
+      "cited_table": {
+        "num_columns": 8,
+        "rows": [
+          [
+            "",
+            "M",
+            "SD",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "1. Belief in a just world",
+            "56.400",
+            "9.978",
+            "1",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2. Meaning in life",
+            "52.422",
+            "9.030",
+            "0.386",
+            "1",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3. Search for meaning",
+            "26.137",
+            "5.678",
+            "0.210",
+            "0.768",
+            "1",
+            "",
+            ""
+          ],
+          [
+            "4. Presence of meaning",
+            "26.286",
+            "5.918",
+            "0.387",
+            "0.789",
+            "0.212",
+            "1",
+            ""
+          ],
+          [
+            "5. Mental toughness",
+            "43.186",
+            "7.885",
+            "0.406",
+            "0.521",
+            "0.242",
+            "0.563",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 16,
+      "chunk_id": "96f99af7-71df-4d4e-b9b9-226f61de1af7",
+      "cited_text": "Table 2 <cited_table>",
+      "cited_table": {
+        "num_columns": 13,
+        "rows": [
+          [
+            "Variables",
+            "Age",
+            "Gender",
+            "",
+            "Athletic level",
+            "",
+            "",
+            "",
+            "Training experience (years)",
+            "Sports project",
+            "",
+            "Sports project changed",
+            ""
+          ],
+          [
+            "",
+            "r",
+            "Male",
+            "Female",
+            "Master sportsman",
+            "First-level",
+            "Second-level",
+            "Non-level",
+            "r",
+            "Individual event",
+            "Team event",
+            "Yes",
+            "No"
+          ],
+          [
+            "",
+            "",
+            "Mean ( SD)",
+            "Mean ( SD)",
+            "Mean ( SD)",
+            "Mean ( SD)",
+            "Mean ( SD)",
+            "Mean ( SD)",
+            "",
+            "Mean ( SD)",
+            "Mean ( SD)",
+            "Mean ( SD)",
+            "Mean ( SD)"
+          ],
+          [
+            "Belief in a just world",
+            "−0.158",
+            "57.180",
+            "55.441",
+            "55.500",
+            "55.116",
+            "56.500",
+            "56.548",
+            "−0.043",
+            "56.302",
+            "56.669",
+            "55.414",
+            "57.098"
+          ],
+          [
+            "",
+            "",
+            "(9.715)",
+            "(10.217)",
+            "(14.835)",
+            "(9.998)",
+            "(10.517)",
+            "(9.711)",
+            "",
+            "(56.669)",
+            "(10.389)",
+            "(9.927)",
+            "(9.960)"
+          ],
+          [
+            "Meaning in life",
+            "−0.048",
+            "53.302",
+            "51.340",
+            "57.083",
+            "52.471",
+            "52.527",
+            "52.324",
+            "0.066",
+            "52.265",
+            "52.850",
+            "52.466",
+            "52.394"
+          ],
+          [
+            "",
+            "",
+            "(8.757)",
+            "(9.247)",
+            "−11.966",
+            "(9.852)",
+            "(8.783)",
+            "(8.963)",
+            "",
+            "(8.942)",
+            "(9.263)",
+            "(8.986)",
+            "(9.065)"
+          ],
+          [
+            "Search for meaning",
+            "−0.004",
+            "26.523",
+            "25.660",
+            "29.500",
+            "26.587",
+            "25.948",
+            "26.104",
+            "0.046",
+            "26.096",
+            "26.249",
+            "26.419",
+            "25.937"
+          ],
+          [
+            "",
+            "",
+            "(5.751)",
+            "(5.554)",
+            "(5.179)",
+            "(5.279)",
+            "(6.118)",
+            "(5.564)",
+            "",
+            "(5.618)",
+            "(5.844)",
+            "(5.680)",
+            "(5.672)"
+          ],
+          [
+            "Presence of meaning",
+            "−0.069",
+            "26.778",
+            "25.679",
+            "27.583",
+            "25.884",
+            "26.579",
+            "26.220",
+            "0.056",
+            "26.170",
+            "26.601",
+            "26.047",
+            "26.455"
+          ],
+          [
+            "",
+            "",
+            "(5.773)",
+            "(6.040)",
+            "(7.609)",
+            "(6.071)",
+            "(6.127)",
+            "(5.801)",
+            "",
+            "(5.980)",
+            "(5.738)",
+            "(6.132)",
+            "(5.758)"
+          ],
+          [
+            "Mental toughness",
+            "−0.078",
+            "43.884",
+            "42.327",
+            "41.833",
+            "42.942",
+            "43.464",
+            "43.135",
+            "0.015",
+            "43.049",
+            "43.560",
+            "43.163",
+            "43.202"
+          ],
+          [
+            "",
+            "",
+            "(7.896)",
+            "(7.791)",
+            "(10.624)",
+            "(7.350)",
+            "(7.786)",
+            "(7.961)",
+            "",
+            "(7.926)",
+            "(7.769)",
+            "(8.073)",
+            "(7.753)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 17,
+      "chunk_id": "3beb9ff5-b258-42f3-83f1-94a2d0f187cb",
+      "cited_text": "P < 0.05; ** P < 0.01; P < 0.001 . The Regression Analysis of Belief in a Just World, Meaning in Life, and Mental Toughness in Adolescent Athletes Table 3 shows the regression coefficients of the model established with belief in a just world as the independent variable, mental toughness as the dependent variable, search for meaning and presence of meaning as two kinds of meaning in life as the mediating variables, and demographic variables (age, gender, athletic level, training experience, sports project, and sports project changed) as control variables. The findings demonstrate that the regression coefficient was statistically significant (β = 0.402, P < 0.001) in the relationship between belief in a just world and mental toughness. In addition, with belief in a just world as the independent variable, and search for meaning (β = 0.217, P < 0.001) and presence of meaning (β = 0.383, P < 0.001) as dependent variables, the regression coefficients were statistically significant. Moreover, taking belief in a just world, search for meaning, and presence of meaning as independent variables and mental toughness as the dependent variable, the regression coefficients of belief in a just world (β = 0.205, P < 0.001), search for meaning (β = 0.097, P < 0.001), and presence of meaning (β = 0.459, P < 0.001) were also statistically significant. These results indicate that belief in a just world could positively connect to mental toughness, search for meaning, and presence of meaning in adolescent athletes. The search for meaning and the presence of meaning could also positively connect to the mental toughness of adolescent athletes. The regression weights of the path analysis are shown in Figure 1 ."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 18,
+      "chunk_id": "c6e42e56-0a73-48b5-a9fd-777049f4d90e",
+      "cited_text": "Table 3 <cited_table> Regression analysis of belief in a just world, meaning in life, and mental toughness in adolescent athletes.",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Outcome variables",
+            "Predictive variables",
+            "Goodness-of-fit indices",
+            "",
+            "",
+            "Regression coefficient and significance",
+            ""
+          ],
+          [
+            "",
+            "",
+            "R",
+            "R 2",
+            "F",
+            "β",
+            "t"
+          ],
+          [
+            "Mental toughness",
+            "",
+            "0.418",
+            "0.175",
+            "46.408",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Belief in a just world",
+            "",
+            "",
+            "",
+            "0.402",
+            "16.903"
+          ],
+          [
+            "Search for meaning",
+            "",
+            "0.2411",
+            "0.0581",
+            "13.537",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Belief in a just world",
+            "",
+            "",
+            "",
+            "0.217",
+            "8.533"
+          ],
+          [
+            "Presence of meaning",
+            "",
+            "0.406",
+            "0.1649",
+            "43.316",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Belief in a just world",
+            "",
+            "",
+            "",
+            "0.383",
+            "16.008"
+          ],
+          [
+            "Mental toughness",
+            "",
+            "0.609",
+            "0.3704",
+            "100.292",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Belief in a just world",
+            "",
+            "",
+            "",
+            "0.205",
+            "9.029"
+          ],
+          [
+            "",
+            "Search for meaning",
+            "",
+            "",
+            "",
+            "0.097",
+            "4.597"
+          ],
+          [
+            "",
+            "Presence of meaning",
+            "",
+            "",
+            "",
+            "0.459",
+            "20.539"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 19,
+      "chunk_id": "fcc16d31-468f-4378-b20d-e8396e8b0787",
+      "cited_text": "Table 4 <cited_table> Mediation analysis of meaning in life between belief in a just world and mental toughness in adolescent athletes. BJW, belief in a just world; SM, search for meaning; PM, presence of meaning; MT, mental toughness; C1, the mediating effect of the search for meaning minus the mediating effect of the presence of meaning; RME, relative mediation effect .",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Effect",
+            "Standardized coefficient",
+            "Bootstrap SE",
+            "Bootstrap 95% CI lower limit",
+            "Bootstrap 95% CI upper limit",
+            "RME (%)"
+          ],
+          [
+            "Total effect",
+            "0.402",
+            "0.024",
+            "0.355",
+            "0.449",
+            ""
+          ],
+          [
+            "Direct effect",
+            "0.205",
+            "0.023",
+            "0.161",
+            "0.250",
+            "51.00%"
+          ],
+          [
+            "Total indirect effect",
+            "0.197",
+            "0.016",
+            "0.166",
+            "0.230",
+            "49.00%"
+          ],
+          [
+            "BJW → SM → MT",
+            "0.021",
+            "0.006",
+            "0.011",
+            "0.033",
+            "5.22%"
+          ],
+          [
+            "BJW → PM → MT",
+            "0.176",
+            "0.015",
+            "0.147",
+            "0.207",
+            "43.78%"
+          ],
+          [
+            "C1",
+            "−0.155",
+            "0.016",
+            "−0.188",
+            "−0.123",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 20,
+      "chunk_id": "5040e116-442a-462c-9836-716715599920",
+      "cited_text": "Demographic variables as covariances . P < 0.001 . Figure 1 Mediation effect analysis of meaning in life between belief in a just world and mental toughness in adolescent athletes. *** P < 0.001. Demographic variables as covariances. The Mediation Analysis of Meaning in Life Between Belief in a Just World and Mental Toughness in Adolescent Athletes As shown in Table 4 , a bias-corrected bootstrap method with 5,000 samples was conducted to estimate the mediating effects of meaning in life (search for meaning and presence of meaning) on adolescent athletes' mental toughness. The results show that the effect of belief in a just world on mental toughness was significant (direct effect = 0.205; 95% CI: 0.161, 0.250), while that on meaning in life was a significant mediator between belief in a just world and mental toughness (total indirect effect = 0.197; 95% CI: 0.166, 0.230). To be specific, the search for meaning played a mediating role between belief in a just world and mental toughness (indirect effect = 0.021; 95% CI: 0.011, 0.033); the presence of meaning played a mediating role between belief in a just world and mental toughness, and the mediating effect was 0.176 (95% CI: 0.147, 0.207). The bootstrapped 95% CI in both did not include zero, confirming the mediating effects for the association between belief in a just world and mental toughness through the search for meaning and the presence of meaning. Furthermore, in the relationship between belief in a just world and mental toughness, the mediating effect of the presence of meaning was significantly greater than that of the search for meaning (the mediating effect of the search for meaning minus the mediating effect of the presence of meaning = −0.155; 95% CI: −0.188, −0.123). These results illustrate that meaning in life played a partial mediating role between the belief in a just world and mental toughness of adolescent athletes. Moreover, compared to the search for meaning, the presence of meaning had a more substantial relation on the belief in a just world to the mental toughness of adolescent athletes."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 21,
+      "chunk_id": "f2ef061a-4026-47ff-aa59-9f50d3262753",
+      "cited_text": "Belief in a Just World and Mental Toughness Belief in a just world refers to people believing that the world they live in is a just world where everyone gets what they deserve (Lerner and Miller, 1978 ). The personal resource hypothesis of just-world belief holds that just-world belief is a positive psychological resource, which plays a role in individual cognitive bias (Wu and Li, 2014 ). Many studies have linked belief in a just world to positive mental health, indicating that belief in a just world is a positive and robust coping mechanism (Furnham, 2003 ). People with a firm belief in a just world are prone to rationalize their experiences and, as a result, respond to life's problems in a more positive way and are more likely to make sustained efforts toward achieving their goals (Kong et al., 2021 ). Otto and Schmidt ( 2007 ) pointed out that the adaptive psychological function of belief in a just world can provide individuals with trust in their efficacy and social environment, thus compensating for stress in the workplace and enabling them to perform better at work and exhibit a low state of exhaustion. It is noteworthy that this positive effect is very similar to the effect of individuals' increased mental toughness. However, the relationship between belief in a just world and mental toughness has not been directly examined. Moreover, adolescent athletes belong to a particular population (Chen et al., 2015 ); they differ from ordinary people in terms of lifestyle, living environment, and the events and pressure they need to cope with. It is necessary to test whether belief in a just world is associated with adolescent athletes' mental toughness."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 22,
+      "chunk_id": "b15187d9-ab5f-4023-9555-e08ca7251413",
+      "cited_text": "Impact of Belief in a Just World on Mental Toughness The results also show that belief in a just world was positively associated with mental toughness. Adolescent athletes with a stronger belief in a just world have higher levels of mental toughness, which is consistent with findings of previous studies on just-world beliefs and individuals' positive psychological qualities (Xiao et al., 2015 ; Hafer et al., 2020 ). Belief in a just world can promote individuals to rationalize the adverse events they encounter and reduce their sense of injustice. At the same time, people with a strong belief in a just world are less inclined to ask why they have to suffer injustice to reduce the negative impact of rumination on negative thoughts on their psychological state (Dalbert, 2002 ). In addition, the belief in living in a just world helps people build a sense of control, enables them to face difficulties in stressful situations, and motivates them to pursue their long-term goals (Tian, 2019 ; Igou et al., 2021 ). Therefore, adolescent athletes who firmly believe that the world is just often adopt more positive behavior and mentality to deal with difficulties in training and competition and will not be easily discouraged in the face of setbacks, enabling them to establish stronger mental toughness."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 23,
+      "chunk_id": "c49566b0-141a-4490-a0af-d19a28f1311f",
+      "cited_text": "Mediating Role of Meaning in Life Between Belief in a Just World and Mental Toughness The study has also shown that the search for meaning and the presence of meaning played parallel mediating roles between belief in a just world and mental toughness. The results suggest that belief in a just world was positively associated with meaning in life for adolescent athletes. This is consistent with the viewpoint of Igou et al. ( 2021 ), which suggested that people who believe in a just world have a greater sense of certainty and belonging, and the need for these two senses is closely linked to the basic need for meaning in life. Thus, when belief in a just world increases, people's sense of meaning in life is enhanced. Meanwhile, another result from the current study is that meaning in life was positively associated with adolescent athletes' mental toughness. This result supports the interpretation of a previous study, where the experience of meaning in life was an important factor in the optimization of individual psychological function in emerging adults (Soucase et al., 2021 ). Based on the aforementioned aspects, belief in a just world appears to be related to the meaning in life (search for meaning and presence of meaning), which contributes to mental toughness."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 24,
+      "chunk_id": "5e78f352-c3cc-4d48-b58f-b3dea74ffd31",
+      "cited_text": "The results of this study broadened the group to which the view is applicable that just-world and life meaning theories can effectively promote individual psychology. In previous studies, belief in a just world and meaning in life were often discussed in relation to stressful situations. Dalbert and Stoeber ( 2006 ) reported that the strength of students' belief in a just world was negatively correlated with the stress of their school life. Otto and Schmidt ( 2007 ) indicated that the belief in a just world could compensate for the pressure people experience in the workplace and protect their mental health, while Park and Baumeister ( 2017 ) proved the connection between people's perception of the meaning of life and their daily stressors. Based on the competitive sports environment, the pressure experienced by Chinese adolescent athletes is unique, continuous, and changing. However, our results show that in this special group of Chinese adolescent athletes, belief in a just world and meaning in life also had positive significance for individual psychological resources such as mental toughness."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 25,
+      "chunk_id": "40ce70a1-b7e1-4b38-95b3-822f484fa987",
+      "cited_text": "Implications With the continuous development of competitive sports, mental toughness, which is a symbol of athletes' spiritual culture and the crucial psychological advantage of athletes, has increasingly been subject to attention. The results of this study provide strategies for improving the mental toughness of adolescent athletes and helping them maintain high levels of subjective and objective performance under the pressure of training and competition, thus providing practical guidance for the training of adolescent athletes. Specifically, coaches and managers should strengthen the protection and cultivation of adolescent athletes' belief in a just world and the sense of meaning in life in their daily training and life, which will better develop the mental toughness of adolescent athletes. In terms of strategies to maintain and develop adolescent athletes' belief in a just world, Lerner ( 1980 ) pointed out that strategies to deal with the threat of unjust situations can mainly be divided into four categories: rational strategy, irrational strategy, protective strategy, and defensive strategy. The rational strategy involves reconstructing justice at a realistic level, which mainly requires preventing the occurrence of unfair events and compensating those who are affected by unfair events after their occurrence. The irrational strategy reconstructs justice at a cognitive level, including the reinterpretation of the attribution of unfair events. Moreover, the protective strategy is a coping strategy from the perspective of worldview construction. It refers to people's belief in ultimate justice, which is used to reevaluate the current injustice, that is, to believe that the world will be just in the long run and that the present injustice will be compensated for by future justice. The defensive strategy is a kind of cynical self-protection, in which people believe that the world is inherently unjust so that it does not matter whether their beliefs in justice are threatened or not, and it is also the last-resort defense mechanism that is considered when all other strategies fail. It is worth noting that the defensive strategy may not be appropriate for adolescent athletes because it can cause a person's belief in a just world to collapse. According to the results of this study, it may lead to the loss of a sense of meaning in life for adolescent athletes, thus compromising their mental toughness. However, the other strategies can be considered to maintain and enhance individuals' belief in a just world from multiple aspects, such as reality and cognition, so as to enhance the sense of meaning in the life of adolescent athletes and promote the development of their mental toughness."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 26,
+      "chunk_id": "fdcd1fd6-50e6-4669-b9bb-bdd0f92d00e0",
+      "cited_text": "Mediation Effects of Meaning in Life The concept of meaning in life is the individuals' perception of their self-existence and importance, as well as their understanding, the pursuit of their purpose, and the value of life (Heintzelman and King, 2016 ). Frankl ( 1963 ) believed that the pursuit of the sense of meaning of life is a natural psychological process found in everyone and is the most basic primitive motivation of humankind. According to the meaning-making model proposed by Park and George ( 2013 ), beliefs constitute the core schema of individuals' interpretation of life experience, which form an essential basis for individuals to develop their own unique and relatively stable experience of the meaning of life. Belief in a just world can lead people to have a more positive self-evaluation and can provide internal motivation for individuals to pursue their long-term goals, which is helpful for experiencing the meaning of life (Dalbert, 1999 ; Hafer, 2000 ). Meaning in life can help people realize the value of their existence, have a higher sense of self-efficacy and correct attribution, face various challenges with a positive attitude, and continue to strive toward achieving their goals in times of difficulty (Heintzelman and King, 2014 ). Therefore, it can be inferred that belief in a just world and a sense of meaning in life can serve as unique internal resources to meet the needs of athletes in training, competition, and life, thus giving them a higher level of mental toughness."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 27,
+      "chunk_id": "285d24d0-f074-4107-8297-9e91e7249fdc",
+      "cited_text": "Steger et al. ( 2006 ) pointed out that the sense of meaning in life includes two independent dimensions: the search for meaning and the presence of meaning. The search for meaning reflects an individual's motivation and direction to search for meaning in life, while the presence of meaning represents a person's subjective feeling of a meaningful life (Steger et al., 2006 ). The search for meaning focuses on motivation and process, concerning the active degree of drive to find meaning in one's life; the presence of meaning emphasizes experiences and results, focusing on individuals' understanding and perception of their life goals and mission (Steger et al., 2006 ). Because the two dimensions have different emphases, the relationship between them remains uncertain (Steger et al., 2008 ). Previous studies have also shown that the search for meaning and the presence of meaning have different effects on the psychological characteristics of individuals (Yek et al., 2017 ). Therefore, the current study investigated the mediating effects of the two dimensions of meaning in life on the relationship between belief in a just world and adolescent athletes' mental toughness, respectively."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 28,
+      "chunk_id": "7b3267bf-05ce-4b48-8625-64397780713b",
+      "cited_text": "The critical finding of this study was that there were significant differences between the search for meaning and the presence of meaning in the mediating effect between belief in a just world and mental toughness. Specifically, the presence of meaning had a significantly more positive association with mental toughness than the search for meaning. This confirmed the finding of Steger et al. ( 2006 ), who viewed the search for meaning and the presence of meaning as two independent dimensions of meaning in life, with different emphases. The result is also similar to that of a previous study, which reported that the presence of meaning was related to higher levels of positive effects, whereas the search for meaning was not (Barnett et al., 2018 ). Therefore, compared with the pursuit of meaning, the presence of meaning is more closely related to the positive psychological quality of individuals."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 29,
+      "chunk_id": "18b714d5-4c07-442e-970c-a82474bcdf31",
+      "cited_text": "Mental Toughness of Adolescent Athletes A high level of competitive performance and cultural symbols in line with social expectations such as the spirit of perseverance and self-challenge are the basis for athletes to prove their competitive, hard power and give full play to their soft power of sports. Mental toughness is a unique concept developed in sports psychology (Guillén and Laborde, 2014 ). It refers to a psychological advantage whereby athletes can maintain a high level of concentration and confidence, firmly pursue personal goals when facing stressful situations, overcome adversity, and even demonstrate better sports performance under challenging circumstances (Gucciardi et al., 2015 ). Previous research studies have illustrated that mental toughness not only is a positive factor in promoting athletes' competitive performance but also exerts a positive influence on the psychological states of athletes, which can stimulate their enthusiasm and investment in training and enable them to avoid burnout (Lou et al., 2014 ; Cowden, 2016 ; Ye et al., 2016 ; Madigan and Nicholls, 2017 ). Adolescence is a critical stage of life in terms of individuals' overall development (Arnett, 1999 ). Psychological resources cultivated by athletes during their youth can help them better face pressures and dilemmas in their future sports careers, laying a solid foundation for their own sports career development (Chen et al., 2015 )."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 30,
+      "chunk_id": "aa5abb34-0c1d-4b84-b4f3-44a69c3f18a9",
+      "cited_text": "Due to the significance of mental toughness to athletes, numerous studies have explored its influencing factors. Nicholls et al. ( 2009 ) found that athletes' mental toughness differs significantly according to gender, age, and sports experience. Lou et al. ( 2014 ) pointed out that team culture, social support, motor ability, coping strategy, and stress-hardy personality are important factors affecting Chinese athletes' mental toughness. Based on the basic psychological needs theory, Mahoney et al. ( 2014 ) found that the satisfaction of basic psychological needs was significantly related to the level of mental toughness of young athletes. However, although these studies partially revealed the influencing factors of athletes' mental toughness, no research has been conducted on athletes' mental toughness from the perspective of a personal belief system. As a basic component of individuals' values, the belief system has an important impact on their cognitive process and behavioral response (Yang, 2006 ), and mental toughness is a positive embodiment of these two aspects. Therefore, research exploring the relationship between personal belief and athletes' mental toughness is necessary, which is still lacking within the mental toughness scholarship."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 31,
+      "chunk_id": "dbac9e2b-cf1d-4f11-be26-c1b805c211fe",
+      "cited_text": "Discussion Group Differences of Belief in a Just World, Meaning in Life, and Mental Toughness in Adolescent Athletes Age was negatively associated with belief in a just world, presence of meaning, and mental toughness of adolescent athletes. Perhaps as athletes grow older and gain more life experience, they begin to reflect on the question of a just world. The cruelty of competitive sports and the emphasis on “geniuses” have intensified the doubts of adolescent athletes about whether the world really is just (Lacerda and Mumford, 2010 ). Moreover, with increasing physiological age, athletes' performance will reach a “plateau,” which makes it difficult to achieve significant progress (Corso, 2018 ). At this time, they may feel that they have invested too much in sports and do not have much opportunity to develop other life skills (Sun et al., 2020 ). This situation makes adolescent athletes worry that they are not equipped to face life away from competitive sports. Therefore, this reduces the presence of meaning for adolescent athletes and makes it difficult for them to maintain a higher level of mental toughness. The finding that male adolescents are superior to female adolescents in their belief in a just world, meaning in life, and mental toughness may be attributed to the fact that female adolescents are more modest when evaluating themselves (Rudman, 1998 ). In addition, in current society, the competitive sports context is often associated with masculinity (Clément-Guillotin and Fontayne, 2011 ). This stereotype results in male adolescent athletes receiving more social support. Thus, they will demonstrate a higher level of positive psychological resources."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 32,
+      "chunk_id": "150eaeb3-1a7f-4cbf-987b-f67f8dcd9001",
+      "cited_text": "The results show that compared with the non-level athletes, the master sportsman and first-level athletes have a higher level of search for meaning, which indicates that the search for meaning may be an essential psychological driving force underlying the difference between elite and ordinary athletes. Moreover, athletes with long training experience invest more time and energy in competitive sports and encounter more difficulties. In order to avoid cognitive dissonance caused by a conflict between pain and persistence of training in competitive sports (Festinger and Carlsmith, 1959 ), they are more inclined to think that sports give meaning to their lives. Furthermore, adolescent athletes who have changed sports projects may feel abandoned by the team and think that the world is unjust."
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 33,
+      "chunk_id": "2bafd688-9e57-4f3c-8492-e999cf63eebc",
+      "cited_text": "Conflict of interest The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. References 1 Arnett J. J. ( 1999). Adolescent storm and stress, reconsidered. Am. Psychol. 54, 317– 326. 10.1037/0003-066X.54.5.317 Pubmed Abstract CrossRef Google Scholar 2 Barnett M. Moore J. M. Garza C. J. ( 2018). Meaning in life and self-esteem help hospice nurses withstand prolonged exposure to death. J. Nurs. Manag. 27, 775– 780. 10.1111/jonm.12737 Pubmed Abstract CrossRef Google Scholar 3 Callan M. J. Shead N. W. Olson J. M. ( 2009). Foregoing the labor for the fruits: the effect of just world threat on the desire for immediate monetary rewards. J. Exp. Soc. Psychol . 45, 246– 249. 10.1016/j.jesp.2008.08.013 CrossRef Google Scholar 4 Chen L. H. Kee Y. H. Chen M. Y. ( 2015). Why grateful adolescent athletes are more satisfied with their life: the mediating role of perceived team cohesion. Soc. Indic. Res. 124, 463– 476. 10.1007/s11205-014-0798-0 CrossRef Google Scholar 5 Clément-Guillotin C. Fontayne P. ( 2011). Situational malleability of gender schema: the case of the competitive sport context. Sex Roles64 , 426– 439. 10.1007/s11199-010-9912-1 CrossRef Google Scholar 6 Corso M. ( 2018). Developmental changes in the youth athlete: implications for movement, skills acquisition, performance and injuries. J. Can. Chiropr. Assoc. 62, 150– 160. Pubmed Abstract Google Scholar 7 Cowden R. G. ( 2016). Competitive performance correlates of mental toughness in tennis: a preliminary analysis. Percept. Mot. Skills123 , 341– 360. 10.1177/0031512516659902 Pubmed Abstract CrossRef Google Scholar 8 Dalbert C. ( 1999). The world is more just for me than generally: about the personal belief in a just world scale's validity. Soc. Justice Res. 12, 79– 98. 10.1023/A:1022091609047 CrossRef Google Scholar 9 Dalbert C. ( 2002). Beliefs in a just world as a buffer against anger. Soc. Justice Res. 15, 123– 145. 10.1023/A:1019919822628 CrossRef Google Scholar 10 Dalbert C. Stoeber J. ( 2006). The personal belief in a just world and domain-specific beliefs about justice at school and in the family: a longitudinal study with adolescents. Int. J. Dev. Biol. 30, 200– 207. 10.1177/0165025406063638 CrossRef Google Scholar 11 Fan R. Wang B. ( 2020). Relationship between self-enhancing humor style and athletes' mental toughness: the mediating effect of sense making of adversity. J. Tianjin Univ. Sport35 , 356– 360. 10.13297/j.cnki.issn1005-0000.2020.03.017 CrossRef Google Scholar 12 Festinger L. Carlsmith J. M. ( 1959). Cognitive consequences of forced compliance. J. Pers. Soc. Psychol . 58, 203– 210. 10.1037/h0041593 Pubmed Abstract CrossRef Google Scholar 13 Frankl V. E. ( 1963). Man's Search for Meaning: An Introduction to Logotherapy. New York, NY: Washington Square Press. Google Scholar 14 Furnham A. ( 2003). Belief in a just world: research progress over the past decade. Pers. Individ. Differ. 34, 795– 817. 10.1016/S0191-8869(02)00072-7 CrossRef Google Scholar 15 Gucciardi D. F. Hanton S. Gordon S. Mallett C. J. Temby P. ( 2015). The concept of mental toughness: tests of dimensionality, nomological network and traitness. J. Pers. 83, 26– 44. 10.1111/jopy.12079 Pubmed Abstract CrossRef Google Scholar 16 Gucciardi D. F. Zhang C. Q. Ponnusamy V. Si G. Y. Stenling A. ( 2016). Cross-cultural invariance of the mental toughness inventory among australian, chinese, and malaysian athletes: a Bayesian estimation approach. J. Sport Exercise Psy. 38, 187– 202. 10.1123/jsep.2015-0320 Pubmed Abstract CrossRef Google Scholar 17 Guillén F. Laborde S. ( 2014). Higher-order structure of mental toughness and the analysis of latent mean differences between athletes from 34 disciplines and non-athletes. Pers. Individ. Differ. 60, 30– 35. 10.1016/j.paid.2013.11.019 CrossRef Google Scholar"
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 34,
+      "chunk_id": "be077853-de7b-4520-a8db-84b8790782c2",
+      "cited_text": "37 Soucase B. Garcia-Alandete J. Rubio-Belmonte C. ( 2021). Presence of/search for meaning and positive psychological functioning in Spanish emerging adults. Curr. Psychol. 10.1007/s12144-021-02394-z. [Epub ahead of print]. CrossRef Google Scholar 38 Steger M. F. Frazier P. Oishi S. Kaler M. ( 2006). The meaning in life questionnaire: assessing the presence of and search for meaning in life. J. Couns. Psychol. 53, 80– 93. 10.1037/0022-0167.53.1.80 CrossRef Google Scholar 39 Steger M. F. Kashdan T. B. Sullivan B. A. Lorentz D. ( 2008). Understanding the search for meaning in life: personality, cognitive style, and the dynamic between seeking and experiencing meaning. J. Pers. 76, 199– 228. 10.1111/j.1467-6494.2007.00484.x Pubmed Abstract CrossRef Google Scholar 40 Su Z. Q. Zhang D. J. Wang X. Q. ( 2012). Revising of belief in a just world scale and its reliability and validity in college students. Chin. J. Behav. Med. Brain Sci. 21, 561– 563. 10.3760/cma.j.issn.1674-6554.2012.06.026 CrossRef Google Scholar 41 Sun G. X. Zhao J. Y. Tian S. Y. Zhang L. W. Jia C. X. ( 2020). Psychological strain and suicidal ideation in athletes: the multiple mediating effects of hopelessness and depression. Int. J. Environ. Res. Public Health17 , 8087. 10.3390/ijerph17218087 Pubmed Abstract CrossRef Google Scholar 42 Tang D. D. Wen Z. L. ( 2020). Statistical approaches for testing common method bias: problems and suggestions. J. Psychol. Sci. 43, 215– 233. 10.16719/j.cnki.1671-6981.20200130 CrossRef Google Scholar 43 Tian X. L. ( 2019). Negative life events and life satisfaction in university students: belief in a just world as a mediator and moderator. J. Health Psychol. 24, 526– 534. 10.1177/1359105316678054 Pubmed Abstract CrossRef Google Scholar 44 Wu P. J. Li H. ( 2014). Cultural differences of the belief in a just world. Adv. Psychol. Sci. 22, 1814– 1822. 10.3724/SP.J.1042.2014.01814 CrossRef Google Scholar 45 Xiao M. Cheng Y. Chen L. ( 2015). Correlation study about view in a just world and subjective well-being: the moderate effect of psychological capital—chinese undergraduates, in International Conference on Advanced Management Science and Information Engineering ( Lancaster, PA), 389– 397. Google Scholar 46 Yan W. ( 2020). Olympic game as a digital media product. Market. Manage. Innov. 3, 306– 318. 10.21272/mmi.2020.3-22 CrossRef Google Scholar 47 Yang Y. ( 2006). The psychological link between the individual and society: the concept of social mentality. Sociol. Stud. 4, 117– 131. 10.19934/j.cnki.shxyj.2006.04.006 CrossRef Google Scholar 48 Ye L. Wang B. Wu M. Liu Z. J. Dong L. S. ( 2016). Effect of social support on athlete engagement: serial mediation of mental toughness and coping style. J. Beijing Sport Univ . 39, 75– 82. 10.19582/j.cnki.11-3785/g8.2016.07.011 CrossRef Google Scholar 49 Yek M. H. Olendzki N. Kekecs Z. Patterson V. Elkins G. ( 2017). Presence of meaning in life and search for meaning in life and relationship to health anxiety. Psychol. Rep . 120, 383– 390. 10.1177/0033294117697084 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "a6030d59-cd50-4f87-a5a7-eeea2c3141d2",
+      "citation_number": 35,
+      "chunk_id": "a10eba56-ecf5-4e7a-bd14-fd78dcdb4e5a",
+      "cited_text": "Article metrics View details Abstract Mental toughness is an essential component of adolescent athletes' athletic careers and lives. Evidence supports the positive effect of belief in a just world on individual psychological development, but the relationship between belief in a just world and mental toughness of adolescents has not been tested. In order to determine the influencing factors of mental toughness and explore effective strategies for improving adolescent athletes' mental toughness, this study introduced just world and life meaning theories to explore the relationship between belief in a just world, meaning in life (search for meaning/presence of meaning), and mental toughness. Based on the data of 1,544 adolescent athletes from Yantai and Qingdao in Shandong Province, China, we tested a parallel mediation model that considered the search for meaning and presence of meaning as mediators. The results were predicted as follows: there is a significant positive correlation between belief in a just world and mental toughness, while the relationship between belief in a just world and mental toughness was partially mediated by the search for meaning and the presence of meaning in life. Furthermore, it is worth noting that the presence of meaning played a more influential role than the search for meaning. The results suggest that belief in a just world is connected to the mental toughness of adolescent athletes via the meaning in life. Therefore, maintaining and promoting the level of belief in a just world and enhancing the sense of meaning in life may be an effective strategy to develop the mental toughness of adolescent athletes. The findings of this study can help develop the mental toughness of adolescent athletes and help them maintain a high level of subjective and objective performance under the pressure of training and competition, providing practical guidance for coaches and administrators in the training of adolescent athletes."
+    }
+  ]
+}

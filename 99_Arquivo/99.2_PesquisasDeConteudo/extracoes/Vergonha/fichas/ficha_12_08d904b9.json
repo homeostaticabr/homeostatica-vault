@@ -1,0 +1,797 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Lupis SB, Sabik NJ, Wolf JM [1, 2].\n- **Exact Full Title:** Role of shame and body esteem in cortisol stress responses [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Journal of Behavioral Medicine* (*J Behav Med*), 2016 (published online 2015 Nov 17; issue date 2016 Apr; PMC available 2016 Nov 28), 39(2):262–275 [1, 3]. DOI: `10.1007/s10865-015-9695-5`; PMCID: `PMC5125296`; PMID: `26577952`; URL: `https://pmc.ncbi.nlm.nih.gov/articles/PMC5125296/` [1, 3, 4].\n- **Study Design:** Experimental laboratory acute psychosocial stress study (Trier Social Stress Test [TSST] with repeated salivary cortisol sampling, observational facial action coding, and self-report questionnaires) [3, 5-7].\n- **Population / Sample:** 55 healthy undergraduate and general campus students were recruited (30 females; age 21.3 ± 3.5 years), excluding non-native English speakers, individuals with cardiovascular or chronic diseases, those taking medications affecting stress hormones (beta-blockers, statins, blood pressure medications), and females using oral contraceptives [8]. After exclusions (incomplete questionnaires *N* = 7, incomplete biological data *N* = 1, insufficient video quality *N* = 1, state shame > 2 SD above mean *N* = 1, body esteem > 2 SD below mean *N* = 1), the final sample was *N* = 44 (24 females, 20 males; age 20.5 ± 2.1 years; BMI 23.3 ± 3.8 kg/m²; 52% Caucasian, 34% Asian, 4.5% African-American, 4.5% Latin-American, 2.3% \"other\", 2.3% declined) [9, 10]. Repeated-measures cortisol ANOVA included *N* = 41 participants with complete cortisol data [11].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Psychometric Tools, Biomarkers, and Experimental Tasks:**\n  - **Acute Psychosocial Stressor:** Trier Social Stress Test (TSST), conducted between 14:00 and 17:00 after a 30-min resting/questionnaire period, consisting of a 5-min preparation period, a 5-min mock \"dream job\" speech, and a 5-min mental arithmetic task (counting backwards from 2043 by 17) before a neutral male/female panel in white lab coats and a video camera (with participants informed their body language was evaluated and videotaped) [5, 6].\n  - **Biomarker (HPA Axis Reactivity):** Salivary free cortisol (nmol/L) collected via salivettes at 1 min pre-TSST (baseline) and +1, +10, +30, and +60 min post-TSST, assayed via chemiluminescence-immunoassay (intra- and inter-assay CV < 8%) [5, 12]. Outcomes were log10(cortisol + 1)-transformed maximum cortisol increase (peak post-TSST minus baseline), \\\\(\\text{AUC}_g\\\\), and \\\\(\\text{AUC}_i\\\\) [13, 14].\n  - **Observational Emotion Expression:** Frame-by-frame (1/30 s) EMFACS coding of TSST video recordings by a certified FACS coder for shame (Action Units [AU] 54 + 64: head tilt down with eyes down, optional slumped posture) and embarrassment (AU 12 + 54 + 55 or 12 + 54 + 56: fake smile and head tilt down/side, optional hand touching face), extracting count, total duration, average duration, average intensity (1–5), and maximum intensity [7, 15]. Due to low shame incidence, shame and embarrassment were combined into a dichotomous \"self-conscious emotions\" (presence/absence) variable [16].\n  - **Psychometric Instruments:** Body-Esteem Scale for Adolescents and Adults (BESAA; 23 items covering appearance, weight concerns, and attributions; \\\\(\\alpha = .93\\\\)) [17]; State Shame and Guilt Scale (SSGS) shame subscale (5-point Likert; \\\\(\\alpha = .76\\\\)) administered immediately post-TSST [5, 18]; and Trait Shame and Guilt Scale (TSGS) shame subscale (assessing chronic shame over the past few months; \\\\(\\alpha = .74\\text{–}.76\\\\)) administered pre-TSST [3, 19].\n- **Direction of Significant vs. Non-Significant Effects (controlling for BMI unless noted):**\n  - **TSST Manipulation Check:** Cortisol changed significantly over time (*F*(4, 160) = 7.12, *p* < .001), increasing on average 32.93% over baseline (mean maximum increase 2.92 ± 6.42 nmol/L) [11].\n  - **Gender Differences:** Females reported higher state shame (*F*(1, 41) = 5.09, *p* = .03), higher trait shame (*F*(1, 41) = 5.21, *p* = .028), and lower body esteem (*F*(1, 41) = 4.71, *p* = .036) than males, whereas maximum cortisol increases did not differ significantly by gender (*F*(1, 41) = .41, *p* = .53) [20].\n  - **Shame and Cortisol Reactivity:**\n    - *Trait shame:* Higher trait shame significantly predicted stronger maximum cortisol increases (\\\\(\\beta = .48\\\\), *p* = .013, \\\\(R^2 = .193\\\\)) and higher \\\\(\\text{AUC}_i\\\\) (*p* = .026), with no significant gender interaction (*p* = .42) [14, 20, 21]. In subgroup analyses, trait shame positively predicted cortisol increases in cortisol responders (*N* = 28; \\\\(\\beta = .64\\\\), *p* = .011, \\\\(R^2 = .37\\\\)) but not in non-responders (*N* = 16; *p* = .68) [14].\n    - *State shame (self-report):* Null association with maximum cortisol increases (main effect *p* = .28; gender × state shame *p* = .67, \\\\(R^2 = .077\\\\)) and \\\\(\\text{AUC}_i\\\\) (*p* > .13) [14, 20, 21].\n    - *Facial expressions:* Only 8/44 participants expressed shame and 21/44 expressed embarrassment (23/44 showed any self-conscious emotion) [16]. Presence/absence of self-conscious emotions did not predict cortisol responses (*p* = .85), nor did shame expression alone (all *ps* > .12) or embarrassment expression alone (all *ps* > .54) [20, 22].\n    - *Self-report vs. expression convergence:* State shame and trait shame were positively correlated (*r*(40) = .49, *p* = .001), but neither was associated with expressed self-conscious emotions (state shame: *p* = .94; trait shame: *p* = .45) [23, 24].\n  - **Body Esteem, Shame, and Cortisol Reactivity:**\n    - Lower body esteem was significantly associated with higher trait shame across both genders (\\\\(\\beta = -.39\\\\), *p* = .049, \\\\(R^2 = .230\\\\)) and negatively correlated with BMI (*r*(44) = −.33, *p* = .028) [24-26].\n    - Body esteem did not predict state shame (*p* = .24) or self-conscious emotion expression (*p* = .44) [25, 26].\n    - Lower body esteem predicted stronger cortisol stress responses (*p* = .022 reported in the Abstract; trend-level main effect when controlling for BMI in Results: \\\\(\\beta = -.36\\\\), *p* = .091, \\\\(R^2 = .12\\\\); significantly predicting lower cortisol increases with higher body esteem among cortisol non-responders: \\\\(\\beta = -.83\\\\), *p* = .048, \\\\(R^2 = .40\\\\)) [3, 14, 26].\n    - *Moderation:* Body esteem did not moderate the link between cortisol responses and state shame (*p* = .58) or trait shame (*p* = .74) [27, 28]. A trend-level interaction emerged between body esteem and expressed self-conscious emotions (*p* = .094, \\\\(R^2 = .138\\\\)): lower body esteem was linked to stronger cortisol responses at a trend level in participants *not* expressing self-conscious emotions (*B* = −.14, \\\\(\\beta = -.43\\\\), *p* = .068), but was unrelated in those expressing them (*p* = .58) [27, 28].\n    - \\\\(\\text{AUC}_g\\\\) (total cortisol output) was unrelated to all shame measures (all *ps* > .29) and body esteem (all *p* > .78) [14].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Allostasis, Allostatic Load, and Stress Physiology:** Acute sympathetic nervous system (SNS) and HPA axis activation (cortisol secretion) is adaptive in the short term (Sapolsky et al., 2000), but repeated or sustained activation produces \"allostatic load,\" altering reactivity patterns and basal activity and contributing to negative physical and mental health outcomes (Goldstein & McEwen, 2002; McEwen & Seeman, 1999; Tsigos & Chrousos, 2002) [29, 30]. Cortisol responses are slower and more sustained than SNS measures (Sapolsky, 2000) [31].\n- **Social Self-Preservation Theory & Shame:** Threats to the \"social self\" (lowering self-esteem, social status, and personal worth) are proposed to elicit shame and activate the HPA axis (Dickerson & Kemeny, 2004; Gruenewald et al., 2004, 2006) [32]. However, a meta-analysis failed to confirm a consistent relationship between acute shame experience and cortisol stress responses (Denson et al., 2009) [33, 34].\n- **Disengagement, Dissociation, and Protective Inhibition:** Chronic shame and shame-proneness are linked to disengagement and dissociation coping strategies (Irwin, 1998; Talbot et al., 2004; Thomson & Jaque, 2013) used to avoid shame-related arousal during or in anticipation of stressors (Mason et al., 2001; Tops et al., 2006), formalized as \"protective inhibition\" (Tops et al., 2008) [35]. Shame-prone individuals may also display \"safer\" emotions such as anger or contempt (Gao et al., 2011), and greater body shame is associated with avoidant coping (Choma et al., 2009) [36].\n- **Emotion Measurement Discrepancies:** Post-stressor self-reports reflect cognitively processed, retrospective perceptions subject to recall bias (Crockett et al., 1987; Derakshan & Eysenck, 1999; Myers & Brewin, 1995), whereas facial coding captures immediate, visceral, or masked expressions (Ekman & Friesen, 1978; Keltner & Bonanno, 1997; Lupis et al., 2014) [7, 37, 38].\n- **Sociocultural Theory of Body Image & Gender:** Media, family, and peer reinforcement of appearance ideals leads to internalization, body dissatisfaction, low body esteem, body shame, and rumination in clinical (eating disorders) and non-clinical populations (Andrews, 1997; Bedford & Johnson, 2006; Bessenoff & Snow, 2006; Etu & Gray, 2010; Frank, 1991; Fredrickson & Roberts, 1997; Grabe et al., 2007; Gutiérrez-Maldonado et al., 2010; Noll & Fredrickson, 1998; Sanftner et al., 1995; Stice, 2002; Tangney, 1995; Thompson et al., 1999) [39]. Body esteem is linked to psychological and physiological stress (Croghan et al., 2006; Geiger et al., 2014) [40], with sociocultural drivers differing by gender: female self-concept is proposed to be driven by attractiveness (translating to power and workplace/economic advantages; Etcoff, 2000; Moffitt & Szymanski, 2011; Andreoni & Petrie, 2008), whereas male self-concept is driven by effectiveness/performance (Franzoi, 1995; McCabe & McGreevy, 2011; Olivardia et al., 2004) [41, 42].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:**\n  - Acute activation of the SNS and HPA axis during psychosocial threat is functionally adaptive in the short term [30, 43]. However, repeated or sustained activation—such as heightened cortisol reactivity driven by chronic trait shame or low body esteem—generates \"allostatic load,\" manifesting as altered reactivity patterns and dysfunctions in basal activity that contribute to negative physical and mental health outcomes [29, 30, 43, 44]. Conversely, cited literature notes that chronic shame-related disengagement and rejection sensitivity can also be associated with psychogenic lowering of urinary cortisol or hypocortisolism (\"protective inhibition\") [35, 45, 46].\n- **1. Operational Definition:**\n  - *State shame* is operationalized as an acute, global negative feeling about the self (e.g., feeling like a bad person or wanting to sink into the floor and disappear) following a stressor [18].\n  - *Trait shame* (measured via TSGS) is operationalized as chronic shame experienced over the past few months rather than dispositional shame-proneness [19].\n  - *Expressive shame* is defined behaviorally via EMFACS as AU 54 + 64 (head tilt down with eyes down, optional slumped posture) [7].\n- **2. Associated or Derived Emotions:**\n  - *Embarrassment* (AU 12 + 54 + 55 or 12 + 54 + 56: fake smile with head tilt down/side) is theoretically and behaviorally grouped with shame as a self-conscious emotion [7, 16]. During the TSST, participants also frequently reported *anger* and *fear* [34], and cited literature notes that shame-prone individuals may substitute a \"safer\" emotion such as *anger* or *contempt* [36].\n- **3. Phenomenology & Subjective Pain:**\n  - Shame is experienced subjectively as a global negative evaluation of the self, captured by perceptions of being a \"bad person\" or wanting to \"sink into the floor and disappear\" [18]. Low body esteem involves negative self-evaluations of appearance and weight and feeling self-conscious about how others evaluate one's body [17, 39, 47].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:**\n  - Internalization of sociocultural weight and appearance ideals produces self-discrepancy, negative body attributions (believing others judge one's appearance negatively), and rumination [17, 39]. Retrospective self-reports of shame reflect cognitive processing and self-reflection rather than raw in-the-moment affect [37, 38]. Gendered self-concept beliefs may shape threat appraisal, with attractiveness driving female self-concept and effectiveness/performance driving male self-concept [42].\n- **7. Compensatory Behavioral Patterns:**\n  - Individuals with chronic shame or body shame are cited as using *disengagement*, *dissociation*, and *avoidant coping* strategies to reduce shame-related arousal during or in anticipation of stressors (\"protective inhibition\") [35, 36]. They may also deliberately mask facial expressions [37] or display \"safer\" emotions like anger or contempt [36].\n- **10. Main Triggers:**\n  - *Laboratory trigger:* The TSST, which combines uncontrollable social-evaluative threat (mock job interview and mental arithmetic before a neutral panel) with explicit physical display and evaluation of body language on video [6, 40].\n  - *Real-world/theoretical triggers:* Situations threatening the \"social self\" (self-esteem, social status, personal worth) [32] and sociocultural exposure to appearance ideals via media, family, and peers [39].\n- **11. Possible Systemic Origins:**\n  - Sociocultural theory posits that media exposure and interactions with family and peers reinforce attractiveness standards; internalizing these expectations fosters low body esteem and body shame [39]. Gendered sociocultural norms further differentiate appearance-based vs. performance-based self-concepts [42].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - *Cortisol (glucocorticoids):* Salivary free cortisol (nmol/L) is the primary biomarker measured [12]. Glucocorticoids exert permissive, suppressive, stimulatory, and preparative actions during stress (Sapolsky et al., 2000) [30, 45]. Oral contraceptives and menstrual cycle phase are noted moderators of HPA axis cortisol reactivity (Kirschbaum et al., 1999) [8, 48].\n- **14. Systemic Physiological Responses:**\n  - Psychosocial stress activates both the SNS (cardiovascular responses, heart rate) and the HPA axis (cortisol secretion) [6, 30, 31, 38]. Motor/postural expressions of shame involve downward head tilt, downward gaze, and optional slumped posture [7].\n- **15. Stress Axes Activation (HPA & SAM):**\n  - The TSST reliably activates the HPA axis (+32.93% cortisol increase) [11]. Chronic trait shame and low body esteem independently predict stronger acute HPA axis (cortisol) reactivity, whereas acute state shame and facial expressions of shame/embarrassment do not [3, 20, 26, 44]. Because cortisol kinetics are slower and more sustained than SNS responses, peak cortisol may reflect an integrated sum of emotional/cognitive processes over time rather than brief facial micro-expressions [31].\n- **18. Subtle or Latent Signs:**\n  - Brief facial expressions lasting fractions of a second (coded at 1/30 s resolution) can occur even when participants attempt to mask emotions [7, 37]. Furthermore, individuals with high trait shame exhibit physiological HPA hyperreactivity even in the absence of elevated acute state shame or overt facial shame expressions [35, 36].\n- **19. Protective & Regulation Strategies:**\n  - High body esteem appears to buffer cortisol stress responses (notably among cortisol non-responders and participants not expressing self-conscious emotions) [14, 27, 49], and physical attractiveness/high body esteem in women is cited as translating into feelings of power [42]. The authors propose body esteem manipulation as a potential target for health interventions to reduce stress-related outcomes [50]. While disengagement and dissociation may protect psychologically against acute shame arousal, they do not prevent physiological cortisol reactivity [35].\n- **20. Integrative Psychophysiological Loop:**\n  - Internalization of sociocultural appearance standards and chronic trait shame foster negative body esteem [26, 39]. During acute social-evaluative threat, individuals with chronic shame or body dissatisfaction may engage in cognitive disengagement or avoidant coping that suppresses overt state shame expression, yet they still mount an exaggerated HPA axis (cortisol) response [35, 36]. Over time, repeated activation of this HPA response contributes to allostatic load and negative health outcomes [30, 43].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - *Investigated biomarker:* Salivary free cortisol (maximum increase, \\\\(\\text{AUC}_g\\\\), \\\\(\\text{AUC}_i\\\\)) [12-14].\n  - *Descriptive literature associations:* Shame and body dissatisfaction/body shame are linked in cited literature to eating disorders and disordered eating [39], depression [35, 39, 41], combat-related PTSD [35, 45], smoking [40], and general negative physical and mental health outcomes via allostatic load [29, 30, 43].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Relatively small sample size (*N* = 44):** Limited statistical power to detect smaller effects, particularly moderation effects (though post hoc power for *R*² = .24 with 5 predictors was .77, near Cohen's .80 convention) [48].\n2. **Sample homogeneity:** Participants were healthy, young undergraduate students with a relatively lean mean BMI (23.3 kg/m²), limiting generalizability to older, more diverse, overweight, or less healthy populations [48].\n3. **Uncontrolled menstrual cycle phase:** Although oral contraceptive users were excluded, analyses did not control for menstrual cycle phase, which moderates cortisol stress responses in women [48].\n4. **Combining shame and embarrassment expressions:** Due to low incidence of shame expressions (< 20% of participants), shame and embarrassment were combined into a dichotomous self-conscious emotion variable, which may have obscured differential links between specific shame expressions and cortisol [51, 52].\n5. **Narrow emotion focus:** Facial coding focused only on self-conscious emotions, omitting other emotions (e.g., anger, fear) known to influence SNS and HPA reactivity [52].\n6. **Lack of repeated pre-stress cortisol sampling:** Cortisol was sampled only once pre-TSST (1 min prior), preventing examination of anticipatory stress during the 30-min acclimation period [5, 52].\n\n---\n\n### E. Items Not Covered in This Source\n- `4, 6, 8, 9, 12, 16, 17`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Shame\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "49716fc8-a466-4055-b38c-a18c5be507b7",
+  "sources_used": [
+    "08d904b9-d802-4805-b07c-b4ae6a781c3c"
+  ],
+  "citations": {
+    "1": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "2": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "3": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "4": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "5": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "6": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "7": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "8": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "9": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "10": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "11": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "12": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "13": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "14": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "15": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "16": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "17": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "18": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "19": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "20": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "21": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "22": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "23": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "24": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "25": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "26": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "27": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "28": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "29": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "30": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "31": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "32": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "33": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "34": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "35": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "36": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "37": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "38": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "39": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "40": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "41": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "42": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "43": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "44": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "45": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "46": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "47": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "48": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "49": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "50": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "51": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+    "52": "08d904b9-d802-4805-b07c-b4ae6a781c3c"
+  },
+  "references": [
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 1,
+      "chunk_id": "59760525-2328-45d8-abd8-d3a39cb02637",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice J Behav Med . Author manuscript; available in PMC: 2016 Nov 28. Published in final edited form as: J Behav Med. 2015 Nov 17;39(2):262–275. doi: 10.1007/s10865-015-9695-5 Search in PMC Search in PubMed View in NLM Catalog Add to search Role of shame and body esteem in cortisol stress responses Sarah B Lupis Sarah B Lupis 1 Department of Psychology, Brandeis University, 415 South St, MS 062, Waltham, MA 02454, USA Find articles by Sarah B Lupis 1"
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 2,
+      "chunk_id": "fd31360b-bd0e-473c-ba8e-2f4e7aa38754",
+      "cited_text": ", Natalie J Sabik Natalie J Sabik 1 Department of Psychology, Brandeis University, 415 South St, MS 062, Waltham, MA 02454, USA 2 Health Studies, University of Rhode Island, 25 Independence Way, Kingston, RI 02881, USA Find articles by Natalie J Sabik 1, 2 , Jutta M Wolf Jutta M Wolf 1 Department of Psychology, Brandeis University, 415 South St, MS 062, Waltham, MA 02454, USA Find articles by Jutta M Wolf 1, ✉ Author information Article notes Copyright and License information 1 Department of Psychology, Brandeis University, 415 South St, MS 062, Waltham, MA 02454, USA 2"
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 3,
+      "chunk_id": "0262cd47-7f05-4900-83a5-e5441fc65803",
+      "cited_text": "Health Studies, University of Rhode Island, 25 Independence Way, Kingston, RI 02881, USA ✉ © Springer Science+Business Media New York 2015 ✉ Corresponding author. Issue date 2016 Apr. PMC Copyright notice PMCID: PMC5125296 NIHMSID: NIHMS831105 PMID: 26577952 The publisher's version of this article is available at J Behav Med Abstract Studies assessing the role of shame in HPA axis reactivity report mixed findings. Discrepancies may be due to methodological difficulties and inter-individual differences in the propensity to experience shame in a stressful situation. Hence, the current study combined self-report of shame and facial coding of shame expressions and assessed the role of body esteem as a moderator of the shame–stress link. For this, 44 healthy students (24F, age 20.5 ± 2.1 years) were exposed to an acute psychosocial stress paradigm (Trier Social Stress Test: TSST). Salivary cortisol levels were measured throughout the protocol. Trait shame was measured before the stress test, and state shame immediately afterwards. Video recordings of the TSST were coded to determine emotion expressions. State shame was neither associated with cortisol stress responses nor with body esteem (self-report: all ps ≥ .24; expression: all ps ≥ .31). In contrast, higher trait shame was associated with both negative body esteem ( p = .049) and stronger cortisol stress responses ( p = .013). Lastly, having lower body esteem predicted stronger cortisol stress responses ( p = .022); however, it did not significantly moderate the association between shame indices and cortisol stress responses (all ps ≥ .94). These findings suggest that body esteem and trait shame independently contribute to strength of cortisol stress responses. Thus, in addition to trait shame, body esteem emerged as an important predictor of cortisol stress responses and as such, a potential contributor to stress-related negative health outcomes."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 4,
+      "chunk_id": "2bd39799-1a68-47e8-bf49-1aec4636e66f",
+      "cited_text": "Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC5125296/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 5,
+      "chunk_id": "e471d643-1315-4822-9651-a942823703bc",
+      "cited_text": "Procedure Participants were asked to come to the laboratory on a weekday afternoon between 14:00 and 17:00. After being seated in a comfortable testing room, the experimenter explained the study protocol and asked for informed consent. This was followed by a resting period of 30 min, during which participants were asked to answer questionnaires. This period aimed at mitigating any stress experienced in anticipation of study participation or the upcoming stressful task. Subsequently, a first saliva sample was obtained to assess baseline cortisol levels (1 min pre-TSST). After participants self-reported their current mood, they were led to another room, and a standardized psychosocial stress protocol (Trier Social Stress Test: TSST) was administered ( Kirschbaum et al., 1993 ). After the TSST, a second saliva sample was taken (1 min post-TSST/17 min post-baseline) and post-stress mood as well as state shame was assessed. Participants spent the remainder of the experiment seated comfortably in their testing room. During this time, further saliva samples were taken at +10, +30, and +60 min relative to the end of the TSST to capture the full cortisol stress response and recovery period. At 30 min post-TSST, participants were debriefed by the TSST panel and following the collection of the last saliva sample, were paid and free to leave."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 6,
+      "chunk_id": "7ec1025a-59a7-431b-81b9-2ebc96effb7b",
+      "cited_text": "Measures Trier Social Stress Test The current study utilized the TSST, which has a strong social-evaluative component and has been shown to reliably elicit both a cardiovascular and cortisol response ( Kirschbaum et al., 1993 ). In more detail: a panel of observers, consisting of one male and one female study confederate dressed in white laboratory coats, is seated behind a large desk and next to a video camera in an otherwise largely empty room. The participant is asked to imagine that (s)he is applying for his/her “dream job,” and to talk for 5 min about personality characteristics that make him/her particularly attractive to the potential employer. The participant is further told that his/her body language will be evaluated throughout the test and additionally videotaped for later analysis. After a 5-min seated preparation period in the same room, the participant is asked by a panel member to stand up and to step in front of the panel and the camera. In addition to being fully exposed, the participant can further see his/her recording in the video camera display. Throughout, the TSST panel takes notes and assumes a neutral behavior, i.e. it does not respond to attempts of the participant to establish a relationship or elicit reactions. After 5 min of the verbal task, a member of the panel announces the second task, a mental arithmetic task involving counting backwards from 2043 in increments of 17 as fast and precisely as possible. Every time the participant makes a mistake, (s)he is asked to start over at 2043."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 7,
+      "chunk_id": "eea5f191-b53b-42e2-bd30-e19fb238b219",
+      "cited_text": "Facial coding Facial expressions were evaluated using videotapes of the participants recorded during the TSST. Specifically, participants' facial behavior was coded using the EMFACS version of the Facial Action Coding System ( Ekman & Friesen, 1978 ; Ekman et al., 2002 ), an anatomically based coding system with high reliability and validity ( Keltner & Bonanno, 1997 ). For the current study, the following self-conscious emotions were assessed according to Tracy et al. (2009) : shame expression were defined as a combination of the facial Action Units (AU) 54 + 64 (a head tilt down with eyes down, with optional slumped posture). Embarrassment was defined as either an AU combination of 12 + 54 + 55 or 12 + 54 + 56 (a fake smile and a head tilt down and to either side, with optional hand touching the face). Typical recognition rates of shame and embarrassment expression have previously ranged from 47 to 73 % ( Tracy et al., 2007 , 2009 ). Coders observed the videos at normal speed, noting at about which part an expression began. From that point, expressions were examined frame-by-frame, with each frame lasting 1/30 s."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 8,
+      "chunk_id": "560d14e1-598f-40d6-a908-ca4b2c942c5a",
+      "cited_text": "All of the above associations were additionally examined for gender-dependent effects as well as effects of trait shame. Methods Participants Fifty-five participants (30F, age 21.3 ± 3.5 years) were recruited from a pool of undergraduate psychology students and from the general student population using fliers posted on campus. Non-native English speakers as well as individuals who self-reported any cardiovascular or other chronic diseases or were taking medication that could affect measurement of stress hormones (such as beta-blockers, statins, and blood pressure medication) were excluded from study participation. In addition, only females not currently using oral contraceptives were recruited given previous links between oral contraceptive use and cortisol reactivity ( Kirschbaum et al., 1999 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 9,
+      "chunk_id": "30feadd6-7673-4c65-9776-b7dad3d46ed2",
+      "cited_text": "For statistical analyses, participants were excluded if they did not provide complete answers to shame or body esteem questionnaires (N = 7) or for incomplete biological data (N = 1), or if their stress videos were not of high enough quality to allow for facial coding analysis (N = 1). Participants were further excluded for state shame scores more than 2 standard deviations above the mean (N = 1) and body esteem scores more than 2 standard deviations below the mean (N = 1). This resulted in a final study population of N = 44 (24F, age 20.5 ± 2.1 years, BMI 23.3 ± 3.8 kg/m 2 ). 1 Independent t tests showed that the subset of excluded participants did not differ from the overall sample with regards to any of the study variables (e.g., age, gender, BMI, body esteem scores; all p >.11). Of the 44 participants, 23 (52 %) self-reported as Caucasian, 15 (34 %) as Asian, 2 (4.5 %) as African–American, 2 (4.5 %) as Latin–American, 1 (2.3 %) as “other” and 1 participant (2.3 %) declined to respond. The University's Institutional Review Board approved the study protocol. Participants received either one study credit or were paid $15 for their time."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 10,
+      "chunk_id": "3f501706-85d2-4401-b1fb-2c6f4ef4509c",
+      "cited_text": "Table 1. Means and standard deviations (SD) of all study variables separated by gender <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "Males (N = 20)",
+            "",
+            "Females (N = 24)",
+            "",
+            "T-Value",
+            "p"
+          ],
+          [
+            "",
+            "Mean",
+            "SD",
+            "Mean",
+            "SD",
+            "",
+            ""
+          ],
+          [
+            "Max Cortisol increase (nmol/1)",
+            "4.56",
+            "8.22",
+            "1.54",
+            "4.11",
+            "−1.49",
+            ".15"
+          ],
+          [
+            "State shame",
+            "8.40",
+            "4.06",
+            "11.08",
+            "3.57",
+            "2.33",
+            ".025"
+          ],
+          [
+            "Trait shame",
+            "8.35",
+            "2.87",
+            "10.79",
+            "3.81",
+            "2.36",
+            ".023"
+          ],
+          [
+            "Body esteem",
+            "2.36",
+            ".52",
+            "2.20",
+            ".67",
+            "−2.38",
+            ".022"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 11,
+      "chunk_id": "3dd8a116-4401-496e-a7c1-30baf26f8d5d",
+      "cited_text": "Results Preliminary analyses Cortisol stress responses A summary of descriptive statistics for all study variables can be found in Table 1 . Repeated-measures ANOVA of participants with full cortisol data (N = 41 2 ) revealed a significant change in cortisol levels from time 1 through time 5 [ F (4, 160) = 7.12, p < .001, ] suggesting that the TSST was successful in eliciting a cortisol stress response. Maximum cortisol levels thereby increased on average 32.93 % over baseline, with a mean maximum cortisol increase of 2.92 nmol/1 (SD = 6.42; see Fig. 1 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 12,
+      "chunk_id": "11053b47-dfe5-4d03-8875-df53ac22852a",
+      "cited_text": "Cortisol Cortisol was measured in saliva samples obtained using the salivette collection system (Sarstedt, Newton, NC), which consists of a small plastic container holding a sterile cotton roll sitting in a lidded larger container for centrifugation. Participants were asked to place the cotton roll into their mouth for about 1 min and then put the roll back into the small container. Saliva samples were stored at −20C until completion of the study. At that point, salivettes were centrifuged and concentrations of salivary free cortisol were measured in nanomoles per liter (nmol/l) using a commercially available chemiluminescence-immunoassay (IBL, Hamburg, Germany). Intra- and inter-assay precisions expressed as percent coefficient of variation were below 8 %."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 13,
+      "chunk_id": "bc892e79-7a94-431f-b486-337668e0b8a0",
+      "cited_text": "Statistical analysis Preliminary analyses A repeated-measures ANOVA was computed to describe cortisol stress responses over time. For all subsequent analyses, cortisol values were first transformed to account for skewness (lg10(cortisol value +1)) and each participant's individual maximum cortisol increase was computed as maximum post-TSST measurement (1, 10, or 30 min post-TSST) minus baseline (1 min pre-TSST). Unless noted otherwise, all analyses further controlled for BMI. To compare differences between male and female participants with regard to maximum cortisol increases, univariate ANCOVAs were computed. Similar ANCOVAs were run for self-reported state and trait shame, and indices of shame and embarrassment emotions expressed during the TSST. Chi-square tests were computed to test for gender differences in presence/absence of self-conscious emotion expressions. Partial correlations controlling for gender and BMI tested associations between self-reported trait and state shame."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 14,
+      "chunk_id": "4a4e992d-2be7-413f-8e72-b79e46322bdd",
+      "cited_text": "To provide more background for findings concerning maximum cortisol responses, shame and body esteem associations with cortisol area-under-curve with respect to ground (AUC g ) and with respect to increase (AUC i ) were assessed ( Pruessner et al., 2003 ). While overall cortisol output captured by AUC g was unrelated to shame measures (all ps > .29) and body esteem (all p > .78), AUC i -related findings reflected the pattern observed for maximum cortisol increase (trait shame: p = .026; state shame and body esteem: all ps > .13). Lastly, given the variability in cortisol increases to the TSST, we explored the above findings separately for 'responders' (defined as positive maximum cortisol increase; N = 28) and 'non-responders' ( N = 16; gender, age, BMI differences: all ps ≥ .25). In line with the above findings, maximum cortisol increases were not predicted in either group by state shame (responders: p = .77; non-responders: p = .13) or presence/absence of self-conscious emotions (responders: p = .53; non-responders: p = .82). Furthermore, cortisol stress responses were positively linked to trait shame in responders (β = .64, p = .011, R 2 = .37; non-responders: p = .68), while higher body esteem predicted lower cortisol increases particularly in non-responders ( β = −.83, p = .048, R 2 =.40; responders: β = −.45 p = .099, R 2 = .13)."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 15,
+      "chunk_id": "7295241d-2f6c-4f90-87b9-c6d6212313b5",
+      "cited_text": "Given the scarcity of prior research on facial coding in the context of stress, it is not clear which components of emotion expression, i.e., frequency, length, or intensity, may be most relevant. Therefore, for each emotion, three separate measures were extracted: (1) count: number of distinct times the expression occurred; (2) total duration: number of frames the expression occurred in total over the stress test; and (3) average duration: average number of frames the expression lasted each time it occurred, computed by the total duration divided by the count. Furthermore, each expression was scored for intensity on a 5-point scale with '1' representing minimal intensity and '5' representing extreme intensity, and (4) the maximum intensity shown throughout the stressor across all occurrences of shame and embarrassment as well as (5) the average intensity, indicating the average intensity level across all instances of a particular emotion, were computed. All coding was performed by a coder certified in the FACS system. Passing the certification test demonstrates proficiency in agreeing with criterion codes at a level of .70 or above to pass, suggesting that this coding is reliably consistent with the coding of well-trained people."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 16,
+      "chunk_id": "14513475-3f61-475e-9845-0d8b6cd9f33a",
+      "cited_text": "With regard to emotion expressions shown during stress exposure, shame did not appear to be a predominant response to the TSST; of the 44 participants, only 8 showed any incidence of shame expression (four females, four males). Of those who did express shame, the counts ranged from 1 to 11, with an average duration across participants between 28 and 1061 frames, i.e., 1–35 s. The average intensity of shame expression ranged from 3.25 to a maximum of 5. Twenty-one of 44 participants showed embarrassment expressions (11 females, 10 males). Among those participants, the embarrassment counts ranged from 1 to 11, with an average duration range of 51 and 621 frames (2–21 s), and an average intensity between 2.5 and 5. Due to the low occurrence of shame responses, and the theoretical similarities between shame and embarrassment as well as their similarity in coding criteria, the two measures were combined into 'self-conscious emotions.' As a result, 23 of the 44 participants showed any incidence of self-conscious emotions. Since the number of incidences of self-conscious emotions within a person was still low, self-conscious emotion expression was treated as a dichotomous variable (absence or presence). Importantly, combining shame and embarrassment did not result in an unbalanced gender distribution (presence: 12 female and 11 male participants; absence: 12 female and 9 male; χ 2 = .11, p = .74)."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 17,
+      "chunk_id": "41d9cf52-7fb3-44bc-a972-7c942039c826",
+      "cited_text": "Questionnaires Body-Esteem Scale for Adolescents and Adults The Body-Esteem Scale for Adolescents and Adults (BESAA) combines the constructs “appearance,” or general feelings about appearance satisfaction (for example, “I'm pretty happy about the way I look”), “weight concerns,” assessing specifically weight satisfaction (for example, “I'm satisfied with my weight”), and “attributions,” which assesses evaluations the participant believes others are making about his body and appearance (for example, “Other people consider me good-looking”). The questionnaire contains 23 items and respondents indicate their degree of agreement on a 5-point Likert scale ranging from 0 (“never”) to 4 (“always”). A higher average score across all items indicates higher, or more positive, body esteem (α = .93) ( Mendelson et al., 2001 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 18,
+      "chunk_id": "bcfb2849-dfd5-4b4a-af3e-294ff1c79444",
+      "cited_text": "State Shame and Guilt Scale The State Shame and Guilt Scale (SSGS) is a 15-item scale that assesses the experience of shame, guilt, and pride ( Marschall et al., 1994 ). The participant answers on a 5-point Likert scale ranging from 1 (“not feeling this way at all”) to 5 (“feeling this way very strongly”). For the current study, only the shame subscale was assessed. Shame is considered a global negative feeling about the self and example items read, “I've wanted to sink into the floor and disappear,” or, “I've felt like I am a bad person” (α = .76). Higher sum scores reflect more shame."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 19,
+      "chunk_id": "3d459e9d-5e6a-4ed9-ade3-bc580bbd054f",
+      "cited_text": "Trait Shame and Guilt Scale The Trait Shame and Guilt Scale (TSGS) is a modification of the SSGS scale assessing long-term experience of shame, guilt, and pride by referring to feelings during the past few months. The TSGS showed high test–retest reliability for the shame subscale ( r = .49, p < .001) and satisfactory internal reliability with Cronbach's alphas ranging from .74 to .76 across the subscales ( Rohleder et al., 2008 ). Similar to the state questionnaire, specifically the shame subscale was used in further analyses. To contrast shame experienced over the last month from shame experience particularly during the TSST, TSGS shame subscale scores will be labeled 'trait shame' in the following. As such, rather than being a measure of shame proneness, higher sum scores are indicating more chronic shame experience."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 20,
+      "chunk_id": "ce6ac425-67e1-473f-9781-d9eec2208c96",
+      "cited_text": "Gender differences Next, we tested whether gender differences existed in any variable of interest. While maximum cortisol increases were comparable between male and female participants, [ F (1, 41) = .41, p = .53], females reported higher levels of state shame stress responses [ F (1, 41) = 5.09, p = .03, ], higher trait shame [ F (1, 41) = 5.21, p = .028, ], and lower overall body esteem [ F (1, 41) = 4.71, p = .036, ] compared to men. Testing hypotheses Does shame predict cortisol stress responses? To determine whether self-reported shame stress responses predicted strength of cortisol increases to stress, regression analysis was performed controlling for BMI and revealed that self-reported state shame was not significantly associated with cortisol stress responses in either gender (main effect shame: p = .28 gender-by-shame: p = .67, R 2 = .077; Table 2 ). Likewise, shame/embarrassment emotion expressions did not predict maximum cortisol response to the stressor ( p = .85, ). When repeating the regression analysis for trait shame, a significant main effect indicated that individuals with higher trait shame showed stronger cortisol stress responses ( p = .013, R 2 = .19; Fig. 2a )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 21,
+      "chunk_id": "bbf059df-f2d5-45b0-a87e-d29826467b29",
+      "cited_text": "Table 2. Analyses examining associations between self-reported state shame (left), self-reported trait shame (middle) and self-conscious emotion expressions (right) and maximum cortisol increases (top) body esteem (bottom) <cited_table>",
+      "cited_table": {
+        "num_columns": 13,
+        "rows": [
+          [
+            "IV",
+            "Self-reported state shame",
+            "",
+            "",
+            "",
+            "Self-reported trait shame",
+            "",
+            "",
+            "",
+            "Emotion expression",
+            "",
+            "",
+            ""
+          ],
+          [
+            "DV",
+            "Maximum cortisol increase",
+            "",
+            "",
+            "",
+            "Maximum cortisol increase",
+            "",
+            "",
+            "",
+            "Maximum cortisol increase",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "β",
+            "SE",
+            "B",
+            "p",
+            "β",
+            "SE",
+            "B",
+            "p",
+            "η",
+            "df",
+            "F",
+            "p"
+          ],
+          [
+            "BMI",
+            "−.16",
+            ".01",
+            "−.01",
+            ".34",
+            "−.17",
+            ".01",
+            "−.01",
+            ".25",
+            ".03",
+            "1/39",
+            "1.12",
+            ".30"
+          ],
+          [
+            "Gender",
+            ".16",
+            ".07",
+            ".07",
+            ".33",
+            ".21",
+            ".06",
+            ".09",
+            ".18",
+            ".01",
+            "1/39",
+            ".35",
+            ".56"
+          ],
+          [
+            "IV",
+            ".26",
+            ".01",
+            ".01",
+            ".28",
+            ".48",
+            ".01",
+            ".03",
+            ".013",
+            ".001",
+            "1/39",
+            ".03",
+            ".85"
+          ],
+          [
+            "Gender × IV",
+            "−.10",
+            ".02",
+            "−.01",
+            ".67",
+            "−.15",
+            ".02",
+            "−.02",
+            ".42",
+            ".03",
+            "1/39",
+            "1.06",
+            ".31"
+          ],
+          [
+            "R",
+            ".077",
+            "",
+            "",
+            "",
+            ".193",
+            "",
+            "",
+            "",
+            "–",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 22,
+      "chunk_id": "5fb20189-d170-492a-a855-1cb4dcce32cc",
+      "cited_text": "Open in a new tab Secondary/exploratory analyses To provide support for the approach to combine shame and embarrassment expression into a dichotomous variable indicating presence or absence of self-conscious emotion shown during the TSST, a secondary set of regression analyses was performed to determine if shame expression, independent from embarrassment expression, predicted strength of cortisol stress responses. Controlling for BMI and gender, shame expression alone did not predict strength of cortisol stress responses (shame count, total duration, average duration, average intensity, and maximum intensity: all ps > .12). Repeating these analyses just among those who did show shame expression ( N = 8, 4F) yielded similar results (all ps > .52), as did a second set of regression analyses assessing whether embarrassment expression, independent from shame expressions, would predict cortisol stress responses across all participants (all ps > .54) or only among participants who did express embarrassment during the TSST ( N = 21, 11F; all p > .41). Lastly, regression analyses confirmed that shame expression apart from embarrassment expression was also not associated with self-reported state shame (all ps > .16) or self-reported trait shame (all ps > .23)."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 23,
+      "chunk_id": "412efca2-8932-496f-915c-03dea0781fb2",
+      "cited_text": "<cited_table> <cited_table> Open in a new tab Fig. 1. Open in a new tab Cortisol stress responses to a psychosocial stressor (Trier Social Stress Test; insert: mean and standard errors for maximum cortisol increases in nmol/l) Emotion assessments Across participants, very similar scores were found for self-reported trait shame (range 5–18, mean = 9.68, SD = 3.59) as well as stress-related state shame (range 5–18, mean = 9.86, SD = 3.99). Consequently, even when controlling for gender and BMI, the two measures were highly correlated [ r (40) = .49, p = .001].",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Males (N = 10)",
+            "",
+            "Females (N = 11)",
+            "",
+            "T-Value",
+            "p"
+          ],
+          [
+            "",
+            "Mean",
+            "SD",
+            "Mean",
+            "SD",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 24,
+      "chunk_id": "becd053c-e60a-461a-834d-78fe7585fdb6",
+      "cited_text": "When comparing self-reports and emotion expressions, ANCOVA revealed that neither self-reported state shame nor self-reported trait shame were associated with the presence or absence of self-conscious emotions [state shame: F (1, 41) = .01, p = .94; trait shame: F (1, 41) = .58, p = .45]. Additionally, BMI was negatively correlated with body esteem [ r (44) = −.33, p = .028] but was not associated with self-reported state or trait shame (all p > .61) or strength of cortisol stress responses [ r (44) = −.18, p = .24]."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 25,
+      "chunk_id": "8b710165-3164-4f32-9146-cc78f3fa85ff",
+      "cited_text": "<cited_table> <cited_table> Open in a new tab Fig. 2. Open in a new tab Self-reported trait shame was positively related to maximum cortisol increases to stress ( a ) and negatively to body esteem ( b )",
+      "cited_table": {
+        "num_columns": 13,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "IV",
+            "Body esteem",
+            "",
+            "",
+            "",
+            "Body esteem",
+            "",
+            "",
+            "",
+            "Emotion expression",
+            "",
+            "",
+            ""
+          ],
+          [
+            "DV",
+            "Self-reported state shame",
+            "",
+            "",
+            "",
+            "Self-reported trait shame",
+            "",
+            "",
+            "",
+            "Body esteem",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "β",
+            "SE",
+            "B",
+            "p",
+            "β",
+            "SE",
+            "B",
+            "p",
+            "η",
+            "df",
+            "F",
+            "p"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 26,
+      "chunk_id": "3e74a20f-b1a2-4905-bcba-86421b29ae2a",
+      "cited_text": "Are body esteem and shame associated? Contrary to our hypothesis, individuals' body esteem scores did not predict their shame responses to the TSST (self-reported shame: p = .24, R 2 = .24; likewise, nor did self-conscious emotion expression: p = .44, ; Table 2 ). However, lower body esteem was for both genders associated with higher trait shame ( p = .049, R 2 = .23; Fig. 2b ). A regression analysis controlling for BMI revealed a trend-level main effect of body esteem on maximum cortisol increases (β = −.36, p = .091, R 2 = .12; gender: β = .11, p = .49; gender-by-body esteem: β = .30, p = .14; Fig. 3 ), such that lower body esteem was linked to stronger cortisol stress responses."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 27,
+      "chunk_id": "5c0ea5b6-cae3-45fe-b93d-4ba0f7082f1e",
+      "cited_text": "Fig. 3. Open in a new tab Body esteem is only negatively linked to cortisol stress responses in participants not expressing self-conscious emotions (SCE) during the TSST Does body esteem moderate the association between shame and cortisol stress responses? Body esteem did neither moderate the association between cortisol stress responses and self-reported shame (self-reported shame: p = .41, body esteem-by-state shame: p = .58, R 2 = .09) nor between cortisol stress responses and trait shame (trait shame: p = .036, body esteem-by-trait shame: p = .74, R 2 = .18), thus confirmed the strong role of trait shame in predicting the strength of cortisol stress responses. However, assessing self-conscious emotion expression revealed a trend-level interaction effect (self-conscious emotion: p = .65, body esteem-by-self-conscious emotion expression: p = .094, R 2 = .14; Table 3 ). Simple slopes analyses according to Holmbeck (2002) showed that for participants not expressing self-conscious emotions, lower body esteem was linked to stronger cortisol stress responses ( B = −.14, SEB = .06, β = −.43, p = .068). In contrast, for participants expressing self-conscious emotion, body esteem was unrelated to cortisol responses to the TSST ( B = .04, SEB = .07, β = .12, p = .58; see Fig. 3 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 28,
+      "chunk_id": "19677b44-6e29-4235-8f0e-b6ad7177b67e",
+      "cited_text": "Table 3. Analyses examining body esteem (BE) as a moderator of the associations between maximum cortisol increases and self-reported state shame (left), self-reported trait shame (middle) and self-conscious emotion expressions (right) <cited_table>",
+      "cited_table": {
+        "num_columns": 13,
+        "rows": [
+          [
+            "IV",
+            "Self-reported state shame",
+            "",
+            "",
+            "",
+            "Self-reported trait shame",
+            "",
+            "",
+            "",
+            "Emotion expression",
+            "",
+            "",
+            ""
+          ],
+          [
+            "DV",
+            "Maximum cortisol increases",
+            "",
+            "",
+            "",
+            "Maximum cortisol increases",
+            "",
+            "",
+            "",
+            "Maximum cortisol increases",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "β",
+            "SE",
+            "B",
+            "p",
+            "β",
+            "SE",
+            "B",
+            "p",
+            "β",
+            "SE",
+            "B",
+            "p"
+          ],
+          [
+            "BMI",
+            "−.20",
+            ".01",
+            "−.01",
+            ".23",
+            ".20",
+            ".01",
+            "−.01",
+            ".22",
+            "−.20",
+            ".01",
+            "−.01",
+            ".23"
+          ],
+          [
+            "Gender",
+            ".20",
+            ".07",
+            ".08",
+            ".25",
+            ".24",
+            ".07",
+            ".10",
+            ".15",
+            ".13",
+            ".07",
+            ".05",
+            ".42"
+          ],
+          [
+            "BE",
+            "−.15",
+            ".06",
+            "−.05",
+            ".43",
+            "−.04",
+            ".06",
+            "−.01",
+            ".82",
+            "−.47",
+            ".08",
+            "−.15",
+            ".055"
+          ],
+          [
+            "IV",
+            ".15",
+            ".01",
+            ".01",
+            ".41",
+            ".37",
+            ".01",
+            ".02",
+            ".036",
+            "−.07",
+            ".06",
+            "−.03",
+            ".65"
+          ],
+          [
+            "BE × IV",
+            ".09",
+            ".01",
+            ".01",
+            ".58",
+            "−.05",
+            ".01",
+            "−.004",
+            ".74",
+            ".40",
+            ".10",
+            ".17",
+            ".094"
+          ],
+          [
+            "R",
+            ".091",
+            "",
+            "",
+            "",
+            ".183",
+            "",
+            "",
+            "",
+            ".138",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 29,
+      "chunk_id": "10aae8d7-7fed-4536-9b47-1bb6ec7beb99",
+      "cited_text": "Keywords: Shame, Body esteem, Trier Social Stress Test, Cortisol, Facial action coding system Introduction Repeated or chronic activation of stress systems has consistently been linked to negative physical and mental health outcomes ( Goldstein & McEwen, 2002 ; McEwen & Seeman, 1999 ; Tsigos & Chrousos, 2002 ). Although research has focused on identifying possible predictors and moderators of acute stress, less is known about the role of emotions. Recent findings suggest that shame, in particular, may predict activation of the hypothalamic–pituitary–adrenal (HPA) axis ( Gruenewald et al., 2004 ). This research, however, typically relies on self-report and thus measures highly processed subjective feelings of shame. Facial coding may provide an alternative, more acute method of assessing shame, particularly in the context of stress. Further, individuals may differ in the propensity to experience shame in a stressful situation. Body esteem, a measure of how one views one's body and appearance, may thus be a moderator of the relationship between shame and acute stress."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 30,
+      "chunk_id": "8db4a454-d04a-4a71-9bcb-ad279c64bdaa",
+      "cited_text": "Stress responses and shame Stress exposure can lead to a cascade of physiological changes affecting many bodily systems. The two main processes include the sympathetic nervous system (SNS) and the HPA axis, the latter resulting in the secretion of cortisol ( Sapolsky et al., 2000 ). Although this coordinated response is highly adaptive in the short term, sustained or repeated activation of the stress response can lead to wear and tear (or 'allostatic load'), manifesting itself in changes to the systems' reactivity patterns as well as dysfunctions in the systems' basal activity. Symptoms of allostatic load, in turn, are associated with a host of negative physiological and mental health outcomes ( Goldstein & McEwen, 2002 ; McEwen & Seeman, 1999 ; Tsigos & Chrousos, 2002 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 31,
+      "chunk_id": "849e0afd-5f19-4853-ac56-7c981fa04ff9",
+      "cited_text": "Given the low incidence of shame expression responses to stress, the current analyses combined shame and embarrassment expressions into presence/absence of self-conscious emotions. Still, self-conscious expressions in the moment of stress did not predict the strength of cortisol responses in either female or male participants, and this lack of association held when shame expressions were examined separately. This lack of a shame expression– cortisol link may partly be due to time dynamics of cortisol responses. While SNS measures may be more sensitive in picking up the effects of short and/or early expression changes, the cortisol response is slower and more sustained ( Sapolsky, 2000 ). Maximum cortisol stress responses thus may represent a more integrated measure in terms of emotion expression responses reflecting the sum of emotions that occurred over a longer period of time."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 32,
+      "chunk_id": "104e7e02-d121-4a58-8fd6-7b9fa83da941",
+      "cited_text": "Given these extensive health implications, recent research has investigated the situational and cognitive factors that predict physiological stress responses ( Gruenewald et al., 2006 ; Lazarus, 1982 ). Less is known, however, about the role of specific emotions, although some prior evidence suggests that distinct emotions, particularly self-conscious emotions such as shame, can predict unique physiological stress response profiles ( Dickerson & Kemeny, 2004 ). More specifically, the Social Self Preservation Theory suggests that the HPA axis is most likely activated in situations that threaten the 'social self,' potentially lowering self-esteem, social status, and personal worth. These threats to the social self are then proposed to elicit shame, which, in turn, activates the HPA axis ( Gruenewald et al., 2004 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 33,
+      "chunk_id": "a0a3f7e8-27cf-47da-b7e4-572aa620c0d2",
+      "cited_text": "Although this theory is currently prevalent in stress research, studies often report mixed and conflicting results, and a recent meta-analysis failed to confirm a relationship between shame experience and cortisol stress responses ( Denson et al., 2009 ). However, the potential lack of associations between shame and cortisol stress responses may be due to (a) measurement issues related to self-report of emotions and/or (b) influence of moderator variables, such as low body esteem, that limit the applicability to specific populations. Additionally, the potential stress-related role of other self-conscious emotions, such as embarrassment, has not yet been identified."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 34,
+      "chunk_id": "09ded2bc-66a0-4caa-bf9c-37b557447aa3",
+      "cited_text": "Shame and cortisol stress responses Self-reported shame and cortisol stress responses Overall, the present findings exploring the link between shame and HPA reactivity mirror the majority of studies that fail to find this link ( Denson et al., 2009 ). The discrepancies seen in the literature could thereby be due to differences in study design. Contrary to studies explicitly inducing shame, the TSST is not designed to induce or evoke a specific emotion, so reactions vary both within and across individuals ( Kirschbaum et al., 1993 ). Thus, although several of the participants in the current study did report feeling shame throughout the social-evaluative task, they often also reported feeling a wide range of emotions including anger and fear. Perhaps it is not shame in particular, but rather a combination or pattern of several emotions that plays a role in the physiological stress response."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 35,
+      "chunk_id": "6a736672-f15e-4b3c-bc5d-f455e85c2b0b",
+      "cited_text": "Furthermore, while stress-related (i.e., state) shame was not linked to cortisol stress responses, individuals with more chronic shame experiences (i.e., higher trait shame) did show stronger cortisol stress responses than individuals reporting lower trait shame. As such, a trait-like propensity to feel shame appears to be more pervasive than shame elicited context-specifically, questioning the assumption that a person who feels shame on a regular basis will be more likely to feel or express shame in an acute stressful situation ( Rohleder et al., 2008 ). This observation is supported by previous research that not only links shame with both disengagement and dissociation coping strategies ( Irwin, 1998 ; Talbot et al., 2004 ; Thomson & Jaque, 2013 ), but further suggests that shame-prone individuals are more likely to use these strategies to avoid shame-related arousal in stressful situations ( Mason et al., 2001 ) or even in anticipation of a stressful task ( Tops et al., 2006 ). This protective disengagement mechanism has recently been formalized into a model of “protective inhibition” ( Tops et al., 2008 ). Although these strategies may be successful psychologically, the current observation suggest that individuals with more chronic shame experiences may nevertheless respond physiologically, as indicated by stronger acute cortisol stress responses."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 36,
+      "chunk_id": "34f22b52-36e7-41ad-8da5-81289d54e00c",
+      "cited_text": "Body esteem, shame, and cortisol stress responses Shame and body esteem Besides the factors suggested above potentially contributing to the inconsistent link between shame responses and cortisol responses to acute psychosocial stress, the current study proposed that the propensity to respond with shame in such a situation may vary systematically between individuals depending on their body esteem. Indeed, we found that participants who reported dissatisfaction with their bodies also reported higher levels of trait shame. However, it appears that those who felt negatively about their body did not show higher stress-related state shame (self-reported shame or shame expressions) in response to the TSST. As discussed above, the TSST is not specifically designed to elicit feelings of shame. Thus it may be that in stressful situations such as created by the TSST, self-conscious emotions are put on hold to focus on the novel task at hand. Furthermore, being prone to experiencing shame may increase the likelihood of developing strategies helping to cope with possibly shame-inducing situations, such as disengagement and dissociation coping strategies mentioned above, or displaying a 'safer' emotion like anger or contempt ( Gao et al., 2011 ). Similarly, some research suggests that those with greater body shame are more likely to utilize an avoidant coping style, which may manifest in stressful situations such as the TSST and as well contribute to lower incidences of shame expressed during or reported after the event ( Choma et al., 2009 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 37,
+      "chunk_id": "63143f97-6aa9-497b-ad98-c5e9d8abc4ff",
+      "cited_text": "Emotion expression versus self-reported emotions The majority of studies assessing shame in the context of stress typically do so retrospectively through self-report after stress exposure. As such, this assessment to a large extent reflects how participants have cognitively processed the emotions they experienced during the stressor ( Crockett et al., 1987 ). An alternative mode of emotion assessment is the analysis of emotion expressions through facial coding. This approach has several advantages: emotion expressions can be captured continuously throughout stressor exposure and before participants cognitively process their experiences. Further, a skilled coder can detect emotions which last only fractions of a second, allowing for assessment of emotions that participants may deliberately try to mask. In summary, considering both methods of emotion assessment, self-report and facial coding may together help clarify the role of shame in acute psychophysiological stress responses."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 38,
+      "chunk_id": "28a99bd4-838d-43cf-9f01-acbbfd798ccc",
+      "cited_text": "Interestingly, while neither self-reported state shame nor shame expressions were linked to cortisol stress responses, they were also not linked to each other. This is perhaps not surprising considering that previous studies have found that although participants may believe they are reporting their emotions accurately, they may not be very good judges of their own emotional experience ( Derakshan & Eysenck, 1999 ). Since the state shame questionnaire was given after the stressor had already passed, participants may not have fully remembered how shameful they felt in the moment of stress, leading to over- or under-reporting ( Myers & Brewin, 1995 ). Additionally, facial coding and self-report capture different components of emotion: facial coding allows for assessment of visceral, less-processed emotion experience in the moment of stress, while self-report reflects the perception of emotion after cognitive processing and self-reflection have occurred ( Crockett et al., 1987 ). In line with this differentiation, prior research using FACS in the context of the TSST did reveal associations between anger expression and cortisol responses among men in the absence of such links for self-reported emotions ( Lupis et al., 2014 ). Hence, although no emotion expression–cortisol relationships were discovered in the current study, future studies assessing the role of other emotions besides self-conscious emotions for cortisol stress responses may still benefit from using both methods, self-report and facial coding in conjunction."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 39,
+      "chunk_id": "8639d54a-830d-47ca-a9a4-0e3b0dd3d4de",
+      "cited_text": "One theory in particular, the sociocultural theory of body image, may explain why body esteem may be a factor in stress responses. This theory suggests that exposure to social and cultural expectations with regard to weight and appearance leads to greater body dissatisfaction ( Thompson et al., 1999 ). In particular, media exposure and interactions with family and peers send and reinforce messages about what is considered attractive ( Stice, 2002 ). When individuals internalize these messages and feel that they are unable to meet the cultural ideal, they may experience low body esteem and body shame ( Bessenoff & Snow, 2006 ). Feeling self-conscious about appearance due to low body esteem may make a person more likely to experience shame in stressful and socio-evaluative situations. Indeed, low body esteem has been linked to body shame and rumination ( Etu & Gray, 2010 ; Grabe et al., 2007 ), both in the context of eating disorders ( Andrews, 1997 ; Frank, 1991 ; Gutiérrez-Maldonado et al., 2010 ; Sanftner et al., 1995 ), as well as in non-clinical populations ( Bedford & Johnson, 2006 ; Fredrickson & Roberts, 1997 ; Noll & Fredrickson, 1998 ; Tangney, 1995 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 40,
+      "chunk_id": "2a18161a-d89c-451d-95e6-5c672fac4b7c",
+      "cited_text": "Further emerging evidence suggests a relationship between body esteem and stress experiences, both psychologically ( Croghan et al., 2006 ) and physiologically ( Geiger et al., 2014 ), as well as for both genders and across adulthood (ages 18–65) (Sabik et al., under review). The latter two studies observed body esteem–stress links utilizing the Trier Social Stress Test (TSST), during which the participant stands on full display of a panel of judges; further, the participant is told that his body language will be observed and evaluated ( Kirschbaum et al., 1993 ). This stress paradigm may therefore elicit feelings of shame in those with negative feelings about their weight and appearance."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 41,
+      "chunk_id": "d8880855-c625-46ba-9d72-d71b94eae451",
+      "cited_text": "Thus, since the degree to which one experiences stress as a result of shame may be dependent on body perceptions, the current study proposes that body esteem may moderate the link between shame and biological stress responses. Importantly, these relationships may be gender-dependent in nature. Although body esteem research predominantly focuses on females, some studies suggest that body issues are increasingly of concern for men ( McCabe & McGreevy, 2011 ) and are similarly associated with negative health outcomes ( Olivardia et al., 2004 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 42,
+      "chunk_id": "c7c04519-0a2b-4ac9-b1c7-c9223419cf95",
+      "cited_text": "Body esteem and cortisol stress responses In terms of biological stress responses, participants who had less positive feelings about their bodies showed stronger cortisol stress responses than participants with higher body esteem. While we observed this trend for both genders, previous research suggests that the underlying processes, specifically socio-cultural expectations, may differ for men and women. That is, it has been proposed that while a woman's self-concept is driven by attractiveness, males' self-concept is driven by effectiveness ( Franzoi, 1995 ). Thus, for men, body esteem may be more closely linked to performance than it is for women, driving the negative association between body esteem and stress in a performance situation (i.e., the TSST). Women with high body esteem, on the other hand, would be expected to be buffered against certain kinds of stress. For example, Etcoff (2000) suggested that for women, physical beauty may translate into feelings of power. Indeed, the advantages of attractiveness for women have been well-documented, and range from preferential treatment in the workplace ( Moffitt & Szymanski, 2011 ) to higher salaries than their less attractive women ( Andreoni & Petrie, 2008 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 43,
+      "chunk_id": "ce00eb46-7091-462e-9a04-70cc784338bb",
+      "cited_text": "Conclusion In summary, the current findings expand the literature on the role of shame in cortisol stress responses. Though the Social Self-Preservation Theory suggests shame being a driving emotion of cortisol stress responses, emotion expression analysis revealed that few participants actually express this emotion in the context of an acute psychosocial stress test. Additionally, self-conscious emotion expressions did not predict cortisol stress responses, nor did self-report of state shame. Instead, body dissatisfaction predicted cortisol stress responses. Satisfaction with appearance may thus be itself a contributor to activation of the HPA axis during stress, beyond its role as a determinant of trait shame. Importantly, although acutely functional, stronger stress responses may over time contribute to negative health outcomes ( Goldstein & McEwen, 2002 ; McEwen & Seeman, 1999 ; Tsigos & Chrousos, 2002 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 44,
+      "chunk_id": "a446bdba-157b-4971-af81-114a15e86d1f",
+      "cited_text": "Discussion The current study aimed at elucidating the role of shame in cortisol stress responses by supplementing post-stressor emotion self-report with assessment of emotion expression shown during stress exposure as well as by exploring body esteem as a moderator. Contrary to our hypotheses, we did not find evidence for perceived or expressed shame responses to stress to be linked to cortisol stress responses. Higher trait shame, on the other hand, did predict stronger cortisol stress responses and was furthermore closely linked to lower body esteem. Body esteem itself predicted cortisol stress responses at a trend-level as well, with lower body esteem being associated with stronger cortisol stress responses. As such, our findings suggest that body esteem and chronic shame experience for both genders independently contribute to strength of cortisol stress responses, while state-dependent perceived and expressed shame appear to be unrelated to cortisol stress responses."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 45,
+      "chunk_id": "65191cda-0a84-40db-afe0-4345eff56adc",
+      "cited_text": "Mason JW, Wang S, Yehuda R, Riney S, Charney DS, Southwick SM. Psychogenic lowering of urinary cortisol levels linked to increased emotional numbing and a shame-depressive syndrome in combat-related posttraumatic stress disorder. Psychosomatic Medicine. 2001;63:387–401. doi: 10.1097/00006842-200105000-00008. [ DOI ] [ PubMed ] [ Google Scholar ] McCabe MP, McGreevy SJ. Role of media and peers on body change strategies among adult men: Is body size important? European Eating Disorders Review. 2011;19:438–446. doi: 10.1002/erv.1063. [ DOI ] [ PubMed ] [ Google Scholar ] McEwen BS, Seeman T. Protective and damaging effects of mediators of stress: Elaborating and testing the concepts of allostasis and allostatic load. In: Adler NE, Marmot M, McEwen BS, Stewart J, editors. Socioeconomic status and health in industrial nations: Social, psychological, and biological pathways. New York: New York Academy of Sciences; 1999. pp. 30–47. [ DOI ] [ PubMed ] [ Google Scholar ] Mendelson BK, Mendelson MJ, White DR. Body-Esteem Scale for Adolescents and Adults. Journal of Personality Assessment. 2001;76:90–106. doi: 10.1207/S15327752JPA7601_6. [ DOI ] [ PubMed ] [ Google Scholar ] Moffitt LB, Szymanski DM. Experiencing sexually objectifying environments: A qualitative study. The Counseling Psychologist. 2011;39:67–106. [ Google Scholar ] Moons WG, Eisenberger NI, Taylor SE. Anger and fear responses to stress have different biological profiles. Brain, Behavior, and Immunity. 2010;24:215–219. doi: 10.1016/j.bbi.2009.08.009. [ DOI ] [ PubMed ] [ Google Scholar ] Muth JL, Cash TF. Body-image attitudes: What difference does gender make? Journal of Applied Social Psychology. 1997;27:1438–1452. [ Google Scholar ] Myers LB, Brewin CR. Repressive coping and the recall of emotional material. Cognition and Emotion. 1995;9:637–642. [ Google Scholar ] Noll SM, Fredrickson BL. A medational model linking self-objectification, body shame, and disordered eating. Psychology of Women Quarterly. 1998;22:623–636. [ Google Scholar ] Olivardia R, Pope HG, Jr, Borowiecki JJ, III, Cohane GH. Biceps and body image: The relationship between muscularity and self-esteem, depression, and eating disorder symptoms. Psychology of Men & Masculinity. 2004;5:112–120. [ Google Scholar ] Pruessner JC, Kirschbaum C, Meinlschmid G, Hellhammer DH. Two formulas for computation of the area under the curve represent measures of total hormone concentration versus time-dependent change. Psychoneuroendocrinology. 2003;28:916–931. doi: 10.1016/s0306-4530(02)00108-7. [ DOI ] [ PubMed ] [ Google Scholar ] Rohleder N, Chen E, Wolf JM, Miller GE. The psychobiology of trait shame in young women: Extending the social self preservation theory. Health Psychology. 2008;27:523–532. doi: 10.1037/0278-6133.27.5.523. [ DOI ] [ PubMed ] [ Google Scholar ] Sanftner JL, Barlow DH, Marschall DE, Tangney JP. The relation of shame and guilt to eating disorder symptomatology. Journal of Social and Clinical Psychology. 1995;14:315–324. [ Google Scholar ] Sapolsky RM. Stress hormones: Good and bad. Neurobiology of Disease. 2000;7:540–542. doi: 10.1006/nbdi.2000.0350. [ DOI ] [ PubMed ] [ Google Scholar ] Sapolsky RM, Romero LM, Munck AU. How do glucocorticoids influence stress responses? Integrating permissive, suppressive, stimulatory, and preparative actions. Endocrinology Review. 2000;21:55–89. doi: 10.1210/edrv.21.1.0389. [ DOI ] [ PubMed ] [ Google Scholar ] Slade PD. What is body image? Behaviour Research and Therapy. 1994;32:497–502. doi: 10.1016/0005-7967(94)90136-8. [ DOI ] [ PubMed ] [ Google Scholar ] Stice E. Sociocultural influences on body image and eating disturbance. In: Fairburn CG, Brownell KD, editors. Eating disorders and obesity: A comprehensive handbook. New York: Guildford; 2002. pp. 103–107. [ Google Scholar ]"
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 46,
+      "chunk_id": "f2200d25-00a0-4d5e-8ff4-e1852dc11a5c",
+      "cited_text": "Talbot JA, Talbot NL, Tu X. Shame-proneness as a diathesis for dissociation in women with histories of childhood sexual abuse. Journal of Traumatic Stress. 2004;17:445–448. doi: 10.1023/B:JOTS.0000048959.29766.ae. [ DOI ] [ PubMed ] [ Google Scholar ] Tangney JP. Recent advances in the empirical study of shame and guilt. American Behavioral Scientist. 1995;38:1132–1145. [ Google Scholar ] Thompson JK, Heinberg LJ, Altabe M, Tantleff-Dunn S. Exacting beauty: Theory, assessment, and treatment of body image disturbance. Washington, DC, US: American Psychological Association; 1999. [ Google Scholar ] Thomson P, Jaque SV. Exposing shame in dancers and athletes: Shame, trauma, and dissociation in a nonclinical population. Journal of Trauma & Dissociation. 2013;14:439–454. doi: 10.1080/15299732.2012.757714. [ DOI ] [ PubMed ] [ Google Scholar ] Tops M, Boksem MA, Wester AE, Lorist MM, Meijman TF. Task engagement and the relationships between the error-related negativity, agreeableness, behavioral shame proneness and cortisol. Psychoneuroendocrinology. 2006;31:847–858. doi: 10.1016/j.psyneuen.2006.04.001. [ DOI ] [ PubMed ] [ Google Scholar ] Tops M, Riese H, Oldehinkel AJ, Rijsdijk FV, Ormel J. Rejection sensitivity relates to hypocortisolism and depressed mood state in young women. Psychoneuroendocrinology. 2008;33:551–559. doi: 10.1016/j.psyneuen.2008.01.011. [ DOI ] [ PubMed ] [ Google Scholar ] Tracy JL, Robins RW, Schriber RA. Development of a FACS-verified set of basic and self-conscious emotion expressions. Emotion. 2009;9:554–559. doi: 10.1037/a0015766. [ DOI ] [ PubMed ] [ Google Scholar ] Tracy JL, Robins RW, Tangney JP. The self-conscious emotions: Theory and research. New York: Guilford Press; 2007. [ Google Scholar ] Tsigos C, Chrousos GP. Hypothalamic–pituitary– adrenal axis, neuroendocrine factors and stress. Journal of Psychosomatic Research. 2002;53:865–871. doi: 10.1016/s0022-3999(02)00429-4. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 47,
+      "chunk_id": "ab53edb2-78f7-4f8e-bf32-37d7475fb376",
+      "cited_text": "Assessing body esteem as a potential moderator variable When examining potential shame–stress associations it is important to consider which factors may predict, or contribute to, feelings of shame in the context of stress. Body image may represent one such factor. Body image has been conceptualized as a multidimensional construct that represents individuals' thoughts, feelings, and behaviors with regard to appearance, weight, and other physical attributes ( Muth & Cash, 1997 ). In particular, much research has focused on body esteem, a construct that has been defined as self-evaluations of one's body or appearance ( Mendelson et al., 2001 ; Slade, 1994 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 48,
+      "chunk_id": "df762f0f-cef3-4fa0-8d35-fbd724d20b31",
+      "cited_text": "Limitations It should be noted that the present study does have some limitations. The study utilized a relatively small sample size, limiting the power to detect smaller effects. This may be especially relevant with regards to being able to test for moderation effects. However, a post hoc power analysis revealed that with five predictors in the regression models, an alpha of .05, a sample size of 44, and observed R 2 values of, e.g., .24 for the regression examining body esteem and shame in response to the TSST, the observed statistical power was .77. Cohen (1988 , 1992 ) recommended .80 as an acceptable convention for desired power. Thus, while a larger sample size would have marginally increased statistical power in the current study, the estimate of the observed power indicates that the failure to find the hypothesized effects may be due to the size of the effect rather than the power of the study. Further, all participants were healthy undergraduates who constituted a rather lean BMI at about 23.3 kg/m 2 . As such, the current findings may not generalize to an older, more diverse, more overweight, or less healthy population. Thirdly, although women taking oral contraceptives were excluded, analyses did not control for menstrual cycle phase, which has been shown to moderate cortisol stress responses in women ( Kirschbaum et al., 1999 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 49,
+      "chunk_id": "d23dcf11-3240-40c9-b7e7-1acbcf880dd9",
+      "cited_text": "Interestingly, subsequent moderation analyses revealed that body esteem was negatively associated with cortisol stress responses specifically in those participants not showing self-conscious emotions during stress exposure. This effect is surprising, as one would expect additive effects in terms of strength of cortisol stress responses. However, together with the responder/non-responder findings, this might suggest that individuals with more positive body-related feelings may be less likely to experience shame or embarrassment during a social evaluative situation and thus a cortisol stress response. Given the scarcity of research in this area, these latter findings have to be considered exploratory and will have to be confirmed in future research."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 50,
+      "chunk_id": "fa40705b-678e-47a5-abde-a7d80228acd8",
+      "cited_text": "Collectively, the current results suggest that, apart from trait shame, body esteem may be an important predictor of cortisol stress responses and as such, a contributor to stress-related negative health outcomes. Future studies assessing the potential of body esteem manipulation to change stress experience may help emphasizing the role of body esteem as a promising target for health interventions. Acknowledgments This research was supported in part by the NIGMS Brain-Body-Behavior Interface in Learning and Development Across the Lifespan training Grant T32GM084907 (S. B. L) and NIA training Grant T32AG000204 (N. J. S.). The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 51,
+      "chunk_id": "ccd5e7de-36f3-4410-ac18-54b1d9fd5d80",
+      "cited_text": "Shame expression and cortisol stress responses In addition to self-report, the current study also observed incidences of self-conscious emotion expression. Unexpectedly, fewer than 20 % of participants actually showed any incidence of shame expression during the TSST. In other words, shame does not appear to be a predominant emotion expressed in the context of acute psychosocial stress. This observation may not only underlie some of the inconsistency in the literature, but also helps to explain why studies using shame induction paradigms were more successful in uncovering links between state shame and cortisol responses ( Denson et al., 2009 )."
+    },
+    {
+      "source_id": "08d904b9-d802-4805-b07c-b4ae6a781c3c",
+      "citation_number": 52,
+      "chunk_id": "abad7f95-361e-435a-9216-08b85e02e440",
+      "cited_text": "Due to the low number of participants showing shame expression responses to the TSST, the current analyses combined shame and embarrassment expressions into presence/absence of self-conscious emotions. While this approach increased statistical power, it may have obscured differential links between shame expressions and cortisol stress responses. The current study further focused on expressions of self-conscious emotions; however, prior studies have shown that other emotions (most notably, fear and anger) could determine strength of both SNS and HPA axis reactivity to stress, thus emphasizing the value of exploring emotion–stress links using facial coding analysis ( Ekman et al., 1983 ; Levenson, 1992 ; Lupis et al., 2014 ; Moons et al., 2010 ). Together these findings suggest that future studies may benefit from assessing potential stress-relevant effects of specific emotion response patterns. Lastly, including repeated cortisol sampling during the acclimation period prior to stress exposure in future studies will allow examination of the role of anticipatory stress."
+    }
+  ]
+}

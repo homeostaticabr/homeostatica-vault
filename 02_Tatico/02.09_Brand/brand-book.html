@@ -1,0 +1,2634 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>homeostatica | Brand Book Oficial</title>
+  <link rel="icon" type="image/svg+xml" href="ativos/logos/favicon.svg" />
+  <link rel="stylesheet" href="ativos/design-tokens.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet" />
+  <style>
+    /* Fontes variáveis locais garantem fidelidade offline e carregamento instantâneo */
+    @font-face {
+      font-family: 'Cormorant Garamond';
+      src: url('ativos/fontes/CormorantGaramond-Variable.ttf') format('truetype');
+      font-weight: 300 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Cormorant Garamond';
+      src: url('ativos/fontes/CormorantGaramond-Italic-Variable.ttf') format('truetype');
+      font-weight: 300 700;
+      font-style: italic;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Public Sans';
+      src: url('ativos/fontes/PublicSans-Variable.ttf') format('truetype');
+      font-weight: 300 800;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Public Sans';
+      src: url('ativos/fontes/PublicSans-Italic-Variable.ttf') format('truetype');
+      font-weight: 300 800;
+      font-style: italic;
+      font-display: swap;
+    }
+
+    /* Números e corpo unificados em Public Sans com tabular-nums lining-nums */
+
+    /* Fallbacks em sincronia com ativos/design-tokens.css */
+    :root {
+      --gold-deep: #C9A035;
+      --gold-soft: #F4DF9B;
+      --gold-line: rgba(237, 201, 103, 0.42);
+      --blue-deep: #0C143A;
+      --blue-line: rgba(250, 247, 242, 0.16);
+      --brown-soft: rgba(57, 46, 34, 0.74);
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+      --nav-height: 60px;
+    }
+
+    /* A4 paisagem (297mm x 210mm ≈ 1123px) preserva as grades amplas na exportação em PDF */
+    @page {
+      size: A4 landscape;
+      margin: 0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-extra-soft-beige);
+      color: var(--color-brand-brown);
+      line-height: 1.62;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Barra de navegação minimalista fixa no topo para experiência digital */
+    .topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--nav-height);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(1.25rem, 4vw, 3.5rem);
+      background: rgba(18, 28, 79, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(237, 201, 103, 0.24);
+      transition: background 0.3s var(--ease-editorial);
+    }
+
+    .topbar-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--color-extra-soft-beige);
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+
+    .topbar-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(0.9rem, 2vw, 1.8rem);
+      list-style: none;
+    }
+
+    .topbar-nav a {
+      text-decoration: none;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(250, 247, 242, 0.74);
+      transition: color 0.22s var(--ease-editorial);
+      position: relative;
+      padding: 0.35rem 0;
+    }
+
+    .topbar-nav a:hover,
+    .topbar-nav a.active {
+      color: var(--color-golden-light);
+    }
+
+    .topbar-nav a.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: var(--color-golden-light);
+    }
+
+    .btn-print {
+      appearance: none;
+      border: 1px solid var(--gold-line);
+      background: transparent;
+      color: var(--color-golden-light);
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      padding: 0.48rem 0.95rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: background 0.22s var(--ease-editorial), color 0.22s var(--ease-editorial);
+    }
+
+    .btn-print:hover {
+      background: var(--color-golden-light);
+      color: var(--color-brand-blue);
+    }
+
+    .btn-print:focus-visible,
+    button:focus-visible,
+    a:focus-visible {
+      outline: 2px solid var(--color-golden-light);
+      outline-offset: 3px;
+    }
+
+    /* Estrutura editorial de faixas cheias alternando azul, bege e dourado */
+    .band {
+      width: 100%;
+      position: relative;
+      padding: clamp(4.5rem, 9vw, 8.5rem) clamp(1.5rem, 6vw, 5rem);
+    }
+
+    .band-blue {
+      background: var(--color-brand-blue);
+      color: var(--color-extra-soft-beige);
+    }
+
+    .band-blue-deep {
+      background: var(--blue-deep);
+      color: var(--color-extra-soft-beige);
+    }
+
+    .band-cream {
+      background: var(--color-cream-light);
+      color: var(--color-brand-brown);
+    }
+
+    .band-beige {
+      background: var(--color-extra-soft-beige);
+      color: var(--color-brand-brown);
+    }
+
+    .band-sand {
+      background: var(--color-warm-sand);
+      color: var(--color-brand-brown);
+    }
+
+    .band-gold {
+      background: var(--color-golden-light);
+      color: var(--color-brand-blue);
+    }
+
+    .wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .wrap-narrow {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    /* Tipografia editorial com escala dramática para Cormorant Garamond */
+    h1,
+    h2,
+    h3,
+    h4,
+    .serif {
+      font-family: var(--font-serif);
+      font-weight: 600;
+    }
+
+    .eyebrow {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .eyebrow-num {
+      font-family: var(--font-geom);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.08em;
+    }
+
+    .eyebrow::after {
+      content: '';
+      width: 44px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.55;
+    }
+
+    .gold-text {
+      color: var(--color-golden-light);
+    }
+
+    .blue-text {
+      color: var(--color-brand-blue);
+    }
+
+    .muted-dark {
+      color: rgba(250, 247, 242, 0.78);
+    }
+
+    .muted-light {
+      color: var(--brown-soft);
+    }
+
+    .display-xl {
+      font-size: clamp(3.6rem, 8.8vw, 7.6rem);
+      line-height: 0.94;
+      letter-spacing: -0.025em;
+    }
+
+    .display-lg {
+      font-size: clamp(2.8rem, 6vw, 5.2rem);
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+    }
+
+    .display-md {
+      font-size: clamp(2.1rem, 4vw, 3.35rem);
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+    }
+
+    .lead {
+      font-size: clamp(1.08rem, 1.55vw, 1.28rem);
+      line-height: 1.62;
+      max-width: 60ch;
+    }
+
+    .prose {
+      max-width: 65ch;
+      font-size: 1rem;
+      line-height: 1.72;
+    }
+
+    .prose p+p {
+      margin-top: 1.15rem;
+    }
+
+    .hairline-gold {
+      border: 0;
+      height: 1px;
+      background: linear-gradient(90deg, var(--color-golden-light) 0%, rgba(237, 201, 103, 0.25) 75%, transparent 100%);
+      margin: 2.5rem 0;
+    }
+
+    .hairline-light {
+      border: 0;
+      height: 1px;
+      background: var(--color-soft-beige);
+      margin: 2.5rem 0;
+    }
+
+    .hairline-blue {
+      border: 0;
+      height: 1px;
+      background: rgba(18, 28, 79, 0.2);
+      margin: 2rem 0;
+    }
+
+    /* Animação sutil de entrada sem alterar layout */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s var(--ease-editorial), transform 0.8s var(--ease-editorial);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* 01. CAPA */
+    .hero {
+      min-height: 100vh;
+      padding-top: calc(var(--nav-height) + 2.5rem);
+      padding-bottom: 3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 78% 36%, rgba(237, 201, 103, 0.16) 0%, rgba(237, 201, 103, 0.04) 34%, transparent 62%),
+        linear-gradient(155deg, #0E1642 0%, #121C4F 52%, #192563 100%);
+    }
+
+    /* Halo geométrico sutil em traço fino dourado como assinatura espacial da capa */
+    .hero-orbit {
+      position: absolute;
+      right: -12vw;
+      top: 50%;
+      transform: translateY(-50%);
+      width: min(76vw, 880px);
+      height: min(76vw, 880px);
+      border-radius: 50%;
+      border: 1px solid rgba(237, 201, 103, 0.18);
+      pointer-events: none;
+    }
+
+    .hero-orbit::before {
+      content: '';
+      position: absolute;
+      inset: 11%;
+      border-radius: 50%;
+      border: 1px solid rgba(237, 201, 103, 0.12);
+    }
+
+    .hero-orbit::after {
+      content: '';
+      position: absolute;
+      inset: 26%;
+      border-radius: 50%;
+      border: 1px solid rgba(237, 201, 103, 0.22);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.75fr);
+      gap: clamp(2rem, 5vw, 5rem);
+      align-items: center;
+      margin: auto 0;
+      padding: 2rem 0;
+    }
+
+    .hero-lotus-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-lotus {
+      width: min(100%, 340px);
+      height: auto;
+      filter: drop-shadow(0 18px 46px rgba(237, 201, 103, 0.16));
+      animation: lotusFloat 8s ease-in-out infinite;
+    }
+
+    @keyframes lotusFloat {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(237, 201, 103, 0.28);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(250, 247, 242, 0.76);
+    }
+
+    .hero-meta strong {
+      color: var(--color-golden-light);
+      font-weight: 600;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2.4rem;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      background: var(--color-golden-light);
+      color: var(--color-brand-blue);
+      text-decoration: none;
+      border: 0;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 0.9rem 1.75rem;
+      cursor: pointer;
+      transition: transform 0.25s var(--ease-editorial), background 0.25s var(--ease-editorial);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-soft);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      color: var(--color-extra-soft-beige);
+      text-decoration: none;
+      border: 1px solid rgba(250, 247, 242, 0.36);
+      border-radius: var(--radius-pill);
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.9rem 1.65rem;
+      transition: border-color 0.22s var(--ease-editorial), color 0.22s var(--ease-editorial);
+    }
+
+    .btn-ghost-light:hover {
+      border-color: var(--color-golden-light);
+      color: var(--color-golden-light);
+    }
+
+    /* 02. MANIFESTO */
+    .manifesto-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2.5rem, 6vw, 6rem);
+      align-items: start;
+    }
+
+    .manifesto-quote {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.8vw, 3.15rem);
+      font-weight: 600;
+      line-height: 1.12;
+      color: var(--color-brand-blue);
+      letter-spacing: -0.015em;
+    }
+
+    .manifesto-quote em {
+      font-style: italic;
+      color: var(--color-brand-blue-secondary);
+    }
+
+    .stages-track {
+      margin-top: 4.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--color-soft-beige);
+    }
+
+    .stages-row {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-top: 2rem;
+    }
+
+    .stage-item {
+      padding-top: 1.15rem;
+      border-top: 2px solid var(--color-soft-beige);
+      transition: border-color 0.3s var(--ease-editorial);
+    }
+
+    .stage-item.is-goal {
+      border-top-color: var(--color-golden-light);
+    }
+
+    .stage-item:hover {
+      border-top-color: var(--color-brand-blue);
+    }
+
+    .stage-num {
+      font-family: var(--font-geom);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--color-brand-blue-secondary);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .stage-item.is-goal .stage-num {
+      color: var(--gold-deep);
+    }
+
+    .stage-name {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--color-brand-blue);
+      margin-bottom: 0.45rem;
+    }
+
+    .stage-desc {
+      font-size: 0.86rem;
+      line-height: 1.5;
+      color: var(--brown-soft);
+    }
+
+    /* 03. INTERLÚDIO DOURADO */
+    .pillars-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      margin-top: 3rem;
+      padding-top: 2.2rem;
+      border-top: 1px solid rgba(18, 28, 79, 0.24);
+    }
+
+    .pillar-num {
+      font-family: var(--font-geom);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      opacity: 0.72;
+      margin-bottom: 0.6rem;
+    }
+
+    .pillar-title {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 600;
+      line-height: 1.12;
+      margin-bottom: 0.55rem;
+    }
+
+    .pillar-desc {
+      font-size: 0.94rem;
+      line-height: 1.58;
+      max-width: 34ch;
+    }
+
+    /* 04. SISTEMA DE LOGO */
+    .stage-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin: 2rem 0 1.4rem;
+    }
+
+    .swatch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1px solid var(--color-soft-beige);
+      background: var(--color-cream-light);
+      color: var(--color-brand-brown);
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all 0.2s var(--ease-editorial);
+    }
+
+    .swatch-btn .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 1px solid rgba(57, 46, 34, 0.25);
+    }
+
+    .swatch-btn.active {
+      background: var(--color-brand-blue);
+      color: var(--color-extra-soft-beige);
+      border-color: var(--color-brand-blue);
+    }
+
+    .logo-stage {
+      width: 100%;
+      min-height: 290px;
+      border-radius: var(--radius-card);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      padding: 3rem 2rem;
+      transition: background 0.4s var(--ease-editorial), color 0.4s var(--ease-editorial);
+      border: 1px solid rgba(57, 46, 34, 0.12);
+    }
+
+    .logo-stage-caption {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 600;
+      opacity: 0.78;
+      margin-top: 0.5rem;
+    }
+
+    .logo-family-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2.2rem 2rem;
+      margin-top: 3.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--color-soft-beige);
+    }
+
+    .logo-spec-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .logo-spec-canvas {
+      min-height: 148px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-card-sm);
+      padding: 1.5rem;
+    }
+
+    .logo-spec-label {
+      font-family: var(--font-geom);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-brand-blue);
+    }
+
+    .logo-spec-desc {
+      font-size: 0.85rem;
+      color: var(--brown-soft);
+      line-height: 1.48;
+    }
+
+    .logo-rules-row {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      margin-top: 3.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--color-soft-beige);
+      align-items: center;
+    }
+
+    .clearspace-box {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      background: var(--color-cream-light);
+      border: 1px dashed rgba(18, 28, 79, 0.35);
+      border-radius: var(--radius-card-sm);
+    }
+
+    .clearspace-tag {
+      position: absolute;
+      font-family: var(--font-geom);
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--color-brand-blue);
+      letter-spacing: 0.06em;
+    }
+
+    .clearspace-tag.top {
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .clearspace-tag.right {
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .clearspace-tag.bottom {
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .clearspace-tag.left {
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .browser-tab-mock {
+      background: #E5E2DC;
+      border-radius: 12px 12px 0 0;
+      padding: 12px 14px 0;
+      max-width: 340px;
+      margin-top: 1.25rem;
+    }
+
+    .browser-tab-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: var(--color-extra-soft-beige);
+      color: var(--color-brand-brown);
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 0.5rem 1.05rem;
+      border-radius: 8px 8px 0 0;
+    }
+
+    .dos-donts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--color-soft-beige);
+    }
+
+    .rule-list {
+      list-style: none;
+      margin-top: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.9rem;
+    }
+
+    .rule-list li {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+    }
+
+    .rule-mark {
+      font-family: var(--font-geom);
+      font-weight: 700;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+
+    /* 05. PALETA EM PROPORÇÃO REAL */
+    .proportion-bar {
+      display: flex;
+      width: 100%;
+      height: clamp(54px, 7vw, 82px);
+      border-radius: var(--radius-card-sm);
+      overflow: hidden;
+      margin: 2.25rem 0 0.85rem;
+      border: 1px solid rgba(250, 247, 242, 0.16);
+    }
+
+    /* Arquitetura de proporção cromática por segmento (mesma paleta, pesos distintos) */
+    .segments-wrap {
+      margin-top: 4.5rem;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(237, 201, 103, 0.28);
+    }
+
+    .segments-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .segment-mock {
+      border-radius: var(--radius-card-sm);
+      padding: 1.75rem 1.55rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 315px;
+      border: 1px solid rgba(250, 247, 242, 0.18);
+    }
+
+    .segment-tag {
+      font-family: var(--font-geom);
+      font-variant-numeric: tabular-nums lining-nums;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      display: inline-flex;
+      width: fit-content;
+      padding: 0.3rem 0.65rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: 1.1rem;
+    }
+
+    .segment-title {
+      font-family: var(--font-serif);
+      font-size: 1.78rem;
+      font-weight: 600;
+      line-height: 1.08;
+      margin-bottom: 0.65rem;
+    }
+
+    .segment-desc {
+      font-size: 0.86rem;
+      line-height: 1.52;
+      margin-bottom: 1.35rem;
+    }
+
+    .segment-mini-bar {
+      display: flex;
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 0.6rem;
+    }
+
+    .segment-ratio-label {
+      font-family: var(--font-geom);
+      font-variant-numeric: tabular-nums lining-nums;
+      font-size: 0.68rem;
+      letter-spacing: 0.04em;
+      opacity: 0.8;
+    }
+
+    @media screen and (max-width: 980px) {
+      .segments-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .prop-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-geom);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      font-variant-numeric: tabular-nums;
+      transition: flex-grow 0.35s var(--ease-editorial);
+    }
+
+    .copy-mode-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: 3rem 0 1.2rem;
+    }
+
+    .mode-pills {
+      display: inline-flex;
+      gap: 0.35rem;
+      background: rgba(250, 247, 242, 0.08);
+      padding: 0.25rem;
+      border-radius: var(--radius-pill);
+    }
+
+    .mode-pill {
+      border: 0;
+      background: transparent;
+      color: rgba(250, 247, 242, 0.76);
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.4rem 0.9rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+    }
+
+    .mode-pill.active {
+      background: var(--color-golden-light);
+      color: var(--color-brand-blue);
+    }
+
+    .color-slabs {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .color-slab {
+      text-align: left;
+      border: 0;
+      border-radius: var(--radius-card-sm);
+      overflow: hidden;
+      cursor: pointer;
+      padding: 0;
+      background: transparent;
+      transition: transform 0.24s var(--ease-editorial);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .color-slab:hover {
+      transform: translateY(-4px);
+    }
+
+    .color-slab-fill {
+      height: 170px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-radius: var(--radius-card-sm);
+      border: 1px solid rgba(250, 247, 242, 0.14);
+    }
+
+    .color-slab-name {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+
+    .color-slab-hex {
+      font-family: var(--font-geom);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .color-slab-meta {
+      padding: 0.65rem 0.15rem 0;
+      color: rgba(250, 247, 242, 0.72);
+      font-size: 0.72rem;
+      line-height: 1.45;
+    }
+
+    .color-slab-meta strong {
+      display: block;
+      color: var(--color-extra-soft-beige);
+      font-weight: 600;
+      font-size: 0.76rem;
+      margin-bottom: 0.15rem;
+    }
+
+    /* 06. EMOÇÕES E ALERTAS */
+    .emotions-showcase {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1.1rem;
+      margin: 2.25rem 0 3.5rem;
+    }
+
+    .emotion-column {
+      padding-top: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .emotion-bar {
+      height: 112px;
+      border-radius: var(--radius-card-sm);
+      display: flex;
+      align-items: flex-end;
+      padding: 0.95rem;
+      color: var(--color-extra-soft-beige);
+    }
+
+    .emotion-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-pill);
+      width: fit-content;
+    }
+
+    .emotion-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    .alerts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .alert-strip {
+      border-radius: var(--radius-sm);
+      border-width: 1px;
+      border-style: solid;
+      padding: 1.05rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .alert-title {
+      font-weight: 700;
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .alert-desc {
+      font-size: 0.82rem;
+      opacity: 0.9;
+    }
+
+    /* 07. ESPÉCIME TIPOGRÁFICO */
+    .type-row {
+      display: grid;
+      grid-template-columns: minmax(210px, 0.34fr) minmax(0, 1fr);
+      gap: clamp(1.5rem, 4vw, 4rem);
+      padding: 2.8rem 0;
+      border-top: 1px solid rgba(237, 201, 103, 0.24);
+      align-items: baseline;
+    }
+
+    .type-meta-role {
+      font-family: var(--font-geom);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--color-golden-light);
+      margin-bottom: 0.45rem;
+    }
+
+    .type-meta-name {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--color-extra-soft-beige);
+      margin-bottom: 0.35rem;
+    }
+
+    .type-meta-detail {
+      font-size: 0.82rem;
+      color: rgba(250, 247, 242, 0.7);
+      line-height: 1.5;
+    }
+
+    .type-specimen-serif {
+      font-family: var(--font-serif);
+      font-size: clamp(3rem, 7vw, 5.8rem);
+      font-weight: 600;
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+      color: var(--color-extra-soft-beige);
+    }
+
+    .type-specimen-serif em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--color-golden-light);
+    }
+
+    .type-alphabet {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      letter-spacing: 0.04em;
+      color: rgba(250, 247, 242, 0.72);
+      margin-top: 1.15rem;
+    }
+
+    .type-numbers-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .num-sample {
+      font-family: var(--font-geom);
+      font-variant-numeric: tabular-nums lining-nums;
+      font-size: clamp(2rem, 3.6vw, 3rem);
+      font-weight: 500;
+      color: var(--color-golden-light);
+      line-height: 1.05;
+      letter-spacing: -0.015em;
+    }
+
+    .num-caption {
+      font-size: 0.78rem;
+      color: rgba(250, 247, 242, 0.72);
+      margin-top: 0.35rem;
+    }
+
+    /* 08. A MARCA NO MUNDO REAL (MOCKUPS) */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: clamp(1.8rem, 3.5vw, 3rem);
+      margin-top: 2.5rem;
+      align-items: start;
+    }
+
+    .showcase-grid-2 {
+      display: grid;
+      grid-template-columns: 0.88fr 1.12fr;
+      gap: clamp(1.8rem, 3.5vw, 3rem);
+      margin-top: 2.5rem;
+      align-items: start;
+    }
+
+    .mock-label {
+      font-family: var(--font-geom);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--color-brand-blue);
+      margin-bottom: 0.75rem;
+      opacity: 0.76;
+    }
+
+    /* Mockup Slide 16:9 */
+    .mock-slide {
+      aspect-ratio: 16 / 9;
+      background: var(--color-brand-blue);
+      color: var(--color-extra-soft-beige);
+      border-radius: var(--radius-card-sm);
+      padding: clamp(1.5rem, 3.5vw, 2.8rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-pop);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mock-slide::after {
+      content: '';
+      position: absolute;
+      right: -60px;
+      top: -60px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      border: 1px solid rgba(237, 201, 103, 0.25);
+    }
+
+    /* Mockup Post 4:5 */
+    .mock-post {
+      aspect-ratio: 4 / 5;
+      background: var(--color-cream-light);
+      color: var(--color-brand-brown);
+      border-radius: var(--radius-card-sm);
+      padding: clamp(1.4rem, 2.8vw, 2.2rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--color-soft-beige);
+      box-shadow: var(--shadow-card);
+    }
+
+    /* Mockup Capa de eBook */
+    .mock-ebook {
+      width: min(100%, 260px);
+      aspect-ratio: 2 / 3;
+      background: linear-gradient(165deg, #0E1642 0%, #121C4F 65%, #1E2C70 100%);
+      color: var(--color-extra-soft-beige);
+      border-radius: 4px 12px 12px 4px;
+      padding: 1.8rem 1.45rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 22px 40px -10px rgba(18, 28, 79, 0.34);
+      position: relative;
+      border-right: 4px solid var(--color-golden-light);
+    }
+
+    /* Mockup Card da Farmácia Emocional */
+    .mock-app-panel {
+      background: var(--color-extra-soft-beige);
+      border-radius: var(--radius-card);
+      padding: clamp(1.6rem, 3vw, 2.4rem);
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(57, 46, 34, 0.08);
+    }
+
+    .ui-actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.9rem;
+      margin-top: 1.6rem;
+    }
+
+    .btn-secondary-blue {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      color: var(--color-brand-blue);
+      border: 1.5px solid var(--color-brand-blue);
+      border-radius: var(--radius-pill);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.82rem 1.5rem;
+      cursor: pointer;
+      transition: background 0.22s var(--ease-editorial), color 0.22s var(--ease-editorial);
+    }
+
+    .btn-secondary-blue:hover {
+      background: var(--color-brand-blue-secondary);
+      border-color: var(--color-brand-blue-secondary);
+      color: var(--color-extra-soft-beige);
+    }
+
+    /* 09. DIREÇÃO DE IMAGEM E VOZ */
+    .direction-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      margin-top: 2rem;
+    }
+
+    .voice-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .voice-table th {
+      text-align: left;
+      font-family: var(--font-geom);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 0.7rem 0;
+      border-bottom: 1.5px solid var(--color-brand-blue);
+      color: var(--color-brand-blue);
+    }
+
+    .voice-table td {
+      padding: 0.85rem 0.75rem 0.85rem 0;
+      border-bottom: 1px solid var(--color-soft-beige);
+      vertical-align: top;
+    }
+
+    /* 10. ENCERRAMENTO */
+    .closing {
+      text-align: center;
+      padding: clamp(5rem, 9vw, 8rem) clamp(1.5rem, 5vw, 4rem) clamp(3rem, 5vw, 4.5rem);
+    }
+
+    .disclaimer-bar {
+      max-width: 780px;
+      margin: 3rem auto 0;
+      padding-top: 1.8rem;
+      border-top: 1px solid rgba(237, 201, 103, 0.28);
+      font-size: 0.85rem;
+      line-height: 1.65;
+      color: rgba(250, 247, 242, 0.82);
+    }
+
+    /* Toast discreto ao copiar cor */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--color-golden-light);
+      color: var(--color-brand-blue);
+      font-family: var(--font-geom);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 0.65rem 1.35rem;
+      border-radius: var(--radius-pill);
+      box-shadow: var(--shadow-pop);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s var(--ease-editorial), transform 0.25s var(--ease-editorial);
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsividade apenas em tela (impede quebra das grades no PDF em paisagem) */
+    @media screen and (max-width: 980px) {
+      .topbar-nav {
+        display: none;
+      }
+
+      .hero-grid,
+      .manifesto-grid,
+      .logo-rules-row,
+      .showcase-grid,
+      .showcase-grid-2,
+      .direction-grid,
+      .type-row {
+        grid-template-columns: 1fr;
+      }
+
+      .stages-row,
+      .color-slabs,
+      .emotions-showcase {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .logo-family-grid,
+      .pillars-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .type-numbers-row,
+      .alerts-grid,
+      .dos-donts {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-lotus-wrap {
+        order: -1;
+        justify-content: flex-start;
+      }
+
+      .hero-lotus {
+        width: 148px;
+      }
+    }
+
+    /* Respeito a preferência de movimento reduzido */
+    @media (prefers-reduced-motion: reduce) {
+      .hero-lotus {
+        animation: none;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    /* Impressão em A4 paisagem estilo livro/apresentação preservando cores e grades */
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        transition: none !important;
+        animation: none !important;
+      }
+
+      html,
+      body {
+        width: 297mm;
+        font-size: 13px;
+        background: var(--color-cream-light);
+      }
+
+      .topbar,
+      .toast,
+      .stage-switcher,
+      .mode-pills,
+      .hero-cta-row {
+        display: none !important;
+      }
+
+      .band {
+        padding: 13mm 16mm;
+        min-height: 210mm;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        page-break-before: always;
+        break-before: page;
+        break-inside: avoid;
+      }
+
+      /* Seções duplas permitem quebra interna exata entre seus dois spreads */
+      #logos,
+      #cores,
+      #aplicacoes {
+        display: block;
+        break-inside: auto;
+      }
+
+      .hero {
+        page-break-before: auto;
+        break-before: auto;
+        min-height: 210mm;
+        height: 210mm;
+        justify-content: space-between;
+        padding: 16mm 18mm;
+        overflow: hidden;
+      }
+
+      .hero-lotus {
+        width: 250px;
+      }
+
+      .manifesto-grid {
+        gap: 3rem;
+      }
+
+      .stages-track {
+        margin-top: 2.2rem;
+        padding-top: 1.5rem;
+      }
+
+      .logo-stage {
+        min-height: 125px;
+        padding: 0.95rem;
+      }
+
+      .logo-family-grid {
+        margin-top: 1rem;
+        padding-top: 0.85rem;
+        gap: 0.65rem 1.15rem;
+      }
+
+      .logo-spec-canvas {
+        min-height: 76px;
+        padding: 0.6rem;
+      }
+
+      .logo-spec-item {
+        gap: 0.45rem;
+      }
+
+      .logo-rules-row {
+        margin-top: 1.6rem;
+        padding-top: 1.2rem;
+        break-before: page;
+        page-break-before: always;
+      }
+
+      .dos-donts {
+        margin-top: 1.5rem;
+        padding-top: 1.2rem;
+      }
+
+      .proportion-bar {
+        height: 46px;
+        margin: 1.25rem 0 0.6rem;
+      }
+
+      .copy-mode-bar {
+        margin: 1.4rem 0 0.8rem;
+      }
+
+      .color-slabs {
+        gap: 0.7rem;
+      }
+
+      .color-slab-fill {
+        height: 88px;
+        padding: 0.75rem;
+      }
+
+      .segments-wrap {
+        margin-top: 0;
+        padding-top: 0;
+        border-top: 0;
+        break-before: page;
+        page-break-before: always;
+      }
+
+      .segment-mock {
+        min-height: 245px;
+        padding: 1.4rem 1.25rem;
+      }
+
+      .emotions-showcase {
+        margin: 1.2rem 0 1.8rem;
+        gap: 0.85rem;
+      }
+
+      .emotion-bar {
+        height: 76px;
+        padding: 0.7rem;
+      }
+
+      #tipografia h2 {
+        margin-bottom: 0.75rem !important;
+      }
+
+      .type-row {
+        padding: 0.95rem 0;
+      }
+
+      .showcase-grid {
+        margin-top: 1.2rem;
+        gap: 1.4rem;
+        align-items: center;
+      }
+
+      .showcase-grid-2 {
+        margin-top: 0;
+        padding-top: 1.6rem;
+        gap: 1.8rem;
+        align-items: center;
+        break-before: page;
+        page-break-before: always;
+      }
+
+      .mock-slide {
+        padding: 1.8rem;
+      }
+
+      .mock-post {
+        max-width: 280px;
+        padding: 1.3rem;
+      }
+
+      .closing {
+        min-height: 210mm;
+        height: 210mm;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVEGAÇÃO DIGITAL -->
+  <header class="topbar" aria-label="Navegação do Brand Book">
+    <a href="#capa" class="topbar-brand">
+      <svg width="24" height="24" viewBox="0 0 120 120" fill="#EDC967" aria-hidden="true">
+        <path d="M 60 13 C 53 24, 48 35, 47 47 C 51 44, 55 31, 60 22 C 65 31, 69 44, 73 47 C 72 35, 67 24, 60 13 Z" />
+        <path d="M 10 11 C 14 32, 26 48, 42 56 C 39 48, 28 33, 19 20 C 29 29, 38 38, 44 45 C 37 32, 25 18, 10 11 Z" />
+        <path
+          d="M 110 11 C 106 32, 94 48, 78 56 C 81 48, 92 33, 101 20 C 91 29, 82 38, 76 45 C 83 32, 95 18, 110 11 Z" />
+        <path d="M 60 43 C 51 53, 45 64, 44 76 C 49 71, 54 60, 60 52 C 66 60, 71 71, 76 76 C 75 64, 69 53, 60 43 Z" />
+        <path d="M 5 48 C 9 72, 23 92, 42 102 C 36 91, 24 75, 15 59 C 25 68, 35 74, 41 77 C 33 65, 21 53, 5 48 Z" />
+        <path
+          d="M 115 48 C 111 72, 97 92, 78 102 C 84 91, 96 75, 105 59 C 95 68, 85 74, 79 77 C 87 65, 99 53, 115 48 Z" />
+        <path
+          d="M 60 79 C 54 87, 49 96, 48 106 C 52 101, 56 93, 60 88 C 64 93, 68 101, 72 106 C 71 96, 66 87, 60 79 Z" />
+      </svg>
+      <span>homeostatica</span>
+    </a>
+    <nav>
+      <ul class="topbar-nav">
+        <li><a href="#manifesto">Manifesto</a></li>
+        <li><a href="#logos">Logo</a></li>
+        <li><a href="#cores">Cores</a></li>
+        <li><a href="#emocoes">Emoções</a></li>
+        <li><a href="#tipografia">Tipografia</a></li>
+        <li><a href="#aplicacoes">Em uso</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="btn-print" onclick="window.print()">Salvar PDF</button>
+  </header>
+
+  <!-- 01. CAPA -->
+  <section id="capa" class="band band-blue hero">
+    <div class="hero-orbit" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow gold-text"><span class="eyebrow-num">Edição 2.0</span> Livro de Marca Oficial</p>
+          <h1 class="display-xl" style="color: var(--color-extra-soft-beige);">homeostatica</h1>
+          <p class="lead"
+            style="color: rgba(250, 247, 242, 0.9); margin-top: 1.75rem; font-family: var(--font-serif); font-size: clamp(1.45rem, 2.5vw, 2.05rem); line-height: 1.28; max-width: 34ch;">
+            Recupere o equilíbrio do corpo e da mente através da inteligência emocional.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#manifesto" class="btn-gold">Abrir o livro de marca</a>
+            <a href="#aplicacoes" class="btn-ghost-light">Ver a marca em uso</a>
+          </div>
+        </div>
+        <div class="hero-lotus-wrap">
+          <!-- Versão ótica de grande porte: traços Bézier afinados preservando a simetria axial da Flor de Lótus -->
+          <svg class="hero-lotus" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="#EDC967" role="img"
+            aria-label="Símbolo Flor de Lótus homeostatica em dourado (versão ótica fina)">
+            <path
+              d="M 60 12 C 55.2 24, 51 35, 49.6 46.5 C 52.8 42.5, 56 30, 60 18.8 C 64 30, 67.2 42.5, 70.4 46.5 C 69 35, 64.8 24, 60 12 Z" />
+            <path
+              d="M 10 11 C 15.2 31.5, 27 47, 42.2 55.4 C 39.2 48.2, 28.5 33, 16.5 17.5 C 27.2 27.2, 37.2 37.2, 43.2 44 C 36.2 31.2, 24.4 17.6, 10 11 Z" />
+            <path
+              d="M 110 11 C 104.8 31.5, 93 47, 77.8 55.4 C 80.8 48.2, 91.5 33, 103.5 17.5 C 92.8 27.2, 82.8 37.2, 76.8 44 C 83.8 31.2, 95.6 17.6, 110 11 Z" />
+            <path
+              d="M 60 42.5 C 53.5 53, 48.2 64, 46.8 75.5 C 50.8 70.2, 55 59.2, 60 49.5 C 65 59.2, 69.2 70.2, 73.2 75.5 C 71.8 64, 66.5 53, 60 42.5 Z" />
+            <path
+              d="M 5 48 C 10 71, 24 91, 42.2 101.2 C 36.8 90.8, 25 74.8, 12.6 55.2 C 23.6 65.8, 34 72.4, 40.2 75.8 C 32.4 64.2, 20.6 52.8, 5 48 Z" />
+            <path
+              d="M 115 48 C 110 71, 96 91, 77.8 101.2 C 83.2 90.8, 95 74.8, 107.4 55.2 C 96.4 65.8, 86 72.4, 79.8 75.8 C 87.6 64.2, 99.4 52.8, 115 48 Z" />
+            <path
+              d="M 60 79 C 55.6 87, 51.8 96, 50.4 105.5 C 53.6 100.4, 56.8 92.6, 60 85.4 C 63.2 92.6, 66.4 100.4, 69.6 105.5 C 68.2 96, 64.4 87, 60 79 Z" />
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="hero-meta">
+        <span><strong>Regulação Emocional Personalizada</strong></span>
+        <span>Marca Independente · Dezembro 2026</span>
+        <span>Fonte única: <strong>02.03_DesignSystem</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. MANIFESTO -->
+  <section id="manifesto" class="band band-cream">
+    <div class="wrap">
+      <p class="eyebrow blue-text"><span class="eyebrow-num">01</span> Manifesto</p>
+      <div class="manifesto-grid reveal">
+        <div>
+          <h2 class="manifesto-quote">
+            Emoções não cuidadas podem se manifestar no corpo físico. <em>Nós devolvemos um caminho claro de
+              reequilíbrio.</em>
+          </h2>
+          <hr class="hairline-light" style="margin: 2rem 0 1.6rem;" />
+          <p
+            style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; color: var(--color-brand-blue); margin-bottom: 0.5rem;">
+            Postura de marca
+          </p>
+          <p class="serif"
+            style="font-size: 1.65rem; font-weight: 600; color: var(--color-brand-brown); line-height: 1.2;">
+            Cientista humanizado e guia lúcido.
+          </p>
+        </div>
+        <div class="prose">
+          <p>
+            Muita gente tenta resolver tudo pela cabeça. Engole o desconforto, racionaliza a conversa difícil, lê mais
+            um livro e promete reagir diferente da próxima vez. Na hora em que a pressão volta, a reação sai no piloto
+            automático. De novo.
+          </p>
+          <p>
+            O desgaste maior mora nessa repetição silenciosa: a sensação de virar <strong>refém das próprias
+              emoções</strong>, sem saber que a conta está chegando no corpo e continuar sem saber o que fazer quando a
+            crise aperta.
+          </p>
+          <p>
+            A Homeostatica entra junto para quebrar esse automático. Juntamos ciência, fisiologia e intuição prática em
+            um espaço privado para ler o padrão por trás da reação e assumir o próximo passo, sem carregar culpa pelo
+            que veio antes.
+          </p>
+        </div>
+      </div>
+
+      <div class="stages-track reveal">
+        <p
+          style="font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; color: var(--color-brand-blue);">
+          Os cinco estágios no caminho até a Homeostase Ativa
+        </p>
+        <div class="stages-row">
+          <div class="stage-item">
+            <span class="stage-num">05</span>
+            <h3 class="stage-name">Sobrevivência</h3>
+            <p class="stage-desc">Esgotamento das reservas biológicas e colapso sistêmico.</p>
+          </div>
+          <div class="stage-item">
+            <span class="stage-num">04</span>
+            <h3 class="stage-name">Doença Crônica</h3>
+            <p class="stage-desc">Desorganização estrutural instalada e consolidada.</p>
+          </div>
+          <div class="stage-item">
+            <span class="stage-num">03</span>
+            <h3 class="stage-name">Adoecimento Agudo</h3>
+            <p class="stage-desc">Crises, alerta constante e manifestação física direta.</p>
+          </div>
+          <div class="stage-item">
+            <span class="stage-num">02</span>
+            <h3 class="stage-name">Desorganização Inicial</h3>
+            <p class="stage-desc">Primeiros indícios intermitentes de desregulação interna.</p>
+          </div>
+          <div class="stage-item is-goal">
+            <span class="stage-num">01 · Destino</span>
+            <h3 class="stage-name">Homeostase Ativa</h3>
+            <p class="stage-desc">Equilíbrio dinâmico, lucidez e autorregulação consciente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. DECLARAÇÃO EM DOURADO (COLOR DRENCH) -->
+  <section class="band band-gold">
+    <div class="wrap reveal">
+      <p class="eyebrow blue-text"><span class="eyebrow-num">02</span> Essência & Mantra</p>
+      <h2 class="display-lg blue-text" style="max-width: 18ch;">
+        Domine o seu mapa emocional, alivie o peso no corpo.
+      </h2>
+      <p class="lead blue-text" style="margin-top: 1.5rem; opacity: 0.9; max-width: 56ch;">
+        Regule as suas emoções com práticas objetivas. Sem agendamentos e sem precisar se expor.
+      </p>
+
+      <div class="pillars-strip">
+        <div>
+          <p class="pillar-num">01</p>
+          <h3 class="pillar-title">Autoridade Editorial</h3>
+          <p class="pillar-desc">Ritmo de livro bem impresso, hierarquia tipográfica generosa e seriedade silenciosa.
+            Nada grita para provar valor.</p>
+        </div>
+        <div>
+          <p class="pillar-num">02</p>
+          <h3 class="pillar-title">Tecnologia Calma</h3>
+          <p class="pillar-desc">Interfaces limpas que reduzem o ruído mental logo no primeiro toque. Precisão digital
+            sem frieza hospitalar.</p>
+        </div>
+        <div>
+          <p class="pillar-num">03</p>
+          <h3 class="pillar-title">Presença Humana</h3>
+          <p class="pillar-desc">Superfícies quentes em bege, marrom profundo no lugar do preto frio e dourado como
+            sinal de lucidez e conquista.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. SISTEMA DE LOGO -->
+  <section id="logos" class="band band-beige">
+    <div class="wrap">
+      <p class="eyebrow blue-text"><span class="eyebrow-num">03</span> Sistema de Logo</p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1.5rem;">
+        <h2 class="display-md blue-text" style="max-width: 18ch;">A Flor de Lótus em simetria axial exata.</h2>
+        <p class="prose muted-light" style="max-width: 44ch; font-size: 0.95rem;">
+          Duas figuras humanas celebrando com os braços erguidos e uma terceira figura menor na base. Sempre em
+          <strong>uma cor única</strong>, com o wordmark <strong>homeostatica</strong> em letras minúsculas e
+          <em>Cormorant Garamond</em> peso <strong>600</strong>.
+        </p>
+      </div>
+
+      <!-- Palco interativo para testar o logo nas superfícies oficiais -->
+      <div class="stage-switcher" role="group" aria-label="Trocar fundo do palco da logo">
+        <button type="button" class="swatch-btn active" data-bg="#121C4F" data-fg="#EDC967"
+          data-label="Ouro sobre Azul (#EDC967 em #121C4F · Destaque Capa)">
+          <span class="dot" style="background:#121C4F;"></span> Azul + Ouro
+        </button>
+        <button type="button" class="swatch-btn" data-bg="#121C4F" data-fg="#FAF7F2"
+          data-label="Clara sobre Azul (#FAF7F2 em #121C4F · Institucional)">
+          <span class="dot" style="background:#FAF7F2;"></span> Azul + Bege
+        </button>
+        <button type="button" class="swatch-btn" data-bg="#FAF7F2" data-fg="#121C4F"
+          data-label="Principal (#121C4F em #FAF7F2 · Web & App)">
+          <span class="dot" style="background:#121C4F;"></span> Bege + Azul
+        </button>
+        <button type="button" class="swatch-btn" data-bg="#F6F1E7" data-fg="#392E22"
+          data-label="Assinatura Editorial (#392E22 em #F6F1E7 · eBooks & Papelaria)">
+          <span class="dot" style="background:#392E22;"></span> Editorial Marrom
+        </button>
+        <button type="button" class="swatch-btn" data-bg="#EDC967" data-fg="#121C4F"
+          data-label="Destaque Ouro (#121C4F em #EDC967 · Campanhas & Selos)">
+          <span class="dot" style="background:#EDC967;"></span> Fundo Dourado
+        </button>
+      </div>
+
+      <div id="logoStage" class="logo-stage" style="background: #121C4F; color: #EDC967;">
+        <!-- Versão ótica refinada para aplicações grandes: leveza nos arcos sem perder o desenho oficial -->
+        <svg id="stageLotus" width="112" height="112" viewBox="0 0 120 120" fill="currentColor" aria-hidden="true">
+          <path
+            d="M 60 12 C 55.2 24, 51 35, 49.6 46.5 C 52.8 42.5, 56 30, 60 18.8 C 64 30, 67.2 42.5, 70.4 46.5 C 69 35, 64.8 24, 60 12 Z" />
+          <path
+            d="M 10 11 C 15.2 31.5, 27 47, 42.2 55.4 C 39.2 48.2, 28.5 33, 16.5 17.5 C 27.2 27.2, 37.2 37.2, 43.2 44 C 36.2 31.2, 24.4 17.6, 10 11 Z" />
+          <path
+            d="M 110 11 C 104.8 31.5, 93 47, 77.8 55.4 C 80.8 48.2, 91.5 33, 103.5 17.5 C 92.8 27.2, 82.8 37.2, 76.8 44 C 83.8 31.2, 95.6 17.6, 110 11 Z" />
+          <path
+            d="M 60 42.5 C 53.5 53, 48.2 64, 46.8 75.5 C 50.8 70.2, 55 59.2, 60 49.5 C 65 59.2, 69.2 70.2, 73.2 75.5 C 71.8 64, 66.5 53, 60 42.5 Z" />
+          <path
+            d="M 5 48 C 10 71, 24 91, 42.2 101.2 C 36.8 90.8, 25 74.8, 12.6 55.2 C 23.6 65.8, 34 72.4, 40.2 75.8 C 32.4 64.2, 20.6 52.8, 5 48 Z" />
+          <path
+            d="M 115 48 C 110 71, 96 91, 77.8 101.2 C 83.2 90.8, 95 74.8, 107.4 55.2 C 96.4 65.8, 86 72.4, 79.8 75.8 C 87.6 64.2, 99.4 52.8, 115 48 Z" />
+          <path
+            d="M 60 79 C 55.6 87, 51.8 96, 50.4 105.5 C 53.6 100.4, 56.8 92.6, 60 85.4 C 63.2 92.6, 66.4 100.4, 69.6 105.5 C 68.2 96, 64.4 87, 60 79 Z" />
+        </svg>
+        <div class="serif"
+          style="font-size: clamp(2.2rem, 4.4vw, 3.4rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1;">
+          homeostatica</div>
+        <span id="stageCaption" class="logo-stage-caption">Ouro sobre Azul (#EDC967 em #121C4F · Destaque Capa)</span>
+      </div>
+
+      <!-- Catálogo dos arquivos oficiais reais de ativos/logos/ -->
+      <div class="logo-family-grid reveal">
+        <div class="logo-spec-item">
+          <div class="logo-spec-canvas" style="background: var(--color-cream-light);">
+            <img src="ativos/logos/logo-principal.svg" alt="logo-principal.svg"
+              style="max-height: 118px; width: auto;" />
+          </div>
+          <span class="logo-spec-label">Principal · Esculpida</span>
+          <p class="logo-spec-desc"><code>logo-principal.svg</code>. Aplicação vertical centralizada para capas
+            institucionais e materiais de marca.</p>
+        </div>
+
+        <div class="logo-spec-item">
+          <div class="logo-spec-canvas" style="background: var(--color-cream-light);">
+            <img src="ativos/logos/logo-horizontal.svg" alt="logo-horizontal.svg"
+              style="max-width: 100%; height: auto;" />
+          </div>
+          <span class="logo-spec-label">Horizontal · Navbar</span>
+          <p class="logo-spec-desc"><code>logo-horizontal.svg</code>. Lockup compacto para cabeçalhos web, slides 16:9 e
+            rodapés discretos.</p>
+        </div>
+
+        <div class="logo-spec-item">
+          <div class="logo-spec-canvas" style="background: var(--color-cream-light);">
+            <img src="ativos/logos/logo-solida-principal.svg" alt="logo-solida-principal.svg"
+              style="max-height: 118px; width: auto;" />
+          </div>
+          <span class="logo-spec-label">Principal · Sólida</span>
+          <p class="logo-spec-desc"><code>logo-solida-principal.svg</code>. Linha de alto impacto visual para reduções
+            especiais, bordados e carimbos.</p>
+        </div>
+
+        <div class="logo-spec-item">
+          <div class="logo-spec-canvas" style="background: var(--color-warm-sand);">
+            <img src="ativos/logos/logo-mono-dark.svg" alt="logo-mono-dark.svg" style="width: 78px; height: 78px;" />
+          </div>
+          <span class="logo-spec-label">Monocromática Escura</span>
+          <p class="logo-spec-desc"><code>logo-mono-dark.svg</code>. Em <code>#392E22</code> para eBooks, cadernos e
+            papelaria editorial.</p>
+        </div>
+
+        <div class="logo-spec-item">
+          <div class="logo-spec-canvas" style="background: var(--color-brand-blue);">
+            <img src="ativos/logos/logo-mono-light.svg" alt="logo-mono-light.svg" style="width: 78px; height: 78px;" />
+          </div>
+          <span class="logo-spec-label">Monocromática Clara</span>
+          <p class="logo-spec-desc"><code>logo-mono-light.svg</code>. Em <code>#FAF7F2</code> sobre superfícies azuis
+            escuras e fotografias calmas.</p>
+        </div>
+
+        <div class="logo-spec-item">
+          <div class="logo-spec-canvas" style="background: var(--color-cream-light); gap: 1.5rem;">
+            <img src="ativos/logos/logo-solida-simbolo.svg" alt="logo-solida-simbolo.svg"
+              style="width: 68px; height: 68px;" />
+            <img src="ativos/logos/favicon.svg" alt="favicon.svg" style="width: 44px; height: 44px;" />
+          </div>
+          <span class="logo-spec-label">Símbolo Sólido & Favicon</span>
+          <p class="logo-spec-desc">12 SVGs oficiais na pasta <code>ativos/logos/</code> (6 esculpidos + 6 sólidos,
+            incluindo <code>favicon-solido.svg</code>).</p>
+        </div>
+      </div>
+
+      <!-- Área livre e favicon em contexto real -->
+      <div class="logo-rules-row reveal">
+        <div>
+          <h3 class="serif blue-text" style="font-size: 1.9rem; margin-bottom: 0.65rem;">Escala ótica, respiro e redução
+            mínima</h3>
+          <p class="prose muted-light" style="font-size: 0.94rem;">
+            A Flor de Lótus acompanha o tamanho da aplicação: <strong>traços mais encorpados</strong> em dimensões
+            pequenas (<code>16px</code> a <code>64px</code>) para garantir leitura imediata, e <strong>traços mais finos
+              e leves</strong> em grandes dimensões (capas e painéis a partir de <code>96px</code>) para preservar
+            sofisticação e respiro. Mantenha área livre mínima de <strong>0.5x a altura do símbolo</strong> em todos os
+            lados.
+          </p>
+          <div class="browser-tab-mock" aria-label="Simulação de aba de navegador com favicon oficial">
+            <div class="browser-tab-pill">
+              <img src="ativos/logos/favicon.svg" alt="Favicon na aba" width="16" height="16" />
+              <span>homeostatica | Jornada</span>
+            </div>
+          </div>
+        </div>
+        <div style="display: flex; justify-content: center;">
+          <div class="clearspace-box">
+            <span class="clearspace-tag top">0.5x</span>
+            <span class="clearspace-tag right">0.5x</span>
+            <span class="clearspace-tag bottom">0.5x</span>
+            <span class="clearspace-tag left">0.5x</span>
+            <img src="ativos/logos/logo-simbolo.svg" alt="Símbolo com margem mínima 0.5x" width="96" height="96" />
+          </div>
+        </div>
+      </div>
+
+      <div class="dos-donts reveal">
+        <div>
+          <h4
+            style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--color-alert-success-text);">
+            Faça sempre</h4>
+          <ul class="rule-list">
+            <li><span class="rule-mark" style="color: var(--color-alert-success-text);">+</span><span>Use sempre
+                <strong>homeostatica</strong> em letras minúsculas no wordmark.</span></li>
+            <li><span class="rule-mark" style="color: var(--color-alert-success-text);">+</span><span>Aplique
+                <em>Cormorant Garamond</em> exclusivamente em peso <strong>600</strong> ao lado do símbolo.</span></li>
+            <li><span class="rule-mark" style="color: var(--color-alert-success-text);">+</span><span>Respeite aplicação
+                monocromática (azul, marrom, bege claro ou ouro).</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4
+            style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--color-alert-danger-text);">
+            Evite</h4>
+          <ul class="rule-list">
+            <li><span class="rule-mark" style="color: var(--color-alert-danger-text);">×</span><span>Distorcer,
+                rotacionar ou aplicar contornos e gradientes no símbolo.</span></li>
+            <li><span class="rule-mark" style="color: var(--color-alert-danger-text);">×</span><span>Usar preto puro
+                (<code>#000000</code>) ou misturar cores emocionais na marca.</span></li>
+            <li><span class="rule-mark" style="color: var(--color-alert-danger-text);">×</span><span>Usar peso
+                <code>400</code> no wordmark, afinando demais a palavra diante da lótus.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. PALETA CROMÁTICA EM PROPORÇÃO REAL -->
+  <section id="cores" class="band band-blue-deep">
+    <div class="wrap">
+      <p class="eyebrow gold-text"><span class="eyebrow-num">04</span> Paleta de Cores</p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1.5rem;">
+        <h2 class="display-md" style="color: var(--color-extra-soft-beige); max-width: 19ch;">Calor bege, autoridade
+          azul e luz dourada.</h2>
+        <p class="muted-dark" style="max-width: 44ch; font-size: 0.94rem;">
+          A proporção abaixo evita a sensação clínica e dá presença memorável à marca. Clique em qualquer bloco para
+          copiar o código.
+        </p>
+      </div>
+
+      <!-- Proporção cromática real -->
+      <div class="proportion-bar reveal" aria-label="Proporção recomendada de uso das cores da marca">
+        <div class="prop-seg" style="flex: 52; background: #F6F1E7; color: #392E22;">52% Creme</div>
+        <div class="prop-seg" style="flex: 26; background: #121C4F; color: #FAF7F2;">26% Azul</div>
+        <div class="prop-seg" style="flex: 12; background: #EDC967; color: #121C4F;">12% Ouro</div>
+        <div class="prop-seg" style="flex: 10; background: #392E22; color: #FAF7F2;">10%</div>
+      </div>
+      <p class="muted-dark" style="font-size: 0.8rem;">
+        O <strong>Creme Claro (<code>#F6F1E7</code>)</strong> lidera como bege principal da marca, apoiado pelo Bege Extra Suave (<code>#FAF7F2</code>) em contrastes sutis. O azul (<code>#121C4F</code>) ancora autoridade e o dourado (<code>#EDC967</code>) ilumina ações e capas com contraste <strong>8.88:1</strong> junto ao texto azul.
+      </p>
+
+      <div class="copy-mode-bar">
+        <span
+          style="font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--color-golden-light); font-weight: 700;">Core
+          da Marca & Superfícies</span>
+        <div class="mode-pills" role="group" aria-label="Formato para copiar">
+          <button type="button" class="mode-pill active" data-copy-mode="hex">Copiar HEX</button>
+          <button type="button" class="mode-pill" data-copy-mode="token">Copiar Token CSS</button>
+          <button type="button" class="mode-pill" data-copy-mode="oklch">Copiar OKLCH</button>
+        </div>
+      </div>
+
+      <div class="color-slabs reveal">
+        <button type="button" class="color-slab" data-hex="#121C4F" data-token="--color-brand-blue"
+          data-oklch="oklch(0.254 0.094 269.9)">
+          <div class="color-slab-fill" style="background: #121C4F; color: #FAF7F2;">
+            <span class="color-slab-name">Azul Marca</span>
+            <span class="color-slab-hex">#121C4F</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-brand-blue</strong>Títulos, logo e capas · CMYK 77/65/0/69</div>
+        </button>
+
+        <button type="button" class="color-slab" data-hex="#2C3B8E" data-token="--color-brand-blue-secondary"
+          data-oklch="oklch(0.392 0.138 270.9)">
+          <div class="color-slab-fill" style="background: #2C3B8E; color: #FAF7F2;">
+            <span class="color-slab-name">Azul Secundário</span>
+            <span class="color-slab-hex">#2C3B8E</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-brand-blue-secondary</strong>Hover e ações · CMYK 69/58/0/44
+          </div>
+        </button>
+
+        <button type="button" class="color-slab" data-hex="#24327A" data-token="--color-brand-blue-tertiary"
+          data-oklch="#24327A">
+          <div class="color-slab-fill" style="background: #24327A; color: #FAF7F2;">
+            <span class="color-slab-name">Azul Terciário</span>
+            <span class="color-slab-hex">#24327A</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-brand-blue-tertiary</strong>Bordas e linhas · CMYK 70/59/0/52
+          </div>
+        </button>
+
+        <button type="button" class="color-slab" data-hex="#392E22" data-token="--color-brand-brown"
+          data-oklch="oklch(0.310 0.026 69.1)">
+          <div class="color-slab-fill" style="background: #392E22; color: #FAF7F2;">
+            <span class="color-slab-name">Marrom Texto</span>
+            <span class="color-slab-hex">#392E22</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-brand-brown</strong>Substitui preto · CMYK 0/19/40/78</div>
+        </button>
+
+        <button type="button" class="color-slab" data-hex="#EDC967" data-token="--color-golden-light"
+          data-oklch="oklch(0.848 0.124 89.4)">
+          <div class="color-slab-fill" style="background: #EDC967; color: #121C4F;">
+            <span class="color-slab-name">Ouro Luz</span>
+            <span class="color-slab-hex">#EDC967</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-golden-light</strong>CTA e destaque · CMYK 0/15/57/7</div>
+        </button>
+
+        <button type="button" class="color-slab" data-hex="#F6F1E7" data-token="--color-cream-light"
+          data-oklch="oklch(0.959 0.014 84.6)">
+          <div class="color-slab-fill" style="background: #F6F1E7; color: #392E22;">
+            <span class="color-slab-name">Creme Claro</span>
+            <span class="color-slab-hex">#F6F1E7</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-cream-light</strong>Bege principal da marca · CMYK 0/2/6/4</div>
+        </button>
+
+        <button type="button" class="color-slab" data-hex="#FAF7F2" data-token="--color-extra-soft-beige"
+          data-oklch="oklch(0.977 0.007 80.7)">
+          <div class="color-slab-fill" style="background: #FAF7F2; color: #392E22;">
+            <span class="color-slab-name">Bege Extra Suave</span>
+            <span class="color-slab-hex">#FAF7F2</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-extra-soft-beige</strong>Superfície complementar · CMYK 0/1/3/2</div>
+        </button>
+
+        <button type="button" class="color-slab" data-hex="#E9DFC8" data-token="--color-warm-sand"
+          data-oklch="oklch(0.906 0.033 87.3)">
+          <div class="color-slab-fill" style="background: #E9DFC8; color: #392E22;">
+            <span class="color-slab-name">Areia Quente</span>
+            <span class="color-slab-hex">#E9DFC8</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-warm-sand</strong>Banners e blocos · CMYK 0/4/14/9</div>
+        </button>
+
+        <button type="button" class="color-slab" data-hex="#DCCFB6" data-token="--color-soft-beige"
+          data-oklch="oklch(0.858 0.037 83.8)">
+          <div class="color-slab-fill" style="background: #DCCFB6; color: #392E22;">
+            <span class="color-slab-name">Bege Suave</span>
+            <span class="color-slab-hex">#DCCFB6</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-soft-beige</strong>Linhas e divisores · CMYK 0/6/17/14</div>
+        </button>
+
+        <button type="button" class="color-slab" data-hex="#FFFFFF" data-token="--color-print-white"
+          data-oklch="oklch(1.000 0.000 0.0)">
+          <div class="color-slab-fill" style="background: #FFFFFF; color: #392E22;">
+            <span class="color-slab-name">Branco Impressão</span>
+            <span class="color-slab-hex">#FFFFFF</span>
+          </div>
+          <div class="color-slab-meta"><strong>--color-print-white</strong>Exclusivo PDFs impressos · CMYK 0/0/0/0</div>
+        </button>
+      </div>
+
+      <!-- Arquitetura por segmento usando exatamente a mesma paleta -->
+      <div class="segments-wrap reveal">
+        <p style="font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--color-golden-light); font-weight: 700; margin-bottom: 0.75rem;">
+          Mesma paleta · Proporções diferentes por segmento
+        </p>
+        <h3 class="serif" style="font-size: clamp(1.9rem, 3.2vw, 2.6rem); color: var(--color-extra-soft-beige); line-height: 1.08; max-width: 24ch;">
+          Cada público reconhece o próprio espaço sem dividir a identidade da marca.
+        </h3>
+        <div class="segments-grid">
+          <!-- B2C -->
+          <div class="segment-mock" style="background: #F6F1E7; color: #392E22;">
+            <div>
+              <span class="segment-tag" style="background: #EDC967; color: #121C4F;">B2C · Público Geral</span>
+              <h4 class="segment-title" style="color: #121C4F;">Espaço acolhedor e privado.</h4>
+              <p class="segment-desc">Creme Claro domina a superfície com leitura quente em marrom e CTAs em ouro luminoso. Mantém proximidade humana e zero cara de empresa.</p>
+            </div>
+            <div>
+              <div class="segment-mini-bar" aria-hidden="true">
+                <span style="flex: 60; background: #FAF7F2; border-right: 1px solid #DCCFB6;"></span>
+                <span style="flex: 18; background: #121C4F;"></span>
+                <span style="flex: 12; background: #EDC967;"></span>
+                <span style="flex: 10; background: #392E22;"></span>
+              </div>
+              <p class="segment-ratio-label" style="color: #392E22;">60% Creme · 18% Azul · 12% Ouro · 10% Marrom</p>
+            </div>
+          </div>
+
+          <!-- B2H -->
+          <div class="segment-mock" style="background: #E9DFC8; color: #392E22;">
+            <div>
+              <span class="segment-tag" style="background: #2C3B8E; color: #FAF7F2;">B2H · Profissionais de Saúde</span>
+              <h4 class="segment-title" style="color: #2C3B8E;">Rigor editorial entre pares.</h4>
+              <p class="segment-desc">Areia Quente e Creme Claro evocam caderno científico de alto padrão. O Azul Secundário assume selos, linhas e referências com ouro pontual.</p>
+            </div>
+            <div>
+              <div class="segment-mini-bar" aria-hidden="true">
+                <span style="flex: 50; background: #F6F1E7;"></span>
+                <span style="flex: 28; background: #2C3B8E;"></span>
+                <span style="flex: 14; background: #392E22;"></span>
+                <span style="flex: 8; background: #EDC967;"></span>
+              </div>
+              <p class="segment-ratio-label" style="color: #392E22;">50% Areia/Creme · 28% Azul Sec. · 14% Marrom · 8% Ouro</p>
+            </div>
+          </div>
+
+          <!-- B2B -->
+          <div class="segment-mock" style="background: #121C4F; color: #FAF7F2; border-color: rgba(237,201,103,0.4);">
+            <div>
+              <span class="segment-tag" style="background: #EDC967; color: #121C4F;">B2B · Organizações e RH</span>
+              <h4 class="segment-title" style="color: #FAF7F2;">Solidez executiva e decisão.</h4>
+              <p class="segment-desc" style="color: rgba(250,247,242,0.82);">Azul Profundo domina capas, propostas e painéis. Blocos de leitura usam Creme Claro e o dourado destaca métricas e retornos com autoridade.</p>
+            </div>
+            <div>
+              <div class="segment-mini-bar" aria-hidden="true">
+                <span style="flex: 52; background: #24327A;"></span>
+                <span style="flex: 28; background: #F6F1E7;"></span>
+                <span style="flex: 20; background: #EDC967;"></span>
+              </div>
+              <p class="segment-ratio-label" style="color: #EDC967;">52% Azul Marca · 28% Creme · 20% Ouro</p>
+            </div>
+          </div>
+        </div>
+        <p class="muted-dark" style="font-size: 0.78rem; margin-top: 1.1rem;">
+          As 5 cores dos grupos emocionais e os 4 alertas de sistema permanecem inalterados em todos os segmentos.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. GRUPOS EMOCIONAIS & ALERTAS -->
+  <section id="emocoes" class="band band-cream">
+    <div class="wrap">
+      <p class="eyebrow blue-text"><span class="eyebrow-num">05</span> Cores Funcionais</p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1.5rem;">
+        <h2 class="display-md blue-text" style="max-width: 19ch;">Cinco grupos emocionais. Quatro alertas de sistema.
+        </h2>
+        <p class="muted-light" style="max-width: 44ch; font-size: 0.94rem;">
+          Estas cores <strong>não decoram livremente</strong> a marca. Elas existem em escalas próprias e exclusivas
+          para orientar a pessoa dentro do método e da interface.
+        </p>
+      </div>
+
+      <h3 class="serif blue-text" style="font-size: 1.75rem; margin-top: 2.5rem;">Grupos Emocionais (uso exclusivo de
+        identificação)</h3>
+      <div class="emotions-showcase reveal">
+        <div class="emotion-column">
+          <div class="emotion-bar" style="background: #6F8FA6;">
+            <span class="serif" style="font-size: 1.45rem; font-weight: 600;">Ameaça</span>
+          </div>
+          <span class="emotion-pill" style="background: rgba(111,143,166,0.16); color: #3E596D;">
+            <span class="emotion-dot" style="background:#6F8FA6;"></span> #6F8FA6
+          </span>
+        </div>
+        <div class="emotion-column">
+          <div class="emotion-bar" style="background: #D49A73;">
+            <span class="serif" style="font-size: 1.45rem; font-weight: 600;">Autoimagem</span>
+          </div>
+          <span class="emotion-pill" style="background: rgba(212,154,115,0.2); color: #7C4F31;">
+            <span class="emotion-dot" style="background:#D49A73;"></span> #D49A73
+          </span>
+        </div>
+        <div class="emotion-column">
+          <div class="emotion-bar" style="background: #8A7A9B;">
+            <span class="serif" style="font-size: 1.45rem; font-weight: 600;">Perda</span>
+          </div>
+          <span class="emotion-pill" style="background: rgba(138,122,155,0.18); color: #544663;">
+            <span class="emotion-dot" style="background:#8A7A9B;"></span> #8A7A9B
+          </span>
+        </div>
+        <div class="emotion-column">
+          <div class="emotion-bar" style="background: #A24444;">
+            <span class="serif" style="font-size: 1.45rem; font-weight: 600;">Conflito</span>
+          </div>
+          <span class="emotion-pill" style="background: rgba(162,68,68,0.14); color: #7A2B2B;">
+            <span class="emotion-dot" style="background:#A24444;"></span> #A24444
+          </span>
+        </div>
+        <div class="emotion-column">
+          <div class="emotion-bar" style="background: #7F9F88;">
+            <span class="serif" style="font-size: 1.45rem; font-weight: 600;">Estresse</span>
+          </div>
+          <span class="emotion-pill" style="background: rgba(127,159,136,0.18); color: #3D5A45;">
+            <span class="emotion-dot" style="background:#7F9F88;"></span> #7F9F88
+          </span>
+        </div>
+      </div>
+
+      <h3 class="serif blue-text" style="font-size: 1.75rem;">Alertas de Sistema (escala independente tom sobre tom)
+      </h3>
+      <div class="alerts-grid reveal">
+        <div class="alert-strip" style="background: #EBF4EE; border-color: #B7D7C2; color: #14572A;">
+          <div class="alert-title"><span>Sucesso · Registro concluído</span><code>#14572A</code></div>
+          <span class="alert-desc">Confirmações, ações concluídas e indicadores positivos de interface.</span>
+        </div>
+        <div class="alert-strip" style="background: #FBF3E0; border-color: #E5C787; color: #7A530B;">
+          <div class="alert-title"><span>Aviso · Atenção preventiva</span><code>#7A530B</code></div>
+          <span class="alert-desc">Alertas preventivos, estados pendentes e atenção moderada.</span>
+        </div>
+        <div class="alert-strip" style="background: #FCECEC; border-color: #E6B4B4; color: #8F1D1D;">
+          <div class="alert-title"><span>Erro · Ação interrompida</span><code>#8F1D1D</code></div>
+          <span class="alert-desc">Falhas de validação, erros críticos e ações destrutivas.</span>
+        </div>
+        <div class="alert-strip" style="background: #EBF3F7; border-color: #B6D2E0; color: #1D5473;">
+          <div class="alert-title"><span>Informação · Orientação neutra</span><code>#1D5473</code></div>
+          <span class="alert-desc">Orientações neutras de sistema e mensagens de contexto.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07. ESPÉCIME TIPOGRÁFICO -->
+  <section id="tipografia" class="band band-blue">
+    <div class="wrap">
+      <p class="eyebrow gold-text"><span class="eyebrow-num">06</span> Sistema Tipográfico</p>
+      <h2 class="display-md" style="color: var(--color-extra-soft-beige); margin-bottom: 1.5rem; max-width: 19ch;">
+        Três vozes com papéis inegociáveis.
+      </h2>
+
+      <div class="type-row reveal">
+        <div>
+          <p class="type-meta-role">Títulos & Wordmark</p>
+          <p class="type-meta-name">Cormorant Garamond</p>
+          <p class="type-meta-detail">Pesos 500, 600 e 700 (sempre 600 no wordmark). Por ter traço fino e altura-x
+            menor, opera em escala deliberadamente ampliada. Fallback: Georgia.</p>
+        </div>
+        <div>
+          <p class="type-specimen-serif">O algoritmo é <em>as suas emoções.</em></p>
+          <p class="type-alphabet">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Xx Zz</p>
+        </div>
+      </div>
+
+      <div class="type-row reveal">
+        <div>
+          <p class="type-meta-role">Corpo & Interface</p>
+          <p class="type-meta-name">Public Sans</p>
+          <p class="type-meta-detail">16px a 18px em web e eBooks, altura de linha 1.5 a 1.65 e coluna confortável entre
+            60ch e 75ch. Fallback: Arial.</p>
+        </div>
+        <div class="prose" style="color: rgba(250, 247, 242, 0.9); font-size: 1.12rem;">
+          <p>
+            Você passa o dia inteiro tomando decisões difíceis e segurando a pressão sem reclamar. Aí chega em casa,
+            recebe uma única mensagem fora de hora e o corpo inteiro entra em alerta. Curioso, né? O sistema nervoso
+            autônomo trata o grupo do trabalho no domingo à noite quase do mesmo jeito que trataria uma ameaça real. Ler
+            esse sinal muda o jogo.
+          </p>
+        </div>
+      </div>
+
+      <div class="type-row reveal">
+        <div>
+          <p class="type-meta-role">Números & Métricas</p>
+          <p class="type-meta-name">Public Sans (tabular)</p>
+          <p class="type-meta-detail">Uso obrigatório de <code>tabular-nums lining-nums</code> para estatísticas, porcentagens, datas e
+            tabelas financeiras. Fallback: Arial.</p>
+        </div>
+        <div class="type-numbers-row">
+          <div>
+            <p class="num-sample">14</p>
+            <p class="num-caption">emoções centrais mapeadas</p>
+          </div>
+          <div>
+            <p class="num-sample">80%</p>
+            <p class="num-caption">conclusão de práticas</p>
+          </div>
+          <div>
+            <p class="num-sample">2,5</p>
+            <p class="num-caption">práticas por semana</p>
+          </div>
+          <div>
+            <p class="num-sample">8.88</p>
+            <p class="num-caption">contraste ouro e azul</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08. A MARCA NO MUNDO REAL -->
+  <section id="aplicacoes" class="band band-sand">
+    <div class="wrap">
+      <p class="eyebrow blue-text"><span class="eyebrow-num">07</span> A Marca em Uso</p>
+      <h2 class="display-md blue-text" style="max-width: 19ch;">Como a homeostatica vive fora do manual.</h2>
+
+      <div class="showcase-grid reveal">
+        <!-- Slide 16:9 -->
+        <div>
+          <p class="mock-label">Slide 16:9 · Padrão One-Page (Palco)</p>
+          <div class="mock-slide">
+            <div style="display:flex; justify-content:space-between; align-items:center; position:relative; z-index:2;">
+              <img src="ativos/logos/logo-mono-light.svg" alt="Lótus" width="32" height="32" />
+              <span
+                style="font-family: var(--font-geom); font-size:0.68rem; font-weight:700; letter-spacing:0.14em; color: var(--color-golden-light); text-transform:uppercase;">Algoritmo
+                Emocional</span>
+            </div>
+            <div style="position:relative; z-index:2;">
+              <p class="serif"
+                style="font-size: clamp(1.75rem, 3.3vw, 2.8rem); font-weight: 600; line-height: 1.06; color: var(--color-extra-soft-beige); max-width: 18ch;">
+                O cortisol não pergunta se o problema foi uma bactéria ou uma <span
+                  style="color: var(--color-golden-light); font-style: italic;">mágoa engolida.</span>
+              </p>
+            </div>
+            <div
+              style="display:flex; justify-content:space-between; align-items:center; font-family:var(--font-geom); font-size:0.72rem; color:rgba(250,247,242,0.72); position:relative; z-index:2;">
+              <span>01</span>
+              <span>homeostatica</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Post 4:5 -->
+        <div>
+          <p class="mock-label">Social 4:5 · Feed Educativo (1080×1350)</p>
+          <div class="mock-post">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="emotion-pill" style="background: rgba(127,159,136,0.2); color: #3D5A45; font-size:0.68rem;">
+                <span class="emotion-dot" style="background:#7F9F88;"></span> Estresse
+              </span>
+              <span style="font-family:var(--font-geom); font-size:0.66rem; font-weight:700; opacity:0.55;">01 /
+                06</span>
+            </div>
+            <div>
+              <p class="serif blue-text"
+                style="font-size: clamp(1.48rem, 2.2vw, 1.98rem); font-weight: 600; line-height: 1.12;">
+                Você prometeu ficar calmo na reunião. E saiu dela mastigando a resposta que esqueceu de dar.
+              </p>
+              <p style="font-size: 0.85rem; color: var(--brown-soft); margin-top: 0.75rem; line-height: 1.52;">
+                A cabeça entende tudo em silêncio, mas a emoção ainda decide quem dirige quando a conversa aperta.
+              </p>
+            </div>
+            <div
+              style="display:flex; justify-content:space-between; align-items:center; padding-top:0.85rem; border-top:1px solid var(--color-soft-beige);">
+              <span class="serif blue-text" style="font-size:1.15rem; font-weight:600;">homeostatica</span>
+              <span style="font-size:0.68rem; font-weight:600; color:var(--color-brand-blue-secondary);">Deslize
+                →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-grid-2 reveal">
+        <!-- Capa de eBook -->
+        <div style="display:flex; flex-direction:column; align-items:flex-start;">
+          <p class="mock-label">Livro & eBook · Legível em 150px</p>
+          <div class="mock-ebook">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span
+                style="font-family:var(--font-geom); font-size:0.6rem; font-weight:700; letter-spacing:0.14em; color:var(--color-golden-light); text-transform:uppercase;">Caderno</span>
+              <svg width="24" height="24" viewBox="0 0 120 120" fill="#EDC967" aria-hidden="true">
+                <path
+                  d="M 60 13 C 53 24, 48 35, 47 47 C 51 44, 55 31, 60 22 C 65 31, 69 44, 73 47 C 72 35, 67 24, 60 13 Z" />
+                <path
+                  d="M 10 11 C 14 32, 26 48, 42 56 C 39 48, 28 33, 19 20 C 29 29, 38 38, 44 45 C 37 32, 25 18, 10 11 Z" />
+                <path
+                  d="M 110 11 C 106 32, 94 48, 78 56 C 81 48, 92 33, 101 20 C 91 29, 82 38, 76 45 C 83 32, 95 18, 110 11 Z" />
+                <path
+                  d="M 60 43 C 51 53, 45 64, 44 76 C 49 71, 54 60, 60 52 C 66 60, 71 71, 76 76 C 75 64, 69 53, 60 43 Z" />
+                <path
+                  d="M 5 48 C 9 72, 23 92, 42 102 C 36 91, 24 75, 15 59 C 25 68, 35 74, 41 77 C 33 65, 21 53, 5 48 Z" />
+                <path
+                  d="M 115 48 C 111 72, 97 92, 78 102 C 84 91, 96 75, 105 59 C 95 68, 85 74, 79 77 C 87 65, 99 53, 115 48 Z" />
+                <path
+                  d="M 60 79 C 54 87, 49 96, 48 106 C 52 101, 56 93, 60 88 C 64 93, 68 101, 72 106 C 71 96, 66 87, 60 79 Z" />
+              </svg>
+            </div>
+            <div>
+              <p class="serif"
+                style="font-size:1.8rem; font-weight:600; line-height:1.06; color:var(--color-extra-soft-beige);">Mapa
+                das 14 Emoções</p>
+              <p style="font-size:0.74rem; color:rgba(250,247,242,0.72); margin-top:0.65rem;">Guia prático de regulação
+                para o dia a dia.</p>
+            </div>
+            <div
+              style="border-top:1px solid rgba(237,201,103,0.34); padding-top:0.7rem; font-family:var(--font-serif); font-size:1.05rem; color:var(--color-extra-soft-beige);">
+              homeostatica</div>
+          </div>
+        </div>
+
+        <!-- Interface / Botões / Farmácia Emocional -->
+        <div>
+          <p class="mock-label">Área Logada · Farmácia Emocional & Botões</p>
+          <div class="mock-app-panel">
+            <div
+              style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:1.1rem;">
+              <span class="emotion-pill" style="background: rgba(111,143,166,0.16); color: #3E596D;">
+                <span class="emotion-dot" style="background:#6F8FA6;"></span> Grupo Ameaça · 6 min
+              </span>
+              <span
+                style="font-family:var(--font-geom); font-size:0.76rem; font-weight:700; color:var(--color-brand-blue-secondary);">Prática
+                Guiada</span>
+            </div>
+            <h3 class="serif blue-text"
+              style="font-size: clamp(1.65rem, 2.5vw, 2.1rem); line-height: 1.1; margin-bottom: 0.6rem;">
+              Você adiou essa conversa a semana inteira.
+            </h3>
+            <p class="muted-light" style="font-size: 0.94rem; max-width: 50ch; line-height: 1.58;">
+              Áudio curto para o minuto em que a mente entra em loop e o peito aperta. Ouça agora, solte o automático e
+              anote no Diário Emocional o que mudou depois.
+            </p>
+            <div class="ui-actions-row">
+              <button type="button" class="btn-gold">Iniciar prática (8.88:1)</button>
+              <button type="button" class="btn-secondary-blue">Ver mapa da emoção</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09. DIREÇÃO IMAGÉTICA E VOZ -->
+  <section class="band band-beige">
+    <div class="wrap">
+      <p class="eyebrow blue-text"><span class="eyebrow-num">08</span> Atmosfera & Protocolo Anti-Clichê</p>
+      <h2 class="display-md blue-text" style="max-width: 21ch;">Verdade emocional, zero texto genérico de IA.</h2>
+
+      <div class="direction-grid reveal">
+        <div>
+          <h3 class="serif blue-text" style="font-size: 1.75rem; margin-bottom: 0.85rem;">Direção fotográfica emocional
+          </h3>
+          <p class="prose muted-light" style="font-size: 0.95rem;">
+            Nossa fotografia mostra a vida como ela é quando ninguém está performando equilíbrio. Buscamos
+            <strong>humanidade real e emoção honesta</strong>: luz natural suave, texturas orgânicas e pessoas em
+            momentos reconhecíveis de peso, reflexão e alívio verdadeiro.
+          </p>
+          <ul class="rule-list" style="margin-top: 1.25rem;">
+            <li><span class="rule-mark" style="color: var(--color-alert-success-text);">+</span><span>Expressões
+                genuínas que traduzem a dor silenciosa e o retorno à lucidez.</span></li>
+            <li><span class="rule-mark" style="color: var(--color-alert-success-text);">+</span><span>Cenas cotidianas
+                reais (casa, trabalho, deslocamento) com luz natural e respiro.</span></li>
+            <li><span class="rule-mark" style="color: var(--color-alert-success-text);">+</span><span>Paleta orgânica
+                quente (bege, madeira, azul profundo) que abraça o olhar sem encenação.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="serif blue-text" style="font-size: 1.75rem; margin-bottom: 0.45rem;">Regras de voz (dono único:
+            <code>02.04_DiretrizDeComunicacao</code>)
+          </h3>
+          <table class="voice-table">
+            <thead>
+              <tr>
+                <th>Voz Homeostatica (Use)</th>
+                <th>AI Slop (Corte sempre)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Voz ativa e conversa real:</strong> alterne frases longas que constroem o raciocínio com
+                  frases curtas e secas na virada.</td>
+                <td>Travessões, fórmulas binárias (<em>"não é X, é Y"</em>) e frases prontas simétricas de rede social.
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Ao lado do leitor:</strong> cientista humanizado e guia lúcido que expõe o piloto automático
+                  sem culpa, sem humilhar e abrindo saída lateral.</td>
+                <td>Tom de coach motivacional, listas rasas de dicas óbvias ou superioridade acadêmica.</td>
+              </tr>
+              <tr>
+                <td><strong>Lógica + intuição:</strong> analogias simples do cotidiano que ligam ciência dura e emoção
+                  real, deixando espaço para reflexão.</td>
+                <td>Clichês de bem-estar (<em>"momento de presença"</em>, <em>"medo de falhar trava sua decisão"</em>) e
+                  explicar tudo até matar o mistério.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. ENCERRAMENTO -->
+  <footer class="band band-blue closing">
+    <div class="wrap">
+      <svg width="64" height="64" viewBox="0 0 120 120" fill="#EDC967" aria-hidden="true"
+        style="margin-bottom: 1.25rem;">
+        <path d="M 60 13 C 53 24, 48 35, 47 47 C 51 44, 55 31, 60 22 C 65 31, 69 44, 73 47 C 72 35, 67 24, 60 13 Z" />
+        <path d="M 10 11 C 14 32, 26 48, 42 56 C 39 48, 28 33, 19 20 C 29 29, 38 38, 44 45 C 37 32, 25 18, 10 11 Z" />
+        <path
+          d="M 110 11 C 106 32, 94 48, 78 56 C 81 48, 92 33, 101 20 C 91 29, 82 38, 76 45 C 83 32, 95 18, 110 11 Z" />
+        <path d="M 60 43 C 51 53, 45 64, 44 76 C 49 71, 54 60, 60 52 C 66 60, 71 71, 76 76 C 75 64, 69 53, 60 43 Z" />
+        <path d="M 5 48 C 9 72, 23 92, 42 102 C 36 91, 24 75, 15 59 C 25 68, 35 74, 41 77 C 33 65, 21 53, 5 48 Z" />
+        <path
+          d="M 115 48 C 111 72, 97 92, 78 102 C 84 91, 96 75, 105 59 C 95 68, 85 74, 79 77 C 87 65, 99 53, 115 48 Z" />
+        <path
+          d="M 60 79 C 54 87, 49 96, 48 106 C 52 101, 56 93, 60 88 C 64 93, 68 101, 72 106 C 71 96, 66 87, 60 79 Z" />
+      </svg>
+      <p class="serif"
+        style="font-size: clamp(2.4rem, 5vw, 3.8rem); font-weight: 600; color: var(--color-extra-soft-beige); line-height: 1;">
+        homeostatica
+      </p>
+      <p class="muted-dark" style="margin-top: 1rem; font-size: 0.92rem;">
+        Versão 2.0 · Dezembro 2026 · Marca Independente · Ativos em <code>02_Tatico/02.09_Brand/ativos/</code>
+      </p>
+      <div class="disclaimer-bar">
+        <p>
+          <strong>Aviso Educativo Obrigatório:</strong> Programa educativo de regulação emocional e bem-estar. Não
+          substitui cuidado profissional. Em caso de crise, busque <strong>CVV 188</strong> ou <strong>SAMU
+            192</strong>.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Copiado</div>
+
+  <script>
+    // Revelação suave das seções ao rolar a página
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.14 });
+      revealEls.forEach((el) => observer.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add('is-visible'));
+    }
+
+    // Destaque ativo na barra de navegação conforme seção visível
+    const navLinks = document.querySelectorAll('.topbar-nav a');
+    const sections = Array.from(navLinks).map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    if ('IntersectionObserver' in window && sections.length) {
+      const navObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = '#' + entry.target.id;
+            navLinks.forEach((link) => link.classList.toggle('active', link.getAttribute('href') === id));
+          }
+        });
+      }, { rootMargin: '-40% 0px -50% 0px' });
+      sections.forEach((sec) => navObserver.observe(sec));
+    }
+
+    // Troca interativa de superfície no palco do logotipo
+    const logoStage = document.getElementById('logoStage');
+    const stageCaption = document.getElementById('stageCaption');
+    document.querySelectorAll('.swatch-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.swatch-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        logoStage.style.background = btn.dataset.bg;
+        logoStage.style.color = btn.dataset.fg;
+        stageCaption.textContent = btn.dataset.label;
+      });
+    });
+
+    // Sistema de cópia de cores (HEX / Token CSS / OKLCH) com feedback discreto
+    let copyMode = 'hex';
+    const toast = document.getElementById('toast');
+    let toastTimer;
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
+    }
+
+    document.querySelectorAll('.mode-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.mode-pill').forEach((p) => p.classList.remove('active'));
+        pill.classList.add('active');
+        copyMode = pill.dataset.copyMode;
+      });
+    });
+
+    document.querySelectorAll('.color-slab').forEach((slab) => {
+      slab.addEventListener('click', async () => {
+        const value = copyMode === 'token'
+          ? `var(${slab.dataset.token})`
+          : copyMode === 'oklch'
+            ? slab.dataset.oklch
+            : slab.dataset.hex;
+        try {
+          await navigator.clipboard.writeText(value);
+          showToast(`Copiado: ${value}`);
+        } catch {
+          showToast(value);
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

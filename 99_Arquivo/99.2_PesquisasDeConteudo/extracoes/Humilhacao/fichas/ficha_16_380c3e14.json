@@ -1,0 +1,837 @@
+{
+  "answer": "*Note: This source investigates posttraumatic stress disorder (PTSD) and resting heart rate variability (HRV); it does not examine or mention humiliation [1, 2].*\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** Ge F, Yuan M, Li Y, Zhang W [3, 4].\n- **Exact Full Title:** Posttraumatic Stress Disorder and Alterations in Resting Heart Rate Variability: A Systematic Review and Meta-Analysis [3].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychiatry Investig*, 2020, 17(1):9–20, doi: 10.30773/pi.2019.0112 (PMCID: PMC6992856; PMID: 31995968; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6992856/) [1, 3, 5].\n- **Study Design:** Systematic review and meta-analysis (conducted in accordance with PRISMA guidelines and registered in PROSPERO, CRD42018099682, using a random-effects model, restricted maximum-likelihood estimation meta-regression, and subgroup analyses) [6-8].\n- **Population / Sample:** 19 human studies comparing resting-state HRV between participants with a definitive PTSD diagnosis (DSM-III, DSM-IV, DSM-5, or ICD-10) and healthy controls without traumatic events or psychiatric disorders (with 4 studies additionally including a third group of healthy controls with traumatic events) [1, 6, 9]. Across the primary meta-analyses: HF-HRV included k=14 studies (n=435 PTSD, n=940 controls) [10]; LF-HRV included k=12 studies (n=403 PTSD, n=915 controls) [11]; RMSSD-HRV included k=9 studies (n=304 PTSD, n=325 controls) [12]. Included clinical, community, and mixed samples covered diverse trauma exposures, including combat, acts of terrorism, traffic and work-related accidents, physical or sexual violence (including military sexual trauma), natural and human-made disasters, and resettled refugee trauma [13-15].\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Tools, and Parameters Measured:**\n  - Literature search across four databases (PubMed, EMBASE, Medline, Web of Science) completed in August 2018 for English-language studies published after 1996, yielding 499 records and 19 included articles [1, 6, 16].\n  - Methodological quality was scored using the 0–18 point scale by Tak et al. (2009), evaluating participant selection, HRV quantification, and confounder control [7].\n  - Resting-state ECG HRV indices (short-term 5–20 min or long-term 24 h; nighttime values prioritized over daytime values; baseline data extracted for longitudinal studies) included frequency-domain HF-HRV (0.15–0.40 Hz; 15 studies reported, 14 in main meta-analysis) and LF-HRV (0.01–0.15 Hz; 12 studies), and time-domain RMSSD (10 studies reported, 9 in main meta-analysis; prioritized over SDNN due to higher stability) [9-15, 17, 18].\n  - Covariates extracted for meta-regression and subgroup analyses included publication year, country (Asia, Europe, America), mean participant age, study quality score, depression scale score (BDI, PHQ-9, HAMD), proportion of male participants, participant source (clinical, community, clinical & community), recording duration (short-term vs. long-term), recording values (raw vs. log-transformed), and medication exclusion status (antidepressants, benzodiazepines, antipsychotics) [8, 18].\n- **Exact Direction of Significant vs. Non-Significant Effects:**\n  - **HF-HRV (Significant reduction):** PTSD participants (n=435) exhibited significantly lower resting HF-HRV than healthy controls (n=940) [Z=4.18, p<0.0001; Hedges' g=-1.58, 95% CI (-2.32, -0.84); I²=96%; k=14] [10]. Significance persisted after excluding extreme SMDs >2 [Z=2.20, p=0.03; g=-0.31, 95% CI (-0.59, -0.33); I²=67%; k=10], omitting the study reporting only RSA [Z=4.05, p<0.0001; g=-1.65, 95% CI (-2.45, -0.85); I²=96%; k=13], and restricting to unmedicated participants [Z=2.59, p=0.010; g=-1.60, 95% CI (-2.82, -0.39); I²=96%; k=5] [10].\n  - **LF-HRV (Non-significant):** No significant difference was observed between PTSD (n=403) and healthy controls (n=915) [Z=1.42, p=0.15; g=-0.63, 95% CI (-1.49, 0.24); I²=97%; k=12] [11]. Results remained non-significant after excluding extreme SMDs >2 [Z=1.97, p=0.05; g=-0.28, 95% CI (-0.56, -0.00); I²=64%; k=8] and among unmedicated participants (PTSD n=161, controls n=329) [Z=0.28, p=0.78; g=0.32, 95% CI (-1.97, 2.61); I²=98%; k=4] [11].\n  - **RMSSD-HRV (Significant reduction):** PTSD participants (n=304) showed significantly lower resting RMSSD than healthy controls (n=325) [Z=4.80, p<0.00001; g=-1.96, 95% CI (-2.76, -1.16); I²=94%; k=9] [12]. Significance persisted after excluding extreme SMDs >2 [Z=5.51, p<0.00001; g=-0.89, 95% CI (-1.20, -0.57); I²=42%; k=5], excluding studies without standard deviations [Z=4.30, p<0.0001; g=-1.80, 95% CI (-2.62, -0.98); I²=94%; k=8], and restricting to unmedicated participants (PTSD n=77, controls n=82) [Z=3.51, p=0.0005; g=-1.44, 95% CI (-2.24, -0.64); I²=74%; k=3] [12].\n  - **Meta-Regression (All non-significant):** Publication year, study quality score, mean age, BDI depression score (for HF-HRV), and proportion of males did not significantly account for heterogeneity (all p>0.05) [19, 20].\n  - **Subgroup Analyses:** For HF-HRV, reductions were significant in Asia (g=-2.17, p=0.0001) and Europe (g=-1.37, p=0.0400) but non-significant in America (g=1.30, p=0.0800); significant in clinical samples (g=-1.92, p<0.00001) but non-significant in community (g=0.76, p=0.2300) and mixed clinical & community samples (g=1.80, p=0.2600); significant in short-term recordings (g=-1.81, p=0.0001) but non-significant in long-term recordings (g=-0.27, p=0.1300); and significant for both raw (g=-1.37, p=0.0060) and log-transformed (g=-1.85, p=0.0030) values [19, 21]. For RMSSD, reductions were significant across Asia (g=-2.62, p=0.0200), Europe (g=-2.50, p=0.0030), and America (g=-1.00, p=0.0001), across short-term (g=-2.36, p=0.00001) and long-term (g=-1.15, p=0.0050) recordings, and in clinical (g=-2.39, p=0.00001) and clinical & community (g=-1.03, p=0.00001) samples, while the single-study community subgroup was non-significant (g=-0.96, p=0.0800, k=1; note that the text describes a medium effect in community samples) [19, 21].\n\n### B. Secondary Literature & Mechanisms Cited\n- **Autonomic Stress Pathways:** Cited literature indicates that the sympathetic nervous system (SNS) mounts the immediate stress response via the sympatho-adrenomedullary (SAM) arm (Ulrich-Lai & Herman), after which parasympathetic nervous system (PNS) activation and acetylcholine release rapidly terminate the response [22, 23]. When acute stress becomes chronic or recurrent, sustained SNS hyperactivity persists without PNS opposition, characterized by elevated catecholamines (epinephrine and norepinephrine) and reduced acetylcholine in PTSD (Sherin & Nemeroff) [22, 23].\n- **HRV Physiological Basis:** HRV reflects beat-to-beat heart rate oscillations indexing ANS balance and adaptability, with reduced variability indicating pathology (Task Force; Ernst) [17, 23]. HF-HRV (0.15–0.40 Hz) proxies PNS/vagal control and parallels respiratory sinus arrhythmia (RSA) (Berntson et al.), RMSSD closely indexes PNS activity with greater stability than SDNN (Berntson et al.; Ciccone et al.), and LF-HRV (0.01–0.15 Hz) reflects both SNS and PNS inputs, whereas LF/HF lacks a valid mathematical basis as a measure of sympathovagal balance (Heathers) [17, 18, 24, 25].\n- **Neurovisceral Integration & Threat Circuits:** HRV indexes peripheral correlates of emotion, cognition, and prefrontal cortex function (Appelhans & Luecken; Beauchaine & Thayer) [17, 24]. Under neurovisceral integration theory, low PNS tone reflects impaired central-peripheral neural feedback and insufficient psychophysiological resources to meet environmental demands (Thayer & Lane; Thayer et al.) [24, 26]. Disinhibition of threat circuits drives continuous threat perception and fear in PTSD (Jovanovic & Ressler; Thayer et al.), and HRV abnormalities correlate with alterations in the anterior cingulate cortex (ACC) and medial prefrontal cortex (mPFC) (Thayer et al.) [24, 26-28].\n- **Cholinergic Anti-Inflammatory Pathway & Neuroinflammation:** PNS acetylcholine release activates the cholinergic anti-inflammatory pathway to suppress cytokine production (Tracey; Saeed et al.) [28, 29]. A cited meta-analysis reported elevated IL-1β, IL-6, TNF-α, and IFN-γ in PTSD (Passos et al.) [28, 29]. Neuroimaging studies link inflammation to altered brain connectivity: IL-6 modulates amygdala–ACC connectivity (Brudey et al.), and heightened inflammation strengthens amygdala–dorsomedial PFC coupling (Muscatell et al.) [23, 28, 29].\n- **Pharmacotherapy, Susceptibility & Behavioral Interventions:** SSRIs normalized HRV in PTSD in one study (Cohen et al., 2000) but failed to improve HRV in depressive symptoms (Kemp et al.) and showed high trial dropout rates (Stein et al.) [29, 30]. A prospective cohort study found that lower predeployment HRV predicted postdeployment PTSD (Minassian et al.), suggesting autonomic disturbance may predate disorder onset [29, 30]. Higher resting HRV is associated with greater trait resilience and faster recovery from acute psychological stress (Souza et al.; Carnevali et al.), and relaxation training with HRV biofeedback (Lewis et al.) and mindfulness meditation (Wahbeh et al.) have shown promise for increasing HRV in PTSD [26, 29, 31, 32].\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Although the specific terms \"allostasis\" and \"allostatic load\" are not used in the text, the source details the shift from acute adaptive autonomic regulation to chronic unterminated stress activation [22]. In healthy acute stress, immediate SAM/SNS activation is rapidly terminated by PNS activation and acetylcholine release once the stressor passes [22]. When stressors become chronic or recurrent, the SNS remains continuously hyperactive without PNS counterbalance, producing sustained catecholamine elevation, acetylcholine depletion, and impaired central-peripheral neural feedback that leaves insufficient psychophysiological resources to adapt to environmental changes [22, 26].\n- **4. Phases / Temporal Progression:** The source outlines a temporal trajectory spanning pre-trauma vulnerability, acute-to-chronic transition, and established disorder [22, 30]. Prospective evidence cited from Minassian et al. indicates that reduced resting HRV can predate PTSD onset and predict future PTSD following trauma exposure [29, 30]. Following acute trauma, conversion to chronic or recurrent stress prevents PNS-mediated recovery, consolidating persistent vagal withdrawal and SNS hyperactivity [22].\n- **10. Main Triggers:** The source documents severe traumatic exposures as triggers for PTSD, including combat, acts of terrorism, motor vehicle and work-related accidents, natural and human-made disasters, witnessing death or serious injury, physical or sexual violence (including military sexual trauma), and refugee displacement [2, 13, 15]. Cited experimental paradigms also note trauma-related reminders and acute psychological/social stress tasks [29, 31, 32].\n- **12. Neurobiology (Circuits & Brain Regions):** Brain regions and circuits linked to reduced HRV and PTSD include the medial prefrontal cortex (mPFC), dorsomedial prefrontal cortex (dmPFC), anterior cingulate cortex (ACC), amygdala, and threat circuits [26-28]. Disinhibition of threat circuits sustains continuous threat perception and fear, while impaired prefrontal–ACC regulation disrupts central-peripheral autonomic feedback [17, 26, 27]. Furthermore, inflammatory signaling modulates functional coupling between the amygdala and ACC as well as between the amygdala and dmPFC [28].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - *Catecholamines:* Epinephrine and norepinephrine are elevated alongside sustained SNS hyperactivity in PTSD [22].\n  - *Acetylcholine:* PNS-released acetylcholine is decreased in PTSD, impairing both cardiac vagal modulation and the cholinergic anti-inflammatory pathway that normally inhibits cytokine production [22, 28].\n  - *Cytokines:* Proinflammatory cytokines IL-1β, IL-6, TNF-α, and IFN-γ are elevated in PTSD [28].\n  - *Pharmacological Modulation:* Meta-analytic subgroup data show that HRV reductions persist in unmedicated PTSD patients, indicating they are not merely epiphenomena of antidepressants, benzodiazepines, or antipsychotics, though cited trials report mixed effects of SSRIs on HRV normalization [10, 12, 30].\n- **14. Systemic Physiological Responses:**\n  - *Autonomic & Cardiovascular:* Resting vagal/parasympathetic withdrawal is evidenced by significant reductions in HF-HRV and RMSSD (with no significant difference in LF-HRV), alongside sustained SNS hyperactivity and elevated cardiovascular disease risk [10-12, 22, 27].\n  - *Immune:* Loss of vagal cholinergic inhibition is associated with heightened systemic proinflammatory cytokine levels (IL-1β, IL-6, TNF-α, IFN-γ) [28].\n  - *Other Systems:* PTSD symptoms are linked in the introduction to digestive and respiratory diseases [2].\n- **15. Stress Axes Activation (HPA & SAM):** The sympatho-adrenomedullary (SAM) arm mediates the immediate SNS response to stressors; under chronic stress, SAM/SNS hyperactivity persists without PNS termination [22]. *(Note: Hypothalamic-pituitary-adrenal [HPA] axis dynamics and cortisol are not addressed in this source.)*\n- **16. Associated Functional Complaints:** The source notes associations between PTSD and physical comorbidities (digestive, respiratory, and cardiovascular diseases), psychological symptoms (negative mood, recklessness, substance abuse, psychiatric comorbidities), impaired quality of life, and increased suicide risk [2].\n- **18. Subtle or Latent Signs:** Resting-state HRV (specifically HF-HRV and RMSSD) serves as a noninvasive, subclinical physiological marker and potential endophenotype that may predate clinical PTSD onset, as predeployment reductions in resting HRV predicted postdeployment PTSD in a cited cohort [22, 28, 30, 31].\n- **19. Protective & Regulation Strategies:** Higher resting HRV is associated with higher trait resilience, more efficient recovery from acute psychological stress, and lower vulnerability to developing PTSD [26, 31]. Cited intervention studies report promising increases in cardiac vagal tone/HRV via relaxation training assisted by HRV biofeedback and mindfulness meditation [31, 32].\n- **20. Integrative Psychophysiological Loop:** Disinhibition of threat circuits and impaired prefrontal/ACC central-peripheral neural feedback (neurovisceral integration) reduce PNS vagal tone (indexed by lower HF-HRV and RMSSD) and acetylcholine release [17, 26, 28]. Reduced acetylcholine weakens the cholinergic anti-inflammatory pathway, elevating proinflammatory cytokines (IL-1β, IL-6, TNF-α, IFN-γ), which in turn alter amygdala–ACC and amygdala–dmPFC connectivity, reinforcing emotion dysregulation, executive dysfunction, and ongoing threat perception [26, 28, 31].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Resting HF-HRV and RMSSD are investigated as biomarkers and an endophenotype for PTSD, cardiovascular disease risk, and monitoring treatment outcomes [27, 28, 31]. Cited and included literature also links HRV alterations to proinflammatory cytokines (IL-1β, IL-6, TNF-α, IFN-γ) and psychiatric conditions including depression, panic disorder, schizophrenia, bipolar disorder, borderline personality disorder, and alcohol use disorder [25, 28, 30, 32].\n\n### D. Author-Stated Methodological Limitations\n1. **Exclusion of Graph-Only Studies:** Some eligible studies were excluded because data were presented only in charts and corresponding authors did not respond to data requests (though the authors note all such excluded studies reported lower HRV in PTSD than in healthy controls) [18, 33].\n2. **Insufficient Studies for Meta-Regression:** The number of included studies was insufficient for comprehensive meta-regression, leaving potential sources of bias requiring future investigation [33].\n3. **Study-Level Subgroup Analyses:** Subgroup analyses were conducted across trials rather than within trials, restricting conclusions about moderator variables to the study level [33].\n4. **Unassessed Trauma-Type Specificity:** Most included articles either did not report trauma type or enrolled participants with mixed trauma histories, preventing analysis of HRV by trauma type [33].\n5. **Small Subgroup Sample Sizes:** Certain subgroup analyses contained few studies (e.g., community RMSSD, long-term HF-HRV, unmedicated subsets), requiring confirmation in future research [21, 34].\n\n### E. Items Not Covered in This Source\n`1, 2, 3, 5, 6, 7, 8, 9, 11, 17` (and the target emotion **Humiliation** is not covered anywhere in this source).",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Humiliation\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "53fa9a21-ff93-40a6-8db8-21d632e70190",
+  "sources_used": [
+    "380c3e14-94a0-41a7-a6d3-d04b9ed03b71"
+  ],
+  "citations": {
+    "1": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "2": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "3": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "4": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "5": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "6": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "7": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "8": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "9": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "10": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "11": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "12": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "13": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "14": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "15": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "16": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "17": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "18": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "19": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "20": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "21": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "22": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "23": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "24": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "25": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "26": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "27": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "28": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "29": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "30": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "31": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "32": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "33": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+    "34": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71"
+  },
+  "references": [
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 1,
+      "chunk_id": "cb64348f-edd7-40bf-a380-2c145f7c048b",
+      "cited_text": "PMC Copyright notice PMCID: PMC6992856 PMID: 31995968 Abstract Objective The functions of both the central and peripheral autonomic nervous system, indexed by heart rate variability (HRV), are affected by psychology and physiology. This review summarizes the results of studies comparing the evaluation of HRV parameters between individuals with posttraumatic stress disorder (PTSD) and healthy controls. Methods Eligible studies (n=499) were identified through literature searches of the EMBASE, Medline, PubMed and Web of Science databases. Nineteen studies met our inclusion criteria. A random effects model was used, and standardized mean differences for high-frequency HRV(HF-HRV), low-frequency HRV(LF-HRV) and the root mean square of successive R-R interval differences (RMSSD) were calculated."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 2,
+      "chunk_id": "e2aa48dd-45d4-4d52-a0aa-e356f89adc96",
+      "cited_text": "Keywords: Heart rate variability, Posttraumatic stress disorder, Endophenotype, Meta-analysis INTRODUCTION Direct or indirect exposure to actual or threatened death (e.g., via road traffic accidents, natural disasters, witnessing the death of others) or severe traumatic events (e.g., sexual violence/abuse, combat) may lead to posttraumatic stress disorder (PTSD). PTSD affects approximately 6.8–12% of the US adult population at some point in their lifetime [ 1 ]. Symptoms of PTSD (e.g. intrusive memories, re-experience and avoidance) have negative impacts on both physical (e.g., digestive, respiratory and cardiovascular diseases) [ 2 , 3 ] and psychological (e.g., negative mood, recklessness, substance abuse and comorbidity with other mental illnesses) [ 4 ] characteristics. PTSD not only affects quality of life [ 5 ] but also increases the risk of suicide [ 6 ]. Thus, PTSD is a serious public health problem that places heavy burdens on both individuals and society. However, PTSD is often not diagnosed and treated in a timely manner due to the overlapping symptoms of other psychiatric disorders and the tendency of clinicians to inadequately examine for symptoms of traumatic stress during clinical practice [ 7 ]."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 3,
+      "chunk_id": "a133f232-7948-4a39-bab7-af6150c4315c",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Psychiatry Investig . 2020 Jan 25;17(1):9–20. doi: 10.30773/pi.2019.0112 Search in PMC Search in PubMed View in NLM Catalog Add to search Posttraumatic Stress Disorder and Alterations in Resting Heart Rate Variability: A Systematic Review and Meta-Analysis Fenfen Ge Fenfen Ge 1 Mental Health Center of West China Hospital, Sichuan University, Chengdu, China Find articles by Fenfen Ge 1 , Minlan Yuan Minlan Yuan 1 Mental Health Center of West China Hospital, Sichuan University, Chengdu, China"
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 4,
+      "chunk_id": "ecc9f525-e3ef-4ac1-b730-f56d9b289719",
+      "cited_text": "Find articles by Minlan Yuan 1 , Ying Li Ying Li 2 Embedded System and Intelligent Computing Laboratory, University of Electronic Science and Technology of China, Chengdu, China Find articles by Ying Li 2 , Wei Zhang Wei Zhang 1 Mental Health Center of West China Hospital, Sichuan University, Chengdu, China Find articles by Wei Zhang 1, ✉ Author information Article notes Copyright and License information 1 Mental Health Center of West China Hospital, Sichuan University, Chengdu, China 2 Embedded System and Intelligent Computing Laboratory, University of Electronic Science and Technology of China, Chengdu, China ✉"
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 5,
+      "chunk_id": "67729be6-8ec9-4c9b-82fd-3040fdb44412",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC6992856/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 6,
+      "chunk_id": "2d4ba2c5-ab2c-483b-9217-a5a23759ed59",
+      "cited_text": "We aimed to summarize the current studies comparing HRV between PTSD patients and healthy controls. We concentrated on quantifying the frequency domain and TD HRV indices. Furthermore, we investigated the source of heterogeneity (e.g. clinical, methodological), and analyzed potential variables via meta-regression. METHODS Search strategy The meta-analysis was conducted according to the PRISMA guidelines and registered in the PROSPERO database (registration number CRD42018099682). At the time of registration, no similar reviews were listed in the PROSPERO database. Four databases (PubMed, EMBASE, Medline, and Web of Science) were searched for the terms “heart rate variability,” “HRV,” “vagal,” “automatic nervous system,” “ANS,” “posttraumatic stress disorder,” “PTSD,” and “post-traumatic stress disorder.” Articles were also obtained by reviewing cited references. We retrieved on those articles published after 1996 as the guidelines for HRV testing and calculations were published in 1996. The article search was completed in August 2018. The article inclusion criteria were as follows: 1) a definitive diagnosis of PTSD as defined by the Diagnostic and Statistical Manual of Mental Disorders (DSM-III), DSM-IV, DSM-5 or International Classification of Diseases (ICD-10) and comparisons with a healthy control group without traumatic events and psychiatric disorder; 2) HRV index recording and calculation in accordance with the guidelines of the Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology; 3) resting state HRV reported; and 4) study published in English. Two authors independently reviewed all potentially relevant manuscripts, and cases of disagreement were resolved via consultation with the third investigator."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 7,
+      "chunk_id": "64a6b2a6-f5bb-4f16-90d1-0d51f009be85",
+      "cited_text": "Quality assessment In 2009, Tak et al. [ 42 ] developed a scale to assess HRV in methodological studies. The instrument evaluates study quality based on the following three dimensions: appropriate selection of participants, appropriate quantification of HRV and appropriate control for confounders. Each dimension includes three questions. The total score of this scale ranges from 0 to 18 points, with a higher score indicating higher quality. Meta-analysis statistics Effect size estimation Meta-analytic computations were performed using Review Manager 5.1 https://community.cochrane.org/help/tools-and-software/revman-5 ) [ 43 ]. A random effects (RE) model was used in this study. To investigate the magnitude of the effect size of each variable across the different studies, we calculated the standardized mean difference (SMD, excluding the influence of the unit). The significance of Hedges' g was determined using 95% confidence intervals (95% CIs). When the 95% CI did not overlap the null hypothesis value of zero, the group difference was considered significant at the α=0.05 level. In one study, only the maximum and minimum values were reported [ 44 ]. We calculated the standard deviation according to the Cochrane guide [ 43 ]. Heterogeneity was assessed using I 2 values, with I 2 ≥25%, I 2 ≥50%, and I 2 ≥75% interpreted as low, medium and high heterogeneity, respectively [ 45 ]."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 8,
+      "chunk_id": "053be869-271d-427e-b10e-eb6bb0cd959d",
+      "cited_text": "Meta-regression and subgroup analyses Regression analysis and subgroup analysis were performed using Stata 15.0 (StataCrop LP, College Station, TX, USA) and Review Manager 5.1 ( https://community.cochrane.org/help/tools-and-software/revman-5 ), respectively. When significant heterogeneity was observed (I 2 ≥50%), we use mixed mode regression analysis and the restricted maximum-likelihood estimation (RMLE) method to explore the source of heterogeneity among studies. The potential variables investigated were year of publication, mean participant age, study quality score, the score of depression scale and the proportion of male participants. Most studies use the Beck Depression Scale (BDI) to assess depression, Ray's [ 46 ] study use the Patient Health Questionnaire (PHQ-9), and Cohen's [ 33 ] study used the Hamilton Depression Scale (HAMD). Some of the variables of interest were limited to a small number of studies (n<10); in these cases, subgroup analyses were conducted. These variables included the country of study (Asia, Europe and America), source of participants (clinical, community and clinical & community), recording duration (short term and long term) and recording values (raw and log-transformed). To explore whether the effects of the HRV indices in PTSD patients were epiphenomenal to medication use (e.g., use of antidepressants, benzodiazepines, or antipsychotics), we analyzed studies that excluded current medicine users."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 9,
+      "chunk_id": "868a369e-78ad-4461-9915-ea8fbc80945c",
+      "cited_text": "Study and sample characteristics The characteristics of the 19 studies that compared resting state HF, LF, and TD HRV measures between participants who met the inclusion criteria are summarized in Table 1 . Of the 19 studies included, 15 reported HF, 12 reported LF, and 10 studies reported RMSSD. 16 studies compared HRV between 2 groups (PTSD vs health controls without traumatic events) and 4 studies [ 35 , 36 , 47 , 48 ] compared HRV between 3 groups (PTSD vs. healthy controls without traumatic events and healthy controls with traumatic events)."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 10,
+      "chunk_id": "f7fa386a-6120-4d12-9794-19a0e60c5838",
+      "cited_text": "Open in a new tab DM: diabetes mellitus, CVD: cerebrovascular disease, MI: myocardial infarction, HP: hypertension, TBI: traumatic brain injury Main effects The meta-analysis revealed a significant effect of PTSD status on HF-HRV (Z=4.18, p<0.0001), with individuals with PTSD (n=435) having lower HF-HRV than healthy controls [n=940; g=-1.58 (-2.32, -0.84); I 2 =96%; k=14]. Figure 2 shows the HF-HRV results. Visual inspection of the funnel plot demonstrates only slight asymmetry, suggesting that nonsignificant studies were lacking ( Figure 3 ). Next, to assess possible bias, we calculated the main effect after excluding extreme SMD values (i.e., >2) and still found a significant effect [Z=2.20, p=0.03; g=-0.31 (-0.59, -0.33); I 2 =67%; k=10]. We also calculated the effect omitting the study that only reported RSA. Again, a significant effect was found [Z=4.05, p<0.0001; g=-1.65 (-2.45, -0.85); I 2 =96%; k=13]. To explore whether the reduction in HRV in individuals with PTSD relative to controls was affected by medication use (including antidepressants, benzodiazepines, or antipsychotics), we repeated the calculation excluding medication users. There was a significant decrease in HF-HRV among unmedicated PTSD patients relative to unmedicated healthy controls [Z=2.59, p=0.010; g=-1.60 (-2.82, -0.39); I 2 =96%; k=5]."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 11,
+      "chunk_id": "7c873616-8a67-49af-8984-e1edad4f0ef4",
+      "cited_text": "Figure 2. Open in a new tab SMD in HF-HRV between individuals with PTSD and healthy controls. SMD: standard mean difference, HF-HRV: high-frequency heart rate variability, PTSD: posttraumatic stress disorder. Figure 3. Open in a new tab Meta-analysis funnel-plot comparing the high-frequency heart rate variability in individuals with posttraumatic stress disorder and healthy controls. SMD: standard mean difference. The meta-analysis with LF-HRV as the dependent variable did not reveal a significant effect of PTSD status (Z=1.42, p=0.15), indicating that there was no significant difference in LF between individuals with PTSD (n=403) and healthy controls [n=915; g=-0.63 (-1.49, 0.24); I 2 =97%; k=12]. We then calculated the main effect after excluding extreme SMD values (i.e., >2) and again found no significant effect [Z=1.97, p=0.05; g=-0.28 (-0.56, -0.00); I 2 =64%; k=8]. Five of thirteen studies excluded medication users. Among these unmedicated PTSD patients (n=161) and healthy controls (n=329), there was no significant effect of PTSD status on LF-HRV [Z=0.28, p=0.78; g=0.32 (-1.97, 2.61); I 2 =98%; k=4]."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 12,
+      "chunk_id": "31899e66-fd27-43d1-907a-c807ac64fc9c",
+      "cited_text": "When RMSSD-HRV was included as the dependent variable, a significant effect of PTSD status was observed (Z=4.80, p<0.00001), with PTSD patients (n=304) having lower RMSSD than healthy controls [n=325; g=-1.96 (-2.76, -1.16); I 2 =94%; k=9]. The details of each study and SMD are shown in Figure 4 . Visual observation of the funnel plot ( Figure 5 ) reveals a lack of data in the lower right of the plot. We then calculated the effect of PTSD status after excluding studies with extreme SMD values (i.e., >2); a significant effect was found [Z=5.51, p<0.00001; g=-0.89 (-1.20, -0.57); I 2 =42%; k=5]. After excluding studies that did not report standard deviations, a significant effect was again found, suggesting that the declined vagal activity in PTSD was robust [Z=4.30, p<0.0001; g=-1.80 (-2.62, -0.98); I 2 =94%; k=8]. Four of ten studies excluded medication users. Among the unmedicated PTSD patients (n=77) and healthy controls (n=82), a significant effect of PTSD status on RMSSD-HRV was observed [Z=3.51, p=0.0005; g=-1.44 (-2.24, -0.64); I 2 =74%; k=3]."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 13,
+      "chunk_id": "0f9586b1-c669-4033-b63a-6d73a5259f91",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "Clinical",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Cohen et al. [",
+            "Matched",
+            "9/9",
+            "8",
+            "Combat, acts of terrorism, traffic accident",
+            "Not reported",
+            "Not reported",
+            "20 min ECG",
+            "HF (raw)",
+            "PTSD patients had significantly lower HRV compared to controls."
+          ],
+          [
+            "",
+            "Cohen et al. [",
+            "Matched",
+            "14/25",
+            "8",
+            "Combat, acts of terrorism, traffic accident",
+            "Not reported",
+            "Not reported",
+            "15 min ECG",
+            "HF (log)",
+            "PTSD has lower HRV values than controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (log)",
+            "^^"
+          ],
+          [
+            "",
+            "Lakusic et al. [",
+            "Matched",
+            "34/34",
+            "9",
+            "Combat",
+            "Antidepressant (N=26)",
+            "All: atrial fibrillation; sick sinus syndrome; second or third degree atrioventricular block, DM, CVD",
+            "24 h ECG",
+            "HF (raw)",
+            "PTSD has lower HF, LF and RMSSD values than controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (raw)",
+            "^^"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "RMSSD (raw)",
+            "^^"
+          ],
+          [
+            "",
+            "Blechert et al. [",
+            "Matched",
+            "23/32",
+            "11",
+            "Traffic or work-related accident, physical or sexual violence, war-related trauma, natural disasters, other trauma",
+            "Not use of benzodiazepines, blockers, sympathomimetic drugs, antipsychotics and tricyclic antidepressants",
+            "History of psycho sis, drug abuse, a medical history of conditions that might affect the physiological systems under study and the",
+            "5 min ECG",
+            "RSA(log)",
+            "PTSD has lower RSA than healthy controls."
+          ],
+          [
+            "",
+            "Keary et al. [",
+            "Matched",
+            "20/20",
+            "12",
+            "Not mentioned",
+            "Not reported",
+            "DM, CVD, BMI>35",
+            "20 min ECG",
+            "HF (log)",
+            "LF and HF have no difference between the two groups."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (log)",
+            "^^"
+          ],
+          [
+            "",
+            "Tan et al. [",
+            "Matched",
+            "20/10",
+            "9",
+            "Combat",
+            "Not reported",
+            "Severe psychopathology, previous participation in another study involving HRV",
+            "15 min ECG",
+            "SDNN (raw)",
+            "PTSD has lower SDNN than healthy controls."
+          ],
+          [
+            "",
+            "Shaikh al arab et al. [",
+            "Matched",
+            "11/10",
+            "9",
+            "Traffic accident",
+            "No psychiatric medication, benzo diazepinesanticonvulsants, antihypertensive drugs",
+            "TBI, dementia, CVD, DM and history of substance abuse",
+            "24 h ECG",
+            "RMSSD (raw)",
+            "PTSD has lower RMSSD and SDNN than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "SDNN (raw)",
+            "^^"
+          ],
+          [
+            "",
+            "Slewa-Younan et al. [",
+            "Matched",
+            "12/23",
+            "8",
+            "25 resettled Iraqi refugees",
+            "Cardiovascular and diabetes related drugs",
+            "CVD, DM, neurological disorders, TBI and psychological disorders",
+            "5 min ECG",
+            "HF (raw)",
+            "LF and HF have no difference between the two groups."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (raw)",
+            "^^"
+          ],
+          [
+            "",
+            "Lee and Ttheus [",
+            "Not reported",
+            "37/88",
+            "6",
+            "Combat",
+            "Not reported",
+            "All: male, no-veterans, less than four consecutive normal sinus rhythm R-R intervals",
+            "24 h ECG",
+            "RMSSD (raw)",
+            "PTSD has lower RMSSD and SDNN than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "SDNN (raw)",
+            "^^"
+          ],
+          [
+            "",
+            "Moon et al. [",
+            "Not matched",
+            "34/27",
+            "8",
+            "Not mentioned",
+            "Not reported",
+            "Neurological disorder, substance abuse, mental retardation and TBI",
+            "5 min ECG",
+            "HF (raw)",
+            "PTSD has lower HF than healthy controls. LF and RMSSD have no difference between the two groups."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (raw)",
+            "^^"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "RMSSD (raw)",
+            "^^"
+          ],
+          [
+            "",
+            "Chang et al. [",
+            "Matched",
+            "32/192",
+            "12",
+            "Traffic accidents, natural disaster, human-made disaster, serious physical injury due to non-motor vehicle related accident; witnessd someone seriouly injured",
+            "Subjects who did not use any medication that have been reported to affect the ANS functioning for at least two weeks before evaluation",
+            "Pregnancy, smoking, DM, cancer, neuropathy, CVD, engaging in regular physical training exceeding 10 hours a week, history of substance dependence, organic brain disease or any concomitant major psychiatric disorders",
+            "5 min ECG",
+            "HF (raw)",
+            "PTSD has lower HF and LF than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (raw)",
+            "^^"
+          ],
+          [
+            "",
+            "Thome et al. [",
+            "Matched",
+            "57/41",
+            "9",
+            "Not mentioned",
+            "No medication for mental illness and cardiovascular disease was used for one month prior to the study",
+            "TBI, neurological disorders, developmental disorders, pregnancy, mental illness, substance abuse",
+            "6 min ECG",
+            "HF (log)",
+            "PTSD has lower HF, LF and RMSSD than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (log)",
+            "^^"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "RMSSD (log)",
+            "^^"
+          ],
+          [
+            "",
+            "Park et al. [",
+            "Matched",
+            "45/43",
+            "12",
+            "Combat",
+            "32 DM med",
+            "All: mental disorder; current substance-use; uncontrolled hyperlipidemia, cerebrovascular disease and diabetes mellitus",
+            "15 min ECG",
+            "RMSSD (raw)",
+            "PTSD has lower RMSSD and HF than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "64 HD med",
+            "^^",
+            "^^",
+            "SDNN (raw)",
+            "^^"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "14 CVD med",
+            "^^",
+            "^^",
+            "HF (log)",
+            "LF has no difference between the two groups."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (log)",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 14,
+      "chunk_id": "88d503a1-d955-4331-b017-27e31e45fc6c",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "Community",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Tucker et al. [",
+            "Matched",
+            "13/32",
+            "10",
+            "Not mentioned",
+            "No medication use",
+            "Physical illness or, not meeting exposure criteria declining participation, and not making appointments",
+            "5 min ECG",
+            "HF (raw)",
+            "PTSD has lower HF and LF than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (raw)",
+            "^^"
+          ],
+          [
+            "",
+            "Agorastos et al.l [",
+            "Matched",
+            "7/8",
+            "10",
+            "Combat",
+            "Only one PTSD patients reported intake of antidepressants in the past",
+            "All: presence or history of any physical and mental comorbidities, previous or current abuse of/dependency on alcohol or other substances, smoking, BMI>30, BMI<18",
+            "24 h ECG",
+            "RMSSD (raw)",
+            "RMSSD has no difference between the two groups."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "SDNN (raw)",
+            "^^"
+          ],
+          [
+            "",
+            "Shah et al. [",
+            "Not matched",
+            "14/25",
+            "11",
+            "Combat",
+            "Antidepressant (51.6% PTSD)",
+            "",
+            "24 h ECG",
+            "HF (log)",
+            "PTSD has lower LF and HF than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (log)",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 15,
+      "chunk_id": "38825805-088a-4a1f-83d2-983a9542a1ec",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "Clinical & Communtity",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Wahbeh and Oken [",
+            "Matched",
+            "52/29",
+            "12",
+            "Combat",
+            "Participants were required to be in good general health and on stable dosed of medications for at least 4 weeks prior to study onset",
+            "All: over 65 years old; mental disorder; substance dependence disorder within 3 months or current substance; two drinks or less of alcohol per day; sexual assault as primary PTSD events; TBI",
+            "5 min ECG",
+            "HF (raw)",
+            "PTSD has lower LF than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (raw)",
+            "HF has no difference between the two groups."
+          ],
+          [
+            "",
+            "Meyer et al. [",
+            "Not matched",
+            "18/23",
+            "10",
+            "Multiple traumata",
+            "No psychotropic medication",
+            "ALL:neurological disorders; current alcohol/drug abuse, medical illness, cardiac dysregulation",
+            "5 min ECG",
+            "HF (raw)",
+            "PTSD has lower LF and RMSSD than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LF (raw)",
+            "HF has no difference between the two groups."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "RMSSD (raw)",
+            "^^"
+          ],
+          [
+            "",
+            "Ray et al. [",
+            "Not matched",
+            "41/41",
+            "12",
+            "Combat",
+            "No benzodiazepines and |3-blockers",
+            "Veterans who were taking daytime benzodiazepines or |3-blockers during initial screening were excluded",
+            "5 min ECG",
+            "HF (log+raw)",
+            "PTSD has lower HF and RMSSD than healthy controls."
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "RMSSD (raw)",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 16,
+      "chunk_id": "0d32c27f-941d-4ccd-a90b-da28707af75e",
+      "cited_text": "RESULTS Inclusion of studies According to the search terms, 499 articles were compiled from the four databases. Among these, 206 duplicates, 3 case reports, and 12 reviews were excluded. After reading the titles and abstracts, the remaining 47 articles were potentially eligible for inclusion. After reading the full texts of these 47 articles, 19 articles were finally included ( Figure 1 ). Figure 1. Open in a new tab Systematic search of the literature: PRISMA flowchart. PTSD: posttraumatic stress disorder, HRV: heart rate variability."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 17,
+      "chunk_id": "9b2164bb-8db3-4792-b155-ea262a65795d",
+      "cited_text": "Metrics of HRV are widely used in the field of behavioral and biomedical sciences. In 1996, the European Society for Cardiology and the North American Society of Pacing and Electrophysiology formally defined HRV as “heart rate oscillations within the beat-to-beat variability.” [ 13 ] Since then, an increasing number of studies have focused on short-term (minutes to 1 h) or long-term (24 h) HRV [ 14 ]. HRV measures the state of the ANS based on the notion of balance between the ANS and SNS. Variability is considered a proxy for the health of a system, and decreased variability being a sign of a pathological condition [ 15 ]. And HRV indices can be used to better understand the peripheral physiological correlates of brain and behavioral processes (e.g., emotion and cognition) [ 16 ], possibly by reflecting the functionality of the prefrontal cortex [ 17 ]. HRV indices include the following commonly used indices: low-frequency power (LF, 0.01–0.15 Hz) and high-frequency power (HF, 0.15–0.40 Hz) in both ms 2 and normalized units, the ratio of LF to HF (LF/HF), the standard deviation of normal-to-normal (NN) intervals (SDNN) and the root mean square of successive differences between NN intervals (RMSSD). LF and HF are frequency domain indices, and SDNN and RMSSD are time domain (TD) indices. HF-HRV is usually considered a proxy for the PNS state and is similar to respiratory sinus arrhythmia (RSA) [ 18 ]. LF-HRV is regulated by the SNS and PNS, and high LF reflects increased SNS activity [ 19 ]. The ratio of LF/HF might reflect the vagal balance. However, recent studies have suggested that the LF/HF ratio does not have a mathematical basis and is not an appropriate index of sympathovagal balance [ 20 ]. Among time domain metrics, the RMSSD has been thought to be the most appropriate method for quantifying HRV, and it closely represents PNS [ 21 , 22 ]."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 18,
+      "chunk_id": "ec08c814-ed2b-4fab-b5d4-dcadc338ce39",
+      "cited_text": "Data extraction Using only the frequency domain or time domain HRV to assess the patients with PTSD has limitations [ 40 ], so frequency domain and time domain measures were included in this meta-analysis. If more than one TD measure was reported in a study, RMSSD was prioritized, followed by SDNN. We chose to report only RMSSD in this review because RMSSD and SDNN offer identical information about the HRV and the former is more stable [ 41 ]. Regarding the frequency domain, HF-HRV and LF-HRV measures are the most commonly reported measures in the PTSD literature. Thus, the frequency domain measures extracted in this study were HF-HRV and LF-HRV. If the data were presented only in graphs in an article, we obtained the original data via email with the corresponding author. Where longitudinal data were reported, we extracted only the baseline data to reduce the influences of confounding factors. If HRV parameters were reported separately for day and night in a study, we extracted only those for night. Nighttime HRV is more stable than daytime HRV in reflecting the activity of the vagal nerve due to less body movement and fewer confounding factors. For the meta-regression and subgroup analyses, the following data were also extracted: year of publication, country, mean participant age, quality score of the study, the score of the depression scale, proportion of males, source of participants, recording duration and recording values."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 19,
+      "chunk_id": "61a02546-3d86-487c-b76b-ad4e8fd2fa77",
+      "cited_text": "The results of the meta-regression are presented in Table 2 . Year of publication, study quality score, mean participant age and proportion of males did not show significant heterogeneity (p>0.05). The results of the subgroup analyses are shown in Table 3 . When we evaluated the effects of PTSD status for different countries separately, and varied results were obtained. A significant effect of PTSD status on RMSSD-HRV was found for three country groups; however, the effect on HF-HRV was not significant for studies in America. When evaluating the effects for different sources of participants (clinical, community and clinical & community), a significant effect of PTSD status on RMSSD-HRV was observed for all three groups; however, the effect in the clinical populations was large, whereas that in the community populations was medium. The effect of PTSD status on HF-HRV was significant for the clinical populations but not the community and clinical & community populations. The calculation of methodological heterogeneity demonstrated that all but one HRV indices subgroup demonstrated a significant effect. The PTSD participants showed lower HRV indices than did healthy controls regardless of the applied methods except in the case of HF-HRV, where no significant effect of PTSD status among studies applying long-time recording was found."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 20,
+      "chunk_id": "e6ed5389-d2a4-4538-8464-26a60e422803",
+      "cited_text": "Table 2. Meta-regression analyses of the effects of potential variables | Variable | HF-HRV |||||| RMSSD |||| | ^^ | N | Coefficient | SE | Z | P | N | Coefficient | SE | Z | P | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | Year | 15 | -0.109 (-0.272, -0.055) | 0.084 | -1.30 | 0.194 | 10 | -0.281 (-0.697, 0.135) | 0.212 | -1.32 | 0.186 | | Quality | 15 | 0.692 (-0.067, 1.451) | 0.387 | 1.79 | 0.074 | 10 | 0.374 (-0.515, 1.263) | 0.453 | 0.83 | 0.409 | | Age | 13 | -0.080 (-0.198, 0.038) | 0.060 | -1.33 | 0.184 | | | | | | | BDI | 10 | 0.016 (-0.186, 0.218) | 0.103 | 0.16 | 0.874 | | | | | | | Proportion of male participants | 13 | -0.005 (-0.037, 0.028) | 164.4 | 1.30 | 0.195 | 10 | -0.019 (-0.054, 0.016) | 0.018 | -1.07 | 0.187 |"
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 21,
+      "chunk_id": "e2b0660e-463e-43dd-a8ee-a551203518d5",
+      "cited_text": "Open in a new tab Stata 15.0 was used for meta-regression. HF-HRV: high-frequency heart rate variability, RMSSD: root mean square of successive R-R interval diﬀerences, BDI: Beck Depression Scale Table 3. Subgroup analyses of the effects of potential variables | | HF-HRV |||| RMSSD-HRV |||| | ^^ | N | Z | g (95% CI) | p | K | Z | g (95% CI) | p | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | Country | | | | | | | | | | Asia | 7 | 3.27 | -2.17 (-3.47, -0.87) | 0.0001 | 3 | 2.27 | -2.62 (-4.88, -0.36) | 0.0200 | | Europe | 3 | 2.08 | -1.37 (-2.66, -0.08) | 0.0400 | 3 | 3.02 | -2.50 (-4.11, -0.88) | 0.0030 | | America | 5 | 1.74 | 1.30 (-0.16, 2.76) | 0.0800 | 4 | 4.00 | -1.00 (-1.50, -0.51) | 0.0001 | | Source of participants | | | | | | | | | | Clinical | 9 | 3.44 | -1.92 (-3.02, -0.83) | <0.00001 | 7 | 4.08 | -2.39 (-3.53, -1.24) | 0.00001 | | Community | 6 | 1.19 | 0.76 (-0.49, 2.00) | 0.2300 | 1 | 1.73 | -0.96 (-2.05, 0.13) | 0.0800 | | Clinical & Communtiy | 3 | 1.13 | 1.80 (-1.31, 4.90) | 0.2600 | 2 | 5.33 | -1.03 (-1.41, -0.65) | 0.00001 | | Recording duration | | | | | | | | | | Short-time | 13 | 3.85 | -1.81 (-2.74, -0.89) | 0.0001 | 6 | 4.47 | -2.36 (-3.39, -1.32) | 0.00001 | | Long-time Reported values | 2 | 1.53 | -0.27 (-0.61, 0.07) | 0.1300 | 4 | 2.78 | -1.15 (-1.96, -0.34) | 0.0050 | | Reported values | | | | | | | | | | Raw | 8 | 2.73 | -1.37 (-2.35, -0.39) | 0.0060 | | | | | | Log transformed | 7 | 2.99 | -1.85 (-3.06, -0.64) | 0.0030 | | | | |"
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 22,
+      "chunk_id": "fc3a92c8-0075-4c44-bf40-9c4298c6f813",
+      "cited_text": "The autonomic nervous system (ANS), which includes the sympathetic nervous system (SNS) and the parasympathetic nervous system (PNS), plays an important role in the onset and progression of PTSD [ 8 ]. The SNS is considered to offer the most immediate response to a stressor via the reaction of the sympatho-adrenomedullary arm reacting [ 9 ]. Then, the activation of the ANS declines quickly results in short-lived response, as the PNS is activated and acetylcholine is released into the system after the immediate stress events have passed. Thus, when the acute stressors experienced by individuals are converted to chronic or recurrent stress, the SNS system may be continuously activated without the confrontation of the PNS. Sustained hyperactivity of the SNS and abnormal of the PNS is accompanied by increasing catecholamine (epinephrine and norepinephrine) levels and decreasing acetylcholine in individuals with PTSD [ 10 ]. The dysregulation of the ANS may link the physiological and psychological pathologies of PTSD [ 11 ]. Heart rate variability (HRV) is the most commonly used measure of ANS activity because it is noninvasive as well as easy and inexpensive to monitor [ 12 ]."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 23,
+      "chunk_id": "5ca5b267-f73a-4191-835a-13a01eb6bb30",
+      "cited_text": "REFERENCES Kessler RC BP, Demler O, Jin R, Merikangas KR, Walters EE. Lifetime prevalence and age-of-onset distributions of DSM-IV disorders in the National Comorbidity Survey Replication. Arch Gen Psychiatry. 2005;62:593–602. doi: 10.1001/archpsyc.62.6.593. [ DOI ] [ PubMed ] [ Google Scholar ] Britvić D AV, Kaliterna M, Lušić L, Beg A, Brajević-Gizdić I, Kudrić M, et al. Comorbidities with posttraumatic stress disorder (PTSD) among combat veterans: 15 years postwar analysis. Int J Clin Health Psychol. 2015;15:81–92. doi: 10.1016/j.ijchp.2014.11.002. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Brudey C, Park J, Wiaderkiewicz J, Kobayashi I, Mellman TA, Marvar PJ. Autonomic and inflammatory consequences of posttraumatic stress disorder and the link to cardiovascular disease. Am J Physiol Regul Integr Comp Physiol. 2015;309:R315–R321. doi: 10.1152/ajpregu.00343.2014. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Guina J, Nahhas RW, Mata N, Farnsworth S. Which posttraumatic stress disorder symptoms, trauma types, and substances correlate with suicide attempts in trauma survivors? Prim Care Companion CNS Disord. 2017;19 doi: 10.4088/PCC.17m02177. pii: 17m02177. [ DOI ] [ PubMed ] [ Google Scholar ] Schnurr PP, Lunney CA, Bovin MJ, Marx BP. Clinical. Posttraumatic stress disorder and quality of life: extension of findings to veterans of the wars in Iraq and Afghanistan. Clin Psychol Rev. 2009;29:727–735. doi: 10.1016/j.cpr.2009.08.006. [ DOI ] [ PubMed ] [ Google Scholar ] Jakupcak M, Cook J, Imel Z, Fontana A, Rosenheck R, McFall M. Posttraumatic stress disorder as a risk factor for suicidal ideation in Iraq and Afghanistan War veterans. J Trauma Stress. 2009;22:303–306. doi: 10.1002/jts.20423. [ DOI ] [ PubMed ] [ Google Scholar ] Lewis C, Raisanen L, Bisson JI, Jones I, Zammit S. Trauma exposure and undetected posttraumatic stress disorder among adults with a mental disorder. Depress Anxiety. 2018;35:178–184. doi: 10.1002/da.22707. [ DOI ] [ PubMed ] [ Google Scholar ] D'Andrea W, Sharma R, Zelechoski AD, Spinazzola J. Physical health problems after single trauma exposure: when stress takes root in the body. J Am Psychiatr Nurses Assoc. 2011;17:378–392. doi: 10.1177/1078390311425187. [ DOI ] [ PubMed ] [ Google Scholar ] Ulrich-Lai YM, Herman JP. Neural regulation of endocrine and autonomic stress responses. Nat Rev Neurosci. 2009;10:397–409. doi: 10.1038/nrn2647. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sherin JE, Nemeroff CB. Post-traumatic stress disorder: the neurobiological impact of psychological trauma. Dialogues Clin Neurosci. 2011;13:263–278. doi: 10.31887/DCNS.2011.13.2/jsherin. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Kemp AH, Quintana DS. The relationship between mental and physical health: insights from the study of heart rate variability. Int J Psychophysiol. 2013;89:288–296. doi: 10.1016/j.ijpsycho.2013.06.018. [ DOI ] [ PubMed ] [ Google Scholar ] Zygmunt A, Stanczyk J. Methods of evaluation of autonomic nervous system function. Arch Med Sci. 2010;6:11–18. doi: 10.5114/aoms.2010.13500. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Force T. Heart rate variability: standards of measurement, physiological interpretation and clinical use. Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology. Circulation. 1996;93:1043–1065. [ PubMed ] [ Google Scholar ] Pinna GD, Maestri R, Torunski A, Danilowicz-Szymanowicz L, Szwoch M, La Rovere MT, et al. Heart rate variability measures: a fresh look at reliability. Clin Sci (Lond) 2007;113:131–140. doi: 10.1042/CS20070055. [ DOI ] [ PubMed ] [ Google Scholar ] Ernst G. Heart-rate variability-more than heart beats? Front Public Health. 2017;5:240. doi: 10.3389/fpubh.2017.00240. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 24,
+      "chunk_id": "454bd520-dd62-4383-8b60-34f7650e2a84",
+      "cited_text": "Appelhans BM, Luecken LJ. Heart rate variability as an index of regulated emotional responding. Rev Gen Psychol. 2006;10:229–240. [ Google Scholar ] Beauchaine TP, Thayer JF. Heart rate variability as a transdiagnostic biomarker of psychopathology. Int J Psychophysiol. 2015;98:338–350. doi: 10.1016/j.ijpsycho.2015.08.004. [ DOI ] [ PubMed ] [ Google Scholar ] Berntson GG, Bigger JT, Jr, Eckberg DL, Grossman P, Kaufmann PG, Malik M, et al. Heart rate variability: origins, methods, and interpretive caveats. Psychophysiology. 1997;34:623–648. doi: 10.1111/j.1469-8986.1997.tb02140.x. [ DOI ] [ PubMed ] [ Google Scholar ] Quintana DS, Alvares GA, Heathers JA. Guidelines for Reporting Articles on Psychiatry and Heart rate variability (GRAPH): recommendations to advance research communication. Transl Psychiatry. 2016;6:e803. doi: 10.1038/tp.2016.73. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Heathers JA. Everything hertz: methodological issues in short-term frequencydomain HRV. Front Physiol. 2014;5:177. doi: 10.3389/fphys.2014.00177. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Heart rate variability: standards of measurement, physiological interpretation and clinical use. Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiolog Circulation. 1996;93:1043–1065. [ PubMed ] [ Google Scholar ] Berntson GG, Lozano DL, Chen YJ. Filter properties of root mean square successive difference (RMSSD) for heart rate. Psychophysiology. 2005;42:246–252. doi: 10.1111/j.1469-8986.2005.00277.x. [ DOI ] [ PubMed ] [ Google Scholar ] Burg MM, Soufer R. Post-traumatic stress disorder and cardiovascular disease. Curr Cardiol Rep. 2016;18:94. doi: 10.1007/s11886-016-0770-5. [ DOI ] [ PubMed ] [ Google Scholar ] La Rovere MT, Pinna GD, Maestri R, Mortara A, Capomolla S, Febo O, et al. Short-term heart rate variability strongly predicts sudden cardiac death in chronic heart failure patients. Circulation. 2003;107:565–570. doi: 10.1161/01.cir.0000047275.25795.17. [ DOI ] [ PubMed ] [ Google Scholar ] Jovanovic T, Ressler KJ. How the neurocircuitry and genetics of fear inhibition may inform our understanding of PTSD. Am J Psychiatry. 2010;167:648–662. doi: 10.1176/appi.ajp.2009.09071074. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Thayer JF, Hansen AL, Saus-Rose E, Johnsen BH. Heart rate variability, prefrontal neural function, and cognitive performance: the neurovisceral integration perspective on self-regulation, adaptation, and health. Ann Behav Med. 2009;37:141–153. doi: 10.1007/s12160-009-9101-z. [ DOI ] [ PubMed ] [ Google Scholar ] Thayer JF, Jane RD. A model of neurovisceral integration in emotion regulation and dysregulation. J Affect Disord. 2000;61:201–216. doi: 10.1016/s0165-0327(00)00338-4. [ DOI ] [ PubMed ] [ Google Scholar ] Thayer JF, Ahs F, Fredrikson M, Sollers JJ 3rd, Wager TD. A metaanalysis of heart rate variability and neuroimaging studies: implications for heart rate variability as a marker of stress and health. Neurosci Biobehav Rev. 2012;36:747–756. doi: 10.1016/j.neubiorev.2011.11.009. [ DOI ] [ PubMed ] [ Google Scholar ] Hauschildt M, Peters MJ, Moritz S, Jelinek L. Heart rate variability in response to affective scenes in posttraumatic stress disorder. Biol Psychol. 2011;88:215–222. doi: 10.1016/j.biopsycho.2011.08.004. [ DOI ] [ PubMed ] [ Google Scholar ] Lakusic N, Fuckar K, Mahovic D, Cerovec D, Maisec M, Stancin N. Characteristics of heart rate variability in war veterans with post-traumatic stress disorder after myocardial infarction. Mil Med. 2007;172:1190–1193. doi: 10.7205/milmed.172.11.1190. [ DOI ] [ PubMed ] [ Google Scholar ] Agorastos A, Boel JA, Heppner PS, Hager T, Moeller-Bertram T, Haji U, et al. Diminished vagal activity and blunted diurnal variation of heart rate dynamics in posttraumatic stress disorder. Stress. 2013;16:300–310. doi: 10.3109/10253890.2012.751369. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 25,
+      "chunk_id": "74c05fa8-fac7-4c2d-b8c2-2110a7886522",
+      "cited_text": "Wahbeh H, Oken BS. Peak high-frequency HRV and peak alpha frequency higher in PTSD. Appl Psychophysiol Biofeedback. 2013;38:57–69. doi: 10.1007/s10484-012-9208-z. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cohen H, Benjamin J, Geva AB, Matar MA, Kaplan Z, Kotler M. Autonomic dysregulation in panic disorder and in post-traumatic stress disorder: application of power spectrum analysis of heart rate variability at rest and in response to recollection of trauma or panic attacks. Psychiatry Res. 2000;96:1–13. doi: 10.1016/s0165-1781(00)00195-5. [ DOI ] [ PubMed ] [ Google Scholar ] Lee SM, Han H, Jang KI, Huh S, Huh HJ, Joo JY, Chae JH. Heart rate variability associated with posttraumatic stress disorder in victims' families of sewol ferry disaster. Psychiatry Res. 2018;259:277–282. doi: 10.1016/j.psychres.2017.08.062. [ DOI ] [ PubMed ] [ Google Scholar ] Tucker P, Pfefferbaum B, Jeon-Slaughter H, Khan Q, Garton T. Emotional stress and heart rate variability measures associated with cardiovascular risk in relocated Katrina survivors. Psychosom Med. 2012;74:160–168. doi: 10.1097/PSY.0b013e318240a801. [ DOI ] [ PubMed ] [ Google Scholar ] Chang HA, Chang CC, Tzeng NS, Kuo TB, Lu RB, Huang SY. Decreased cardiac vagal control in drug-naive patients with posttraumatic stress disorder. Psychiatry Investig. 2013;10:121–130. doi: 10.4306/pi.2013.10.2.121. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Moon E, Lee SH, Kim DH, Hwang B. Comparative study of heart rate variability in patients with schizophrenia, bipolar disorder, post-traumatic stress disorder, or major depressive disorder. Clin Psychopharmacol Neurosci. 2013;11:137–143. doi: 10.9758/cpn.2013.11.3.137. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Friedman BH. An autonomic flexibility-neurovisceral integration model of anxiety and cardiac vagal tone. Biol Psychol. 2007;74:185–199. doi: 10.1016/j.biopsycho.2005.08.009. [ DOI ] [ PubMed ] [ Google Scholar ] Chalmers JA, Quintana DS, Abbott MJ, Kemp AH. Anxiety disorders are associated with reduced heart rate variability: a meta-analysis. Front Psychiatry. 2014;5:80. doi: 10.3389/fpsyt.2014.00080. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Schmitt L, Regnard J, Desmarets M, Mauny F, Mourot L, Fouillot JP, et al. Fatigue shifts and scatters heart rate variability in elite endurance athletes. PLoS One. 2013;8:e71588. doi: 10.1371/journal.pone.0071588. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ciccone AB, Siedlik JA, Wecht JM, Deckert JA, Nguyen ND, Weir JP. Reminder: RMSSD and SD1 are identical heart rate variability metrics. Muscle Nerve. 2017;56:674–678. doi: 10.1002/mus.25573. [ DOI ] [ PubMed ] [ Google Scholar ] Tak LM, Riese H, de Bock GH, Manoharan A, Kok IC, Rosmalen JG. As good as it gets? A meta-analysis and systematic review of methodological quality of heart rate variability studies in functional somatic disorders. Biol Psychol. 2009;82:101–110. doi: 10.1016/j.biopsycho.2009.05.002. [ DOI ] [ PubMed ] [ Google Scholar ] Higgins JPT, Green S. The Cochrane Collaboration; 2011. Cochrane Handbook for Systematic Reviews of Interventions Version 5.1.0 [updated March 2011] Available at www.handbook.cochrane.org . [ Google Scholar ] al Arab AS, Guedon-Moreau L, Ducrocq F, Molenda S, Duhem S, Salleron J, et al. Temporal analysis of heart rate variability as a predictor of post traumatic stress disorder in road traffic accidents survivors. J Psychiatr Res. 2012;46:790–796. doi: 10.1016/j.jpsychires.2012.02.006. [ DOI ] [ PubMed ] [ Google Scholar ] Higgins JP, Thompson SG. Quantifying heterogeneity in a meta-analysis. Stat Med. 2002;21:1539–1558. doi: 10.1002/sim.1186. [ DOI ] [ PubMed ] [ Google Scholar ] Ray JM, Pyne JM, Gevirtz RN. Alcohol use disorder moderates the effect of age on heart rate variability in veterans with posttraumatic stress disorder. J Nerv Ment Dis. 2017;205:793–800. doi: 10.1097/NMD.0000000000000718. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 26,
+      "chunk_id": "6d4cdb35-7d42-4002-be8b-b44090bc4259",
+      "cited_text": "Effects of PTSD on the frequency and time domains We found reductions in HF-HRV and RMSSD in PTSD, with a more robust reduction in the latter being more robust. Generally, high HRV reflects sympathovagal balance or well-conditioned adaptability of the ANS, whereas low HRV is a sign of deficiency and abnormal regulation of the ANS [ 49 ]. PTSD is associated with the withdrawal of parasympathetic cardiac control, which is typically observed in the HF domain [ 29 ]. The current results are consistent with those of the Hauschildt study [ 29 ], which showed that a lower HF-HRV is significantly associated with PTSD. In TD analyses, RMSSD is used a measure of cardiac change and reflects the overall degree of ANS activity [ 50 ]. The significantly reduced RMSSD in individuals with PTSD relative to that in healthy controls might also result from the decline in PNS function due to trauma events in PTSD individuals. The results are in accordance with the theory of neurovisceral integration, in which low PNS function is an indicator of impaired central-peripheral neural feedback. According to this theory, when an individual with low PNS function encounters environmental changes, he or she lacks sufficient psychophysiological resources to deal with them [ 27 ]. Evidence suggests that individuals with high HRV at rest have higher scores on trait resilience psychometric scales [ 51 ]. Individual with PTSD may continuously perceive threats and experience fear due to disinhibition of the threat circuits [ 52 , 53 ]."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 27,
+      "chunk_id": "05997f4d-42ab-4d0a-ae95-1ac8422f79a7",
+      "cited_text": "Studies show that PTSD is associated with HRV. For example, the risk of cardiovascular disease is increased in PTSD [ 23 ]. HRV is a reliable index of this risk disease [ 24 ]. Dysfunction of emotion is associated with HRV [ 25 - 27 ]. Moreover, some brain regions (e.g., anterior cingulate cortex and medial prefrontal cortex) with abnormalities are associated with HRV [ 28 ]. However, findings regarding the alterations in HRV in patients with PTSD are inconsistent. Regarding TD, research has revealed that PTSD may be related to decreased RMSSD and SDNN [ 29 , 30 ], although not consistently so [ 31 ]. There is some evidence suggesting that HF is lower among individuals with PTSD [ 32 , 33 ]; however, some studies have not reported this effect [ 34 ], and others have only reported TD and not frequency domain indices [ 31 ]. Some studies have reported elevated LF in individuals with PTSD [ 30 , 35 ], although inconsistent results have been reported [ 36 , 37 ]. The earliest review of the relationship between PTSD and HRV was published in 2007 by Friedman [ 38 ]. A subsequent 2014 meta-analysis of HRV alterations with anxiety found that HF-HRV was reduced in PTSD patients relative to healthy controls, whereas LF-HRV did not differ significantly [ 39 ]. A limitation of the above studies is that they did not consider potential confounding factors of HRV in PTSD patients. Given the importance of increasing statistical power and reducing false positive rates, an up-to-date meta-analysis of studies of HRV and PTSD is needed."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 28,
+      "chunk_id": "73963b45-77ae-45a8-9a0f-e9ecb56599af",
+      "cited_text": "The PNS can release acetylcholine to modulate the immune system and stimulate the cholinergic anti-inflammatory pathway to inhibit cytokine production [ 54 , 55 ]. Accordingly, increased inflammation in patients with PTSD is observed. A recent meta-analysis reported that IL-1β, IL-6, TNF-α and IFN-γ levels were increased in patients with PTSD relative to healthy controls [ 56 ]. In addition, neuroimaging studies have found that inflammation can alter brain structure and function. For example, IL-6 can modulate the connection between the amygdala and the anterior cingulate cortex (ACC) [ 23 ]. Individuals with increased inflammation showed a stronger connection between the amygdala and the dorsomedial prefrontal cortex (PFC) than did individuals with normal levels of inflammation [ 57 ]. These regions, as well as the ACC and media prefrontal cortex have been found to be associated with HRV [ 28 ]. Thus, a reduction of HRV can be regarded as an endophenotype for PTSD, characterized by increased inflammation and alterations in brain structure and function. HRV as an endophenotype could play an important role in the diagnosis and treatment of PTSD and serve as a valuable biomarker in research."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 29,
+      "chunk_id": "3a79a003-3bc7-4777-addd-ffcc8ab8293d",
+      "cited_text": "Shaikh al arab A, Guedon-Moreau L, Ducrocq F, Molenda S, Duhem S, Salleron J, et al. Temporal analysis of heart rate variability as a predictor of post traumatic stress disorder in road traffic accidents survivors. J Psychiatr Res. 2012;46:790–796. doi: 10.1016/j.jpsychires.2012.02.006. [ DOI ] [ PubMed ] [ Google Scholar ] Lee EA, Theus SA. Lower heart rate variability associated with military sexual trauma rape and posttraumatic stress disorder. Biol Res Nurs. 2012;14:412–418. doi: 10.1177/1099800412454453. [ DOI ] [ PubMed ] [ Google Scholar ] Evrengül H, Tanriverdi H, Dursunoglu D, Kaftan A, Kuru O, Unlu U, et al. Time and frequency domain analyses of heart rate variability in patients with epilepsy. Epilepsy Res. 2005;63:131–139. doi: 10.1016/j.eplepsyres.2005.02.001. [ DOI ] [ PubMed ] [ Google Scholar ] Draghici AE, Taylor JA. The physiological basis and measurement of heart rate variability in humans. J Physiol Anthropol. 2016;35:22. doi: 10.1186/s40101-016-0113-7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Souza GG, Mendonca-de-Souza AC, Barros EM, Coutinho EF, Oliveira L, Mendlowicz MV, et al. Resilience and vagal tone predict cardiac recovery from acute social stress. Stress. 2007;10:368–374. doi: 10.1080/10253890701419886. [ DOI ] [ PubMed ] [ Google Scholar ] Williams LM, Das P, Harris AW, Liddell BB, Brammer MJ, Olivieri G, et al. Dysregulation of arousal and amygdala-prefrontal systems in paranoid schizophrenia. Am J Psychiatry. 2004;161:480–489. doi: 10.1176/appi.ajp.161.3.480. [ DOI ] [ PubMed ] [ Google Scholar ] Thayer JF HA, Saus-Rose E, Johnsen BH. Heart rate variability, prefrontal neural function, and cognitive performance: the neurovisceral integration perspective on self-regulation, adaptation, and health. Ann Behav Med Care. 2009;37:141–153. doi: 10.1007/s12160-009-9101-z. [ DOI ] [ PubMed ] [ Google Scholar ] Tracey KJ. Reflex control of immunity. Nat Rev Immunol. 2009;9:418–428. doi: 10.1038/nri2566. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Saeed RW, Varma S, Peng-Nemeroff T, Sherry B, Balakhaneh D, Huston J, et al. Cholinergic stimulation blocks endothelial cell activation and leukocyte recruitment during inflammation. J Exp Med. 2005;201:1113–1123. doi: 10.1084/jem.20040463. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Passos IC, Vasconcelos-Moreno MP, Costa LG, Kunz M, Brietzke E, Quevedo J, et al. Inflammatory markers in post-traumatic stress disorder: a systematic review, meta-analysis, and meta-regression. Lancet Psychiatry. 2015;2:1002–1012. doi: 10.1016/S2215-0366(15)00309-0. [ DOI ] [ PubMed ] [ Google Scholar ] Muscatell KA, Dedovic K, Slavich GM, Jarcho MR, Breen EC, Bower JE, et al. Greater amygdala activity and dorsomedial prefrontal-amygdala coupling are associated with enhanced inflammatory responses to stress. Brain Behav Immun. 2015;43:46–53. doi: 10.1016/j.bbi.2014.06.201. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cohen H, Kotler M, Matar M, Kaplan Z. Normalization of heart rate variability in post-traumatic stress disorder patients following fluoxetine treatment: preliminary results. Isr Med Assoc J. 2000;2:296–301. [ PubMed ] [ Google Scholar ] Kemp AH, Quintana DS, Gray MA, Felmingham KL, Brown K, Gatt JM. Impact of depression and antidepressant treatment on heart rate variability: a review and meta-analysis. Biol Psychiatry. 2010;67:1067–1074. doi: 10.1016/j.biopsych.2009.12.012. [ DOI ] [ PubMed ] [ Google Scholar ] Stein DJ, Ipser J, McAnda N. Pharmacotherapy of posttraumatic stress disorder: a review of meta-analyses and treatment guidelines. CNS Spectr. 2009;14:25–31. [ PubMed ] [ Google Scholar ] Minassian A, Maihofer AX, Baker DG, Nievergelt CM, Geyer MA, Risbrough VB, et al. Association of predeployment heart rate variability with risk of postdeployment posttraumatic stress disorder in activeduty marines. JAMA Psychiatry. 2015;72:979–986. doi: 10.1001/jamapsychiatry.2015.0922. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 30,
+      "chunk_id": "c112b662-e518-484f-8bff-3b70874676a7",
+      "cited_text": "Medicine use The present study suggests that the HRV decrease observed in PTSD is not completely attributable to medication use. In the studies of unmedicated individuals, we found that individuals with PTSD had lower HF-HRV and RMSSD than did healthy controls. In all of these studies, except one study that investigated drug-naive PTSD [ 36 ], the participants had received antidepressant treatment at some time prior to the assessment. The washout period in these studies was approximately 4 weeks, and it is possible that the previous medication continued to have influence on the ANS at the time of the study. Few studies reporting whether HRV indices in patients with PTSD are influenced by medication, and their results are inconsistent. Cohen reported that HRV indices in patients with PTSD returned to normal after treatment with selective serotonin reuptake inhibitors (SSRIs) [ 58 ]. However, other studies found that SSRIs do not improve HRV reductions in individuals with depressive symptoms [ 59 ]. A review reported high dropout rates in SSRI trials and in trials with patients with PTSD [ 60 ]. Participants in Wahbeh's study were consistently medicated for at least 4 weeks before assessment, and a lower peak frequency HF-HRV was observed in individuals with PTSD than in healthy controls [ 32 ]. There is evidence that HRV reduction predates the development of PTSD. A large cohort study revealed that decreased HRV at baseline predicted PTSD at follow up [ 61 ], indicating that HRV alterations might predate the development of PTSD. Therefore, it is possible that disturbance of the ANS may be a biomarker of the susceptibility to PTSD patients, not results."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 31,
+      "chunk_id": "803f8604-50cc-4dd0-87a6-b364458a5ac3",
+      "cited_text": "Clinical implications Our results have a wide range of important diagnostic and treatment implications for PTSD. Decreased HRV might be considered as an endophenotype related to increased inflammation, alterations in brain structure and function, impaired executive dysfunction and emotion dysregulation in PTSD. Furthermore, HRV could serve as a valuable biomarker to monitor PTSD and treatment outcomes. An intervention that increases cardiac vagal tone may mitigate the imbalances in PTSD. A few intervention studies have aimed to increase HRV in PTSD patients via different approaches, with promising results obtained from relaxation training, mindfulness training [ 62 , 63 ], and pharmacological treatment [ 58 ]. In addition, individuals who show higher HRV during resting conditions seem to score higher on resilience questionnaires, to recover more efficiently from acute psychological stress and to be less vulnerable to the development of PTSD [ 65 ]. Moreover, HRV reduction may predate PTSD. Therefore, we can intervene in susceptible populations by increasing HRV in advance to decrease the prevalence of PTSD."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 32,
+      "chunk_id": "099e3468-dacf-4e06-8c4c-2837e4e07c5a",
+      "cited_text": "Lewis GF, Hourani L, Tueller S, Kizakevich P, Bryant S, Weimer B, et al. Relaxation training assisted by heart rate variability biofeedback: Implication for a military predeployment stress inoculation protocol. Psychophysiology. 2015;52:1167–1174. doi: 10.1111/psyp.12455. [ DOI ] [ PubMed ] [ Google Scholar ] Wahbeh H, Goodrich E, Goy E, Oken BS. Mechanistic pathways of mindfulness meditation in combat veterans with posttraumatic stress disorder. J Clin Psychol. 2016;72:365–383. doi: 10.1002/jclp.22255. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cohen H, Kotler M, Matar MA, Kaplan Z, Loewenthal U, Miodownik H, et al. Analysis of heart rate variability in posttraumatic stress disorder patients in response to a trauma-related reminder. Biol Psychiatry. 1998;44:1054–1059. doi: 10.1016/s0006-3223(97)00475-7. [ DOI ] [ PubMed ] [ Google Scholar ] Carnevali L, Koenig J, Sgoifo A, Ottaviani C. Autonomic and brain morphological predictors of stress resilience. Front Neurosci. 2018;12:228. doi: 10.3389/fnins.2018.00228. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Blechert J, Michael T, Grossman P, Lajtman M, Wilhelm FH. Autonomic and respiratory characteristics of posttraumatic stress disorder and panic disorder. Psychosom Med. 2007;69:935–943. doi: 10.1097/PSY.0b013e31815a8f6b. [ DOI ] [ PubMed ] [ Google Scholar ] Keary TA, Hughes JW, Palmieri PA. Women with posttraumatic stress disorder have larger decreases in heart rate variability during stress tasks. Int J Psychophysiol. 2009;73:257–264. doi: 10.1016/j.ijpsycho.2009.04.003. [ DOI ] [ PubMed ] [ Google Scholar ] Tan G, Dao TK, Farmer L, Sutherland RJ, Gevirtz R. Heart rate variability (HRV) and posttraumatic stress disorder (PTSD): a pilot study. Appl Psychophysiol Biofeedback. 2011;36:27–35. doi: 10.1007/s10484-010-9141-y. [ DOI ] [ PubMed ] [ Google Scholar ] Slewa-Younan S, Chippendale K, Heriseanu A, Lujic S, Atto J, Raphael B. Measures of psychophysiological arousal among resettled traumatized Iraqi refugees seeking psychological treatment. J Trauma Stress. 2012;25:348–352. doi: 10.1002/jts.21694. [ DOI ] [ PubMed ] [ Google Scholar ] Thome J, Densmore M, Frewen PA, McKinnon MC, Theberge J, Nicholson AA, et al. Desynchronization of autonomic response and central autonomic network connectivity in posttraumatic stress disorder. Human Brain Mapp. 2017;38:27–40. doi: 10.1002/hbm.23340. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Park JE, Lee JY, Kang SH, Choi JH, Kim TY, So HS, et al. Heart rate variability of chronic posttraumatic stress disorder in the Korean veterans. Psychiatry Res. 2017;255:72–77. doi: 10.1016/j.psychres.2017.05.011. [ DOI ] [ PubMed ] [ Google Scholar ] Shah AJ, Lampert R, Goldberg J, Veledar E, Bremner JD, Vaccarino V. Posttraumatic stress disorder and impaired autonomic modulation in male twins. Biol Psychiatry. 2013;73:1103–1110. doi: 10.1016/j.biopsych.2013.01.019. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Meyer PW, Müller LE, Zastrow A, Schmidinger I, Bohus M, Herpertz SC, et al. Heart rate variability in patients with post-traumatic stress disorder or borderline personality disorder: relationship to early life maltreatment. J Neural Transm (Vienna) 2016;123:1107–1118. doi: 10.1007/s00702-016-1584-8. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 33,
+      "chunk_id": "3d462e18-4647-40f8-a2d0-2f2c61b991f8",
+      "cited_text": "Limitations This study has several limitations. First, some studies had to be excluded because the results were given in the form of charts and we received no response from the contacted authors. However, all of these excluded studies revealed lower HRV for PTSD than for healthy controls. Thus, their exclusion would not change the results. Second, there was not a sufficient number of studies for a meta regression, and possible sources of bias need to be investigated in the future. Subgroup analysis was conducted across trials and not within trials; thus, we can conclude that the studied variables had no influence only at the study level. Third, because most of the articles did not report the trauma type or involved participants who had experienced different traumas, we were unable to explore HRV by trauma type."
+    },
+    {
+      "source_id": "380c3e14-94a0-41a7-a6d3-d04b9ed03b71",
+      "citation_number": 34,
+      "chunk_id": "d488bc5d-c4d2-4e1c-95ea-486d94cda4c3",
+      "cited_text": "Open in a new tab Review manager 5.1 was used for subgroup analysis. HF-HRV: high frequency-heart rate variability, RMSSD: root mean square of successive R-R interval diﬀerences, CI: confidence interval DISCUSSION This meta-analysis analyzed existing studies on HRV in PTSD. When we investigated the HRV indices, we found reductions in HF-HRV (but not LF-HRV) and RMSSD. This finding suggests that HRV alterations in PTSD are nuanced and that some indices of HRV have implications for the diagnosis and treatment of PTSD. To evaluate the robustness of our findings, we calculated differences in HRV in different subgroups, including the source of participants, methodology and medication-use subgroups. In the meta-regression analyses, there was no significant influence of the variables of interest on the resting HRV (HF-HRV and RMSSD) difference between the PTSD participants and healthy controls. The subgroup analyses revealed subgroup differences for HF-HRV: no significant reduction in HF-HRV in PTSD participants relative to controls was found in the American subgroup, in the community and clinical & community subgroups, and in the long-term recording subgroup. Only one of the subgroup analyses revealed variation in subgroups in the difference for RMSSD: no significant decline in RMSSD in individuals with PTSD relative to healthy controls was observed in the community subgroup. This finding suggests that RMSSD has greater robustness than HF as an HRV measure. However, given the small number of studies evaluated, future research is needed to confirm the reliability of these findings. Among the studies excluding medicated individuals, individuals with PTSD had lower HF-HRV and RMSSD than healthy controls. Thus, it is unlikely that the reductions in HF and RMSSD in PTSD individuals can be fully attributed to the intake of antipsychotic or benzodiazepine medications."
+    }
+  ]
+}

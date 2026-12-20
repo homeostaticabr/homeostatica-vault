@@ -1,0 +1,841 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Kim HG, Cheon EJ, Bai DS, Lee YH, Koo BH [1, 2].\n- **Exact Full Title:** Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychiatry Investigation*, 2018, 15(3):235–245; doi: 10.30773/pi.2017.08.17; PMCID: PMC5900369; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC5900369/ [1, 3].\n- **Study Design:** Literature review (described in the title and Figure 1 as a meta-analysis and review of the literature, though no pooled statistical effect sizes are reported; 37 studies were selected through structured database searches, supplemented by secondary theoretical and neurobiological literature) [1, 4, 5].\n- **Population / Sample:** Human participants across 37 selected studies, including 21 summarized studies of healthy human participants (sample sizes ranging from N = 12 to N = 10,308; spanning children aged 5–10 years, university and medical students, working adults, and midlife/older adults aged 35–85 years; male and female samples) [4, 6-8]. Secondary cited literature also includes human neuroimaging meta-analyses and animal/preclinical studies (e.g., dogs and rabbit sinoatrial node preparations) [9-12].\n\n---\n\n### A. Empirical Measurements & Own Findings\n*(Note: The authors conducted a structured literature selection and qualitative synthesis rather than collecting primary participant data or computing pooled meta-analytic effect sizes [4, 7].)*\n\n- **Search and Selection Protocol:** Searches of Web of Science, PubMed, and Google Scholar (2007–2017) yielded 107 studies matching initial inclusion criteria (human participants, HRV as an objective measure of psychological stress, and measured HRV reactivity via frequency- or time-based variables) [4]. After excluding studies that assumed HRV was an objective stress measure and used it solely as a dependent variable, 37 studies were selected [4].\n- **Evaluated HRV Parameters:**\n  - **Time-domain measures:** SDNN, SDANN, RMSSD, SDNN index, SDSD, NN50 count, pNN50, HRV triangular index, TINN, differential index, and logarithmic index [13, 14].\n  - **Frequency-domain measures:** Short-term (5-min) total power, VLF (\\\\(\\le 0.04\\\\) Hz), LF (\\\\(0.04\\text{--}0.15\\\\) Hz), LF norm, HF (\\\\(0.15\\text{--}0.4\\\\) Hz), HF norm, and LF/HF ratio; 24-hour total power, ULF (\\\\(\\le 0.003\\\\) Hz), VLF, LF, HF, and \\\\(\\alpha\\\\) slope [13, 15].\n- **Synthesized Directions of Effect:**\n  - Across most reviewed studies, HRV variables changed in response to stress induced by diverse laboratory and real-life methods, although the presence of statistically significant changes across specific HRV indices was inconsistent [6, 7].\n  - The most consistently reported pattern associated with stress-related HRV variation was **reduced parasympathetic activity**, characterized by decreased HF power and increased LF power (alongside increased LF/HF ratio and reduced RMSSD, pNN50, or SDNN in several studies) [6-8, 16].\n  - **Null and mixed findings** were also documented: Kageyama et al. (1998, N = 223) found no correlation between short-term HRV parameters (HF, LF, LF/HF) and five job stressor scores; Kang et al. (2004, N = 169) found significantly lower SDNN in high-strain workers but no significant association for the LF/HF ratio; Sin et al. (2016, N = 909) found that stressor frequency was unrelated to HRV, whereas higher affective reactivity to stressors was associated with lower SDNN, RMSSD, and HF [7, 8].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Stress Definitions and General Adaptation:** Selye defined stress as a response to change to maintain stability or homology against stimuli disrupting mental and physical balance, proposing a three-stage model: alarm reaction, resistance, and exhaustion [17, 18]. Hambly (cited via Campkin) defined stress as a maladaptive state of sympathetic nervous system (SNS) overactivation causing acute or chronic physical, psychological, and behavioral impairment [17].\n- **Autonomic and HPA Axis Coordination:** Psychological stress engages two interconnected pathways: the hypothalamic-pituitary-adrenal (HPA) axis and the SNS [5]. Under stress, the parasympathetic nervous system (PNS) withdraws its inhibitory control to permit the sympathetic fight-or-flight response (Porges), followed by noradrenaline release from the locus coeruleus (Curtis et al.) and corticotropin-releasing hormone (CRH) release from the hypothalamus (Rotenberg & McGrath; Egliston et al.) [5, 11]. Conversely, the PNS attenuates stress responses by inhibiting both the SNS and HPA axis [5]. Porges noted that homeostasis regulates internal viscera, whereas stress prioritizes external stimuli over internal needs, and \"stasis\" (loss of endogenous variability in neurally mediated peripheral systems) signals severe physiological distress [5].\n- **Baroreceptor Reflexes and Individual Autonomic Profiles:** Brainstem baroreceptor-heart rate reflexes exert reciprocal control over the SNS and PNS and are integrated with forebrain/limbic structures (hypothalamus, amygdala, medial prefrontal cortex [mPFC]); stressors can inhibit or shift baroreceptor reflex set points (Berntson & Cacioppo; Ditto & France) [19]. Using selective pharmacological blockades, Berntson et al. demonstrated that orthostatic stress elicited uniform responses, whereas psychological stressors produced wide individual differences (sympathetic activation, vagal withdrawal, or reciprocal autonomic shifts) [20].\n- **Cardiac Autonomic Neurotransmission:** Parasympathetic vagal acetylcholine release activates muscarinic receptors in sinoatrial (SA) and atrioventricular (AV) nodes, increasing cell membrane \\\\(\\text{K}^+\\\\) conductance (Osterrieder et al.; Noma & Trautwein); vagal effects are brief because SA node acetylcholinesterase rapidly hydrolyzes acetylcholine (Akselrod et al.; Levy) [11, 12, 21]. Sympathetic epinephrine and norepinephrine activate \\\\(\\beta\\\\)-adrenergic receptors, inducing cAMP-mediated phosphorylation of membrane proteins (Brown et al.) to increase ventricular contractility and SA node excitation frequency, conduction velocity, and excitability [12, 21]. Under resting conditions, vagal tone dominates; autonomic dysregulation (elevated SNS, reduced PNS) contributes to coronary artery disease and lethal ventricular arrhythmias (Sztajzel; Kjellgren & Gomes) [21].\n- **HRV Complexity and Historical Context:** Ludwig (1847) first documented respiratory sinus arrhythmia (RSA) in dogs; Donders (1868) linked respiration, heart rate, and the vagus nerve; Bainbridge (1920) attributed RSA to thoracic pressure effects on baroreceptors and volume receptors; Eppinger and Hess (1915) linked vagal abnormalities to clinical disorders; Wolf (1967) conceptualized HRV as brain-vagal-heart communication; and the 1996 ESC/NASPE Task Force standardized HRV metrics [9, 13]. Dimitriev et al. reported that mental stress increases RR interval regularity and predictability while reducing complexity [7].\n- **Neurovisceral Integration and Threat Appraisal:** Extending Claude Bernard’s (1865) work on vagal brain-heart connections (Thayer & Lane), perceptions of threat and safety are identified as core elements of stressors [10, 22]. Continuous threat perception impairs hippocampal circuits, endocrine systems, and the ANS (Seeman et al.; Sapolsky; McEwen; Chrousos & Kino) [10, 22]. In safe contexts, the ventromedial prefrontal cortex (vmPFC) inhibits amygdala threat representations via reciprocal PFC–amygdala inhibition (Quirk & Beer; Milad et al.; Amat et al.; Schiller et al.; Delgado et al.) [10, 22]. A neuroimaging meta-analysis (Thayer et al., 2012) linked higher HRV to ventral mPFC activity associated with reduced threat perception [10, 11].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:**\n  Harmful stimuli induce physical or mental imbalance, triggering stress responses to maintain homeostasis [3, 17]. Homeostasis governs internal visceral regulation, whereas the stress response prioritizes external stimuli over internal visceral needs; stress occurs when physiological demands are no longer adequately met by the PNS [5]. Stasis, defined as a lack of endogenous variability in neurally mediated peripheral systems such as heart rate, indicates severe physiological distress, and low HRV reflects impaired homeostatic ANS regulation that reduces capacity to cope with internal and external stressors [5, 17]. Baroreceptor-heart rate reflexes maintain homeostatic autonomic balance, but stressors can inhibit or shift their set point [19]. Progression toward chronicity is framed via Selye’s exhaustion stage (loss of adaptation, resource depletion, susceptibility to disease or death) [18] and cited literature on allostatic load and continuous threat perception impairing hippocampal, endocrine, and autonomic systems [10, 22].\n\n- **1. Operational Definition:**\n  Stress is operationally framed through Selye’s definition (a response to change aimed at maintaining stability/homology against stimuli that disrupt mental and physical balance) and Hambly’s definition (a maladaptive state of SNS overactivation causing acute or chronic physical, psychological, and behavioral impairment) [17]. Perceptions of threat and safety are defined as common core elements of stressors [10].\n\n- **4. Phases / Temporal Progression:**\n  Temporal progression is modeled through Selye’s three-stage stress response [18]:\n  1. **Alarm reaction stage:** Acute reaction to a stressor via fight-or-flight and SNS activation [18].\n  2. **Resistance stage:** Adaptation to the stressor in which the PNS restores many physiological functions toward normal while blood glucose, cortisol, and adrenaline remain elevated despite a normal outward appearance [18].\n  3. **Exhaustion stage:** When a stressor persists beyond coping capacity, resources are exhausted, acquired adaptation/resistance is lost, and the organism becomes susceptible to disease or death [18].\n\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:**\n  The source addresses cognitive appraisal specifically in terms of **context-dependent threat and safety assessment** as core elements of stressors, mediated by prefrontal regions (PFC, mPFC, vmPFC) [6, 10, 16]. Cognitive biases, core beliefs, and rumination are not examined.\n\n- **10. Main Triggers:**\n  Both laboratory and real-world triggers are documented across the 21 studies in Table 3 and cited experiments [7, 8, 20]:\n  - **Laboratory paradigms:** Stroop Color Word Test / Stroop Word Color Conflict Test, mental tasks (MENSA test part 1), standardized computer work with added/removed mental stressors, simulated medical emergency scenarios, and orthostatic challenges [8, 20].\n  - **Real-world / naturalistic triggers:** Pre-examination periods (30–60 min before a university exam), lecturing to 200 students, workdays versus non-workdays, job strain and effort-reward imbalance, daily minor stressful events, and cumulative adverse life events/chronic stressors [8].\n\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - **Prefrontal Cortex (PFC, mPFC, vmPFC):** Involved in context-dependent appraisal of stressful situations and threat/safety assessment [6, 10, 16]. In safe contexts, the vmPFC inhibits threat representations in the amygdala [10].\n  - **Amygdala:** Mediates threat representations and exhibits reciprocal inhibition with the PFC [10].\n  - **Hippocampus:** Hippocampal circuits are impaired by continuous threat perception [10].\n  - **Hypothalamus & Brainstem:** The hypothalamus initiates HPA axis signaling and, together with the amygdala and mPFC, projects to brainstem baroreceptor reflex networks and autonomic regions [5, 19].\n  - **Locus Coeruleus:** Releases noradrenaline during the stress response [5].\n  - **Vagus Nerve:** Serves as the structural and functional link between the brain and heart, integrating a vmPFC–brainstem–peripheral axis that supports flexible ANS control [10].\n\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - **Acetylcholine:** Released by the vagus nerve; binds muscarinic receptors to increase \\\\(\\text{K}^+\\\\) conductance in cardiac pacemaker cells and is rapidly hydrolyzed by acetylcholinesterase at the SA node [21].\n  - **Epinephrine (Adrenaline) & Norepinephrine (Noradrenaline):** Released by sympathetic nerves and the locus coeruleus; activate \\\\(\\beta\\\\)-adrenergic receptors to trigger cAMP-mediated phosphorylation of membrane proteins [5, 21]. Adrenaline remains elevated during Selye’s resistance stage [18].\n  - **Corticotropin-Releasing Hormone (CRH):** Released from the hypothalamus to initiate the HPA axis endocrine cascade [5].\n  - **Cortisol:** Salivary cortisol is noted as a biological stress marker, and cortisol remains elevated during Selye’s resistance stage [17, 18].\n  - **Alpha-amylase & Blood Glucose:** Alpha-amylase is noted as a biological stress marker (and measured in Filaire et al., 2010), while blood glucose remains elevated during Selye’s resistance stage [17, 18, 23].\n\n- **14. Systemic Physiological Responses:**\n  - **Autonomic / HRV:** Stress typically induces vagal withdrawal (low PNS activity) and/or SNS activation, reflected by decreased HF power, increased LF power, increased LF/HF ratio, decreased RMSSD, pNN50, SDNN, and ULF, increased HR (decreased RR intervals), and increased RR regularity/predictability with reduced complexity [6-8, 21].\n  - **Cardiovascular:** SNS activation increases ventricular contractility (up to double) and SA node excitation frequency, conduction velocity, and excitability (up to triple HR) [21]. Stress also increases arterial blood pressure, shifts baroreceptor reflex set points, and—when dysregulated—contributes to coronary artery disease and ventricular arrhythmias [8, 19, 21].\n  - **Respiratory:** Respiration modulates heart rate via RSA (acceleration on inhalation, deceleration on exhalation) through thoracic pressure effects on baroreceptors, volume receptors, and vagal outflow; breathing patterns directly influence HRV [9, 24].\n\n- **15. Stress Axes Activation (HPA & SAM):**\n  The HPA axis and SNS are the two primary, highly coordinated pathways mediating psychological stress [5]. Acutely, PNS withdrawal permits sympathetic fight-or-flight activation and locus coeruleus noradrenaline release alongside hypothalamic CRH release [5]. The PNS counter-regulates both the SNS and HPA axis [5]. Under prolonged stress (Selye’s resistance stage), the PNS restores many baseline functions while glucose, cortisol, and adrenaline remain elevated, until chronic overload leads to the exhaustion stage and loss of adaptation [18].\n\n- **18. Subtle or Latent Signs:**\n  Low resting HRV and diminished parasympathetic tone serve as latent markers of impaired autonomic regulation and heightened vulnerability to future stress [5, 7, 17]. Additionally, during Selye’s resistance stage, an organism’s outward appearance may appear normal while blood glucose, cortisol, and adrenaline remain elevated [18].\n\n- **19. Protective & Regulation Strategies:**\n  The source highlights endogenous physiological and neural buffering mechanisms: PNS inhibition of the SNS and HPA axis [5], and vmPFC-mediated inhibition of subcortical/amygdala threat circuits (including experimental/pharmacological vmPFC modulation noted in cited studies) [10]. Physical activity/endurance training is also cited as a modifiable lifestyle factor influencing HRV [21, 24, 25]. Psychological or behavioral regulation techniques (e.g., mindfulness, breathing protocols, social support) are not investigated.\n\n- **20. Integrative Psychophysiological Loop:**\n  Context-dependent appraisal of threat and safety in the vmPFC/mPFC governs top-down inhibition of amygdala threat circuits and projects to brainstem autonomic centers [10, 19]. When threat perception persists continuously, it disrupts hippocampal, endocrine (HPA), and autonomic regulation [10]. Resulting PNS withdrawal and SNS hyperactivation lower HRV (reducing HF and increasing LF/LF-HF), reflecting diminished flexible autonomic control and increasing vulnerability to future stressors [5, 7, 10, 17].\n\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - **Investigated Biomarkers:** HRV time-domain (SDNN, RMSSD, pNN50, NN50, TINN, SD1) and frequency-domain (HF, LF, LF/HF, VLF, ULF, TP) indices, HR/RR interval, blood pressure, salivary cortisol, and alpha-amylase [8, 13-15, 17].\n  - **Descriptive Associations:** Reduced HRV is associated with psychological and occupational stress, trait/state anxiety, negative affect, adverse life events, coronary artery disease, ventricular arrhythmias, obesity, and metabolic syndrome [8, 21, 24]. The authors emphasize that HRV reflects heart activity and overall autonomic health rather than specific mental illnesses or disease states [16, 24].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Lack of Conceptual and Measurement Standards:** There is no consensus on the definition of stress, no comprehensive framework for organism-environment adaptation, and no universally recognized standard for stress evaluation [3, 17].\n2. **Study Heterogeneity and Inconsistent Findings:** Reviewed studies varied widely in stress-induction methods (laboratory tasks vs. subjective reports) and HRV recording durations (short-term 5-min vs. 24-hour continuous), with inconsistent statistical significance across individual HRV variables [7].\n3. **Non-Specificity in Psychiatric Populations:** Because psychiatric illnesses have numerous causes and symptoms, consistent biological measurements are difficult to obtain; HRV reflects overall autonomic health rather than specific mental illnesses [16, 24].\n4. **Confounding Factors:** HRV is sensitive to numerous confounders that complicate interpretation, including stress duration, individual coping ability, physiological factors (breathing, circadian rhythms, posture), non-modifiable factors (age, sex, genetics), modifiable lifestyle factors (obesity, metabolic syndrome, physical activity, smoking, alcohol consumption), and medications (anticholinergics, stimulants, beta-blockers) [24].\n\n---\n\n### E. Items Not Covered in This Source\n`2, 3, 6, 7, 8, 9, 11, 16, 17`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Fear\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "a173c533-d91e-4060-9fa2-03fe383ca461",
+  "sources_used": [
+    "99c01b2e-944a-4d99-89cd-693b46d3dd31"
+  ],
+  "citations": {
+    "1": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "2": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "3": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "4": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "5": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "6": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "7": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "8": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "9": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "10": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "11": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "12": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "13": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "14": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "15": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "16": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "17": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "18": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "19": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "20": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "21": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "22": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "23": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "24": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+    "25": "99c01b2e-944a-4d99-89cd-693b46d3dd31"
+  },
+  "references": [
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 1,
+      "chunk_id": "0487e8d8-63c1-476d-aaeb-1f8c13398e13",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Psychiatry Investig . 2018 Feb 28;15(3):235–245. doi: 10.30773/pi.2017.08.17 Search in PMC Search in PubMed View in NLM Catalog Add to search Stress and Heart Rate Variability: A Meta-Analysis and Review of the Literature Hye-Geum Kim Hye-Geum Kim 1 Department of Psychiatry, College of Medicine, Yeungnam University, Daegu, Republic of Korea Find articles by Hye-Geum Kim 1 , Eun-Jin Cheon Eun-Jin Cheon 2 Department of Pediatrics, College of Medicine, Yeungnam University, Daegu, Republic of Korea"
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 2,
+      "chunk_id": "7c152058-17b5-4f32-ab49-230c008c9e2e",
+      "cited_text": "Find articles by Eun-Jin Cheon 2 , Dai-Seg Bai Dai-Seg Bai 3 Division of Clinical Psychology, Department of Psychiatry, Yeungnam University Medical Center, Daegu, Republic of Korea Find articles by Dai-Seg Bai 3 , Young Hwan Lee Young Hwan Lee 2 Department of Pediatrics, College of Medicine, Yeungnam University, Daegu, Republic of Korea Find articles by Young Hwan Lee 2, ✉, * , Bon-Hoon Koo Bon-Hoon Koo 1 Department of Psychiatry, College of Medicine, Yeungnam University, Daegu, Republic of Korea Find articles by Bon-Hoon Koo 1, ✉, *"
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 3,
+      "chunk_id": "97031f5c-e8fc-410f-a421-053e60f9d4df",
+      "cited_text": "PMC Copyright notice PMCID: PMC5900369 PMID: 29486547 Abstract Objective Physical or mental imbalance caused by harmful stimuli can induce stress to maintain homeostasis. During chronic stress, the sympathetic nervous system is hyperactivated, causing physical, psychological, and behavioral abnormalities. At present, there is no accepted standard for stress evaluation. This review aimed to survey studies providing a rationale for selecting heart rate variability (HRV) as a psychological stress indicator."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 4,
+      "chunk_id": "44d1015b-69cf-467f-b740-cfe08bea3e4c",
+      "cited_text": "Methods The Web of Science ® (WoS), National Library of Medicine (PubMed), and Google Scholar databases were searched for articles published from 2007 to 2017 pertaining to psychosocial stress and HRV. The following combination of terms was used for each database search: 1) WOS, “[Title (TI)=(stress) AND TI=('Heart rate' OR 'Heart Rate Variability' OR 'HRV' OR 'Cardiac Vagal Control' OR 'Cardiac Vagal Tone' OR 'Autonomic Nervous System' OR 'Cardio-Vascular Reactivity')]”; 2) PubMed, “stress (Title) AND ['HRV' (Title/Abstract) OR 'Heart Rate Variability' (Title/Abstract)]”; and 3) Google Scholar, “allintitle: stress AND ('Heart Rate Variability' OR 'HRV').” The inclusion criteria were that each study involving human participants, used HRV as an objective measure of psychological stress, and measured HRV reactivity by evaluating any HRV variables calculated using frequency-based or time-based measures. Secondary references and other literature providing theoretical evidence for selecting HRV as a stress indicator or the role of the ANS in psychological stress and heart rate were also included in the study. Each of the database searches yielded 107 studies matching the inclusion criteria. Subsequently, we excluded studies that did not concur with the purpose of the literature review (e.g., studies assuming HRV is an objective measure of psychological stress and using it as a dependent variable). Ultimately, 37 studies meeting our criteria were selected for this review ( Figure 1 )."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 5,
+      "chunk_id": "88e573b4-5539-4ca7-b352-312f259be9e5",
+      "cited_text": "Figure 1. Open in a new tab Flow chart of study selection in the meta-analysis. HRV: heart rate variability. Results Autonomic regulation of psychological stress conditions The two main pathways by which psychological stress affects the body are the hypothalamic-pituitary-adrenal (HPA) axis and sympathetic nervous system (SNS) [ 7 ]. The ANS and HPA axis are highly coordinated and interconnected [ 8 ]. The ANS quickly promotes physiological changes through the SNS and parasympathetic nervous system (PNS). The PNS promotes the sympathetic response to stress, commonly referred to as a fight or flight response, by withdrawing the inhibitory effect [ 9 ]. A series of changes follows, including the release of noradrenaline from the locus coeruleus [ 10 ]. During the stress response, the HPA axis triggers a series of endocrine changes, beginning with the release of corticotropin releasing hormone from the hypothalamus [ 8 , 11 ]. Specifically, the PNS plays an important role in alleviating the stress response of individuals by inhibiting or inhibiting the SNS and HPA axis [ 8 ]. Stress is associated with variations in autonomic activity that disrupt homeostatic processes [ 9 ]. The ANS responds to the needs of the internal viscera as well as external stimuli. Homeostasis is associated with the regulation of internal viscera, whereas the stress response prioritizes external stimuli over internal needs. Thus, stress occurs when an organism's physiological demands are no longer adequately fulfilled by the PNS. Consequently, the measurement of parasympathetic tone may serve as an index of stress and stress vulnerability. Moreover, stasis, which is a lack of endogenous variability in neurally mediated peripheral systems (e.g., heart rate), is a sign of severe physiological distress [ 9 ]."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 6,
+      "chunk_id": "4f8746d6-74b1-4780-967b-46af2dd8c501",
+      "cited_text": "Methods Term searches in the Web of Science ® , National Library of Medicine (PubMed), and Google Scholar databases yielded 37 publications meeting our criteria. The inclusion criteria were involvement of human participants, HRV as an objective psychological stress measure, and measured HRV reactivity. Results In most studies, HRV variables changed in response to stress induced by various methods. The most frequently reported factor associated with variation in HRV variables was low parasympathetic activity, which is characterized by a decrease in the high-frequency band and an increase in the low-frequency band. Neuroimaging studies suggested that HRV may be linked to cortical regions (e.g., the ventromedial prefrontal cortex) that are involved in stressful situation appraisal."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 7,
+      "chunk_id": "93e202b7-a049-4560-b333-431e39f1a190",
+      "cited_text": "Open in a new tab VLF: very low frequency band, LF: low-frequency band, HF: high-frequency band, ULF: ultra low frequency band Studies of HRV reactivity to psychological stressors in healthy human participants Sloan et al. [ 35 ] analyzed 24-h electrocardiographic recordings from 33 healthy participants to examine the association between the RR interval, HRV responses, and periodic diary entries measuring physical position, negative affect, and time of day. As expected, their results showed that increases in stress were associated with decreases in the RR interval. Moreover, psychological stress was significantly associated with an increase in the LF/HF ratio, suggesting increased SNS activity during stressful periods of the day [ 35 ]. Using a questionnaire survey and short-term HRV recordings of 223 healthy male white-collar workers, Kageyama et al. [ 36 ] investigated the relationship between the number of job stressors, self-reported sleep quality, and daytime autonomic activities. They found no correlation between the HRV parameters and five job stressor scores [ 36 ]. However, subsequent studies have reported that some HRV indicators reflect psychological stress. Studies of healthy human individuals that examined HRV variation associated with psychologically stressful situations are summarized in Table 3 . There was heterogeneity among the studies concerning the type of stress-eliciting task used and HRV reactivity (i.e., laboratory environment task or subjective stress reports). Moreover, the HRV reactivity studies were either short-term (5 min) or continuous 24-h studies. In most studies, HRV variables changed in response to stress induced by various methods. However, the presence of significant variation in HRV variables was inconsistent. The most frequently reported factor associated with variation in HRV variables was low parasympathetic activity, which is characterized by a decrease in the HF and an increase in the LF. Dimitriev et al. [ 37 ] recently reported that mental stress leads to an increase in predictability, RR interval regularity, and reduced complexity. This reflects a change toward more stable and periodic HR behavior under stress. Reduced HRV and inhibited parasympathetic activation increase vulnerability to future stress."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 8,
+      "chunk_id": "f3befc32-8c2b-41bf-a187-04a818f07a42",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 9,
+        "rows": [
+          [
+            "Authors",
+            "Year",
+            "N",
+            "Age (mean±SD, range)",
+            "Stress evaluation",
+            "HRV measures",
+            "",
+            "Major findings",
+            "Significantly changed HRV measures"
+          ],
+          [
+            "Kageyama et al. [",
+            "1998",
+            "223",
+            "30.8±5.4 (21-42)",
+            "Questionnaire survey (perceived job stressors)",
+            "Short-term",
+            "",
+            "None of the HRV parameters were correlated to any of five job stressor scores.",
+            "None"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "HF, LF, LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Kaegi et al. [",
+            "1999",
+            "17",
+            "Medical residents",
+            "Scenario simulating a medical emergency",
+            "24 hr continious",
+            "",
+            "HR significantly increased during mental stress.",
+            "HR, LF, HF, LF/HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "HR, LF, HF, LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Delaney et al. [",
+            "2000",
+            "30 (14M, 16F)",
+            "34.4±8.7 (18-56) in male",
+            "Stroop Word Color Conflict Test (to produce psychological strain)",
+            "Short-term",
+            "",
+            "Simple, cost-effective method of analysing HRV is suitable for detection of shortterm changes in sympathovagal balance.",
+            "HR, pNN50, TP, LF, HF, LFnu, HFnu, LF/HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "30.9±3.9 (25-36) in female",
+            "^^",
+            "",
+            "HR, pNN50, TP, VLF, LF, HF, LFnu, HFnu, LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Vrijkotte et al. [",
+            "2000",
+            "109",
+            "47.2± 5.3 (35-55)",
+            "Monitored HRV on 2 workdays and 1 nonworkday",
+            "24 hr continious",
+            "",
+            "The detrimental effects of work stress are partly mediated by increased HRV to a stressful workday, and lower vagal tone.",
+            "HR, RMSSD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "HR, RMSSD",
+            "^^",
+            "^^"
+          ],
+          [
+            "Dishman et al. [",
+            "2000",
+            "92 (52M40F)",
+            "",
+            "Self-ratings of trait anxiety and perceived emotional stress",
+            "Short-term",
+            "",
+            "This indicates a lower cardiac vagal component of HRV among men and women who perceived more stress.",
+            "HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "LF, HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Lucini et al. [",
+            "2002",
+            "30",
+            "22±1",
+            "30 to 60 minutes before an university examination",
+            "Short-term",
+            "",
+            "Mild real-life stress increases arterial pressure and impairs cardiovascular homeostasis.",
+            "RR, LF, HF, HFnu, LF/HF,"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "RR, RR variance, LFnu, HFnu, LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Hjortskov et al. [",
+            "2004",
+            "12 female",
+            "23.7±4.8",
+            "Computer-work-related mental stressors (either added to or removed from a standardized computer work session in the laboratory)",
+            "Short-term",
+            "",
+            "Reduction in the HF and an increase in the LF/HF were observed in the stress situation compared to the control session.",
+            "HF, LF/HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "LF, HF, LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Kang et al. [",
+            "2004",
+            "169 male",
+            "Aged over 40",
+            "Job Contect Questionnaire",
+            "Short-term",
+            "",
+            "SDNN was significantly lower in the high strain group than in the low strain group. However, they could not find a significant association in LF/HF ratio.",
+            "SDNN"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "SDNN, RMSSD, LF, HF, VLF, LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Hintsanen et al. [",
+            "2007",
+            "406M, 457F",
+            "Mean age 32.3",
+            "Effort-reward imbalance (ERI) questionnaire",
+            "Short-term",
+            "",
+            "Higher effort-reward imbalance was associated with lower HRV, and lower reward was associated with higher HR among women, not men.",
+            "HR, RMSSD, pNN50"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "HR, RMSSD, pNN, HF, LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Orsila et al. [",
+            "2008",
+            "30 (15M, 15F)",
+            "40±8.8 (24-62)",
+            "Perceived mental stress during the workday",
+            "Wristop continious",
+            "",
+            "Highest correlation between perceived mental stress with the differences between the values of TINN and the RMSSD obtained in the morning and during the workday.",
+            "TINN, RMSSD, SD1"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "MeanHR, MeanRR, RMSSD, TINN, LF, HF, LF/HF, SD1, SD2",
+            "^^",
+            "^^"
+          ],
+          [
+            "Chandola et al. [",
+            "2008",
+            "10, 308 (3413M, 6895F)",
+            "Range 35-55",
+            "Job-strain questionnaire (Self-reported work stress)",
+            "Short-term",
+            "",
+            "There was an association between work stress and low HRV for participants at all ages.",
+            "LF. HF, SDNN"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "RR, LF, HF, SDNN,",
+            "^^",
+            "^^"
+          ],
+          [
+            "Filaire et al. [",
+            "2010",
+            "52 (26M, 26F)",
+            "46.2±5.8 in male, 37.2±3.0 in female",
+            "State-trait anxiety inventory The perceived stress scale (before and after the lecture)",
+            "Short-term",
+            "",
+            "A reduction in the HF and HFnu component of HRV and an increase in the LH/HF ratio were observed at the end of the lecture.",
+            "HR, pNN50, RMSSD, HF, HFnu, LF/HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "HR, pNN50, SDNN, PMSSD, TP, LF, LFnu, HF, HFnu, LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Lampert et al. [",
+            "2011",
+            "163",
+            "Mean age 30",
+            "Cumulative stress/ adversity checklist",
+            "24 hr continious",
+            "",
+            "The odds of having low ULF for those in the higher total stress, chronic stressors, and adverse life events groups were 2.2, 1.9, and 2.1 respectively.",
+            "ULF, VLF, LF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "ULF, VLF, LF, HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Taelman et al. [",
+            "2011",
+            "28",
+            "22±1.96 (19-26)",
+            "Mental task (part 1 of the home version of the MENS A test)",
+            "Short-term",
+            "",
+            "HRV is sensitive to any change in mental or physical state. They were able to distinguish between rest, physical and mental condition by combining different H RVchar acteristics.",
+            "HF, LF, LF/HF, fHF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "HF, LF, LF/HF, fHF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Uusitalo et al. [",
+            "2011",
+            "19 (1M, 18F)",
+            "Mean age 42 (24-57)",
+            "Effort-reward imbalance (ERI) questionnaire",
+            "36 hr continious",
+            "",
+            "Daytime HRV correlated significantly and negatively with daytime stress feelings on both days.",
+            "RMSDD, LF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "RMSDD, HF, LF,",
+            "^^",
+            "^^"
+          ],
+          [
+            "Clays et al. [",
+            "2011",
+            "653 male",
+            "Range 40-55",
+            "Job Stress Questionnaire (JSQ)",
+            "24 hr continious",
+            "",
+            "The work stressor index was significantly associated with lower pNN50, lower HF power and a higher ratio of LF/HF power.",
+            "HR, pNN50, HF LF/HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "HR, pNN50, SDNN, LF, HF LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Michels et al. [",
+            "2013",
+            "334 (51.2% boys)",
+            "Range 5-10",
+            "Self-reported chronic stress aspects (events, emotions and problems)",
+            "Short-term",
+            "",
+            "Low HRV (lower parasympathetic activity) might serve as stress indicator in children.",
+            "RMSSD, LF/HF, HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "RMSSD, pNN50, LF, HF, LFnu, HFnu LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Vargas-Luna et al. [",
+            "2013",
+            "57 female",
+            "48.19±5.98 (40-60)",
+            "Stroop test, 3 min",
+            "Short-term",
+            "",
+            "HRV gives a fast reaction to the psychological stress.",
+            "LF, HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "LF, HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Endukuru et al. [",
+            "2016",
+            "50",
+            "28.52±0.71",
+            "Stroop Color Word Test",
+            "Short-term",
+            "",
+            "All the components of HRV were sensitive to stress in all the healthy individuals.",
+            "HR, RR interval, BP, SDNN, RMSSD, LF, HF, LF/HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "Mean HR, Mean RR, SDNN, RMSSD, NN50, PNN50, TP, LFnu, HFnu, LF, HF, LF/HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Sin et al. [",
+            "2016",
+            "909",
+            "Range 35–85",
+            "Telephone interviews (reported negative affect and minor stressful events)",
+            "Short-term",
+            "",
+            "Stressor frequency was unrelated to HRV. But individuals with more pronounced affective reactivity to stressors also had lower levels of all three HRV indices",
+            "SDNN, RMSSD, HF"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "SDNN, RMSSD, HF",
+            "^^",
+            "^^"
+          ],
+          [
+            "Punita et al. [",
+            "2016",
+            "150 (72M, 78F)",
+            "Medical students",
+            "The medical students' stress questionnaire",
+            "Short-term",
+            "",
+            "All the frequency domain indices were reduced with increase in the intensity of stress except for LFnu, which significantly increased.",
+            "TP, LF, HF, HFnu, LF/HF, RR, SDNN, RMSSD, NN50, pNN50"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "",
+            "TP, LF, HF, LFnu, HFnu, LF/HF, RR, SDNN, RMSSD, NN50, pNN50",
+            "^^",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 9,
+      "chunk_id": "560a906f-1d04-4fb8-91e7-297831598381",
+      "cited_text": "Theoretical significance of heart rate variability Long before the modern technology of HRV was invented, physicians recognized the potential importance of heart rhythms. In 1847, Ludwig was able to observe a quickening of pulse rate with inhalation and a slowing with exhalation in the dog [ 26 ]. This was the first report of respiratory sinus arrhythmia (RSA). Moreover, in 1868, Donders examined the relationship between respiration, HR, and the vagus nerve [ 27 ]. In 1920, Bainbridge explained RSA in terms of alterations in baroreceptor and volume receptor responses associated with respiratory alterations in thoracic pressure [ 28 ]. Moreover, in 1915, the studies of Eppinger and Hess focused on clinical issues related to putative abnormalities in autonomic functions. They focused on the potential role of the ANS in atypical physiological responses and clinical disorders. Their studies also emphasized the activity of the vagus nerve, which may allow pharmacological manipulations and potential treatments [ 29 ]. In 1967, Wolf viewed HRV as reflecting brain-vagal-heart communication [ 30 ]. Wolf provided an important connection between clinical research and psychophysiology. After that, HRV was treated as a descriptive variable without being attributed to any specific physiological state. At present, understanding of HRV interpretation is increasing, and we are also aware of the interaction between HRV's underlying physiological mechanisms and behavioral processes [ 29 ]."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 10,
+      "chunk_id": "1fa4975a-06e2-4d0f-8224-6b4999388fae",
+      "cited_text": "Neurobiological evidence of HRV as a stress measurement Many of the studies examined were consistent with Claude Bernarde's (1865) finding that the vagus nerve serves as a structural and functional link between the brain and the heart. His work was among the earliest to systematically investigate the connections between the brain and the heart [ 38 ]. Perceptions of threat and safety are common core elements of “stressors.” Continuous perception of threats is harmful to the human body and affects the regulation of hippocampal circuits, endocrine systems, ANS, and others [ 39 - 42 ]. If an organism is to avoid a chronic state of threat, it is essential to determine whether threat assessment is appropriate depending on the context. The prefrontal cortex (PFC) and medial PFC (mPFC), in particular, appear to be important in this appraisal process [ 3 , 38 ]. In safe contexts, threat representations in the amygdala would be inhibited by the ventromedial PFC (vmPFC). A manipulation of the vmPFC, such as pharmacological intervention, can help to inhibit subcortical threat circuits and reduce stress responses [ 43 - 46 ]. Studies have shown reciprocal inhibition of the PFC and amygdala [ 47 - 49 ]. The aim of this study was to investigate the relationship between HRV and neurogenic rhythms. These inhibitory prefrontal processes can be assessed using measures of vagal function, such as HRV. A meta-analysis of HRV neuroimaging studies found a link between HRV and brain regions (e.g., the ventral aspect of the mPFC) associated with reduced threat perception [ 3 ]. HRV can measure the degree of functional integration of the axes connecting vmPFC, brainstem and peripheral anatomy and can represent the degree to which it provides flexible control over ANS."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 11,
+      "chunk_id": "7dc998ec-42bb-4ec6-9b49-659d8dcfbdcf",
+      "cited_text": "Acknowledgments This work was supported by the National Research Foundation of Korea (NRF) grant funded by the Korean government (MSIP: Ministry of Science, ICT, and Future Planning) (No. 216C000671). REFERENCES Selye H. The Stress of Life. New York: McGraw-Hill; 1956. [ Google Scholar ] Campkin M. Stress management in primary care. Fam Pract. 2000;17:98–99. [ Google Scholar ] Thayer JF, Ahs F, Fredrikson M, Sollers JJ, Wager TD. A meta-analysis of heart rate variability and neuroimaging studies: implications for heart rate variability as a marker of stress and health. Neurosci Biobehav Rev. 2012;36:747–756. doi: 10.1016/j.neubiorev.2011.11.009. [ DOI ] [ PubMed ] [ Google Scholar ] Malik M, Camm AJ. Heart Rate Variability. Armonk, NY: Futura Pub. Co; 1995. [ Google Scholar ] Rajendra Acharya U, Paul Joseph K, Kannathal N, Lim CM, Suri JS. Heart rate variability: a review. Med Biol Eng Comput. 2006;44:1031–1051. doi: 10.1007/s11517-006-0119-0. [ DOI ] [ PubMed ] [ Google Scholar ] Sztajzel J. Heart rate variability: a noninvasive electrocardiographic method to measure the autonomic nervous system. Swiss Med Wkly. 2004;134:514–522. doi: 10.4414/smw.2004.10321. [ DOI ] [ PubMed ] [ Google Scholar ] Marques AH, Silverman MN, Sternberg EM. Evaluation of stress systems by applying noninvasive methodologies: measurements of neuroimmune biomarkers in the sweat, heart rate variability and salivary cortisol. Neuroimmunomodulation. 2010;17:205–208. doi: 10.1159/000258725. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rotenberg S, McGrath JJ. Inter-relation between autonomic and HPA axis activity in children and adolescents. Biol Psychol. 2016;117:16–25. doi: 10.1016/j.biopsycho.2016.01.015. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Porges SW. Cardiac vagal tone: a physiological index of stress. Neurosci Biobehav Rev. 1995;19:225–233. doi: 10.1016/0149-7634(94)00066-a. [ DOI ] [ PubMed ] [ Google Scholar ] Curtis AL, Lechner SM, Pavcovich LA, Valentino RJ. Activation of the locus coeruleus noradrenergic system by intracoerulear microinfusion of corticotropin-releasing factor: effects on discharge rate, cortical norepinephrine levels and cortical electroencephalographic activity. J Pharmacol Exp Ther. 1997;281:163–172. [ PubMed ] [ Google Scholar ] Egliston KA, McMahon C, Austin MP. Stress in pregnancy and infant HPA axis function: conceptual and methodological issues relating to the use of salivary cortisol as an outcome measure. Psychoneuroendocrinology. 2007;32:1–13. doi: 10.1016/j.psyneuen.2006.10.003. [ DOI ] [ PubMed ] [ Google Scholar ] Berntson GG, Cacioppo JT. Heart Rate Variability: Stress and Psychiatric Conditions. In: Malik M, Camm J, editors. Dynamic Electrocardiography: Blackwell Publishing. 2007. pp. 57–64. [ Google Scholar ] Berntson GG, Cacioppo JT, Binkley PF, Uchino BN, Quigley KS, Fieldstone A. Autonomic cardiac control. III. Psychological stress and cardiac response in autonomic space as revealed by pharmacological blockades. Psychophysiology. 1994;31:599–608. doi: 10.1111/j.1469-8986.1994.tb02352.x. [ DOI ] [ PubMed ] [ Google Scholar ] Ditto B, France C. Carotid baroreflex sensitivity at rest and during psychological stress in offspring of hypertensives and non-twin sibling pairs. Psychosom Med. 1990;52:610–620. doi: 10.1097/00006842-199011000-00002. [ DOI ] [ PubMed ] [ Google Scholar ] Heart rate variability: standards of measurement, physiological interpretation and clinical use. Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology. Circulation. 1996;93:1043–1065. [ PubMed ] [ Google Scholar ] Osterrieder W, Noma A, Trautwein W. On the kinetics of the potassium channel activated by acetylcholine in the S-A node of the rabbit heart. Pflügers Archiv. 1980;386:101–109. doi: 10.1007/BF00584196. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 12,
+      "chunk_id": "9d4696e6-b180-421d-8d37-3f3594933e7a",
+      "cited_text": "Noma A, Trautwein W. Relaxation of the ACh-induced potassium current in the rabbit sinoatrial node cell. Pflugers Arch. 1978;377:193–200. doi: 10.1007/BF00584272. [ DOI ] [ PubMed ] [ Google Scholar ] Brown HF, DiFrancesco D, Noble SJ. How does adrenaline accelerate the heart? Nature. 1979;280:235–236. doi: 10.1038/280235a0. [ DOI ] [ PubMed ] [ Google Scholar ] Akselrod S, Gordon D, Madwed JB, Snidman NC, Shannon DC, Cohen RJ. Hemodynamic regulation: investigation by spectral analysis. Am J Physiol. 1985;249:H867–H875. doi: 10.1152/ajpheart.1985.249.4.H867. [ DOI ] [ PubMed ] [ Google Scholar ] Levy MN. Sympathetic-parasympathetic interactions in the heart. Circ Res. 1971;29:437–445. doi: 10.1161/01.res.29.5.437. [ DOI ] [ PubMed ] [ Google Scholar ] Kjellgren O, Gomes JA. Heart rate variability and baroreflex sensitivity in myocardial infarction. Am Heart J. 1993;125:204–215. doi: 10.1016/0002-8703(93)90076-l. [ DOI ] [ PubMed ] [ Google Scholar ] Caruana-Montaldo B, Gleeson K, Zwillich CW. The control of breathing in clinical practice. Chest. 2000;117:205–225. doi: 10.1378/chest.117.1.205. [ DOI ] [ PubMed ] [ Google Scholar ] Tian K, Qin J, Huang L, Long M, Wu J, Yu S, et al. [The effect of aerobic and anaerobic endurance training on the regulating function of autonomic nervous system and its significance] Sheng Wu Yi Xue Gong Cheng Xue Za Zhi. 2006;23:1020–1023. [ PubMed ] [ Google Scholar ] Aubert AE, Seps B, Beckers F. Heart rate variability in athletes. Sports Med. 2003;33:889–919. doi: 10.2165/00007256-200333120-00003. [ DOI ] [ PubMed ] [ Google Scholar ] Vanderlei LC, Pastre CM, Hoshi RA, Carvalho TD, Godoy MF. Basic notions of heart rate variability and its clinical applicability. Rev Bras Cir Cardiovasc. 2009;24:205–217. doi: 10.1590/s0102-76382009000200018. [ DOI ] [ PubMed ] [ Google Scholar ] Ludwig C. Beitrage zur Kenntniss des Einflusses der Respriations bewegungen auf den Blutlauf im Aortensysteme. Arch Anat Physiol. 1847;13:242–3027. [ Google Scholar ] Donder FC. Zur Physiologies des Nervus vagus. Pfluegers Arch Ges Physiol. 1868;1:331–361. [ Google Scholar ] Bainbridge FA. The relation between respiration and the pulse-rate. J Physiol. 1920;54:192–202. doi: 10.1113/jphysiol.1920.sp001918. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Berntson GG, Bigger JT, Jr, Eckberg DL, Grossman P, Kaufmann PG, Malik M, et al. Heart rate variability: origins, methods, and interpretive caveats. Psychophysiology. 1997;34:623–648. doi: 10.1111/j.1469-8986.1997.tb02140.x. [ DOI ] [ PubMed ] [ Google Scholar ] Wolf S. The end of the rope: the role of the brain in cardiac death. Can Med Assoc J. 1967;97:1022–1025. [ PMC free article ] [ PubMed ] [ Google Scholar ] Kleiger RE, Stein PK, Bosner MS, Rottman JN. Time domain measurements of heart rate variability. Cardiol Clin. 1992;10:487–498. [ PubMed ] [ Google Scholar ] Hnatkova K, Copie X, Staunton A, Malik M. Numeric processing of Lorenz plots of R-R intervals from long-term ECGs. Comparison with time-domain measures of heart rate variability for risk stratification after myocardial infarction. J Electrocardiol. 1995;28(Suppl):74–80. doi: 10.1016/s0022-0736(95)80020-4. [ DOI ] [ PubMed ] [ Google Scholar ] Ori Z, Monir G, Weiss J, Sayhouni X, Singer DH. Heart rate variability. Frequency domain analysis. Cardiol Clin. 1992;10:499–537. [ PubMed ] [ Google Scholar ] Malliani A, Pagani M, Lombardi F, Cerutti S. Cardiovascular neural regulation explored in the frequency domain. Circulation. 1991;84:482–492. doi: 10.1161/01.cir.84.2.482. [ DOI ] [ PubMed ] [ Google Scholar ] Sloan RP, Shapiro PA, Bagiella E, Boni SM, Paik M, Bigger JT, Jr, et al. Effect of mental stress throughout the day on cardiac autonomic control. Biol Psychol. 1994;37:89–99. doi: 10.1016/0301-0511(94)90024-8. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 13,
+      "chunk_id": "bfe84d89-94a0-4a1d-bb24-6e1976c133ec",
+      "cited_text": "HRV variables are summarized in Tables 1 and 2 [ 15 ]. In 1996, the Task Force of the European Society of Cardiology (ESC) and the North American Society of Pacing and Electrophysiology (NASPE) defined and established standards for the measurement, physiological interpretation, and clinical use of HRV. Time-domain and frequency-domain indices and geometric measures are standard clinical parameters [ 15 ]. Time-domain analysis measures variation in HR over time or the intervals between successive normal cardiac cycles. Time-domain analysis of recording data involves simple calculations of mean normal-to-normal (NN) intervals and the variance between NN intervals. One of the simplest time-domain analysis variables is the standard deviation of the NN interval (SDNN; i.e., the standard deviation of NN). When HRV is large and irregular, the SDNN value increases. Therefore, SDNN is an index of physiological resilience against stress. In contrast to SDNN, which is computed directly from the NN interval, the root mean square of the successive differences (RMSSD), number of interval differences of successive NN intervals greater than 50 ms (NN50), and proportion derived by dividing NN50 by the total number of NN intervals (pNN50) are derived from the difference between adjacent NN intervals. These variables are impacted by the PNS, as they reflect beat-to-beat changes [ 31 , 32 ]. Power Spectral Density (PSD) analysis of the frequency domain provides information about how power is distributed (i.e., the variance) as a function of frequency, which allows autonomic balance to be quantified at any given time. By using PSD analysis to understand HRV, we can distinguish between the activity of the SNS and PNS. Frequency-domain analysis is preferred for short-term measurements (i.e., 5 min). PSD analysis allows the intensity of the HRV spectral components [i.e., the high-frequency band (HF), low-frequency band (LF), and very low frequency band (VLF)] to be determined. Different HRV spectral components are associated with either the sympathetic or parasympathetic branches of the ANS. The HF is a measure of PNS activity, as it reflects the activity of the vagus nerve, whereas LF reflects the activity of the SNS [ 33 , 34 ]."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 14,
+      "chunk_id": "fb60876a-111c-4f6c-a4f5-8dbda9ee1b64",
+      "cited_text": "Table 1. Heart rate variability (HRV) time-domain measures [ 15 ] <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Variable",
+            "Units",
+            "Description"
+          ],
+          [
+            "Statistical measures",
+            "",
+            ""
+          ],
+          [
+            "SDNN",
+            "ms",
+            "Standard deviation of all NN intervals"
+          ],
+          [
+            "SDANN",
+            "ms",
+            "Standard deviation of the averages of NN intervals in all 5-minute segments of the entire recording"
+          ],
+          [
+            "RMSSD",
+            "ms",
+            "The square root of the mean of the sum of the squares of differences between adjacent NN intervals"
+          ],
+          [
+            "SDNN index",
+            "ms",
+            "Mean of the standard deviations of all NN intervals for all 5-minute segments of the entire recording"
+          ],
+          [
+            "SDSD",
+            "ms",
+            "Standard deviation of differences between adjacent NN intervals"
+          ],
+          [
+            "NN50 count",
+            "",
+            "Number of pairs of adjacent NN intervals differing by more than 50 ms in the entire recording; three variants are possible counting all such NN intervals pairs or only pairs in which the first or the second interval is longer"
+          ],
+          [
+            "pNN50",
+            "%",
+            "NN50 count divided by the total number of all NN intervals"
+          ],
+          [
+            "Geometric measures",
+            "",
+            ""
+          ],
+          [
+            "HRV triangular index",
+            "",
+            "Total number of all NN intervals divided by the height of the histogram of all NN intervals measured on a discrete scale with bins of 7.8125 ms (1/128 seconds)"
+          ],
+          [
+            "TINN",
+            "ms",
+            "Baseline width of the minimum square difference triangular interpolation of the highest peak of the histogram of all NN intervals"
+          ],
+          [
+            "Differential index",
+            "ms",
+            "Difference between the widths of the histogram of differences between adjacent NN intervals measured at selected heights (e.g., at the levels of 1,000 and 10,000 samples)"
+          ],
+          [
+            "Logarithmic index",
+            "",
+            "Coefficient φ of the negative exponential curve k · e"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 15,
+      "chunk_id": "102bcc70-6ff6-4832-94b5-3e286129ebbd",
+      "cited_text": "Open in a new tab NN: normal-to-normal Table 2. Heart rate variability (HRV) frequency-domain measures [ 15 ] <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Variable",
+            "Units",
+            "Description",
+            "Frequency range"
+          ],
+          [
+            "Analysis of short-term recordings (5 min)",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5-min total power",
+            "ms2",
+            "The variance of NN intervals over the temporal segment",
+            "≈≤0.4 Hz"
+          ],
+          [
+            "VLF",
+            "ms2",
+            "Power in VLF range",
+            "≤0.04 Hz"
+          ],
+          [
+            "LF",
+            "ms2",
+            "Power in LF range",
+            "0.04–0.15 Hz"
+          ],
+          [
+            "LF norm",
+            "nu",
+            "LF power in normalized units LF/(total power-VLF)×100",
+            ""
+          ],
+          [
+            "HF",
+            "ms2",
+            "Power in HF range",
+            "0.15–0.4 Hz"
+          ],
+          [
+            "HF norm",
+            "nu",
+            "HF power in normalized units HF/(total power-VLF)×100",
+            ""
+          ],
+          [
+            "LF/HF",
+            "",
+            "Ratio LF (ms2)/HF (ms2)",
+            ""
+          ],
+          [
+            "Analysis of entire 24 hours",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Total power",
+            "",
+            "Variance of all NN intervals",
+            "≈≤0.4 Hz"
+          ],
+          [
+            "ULF",
+            "",
+            "Power in the ULF range",
+            "≤0.003 Hz"
+          ],
+          [
+            "LF",
+            "",
+            "Power in the VLF range",
+            "0.003–0.04 Hz"
+          ],
+          [
+            "VLE",
+            "",
+            "Power in the LF range",
+            "0.04–0.15 Hz"
+          ],
+          [
+            "HF",
+            "",
+            "Power in the HF range",
+            "0.15–0.4 Hz"
+          ],
+          [
+            "α",
+            "",
+            "Slope of the linear interpolation of the spectrum in a log-log scale",
+            "≈≤0.04 Hz"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 16,
+      "chunk_id": "6d451677-f2c1-4f1c-a70e-c989f3695b1f",
+      "cited_text": "Discussion HRV is sensitive to changes in ANS activity (i.e., changes in the SNS and PNS) associated with stress. In most studies, HRV variables changed in response to stress induced by various methods. The most frequently reported factor associated with variation in HRV variables was low parasympathetic activity, which is characterized by a decrease in the HF and an increase in the LF. HRV may be associated with the activity of a flexible network of neural structures, which are dynamically organized in response to environmental challenges. Indeed, neuroimaging studies suggest that HRV may be linked to reduced threat perception, mediated by cortical regions (e.g., the ventral aspect of the mPFC) involved in the appraisal of stressful situations. In clinical situations, HRV can be considered a tool that reflects heart activity and overall autonomic health, rather than specific mental illnesses or disease states. Thus, when evaluating the relationship between stress and HRV, it is essential to consider the overall autonomic context as well as the patient's medical and psychological history."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 17,
+      "chunk_id": "19579af0-5fcc-402e-97bd-fac23f99fb3c",
+      "cited_text": "Conclusion In conclusion, the current neurobiological evidence suggests that HRV is impacted by stress and supports its use for the objective assessment of psychological health and stress. Keywords: Heart rate variability, Stress, Autonomic nervous system INTRODUCTION Hans Selye defined stress as “a response to change in order to maintain the state of stability or homology that the body has maintained against the stimulus to break the mental and physical balance and stability of the body.” [ 1 ] Stress was also defined by Kenneth Hambly as a maladaptive state in which the sympathetic nervous system is overactivated, causing acute or chronic physical, psychological, and behavioral impairment [ 2 ]. The search for stress biomarkers remains a challenging task for researchers and clinicians as there are several obstacles. One obstacle is a lack of consensus on the definition of stress. Moreover, we lack a comprehensive framework for investigating how organisms function in and adapt to constantly changing environments [ 3 ]. At present, there is no universally recognized standard for stress evaluation. A number of studies using existing stress measurement methods (e.g., psychological measures of stress) and examining biological markers (e.g., cortisol, amylase) have been performed. Moreover, studies on heart rate variability (HRV) and stress are increasing in frequency. HRV is the fluctuation of the length of heart beat intervals [ 4 ]. HRV represents the ability of the heart to respond to a variety of physiological and environmental stimuli [ 5 ]. Low HRV conveys a monotonously regular heart rate. Moreover, low HRV is associated with impaired regulatory and homeostatic autonomic nervous system (ANS) functions, which reduce the body's ability to cope with internal and external stressors. Thus, HRV is a noninvasive electrocardiographic method that can be used to measure the ANS in a variety of clinical situations (e.g., during psychological stress evaluations) [ 6 ]. Many researchers have conducted studies that used HRV to measure stress, operating under the assumption that HRV is a reliable index of stress. However, few studies have confirmed whether HRV is a good indicator of stress. In this review, we examined the literature providing a rationale for selecting HRV as a reliable indicator of psychological stress. The value of HRV as a stress indicator must be assessed to support its future clinical use as a noninvasive and simple diagnostic test."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 18,
+      "chunk_id": "58b3869c-0f07-4fd0-b671-d7afdd5e1503",
+      "cited_text": "Hans Seyle [ 1 , 56 ] proposed a three-stage stress response model. The first stage is the “alarm reaction stage,” in which the body reacts to a stressor with the fight-or-flight response and activates the SNS. The second stage is the “resistance stage,” in which the body adapts to the stressor. During this stage, the PNS restores many physiological functions to normal, while the body focuses its resources against the stressor. Although the outward appearance of the organism seems normal, blood glucose, cortisol, and adrenalin levels remain elevated. If a stressor continues beyond the body's capacity to cope, the organism exhausts its resources, making it susceptible to disease or death. This “exhaustion stage” is reached when the acquired adaptation or resistance is lost. When assessing the severity of a patient's stress level in a clinical setting, HRV results should be interpreted with this three-stage process in mind. At each stage, stress causes changes in physiological function, which are reflected in HRV changes. Due to the variety of potential stressors and individual stress responses, it is essential to understand the overall autonomic context and examine a patient's medical and psychological history when interpreting the relationship between HRV and stress."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 19,
+      "chunk_id": "76305e57-bff3-4d3e-90ff-fc7f204db6b3",
+      "cited_text": "The homeostatic functions of the ANS are demonstrated by the baroreceptor-heart rate reflex, a reciprocal change in the activities of the ANS [ 12 ]. Baroreceptor reflexes are organized largely within lower central autonomic substrates at the brainstem level. However, through the evolutionary development of the rostral brain systems, these lower autonomic systems became integrated with higher neural networks [ 13 ]. The limbic system and forebrain including the hypothalamus, amygdala, and medial prefrontal cortex, have been shown to issue synaptic projections to brainstem reflex networks as well as to autonomic regions [ 12 ]. Stressors can lead to an inhibition or shift in the set point of baroreceptor reflexes [ 12 , 14 ]. Brainstem baroreceptor reflexes exert reciprocal control over the two autonomic branches (i.e., SNS and PNS) [ 12 ]."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 20,
+      "chunk_id": "3294165c-4372-42c1-a78d-df0d58d53e42",
+      "cited_text": "The reciprocal mode of autonomic control can vary under different circumstances. Using selective pharmacological blockades targeting the SNS and PNS, Berntson et al. [ 13 ] found that orthostatic challenges and standard psychological stressors produced distinct patterns of control. Responses to orthostatic stress showed minimal individual variation. In contrast, psychological stressors produced widespread individual differences in the autonomic response. In response to psychological stressors, participants either showed sympathetic activation, vagal withdrawal, or a reciprocal pattern of autonomic response [ 13 ]. These findings show that individuals differ in how they respond to psychological stressors."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 21,
+      "chunk_id": "c9d61d47-a474-4169-8766-c0e65376ef7f",
+      "cited_text": "Autonomic cardiac control Although cardiac automaticity is intrinsic to various pacemaker tissues, heart rate (HR) and rhythm are largely under the control of the ANS [ 15 ]. HR is controlled by the balancing action of the SNS and PNS branches. The parasympathetic influence on HR is mediated by the release of acetylcholine from the vagus nerve. Muscarinic acetylcholine receptors respond to this release by increasing cell membrane K + conductance [ 16 , 17 ]. The sympathetic influence on HR is mediated by the release of epinephrine and norepinephrine. β-adrenergic receptors are activated by the release of these hormones, which results in cAMP-mediated phosphorylation of membrane proteins [ 18 ]. Increased SNS or diminished PNS activity results in cardioacceleration, whereas decreased SNS or increased PNS activity causes cardio-deceleration [ 5 ]. The SNS mainly acts on the ventricular muscles and increases their contractility. Moreover, the SNS increases the excitation frequency, excitation conduction velocity, and excitability of the sinoatrial (SA) node. When the SNS is maximally stimulated, the magnitude of the HR and contractility can triple and double, respectively. The PNS primarily acts on the SA and atrioventricular (AV) nodes to reduce HR. Vagal and sympathetic activity constantly interacts. As the SA node is rich in acetylcholinesterase, the effect of the vagal impulse is brief, owing to rapid hydrolysis of acetylcholine [ 19 , 20 ]. Under resting conditions, vagal tone prevails over sympathetic activity, and variations in the heart period are largely dependent on vagal modulation. When the SNS and PNS are removed, the HR rises above steady-state rates. Vagal dominance occurs when the vagus nerve, which is a parasympathetic nerve in the stable state, is more active than sympathetic nerves. Dysregulation of the autonomic nervous control of the cardiovascular system is associated with increased sympathetic and reduced parasympathetic tone and plays an important role in coronary artery disease and the genesis of potentially lethal ventricular arrhythmias [ 6 , 21 ]. Separate rhythmic contributions from sympathetic and parasympathetic autonomic activity modulate the HR intervals of the QRS complex in the electrocardiogram (ECG) at distinct frequencies. In this context, the degree of variability in the HR provides information about the functioning of nervous control on the HR and the heart's ability to respond. Since the heart is not a metronome and its beats are irregular, HRV is normal and to be expected. Moreover, HRV indicates the heart's ability to respond to multiple physiological and environmental events, (e.g., breathing, physical exercise, mental stress, hemodynamic and metabolic changes, and sleep and orthostatism) and compensate for disease-induced disorders [ 5 , 22 - 25 ]. HRV can be used as a valuable tool to measure the sympathetic and parasympathetic function of the ANS [ 5 ]."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 22,
+      "chunk_id": "6f808ab4-d1ac-4ac4-bdea-658b4d807f11",
+      "cited_text": "Kageyama T, Nishikido N, Kobayashi T, Kurokawa Y, Kaneko T, Kabuto M. Self-reported sleep quality, job stress, and daytime autonomic activities assessed in terms of short-term heart rate variability among male white-collar workers. Ind Health. 1998;36:263–272. doi: 10.2486/indhealth.36.263. [ DOI ] [ PubMed ] [ Google Scholar ] Dimitriev DA, Saperova EV. [Heart rate variability and blood pressure during mental stress] Ross Fiziol Zh Im I M Sechenova. 2015;101:98–107. [ PubMed ] [ Google Scholar ] Thayer JF, Lane RD. Claude Bernard and the heart-brain connection: further elaboration of a model of neurovisceral integration. Neurosci Biobehav Rev. 2009;33:81–88. doi: 10.1016/j.neubiorev.2008.08.004. [ DOI ] [ PubMed ] [ Google Scholar ] Seeman TE, McEwen BS, Rowe JW, Singer BH. Allostatic load as a marker of cumulative biological risk: MacArthur studies of successful aging. Proc Natl Acad Sci U S A. 2001;98:4770–4775. doi: 10.1073/pnas.081072698. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sapolsky RM. Why stress is bad for your brain. Science. 1996;273:749–750. doi: 10.1126/science.273.5276.749. [ DOI ] [ PubMed ] [ Google Scholar ] McEwen BS. From molecules to mind. Stress, individual differences, and the social environment. Ann N Y Acad Sci. 2001;935:42–49. [ PubMed ] [ Google Scholar ] Chrousos GP, Kino T. Interactive functional specificity of the stress and immune responses: the ying, the yang, and the defense against 2 major classes of bacteria. J Infect Dis. 2005;192:551–555. doi: 10.1086/432135. [ DOI ] [ PubMed ] [ Google Scholar ] Quirk GJ, Beer JS. Prefrontal involvement in the regulation of emotion: convergence of rat and human studies. Curr Opin Neurobiol. 2006;16:723–727. doi: 10.1016/j.conb.2006.07.004. [ DOI ] [ PubMed ] [ Google Scholar ] Milad M, Vidal-Gonzalez I, Quirk G. Electrical stimulation of medial prefrontal cortex reduces conditioned fear in a temporally specific manner. Behav Neurosci. 2004;118:389–394. doi: 10.1037/0735-7044.118.2.389. [ DOI ] [ PubMed ] [ Google Scholar ] Milad MR, Quirk GJ. Neurons in medial prefrontal cortex signal memory for fear extinction. Nature. 2002;420:70–74. doi: 10.1038/nature01138. [ DOI ] [ PubMed ] [ Google Scholar ] Amat J, Paul E, Watkins LR, Maier SF. Activation of the ventral medial prefrontal cortex during an uncontrollable stressor reproduces both the immediate and long-term protective effects of behavioral control. Neuroscience. 2008;154:1178–1186. doi: 10.1016/j.neuroscience.2008.04.005. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Schiller D, Levy I, Niv Y, LeDoux JE, Phelps EA. From fear to safety and back: reversal of fear in the human brain. J Neurosci. 2008;28:11517–11525. doi: 10.1523/JNEUROSCI.2265-08.2008. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Milad MR, Wright CI, Orr SP, Pitman RK, Quirk GJ, Rauch SL. Recall of fear extinction in humans activates the ventromedial prefrontal cortex and hippocampus in concert. Biol Psychiatry. 2007;62:446–454. doi: 10.1016/j.biopsych.2006.10.011. [ DOI ] [ PubMed ] [ Google Scholar ] Delgado MR, Nearing KI, LeDoux JE, Phelps EA. Neural circuitry underlying the regulation of conditioned fear and its relation to extinction. Neuron. 2008;59:829–838. doi: 10.1016/j.neuron.2008.06.029. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Romanowicz M, Schmidt JE, Bostwick JM, Mrazek DA, Karpyak VM. Changes in heart rate variability associated with acute alcohol consumption: current knowledge and implications for practice and research. Alcohol Clin Exp Res. 2011;35:1092–1105. doi: 10.1111/j.1530-0277.2011.01442.x. [ DOI ] [ PubMed ] [ Google Scholar ] Spaak J, Tomlinson G, McGowan CL, Soleas GJ, Morris BL, Picton P, et al. Dose-related effects of red wine and alcohol on heart rate variability. Am J Physiol Heart Circ Physiol. 2010;298:H2226–H2231. doi: 10.1152/ajpheart.00700.2009. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 23,
+      "chunk_id": "2e39bff3-2a3d-4505-9b40-71eb174b5f65",
+      "cited_text": "Filaire E, Portier H, Massart A, Ramat L, Teixeira A. Effect of lecturing to 200 students on heart rate variability and alpha-amylase activity. Eur J Appl Physiol. 2010;108:1035–1043. doi: 10.1007/s00421-009-1310-4. [ DOI ] [ PubMed ] [ Google Scholar ] Lampert R, Tuit K, Sinha R. Chronic stress and adverse life events are associated with depressed autonomic function as measured by heart rate variability. Circulation. 2011;124:A10441. [ Google Scholar ] Taelman J, Vandeput S, Gligorijevic I, Spaepen A, Van Huffel S. Timefrequency heart rate variability characteristics of young adults during physical, mental and combined stress in laboratory environment. Conf Proc IEEE Eng Med Biol Soc. 2011;2011:1973–1976. doi: 10.1109/IEMBS.2011.6090556. [ DOI ] [ PubMed ] [ Google Scholar ] Uusitalo A, Mets T, Martinmaki K, Mauno S, Kinnunen U, Rusko H. Heart rate variability related to effort at work. Appl Ergon. 2011;42:830–838. doi: 10.1016/j.apergo.2011.01.005. [ DOI ] [ PubMed ] [ Google Scholar ] Clays E, De Bacquer D, Crasset V, Kittel F, de Smet P, Kornitzer M, et al. The perception of work stressors is related to reduced parasympathetic activity. Int Arch Occup Environ Health. 2011;84:185–191. doi: 10.1007/s00420-010-0537-z. [ DOI ] [ PubMed ] [ Google Scholar ] Michels N, Sioen I, Clays E, De Buyzere M, Ahrens W, Huybrechts I, et al. Children's heart rate variability as stress indicator: association with reported stress and cortisol. Biol Psychol. 2013;94:433–440. doi: 10.1016/j.biopsycho.2013.08.005. [ DOI ] [ PubMed ] [ Google Scholar ] Vargas-Luna M, Huerta-Franco MR, Montes JB. Evaluation of the Cardiac Response to Psychological Stress by Short-Term ECG Recordings: Heart Rate Variability and Detrended Fluctuation Analysis. In: Long M, editor. World Congress on Medical Physics and Biomedical Engineering May 26-31, 2012, Beijing, China. Berlin, Heidelberg: Springer Berlin Heidelberg; 2013. pp. 333–335. [ Google Scholar ] Endukuru CK, Tripathi S. Evaluation of cardiac responses to stress in healthy individuals- a non invasive evaluation by heart rate variability and stroop test. Int J Sci Res. 2016;5:286–289. [ Google Scholar ] Sin NL, Sloan RP, McKinley PS, Almeida DM. Linking daily stress processes and laboratory-based heart rate variability in a national sample of midlife and older adults. Psychosom Med. 2016;78:573–582. doi: 10.1097/PSY.0000000000000306. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Punita P, Saranya K, Kumar SS. Gender difference in heart rate variability in medical students and association with the level of stress. Natl J Physiol Pharm Pharmacol. 2016;6:431–437. [ Google Scholar ]"
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 24,
+      "chunk_id": "a3bb30de-3156-4b70-8dfa-4ea1e4742b41",
+      "cited_text": "Clinical applications of HRV In view of observations of stress-associated variation in HRV and existing neurobiological evidence, HRV may be used as an objective assessment of stress and mental health. However, since psychiatric illnesses have numerous causes and symptoms, consistent biological measurements are difficult to acquire in individuals with mental illness. Thus, a patient's psychological and medical history should be equally considered when interpreting HRV results. Therefore, HRV can be considered a tool that reflects heart activity and overall autonomic health, rather than specific mental illnesses or disease states. Since the concept of stress includes biological and psychological factors, objective and physiological evaluations as well as self-reporting should be integrated when evaluating stress, using HRV in clinical practice. Many studies have found an association between mental health and HRV. However, since HRV is associated with various stress factors, stress duration, individual coping ability, and lifestyle habits, these studies are difficult to interpret. Many physical conditions and lifestyle habits can affect HRV results, including physiological factors (e.g., breathing, circadian rhythms, and posture), non-modifiable factors (e.g., age, sex, and genetic factors), modifiable lifestyle factors (e.g., obesity, metabolic syndrome, physical activity, smoking, and drinking), and other factors [e.g., medication (e.g., anticholinergics, stimulants, and beta-blockers)] [ 50 - 55 ]."
+    },
+    {
+      "source_id": "99c01b2e-944a-4d99-89cd-693b46d3dd31",
+      "citation_number": 25,
+      "chunk_id": "f0285c69-aa34-4928-a21f-d6bf12278f71",
+      "cited_text": "Dinas PC, Koutedakis Y, Flouris AD. Effects of active and passive tobacco cigarette smoking on heart rate variability. Int J Cardiol. 2013;163:109–115. doi: 10.1016/j.ijcard.2011.10.140. [ DOI ] [ PubMed ] [ Google Scholar ] Felber Dietrich D, Ackermann-Liebrich U, Schindler C, Barthelemy JC, Brandli O, Gold DR, et al. Effect of physical activity on heart rate variability in normal weight, overweight and obese subjects: results from the SAPALDIA study. Eur J Appl Physiol. 2008;104:557–565. doi: 10.1007/s00421-008-0800-0. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Min KB, Min JY, Paek D, Cho SI. The impact of the components of metabolic syndrome on heart rate variability: using the NCEP-ATP III and IDF definitions. Pacing Clin Electrophysiol. 2008;31:584–591. doi: 10.1111/j.1540-8159.2008.01045.x. [ DOI ] [ PubMed ] [ Google Scholar ] Altuncu ME, Baspinar O, Keskin M. The use of short-term analysis of heart rate variability to assess autonomic function in obese children and its relationship with metabolic syndrome. Cardiol J. 2012;19:501–506. doi: 10.5603/cj.2012.0091. [ DOI ] [ PubMed ] [ Google Scholar ] Selye H. Stress in Health and Disease. Boston: Butterworths; 1976. [ Google Scholar ] Kaegi DM, Halamek LP, Van Hare GF, Howard SK, Dubin AM. Effect of mental stress on heart rate variability: validation of simulated operating and delivery room training modules. Pediatr Res. 1999;45:77A. [ Google Scholar ] Delaney JP, Brodie DA. Effects of short-term psychological stress on the time and frequency domains of heart-rate variability. Percept Mot Skills. 2000;91:515–524. doi: 10.2466/pms.2000.91.2.515. [ DOI ] [ PubMed ] [ Google Scholar ] Vrijkotte TG, van Doornen LJ, de Geus EJ. Effects of work stress on ambulatory blood pressure, heart rate, and heart rate variability. Hypertension. 2000;35:880–886. doi: 10.1161/01.hyp.35.4.880. [ DOI ] [ PubMed ] [ Google Scholar ] Dishman RK, Nakamura Y, Garcia ME, Thompson RW, Dunn AL, Blair SN. Heart rate variability, trait anxiety, and perceived stress among physically fit men and women. Int J Psychophysiol. 2000;37:121–133. doi: 10.1016/s0167-8760(00)00085-4. [ DOI ] [ PubMed ] [ Google Scholar ] Lucini D, Norbiato G, Clerici M, Pagani M. Hemodynamic and autonomic adjustments to real life stress conditions in humans. Hypertension. 2002;39:184–188. doi: 10.1161/hy0102.100784. [ DOI ] [ PubMed ] [ Google Scholar ] Hjortskov N, Rissén D, Blangsted AK, Fallentin N, Lundberg U, Søgaard K. The effect of mental stress on heart rate variability and blood pressure during computer work. Eur J Appl Physiol. 2004;92:84–89. doi: 10.1007/s00421-004-1055-z. [ DOI ] [ PubMed ] [ Google Scholar ] Kang MG, Koh SB, Cha BS, Park JK, Woo JM, Chang SJ. Association between job stress on heart rate variability and metabolic syndrome in shipyard male workers. Yonsei Med J. 2004;45:838–846. doi: 10.3349/ymj.2004.45.5.838. [ DOI ] [ PubMed ] [ Google Scholar ] Hintsanen M, Elovainio M, Puttonen S, Kivimaki M, Koskinen T, Raitakari OT, et al. Effort-reward imbalance, heart rate, and heart rate variability: the cardiovascular risk in young finns study. Int J Behav Med. 2007;14:202–212. doi: 10.1007/BF03002994. [ DOI ] [ PubMed ] [ Google Scholar ] Orsila R, Virtanen M, Luukkaala T, Tarvainen M, Karjalainen P, Viik J, et al. Perceived mental stress and reactions in heart rate variability- a pilot study among employees of an electronics company. Int J Occup Saf Ergon. 2008;14:275–283. doi: 10.1080/10803548.2008.11076767. [ DOI ] [ PubMed ] [ Google Scholar ] Chandola T, Britton A, Brunner E, Hemingway H, Malik M, Kumari M, et al. Work stress and coronary heart disease: what are the mechanisms? Eur Heart J. 2008;29:640–648. doi: 10.1093/eurheartj/ehm584. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    }
+  ]
+}

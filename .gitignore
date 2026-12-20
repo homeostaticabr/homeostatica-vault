@@ -1,0 +1,29 @@
+# Sistema operacional e temporários
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~
+
+# Obsidian (estado de interface/cache local, preservando configurações se desejado)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Dependências e caches de scripts/ferramentas locais
+**/node_modules/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+npm-debug.log*
+yarn-error.log*
+
+# Saídas geradas localmente pelo motor editorial (reconstruíveis via build.mjs)
+02_Tatico/02.09_Brand/ativos/editorial/out/
+
+# Segredos e variáveis de ambiente (nunca versionar)
+.env
+.env.*
+*.pem
+*.key

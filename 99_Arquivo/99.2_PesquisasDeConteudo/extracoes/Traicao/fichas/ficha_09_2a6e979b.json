@@ -1,0 +1,282 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Zineldin M [1]\n- **Exact Full Title:** TCS is to Blame: The Impact of Divorce on Physical and Mental Health [1]\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Int J Prev Med*, 2019 Aug 12;10:141 [1]. doi: 10.4103/ijpvm.IJPVM_472_18 [1]. PMCID: PMC6710920; PMID: 31516682 [2]. URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6710920/ [3] (Issue number and page range beyond article number 141: `[Not reported in source]`).\n- **Study Design:** Cross-sectional quantitative survey study (with a brief narrative literature review in the Background and Discussion) [2, 4].\n- **Population / Sample:** N = 195 human respondents (52.7% male, 47.3% female), recruited via snowball chain-referral sampling [4]; age, geographic location, and clinical vs. healthy status `[Not reported in source]`.\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Tools Measured:**\n  - A structured 5-point Likert-scale questionnaire (1 = strongly disagree to 5 = strongly agree) comprising 20 items across four clusters plus 1 item assessing previous relationship dissolution/divorce (D) [4-6]:\n    1. **Sensuality and sexuality (S, also labeled SES in Table 2 and Discussion):** 5 items covering lies, unethical behavior, infidelity, lack of sensuality, positive emotions and sexuality, and low intention to enhance or maintain the marriage relationship (Mean = 18.96, SD = 2.65, Cronbach's alpha if item deleted = 0.826) [5-8].\n    2. **Trust and commitment (TC):** 5 items covering unwillingness to sacrifice and devote resources (time, efforts, and money) to repair and improve the relationship before divorce, lack of flexibility, and personal chemistry (Mean = 18.87 in Table 2 / 19.86 in Table 5, SD = 2.97, Cronbach's alpha if item deleted = 0.816) [5-10].\n    3. **Communication (C):** 5 items (Mean = 17.98, SD = 3.45, Cronbach's alpha if item deleted = 0.824) [5-7].\n    4. **Marginal utility (MU):** 5 items (Mean = 19.86 in Table 2 / 18.87 in Table 5, SD = 3.44, Cronbach's alpha if item deleted = 0.792) [5-7, 10].\n    5. **Dissolution/divorce (D):** 1 item (Mean = 1.62, SD = 0.486, Cronbach's alpha if item deleted = 0.924) [5-7].\n  - Overall questionnaire reliability: Cronbach's alpha = 0.87 [5].\n  - Statistical analyses: IBM SPSS Statistics v25.0, Pearson correlation coefficients, regression analysis, and ANOVA [5].\n  - **Epistemic Audit Note on Biomarkers / Clinical Outcomes:** No biomarkers, brain ROIs, physiological parameters, or clinical diagnoses were directly measured in the author's N = 195 sample [4, 5]. Although the Abstract and Discussion state that TCS deficits lead to divorce and increase the probability of depression, aggression, and elevated neuroendocrine, epinephrine, norepinephrine, and conflict ACTH levels, those physiological and clinical outcomes were not empirically measured in the study's own dataset [4, 5, 10, 11].\n- **Exact Direction of Significant vs. Non-Significant Effects:**\n  - **Pearson Correlations (all significant at *p* < 0.01, two-tailed):**\n    - MU correlated positively and strongly with C (*r* = 0.837), TC (*r* = 0.824), and S (*r* = 0.775) [6].\n    - S correlated positively with TC (*r* = 0.751) and C (*r* = 0.671) [6].\n    - TC correlated positively with C (*r* = 0.708) [6].\n    - Previous divorce (D) correlated positively with S (*r* = 0.374, medium), C (*r* = 0.237), MU (*r* = 0.233, very weak), and TC (*r* = 0.212) [6].\n  - **Regression Model 1 (Dependent variable = D [previous divorce/dissolution]):**\n    - Lack of trust and commitment (TC) had a direct, positive, statistically significant effect on D (β = 0.51, *P* = 0.00) [8, 9].\n    - Sensuality and sexuality (S)—which includes infidelity, lies, and unethical behavior—was **not statistically significant** in the regression model predicting D, despite correlating positively with D and MU [8]. (C and MU were also omitted from the significant-variables-only Model 1 table [9]).\n  - **Regression Model 2 (Dependent variable = MU [marginal utility]):**\n    - Model *R*² = 0.83 [10].\n    - MU was directly and positively predicted by Communication (C: β = 0.45, *P* = 0.00), followed by Trust and Commitment (TC: β = 0.34, *P* = 0.00), and Sensuality and Sexuality (S/SES: β = 0.23, *P* = 0.00) [8, 10, 11].\n  - **Mean Ranking of Factors Impacting Divorce (Table 5):** TC ranked 1st (Mean = 19.86), followed by S (2nd, Mean = 18.96), MU (3rd, Mean = 18.87), and C (4th, Mean = 17.98) [10].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Marriage and General Health:** William Farr (1858) is cited as among the first to report a health advantage to marriage and marital loss as a significant risk factor for poor health [12].\n- **Marital Distress, Conflict, and Family Fragmentation:** Markman et al., Booth and Amato, and Vezzetti are cited for evidence that marital distress, destructive conflict, and family fragmentation are associated with risks to mental health, individual adjustment, child behavior, physical health, and economic stability [4, 13, 14]. Anderson is cited (nearly three decades of research) for finding that children living with married biological parents consistently show better physical, emotional, and academic well-being [13].\n- **Neuroendocrine & Autonomic Stress Hormones in Newlyweds:** Glaser et al. are cited for studying neuroendocrine and epinephrine functions in couples during their first year of marriage in relation to satisfaction and marital dissolution [15]:\n  - Epinephrine levels in divorced couples were 34% higher than in those who remained married, and both epinephrine and norepinephrine were 16% higher at night [15].\n  - Among still-married couples, conflict adrenocorticotropic hormone (ACTH) levels were twice as high among women whose marriages were troubled 10 years later compared to untroubled marriages [15].\n  - Couples whose marriages were troubled at 10-year follow-up produced 34% more norepinephrine during conflict, 24% more norepinephrine during the daytime, and 17% more norepinephrine during nighttime hours than untroubled couples [15].\n- **Epigenetics & Aggression:** Unnamed \"many studies\" are cited for showing higher levels of serotonin transporter gene methylation after parental divorce (PD) and stressful life events in adolescents, with a more pronounced association during adolescence than childhood [15]. Rogge et al. are cited regarding aggression and aggressive tendencies as a key risk factor for early divorces, while marital communication contributes to variability in satisfaction in intact marriages [4, 15].\n- **Offspring Long-Term Mental Health & Suicidality:** Multiple studies (Chun et al., Kleinsorge and Covitz, Afifi et al., Storksen et al., D'Onofrio et al., Donald et al., Park et al., Hardt et al., Lizardi et al., Thomson and Dalton) are cited linking parental divorce to psychological distress into adulthood, elevated lifetime risk of major depression, and increased risk of suicidal ideation and suicide attempts [14, 16].\n- **Sexual Frequency, Infidelity, Rational Choice Theory (RCT), and Declining Marginal Utility (DMU):** Liu, Masters et al., and Call et al. are cited regarding declining marital sex frequency with marital duration due to lack of novelty (\"honeymoon effect\") and the disruptive potential of extramarital sex (infidelity), which is often cited as a prime reason for divorce [16, 17]. Coleman and Liu are cited for Rational Choice Theory (RCT) and the law of declining marginal utility (DMU), positing that utility from consuming a good (including marital sex) diminishes as consumption increases [16, 17]. Lamann et al. and England and Farkas are cited for reports that men engage in extramarital sex (infidelity) twice as often as women [17].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** The source does not formally define \"betrayal\" as a standalone psychological construct. Instead, betrayal-related behaviors are operationalized within the **Sensuality and sexuality (S)** cluster—which explicitly includes lies, unethical behavior, infidelity, and low intention to maintain the marriage—and within **Trust and commitment (TC)**, which encompasses willingness to sacrifice and devote time, effort, and money to repair the relationship [8, 9]. Extramarital sex is explicitly equated with infidelity in the cited literature [17].\n- **2. Associated or Derived Emotions:** Lack of marginal utility (MU), intimacy, and sensual/sexual components is described as leading to frustration, annoyance, anxiety, and improper mental and emotional balance between couples, alongside depression and aggression [10-12, 14].\n- **3. Phenomenology & Subjective Pain:** The source notes that couples begin to \"feel lost\" and contemplate divorce when their sex lives change, and associates marital failure and divorce with psychological distress and decreased quality of life and well-being [14, 16].\n- **4. Phases / Temporal Progression:** In cited literature, marital duration leads to a lack of novelty (\"honeymoon effect\") and declining marginal utility (DMU) of marital sex, prompting couples to feel lost and consider divorce or extramarital sex [16, 17]. Longitudinally, Glaser et al. are cited for showing that elevated first-year newlywed stress hormones (epinephrine, norepinephrine, conflict ACTH) foreshadow marital dissolution or troubled marriages 10 years later [15]. In offspring, parental divorce and adolescent stressful life events are linked to persistent adult psychological distress, major depression, and suicidality [15, 16].\n- **7. Compensatory Behavioral Patterns:** Behavioral patterns identified in the source include extramarital sex (infidelity)—cited as occurring twice as often in men as in women [17]—aggression and aggressive tendencies (a key risk factor for early divorce) [10, 15], unwillingness to sacrifice or devote time, effort, and money to repair the relationship [9], and divorce/relationship dissolution as the final behavioral resolution [14]. In offspring of divorced families, suicidal attempts are also cited [16].\n- **10. Main Triggers:** Real-world triggers identified in the study and cited literature include lack of trust and commitment (TC), lack of communication (C), lack of sensuality and sexuality (S), declining marginal utility (DMU) and lack of novelty (\"honeymoon effect\"), sexual incompatibility or dissatisfaction, extramarital sex (infidelity), lies and unethical behavior, lack of flexibility and personal chemistry, and marital distress or destructive conflict [8, 9, 11, 13, 16]. No laboratory paradigms are reported.\n- **11. Possible Systemic Origins:** Cited literature identifies parental divorce (PD) and family fragmentation as systemic origins associated with adolescent serotonin transporter gene methylation, adult psychological distress, major depression, and suicidality [13, 15, 16]. Gender differences in sexual preferences, expression, and extramarital sex rates are also noted [17].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** All biochemical findings in this source come from cited secondary literature (primarily Glaser et al. and epigenetic studies) rather than primary measurement [4, 5, 15]:\n  - **Epinephrine:** 34% higher in divorced couples than in those who remained married; 16% higher at night [15].\n  - **Norepinephrine:** 16% higher at night in divorced couples; among couples with troubled marriages at 10-year follow-up, 34% higher during conflict, 24% higher during the daytime, and 17% higher during nighttime hours compared to untroubled couples [15].\n  - **Adrenocorticotropic hormone (ACTH):** Conflict ACTH levels were twice as high among women whose marriages were troubled 10 years later compared to women in untroubled marriages [15].\n  - **Serotonin transporter gene methylation:** Higher methylation levels reported after parental divorce and stressful life events in adolescents (more pronounced during adolescence than childhood) [15].\n- **15. Stress Axes Activation (HPA & SAM):** Although the source does not use the terms \"HPA axis\" or \"SAM axis,\" it cites Glaser et al. regarding elevated conflict ACTH (an HPA-axis hormone) and elevated epinephrine and norepinephrine (catecholamines) during conflict, daytime, and nighttime in divorced or troubled couples [15].\n- **17. Typical Relational Consequences:** Relational consequences include marital distress, destructive conflict, improper mental and emotional balance between partners, declining frequency of marital sex, extramarital sex (infidelity), and divorce/relationship dissolution, as well as family fragmentation affecting child behavior and offspring adjustment [10, 13, 14, 16].\n- **18. Subtle or Latent Signs:** Cited research by Glaser et al. indicates that elevated first-year newlywed stress hormones (epinephrine, norepinephrine, and conflict ACTH) serve as latent markers foreshadowing relationship dissolution or troubled marriages 10 years later [15]. Higher serotonin transporter gene methylation in adolescents following parental divorce is also cited [15].\n- **19. Protective & Regulation Strategies:** The source identifies trust and commitment (TC)—specifically willingness to sacrifice and devote time, effort, and money to repair the relationship—good communication (C, which increases marginal utility), sensuality and sexuality (S), maintaining healthy marriages and intact family structures, and societal efforts to support healthy marriages as protective factors [8, 9, 13, 18]. No autonomic, breathing, or mindfulness protocols are reported.\n- **20. Integrative Psychophysiological Loop:** At a high level, the source proposes that deficits in trust, commitment, communication, and sensuality/sexuality (TCS) drive declining marginal utility (DMU), which generates frustration, annoyance, anxiety, and marital conflict/dissolution; these relational failures are linked in cited literature to elevated neuroendocrine stress hormones (epinephrine, norepinephrine, conflict ACTH) and adverse mental and physical health outcomes (depression, aggression, and suicidality) [10-12, 14, 15].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Cited literature links epinephrine, norepinephrine, conflict ACTH, and serotonin transporter gene methylation to marital dissolution/troubled marriages, major depression, aggression, psychological distress, suicidal ideation and attempts (in adult offspring of divorced families), and general poor physical health or serious/fatal health outcomes [2, 11, 12, 15, 16].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- `[Not reported in source: the author did not explicitly declare methodological limitations in the text]` [10, 14, 18].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 5, 6, 8, 9, 12, 14, 16`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Betrayal\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "48dab1a7-bd42-4feb-ad6e-612898eb98c6",
+  "sources_used": [
+    "2a6e979b-93fa-4cb0-a494-d7ae55666a16"
+  ],
+  "citations": {
+    "1": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "2": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "3": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "4": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "5": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "6": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "7": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "8": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "9": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "10": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "11": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "12": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "13": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "14": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "15": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "16": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "17": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+    "18": "2a6e979b-93fa-4cb0-a494-d7ae55666a16"
+  },
+  "references": [
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 1,
+      "chunk_id": "6fd78b7a-93aa-4a48-9764-249138c1cf1a",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Int J Prev Med . 2019 Aug 12;10:141. doi: 10.4103/ijpvm.IJPVM_472_18 Search in PMC Search in PubMed View in NLM Catalog Add to search TCS is to Blame: The Impact of Divorce on Physical and Mental Health Mosad Zineldin Mosad Zineldin 1 Department of Medicine and Optometry, Faculty of Health and Life Sciences, Linnaeus University, SE-351 95, Växjö, Sweden Find articles by Mosad Zineldin 1, ✉ Author information Article notes Copyright and License information 1"
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 2,
+      "chunk_id": "41d9e13d-e3a4-4eba-8d92-cb0a970e4d90",
+      "cited_text": "PMC Copyright notice PMCID: PMC6710920 PMID: 31516682 Abstract Background: Divorce rate reaches up to 50–70%. Indisputably divorce recently became one of the most epidemic factors negatively influencing humans' health whereas its impact on the involved couples and their children is serious and sometimes fatal. The article presents the results of a research study to analyze the most critical grounds for divorce leading to negative health-related consequences. Method: This research adopts a cross-sectional study design with a quantitative approach based on the data from 195 surveyed respondents. A structured questionnaire covering multiple constructs was used to collect and analyze the data."
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 3,
+      "chunk_id": "cd061fba-b276-443c-b51f-96a9823fac37",
+      "cited_text": "Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC6710920/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 4,
+      "chunk_id": "41e981a3-5f4e-4b4a-a33b-e6a8783f5d16",
+      "cited_text": "Trust, commitment and communication (TC) are keys to sustain a good working marriage relationships. Lack of them promotes poor marital outcomes. Although TC communication measures have been linked to marital discord, divorce and negative health issues across a number of studies, the results are inconsistent.[ 5 , 22 ] The objective of this study is to identify and analyse the most critical grounds for the divorce leading to negative health-related consequences. Methodology Research design The research adopts a cross-sectional study design with a quantitative research approach. There were 195 participants in this research (52.7% male and 47.3% female) using snowball approach-based chain-referral sampling. Respondents were asked to fill in a questionnaire by choosing the relevant answer by agreeing or disagreeing using a five points Likert scale ranging from 1 (strongly disagree) to 5 (strongly agree). Four related clusters for marriage and divorce which has 20 items in addition to previous relationship dissolution/divorce were used. These are:"
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 5,
+      "chunk_id": "1037bd57-d256-44fb-9307-f7e3f5ab1f32",
+      "cited_text": "Sensuality and sexuality (S) dimensions Trust and commitment (TC) and dimensions Communication dimensions (C) Marginal utility (MU) dimensions in addition to Dissolution/divorce (D). Data analysis was done using the IBM SPSS statistics version 25.0. The dependent and independent variables will be used for the regression analysis and ANOVA will be utilized to evaluate how the regression model is statistically significant in explaining the dependent variable. Pearson correlation coefficient are also used. The reliability of the questionnaire has been obtained equal to 0.87 with the use of Cronbach's Alpha. Table 1 shows that values for all items ranges from 0.79 to 0.92 which is considered to be acceptable."
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 6,
+      "chunk_id": "d461cf82-c50e-43b4-b450-1ce465631988",
+      "cited_text": "Table 2. Descriptive statistics and correlation coefficients <cited_table> Open in a new tab **Correlation is significant at the 0.01 level (two-tailed) Table 3 shows that there is strong correlation between MU and C ( r = 0.837) followed by TC ( r = 0.824) and S ( r = 0.775). The correlation between MU and previous divorce experience was very weak ( r = 0.233). There is medium correlation between S (sensuality and sexuality) and D (previous divorce).",
+      "cited_table": {
+        "num_columns": 9,
+        "rows": [
+          [
+            "",
+            "Number of items",
+            "Mean",
+            "SD",
+            "SES",
+            "TC",
+            "C",
+            "MU",
+            "D"
+          ],
+          [
+            "S",
+            "5",
+            "18.96",
+            "2.65",
+            "1",
+            ",751**",
+            ",671**",
+            ",775**",
+            ",374**"
+          ],
+          [
+            "TC",
+            "5",
+            "18.87",
+            "2.97",
+            ",751**",
+            "1",
+            ",708**",
+            ",824**",
+            ",212**"
+          ],
+          [
+            "C",
+            "5",
+            "17.98",
+            "3.45",
+            ",671**",
+            ",708**",
+            "1",
+            ",837**",
+            ",237**"
+          ],
+          [
+            "MU",
+            "5",
+            "19.86",
+            "3.44",
+            ",775**",
+            ",824**",
+            ",837**",
+            "1",
+            "233**"
+          ],
+          [
+            "D",
+            "1",
+            "1.62",
+            "0.486",
+            ",374**",
+            ",212**",
+            ",237**",
+            ",233**",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 7,
+      "chunk_id": "ea140fc2-571c-488d-b572-bc8be5b31a75",
+      "cited_text": "Table 1. Reliability data for scales <cited_table> Open in a new tab Results Descriptive statistics and correlation coefficients Descriptive data on the key variables is presented in Table 2 . The sensual and sexual cluster (S) is includes the most harmful causes threatening romance, love and marriage relationships which is a result of lack of intimate feelings, low intention to maintain the marriage relationship, etc. MU is also a critical factor impacting divorce when the MU is low or decreasing. The lack of communication factor was in a weaker level which means that the commitment and trust value more in the marriage relationship than the communication skills which is more logical highlighting the fact that trust and commitment are the major principles even when there is a lack of communication skills between the couples. Standard deviation of the variables shows that there is a little variation between the respondents' views.",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Cluster/scale",
+            "Cronbach's alpha if item deleted"
+          ],
+          [
+            "S",
+            "0.826"
+          ],
+          [
+            "TC",
+            "0.816"
+          ],
+          [
+            "C",
+            "0.824"
+          ],
+          [
+            "MU",
+            "0.792"
+          ],
+          [
+            "D",
+            "0.924"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 8,
+      "chunk_id": "55905e43-e804-4113-878e-130762b54760",
+      "cited_text": "Lack of flexibility and personal chemistry is also another reason. TC makes the unique contribution (0.51). One of the unexpected results is that the S which includes lies, unethical behaviour, infidelity, lack of sensuality, positive emotions and sexuality and low intention to enhance or maintain the marriage relationship are not statistically significant in the model with divorce as dependent variable but it is still positively and strongly correlated with the MU and the divorce (D). Table 4 shows that the dependent variable MU is directly and positively affected by independent variables the S, TC and C. As follows from Table 5 , the regression model shows that good communication (C) between the couples increase the MU."
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 9,
+      "chunk_id": "8bda3a9f-29f2-4a80-af85-84023ca17124",
+      "cited_text": "Table 3. Regression model for dependent variable D <cited_table> Open in a new tab Regression testing Two separate regression models were carried out. The models only involves statistically significant variables. First model is illustrated in Table 3 and shows that the dependent variable previous divorce or relationship dissolution (D) is directly and positively affected by the lack of trust and commitment (TC) which includes items such as unwillingness to sacrifice and devote resources (time, efforts and money) to repair and improve the relationship before the divorce.",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Model 1 (D)",
+            "β",
+            "P"
+          ],
+          [
+            "TC",
+            "0.51",
+            "0.00"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 10,
+      "chunk_id": "3b91b4f7-08f4-487f-b58e-4b1d31699001",
+      "cited_text": "Table 4. Regression model for dependent variable marginal utility (MU) <cited_table> Open in a new tab Table 5. Major factor impacting divorce <cited_table> Open in a new tab Communication was the most significant outcome in relation to the MU (β = 0.45 and P <0.0) followed by TC (β = 0.34 and P < 0) and then by SES (β = 0.23 and P < 0.0). Discussion Marital, love and romantic relationships often fail. The evil behind the failure is the lack of trust, commitment, communication and sensual and/or sexual satisfaction (TCS). Most previous studies argue that the root cause of most problems in any relationship, whether professional or personal, can be put down to misunderstandings that result from lack of communication. This study found that the most critical causes of the marriage drawback and conflicts that lead to divorce, hence increase the probability of facing different diseases such as increasing levels of neuroendocrine, epinephrine and norepinephrine as well as conflict ACTH levels. Aggression and aggressive tendencies appear to be a key risk factor for early divorces. As shown in Table 5 TC followed by lack of S and the lack of MU or total utility (marital sex and the consumption of other goods and services which gives pleasure and satisfaction) are the main reasons of the divorce.",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Model 2 MU",
+            "Β",
+            "R",
+            "P"
+          ],
+          [
+            "",
+            "0.23",
+            "",
+            "0.00"
+          ],
+          [
+            "",
+            "0.34",
+            "",
+            "0.00"
+          ],
+          [
+            "",
+            "0.45",
+            "",
+            "0.00"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 11,
+      "chunk_id": "a5f3d519-948e-4573-bbf3-7d71bdf10b7f",
+      "cited_text": "Results: This study found that the most critical causes of the marriage failure are the lack of trust, commitment and communication, sensuality and sexuality (TCS) as they lead to declining of the marginal utility (DMU). These factors not only lead to divorce, but also increase the probability of facing different diseases such as depression, aggression, increasing levels of neuroendocrine, epinephrine and norepinephrine as well as conflict ACTH levels. The regression model shows that communication (C) was the most significant outcome in relation to the MU = 0.45 and P < 0.0) followed by trust and commitment (TC) (β = 0.34 and P < 0.0) and then by S (β = 0.23 and P < 0.0)."
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 12,
+      "chunk_id": "522a1e3f-60f2-4ded-9973-60b6d70d65e5",
+      "cited_text": "Conclusions: The marginal utility (MU) is directly and positively affected by TCS. The study suggests that lack of MU, lack of intimacy, sensual, and sexual components can lead to frustration, annoyance, anxiety and relationship failure. Keywords: Divorce , epinephrine , infidelity , marital sex , neuroendocrine , sexuality Background The British epidemiologist William Farr was among the first scholars who in 1858 studied the correlation between health and marriage. The result of his study suggests that there is a health advantage to marriage and that a marital loss is a significant risk factor for poor health as shown in Figure 1 ."
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 13,
+      "chunk_id": "f25751a1-5e37-4397-87f6-6f47b230283d",
+      "cited_text": "Figure 1. Open in a new tab Health problems due to divorce Nobody, hopefully, enters into a marriage with a person thinking they are going to one day deal with an eventual divorce. But 50–70% of couples go for divorce. Markman et al .[ 1 ] argue that millions of people worldwide experience marital distress, destructive conflict, and divorce every year and there are solid evidences that marital distress and family fragmentation are associated with a broad spectrum of risks for adults and children, including problems with mental health and individual adjustment, child behaviour, physical health, and economic success and stability.[ 2 ] Anderson[ 3 ] conducted a nearly three decades of research evaluating the impact of family structure on the health and well-being of children. She found that children living with their married, biological parents consistently have better physical, emotional, and academic well-being. Thus, society should support healthy marriages and discourage married couples from divorcing."
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 14,
+      "chunk_id": "fbba26ce-4ab0-4046-99cd-b802effe8bc7",
+      "cited_text": "Trust and commitment factors examined in this study appeared to be more important than communication. Thus, this study argue that trust and commitment contribute to the variability in satisfaction in intact marriages. Lack of MU, lack of intimacy, sensual, and sexual components can lead to frustration, annoyance, anxiety and relationship failure. The tendency of failure can cause improper mental and emotional balance between couples which use to be most major cause of the divorce as the final solution. This study is consistent with the studies of Markman et al .[ 1 ] and Storksen et al .[ 9 ] and agrees that divorce is a reason for decreased quality of life and wellbeing which create many psychological distress."
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 15,
+      "chunk_id": "841af49a-53a1-4295-93e4-5f145e1f9f42",
+      "cited_text": "Glaser et al .[ 4 ] investigated the neuroendocrine and epinephrine functions and behaviour in different couples during their first year of marriage in relation to the marital dissolution or divorce and satisfaction. The study found that epinephrine levels of divorced couples were 34% higher than those who remained married and both epinephrine and norepinephrine were 16% higher at night. Among couples who were still married, conflict adrenocorticotropic hormone (ACTH) levels were twice as high among women whose marriages were troubled 10 years later than among women whose marriages were untroubled. Couples whose marriages were troubled at follow-up produced 34% more norepinephrine during conflict, 24% more norepinephrine during the daytime, and 17% more during night time hours than the untroubled. Many studies reveal a higher level of serotonin transporter gene methylation after parental divorce (PD) and stressful life events in adolescents, with a more pronounced association for stressful events during adolescence than during childhood. The aggression and aggressive tendencies appear to be a key risk factor for early divorces, whereas marital communication contributes to the variability in satisfaction in intact marriages.[ 5 ]"
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 16,
+      "chunk_id": "f4f132d2-7813-4c1f-b0c6-ae1e7befaf91",
+      "cited_text": "The effects of PD do not end in childhood. Experiencing PD has also been associated with psychological distress into adulthood and an elevated lifetime risk of major depression. PD has been related to long-term mental health outcomes.[ 6 , 7 , 8 ] Adult children of divorced family experience higher psychological distress and are at risk for suicidal attempts and ideation than their peers with non-separated parents.[ 9 , 10 , 11 , 12 , 13 , 14 , 15 ] Additionally, sexual incompatibility or dissatisfaction negatively influences the marital outcomes increasingly influencing growth in the numbers of infidelities and/or divorces. Many couples begin to feel lost and start thinking about divorce when their sex lives change. The marital duration negatively affects the frequency of marital sex and extramarital sex has enormous disruptive potential for marriages.[ 16 , 17 ] Extramarital sex is often cited by divorced couples as a prime reason for the divorce and dissolution of their marriages.[ 16 ] One main reason for the declining frequency of marital sex with marital duration is the lack of novelty, which is called “honeymoon effect”.[ 18 ] Other reasons include the rational choice theory (RCT), the marginal utility (MU) and law of declining of the marginal utility (DMU). RCT states that an actor chooses a course of action that maximizes his/her utility depends on the constraints of this actor's resources and social institutions.[ 16 ] The MU assumes that the consuming a good or service diminishes as the consumption of that good or service increases because of the DMU.[ 19 ] If correct, this theory claims that, ceteris paribus, the sole effect of the diminishing marital utility of marital sex will cause the frequency of marital sex to decline with marital duration.[ 16 ]"
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 17,
+      "chunk_id": "0fa14ce2-f6e8-4d40-8e45-fd1541346a6e",
+      "cited_text": "Couples should realise that their sex life can be studied and understood from the view of the RCT, the MU and the DMU theory. In his study, Liu[ 16 ] applied the assumption of DMU to explain the phenomenon of the declining frequency of marital sex with marital duration. He argues that RCT consider sexual behaviour as emotional and rational voluntary action provides a certain level of utility. He also assumes that the couples can face challenges of how to maximize the utility drives from marital sexual actions as well from other actions with each other. However, men and women have different preferences, and express themselves sexually in different ways. Many reports argue that men uses extramarital sex (infidelity) twice more than women.[ 20 , 21 ]"
+    },
+    {
+      "source_id": "2a6e979b-93fa-4cb0-a494-d7ae55666a16",
+      "citation_number": 18,
+      "chunk_id": "65f0e04d-52b0-4f3c-b5a9-e9976a26136d",
+      "cited_text": "Conclusions Finally, to prevent some divorces, the couples and the society should believe that it is possible to fix many of these problems mentioned in above list and prevent some divorces. Thus, this study suggests that society should make every effort to retain the family structure that has the best chance of producing healthy environment of adults and children. Financial support and sponsorship Nil. Conflicts of interest There are no conflicts of interest. References Markman HJ, Rhoades GK, Stanley SM, Ragan EP, Whitton SW. The premarital communication roots of marital distress and divorce: The first five years of marriage. J Fam Psychol. 2010;24:289–98. doi: 10.1037/a0019481. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Booth A, Amato PR. Parental predivorce relations and offspring postdivorce well-being. J Marriage Fam. 2001;63:197–212. [ Google Scholar ] Anderson J. The impact of family structure on the health of children: Effects of divorce. Linacre Q. 2014;8:378–87. doi: 10.1179/0024363914Z.00000000087. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Glaser JK, Bane C, Glaser R, Malarkey WB. Love, marriage, and divorce: Newlyweds' stress hormones foreshadow relationship changes. J Consult Clin Psychol. 2003;71:17688. doi: 10.1037//0022-006x.71.1.176. [ DOI ] [ PubMed ] [ Google Scholar ] Rogge R, Bradbury TN, Hahlweg K, Engel J, Thurmaier F. Predicting marital distress and dissolution: Refining the two-factor hypothesis. J Fam Psychol. 2006;20(6):156–9. doi: 10.1037/0893-3200.20.1.156. [ DOI ] [ PubMed ] [ Google Scholar ] Chun SY, Jang SY, Choi JW, Shin J, Park EC. Long-term effects of parental divorce timing on depression: A population-based longitudinal study. Int J Soc Psychiatry. 2016;62:645–50. doi: 10.1177/0020764016667756. [ DOI ] [ PubMed ] [ Google Scholar ] Kleinsorge C, Covitz LM. Impact of divorce on children: Developmental considerations. Pediatr Rev. 2012;33:147–54. doi: 10.1542/pir.33-4-147. [ DOI ] [ PubMed ] [ Google Scholar ] Afifi TO, Boman J, Fleisher W, Sareen J. The relationship between child abuse, parental divorce, and lifetime mental disorders and suicidality in a nationally representative adult sample. Child Abuse Negl. 2009;33:139–47. doi: 10.1016/j.chiabu.2008.12.009. [ DOI ] [ PubMed ] [ Google Scholar ] Storksen I, Roysamb E, Holmen TL, Tambs K. Adolescent adjustment and well-being: Effects of parental divorce and distress. Scand J Psychol. 2007;47:75–84. doi: 10.1111/j.1467-9450.2006.00494.x. [ DOI ] [ PubMed ] [ Google Scholar ] D'Onofrio BM, Turkheimer E, Emery RE, Slutske WS, Heath AC, Madden PA, et al. A genetically informed study of the processes underlying the association between parental marital instability and offspring adjustment. Dev Psychol. 2006;42:486–99. doi: 10.1037/0012-1649.42.3.486. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Donald M, Dower J, Correa-Velez I, Jones M. Risk and protective factors for medically serious suicide attempts: A comparison of hospital-based with population-based samples of young adults. Aust N Z J Psychiatry. 2006;40:87–96. doi: 10.1080/j.1440-1614.2006.01747.x. [ DOI ] [ PubMed ] [ Google Scholar ] Park HS, Schepp KG, Hee Jang EH, Young Koo H. Predictors of suicidal ideation among high school students by gender in South Korea. J Sch Health. 2006;76:181–8. doi: 10.1111/j.1746-1561.2006.00092.x. [ DOI ] [ PubMed ] [ Google Scholar ] Hardt J, Sidor A, Nickel R, Kappis B, Petrak P, Egle U. Childhood adversities and suicide attempts: A retrospective study. J Fam Violence. 2008;23:713–8. [ Google Scholar ] Lizardi D, Thompson RG, Keyes K, Hasin D. Parental divorce, parental depression, and gender differences in adult offspring suicide attempt. J Nervous Ment Dis. 2009;197:899–904. doi: 10.1097/NMD.0b013e3181c299ac. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    }
+  ]
+}

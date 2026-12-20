@@ -1,0 +1,22 @@
+{
+  "name": "homeostatica-editorial",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pdf": "node build.mjs pdf",
+    "deck": "node build.mjs deck",
+    "pptx": "node build.mjs pptx",
+    "catalogo": "node build.mjs catalogo",
+    "qa": "node qa.mjs"
+  },
+  "dependencies": {
+    "@marp-team/marp-cli": "^4.5.1",
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^15.0.3",
+    "markdown-it-container": "^4.0.0",
+    "mermaid": "^11.17.2",
+    "pagedjs": "^0.4.3",
+    "pptxgenjs": "^4.0.1",
+    "puppeteer-core": "^26.1.0"
+  }
+}

@@ -1,0 +1,689 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Piretti L, Pappaianni E, Garbin C, Rumiati RI, Job R, Grecucci A [1-3].\n- **Exact Full Title:** The Neural Signatures of Shame, Embarrassment, and Guilt: A Voxel-Based Meta-Analysis on Functional Neuroimaging Studies [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Brain Sciences* (*Brain Sci.*), 2023, 13(4):559, doi: 10.3390/brainsci13040559, URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10136704/ [1, 4].\n- **Study Design:** Systematic literature review and coordinate-based voxel-wise Activation Likelihood Estimation (ALE) meta-analysis of task-related whole-brain functional neuroimaging (fMRI and PET) studies [5-7]. Region-of-interest (ROI), resting-state fMRI, diffusion tensor imaging (DTI), and voxel-based morphometry (VBM) studies were excluded [6].\n- **Population / Sample:** Healthy adults across included functional neuroimaging studies (for studies involving clinical, neurological, psychiatric, child, or adolescent populations, only contrasts involving healthy controls were included) [6]. Note on exact sample counts: the Abstract reports 17 studies for shame/embarrassment and 17 studies for guilt [5], whereas the Materials and Methods section reports 18 studies for the shame/embarrassment set (188 foci, 439 total subjects) and 22 studies for the guilt set (134 foci, 571 total subjects), after excluding 1 study (Bastin et al., 2021; N = 42, all female) from both sets due to no significant results in the contrast of interest [8, 9].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Literature Search & Inclusion Criteria:** A PubMed search (1 January 1995 to 13 February 2023) identified 169 studies, which were screened for English-language, task-related whole-brain fMRI or PET studies in healthy adults contrasting shame/embarrassment or guilt against neutral or other emotional conditions [6, 10]. Studies failing to distinguish shame/embarrassment from guilt were excluded [6].\n- **Included Guilt Paradigms:** Among the guilt studies, emotion was induced via verbal scripts (8 studies), combined verbal scripts and pictures (3 studies), interpersonal games (5 studies), autobiographical memory recollection via verbal scripts (3 studies), movies/videos (1 study reported in text; Table 2 lists Cheng et al., 2021 using a movie and Molenberghs et al., 2015 using video), an obedience paradigm (1 study), and an implicit association task (1 study) [8, 9].\n- **Meta-Analytic Software & Statistical Thresholds:** Coordinates were analyzed in MNI space (Talairach coordinates converted via GingerALE) using GingerALE v3.0.2 with the Turkeltaub et al. method to minimize within-study effects [7, 11]. Individual meta-analyses applied cluster-level family-wise error (FWE) correction (uncorrected voxel-level *p* < 0.001, 1000 permutations, cluster-level *p* < 0.05) [11]. Conjunction and contrast analyses (Shame/Embarrassment vs. Guilt and Guilt vs. Shame/Embarrassment) used 1000 permutations with false discovery rate (FDR pN) correction at *p* < 0.05 [11].\n- **Guilt-Specific Meta-Analysis Results (Significant Clusters):** Two significant clusters emerged for guilt processing [12, 13]:\n  1. **Cluster 1:** Left insula extending into the pars orbitalis of the inferior frontal gyrus (IFGorb), BA 13; cluster size = 1656 mm³; MNI coordinates (-32, 18, -10); ALE value = 24.88 × 10⁻³ [12, 13].\n  2. **Cluster 2:** Posterior part of the left middle temporal gyrus extending to the angular gyrus / superior temporal gyrus (STG/angular gyrus) at the left temporo-parietal junction (TPJ), labeled BA 18 in Table 4; cluster size = 904 mm³; MNI coordinates (-46, -58, 20); ALE value = 18.78 × 10⁻³ [12, 13].\n- **Shame/Embarrassment Meta-Analysis Results (Comparator Set):** Five significant clusters emerged: (1) left insula (BA 13; -32, 24, 0) and left IFGorb (BA 47; -38, 20, -18), 3592 mm³; (2) left anterior cingulate gyrus (BA 32; -10, 28, 28) and medial frontal gyrus (BA 8; -6, 24, 40), 1984 mm³; (3) right IFG pars triangularis (BA 46; 48, 36, 6), 1008 mm³; (4) right precentral gyrus (BA 9/6; 50, 8, 28), 840 mm³; and (5) left medial thalamus (-4, -8, 6), 760 mm³ [14, 15].\n- **Conjunction Analysis Results (Significant):** Shame/embarrassment and guilt shared one significant cluster in the **left dorsal anterior insula / left IFGorb** (BA 13; cluster size = 1000 mm³; MNI coordinates -36, 20, -6) [16, 17].\n- **Contrast Analysis Results (Significant vs. Null Findings):**\n  - **Guilt vs. Shame/Embarrassment:** **No significant results** (null finding; the left TPJ cluster did not survive direct statistical contrast against shame/embarrassment, and the medial prefrontal cortex [mPFC] / anterior cingulate cortex [ACC] did not show significant convergence in the guilt set or conjunction) [16-19].\n  - **Shame/Embarrassment vs. Guilt:** Two significant clusters in the **left ACC**: Cluster 1 (80 mm³; MNI -6, 29, 40) and Cluster 2 (32 mm³; MNI -5, 20, 33) [16, 17].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Moral Emotions & EFEC Model:** Moral emotions regulate social interactions and promote societal or others' welfare by motivating strategies optimal over the long term even when not functional in the short term (Haidt, 2003; Kroll & Egan, 2004; Ridley & de Waal, 1996; Sober & Wilson, 1998) [20]. Under the Event-Feature-Emotion Complexes (EFEC) model (Moll et al., 2005, 2008), moral cognition integrates prefrontal, temporal, and limbic circuits: the prefrontal cortex represents context-dependent event sequences (Grafman, 1995; Wood & Grafman, 2003), temporal lobes process social cues and context-independent social semantic knowledge (Ralph et al., 2017; Olson et al., 2013; Haxby et al., 2000), and the limbic system generates emotional and motivational states (Saper, 2000) [20]. Prior meta-analyses of moral cognition (Eres et al., 2018; Bzdok et al., 2012) consistently implicate the vmPFC, dmPFC, TPJ, precuneus, posterior cingulate cortex, left amygdala, anterior temporal lobes (ATL), and lateral orbitofrontal cortex [21].\n- **Self-Conscious Emotions & Conceptual Distinctions:** Self-conscious emotions (shame, embarrassment, guilt, pride) support the fundamental need to belong (Baumeister & Leary, 1995) and are evoked by self-reflection and self-evaluation following social or moral norm violations (Tangney et al., 2007; Bastin et al., 2016) [22]. Guilt arises when norm violations cause harm or suffering to others, typically within relationships or in-groups (Piretti et al., 2020; Grecucci et al., 2021; Hoffman, 1982; Fiske, 1991) [23]. Unlike shame (focused on a defective self) and embarrassment (focused on the apparent self/persona), guilt targets a specific wrong action, induces remorse and reparative behavior, and increases empathic concern rather than self-oriented distress (Tangney et al., 2007; Lewis, 1971; Grecucci et al., 2021) [23-25].\n- **Prior Neuroimaging Literature on Guilt:** A systematic review by Bastin et al. (2016) linked guilt selectively to the ventral ACC, precuneus, premotor cortex, and posterior temporal areas; guilt and shame jointly to the anterior insula and dorsal ACC; and guilt and embarrassment jointly to the dmPFC, vlPFC, and ATL [26]. A prior meta-analysis by Gifuni et al. (2017) reported guilt-related activation in the precuneus, dorsal ACC, dmPFC, and posterior temporal areas [18, 19, 26].\n- **Mechanistic Roles of Key Regions Discussed:**\n  - **TPJ:** Reliably implicated in distinguishing self- and other-actions and representing others' mental and affective states (Decety & Lamm, 2007) [18]. The relationship between guilt, empathy, and theory of mind is described as non-univocal: guilt increases understanding of others' states (Tangney et al., 2007), while perspective-taking and empathy are also necessary to experience guilt (Leith & Baumeister, 1998; Giammarco & Vernon, 2015) [18].\n  - **Anterior Insula:** Involved in interoception, pain perception, body awareness, emotional awareness, arousal, and self-reflection (Craig, 2009; Johnson et al., 2005; Modinos et al., 2009) [27]. Anterior insula lesions produce pain asymbolia (preserved pain localization without unpleasant bodily, emotional, or behavioral distress; Berthier et al., 1988) and attenuated arousal and valence ratings to emotional stimuli (Berntson et al., 2010) [27].\n  - **mPFC (noted as absent in the current guilt meta-analysis):** Supports high-level social-affective integration, self-reflection, person perception, affective appraisal, theory of mind, action-outcome prediction, and moral judgment (Amodio & Frith, 2006; Roy et al., 2012; Van der Meer et al., 2010; Mitchell et al., 2002; Frith & Frith, 2006; Alexander & Brown, 2011; Garrigan et al., 2016); mPFC damage impairs self-referential memory, self-evaluation, and self-referential verbal production (Philippi et al., 2012; Schmitz et al., 2006; Kurczek et al., 2015) [19].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Guilt is a negative, moral, self-conscious emotion evoked by self-reflection and self-evaluation when a violation of social norms induces harm or suffering to other individuals, typically within a relationship or among members of the same group [22, 23]. It is intrapsychic (occurring alone), targets a specific behavior rather than the entire self, involves accepting responsibility, and promotes long-term optimal social behavior [20, 23, 24].\n- **2. Associated or Derived Emotions:** Guilt belongs to the moral self-conscious emotions alongside shame, embarrassment, and pride [22]. It induces remorse and is associated with increased empathic concern toward others, while showing a decreased relation with aggression, hostility, violence, and externalization [23, 24].\n- **3. Phenomenology & Subjective Pain:** Compared to shame, guilt is characterized as less painful and easier to recognize [24]. Subjectively, it involves remorse and other-oriented empathic concern rather than the self-oriented emotional distress and social pain characteristic of shame and embarrassment [23, 28]. Its shared activation of the left anterior insula is interpreted as reflecting emotional intensity/arousal and awareness of the subjective emotional experience [27].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Guilt relies on self-reflection, self-directed evaluation, perspective-taking, and theory of mind [18, 22, 27]. Its cognitive appraisal targets a specific wrong action rather than global self-defectiveness, accompanied by internal attribution of blame and acceptance of responsibility [23, 24].\n- **7. Compensatory Behavioral Patterns:** Guilt motivates approach-oriented, pro-social reparative behaviors aimed at repairing the wrong action or situation (such as restitution/compensation) and is associated with reduced aggression, hostility, violence, and externalization [9, 23, 24, 29]. This contrasts with shame and embarrassment, which motivate hiding, withdrawal, and motor/speech inhibition [24, 25, 29].\n- **10. Main Triggers:** Real-world triggers involve violating social norms in a manner that harms or causes suffering to others within a relationship or in-group [23]. In functional neuroimaging studies, guilt has been elicited using verbal scripts, pictures, combined scripts and pictures, movies/videos, autobiographical memory recollection, interpersonal games (e.g., Prisoner's Dilemma, group-based guilt tasks, restitution/donation tasks), obedience paradigms, and implicit association tasks (e.g., prejudice feedback) [8, 9].\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - *Current Meta-Analytic Findings:* Guilt consistently engages the **left anterior insula / IFGorb (BA 13)** (shared with shame/embarrassment, supporting emotional awareness, arousal, interoception, and self-reflection) and the **left posterior middle temporal gyrus / STG / angular gyrus (left TPJ)** (supporting self-other action distinction, theory of mind, and representing others' mental and affective states) [12, 13, 16-18, 27]. Direct contrast of guilt vs. shame/embarrassment yielded no significant clusters, and mPFC/dACC convergence was not observed in the guilt meta-analysis [16, 17, 19].\n  - *Cited Literature Circuits:* Moral cognition broadly recruits prefrontal-temporal-limbic networks (vmPFC, dmPFC, TPJ, precuneus, PCC, left amygdala, ATL, lateral OFC) [20, 21], while prior reviews/meta-analyses of guilt have also implicated ventral and dorsal ACC, precuneus, premotor areas, dmPFC, vlPFC, ATL, and posterior temporal areas [26].\n- **17. Typical Relational Consequences:** Guilt typically occurs within interpersonal relationships or in-groups, increases empathic concern and perspective-taking toward others, reduces aggression/hostility/externalization, and motivates pro-social reparative actions that regulate social interactions and promote societal welfare [18, 20, 23, 24, 29].\n- **20. Integrative Psychophysiological Loop:** The source outlines a cognitive-affective-neural-behavioral loop for guilt: a norm violation that harms another triggers self-evaluation and perspective-taking/theory of mind (supported by the left TPJ) alongside emotional awareness and arousal (supported by the left anterior insula), which generates remorse and motivates pro-social reparative behavior [18, 23, 27]. Furthermore, guilt and empathy/theory of mind interact bidirectionally, as perspective-taking is required to experience guilt and guilt in turn enhances understanding of others' affective and mental states [18]. Autonomic, endocrine, and systemic physiological layers are not examined in this source.\n\n---\n\n### D. Author-Stated Methodological Limitations\n- Small number of studies investigating shame and embarrassment separately, which prevented running distinct meta-analyses for shame and embarrassment [30].\n- Relatively small sample sizes in most of the included primary neuroimaging studies [30].\n- Wide heterogeneity of experimental paradigms used to elicit self-conscious emotions (e.g., reading verbal scripts, viewing vignettes, recalling autobiographical memories), which may affect the reliability of the results [30].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 4, 6, 8, 9, 11, 13, 14, 15, 16, 18, 19, 21` [6, 9, 19, 22, 27, 28, 30].",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Guilt\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "bb89ddca-79fd-468a-aa45-e9d096c884d4",
+  "sources_used": [
+    "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c"
+  ],
+  "citations": {
+    "1": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "2": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "3": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "4": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "5": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "6": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "7": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "8": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "9": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "10": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "11": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "12": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "13": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "14": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "15": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "16": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "17": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "18": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "19": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "20": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "21": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "22": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "23": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "24": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "25": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "26": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "27": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "28": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "29": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+    "30": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c"
+  },
+  "references": [
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 1,
+      "chunk_id": "3d06dfb4-79e2-4a4e-a368-ad67871a8ee7",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Brain Sci . 2023 Mar 26;13(4):559. doi: 10.3390/brainsci13040559 Search in PMC Search in PubMed View in NLM Catalog Add to search The Neural Signatures of Shame, Embarrassment, and Guilt: A Voxel-Based Meta-Analysis on Functional Neuroimaging Studies Luca Piretti Luca Piretti 1 Clinical and Affective Neuroscience Laboratory, Department of Psychology and Cognitive Sciences, University of Trento, 38068 Rovereto, Italy 2 Marica de Vincenzi Onlus Foundation, 38122 Trento, Italy"
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 2,
+      "chunk_id": "ee82f809-7c83-40f8-8499-c3f62a86feac",
+      "cited_text": "Find articles by Luca Piretti 1, 2 , Edoardo Pappaianni Edoardo Pappaianni 3 Mental Health Services in the Capital Region of Denmark, Psychiatric Center Ballerup, 2750 Ballerup, Denmark Find articles by Edoardo Pappaianni 3 , Claudia Garbin Claudia Garbin 1 Clinical and Affective Neuroscience Laboratory, Department of Psychology and Cognitive Sciences, University of Trento, 38068 Rovereto, Italy Find articles by Claudia Garbin 1 , Raffaella Ida Rumiati Raffaella Ida Rumiati 4 Neuroscience and Society Laboratory, Neuroscience Area, SISSA, 34136 Trieste, Italy"
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 3,
+      "chunk_id": "6916e3c2-dd54-4d6c-8c11-6562cd298338",
+      "cited_text": "Find articles by Raffaella Ida Rumiati 4 , Remo Job Remo Job 1 Clinical and Affective Neuroscience Laboratory, Department of Psychology and Cognitive Sciences, University of Trento, 38068 Rovereto, Italy Find articles by Remo Job 1 , Alessandro Grecucci Alessandro Grecucci 1 Clinical and Affective Neuroscience Laboratory, Department of Psychology and Cognitive Sciences, University of Trento, 38068 Rovereto, Italy 5 Center for Medical Sciences, University of Trento, 38122 Trento, Italy Find articles by Alessandro Grecucci 1, 5, *"
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 4,
+      "chunk_id": "7f3139be-ce22-44d1-9e13-37bbdae5d14f",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC10136704/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 5,
+      "chunk_id": "e893d4dd-0646-4a64-b77a-fc2b138d7252",
+      "cited_text": "Correspondence: alessandro.grecucci@unitn.it Roles David E Fleck : Academic Editor Received 2022 Dec 30; Revised 2023 Mar 10; Accepted 2023 Mar 16; Collection date 2023 Apr. © 2023 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( https://creativecommons.org/licenses/by/4.0/ ). PMC Copyright notice PMCID: PMC10136704 PMID: 37190524 Abstract Self-conscious emotions, such as shame and guilt, play a fundamental role in regulating moral behaviour and in promoting the welfare of society. Despite their relevance, the neural bases of these emotions are uncertain. In the present meta-analysis, we performed a systematic literature review in order to single out functional neuroimaging studies on healthy individuals specifically investigating the neural substrates of shame, embarrassment, and guilt. Seventeen studies investigating the neural correlates of shame/embarrassment and seventeen studies investigating guilt brain representation met our inclusion criteria. The analyses revealed that both guilt and shame/embarrassment were associated with the activation of the left anterior insula, involved in emotional awareness processing and arousal. Guilt-specific areas were located within the left temporo-parietal junction, which is thought to be involved in social cognitive processes. Moreover, specific activations for shame/embarrassment involved areas related to social pain (dorsal anterior cingulate and thalamus) and behavioural inhibition (premotor cortex) networks. This pattern of results might reflect the distinct action tendencies associated with the two emotions."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 6,
+      "chunk_id": "b39af918-281f-4cca-8c96-d320776d4b8c",
+      "cited_text": "Subsequently, we refined our research by applying the following criteria: (1) Papers originally published in English; (2) fMRI or PET studies including task-related whole brain analyses. Studies reporting a region of interest (ROI analyses, resting-state fMRI analyses, diffusion tensor imaging (DTI), or voxel-based morphometry (VBM)) were excluded; (3) Participants were healthy adults: in the case of studies involving neurological or psychiatric patients, children, or adolescents, we considered only contrasts involving healthy controls, if reported; (4) Studies investigating the neural underpinnings of shame and guilt were included into two different sets, for two distinct meta-analyses. Specifically, we included studies contrasting shame/embarrassment vs. neutral or other emotional conditions, and guilt vs. neutral or other emotional conditions. Studies failing to distinguish embarrassment/shame and guilt were excluded."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 7,
+      "chunk_id": "cf17a54d-51f0-430e-b1ff-8493719902ee",
+      "cited_text": "Open in a new tab Statistical Analysis Analyses were conducted using the software GingerALE v3.0.2 (URL = http://brainmap.org/ accessed on 13 February 2023). The activation likelihood estimation method, implemented in the software [ 75 , 76 , 77 ], uses probability theory to define the spatial convergence of foci reported in the selected studies. Specifically, a Gaussian blur with an empirically-derived full width half maximum (dependent on the number of participants included in the study) is applied to each focus from a single study. Then, all the foci from a single study are represented in a modelled activation map and voxel-wise ALE scores are computed combining all the individual maps. To distinguish between true convergence of foci from random noise, a permutation test is applied. We adopted the method described by Turkeltaub et al. [ 77 ] that minimises within-study effects, preventing the summation of foci from the same experiment that are placed close to each other. For studies reporting between-subjects contrasts, we used the number of participants included in the smallest group as the total number of study participants."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 8,
+      "chunk_id": "3ecacfa7-6d04-4442-95f0-e19783520e43",
+      "cited_text": "Since the difference between shame and embarrassment is not clear-cut, as they can be classified according to different criteria, since they elicit the same physiological reactions and the same action tendencies, and since their distinction is still a matter of debate, we decided to include both shame and embarrassment in the same set. This method allowed us to identify 18 studies for the shame/embarrassment set (188 foci, 439 total subjects) and 22 studies (one study was excluded in both sets because the contrast of interest did not show any significant result) for the guilt set (134 foci, 571 total subjects) (see Table 2 ). The most used paradigm in the studies analysed was emotion induction through verbal scripts (shame/embarrassment = 6, guilt = 8), pictures (shame/embarrassment = 5), both scripts and pictures (guilt = 3), vignettes (shame/embarrassment = 5), or movies (guilt = 1), while a few studies used the recollection of autobiographical memories through verbal scripts (shame/embarrassment = 1; guilt = 3), interpersonal games (shame/embarrassment = 1, guilt = 5), obedience paradigm (guilt = 1), or implicit association task (guilt = 1)."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 9,
+      "chunk_id": "4b9a632d-6b83-4e82-8288-9fbdeee134eb",
+      "cited_text": "Table 2. Studies investigating shame/embarrassment and guilt brain processing. <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Subset",
+            "Authors",
+            "Paradigm",
+            "Stimulus Type",
+            "Contrasts",
+            "Foci",
+            "Subjects (Females)"
+          ],
+          [
+            "Shame/ embarrassment",
+            "Bas-Hogendam et al., 2017 [",
+            "Induction",
+            "Verbal scripts",
+            "Unintentional violations > neutral",
+            "5",
+            "21 (15)"
+          ],
+          [
+            "^^",
+            "Bastin et al., 2021 [",
+            "Induction",
+            "Verbal scripts",
+            "Shame during reflection",
+            "None",
+            "42 (42)"
+          ],
+          [
+            "^^",
+            "Berthoz et al., 2002 [",
+            "Induction",
+            "Verbal scripts",
+            "Unintentional violations > normal",
+            "15",
+            "12 (0)"
+          ],
+          [
+            "^^",
+            "Finger et al., 2006 [",
+            "Induction",
+            "Verbal scripts",
+            "Moral and social with audience > social and neutral without audience",
+            "2",
+            "16 (-)"
+          ],
+          [
+            "^^",
+            "Krach et al., 2011 [",
+            "Induction",
+            "Vignettes",
+            "Vicarious embarrassment > neutral",
+            "9",
+            "32 (17)"
+          ],
+          [
+            "^^",
+            "Krach et al., 2015 [",
+            "Induction",
+            "Vignettes",
+            "Social pain > social neutral",
+            "17",
+            "16 (0)"
+          ],
+          [
+            "^^",
+            "Laneri et al., 2017 [",
+            "Induction",
+            "Vignettes",
+            "Empathic embarrassment > neutral",
+            "14",
+            "51 (21)"
+          ],
+          [
+            "^^",
+            "Melchers et al., 2015 [",
+            "Induction",
+            "Pictures",
+            "Vicarious embarrassment > neutral",
+            "6",
+            "60 (39)"
+          ],
+          [
+            "^^",
+            "Mayer et al., 2020 [",
+            "Induction",
+            "Vignettes",
+            "([allo: shared > neutral + non-shared > neutral] ∩ [ego: shared > neutral + non-shared > neutral]).",
+            "13",
+            "48 (26)"
+          ],
+          [
+            "^^",
+            "Michl et al., 2012 [",
+            "Induction",
+            "Verbal scripts",
+            "Shame > neutral",
+            "10",
+            "14 (7)"
+          ],
+          [
+            "^^",
+            "Moll et al., 2008 [",
+            "Induction",
+            "Verbal scripts",
+            "Embarrassment > neutral",
+            "5",
+            "12 (6)"
+          ],
+          [
+            "^^",
+            "Morita et al., 2008 [",
+            "Induction",
+            "Self- and other-faces",
+            "Self-face > other-face",
+            "9",
+            "19 (10)"
+          ],
+          [
+            "^^",
+            "Morita et al., 2012 [",
+            "Induction",
+            "Self- and other-faces",
+            "Self-face > other-face",
+            "29",
+            "15 (2)"
+          ],
+          [
+            "^^",
+            "Morita et al., 2013 [",
+            "Induction",
+            "Self- and other-faces",
+            "Self-face > other-face",
+            "17",
+            "32 (16)"
+          ],
+          [
+            "^^",
+            "Morita et al., 2016 [",
+            "Induction",
+            "Self- and other-faces",
+            "Self-face > other-face",
+            "13",
+            "18 (0)"
+          ],
+          [
+            "",
+            "Stroth et al., 2019 [",
+            "Induction",
+            "Vignettes",
+            "f-cg: (sks + nks) > ns",
+            "2",
+            "9 (9)"
+          ],
+          [
+            "",
+            "Takahashi et al., 2004 [",
+            "Induction",
+            "Verbal scripts",
+            "Embarrassment > neutral",
+            "10",
+            "19 (9)"
+          ],
+          [
+            "",
+            "Wagner et al., 2011 [",
+            "Recollection",
+            "Verbal scripts",
+            "Shame > neutral",
+            "10",
+            "15 (15)"
+          ],
+          [
+            "",
+            "Zhu et al., 2018 [",
+            "Interpersonal game",
+            "Pictorial stimuli (dots)",
+            "Shame > happiness",
+            "2",
+            "30 (17)"
+          ],
+          [
+            "Guilt",
+            "Basile et al., 2010 [",
+            "Induction",
+            "Verbal and facial stimuli",
+            "Guilt > anger and sadness",
+            "3",
+            "22 (13)"
+          ],
+          [
+            "",
+            "Bastin et al., 2021 [",
+            "Induction",
+            "Verbal scripts",
+            "Guilt during reflection",
+            "None",
+            "42 (42)"
+          ],
+          [
+            "",
+            "Cheng et al., 2021 [",
+            "Obedience paradigm",
+            "Movie",
+            "Positive correlation of guilt ratings in the harm > neutral condition",
+            "10",
+            "61 (32)"
+          ],
+          [
+            "",
+            "Dominguez et al., 2018 [",
+            "Induction",
+            "Pictures",
+            "Incorrect versus correct shooting decisions",
+            "2",
+            "48 (35)"
+          ],
+          [
+            "",
+            "Finger et al., 2006 [",
+            "Induction",
+            "Verbal scripts",
+            "Moral > social and neutral",
+            "5",
+            "16 (-)"
+          ],
+          [
+            "",
+            "Fourie et al., 2014 [",
+            "Implicit association task",
+            "Verbal and facial stimuli",
+            "Prejudice feedback > neutral feedback",
+            "5",
+            "22 (22)"
+          ],
+          [
+            "",
+            "Gilead et al., 2016 [",
+            "Induction",
+            "Verbal scripts",
+            "Guilt > anger, joy, pride",
+            "10",
+            "19 (14)"
+          ],
+          [
+            "",
+            "Gradin et al., 2016 [",
+            "Interpersonal game",
+            "Verbal",
+            "Defection > cooperation",
+            "6",
+            "25 (17)"
+          ],
+          [
+            "",
+            "Green et al., 2012 [",
+            "Induction",
+            "Verbal scripts",
+            "Guilt > indignation (within HC)",
+            "7",
+            "22 (18)"
+          ],
+          [
+            "",
+            "Kedia et al., 2008 [",
+            "Induction",
+            "Verbal scripts",
+            "Guilt > self-anger",
+            "4",
+            "29 (14)"
+          ],
+          [
+            "",
+            "Li et al., 2020 [",
+            "Interpersonal game",
+            "Pictorial stimuli (dots)",
+            "Out-group_ Commit > Out-group_ Observe",
+            "2",
+            "31 (19)"
+          ],
+          [
+            "",
+            "Michl et al., 2012 [",
+            "Induction",
+            "Verbal scripts",
+            "Guilt > neutral",
+            "19",
+            "14 (7)"
+          ],
+          [
+            "",
+            "Moll et al., 2008 [",
+            "Induction",
+            "Verbal scripts",
+            "Guilt > neutral",
+            "6",
+            "12 (6)"
+          ],
+          [
+            "",
+            "Molenberghs et al., 2015 [",
+            "Induction",
+            "Video",
+            "Civilians > Soldiers",
+            "3",
+            "48 (24)"
+          ],
+          [
+            "",
+            "Morey et al., 2012 [",
+            "Induction",
+            "Verbal scripts",
+            "Positive correlation of guilt",
+            "6",
+            "16 (0)"
+          ],
+          [
+            "",
+            "Nihonsugi et al., 2021 [",
+            "Interpersonal game",
+            "Pictorial stimuli (cross)",
+            "",
+            "6",
+            "52 (26)"
+          ],
+          [
+            "",
+            "Peth et al., 2015 [",
+            "Recollection",
+            "Verbal",
+            "Guilty action > neutral",
+            "10",
+            "20 (6)"
+          ],
+          [
+            "",
+            "Shin et al., 2000 [",
+            "Recollection",
+            "Verbal scripts",
+            "Guilt > neutral",
+            "8",
+            "8 (0)"
+          ],
+          [
+            "",
+            "Takahashi et al., 2004 [",
+            "Induction",
+            "Verbal scripts",
+            "Guilt > neutral",
+            "5",
+            "19 (9)"
+          ],
+          [
+            "",
+            "Ty et al., 2017 [",
+            "Induction",
+            "Verbal and pictorial stimuli",
+            "Restitution > harm",
+            "1",
+            "18 (9)"
+          ],
+          [
+            "",
+            "Wagner et al., 2011 [",
+            "Recollection",
+            "Verbal scripts",
+            "Guilt > neutral",
+            "10",
+            "15 (15)"
+          ],
+          [
+            "",
+            "Yu et al., 2013 [",
+            "Interpersonal game",
+            "Pictorial stimuli (dots)",
+            "Self-incorrect > both incorrect",
+            "1",
+            "24 (11)"
+          ],
+          [
+            "",
+            "Zhu et al., 2019 [",
+            "Interpersonal game",
+            "Pictorial stimuli (dots)",
+            "Guilt > happiness",
+            "5",
+            "30 (17)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 10,
+      "chunk_id": "81e60476-d1a9-4b6f-a7d9-88152366a7b7",
+      "cited_text": "2. Materials and Methods In order to find studies investigating the neural underpinnings of shame, embarrassment, and guilt, we conducted a research on PubMed (URL = https://www.ncbi.nlm.nih.gov/pubmed/ accessed on 1 January 2022) using the terms ((“fMRI” OR “functional magnetic resonance imaging” OR “PET”) AND (“shame” OR “embarrassment” OR “guilt” OR “moral emotions” OR “self-conscious emotions” OR “moral violations” OR “social standard violation”)) and setting a range of dates between 1 January 1995 and 13 February 2023. This research identified 169 studies."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 11,
+      "chunk_id": "983d5168-e2ad-4a41-ac24-8fe8f75f45dc",
+      "cited_text": "The analyses were performed on the studies' coordinates in MNI space. So, in the case of studies reporting coordinates in Talairach space, we converted them to MNI space using the coordinate converter of the GingerALE software, while we kept the same coordinates in studies reporting results in MNI space. For each set of studies, we performed the meta-analysis applying a cluster-level family-wise error correction using an uncorrected p -value < 0.001 for individual voxels, 1000 permutations, and a cluster-level threshold of p < 0.05, as suggested by Eickhoff and collaborators [ 78 ]. Finally, we performed further analyses to show possible overlaps or differences among the two emotions. We ran (1) a conjunction analysis aiming to elucidate common neural activations of shame/embarrassment and guilt; and (2) contrast analyses in order to highlight specific neural activations of either shame/embarrassment or guilt. Contrast analyses were performed subtracting one of the outputs of the previous analyses (ALE images) to the other (i.e., Shame/Embarrassment vs. Guilt, Guilt vs. Shame/Embarrassment). Then, simulations on data created by pooling the original data of both study groups into two new groups (same sample size as the original groups) were performed. Subsequently, a new subtraction map was computed with the two new datasets (subtracting one to the other) and it was compared to the true data. After 1000 permutations, a voxel-wise p -value image revealed, for each voxel, where the real data is located in the distribution of all the possible values (for that specific voxel). Values were converted into z-scores. We adopted an FDR correction (FDR pN in GingerALE) with p < 0.05 [ 76 , 79 , 80 ]. The specific contribution of each study to cluster formation can be found in the Supplementary Materials . Results are visualised using SurfICE (URL = https://www.nitrc.org/projects/surfice/ accessed on 1 March 2023)."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 12,
+      "chunk_id": "30d46bc8-ebef-4b33-a068-aefde02fc009",
+      "cited_text": "Open in a new tab Note: the table shows the results of the meta-analysis on shame/embarrassment neural correlates. BA = Brodmann's area, IFGorb = inferior frontal gyrus pars orbitalis , IFGtri = inferior frontal gyrus pars triangularis . Coordinates reported are in MNI space. 3.2. Guilt The meta-analysis on guilt revealed two significant clusters (see Figure 2 and Table 4 ). One cluster was located at the level of the insula, involving also the orbital part of IFG (cluster 1). The other cluster was located on the posterior part of the left middle temporal gyrus, extending also to the angular gyrus at the junction between the temporal and parietal lobe (cluster 2)."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 13,
+      "chunk_id": "b63961f1-7670-4758-ba87-21d98e9839da",
+      "cited_text": "Figure 2. Open in a new tab Results of the meta-analysis on guilt neural correlates. Bars represent ALE scores. Table 4. Results of the meta-analysis on guilt processing. | Cluster | Cluster Size (mm 3 ) | Coordinates ||| ALE Value (^10 3 ) | Lateralisation | Anatomical Label | BA | | ^^ | ^^ | x | y | z | ^^ | ^^ | ^^ | ^^ | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 1 | 1656 | −32 | 18 | −10 | 24.88 | Left | Insula/IFGorb | 13 | | 2 | 904 | −46 | −58 | 20 | 18.78 | Left | STG/angular gyrus | 18 |"
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 14,
+      "chunk_id": "b1bf5fcc-1c44-4686-9b7a-6160a6a3bb6c",
+      "cited_text": "3. Results 3.1. Shame/Embarrassment The meta-analysis on shame/embarrassment revealed five significant clusters (see Figure 1 and Table 3 ). One cluster included the left anterior insula and the pars orbitalis of the left inferior frontal gyrus (cluster 1), while three clusters were located within the frontal lobes and included the left anterior cingulate cortex (cluster 2), the right inferior frontal gyrus (IFG, cluster 3), and the right precentral gyrus (cluster 4). It is worth noting that clusters 3 and 4 received an important contribution from studies contrasting self- vs. other-face stimuli (see Supplementary Materials ). The other clusters were located within the medial portion of the left thalamus (cluster 5)."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 15,
+      "chunk_id": "a124f157-f36d-4883-8ed4-d43883fce695",
+      "cited_text": "Figure 1. Open in a new tab Results of the meta-analysis on shame/embarrassment neural correlates. Bars represent ALE scores. Table 3. Results of the meta-analysis on shame/embarrassment processing. | Cluster | Volume (mm 3 ) | Coordinates ||| ALE Value (^10 3 ) | Lateralisation | Anatomical Label | BA | | ^^ | ^^ | x | y | z | ^^ | ^^ | ^^ | ^^ | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 1 | 3592 | −32 | 24 | 0 | 25.70 | Left | Insula | 13 | | | | −38 | 20 | −18 | 15.48 | | IFGorb | 47 | | 2 | 1984 | −10 | 28 | 28 | 21.26 | Left | Anterior cingulate gyrus | 32 | | | | −6 | 24 | 40 | 20.42 | | Medial frontal gyrus | 8 | | 3 | 1008 | 48 | 36 | 6 | 24.95 | Right | IFGtri | 46 | | 4 | 840 | 50 | 8 | 28 | 19.80 | Right | Precentral gyrus | 9/6 | | 5 | 760 | −4 | −8 | 6 | 21.64 | Left | Thalamus | |"
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 16,
+      "chunk_id": "7ef2a49b-122a-482a-b00c-69ef5281a645",
+      "cited_text": "Open in a new tab Note: the table shows the results of the meta-analysis on guilt neural correlates. BA = Brodmann's area, IFGorb = inferior frontal gyrus pars orbitalis, STG = superior temporal gyrus. Coordinates are in MNI space. 3.3. Contrast Analyses Conjunction analyses (see Figure 3 and Table 5 ) showed that both shame/embarrassment and guilt shared the activation of one cluster located within the left dorsal anterior insula and the pars orbitalis of the left inferior frontal gyrus. Contrast analyses (see Figure 3 and Table 5 ) revealed two significant clusters for the contrast 'shame/embarrassment vs. guilt', both at the level of the anterior cingulate cortex. The contrast 'guilt vs. shame/embarrassment' yielded no significant result."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 17,
+      "chunk_id": "6d6ade9b-7d44-45cb-8f20-c10f9cdc0a14",
+      "cited_text": "Figure 3. Open in a new tab Contrast analysis results. In purple, conjunction analysis (shame/embarrassment and guilt); in yellow, specific activations of shame/embarrassment vs. guilt. Table 5. Contrast analyses results. <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 8,
+        "rows": [
+          [
+            "Cluster",
+            "Cluster Size (mm",
+            "Coordinates",
+            "",
+            "",
+            "Lateralisation",
+            "Anatomical Label",
+            "BA"
+          ],
+          [
+            "",
+            "",
+            "x",
+            "y",
+            "z",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 18,
+      "chunk_id": "40ced83e-4ea5-4371-bf81-12ace38c5e4d",
+      "cited_text": "4.2. The Guilt Network Differently from shame and embarrassment, guilt is thought to be associated with social abilities, such as empathy and theory of mind, which were proposed to be specifically related to guilt generation [ 19 , 93 ]. In our meta-analysis, we found an association between guilt processing and TPJ, which was reliably found as a crucial area for distinguishing self- and other-actions, and representing other individuals' mental and affective states, see [ 94 ] for a meta-analysis. Although the association between guilt and TPJ did not reach the significance level in the contrast analyses (i.e., guilt vs. shame/embarrassment), considering the convergence with a previous meta-analysis of guilt processing [ 40 ] and the associations between guilt processing and theory of mind, and theory of mind and TPJ, we believe that TPJ should be taken into consideration as a crucial area in the processing of guilt. However, the association between guilt, empathy, and theory of mind is not univocal. On the one hand, guilt is thought to increase the understanding of others' affective and mental states [ 18 ]; on the other, taking others' perspective and empathising with others seem to be crucial in order to experience guilt [ 95 ]. Hence, our results might refer to functions that are cause or consequence of the emotional experience."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 19,
+      "chunk_id": "9d6dba8a-e077-4b1b-b0b7-0e3ba080a066",
+      "cited_text": "Our conjunction analysis did not show the involvement of the mPFC in representing both shame/embarrassment and guilt. Although our meta-analysis on shame/embarrassment revealed the activation of the ACC and the left mPFC (cluster 2), the same analysis on guilt did not show this cluster of activation. It is worth noting that these clusters of activation overlap with the results of a previous meta-analysis on guilt processing [ 40 ]. The mPFC represents a high-level integration area and is thought to support different aspects of social and affective processing [ 102 , 103 ] ranging from self-reflection [ 104 ], person perception [ 105 ], affective appraisal [ 106 , 107 ], theory of mind [ 108 ], learning, and predicting actions outcomes [ 109 ]. Moreover, the same area was found to be active in functional neuroimaging studies investigating moral judgement when moral evaluations were contrasted with non-moral or neutral baselines [ 110 ]. If, on the one hand, it has been proposed that the mPFC associates external stimuli (e.g., context-based information) with their socio-emotional value through a connection with anterior temporal lobes [ 8 ], on the other, it might be involved in self-referential processing (e.g., representation of traits, abilities, attitudes, and behaviours regarding the self), which is necessary in order to generate self-conscious emotions. This latter hypothesis seems to be confirmed by neuropsychological studies showing that patients with damage in the mPFC were impaired in self-referential memory [ 111 ]), self-evaluation [ 112 ], and self-referential verbal production [ 113 ]."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 20,
+      "chunk_id": "359c30eb-fe63-4703-a92d-332eca9af0ab",
+      "cited_text": "Keywords: self-conscious emotions, shame, embarrassment, guilt, moral emotions, anterior insula 1. Introduction Moral emotions are crucial in regulating social interactions, as they promote the welfare of society or of other people [ 1 ] Indeed, they provide the emotional drive to properly behave in social interactions [ 2 , 3 , 4 ], forcing individuals to implement strategies that are optimal over a long period, even though they do not appear functional in the short period [ 5 , 6 ]. It has been proposed that moral cognition depends on the prefrontal, temporal, and limbic circuits, and is associated with the integration of context-independent and -dependent information and with the accompanying emotional reactions (event-feature-emotion complexes model, EFEC) [ 7 , 8 ]. Specifically, the prefrontal cortex seems to be responsible for representing context-dependent knowledge of event sequences [ 9 , 10 ], the temporal lobes for perceiving social cues and for representing context-independent social semantic knowledge [ 11 , 12 , 13 ], and the limbic system for the generation of emotional and motivational states [ 14 ]. Hence, according to the EFEC model, the generation of moral emotions, including self-conscious emotions, relies on the integrity of a network including prefrontal, temporal, and limbic areas [ 7 , 8 ]."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 21,
+      "chunk_id": "02d485ff-403a-475c-908b-4714b1c38075",
+      "cited_text": "Several studies investigating the neural substrates of moral cognition [ 15 , 16 ] confirmed the anatomical predictions of this model and better defined the topography of the brain areas associated with moral processing. Indeed, they showed that the ventromedial and dorsomedial prefrontal cortices (vmPFC and dmPFC, respectively), the temporo-parietal junction (TPJ), the precuneus, the posterior cingulate cortex, the left amygdala, the anterior temporal lobes (ATL), and the lateral orbitofrontal cortex were consistently found activated in neuroimaging studies investigating moral processing [ 3 , 4 , 15 , 16 ]."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 22,
+      "chunk_id": "6a88f26b-8182-4fb5-8029-00b5cfc270f0",
+      "cited_text": "Among moral emotions, a sub-group of emotions (e.g., shame, embarrassment, guilt, and pride) defined as self-conscious emotions helps individuals to navigate the complexities of fitting into groups [ 1 ], satisfying the human need of belonging to social groups [ 17 ]. Self-conscious emotions are evoked by self-reflection and self-evaluation [ 18 ], and occur when social norms or agreed-upon social rules are violated [ 19 ], providing an immediate feedback that promotes inhibition or reinforcement of behaviour [ 3 , 4 , 18 ] (see Table 1 ). One case in point is shame, which has been proposed as an algorithm the brain uses to inhibit socially and morally unwanted behaviours [ 3 , 4 ]."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 23,
+      "chunk_id": "c041793f-dba8-4ec7-93d9-400c785c9b62",
+      "cited_text": "If the difference between shame and embarrassment is not as clear-cut, the distinction between guilt and the other two emotions is more evident. Guilt occurs when the violation of social norms induces harm or suffering to other individuals [ 3 , 4 , 37 ], typically in a relationship or among members of the same group [ 38 ]. Differently from shame and embarrassment, in which the self and the persona, respectively, are perceived as defective, in guilt, a specific action is typically perceived as wrong [ 34 , 37 , 39 ]. The occurrence of guilt induces remorse and behavioral responses that aim to repair the wrong action [ 18 ]. This difference in the focus of shame and guilt, self-oriented and other-oriented, respectively, has important consequences on empathy for other people: while guilt tends to increase the empathic concern towards other people, empathic responses seem to be disrupted by the self-oriented distress associated with shame [ 18 ]."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 24,
+      "chunk_id": "4c84780f-5bf6-45c0-8916-17986b58cc6d",
+      "cited_text": "Table 1. Differences between shame and guilt. <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "",
+            "Shame",
+            "Guilt"
+          ],
+          [
+            "Target",
+            "What we are: related to the entire self. ”I'm bad”",
+            "What we do: related to specific behaviours. “What I did has been bad”"
+          ],
+          [
+            "Level",
+            "Interpersonal—it occurs only with others",
+            "Intrapsychic—it occurs alone"
+          ],
+          [
+            "Emotional activation",
+            "Painful",
+            "Less painful"
+          ],
+          [
+            "Emotional perception",
+            "Difficult to recognize",
+            "Easy to recognize"
+          ],
+          [
+            "Action tendency",
+            "Motivates hiding and inhibition",
+            "Motivates reparation of the situation"
+          ],
+          [
+            "Relation with aggression, hostility, violence, externalization",
+            "Increased for shame-proneness individuals",
+            "Decreased for guilt-proneness individuals"
+          ],
+          [
+            "Scapegoat",
+            "Blame mainly others",
+            "Blame myself"
+          ],
+          [
+            "Responsibility",
+            "Deflected outward",
+            "Accepted"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 25,
+      "chunk_id": "d0bfca05-ecce-4743-be06-ce1b507f8c7d",
+      "cited_text": "Open in a new tab Adapted from Grecuccu et al., 2021 [ 4 ] and Tangney et al., 2007 [ 18 ]. While the EFEC model might explain the cognitive processes underlying all self-conscious emotions, which are all induced by moral and social norm violation [ 19 ], it does not make any prediction about the different processes that might occur in different types of emotions such as the negative self-conscious emotions. Indeed, even though shame, embarrassment, and guilt are often (but culpably) used interchangeably, they appear to be substantially different [ 20 ]. Shame is typically elicited by the belief that the individual's violation of standards of morality, aesthetics, or competence defines who the individual is [ 21 ]. Hence, it involves the way the individual perceives themselves and how they believe other people see them and their inadequacy to fulfil social standards [ 22 ]. The distinction between shame and embarrassment is still a matter of debate (for review see [ 23 ]). If, on the one hand, embarrassment might be considered a dimension of shame [ 24 ], on the other, it might represent a distinct emotional entity [ 25 , 26 ]. Embarrassment seems related to trivial social transgressions, occurring suddenly and in public contexts, especially in the presence of individuals with equal or higher hierarchical social status [ 1 , 26 , 27 , 28 , 29 ]. Conversely, shame emerges when one personally perceives the serious violation of a moral norm, which might be also experienced in private situations [ 26 , 29 ]. Furthermore, shame and embarrassment also differ in intensity (i.e., shame is more intense than embarrassment) [ 30 ], in duration (i.e., shame is more persistent than embarrassment) [ 31 ], and in the focus of attention (i.e., shame affects the self, embarrassment affects the persona, the apparent self). However, these two emotions also have some features in common. They are associated with the same specific physiological reactions (e.g., blushing) [ 32 ] and the same action tendency, leading people to hide and reduce their social presence, making movement and speech more difficult and less likely [ 25 , 26 , 33 , 34 ]. However, it has also been reported that, differently from shame, embarrassment leads to reparative behaviours to re-gain social approval [ 25 , 35 , 36 ]. At the neural level, shame has been selectively associated with the dorso-lateral prefrontal cortex (dlPFC), the posterior cingulate cortex, and the sensory-motor cortex, whereas embarrassment has been associated with the ventro-lateral prefrontal cortex (vlPFC), the amygdala, and occipital areas, and both emotions with the hippocampus and midbrain [ 19 ]. However, it must be acknowledged that, since the distinction between shame and embarrassment is not sharp, being classified according to the private-public, moral-conventional, or low-high intensity dimensions, it is not easy to establish which brain areas are involved in processing these emotions, and which areas might selectively process one of the two emotions."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 26,
+      "chunk_id": "5d373d1e-aa5b-4944-b8ae-fed6953548a1",
+      "cited_text": "In a review, Bastin and collaborators [ 19 ] suggested that guilt processing was selectively associated with the ventral anterior cingulate cortex (ACC), the precuneus, and premotor and posterior temporal areas. In addition, both guilt and shame processing were associated with the anterior insula and the dorsal ACC, and both guilt and embarrassment processing were associated with the dorsomedial prefrontal cortex (dmPFC), the vlPFC, and the anterior temporal lobe (ATL) [ 19 ]. Moreover, a recent meta-analysis [ 40 ] partially confirmed the guilt neural substrates proposed by Bastin and collaborators (2014), reporting the activation of the precuneus, the dorsal ACC, the dmPFC, and posterior temporal areas in association with guilt processing [ 40 ]."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 27,
+      "chunk_id": "84b4989d-4c29-4f3b-b825-8c44c2f57378",
+      "cited_text": "4.3. Common Areas The anterior insula was found in association with a wide variety of tasks, see [ 96 ]. Among the cognitive functions associated with the anterior insula that also include interoception, pain perception, and body awareness, it is worth mentioning its role in emotional awareness [ 96 ], arousal, and self-reflection, e.g., [ 97 , 98 ]. In addition, the lesion of this area is associated with pain asymbolia [ 99 ], a condition in which patients are still able to localise a painful stimulation and to identify it as pain but they lose all the unpleasant aspects (e.g., bodily, emotional, and behavioural signs) of pain [ 100 ]. The same type of patients showed reduced arousal ratings and an attenuated valence rating to emotional stimuli compared to both pathological and healthy controls [ 101 ]. The interpretation of these findings is not univocal. If, on the one hand, they might reflect the impairment in arousal processing, on the other they might also be caused by a deficit in emotional awareness. In addition, functional neuroimaging studies on healthy individuals investigating self-referential processing found anterior insula activation, e.g., [ 97 , 98 ]. Given that in our meta-analysis a high number of the studies included contrasted shame/embarrassment or guilt vs. neutral baselines, their common association with the anterior insula might simply reflect their arousal. Hence, the association between negative self-conscious emotion processing and the activation of the left anterior insula in functional neuroimaging studies might reflect their intensity, the awareness of the subjective experience of shame/embarrassment and guilt, or self-directed evaluation processes that are necessary in order to generate both guilt and shame experiences."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 28,
+      "chunk_id": "daccd5cb-3e37-41dd-b51e-057d056c3784",
+      "cited_text": "4.1. The Shame/Embarrassment Network The occurrence of self-emotional distress in association with shame/embarrassment [ 4 , 18 , 81 ] might explain the association of the processing of these emotions with the dorsal ACC (cluster 2), the left anterior insula (cluster 1), and the medial nuclei of the thalami (cluster 5). Neuropsychological studies have highlighted that patients with dorsal ACC lesions, typically made in order to treat drug-resistant pain [ 82 ], are still able to perceive and correctly localise painful sensations, but such sensations are not distressing anymore [ 83 ]. Moreover, it is worth noting that the surgical lesion of the dorsal ACC also leads to a reduced concern about the opinions or the social judgement of other people [ 84 ], and can be used in the treatment of drug-resistant obsessive-compulsive disorder, a psychiatric syndrome which is often associated with extremely intense shame experiences [ 85 ]. Medial thalamic nuclei are thought to be involved in affective aspects of physical pain perception and attachment-related processes [ 86 ]. This set of areas is highly overlapping with those involved in the processing of both physical and social pain [ 87 ]. Social pain is the unpleasant experience associated with damage to social bonds or to social values (e.g., rejection, negative social evaluations, bereavement), and is thought to be processed by part of the neural circuit involved in processing physical pain [ 88 ]. Shame and embarrassment are thought to be important aspects of social pain, since they might signal that the social standards of others are not met [ 88 ]."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 29,
+      "chunk_id": "f923c867-e3b1-4627-9f74-a7967245f240",
+      "cited_text": "The meta-analysis on shame/embarrassment also revealed clusters within the right premotor area (cluster 4) and right IFG (cluster 3), which have been associated with motor and speech inhibition [ 89 , 90 ], and which is consistent with the action tendencies associated with shame/embarrassment. Indeed, in contrast with guilt, which is often associated with pro-social behaviour aiming to repair the transgression that has occurred [ 18 ], shame and embarrassment lead to a reduction of social presence, speech, and movements [ 25 , 33 ], which could explain the activation of areas involved in motor and speech inhibition in shame/embarrassment processing. Hence, the presentation of shameful or embarrassing stimuli might automatically activate behavioral motor scripts aiming to reduce social presence. However, it is worth noting that studies contrasting self- vs. other-faces were important contributors to the generation of these clusters, as previous meta-analyses on neuroimaging studies on self-face recognition have reported [ 91 , 92 ]. Their relevance in the self-face processing network, especially for the right IFG, might be associated with the ability to differentiate self from other information [ 92 ]."
+    },
+    {
+      "source_id": "fc3e81a9-45fb-4861-ad5a-6b31a3758e8c",
+      "citation_number": 30,
+      "chunk_id": "4576f398-80cb-46cf-9124-b5b96b85caf8",
+      "cited_text": "5. Conclusions Our meta-analysis revealed common and distinct neural substrates for the processing of shame/embarrassment and guilt. While the activation of the left anterior insula was associated with both shame/embarrassment and guilt processing, the pain network, including the medial thalami, the dorsal ACC, and premotor areas, was specifically associated with shame/embarrassment processing, while the left TPJ was associated with specific guilt processing. 6. Limitations The main limitation of our work is the small number of studies investigating shame and embarrassment separately, which did not allow us to perform distinct meta-analyses on embarrassment and shame, as well as the relatively small number of participants included in most of the studies. The wide variety of paradigms investigating self-conscious emotions, including reading scripts, viewing vignettes, and recalling autobiographical memories, might affect the reliability of the results. Further studies investigating self-conscious emotions are necessary to better characterise common and specific brain networks involved in their processing."
+    }
+  ]
+}

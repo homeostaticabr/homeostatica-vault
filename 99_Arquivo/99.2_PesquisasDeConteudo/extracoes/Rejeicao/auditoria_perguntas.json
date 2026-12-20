@@ -1,0 +1,50 @@
+[
+  {
+    "ref": "15",
+    "autor": "Grippo et al. (2007)",
+    "uuid": "d50690b1-874e-4206-a287-dbdea53da502",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório afirma (Seções 1.2, 1.4 e 5.1) que, em prairie voles fêmeas (N = 15), Grippo et al. (2007) provaram que 4 semanas de isolamento social causaram taquicardia de repouso e queda na ingestão de sacarose na semana 2, redução de SDNN/RSA e preferência por sacarose (anedonia operacional) na semana 4, taquicardia exagerada e SDNN embotado sob estresse agudo de intruso, recuperação atrasada de FC e aumento da razão peso cardíaco/peso corporal — mediados por tônus simpático elevado e retirada vagal confirmados por bloqueio com atenolol e atropina.",
+    "pergunta": "Verifique no artigo: (1) Qual é o N exato total e por grupo (fêmeas de prairie voles)? (2) A sequência temporal (semana 2 para FC de repouso e ingestão absoluta de sacarose vs. semana 4 para SDNN, RSA e preferência por sacarose), a recuperação atrasada de FC após intruso, o aumento da razão peso cardíaco/corporal e o bloqueio com atenolol/atropina foram todos medidos empiricamente pelos autores? (3) Quais ressalvas explícitas de translação pré-clínica para humanos constam no texto?"
+  },
+  {
+    "ref": "18",
+    "autor": "Chiang et al. (2019)",
+    "uuid": "68d3afa0-5b43-4e13-baa3-3459dac9b404",
+    "categoria_risco": "separacao_epistemica",
+    "afirmacao_relatorio": "O relatório afirma (Seções 4.2, 5.2 e 6.4) que em adolescentes tardios expostos a eventos de vida maiores e estresse interpessoal diário (N = 91), o TSST desencadeou aumento de 34% na IL-6 plasmática e que um composto de recursos psicológicos (domínio/controle, otimismo, autoestima e reavaliação cognitiva positiva) preveniu o embotamento do cortisol induzido pelo estresse.",
+    "pergunta": "Verifique no artigo: (1) O N amostral é 91? (2) O aumento de 34% na IL-6 plasmática após o TSST foi medido empiricamente pelos autores (com quais valores exatos e p-valor)? (3) O composto de recursos psicológicos medido empiricamente pelos autores incluía 'reavaliação cognitiva positiva' ou apenas domínio, otimismo e autoestima? (4) Os autores realmente observaram prevenção estatisticamente significativa do embotamento de cortisol pelos recursos psicológicos (quais interações e direções exatas)?"
+  },
+  {
+    "ref": "6",
+    "autor": "Kim et al. (2022)",
+    "uuid": "064213f1-3d90-48d8-baa6-b4ab543b6166",
+    "categoria_risco": "numeros_efeitos",
+    "afirmacao_relatorio": "O relatório afirma (Seções 1.3, 4.2 e 5.1) que, em estudo caso-controle com 39 jovens adultos, indivíduos com exclusão social ao longo da vida relataram escores totais de BAI 1,70 vez maiores e sintomas físicos de ansiedade 2,16 vezes maiores, maior chance de enterótipo rico em Prevotella (OR = 2,29), menor razão Firmicutes/Bacteroidetes (0,46 vs. 0,74) e depleção de Faecalibacterium spp. (R = -0,376 para duração e R = -0,394 para intensidade), reduzindo a disponibilidade de butirato que inibe HDACs e sustenta IL-10.",
+    "pergunta": "Verifique no artigo: (1) O desenho permite inferir que a exclusão social 'alterou' a microbiota (causalidade) ou é apenas associação caso-controle transversal? (2) Os números 39 participantes, 1,70x BAI, 2,16x sintomas físicos, OR = 2,29, razão 0,46 vs. 0,74, R = -0,376 e R = -0,394 conferem exatamente? (3) Os autores mediram empiricamente butirato, inibição de HDACs ou IL-10, ou esses mecanismos são apenas citações secundárias na introdução/discussão?"
+  },
+  {
+    "ref": "7",
+    "autor": "Noda et al. (2022)",
+    "uuid": "2d450a1e-d997-4a3a-a282-71f7e9e73bf7",
+    "categoria_risco": "causalidade",
+    "afirmacao_relatorio": "O relatório afirma (Seções 1.2, 2.1 e 7.2) que, em 332 pacientes psiquiátricos ambulatoriais japoneses, a sensibilidade à rejeição (RS) prediz diretamente o ataque ansioso-depressivo (ADA; 17,77% da amostra total e 89,47% da depressão atípica), e que RS previu fortemente ruminação (β = 0,60, p < 0,001), a qual alimentou ansiedade social (β = 0,28) e sintomas depressivos (β = 0,50), mediando o desenvolvimento de ADA.",
+    "pergunta": "Verifique no artigo: (1) O estudo é transversal ou longitudinal (ou seja, 'prediz diretamente' e 'mediando o desenvolvimento' são extrapolações causais de um SEM transversal)? (2) No modelo SEM final, a RS teve efeito direto estatisticamente significativo sobre ADA ou o efeito foi totalmente mediado? (3) Os valores N = 332, 17,77%, 89,47%, β = 0,60 (p < 0,001), β = 0,28 e β = 0,50 conferem exatamente?"
+  },
+  {
+    "ref": "5",
+    "autor": "Williamson et al. (2018)",
+    "uuid": "21b072b0-86ed-4a8a-8e58-843e9e90e5a9",
+    "categoria_risco": "numeros_efeitos",
+    "afirmacao_relatorio": "O relatório afirma (Seção 5.1) que, em ensaio fatorial randomizado (N = 81), a exclusão social prévia no Cyberball (diferente da inclusão) desencadeou aumentos significativos na PAS (+13,43 mmHg), PAD (+10,62 mmHg) e FC (+8,32 bpm) durante um TSST subsequente, com a PAS permanecendo significativamente elevada ao longo de todo o período de recuperação de 15 minutos.",
+    "pergunta": "Verifique no artigo: (1) Os valores +13,43 mmHg (PAS), +10,62 mmHg (PAD) e +8,32 bpm (FC) representam exatamente o quê (mudança da linha de base no grupo exclusão, diferença entre grupos, ou média durante o TSST)? (2) A PAS permaneceu significativamente elevada durante todo o período de recuperação de 15 minutos (em todos os pontos/média da recuperação vs. grupo inclusão)? (3) O N = 81 e o desenho fatorial randomizado conferem?"
+  },
+  {
+    "ref": "22",
+    "autor": "Wang et al. (2024)",
+    "uuid": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "categoria_risco": "causalidade",
+    "afirmacao_relatorio": "O relatório afirma (Seções 5.1, 7.2 e 9.2) que, em N = 806 adolescentes, má qualidade do sono e horários tardios (>23:00) prejudicam o funcionamento diurno, aumentando a exclusão social e erodindo o autocontrole, mas observa na Seção 9.2 que o Abstract do artigo relatou coeficientes preliminares (Qualidade do Sono -> Exclusão Social -> Regulação Emocional) diferentes do caminho de mediação direto não significativo nas Tabelas 2-3 de Resultados.",
+    "pergunta": "Verifique no artigo: (1) O N amostral é 806 e o corte >23:00 consta nos resultados? (2) O estudo é transversal (logo, relações direcionais são associações estatísticas, não prova causal)? (3) Confirme se existe realmente divergência entre o Abstract e as Tabelas 2-3 dos Resultados quanto à significância do caminho Qualidade do Sono -> Exclusão Social -> Dificuldades de Regulação Emocional."
+  }
+]

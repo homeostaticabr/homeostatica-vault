@@ -1,0 +1,449 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Wardecker BM, Graham-Engeland JE, Almeida DM [1, 2].\n- **Exact Full Title:** Perceived Discrimination Predicts Elevated Biological Markers of Inflammation among Sexual Minority Adults [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *J Behav Med* (Journal of Behavioral Medicine), 2021 Feb (published in final edited form as *J Behav Med*. 2020 Sep 15;44(1):53–65; available in PMC: 2022 Feb 1), Volume 44, Issue 1, Pages 53–65; doi: 10.1007/s10865-020-00180-z; PMCID: PMC7855007; PMID: 32930919; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7855007/ [1, 3, 4].\n- **Study Design:** Cross-sectional observational study of human adults from a national probability sample (Midlife in the United States Study [MIDUS], combining biomarker assessments from MIDUS-2 and MIDUS-R) [5, 6].\n- **Population / Sample:** Human adults from the full MIDUS biomarker sample (*N* = 2,118, ages 25–84), yielding a final analytic sample of *N* = 2,037 (96.2% of the biomarker sample; *M* age = 52.86 years, *SD* = 12.48; 922 male [45.3%], 1,115 female [54.7%]; 1,514 White [75.8%], 484 non-White [24.2%]) [5, 7, 8]. Subgroups comprised heterosexual adults (*n* = 1,956, 96.0%; *M* age = 53.03, *SD* = 12.49; 44.6% male, 55.4% female) and sexual minority (SM; lesbian, gay, or bisexual) adults (*n* = 81, 4.0%; *M* age = 48.63, *SD* = 11.48; 61.7% male, 38.3% female) [4, 8, 9].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Measures:**\n  - **Sexual Orientation:** Assessed via a single self-administered mail questionnaire item categorizing participants as heterosexual (*n* = 1,956; coded 0) or lesbian, gay, or bisexual (*n* = 81; coded 1) [9].\n  - **Perceived Lifetime Discrimination:** Measured across 11 contexts spanning academics (discouraged from higher education, denied a scholarship), employment (not hired/promoted, fired), financial domains (denied a bank loan, prevented from renting/buying a home, inferior service), and social hostility (forced out of a neighborhood, hassled by police, inferior medical care), attributed to race, ethnicity, gender, age, religion, physical appearance, sexual orientation, or other characteristics (Kessler et al., 1999) [10]. Scored as a continuous count of items experienced at least once (range 0–11, *M* = 1.21, *SD* = 1.82) [8, 10].\n  - **Perceived Daily Discrimination:** Measured via 9 items assessing day-to-day mistreatment (treated with less courtesy/respect, poorer service, others acting afraid, dishonest, not smart, or superior, name-calling/insults, threats/harassment) rated from 1 (*never*) to 4 (*often*) and summed (range 9–36, *M* = 13.09, *SD* = 4.93) [8, 11]. Daily and lifetime discrimination correlated at *r* = .50 [11].\n- **Biomarkers & Protocol:**\n  - Fasting blood samples were collected at 7:00 AM (prior to caffeine or nicotine consumption) during an overnight clinical research center visit [12].\n  - **Plasma C-Reactive Protein (CRP):** Assayed using a BNII nephelometer with a particle-enhanced immunonephelometric assay (raw *M* = 3.26, *SD* = 5.30) [8, 13]. Cases with CRP > 10.0 mg/L (*n* = 117: 8 SM [10.0%], 109 heterosexual [5.60%]; *M* = 20.08, range 10.01–79.30 mg/L) were retained in primary analyses [13, 14].\n  - **Serum Interleukin-6 (IL-6):** Assayed using a Quantikine high-sensitivity ELISA kit (raw *M* = 2.91, *SD* = 2.74) [8, 13].\n  - Both CRP and IL-6 were base-10 log-transformed to reduce skew and correlated at *r* = .42 raw (*r* = .56 log-transformed) [13].\n- **Covariates:** Primary models controlled for age (centered at 52.86 years), gender, race (White vs. non-White), and education (high school or less vs. some college or more) [15]. Body mass index (BMI), smoking, statin use, and sum of 23 chronic conditions did not differ significantly by sexual orientation (*p*s ≥ .05) and were excluded from primary models [8, 16]. Individually among the 23 chronic conditions, SM adults reported significantly more alcoholism (*t*(2027) = −1.98, *p* = .047) and depression (*t*(2009) = −4.80, *p* ≤ .001) than heterosexuals [16].\n- **Direction of Significant vs. Non-Significant Effects:**\n  - *Unadjusted comparisons:* SM adults were younger (*t*(2035) = 3.12, *p* = .002), more likely to be male (χ²(1, *N* = 2037) = 9.23, *p* = .002), and reported significantly higher daily discrimination (*M* = 15.45 vs. 12.99; *t*(2021) = −4.41, *p* < .001) and lifetime discrimination (*M* = 1.77 vs. 1.19; *t*(1947) = −2.81, *p* = .005) [8, 17]. Unadjusted CRP (*M* = 4.33 vs. 3.22) and IL-6 (*M* = 3.23 vs. 2.90) did not differ significantly prior to demographic adjustment [8, 18].\n  - *Adjusted linear regressions:* Accounting for age, gender, race, and education, SM status significantly predicted higher log-CRP (*B* = .127, 95% CI [.011, .243], *p* ≤ .032; model *R*² = .062) and higher log-IL-6 (*B* = .088, 95% CI [.018, .158], *p* ≤ .032; model *R*² = .132) [18, 19]. Older age, non-White race, and lower education predicted higher CRP and IL-6 (*p*s < .001); female gender predicted higher CRP (*p* < .001) but not IL-6 (*p* = .110) [18, 19].\n  - *Single-mediator bootstrap models (PROCESS Model 4, 5,000 samples):* Sexual orientation significantly predicted higher daily and lifetime discrimination (*B*s > .55, *p*s < .05), and both daily and lifetime discrimination significantly predicted higher log-IL-6 and log-CRP (*B*s > .01, *p*s < .001) [20, 21]. Both daily discrimination and lifetime discrimination separately mediated the associations between sexual orientation and both IL-6 and CRP (*B*s > .01; 95% CIs excluded zero) [21].\n  - *Simultaneous dual-mediator exploratory models:* For IL-6, the total indirect effect (*B* = 0.02, 95% CI [.006, .028]) comprised daily discrimination (*B* = 0.009, 95% CI [.001, .019]) and lifetime discrimination (*B* = 0.007, 95% CI [.0002, .016]), with no significant difference between mediators (*B* = 0.002, 95% CI [−.012, .016]) [22]. For CRP, the total indirect effect (*B* = 0.03, 95% CI [.013, .054]) comprised daily discrimination (*B* = 0.02, 95% CI [.005, .039]) and lifetime discrimination (*B* = 0.01, 95% CI [.001, .027]), with no significant difference between mediators (*B* = 0.01, 95% CI [−.014, .033]) [22].\n  - *Exploratory sensitivity analyses (adding alcoholism and depression):* Sexual orientation remained a significant predictor of log-IL-6, whereas the sexual orientation–log-CRP association attenuated from statistically significant (*B* = .127, *p* = .03) to non-significant (*B* = .118, *p* = .051) [14].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Minority Stress & Social Stress Frameworks:** Minority stress theory posits that health disparities in SM adults—including elevated rates of depression, cardiovascular disease, hypertension, chronic pain, asthma, and diabetes—stem from excess, chronic social stress induced by stigma and discrimination (Meyer, 1995, 2003; Fredriksen-Goldsen et al., 2013, 2017; Frost et al., 2015; Everett & Mollborn, 2013; Lick et al., 2013) [23, 24]. Social stress arises from difficult family/friend interactions (Kiecolt-Glaser et al., 2010), rejection (Dickerson & Kemeny, 2004), perceived low social status (McEwen & Gianaros, 2010), blatant mistreatment (antigay violence, physical/verbal assault, workplace unfairness, family estrangement), and indirect/internal processes such as worry, rumination, vigilance, identity concealment, and internalized homophobia (Herek & McLemore, 2013; Smyth et al., 2013; Crocker et al., 1998) [24]. Social stress accrues across the lifespan and may be especially pronounced in older SM adults (Fredriksen-Goldsen et al., 2015; Grossman et al., 2001) [24].\n- **Psychoneuroimmunology & Allostatic Load:** Repeated social stress heightens inflammatory signaling and induces chronically elevated peripheral inflammation, indexed by CRP and IL-6 as markers of allostatic load (Miller et al., 2009; Marsland et al., 2017; Segerstrom & Miller, 2004; Steptoe et al., 2007; Bennett et al., 2013; Glaser & Kiecolt-Glaser, 2005; Chiang et al., 2019) [25, 26].\n- **Prior Discrimination, Allostatic Load & Inflammation Studies:** Daily and lifetime discrimination are linked to elevated serum IL-6 and CRP in African American and multi-ethnic samples (Doyle & Molix, 2014; Lewis et al., 2010; Kershaw et al., 2016) [26, 27]. In SM samples, Mays et al. (2018) reported highest allostatic load in bisexual men and lowest in gay men relative to heterosexual men (with no differences among women) [28], while Doyle and Molix (2016) found daily discrimination predicted higher salivary IL-6 in gay men who were more open about their identity (unable to interpret lesbian women due to *n* = 21) [28]. Young-adult studies (< 29 years) observed higher CRP in SM men vs. heterosexual men, but lower CRP in SM women vs. heterosexual women (Everett et al., 2014; Hatzenbuehler et al., 2013) [29]. Bisexual individuals are cited as experiencing greater discrimination and poorer health than gay/lesbian or heterosexual peers (Bostwick et al., 2015; Herbenick et al., 2010) [26, 29].\n- **Disease Associations with CRP and IL-6:** Elevated CRP and IL-6 are implicated in cardiovascular disease and future cardiovascular events (Stoner et al., 2013; Libby & Ridker, 2004; Ridker, 2003), type 2 diabetes mellitus (Pradhan et al., 2001), prostate, ovarian, and breast cancers (Hodge et al., 2005; Lukaszewicz et al., 2007; Nakashima et al., 2000), and age-related conditions such as osteoporosis, rheumatoid arthritis, and Alzheimer's disease (Black, 2003; Maggio et al., 2006; Marsland et al., 2017; Steptoe et al., 2007) [25, 30].\n- **Modifiable Behavioral, Social & Structural Buffers:** CRP and IL-6 are modifiable via diet (fruit/vegetable intake), physical fitness (attenuated cytokine responses to acute mental stress), sleep quality/latency, depression management, and medication (Kiecolt-Glaser et al., 2015; Hamer & Steptoe, 2007; Irwin et al., 2006; Kiecolt-Glaser, 2010) [31]. Daily positive social events (\"sharing a good laugh\", \"having a good conversation\") are associated with lower CRP and IL-6 (Sin et al., 2015) [31]. Inclusive, gay-friendly community environments and nondiscriminatory policies are linked to lower internalized homophobia, greater support, and improved health (Duncan & Hatzenbuehler, 2014; Puckett et al., 2017; Raifman et al., 2017; Swank et al., 2012; Tankard & Paluck, 2017) [32].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** The source situates chronic social stress and perceived discrimination within the framework of **allostatic load**, defined as physiological \"wear and tear on the body from overexposure to social stress\" [25, 28]. Repeated exposure to blatant mistreatment as well as indirect anticipatory vigilance and rumination accrues over time, heightening inflammatory signaling and inducing chronically elevated peripheral inflammation (CRP and IL-6) [24, 25]. Acute allostatic recovery dynamics and allostatic failure/blunted reactivity are not detailed in this source [25, 28].\n- **1. Operational Definition:** Social stress is defined as stress originating from an individual's social environment [24], and minority stress is conceptualized as a chronic, unique form of social stress arising from minority status, stigma, and prejudice [24, 27]. Operationally, unfair treatment is indexed by **perceived lifetime discrimination** (major unfair events across academic, employment, financial, and social hostility domains) [10] and **perceived daily discrimination** (routine day-to-day slights, disrespect, inferior service, insults, and harassment) [11].\n- **2. Associated or Derived Emotions:** The text explicitly identifies **worry** in anticipation of social stress [24] and **depression** (both as a cited health disparity and as a chronic condition significantly elevated among SM adults in the analytic sample) [16, 23].\n- **3. Phenomenology & Subjective Pain:** Subjective experiences include perceptions of being treated with less courtesy or respect, perceived low status within a group or community, and feeling viewed as dishonest, unintelligent, or inferior [11, 24]. Internalized homophobia is described as negative beliefs about oneself resulting from societal evaluations [24]. Somatic/affective overlap is reflected in elevated rates of chronic pain and depression among SM adults [16, 23, 30].\n- **4. Phases / Temporal Progression:** The source distinguishes **daily** mistreatment from **lifetime** accumulation of discrimination, noting that social stress accrues over time through both direct exposure and indirect pathways and may be particularly evident in older SM adults [22, 24, 26]. It also notes historical/cohort progression across periods of intense stigmatization (e.g., 1960s Stonewall era, 1980s AIDS epidemic, DSM classification until 1973, and federal marriage legalization in 2015) [6].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Key cognitive processes include **worry, rumination, and vigilance** against perceived or anticipated social stress even when not directly mistreated [24]; **expectations of rejection and negative reactions** from others that require extra caution and alertness in social interactions, consuming considerable energy and resources [24]; **environmental scanning for cues signaling acceptance or threat and safety** [32]; and **internalized homophobia** (negative self-beliefs derived from societal evaluations) [24].\n- **7. Compensatory Behavioral Patterns:** Documented behaviors include **identity concealment** (pressure to conceal sexual identity to avoid judgment and unsafe situations) [24], **heightened caution and alertness in social interactions** [24], and **excessive drinking / alcoholism** (significantly more prevalent among SM adults in the sample and noted as an over-represented negative health behavior) [14, 16].\n- **10. Main Triggers:** Real-world triggers include **blatant events** (antigay violence, physical and verbal assault, hate crimes, slurs [60%], offensive comments [51%], workplace unfairness/hiring/promotion/firing, academic discouragement, financial/housing denial, inferior medical care, police hassle, neighborhood exclusion, and family estrangement) [10, 23, 24], **daily interpersonal slights** (less courtesy/respect, poorer service, others acting afraid or superior, name-calling, threats/harassment) [11], and **anticipated social stress or rejection** in the absence of direct mistreatment [24]. No laboratory stress paradigms were used.\n- **11. Possible Systemic Origins:** Systemic factors include societal stigma and prejudice, unsupportive social environments, non-inclusive or discriminatory policies, lack of gay-friendly community indicators, and historical/institutional stigmatization (e.g., prior DSM pathologization and lack of federal marriage equality) [6, 23, 24, 32].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** The source examines two inflammatory mediators: **interleukin-6 (IL-6)**, a stress-responsive inflammatory cytokine, and **C-reactive protein (CRP)**, a broad marker of systemic inflammation produced in the liver in response to IL-6 [7]. Neurotransmitters, catecholamines, and steroid hormones are not measured or detailed.\n- **14. Systemic Physiological Responses:** Chronic upregulation of the **immune/inflammatory system** (elevated plasma CRP and serum IL-6) reflects cumulative physiological wear and tear [7, 18, 25]. Cited literature also links chronic social stress and inflammation to **cardiovascular** (hypertension, cardiovascular disease) and **metabolic** (diabetes mellitus) outcomes, and notes **sleep** quality/latency and physical fitness in relation to inflammatory reactivity [23, 25, 31].\n- **16. Associated Functional Complaints:** The source notes elevated rates of **chronic pain** and **depression** in SM populations [16, 23, 30], and cites **sleep quality and latency** in relation to inflammatory markers [31].\n- **17. Typical Relational Consequences:** Relational impacts include difficult interactions with family and friends [24], **family estrangement** [24], **rejection from others** [24], **social hostility** across community, commercial, and medical settings [10, 11], and **guarded, vigilant interpersonal engagement** driven by expectations of negative reactions [24].\n- **18. Subtle or Latent Signs:** Elevated circulating **CRP and IL-6** are noted as an \"objective window into those SM adults at elevated risk for poor health, perhaps before noticeable symptoms present\" [30].\n- **19. Protective & Regulation Strategies:** Cited buffers operate at two levels:\n  - *Individual health behaviors & social support:* Diets higher in fruits and vegetables, physical fitness (linked to smaller proinflammatory cytokine responses to acute mental stress), sleep quality/latency, depression management, medication, and daily positive interpersonal events (e.g., \"sharing a good laugh with someone,\" \"having a good conversation\") [31].\n  - *Inclusive environments:* Geographic areas with gay-friendly indicators (resource centers, pride flags, inclusive/nondiscriminatory policies) are associated with lower internalized homophobia, greater support, improved heterosexual attitudes, and potential buffering of immune effects [32]. The authors emphasize that relying solely on individual behavioral change unfairly places the burden on SM individuals [31].\n- **20. Integrative Psychophysiological Loop:** Minority status increases exposure to blatant and daily discrimination as well as chronic anticipatory vigilance, worry, and rumination [24, 27, 28]. This sustained social stress upregulates peripheral inflammatory signaling (elevated IL-6, driving hepatic CRP production) [7, 25], contributing to allostatic load and elevated risk for chronic physical and mental conditions [23, 25, 30]. Attenuation of the sexual orientation–CRP link when controlling for alcoholism and depression suggests behavioral and affective pathways intertwine with inflammatory elevation [14].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - *Investigated biomarkers:* Plasma **CRP** and serum **IL-6** (both elevated in SM adults after demographic adjustment and mediated by daily and lifetime discrimination) [4, 18, 21]; 10.0% of SM adults vs. 5.60% of heterosexuals exhibited CRP > 10 mg/L [14].\n  - *Descriptive literature associations:* Elevated CRP and IL-6 are associated with cardiovascular disease and future cardiovascular events, type 2 diabetes mellitus, prostate, ovarian, and breast cancers, osteoporosis, rheumatoid arthritis, and Alzheimer's disease [25, 30], alongside higher rates of depression, alcoholism, chronic pain, hypertension, and asthma in SM adults [16, 23, 30].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Middle-aged cohort and historical confounding:** Because participants were middle-aged on average (*M* = 52.86 years) and lived through periods of heightened stigma (e.g., 1960s Stonewall Riots, 1980s AIDS epidemic, DSM diagnosis until 1973, federal marriage legalization in 2015), cohort, period, and age effects cannot be disentangled [6].\n2. **Cross-sectional design:** Prevents examining longitudinal changes in inflammation over time or establishing causal directionality (though reverse causality—inflammation causing sexual orientation—is noted as unlikely) [6].\n3. **Non-specific discrimination measures:** MIDUS scales assessed general discrimination (attributed to race, ethnicity, gender, age, religion, physical appearance, sexual orientation, etc.) rather than SM-specific mistreatment (e.g., homophobia) [33].\n4. **Absence of gender identity assessment:** MIDUS did not include a gender identity item, precluding identification of transgender individuals [29].\n5. **Small SM sample size (*n* = 81) and limited statistical power:** Precluded gender-stratified analyses (SM vs. heterosexual men and women separately), subgroup comparisons (lesbian vs. gay vs. bisexual), intersectional analyses (e.g., race/ethnicity, socioeconomic status), and inclusion of many covariates (~10 participants per parameter rule) [29].\n6. **Covariate selection and CRP cutoff considerations:** BMI, smoking, statins, and chronic conditions were excluded *a priori* to avoid over-controlling for mediating pathways; exploratory inclusion of alcoholism and depression attenuated the sexual orientation–CRP link from *p* = .03 to *p* = .051 [14, 16, 34]. Retaining CRP > 10 mg/L may include acute infection/injury, though authors note it may reflect true chronic stress and health burden in SM adults [13, 14].\n\n---\n\n### E. Items Not Covered in This Source\n- `6, 8, 9, 12, 15`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Injustice\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "02ba54e1-46b4-4afa-971d-b45d8ecbdeeb",
+  "sources_used": [
+    "a9bea679-3fbf-4cb1-91c8-fb59493c67d4"
+  ],
+  "citations": {
+    "1": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "2": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "3": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "4": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "5": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "6": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "7": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "8": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "9": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "10": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "11": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "12": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "13": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "14": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "15": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "16": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "17": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "18": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "19": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "20": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "21": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "22": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "23": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "24": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "25": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "26": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "27": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "28": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "29": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "30": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "31": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "32": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "33": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+    "34": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4"
+  },
+  "references": [
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 1,
+      "chunk_id": "73b78f75-2a95-4bc0-8f0e-61324189ca03",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice J Behav Med . Author manuscript; available in PMC: 2022 Feb 1. Published in final edited form as: J Behav Med. 2020 Sep 15;44(1):53–65. doi: 10.1007/s10865-020-00180-z Search in PMC Search in PubMed View in NLM Catalog Add to search Perceived Discrimination Predicts Elevated Biological Markers of Inflammation among Sexual Minority Adults Britney M Wardecker Britney M Wardecker 1 College of Nursing, The Pennsylvania State University, University Park, PA, USA 4"
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 2,
+      "chunk_id": "14cf37c3-fc31-486c-9bad-ac6db456975e",
+      "cited_text": "Center for Healthy Aging, The Pennsylvania State University, University Park, PA, USA Find articles by Britney M Wardecker 1, 4 , Jennifer E Graham-Engeland Jennifer E Graham-Engeland 2 Department of Biobehavioral Health, The Pennsylvania State University, University Park, PA, USA 4 Center for Healthy Aging, The Pennsylvania State University, University Park, PA, USA Find articles by Jennifer E Graham-Engeland 2, 4 , David M Almeida David M Almeida 3 Department of Human Development and Family Studies, The Pennsylvania State University, University Park, PA, USA 4"
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 3,
+      "chunk_id": "746bdc69-899f-4481-8fe6-7778bbb459d1",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC7855007/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 4,
+      "chunk_id": "e5b67aa3-2e7f-4d66-8b73-f6cfe6e02473",
+      "cited_text": "Email: bmw5006@psu.edu Issue date 2021 Feb. PMC Copyright notice PMCID: PMC7855007 NIHMSID: NIHMS1636746 PMID: 32930919 The publisher's version of this article is available at J Behav Med Abstract Sexual minority (SM) adults (those who are lesbian, gay, or bisexual) consistently report more health problems compared to heterosexuals, and they tend to experience excess social stress. Although numerous studies have established links between social stress and clinical outcomes in SM adults, few studies have examined biological factors that may help explain how social stress leads to health disparities among SM adults. We used data from the Midlife in the United States Study (MIDUS) to examine whether two inflammatory markers that have been commonly associated with social stress – C-reactive protein (CRP) and interleukin-6 (IL-6) – differed by sexual orientation and whether any differences were explained by perceptions of discrimination. Participants self-identified as heterosexual ( n = 1,956) or lesbian, gay, or bisexual ( n = 81). After controlling for age, gender, race, and education, SM individuals had higher CRP and IL-6 than heterosexuals on average and these differences were partially explained by perceptions of discrimination. Implications for inflammatory pathways as mechanisms related to SM health disparities and discrimination are discussed."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 5,
+      "chunk_id": "2a0d64ac-7e31-4ea3-96d5-9fad0d16d9b2",
+      "cited_text": "METHOD Data and analytic sample Data are from a sample of 2,118 adults, ages 25–84, who participated in a biomarker assessment, as part of MIDUS ( Brim et al., 2004 ; Love et al., 2010 ). MIDUS is a national probability sample of noninstitutionalized, English-speaking adults recruited through random digit dialing and was designed to investigate age-related changes in health across the adult lifespan. Participants were first interviewed in 1995–1996 (MIDUS-1), followed up a second time in 2004–2006 (MIDUS-2), and for a third time in 2013–2014 (MIDUS-3). In 2011–2014, MIDUS was augmented with a newly recruited national sample, known as the MIDUS Refresher (MIDUS-R). Biomarker assessments were obtained from respondents in the MIDUS-2 ( n = 1,255) and MIDUS-R ( n = 863) waves of data collection."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 6,
+      "chunk_id": "b4a3debf-3f6b-43cc-84d2-d497a9cc7dd4",
+      "cited_text": "Limitations Our study is not without limitations. One issue relates to the age of our sample, which was middle-aged on average ( M = 52.86 years). Many of the adults in our sample were in young and middle adulthood through, for example, the Stonewall Riots in the 1960s, the AIDS epidemic in the 1980s, and when “homosexuality” was a diagnosis in the Diagnostic and Statistical Manual of Mental Disorders until 1973 ( Fredriksen-Goldsen et al., 2011 ). Accordingly, this generation of SM adults may have been exposed to more social stress, identity concealment, and internalized homophobia because they lived much of their adult life in a time when same-sex attractions and relationships were more heavily stigmatized (e.g., gay marriage was not federally legalized until 2015) and this could also explain why lifetime discrimination was equal in effect to daily discrimination. Future research is needed to determine whether the effects that we found of discrimination on inflammation are a function of cohort (e.g., changes that occur over time because of the unique experiences of a group of people of similar age), period (e.g., changes that occur over time because of an experience that affects all age groups) or age (e.g., changes that occur over time for everyone that are unrelated to cohort or period). Our sample was cross-sectional so we could not explore time effects; however, future research should draw from longitudinal samples of SM individuals to see how inflammation changes over time with exposure to discrimination. Although we could not determine the causal directionality of the associations between sexual orientation, discrimination, and markers of inflammation because of the cross-sectional nature of our data, it is unlikely that our mediation model functions in the opposite direction to what we predicted, such that elevated CRP and IL-6 “cause” discrimination and that discrimination “causes” sexual orientation."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 7,
+      "chunk_id": "604e1bd2-d02e-49a3-b5d9-a8ec1718a0d8",
+      "cited_text": "For the present work, we utilized the inflammatory biomarker IL-6, an inflammatory cytokine known to be stress responsive, and CRP, a broad marker of systemic inflammation produced in the liver in response to IL-6. Analysis was restricted to participants who reported their sexual orientation and from whom plasma/serum levels of at least one of these inflammatory markers was available. These criteria resulted in a final sample of 2,037 participants (96.2% of the full biomarker sample). People who did not provide data on their sexual orientation ( n = 59) or from whom at least one inflammatory marker was not obtained ( n = 22), tended to be older, t (2116) = 3.01, p = .003, report more daily discrimination, t (2097) = 2.58, p = .010, and included a larger percentage of individuals who were non-White, χ 2 (1, N = 2076) = 21.52, p < .001, and without a college degree, χ 2 (1, N = 2114) = 5.99, p = .020, compared to those with complete data. Gender, perceived lifetime discrimination, and measures of CRP and IL-6 were not significantly different between those included and excluded from analysis."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 8,
+      "chunk_id": "fd658df7-b91c-4482-a497-c1d305919c3b",
+      "cited_text": "Table 1. Descriptive statistics by sexual orientation for the sample: Mean (Standard Deviation) or N (Valid %) <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "",
+            "Heterosexual",
+            "Sexual Minority",
+            "Total"
+          ],
+          [
+            "ns",
+            "1956 (96.0%)",
+            "81 (4.0%)",
+            "2037 (100.0%)"
+          ],
+          [
+            "Age (in years)",
+            "53.03 (12.49)",
+            "48.63 (11.48)",
+            "52.86 (12.48)"
+          ],
+          [
+            "Gender",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Male",
+            "872 (44.6%)",
+            "50 (61.7%)",
+            "922 (45.3%)"
+          ],
+          [
+            "Female",
+            "1084 (55.4%)",
+            "31 (38.3%)",
+            "1115 (54.7%)"
+          ],
+          [
+            "Race/Ethnicity",
+            "",
+            "",
+            ""
+          ],
+          [
+            "White",
+            "1453 (75.8%)",
+            "61 (76.3%)",
+            "1514 (75.8%)"
+          ],
+          [
+            "non-White",
+            "465 (24.2%)",
+            "19 (23.5%)",
+            "484 (24.2%)"
+          ],
+          [
+            "Education",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Some college or more",
+            "1499 (76.8%)",
+            "64 (79.0%)",
+            "1563 (76.8%)"
+          ],
+          [
+            "High school or less",
+            "454 (23.2%)",
+            "17 (21.0%)",
+            "471 (23.2%)"
+          ],
+          [
+            "Daily discrimination (9–36)",
+            "12.99 (4.88)",
+            "15.45 (5.63)",
+            "13.09 (4.93)"
+          ],
+          [
+            "Lifetime discrimination (0–11)",
+            "1.19 (1.81)",
+            "1.77 (2.01)",
+            "1.21 (1.82)"
+          ],
+          [
+            "CRP",
+            "3.22 (5.07)",
+            "4.33 (9.29)",
+            "3.26 (5.30)"
+          ],
+          [
+            "IL-6",
+            "2.90 (2.74)",
+            "3.23 (2.73)",
+            "2.91 (2.74)"
+          ],
+          [
+            "Body Mass Index (BMI)",
+            "29.97 (7.91)",
+            "31.05 (7.78)",
+            "30.01 (7.91)"
+          ],
+          [
+            "Smoking",
+            "",
+            "",
+            ""
+          ],
+          [
+            "No",
+            "1103 (56.4%)",
+            "43 (53.1%)",
+            "1146 (56.3%)"
+          ],
+          [
+            "Yes",
+            "853 (43.6%)",
+            "38 (46.9%)",
+            "891 (43.7%)"
+          ],
+          [
+            "Medications (use of statins)",
+            "",
+            "",
+            ""
+          ],
+          [
+            "No",
+            "1413 (73.8%)",
+            "55 (69.6%)",
+            "1468 (73.6%)"
+          ],
+          [
+            "Yes",
+            "502 (26.2%)",
+            "24 (30.4%)",
+            "526 (26.4%)"
+          ],
+          [
+            "Chronic Conditions (0–23)",
+            "3.29 (2.23)",
+            "3.42 (2.29)",
+            "3.29 (2.23)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 9,
+      "chunk_id": "9d07a1ef-cbf5-48c4-947a-84c7080105c1",
+      "cited_text": "Measures Sexual orientation. Sexual orientation was measured with a self-administered questionnaire sent through the mail prior to individuals completing the biomarker assessment. A single item measured sexual orientation: “How would you describe your sexual orientation? Would you say you are heterosexual (sexually attracted only to the opposite sex), homosexual (sexually attracted only to your own sex), or bisexual (sexually attracted to both men and women)?” Participants identified themselves as heterosexual ( n = 1,956) or lesbian, gay, or bisexual ( n = 81) and were coded as [0] heterosexual or [1] lesbian, gay, or bisexual."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 10,
+      "chunk_id": "f36bc630-11c2-4945-ae51-f9c69589e7cc",
+      "cited_text": "Perceived lifetime discrimination. Lifetime discrimination was measured across 11 contexts: academics (discouraged from seeking higher education, denied a scholarship), employment (not hired or promoted, fired), financial (denied a bank loan, prevented from renting or buying a home, given inferior service), and experiences of social hostility (forced out of a neighborhood, hassled by the police, provided inferior medical care; Kessler et al., 1999 ). Participants reported the number of times they experienced each situation “because of race, ethnicity, gender, age, religion, physical appearance, sexual orientation, or other characteristics.” Lifetime discrimination was calculated as a total of items for which respondents indicated experiencing the event at least once. Lifetime discrimination reports ranged from 0 to 11 events ( M = 1.21). We treated lifetime discrimination as a continuous variable in our analyses."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 11,
+      "chunk_id": "21c2d843-b757-429b-93dc-486cdb69e142",
+      "cited_text": "Perceived daily discrimination. Day-to-day discrimination was evaluated with the question: “How often on a day-to-day basis do you experience each of the following types of discrimination?” with nine response items: “you are treated with less courtesy than other people,” “you are treated with less respect than other people,” “you receive poorer service than other people at restaurants or stores,” “people act as if they are afraid of you,” “people act as if they think you are dishonest,” “people act as if they think you are not smart,” “people act as if they think you are not as good as they are,” “you are called names or insulted,” and “you are threatened or harassed.” Participants indicated how often they experienced these situations on a scale from 1 (never) to 4 (often) . Scores on the nine items were summed and higher values indicate higher levels of daily discrimination. Daily discrimination reports ranged from 9 to 36 ( M = 13.09). Daily and lifetime discrimination were significantly correlated with each other at .50 in the current sample."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 12,
+      "chunk_id": "6454727c-2bfb-402c-ad73-d3e875f78617",
+      "cited_text": "Biomarker data were collected during an overnight visit at one of three clinical research centers: University of California, Los Angeles; Georgetown University; and the University of Wisconsin-Madison. Participants provided a complete medical history, underwent a physical examination, and provided fasting blood samples at 7am (before caffeine or nicotine consumption). Additional details about the biomarker procedure can be found elsewhere ( Love et al., 2010 ). Data collection for the MIDUS studies were approved by Institutional Review Boards at each participating site, and all participants provided informed consent."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 13,
+      "chunk_id": "8a10210c-94c1-41ea-a710-db0f13a89b68",
+      "cited_text": "Inflammatory markers. Plasma CRP levels were measured using the BNII nephelometer (Dade Behring Inc., Deerfield, IL) with a particle enhanced immunonepholometric assay. Serum IL-6 levels were measured with the Quantikine high-sensitivity ELISA kit (R&D Systems, Minneapolis, MN). Inter-assay variability and intra-assay coefficient of variance were all at acceptable levels (see Love et al., 2010 ). Although CRP values exceeding 10.0 mg/L indicates the presence of current infection, injury, or chronic disease, results of prior studies suggest that discarding these cases may result in a loss of meaningful outcome variance (e.g., Graham-Engeland et al., 2018 ; O'Connor et al., 2009 ). Therefore, CRP values above 10.0 mg/L were retained (117 cases, with a mean of 20.08 and range of 10.01 to 79.30 mg/L) in primary analyses. Of these 117 participants with CRP values above 10.0 mg/L, 8 identified as a SM and 109 identified as heterosexual. A base-10 logarithm transformation was applied to CRP and IL-6 variables to reduce skew in the distributions. Inflammatory markers were modeled continuously to maximize power. CRP and IL-6 were correlated at .42 (.56 after log-transformation) in the analytic sample."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 14,
+      "chunk_id": "e3d5bea6-41df-4ced-8386-2a1839bf5c14",
+      "cited_text": "This said, as an exploratory analysis, we reran our regression models with the addition of alcoholism and depression (the two items in our 23-item chronic condition measure that differed between heterosexuals and sexual minorities) as covariates. The relationship between sexual orientation and logged IL-6 remained significant with the addition of these covariates. However, the coefficient for the relationship between sexual orientation and logged CRP changed from statistically significant to statistically non-significant, B = .127, p = .03 to B = .118, p = .051; this result supports our notion that controlling for chronic conditions (at least those that differ by sexual orientation) can essentially remove certain pathways (or variance) that may play a role in linking SM status with elevated markers of inflammation, especially in analyses with CRP. Likewise, clinical cutoffs of above 10 mg/L are sometimes used with CRP, because these values may suggest the presence of current infection or injury ( Pearson et al., 2003 ). In the current sample, a higher percentage of sexual minorities (10.0%) had CRP values above 10 mg/L, compared to 5.60% of heterosexuals. Because our prediction was theoretically-driven by the minority stress framework, it would have been counter-intuitive to remove high values of CRP (i.e., those above 10 mg/L) because we expected sexual minorities to evidence higher levels of CRP as a result not only of the excess stress and negative behaviors (e.g., excessive drinking) that are over-represented in the SM community but also disparities in health problems that are presumably a result of such phenomena. That is, there may be reason to believe that the high values observed in this study among sexual minorities may reflect the true extent of chronic stress and medical conditions in the SM population."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 15,
+      "chunk_id": "0d9f59cb-e275-4bba-b0c5-fba0e5c1f8ee",
+      "cited_text": "Covariates. Social and biodemographic covariates were selected based on their potential for confounding the associations between sexual orientation and inflammatory markers. Covariates were age (centered at 52.86 years), gender (coded as [0] male, [1] female), race (coded as [0] white, [1] non-white), and education (coded as [0] graduated high school or less, [1] attended some college or more). These variables have been dichotomized similarly in previous studies that have analyzed MIDUS data (e.g., Forbes et al., 2017 ; Riggle et al., 2009 )."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 16,
+      "chunk_id": "4f55e291-6155-4cb7-bc59-04ed8aa3bd29",
+      "cited_text": "Given our small sample size and their lack of statistical association with SM status, we did not control for other factors that have sometimes been related to inflammation: body mass index (BMI), smoking, use of statin medication, and chronic conditions (using a sum of 23 chronic conditions; O'Connor et al., 2009 ). 1 The degree to which each of these factors was linked with SM status is provided in Table 1 . In independent-samples t-tests, there were no differences (at p < .05) by sexual orientation on these variables; for this reason and for our desire to not over-control for factors that theoretically might account for the association between SM status and peripheral levels of inflammation we do not consider them any further in our analyses. However, it is important to note here that our measure of chronic conditions was a sum of 23 mental and physical illnesses, ranging from glaucoma to depression to heart disease. We examined each of these 23 conditions separately, and sexual minorities reported more alcoholism, t (2027) = −1.98, p = .047, and depression, t (2009) = −4.80, p ≤ .001, compared to heterosexuals. Exploratory analyses controlling for alcoholism and depression are presented below."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 17,
+      "chunk_id": "3eff4b50-7546-4ae6-b1e9-5f95b1ad1092",
+      "cited_text": "Open in a new tab Note. Subscripts indicate instances in which a differs from b at p < .05 in independent-samples t-tests. CRP = C-reactive protein; IL-6 = interleukin-6. Logged CRP and IL-6 were used in all analyses but raw values are shown here for ease of interpretation. Greater values indicate greater levels of daily discrimination, lifetime discrimination, CRP, IL-6, and chronic conditions. RESULTS Preliminary analyses Descriptive statistics for the sample are presented by sexual orientation in Table 1 . In independent-samples t-tests and chi-square tests, compared with heterosexuals, SM individuals were slightly younger, t (2035) = 3.12, p = .002, more likely to be men, χ 2 (1, N = 2037) = 9.23, p = .002, and reported more daily discrimination, t (2021) = −4.41, p < .001, and lifetime discrimination, t (1947) = −2.81, p = .005. Neither race nor education differed (at p < .05) between heterosexual and SM adults. We account for these variables in the next series of analyses."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 18,
+      "chunk_id": "7f2e87b3-63ed-4051-a714-a7d2aa117294",
+      "cited_text": "Sexual orientation and markers of inflammation The first aim of this study was to examine whether sexual orientation predicted levels of CRP and IL-6. As shown in Table 1 , levels of CRP and IL-6 did not differ between heterosexual and SM adults prior to controlling for sociodemographic factors; however, because these groups did vary on some sociodemographic factors, our subsequent analyses with CRP and IL-6 accounted for age, gender, race, and education. To test this research question, we conducted two separate linear regressions predicting each inflammatory marker (see Table 2 ). For each linear regression, predictors in the model were entered together and included sexual orientation, age, gender, race, and education. In Table 2 , our results suggest that, on average, adults who are older (vs. younger), non-white (vs. white), and not college-educated (vs. college educated) have higher levels of CRP and IL-6 ( ps < .001). IL-6 did not differ between women and men ( p = .110); however, women were more likely to have higher CRP than men ( p < .001). In support of our hypotheses, when accounting for age, gender, race, and education, sexual orientation was a significant predictor of both CRP and IL-6 ( ps ≤ .032), such that individuals who identified as lesbian, gay, or bisexual, had higher levels of CRP and IL-6 on average compared with heterosexuals. Notably, the effect sizes (unstandardized coefficients) of sexual orientation on CRP (B = .127) and IL-6 (B = .088) were similar to the effect sizes of identifying as non-White and not college educated on these same inflammatory markers."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 19,
+      "chunk_id": "6de54057-9b37-42f0-974d-7ccd2e8bbb12",
+      "cited_text": "Table 2. Unstandardized coefficients from regression analyses predicting CRP and IL-6 <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "",
+            "CRP",
+            "IL-6"
+          ],
+          [
+            "Predictor (reference category)",
+            "B [95% CI]",
+            ""
+          ],
+          [
+            "Intercept",
+            ".171 [.113, .228]",
+            ".337 [.302, .372]"
+          ],
+          [
+            "Sexual orientation (ref: heterosexual)",
+            ".127 [.011, .243]",
+            ".088 [.018, .158]"
+          ],
+          [
+            "Age (mean centered at 52.86 years)",
+            ".004 [.002, .006]",
+            ".008 [.007, .009]"
+          ],
+          [
+            "Gender (ref: male)",
+            ".153 [.107, .199]",
+            ".023 [-.005, .050]"
+          ],
+          [
+            "Race (ref: white)",
+            ".156 [.101, .210]",
+            ".154 [.121, .187]"
+          ],
+          [
+            "Education (ref: graduated high school or less)",
+            "−.129 [−.183, −.074]",
+            "−.076 [−.109, −.043]"
+          ],
+          [
+            "R",
+            ".062",
+            ".132"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 20,
+      "chunk_id": "c1c602d5-662f-421e-a23c-7319b7d1e915",
+      "cited_text": "We proposed that perceived discrimination would explain (at least partially) the relationship between sexual orientation and markers of inflammation, and we explored whether one type of discrimination (daily) was a stronger mediator of this relationship than another type of discrimination (lifetime). We tested our proposed mediation model separately by daily and lifetime discrimination for ease of interpretation. We used bootstrapped mediation analysis with the PROCESS macro for SPSS ( Hayes, 2013 ; Model 4) to test four models: 1) the indirect effect of sexual orientation on measures of IL-6, through daily discrimination, 2) the indirect effect of sexual orientation on measures of CRP, through daily discrimination, 3) the indirect effect of sexual orientation on measures of IL-6, through lifetime discrimination and, 4) the indirect effect of sexual orientation on measures of CRP, through lifetime discrimination. We used bias-corrected bootstrapping techniques with 5,000 samples in PROCESS software and this method is designed for and effective with rather small sample sizes so that the analyses are less susceptible to the influence of outliers. The distribution of the effects was used to obtain 95% confidence intervals for the size of the indirect effects of daily and lifetime discrimination. With the obtained confidence intervals, we interpreted whether the indirect effects were significant if the confidence intervals did not include zero. All analyses were conducted with age, gender, race, and education as covariates."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 21,
+      "chunk_id": "77b46b00-48b8-4b29-b65d-ce39ae83a59d",
+      "cited_text": "The results of our mediation models are presented in Figures 2 and 3 . In each of our mediation models, sexual orientation significantly predicted daily discrimination and lifetime discrimination (Bs > .55, ps < .05), such that SM individuals were more likely than heterosexuals to perceive both types of discrimination. Further, daily discrimination and lifetime discrimination significantly predicted IL-6 and CRP (Bs > .01, ps < .001), and these results suggest that, in general, as both types of discrimination are higher, IL-6 and CRP are also higher. In line with our hypothesis, lifetime and daily discrimination separately mediated the associations between sexual orientation and IL-6/CRP (Bs > .01; our confidence intervals did not include zero). These significant indirect effects support the notion that the sexual orientation-inflammation connection at least partially operates through an increase in perceived discrimination."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 22,
+      "chunk_id": "b8049cff-6194-402e-b02f-04f5c0163262",
+      "cited_text": "Open in a new tab The mediating role of perceived lifetime discrimination on the association between sexual orientation and IL-6/CRP. Note. Unstandardized regression coefficients representing the relationship between sexual orientation, lifetime discrimination, and IL-6/CRP. Sexual orientation (0 = heterosexual, 1 = lesbian, gay, or bisexual). Age, gender, race, and education were entered as covariates. Logged CRP and IL-6 were used in these analyses. * p < .05, ** p < .01, *** p < .001. Lastly, we ran exploratory analyses to examine whether this connection was more strongly accounted for by daily or lifetime discrimination. When both daily and lifetime discrimination were entered together as mediators to predict IL-6, the total indirect effect (B = 0.02, 95% CI [.006, .028]) was accounted for more by daily discrimination (B = 0.009, 95% CI [.001, .019]) and less by lifetime discrimination (B = 0.007, 95% CI [.0002, .016]). However, the difference between the strength of the mediators (daily discrimination minus lifetime discrimination) was not significant, (B = 0.002, 95% CI [−.012, .016]). The pattern was the same for CRP, such that the total indirect effect (B = 0.03, 95% CI [.013, .054]) was accounted for more by daily discrimination (B = 0.02, 95% CI [.005, .039]) and less by lifetime discrimination (B = 0.01, 95% CI [.001, .027]), but the difference between the strength of the mediators was not significant (B = 0.01, 95% CI [−.014, .033]). Thus, perceived daily discrimination and lifetime discrimination should be considered as equal, unique, and important factors in the disparities we found in markers of inflammation between SM and heterosexual adults."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 23,
+      "chunk_id": "1311c3ff-421a-464c-8cda-d712433ae673",
+      "cited_text": "Keywords: sexual orientation, minority stress, health disparities, inflammation, immune function, biological markers INTRODUCTION Sexual minority (SM) adults (those who identify as lesbian, gay, or bisexual) in the United States consistently report more mental and physical health problems compared to their heterosexual counterparts, including greater rates of depression, cardiovascular disease, and chronic pain (e.g., Fredriksen-Goldsen et al., 2013 ; Fredriksen-Goldsen et al., 2017 ; Meyer, 1995 , 2003 ). Minority stress theory proposes that the health disparities observed among SM adults are a direct result of their increased exposure to stigma and discrimination or social stress ( Frost et al., 2015 ; Meyer, 1995 , 2003 ). In a recent survey, a majority of SM adults in the United States say they have personally experienced slurs (60%) and offensive comments (51%) in their day-to-day lives specifically about their sexual orientation ( Harvard School of Public Health, 2017 ). These negative experiences, especially when they occur repeatedly, can create social stress for SM individuals and can lead to the development of high blood pressure and depression, among other serious health conditions ( Everett & Mollborn, 2013 ; Frost et al., 2015 ; Meyer, 2003 ). A wealth of studies have established links between social stress and specific clinical outcomes in SM adults (e.g., asthma, diabetes; for a review, see Lick et al., 2013 ); however, few studies have examined biological factors that may help explain how social stress leads to health disparities among SM adults. A better understanding of mechanisms related to SM health disparities would help identify potential causal pathways of risk and potentially illuminate novel intervention approaches."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 24,
+      "chunk_id": "4a349850-cd43-48ca-8e18-08608d3eb662",
+      "cited_text": "Social stress, circulating markers of inflammation, and health Broadly defined, social stress is stress that comes from an individual's social environment and can contribute to the development of adverse health outcomes and disease ( Miller et al., 2009 ). Social stress can stem from a variety of situations, such as difficult interactions with family and friends ( Kiecolt-Glaser et al., 2010 ), rejection from others ( Dickerson & Kemeny, 2004 ), and perceptions of low status within a group or community ( McEwen & Gianaros, 2010 ). SM individuals tend to experience excess social stress compared to heterosexuals as a result of their minority status. Minority stress can be thought of as a special type of social stress that tends to be chronic ( Meyer, 1995 , 2003 ). SM individuals often face stress from social environments that are unsupportive of them. Blatant forms of social stress can include exposure to antigay violence, physical and verbal assault, unfair treatment in the workplace, and family estrangement ( Herek & McLemore, 2013 ). Importantly, even in situations when SM individuals are not directly mistreated, worry, rumination, and vigilance against perceived or anticipated social stress can maintain perceived stress and stress responses ( Smyth et al., 2013 ). Expectations of rejection and negative reactions from others can cause SM individuals to be extra cautious and alert in social interactions, which uses a considerable amount of resources and energy ( Crocker et al., 1998 ). In addition, more subtle forms of social stress for SM individuals relate to identity concealment and internalized homophobia. Some SM individuals may feel pressure to conceal their identity to avoid judgement and unsafe situations and others may experience internalized homophobia, or negative beliefs about themselves because of evaluations from society ( Herek & McLemore, 2013 ). Thus, through both direct exposure and through indirect pathways, social stress can accrue over time. This may be particularly observable among older SM adults because of the accumulation of social stress over a lifetime ( Fredriksen-Goldsen et al., 2015 ; Grossman et al., 2001 )."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 25,
+      "chunk_id": "a41bf315-39db-4117-8ee3-cba479091fa9",
+      "cited_text": "A robust literature from the field of psychoneuroimmunology indicates that levels of peripheral inflammation help connect social stress and poor health ( Marsland et al., 2017 ; Miller et al., 2009 ; Segerstrom & Miller, 2004 ; Steptoe et al., 2007 ). Social stress experienced repeatedly and over time can heighten signaling of inflammatory markers and induce chronically elevated inflammation in people's bodies ( Bennett et al., 2013 ; Glaser & Kiecolt-Glaser, 2005 ; Miller et al., 2009 ). C-reactive protein (CRP) and interleukin-6 (IL-6) are markers of peripheral inflammation that have been most frequently linked with social stress and allostatic load, or the wear and tear on the body from overexposure to social stress (for reviews, see Marsland et al., 2017 ; Steptoe et al., 2007 ). Elevated concentrations of the inflammatory biomarkers CRP and IL-6 have been associated with the onset and progression of a wide range of diseases, such as cardiovascular disease (e.g., Stoner et al., 2013 ), diabetes mellitus (e.g., Pradhan et al., 2001 ), and certain types of cancers (e.g., Hodge et al., 2005 ). Thus, chronic social stress, including the minority stress experienced by SM individuals, may predispose an individual toward upregulation of inflammation, as indexed by CRP and IL-6, thereby increasing risk for adverse health outcomes and disease."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 26,
+      "chunk_id": "e9c79ce6-8c07-41fa-80da-b941c42f090d",
+      "cited_text": "We draw on data from individuals who participated in MIDUS to examine a wide age range of participants ( M = 52.86). Our sample also includes bisexuals, who are a critical group of SM adults to include in health disparity research because they are the numeric majority of sexual minorities in the United States and tend to experience more discrimination and health problems compared to their gay and straight counterparts (e.g., Bostwick et al., 2015 ; Herbenick et al., 2010 ). In addition to IL-6, we examine CRP, a broad measure of systemic inflammation that is also linked with chronic stress ( Chiang et al., 2019 ; Marsland et al., 2017 ; Steptoe et al., 2007 ) and implicated in the association between discrimination and health in racial minority individuals ( Doyle & Molix, 2014 ). Finally, we include both daily and lifetime reports of discrimination because research with racial minorities finds a relationship between these two forms of discrimination and inflammation. For example, higher levels of daily and lifetime discrimination were separately associated with higher IL-6 among racial/ethnic minority women ( Kershaw et al., 2016 )."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 27,
+      "chunk_id": "9dc80a70-6ba7-4bd5-a522-03711e26b869",
+      "cited_text": "Perceived discrimination and circulating markers of inflammation A few studies have examined associations of self-reported experiences of discrimination with markers of inflammation in racial minority individuals. A study by Doyle and Molix (2014) found that perceived day-to-day discrimination was directly related to elevated levels of serum IL-6 and CRP in African American men and women who participated in the Midlife in the United States Study (MIDUS). In another study, older African American adults who experienced more daily discrimination were more likely to show higher levels of CRP ( Lewis et al., 2010 ), and these results held after accounting for other factors (e.g., age, gender, income) that often relate to inflammatory markers ( O'Connor et al., 2009 ). Such findings add support to the minority stress perspective ( Meyer, 2003 ) that people who experience greater prejudice and discrimination may show evidence of higher inflammation because of unique and frequent stress. Accordingly, not only may sexual minorities evidence higher levels of inflammatory markers compared to heterosexuals but also their reports of exposure to prejudice and discrimination may link specifically to their levels of peripheral inflammation (see Figure 1 for a conceptual model underlying our hypotheses and approach and the pathways that may help to explain differences in health between heterosexual and SM adults)."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 28,
+      "chunk_id": "4a06a62c-1c5d-4c9d-8f3f-0fad530ef6ca",
+      "cited_text": "Figure 1. Open in a new tab Conceptual model underlying our hypotheses and approach and the pathways that may help to explain differences in health between heterosexual and SM adults. Results from a study by Mays, Juster, Williamson, and Seeman (2018) found that bisexual men showed the highest allostatic load levels (a multi-systemic indicator of physiological 'wear and tear' from chronic stress and/or cumulative strain) and gay men showed the lowest allostatic load levels when compared to each other and to heterosexual men; women showed no differences in allostatic load by sexual orientation. However, this same study did not include and/or directly test associations between allostatic load and SM individuals' experiences of social stress or discrimination ( Mays, Juster, Williamson, & Seeman, 2018 ). Our study moves one step further by exploring individual biomarkers and their relationship to experiences of social stress. Only one published report to our knowledge has described the direct relationship between perceived discrimination and markers of inflammation in SM individuals, and it focused on the connection between daily discrimination and salivary IL-6 in lesbian and gay women and men ( Doyle & Molix, 2016 ). Among gay men, perceived daily discrimination predicted higher levels of salivary IL-6 for those who were more open about their identity, presumably because they experienced more prejudice and discrimination. In this same study, the authors could not reliably interpret results for lesbian women because of convergence errors in their covariate-adjusted analyses due to a small sample of women ( n = 21). Doyle and Molix (2016) provide a solid foundation for researchers to begin to understand the potential physiological consequences of discrimination in SM individuals and especially gay men; however, their study focused primarily on young adults ( M = 34.60), did not include bisexuals or a heterosexual comparison group, measured one type of discrimination (daily), and included a single salivary inflammatory marker (IL-6)."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 29,
+      "chunk_id": "61b84469-b24b-48e2-aa8c-92b43b73a0c8",
+      "cited_text": "Further, 4.0% of the MIDUS sample identified as a SM and this percentage reflects the national prevalence in the United States ( Gates, 2017 ). The MIDUS study did not include a gender identity question so we could not determine whether individuals identified as transgender, but transgender individuals may have been included in our study if they identified as lesbian, gay, bisexual, or heterosexual. Moreover, the small number of SM respondents in our sample precluded us from running analyses stratified by gender to examine whether SM men and women differed from heterosexual men and women, respectively. A few studies have examined CRP and sexual orientation in young adults (< 29 years old on average) and these studies found that SM men had elevated levels of CRP relative to heterosexual men but that SM women tended to show the opposite pattern, with lower levels of CRP relative to heterosexual women in models that adjusted for factors that are known to influence inflammation ( Everett et al., 2014 ; Hatzenbuehler et al., 2013 ). It has been suggested that minority stress may play a role in producing these disparities, but discrimination was not included and/or directly tested in these studies. Though we controlled for gender, the pairwise comparisons between SM adults and their heterosexual counterparts by gender were not possible with this dataset. Similarly, we did not have the statistical power with our sample size to examine whether lesbian, gay, or bisexual individuals differed from each other in their levels of inflammation and/or whether other identities intersected with sexual orientation, such as race/ethnicity and socio-economic status, to predict both discrimination and inflammatory markers. There is increasing evidence that bisexuals experience significantly poorer health and more discrimination when compared not only to heterosexuals, but also to other sexual minorities (e.g., Bostwick et al., 2015 ; Herbenick et al., 2010 ). In relation to our results, bisexuals could be driving the higher levels of discrimination and consequently, the higher levels of CRP and IL-6, that we observed in sexual minorities compared to heterosexuals. Lastly, our sample was too small to include more covariates in our analyses because it is suggested that researchers have ~10 participants per parameter in regression models ( Chen et al., 2016 ); however, as we describe below, it is possible that other factors and behaviors (e.g., chronic conditions, depression, BMI) accounted for the immune disparities we found between SM and heterosexual individuals. Future research could address this issue with datasets that include larger samples of SM individuals."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 30,
+      "chunk_id": "0f41524f-bf92-4998-b4e4-6f5ecf6979b6",
+      "cited_text": "Chronically elevated systemic inflammation has been implicated in the development of a host of illnesses and diseases and could help to explain the well-documented health disparities evident in the SM community, such as greater incidences of cardiovascular disease, cancer, and chronic pain ( Fredriksen-Goldsen et al., 2013 ; Fredriksen-Goldsen et al., 2017 ). For instance, plasma CRP levels predict future cardiovascular events over and above traditional risk indicators ( Libby & Ridker, 2004 ; Ridker, 2003 ; Stoner et al., 2013 ). There is also evidence that IL-6 has a role in the development and progression of prostate, ovarian, and breast cancers, and serum IL-6 levels can even predict the clinical stage and patient prognosis of these cancers ( Lukaszewicz et al., 2007 ; Nakashima et al., 2000 ). Excessive levels of CRP and IL-6 in SM adults may also precipitate health problems that are usually understood to increase (worsen) with age ( Black, 2003 ). Osteoporosis, rheumatoid arthritis, and Alzheimer's Disease have been associated with high circulating levels of CRP and/or IL-6 (for reviews, see Maggio et al., 2006 ; Marsland et al., 2017 ; Steptoe et al., 2007 ). Thus, these biomarkers of inflammation could provide an objective window into those SM adults at elevated risk for poor health, perhaps before noticeable symptoms present."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 31,
+      "chunk_id": "510a17be-e84a-44c9-83da-ad9ceb7de092",
+      "cited_text": "Various approaches can be taken to counteract heightened inflammation in SM individuals. One way to maintain and/or lower inflammation is to target SM individuals' health behaviors. Previous studies have demonstrated that CRP and IL-6 are modifiable through lifestyle changes, such as modifications to diet, depression levels, medication, and physical activity ( Kiecolt-Glaser et al., 2015 ). Physical fitness has been associated with smaller inflammatory cytokine responses to acute mental stress ( Hamer & Steptoe, 2007 ), and sleep quality and latency (amount of time it takes to fall asleep) and diets higher in fruit and vegetable intake have been associated with lower levels of CRP and IL-6 ( Irwin et al., 2006 ; Kiecolt-Glaser, 2010 ). Social support can also influence inflammation. In another study, daily positive events, such as “sharing a good laugh with someone” or “having a good conversation,” were associated with lower levels of CRP and IL-6 among middle and older-aged adults ( Sin et al., 2015 ). Social support and health behaviors should be investigated as targets for intervention for SM individuals. However, it should be noted that this approach unfairly places the burden on SM individuals to change their own behaviors to buffer themselves from the negative health effects of discrimination."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 32,
+      "chunk_id": "1f073b38-043d-4b78-8261-91673ac5930a",
+      "cited_text": "Another approach to improve SM health would be to create environments that are inclusive and that limit stress exposure for SM individuals. LGBTQ people are healthier, happier, and experience less internalized homophobia and more support when they live in geographic areas with more (vs. less) gay-friendly indicators, such as gay bars, pride flags, resource centers, and inclusive/nondiscriminatory policies ( Duncan & Hatzenbuehler, 2014 ; Puckett et al., 2017 ; Raifman et al., 2017 ; Swank et al., 2012 ). These positive effects of gay-friendly indicators in communities have also been demonstrated to improve heterosexual people's perceptions and support for LGBTQ people ( Tankard & Paluck, 2017 ). Research suggests that LGBTQ people often search for cues in their environment that signal acceptance because of valid concerns over threat and safety ( Crocker et al., 1998 ) and therefore, it seems reasonable to expect that SM people would benefit from being in environments that signal pride for LGBTQ lives. Taken together, communities that demonstrate respect towards LGBTQ individuals with subtle cues in the environment, could help to decrease social stress for SM individuals (e.g., lessen internalized homophobia and instances of discrimination) and in turn, potentially buffer the possible negative effects of discrimination on the immune system."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 33,
+      "chunk_id": "7303b5c6-410b-4569-b849-46ec1f430aaa",
+      "cited_text": "Another limitation is that our discrimination measures were not specific to sexual minorities. MIDUS was not designed exclusively for SM participants; thus, the discrimination measures were designed to capture more broad experiences of social stress and mistreatment (e.g., “you are threatened or harassed”) that could result from identities outside of sexual orientation such as race, ethnicity, gender, age, religion, and physical appearance. In the present study, sexual minorities perceived more discrimination than heterosexuals, and we suspect (but cannot know) that this difference in discrimination (or social stress and mistreatment) between sexual minorities and heterosexuals has at least some connection to sexual orientation, particularly because we controlled for other characteristics (i.e., race, gender, age, education) that could result in unfair treatment ( Chrisler & Palatino, 2016 ; Jones, 2000 ). Future research in this area should examine the connection between inflammatory markers and unfair treatment that may better characterize sexual minorities' experiences (e.g., encounters with homophobia)."
+    },
+    {
+      "source_id": "a9bea679-3fbf-4cb1-91c8-fb59493c67d4",
+      "citation_number": 34,
+      "chunk_id": "b29e189d-d27f-4716-9d43-d1498867dbb6",
+      "cited_text": "Notably, even with larger samples of SM individuals when it would be statistically appropriate to control for additional variables that are sometimes related to inflammatory markers, we encourage scientists to carefully consider covariates as well as cutoffs (with respect to inflammatory marker outliers). One consideration is that it can be important not to over-control for factors (or remove variance) that may help explain the connections between SM status and inflammation. It is important to consider such decisions in advance. Even if our sample size had not precluded us from controlling for many variables, we had decided a priori to control only for demographic variables (i.e., age, gender, race, education) that, for the most part, would not be expected to differ by sexual orientation (or be driven by excess social stress), at least from a minority stress perspective. Although we did not find significant differences in chronic conditions (e.g., arthritis, diabetes) by sexual orientation (see Table 1 ), it has been well-documented that sexual minorities experience more mental and physical health problems compared to heterosexuals, and is the reason the National Institutes of Health designated the LGBTQ community as a health disparate population ( NIMHD, 2016 )."
+    }
+  ]
+}

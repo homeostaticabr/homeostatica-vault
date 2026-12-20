@@ -1,0 +1,703 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Chu K, Cadar D, Iob E, Frank P [1-3].\n- **Exact Full Title:** Excess body weight and specific types of depressive symptoms: Is there a mediating role of systemic low-grade inflammation? [1]\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Brain Behav Immun* (*Brain, Behavior, and Immunity*), 2023 Feb;108([Not reported in source]):233–244. doi: 10.1016/j.bbi.2022.11.016; PMCID: PMC10567582; PMID: 36462595; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10567582/ [1, 4].\n- **Study Design:** Prospective cohort study using data from the English Longitudinal Study of Ageing (ELSA) [5, 6].\n- **Population / Sample:** N = 4,942 community-dwelling adults aged ≥50 years living in England (drawn from 11,050 eligible participants at wave 4, after excluding n = 5,776 without wave 6 blood samples, n = 302 with CRP ≥ 10 mg/L, and n = 30 underweight with BMI < 18.5 kg/m²) [6, 7]. Mean age was 64.00 ± 8.51 years; 2,710 (54.84%) were women and 2,232 (45.16%) were men [8, 9].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Exposure (Wave 4, 2008/09):** Body mass index (BMI, kg/m²) calculated from weight (portable electronic scale) and height (portable stadiometer), categorized into normal weight (18.5 ≤ BMI < 25 kg/m²; n = 1,318, 26.67%), overweight (25 ≤ BMI < 30 kg/m²; n = 2,189, 44.29%), obesity (BMI ≥ 30 kg/m²; n = 1,435, 29.04%), and combined excess body weight (overweight + obesity; n = 3,624, 73.33%) [10, 11].\n- **Mediator (Wave 6, 2012/13):** Non-fasting serum C-reactive protein (CRP, mg/L; log-transformed for analysis) measured via N Latex CRP mono Immunoassay on a Behring Nephelometer II Analyser (detection limit 0.17 mg/L, CV < 6%) [12]. Geometric mean CRP at wave 6 was 1.46 mg/L (IQR: 0.8–2.8); 549 participants with obesity (38.26%) had CRP levels between 3 and 10 mg/L [8].\n- **Outcome (Wave 9, 2018/19, 10-year follow-up):** Depressive symptoms assessed via the 8-item Centre for Epidemiological Studies Depression (CES-D) Scale (dichotomous yes/no items over the past two weeks; Cronbach's α = 0.78 overall) [13]:\n  - *Elevated overall depressive symptoms:* sum score ≥ 4 (n = 636, 12.87% at wave 9) [11, 13].\n  - *Cognitive-affective domain (α = 0.77):* 5 items (depressed mood, loneliness, sadness, enjoyment in life [reverse-coded], happiness [reverse-coded]); upper tertile cut-off ≥ 2 (n = 754, 15.26% at wave 9) [11, 13].\n  - *Somatic domain (α = 0.57):* 3 items (lower energy levels, restless sleep, effort doing things); upper tertile cut-off ≥ 2 (n = 1,059, 21.43% at wave 9) [11, 13].\n- **Covariates (Baseline, Wave 4):** Age, sex, marital status, education, household wealth (quintiles), smoking status, alcohol consumption frequency, sedentary lifestyle (no mild/moderate/vigorous exercise at least once/week), and self-reported doctor-diagnosed chronic conditions (coronary heart disease, stroke, diabetes, cancer), plus baseline depressive symptoms or baseline CRP [14-16]. Sensitivity analyses additionally adjusted for antidepressant and anti-inflammatory drugs at wave 6 [17].\n- **Primary Empirical Findings (Multivariable-Adjusted Model 4 unless noted):**\n  - *Step 1 (BMI → Depressive symptoms):* Excess body weight (vs. normal weight) was significantly associated with elevated **somatic** symptoms (OR = 1.231, 95% CI: 1.029–1.473, p = 0.023), but **not** with overall (OR = 1.101, 95% CI: 0.889–1.364, p = 0.379) or cognitive-affective symptoms (OR = 1.009, 95% CI: 0.831–1.223, p = 0.931) [18, 19]. Obesity (vs. normal weight) was associated with overall, cognitive-affective, and somatic symptoms in minimally adjusted Model 1, but after full adjustment remained significant **only for somatic symptoms** (OR = 1.511, 95% CI: 1.229–1.858, p < 0.001) [18, 20]. Overweight (vs. normal weight) showed **null associations** across all three outcomes [18, 20].\n  - *Step 2 (BMI → Log CRP):* Compared with normal weight, overweight (B = 0.143, SE = 0.027, 95% CI: 0.089–0.196, p < 0.001), obesity (B = 0.318, SE = 0.031, 95% CI: 0.256–0.379, p < 0.001), and excess body weight (B = 0.201, SE = 0.026, 95% CI: 0.150–0.252, p < 0.001) were all significantly associated with higher wave 6 CRP [21-23].\n  - *Step 3 (Log CRP → Depressive symptoms):* Higher wave 6 CRP was significantly associated with elevated **somatic** symptoms at wave 9 (OR = 1.156, 95% CI: 1.061–1.259, p = 0.001), but **not** with overall (OR = 1.047, 95% CI: 0.944–1.161, p = 0.383) or cognitive-affective symptoms (OR = 0.985, 95% CI: 0.897–1.082, p = 0.756) [24, 25].\n  - *Step 4 (Mediation via CRP):* CRP **partially mediated** the association between excess body weight and elevated somatic symptoms, accounting for **14.92%** of the effect (indirect effect β = 0.004, 95% Bc CI: 0.001–0.006; total effect β = 0.023, 95% CI: −0.000 to 0.047; direct effect β = 0.020, 95% CI: −0.004 to 0.044) [26, 27]. In the obesity vs. normal weight model (n = 2,753), obesity had significant total (β = 0.045, 95% CI: 0.016–0.077) and direct (β = 0.041, 95% CI: 0.011–0.073) effects on somatic symptoms, but the indirect effect via CRP was **non-significant** (β = 0.004, 95% CI: −0.000 to 0.010) [27, 28].\n  - *Sensitivity Analyses:* Using continuous CES-D scores, obesity was associated with both somatic (B = 0.174, 95% CI: 0.109–0.240) and overall symptoms (B = 0.177, 95% CI: 0.051–0.303), but not cognitive-affective symptoms [29]. Adjusting for antidepressant and anti-inflammatory drugs yielded a similar mediation proportion (15.16%; indirect β = 0.003, 95% CI: 0.001–0.006) [30]. Comparing obesity against normal weight + overweight showed a significant indirect effect via CRP (β = 0.003, 95% CI: 0.001–0.007) [31]. Sex-stratified analyses indicated stronger prospective associations between BMI categories and depressive symptoms in **women** compared with men [31].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Depression Heterogeneity & Symptom Specificity:** Depression comprises heterogeneous somatic (appetite changes, fatigue, sleep disturbance) and cognitive-affective (depressed mood, suicidal ideation, unhappiness, loss of interest) domains (APA, 2013; Frank et al., 2020; Iob et al., 2020) [32]. Prior studies link excess weight and CRP more strongly to somatic than cognitive-affective symptoms (Frank et al., 2021; Wiltink et al., 2013; Majd et al., 2020; Baldofski et al., 2019; White et al., 2017) [32-35].\n- **Inflammation Hypothesis & Sickness Behaviour:** Systemic low-grade inflammation involves continuous production of pro-inflammatory markers (Pietzner et al., 2017) [36]. Ageing may stimulate aberrant immune responses in the peripheral nervous system (PNS) and impair PNS–central nervous system (CNS) immune communication (Alexopoulos and Morimoto, 2011), inducing depressive-like \"sickness behaviour\" (low mood, memory deficits, sleep problems, social withdrawal) (Dantzer et al., 2008) [36].\n- **Adipose Tissue Inflammation & Neurobiological Pathways:** Macrophage infiltration into obese/visceral adipose tissue stimulates inflammatory factor secretion such as interleukin-6 (IL-6) (Xu et al., 2003; Lasselin et al., 2014; Yudkin et al., 1999), which induces hepatic synthesis of CRP (Shoelson et al., 2007) [37]. Obesity-related inflammation may increase comorbid depression risk via alterations in hypothalamic–pituitary–adrenal (HPA) axis function, monoamine metabolism, and neurocircuitry involving the basal ganglia and subgenual anterior cingulate cortex (Capuron and Miller, 2011; Castanon et al., 2014; Miller and Raison, 2016) [37, 38]. Importantly, CRP cannot cross the blood–brain barrier (BBB) to directly affect emotion-regulating brain regions (Miller and Raison, 2016) [38, 39].\n- **Appetite, Genetics & Hepatic Mechanisms:** Increased appetite has been identified as a key driver of associations between depression, BMI, and CRP (Lamers et al., 2018), and depressed patients with increased appetite/weight carry genetic risk variants for elevated CRP and BMI (Milaneschi et al., 2017) [34]. In rodents, hepatic inflammation triggers CC-chemokine ligand 2/monocyte chemoattractant protein-1 production and TNF-α-mediated microglial recruitment of monocytes into the brain, producing depressive-like behaviours (D'Mello et al., 2009) [39, 40].\n- **Clinical & Intervention Literature:** Excess weight is linked to poorer antidepressant response (Kloiber et al., 2007), complex multimorbidity (Kivimäki et al., 2022), and premature mortality (van Dam et al., 2006) [41]. Weight loss via bariatric surgery reduces both inflammatory markers and depressive symptoms (Emery et al., 2007) [37, 42], and Mediterranean diets are linked to weight loss (Esposito et al., 2011), lower inflammation (Luciano et al., 2012), and lower depression risk (Lassale et al., 2019) [39].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** The source operationalizes depressive symptoms using the 8-item CES-D, partitioning them into **cognitive-affective symptoms**—which explicitly include **sadness**, depressed mood, loneliness, and reverse-coded enjoyment in life and happiness—versus **somatic symptoms** (lower energy levels, restless sleep, effort doing things) [5, 13]. Systemic low-grade inflammation is operationalized as continuous pro-inflammatory marker production (serum CRP < 10 mg/L, excluding ≥ 10 mg/L which denotes acute infection) [7, 36].\n- **12. Neurobiology (Circuits & Brain Regions):** Peripheral-to-central immune signaling involves impaired PNS–CNS immune communication (Alexopoulos and Morimoto, 2011) [36] and neurocircuitry primarily involving the **basal ganglia** and the **subgenual anterior cingulate cortex** (Capuron and Miller, 2011; Castanon et al., 2014) [37]. Because **CRP cannot cross the blood–brain barrier (BBB)**, it cannot directly act on emotion-regulating or depression-related brain regions; rather, pro-inflammatory cytokines (e.g., IL-6) and brain inflammatory processes mediate central effects (Miller and Raison, 2016) [38, 39]. Preclinical rodent evidence also notes cerebral microglia recruiting monocytes into the brain in response to TNF-α signaling during peripheral hepatic inflammation (D'Mello et al., 2009) [39, 40].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Key inflammatory mediators include **IL-6** (secreted by macrophages infiltrating adipose tissue; stimulates hepatic CRP synthesis) and **CRP** (acute-phase reactant synthesized in the liver) [36, 37]. Central neurochemical pathways cited include alterations in **monoamine metabolism** (Capuron and Miller, 2011; Castanon et al., 2014) [37] and **CC-chemokine ligand 2 / monocyte chemoattractant protein-1 (CCL2/MCP-1)** and **TNF-α** signaling in hepatic-to-brain inflammation (D'Mello et al., 2009) [39, 40]. Reproductive hormone changes during **menopause** are noted as unmeasured factors influencing obesity and depressive risk in women [39].\n- **14. Systemic Physiological Responses:** Adipose tissue dysfunction and **macrophage infiltration into visceral/obese adipose tissue** drive chronic systemic low-grade inflammation [35, 37]. Ageing-related aberrant **PNS** immune responses and peripheral inflammation induce **sickness behaviour**, manifesting somatically as **sleep problems, fatigue/low energy, and altered appetite** [13, 34, 36]. **Hepatic inflammation** / chronic liver dysfunction (linked to obesity and alcohol intake) is also noted as a contributor to circulating CRP [39].\n- **15. Stress Axes Activation (HPA & SAM):** Alterations in **hypothalamic–pituitary–adrenal (HPA) axis** function are cited as a biological pathway linking obesity-related systemic inflammation to comorbid depression (Capuron and Miller, 2011; Castanon et al., 2014) [37]. (Sympathetic-adrenal-medullary [SAM] axis dynamics are not discussed.)\n- **16. Associated Functional Complaints:** Empirically measured somatic complaints in the somatic CES-D domain are **lower energy levels**, **restless sleep**, and **effort doing things** (fatigue) [5, 13]. Cited literature also links excess weight and depression to **altered/increased appetite**, **impaired physical functioning**, and **reduced quality of life** [32, 34, 41].\n- **18. Subtle or Latent Signs:** Subclinical **systemic low-grade inflammation** (CRP < 10 mg/L; notably 38.26% of participants with obesity exhibited CRP between 3 and 10 mg/L) [7, 8] and **subclinical somatic conditions** (such as altered appetite and sleep problems) [34] act as latent physiological states that may precipitate or reinforce somatic depressive symptoms over time [34].\n- **19. Protective & Regulation Strategies:** Cited non-pharmacological/lifestyle and surgical pathways include **weight loss interventions** (e.g., bariatric/gastric bypass surgery, which reduces both inflammatory markers and depressive symptoms; Emery et al., 2007) [37, 42], **Mediterranean dietary patterns** (linked to weight loss, lower circulating inflammatory markers, and reduced depression risk) [39], and **regular physical exercise** (mild/moderate/vigorous exercise at least once per week, controlled as a covariate) [15].\n- **20. Integrative Psychophysiological Loop:** Excess body weight (driven primarily by obesity) leads to adipose tissue dysfunction and macrophage infiltration, increasing pro-inflammatory cytokine secretion (e.g., IL-6) and hepatic CRP synthesis [35, 37, 38]. This systemic low-grade inflammation alters PNS–CNS immune communication, HPA axis function, monoamine metabolism, and basal ganglia/subgenual ACC neurocircuitry, inducing sickness behaviour and subclinical somatic states (sleep disturbance, fatigue, altered appetite) that selectively manifest as and reinforce **somatic depressive symptoms** rather than cognitive-affective symptoms such as sadness [32, 34, 36-38].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers are **serum CRP** (partially mediating 14.92% of the excess body weight–somatic depressive symptom relationship) [43] and **BMI** [5]. **IL-6** is discussed as a key upstream inflammatory biomarker not available in ELSA [39]. Descriptive associations link excess weight, inflammation, and depression with **coronary heart disease, stroke, diabetes, cancer** (covariates) [15], **obesity-related multimorbidity** (cardiovascular, endocrine, digestive, genitourinary, skin, blood diseases) [41], **chronic liver disease / NASH** [39], **poorer antidepressant treatment response** [41], and **premature mortality** [41].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Observational design:** Causal inference is not possible [39].\n2. **CRP cannot cross the blood–brain barrier (BBB):** CRP cannot directly affect depression-related brain regions, so it may not precisely capture the causal pathway linking systemic inflammation to brain functioning; upstream markers like **IL-6** were not available in ELSA [39].\n3. **Single self-report measure:** Depressive symptom domains were assessed using a single self-report instrument (8-item CES-D), carrying risk of self-report bias [39].\n4. **Low internal consistency of somatic domain:** Cronbach's alpha for the somatic symptom domain was low (0.57) [13, 39].\n5. **Lack of increased appetite measure:** ELSA lacked a measure of increased appetite, previously identified as a key factor driving associations of depression with BMI and CRP [39].\n6. **Unmeasured confounders:** ELSA lacked data on **menopause**, **specific dietary patterns** (e.g., Mediterranean diet), and **chronic liver disease** [39].\n7. **Limited generalizability:** Results are limited to **white, older adults**, and excluded participants were more likely to be obese, smoke, and have lower socioeconomic status and education [39, 44].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 17`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Sadness\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "e3cf0711-8370-490c-acd4-713f4e79799e",
+  "sources_used": [
+    "a0f2b39f-5007-4e44-b333-a57c81bf16cc"
+  ],
+  "citations": {
+    "1": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "2": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "3": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "4": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "5": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "6": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "7": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "8": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "9": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "10": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "11": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "12": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "13": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "14": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "15": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "16": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "17": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "18": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "19": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "20": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "21": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "22": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "23": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "24": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "25": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "26": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "27": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "28": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "29": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "30": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "31": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "32": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "33": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "34": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "35": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "36": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "37": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "38": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "39": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "40": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "41": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "42": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "43": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+    "44": "a0f2b39f-5007-4e44-b333-a57c81bf16cc"
+  },
+  "references": [
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 1,
+      "chunk_id": "e7effa99-cdfb-464a-bfef-267c39773cc8",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC10567582/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Brain Behav Immun . 2023 Feb;108:233–244. doi: 10.1016/j.bbi.2022.11.016 Search in PMC Search in PubMed View in NLM Catalog Add to search Excess body weight and specific types of depressive symptoms: Is there a mediating role of systemic low-grade inflammation? Keqin Chu"
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 2,
+      "chunk_id": "11b3b85f-a642-4f0c-8811-80f7115d28a3",
+      "cited_text": "Keqin Chu a Department of Behavioural Science and Health, University College London, London, UK Find articles by Keqin Chu a, ⁎ , Dorina Cadar Dorina Cadar a Department of Behavioural Science and Health, University College London, London, UK b Brighton and Sussex Medical School, Brighton, East Sussex, UK Find articles by Dorina Cadar a, b , Eleonora Iob Eleonora Iob c Social, Genetic & Developmental Psychiatry (SGDP) Centre, Institute of Psychiatry, Psychology & Neuroscience, King's College London, London, UK"
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 3,
+      "chunk_id": "cf50e4cb-4cfb-4482-a63c-857b6cdcfa07",
+      "cited_text": "Find articles by Eleonora Iob c , Philipp Frank Philipp Frank a Department of Behavioural Science and Health, University College London, London, UK Find articles by Philipp Frank a, ⁎ Author information Article notes Copyright and License information a Department of Behavioural Science and Health, University College London, London, UK b Brighton and Sussex Medical School, Brighton, East Sussex, UK c Social, Genetic & Developmental Psychiatry (SGDP) Centre, Institute of Psychiatry, Psychology & Neuroscience, King's College London, London, UK ⁎"
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 4,
+      "chunk_id": "f3166f43-aed9-4517-831a-3be24e45607d",
+      "cited_text": "Corresponding authors at: University College London, 1–19 Torrington Place, WC1E 7HB London, UK. keqin.chu.17@ucl.ac.uk philipp.frank.16@ucl.ac.uk Received 2022 May 19; Revised 2022 Nov 25; Accepted 2022 Nov 26. © 2022 The Author(s) This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/). PMC Copyright notice PMCID: PMC10567582 PMID: 36462595 Highlights • Depression heterogeneity may lead to variability in its links with excess body weight. • Excess body weight was associated with somatic but not cognitive-affective symptoms. • CRP partially explained the link between excess body weight and somatic symptoms."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 5,
+      "chunk_id": "d096527d-4de0-46c4-ba7b-9ea53e792a40",
+      "cited_text": "Design This study used a prospective cohort design. Methods The final analytical sample included 4,942 adults aged ≥50 years drawn from the English Longitudinal Study of Ageing (ELSA). Body mass index (BMI) and covariates were ascertained at baseline (wave 4, 2008/09). Continuous BMI scores were divided into four categories: 'normal weight' (18.5 ≤ BMI <25 kg/m 2 ); 'overweight' (25 ≤ BMI <30 kg/m 2 ); 'obesity' (BMI ≥30 kg/m 2 ); in addition to 'excess body weight' ('overweight' and 'obesity' combined). Covariates included sociodemographic variables, behavioural factors, and chronic physical conditions. Serum concentrations of CRP were measured at wave 6 (2012/13). Depressive symptoms were assessed at baseline and ten years later (wave 9, 2018/19), using the 8-item Centre for Epidemiological Studies Depression (CES-D) Scale. Two symptom domains were constructed, distinguishing between cognitive-affective (depressed mood, loneliness, sadness, enjoyment in life, and happiness) and somatic (sleep problems, low energy levels, and fatigue) symptoms. Mediation analyses were performed to examine whether CRP statistically mediated the associations between BMI categories and depressive symptoms."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 6,
+      "chunk_id": "44d169b3-c669-4250-aa21-d01dbe6f0ad4",
+      "cited_text": "2. Methods 2.1. Study design A prospective cohort design was adopted, based on data from the English Longitudinal Study of Ageing (ELSA) – a nationally representative, observational study of men and women aged ≥50 years living in England ( Steptoe et al., 2013 ). Launched in 2002, ELSA has collected a variety of information on the ageing process, including health-related, psychosocial, and economic data. The original sample was derived from households participating in the Health Survey for England (HSE) in 1998, 1999, and 2001 ( Mindell et al., 2012 ). Since study inception, participants have been followed up biannually. Psychosocial data were collected via face-to-face computer-assisted interviews (CAPI) and self-report questionnaires. Biological data were gathered quadrennially by trained nurses. In the present study, baseline data on BMI (exposure) and covariates were collected at wave 4 (2008/09). Depressive symptoms (outcome) were assessed at wave 9 (2018/19), the latest wave of data collection available during the time of the analysis. CRP (mediator) was measured four years after baseline (wave 6, 2012/13). Informed consent was obtained from all ELSA participants prior to their participation in the study. Ethical approval for all the ELSA waves was granted by the National Research and Ethics Committee."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 7,
+      "chunk_id": "520cb707-5400-4ab9-843d-e6e94c011982",
+      "cited_text": "2.2. Participants A total of 11,050 participants were eligible for inclusion at wave 4. Participants who did not provide blood samples at wave 6 (n = 5,776) were excluded from the present analysis ( Collins et al., 2001 ). Individuals with CRP ≥ 10 mg/L at wave 6 (n = 302) were omitted because values above this threshold may denote acute infection rather than systemic low-grade inflammation ( Myers et al., 2004 ). Respondents with BMIs < 18.5 kg/m 2 ( i.e., underweight) were also excluded from the analytical sample (n = 30) since there were too few cases to conduct sufficiently powered analyses. The final analytical sample consisted of 4,942 people (see Fig. 1 for the participant flowchart)."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 8,
+      "chunk_id": "91193aeb-e6cf-4bab-aa85-dde206e895e0",
+      "cited_text": "3. Results 3.1. Sample characteristics Baseline characteristics of the study participants are provided in Table 1 . Sample characteristics before and after multiple imputations are reported in Supplementary Table S1 . The average age was 64.00 ± 8.51 years in the analytic sample (54.84% women). Approximately 44% of the participants were overweight, and 29% were obese at baseline. At follow-up, elevated depressive symptoms (CES-D ≥ 4) were found in 13% of participants, whereas 21% reported elevated somatic, and 15% reported elevated cognitive-affective depressive symptoms (upper tertile). The geometric mean concentration of CRP at wave 6 was 1.46 mg/L, with an interquartile range from 0.8 to 2.8. Relative to participants with normal weight, those with obesity were more likely to have higher levels of CRP. A similar trend was observed in participants with elevated versus non-elevated depressive symptoms ( Supplementary Table S2 ). A total of 549 (38.26%) participants with obesity had CRP levels ranging between 3 and 10 mg/L ( Supplementary Table S2 )."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 9,
+      "chunk_id": "d765c1c1-8a65-49d3-9bdc-cb7317ebf880",
+      "cited_text": "<cited_table> <cited_table> <cited_table> <cited_table> <cited_table> <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "C-reactive protein (mg/L)*",
+            ""
+          ],
+          [
+            "wave 6",
+            "1.46 (0.8, 2.8)"
+          ],
+          [
+            "wave 4",
+            "0.84 (0.8, 3.6)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 10,
+      "chunk_id": "a1d599b2-f3bb-4f67-aa1f-7bbffa97c80b",
+      "cited_text": "Fig. 1. Open in a new tab Participant flowchart for the analytical sample. 2.3. Measures 2.3.1. Exposure: BMI categories at wave 4 (2008/09) BMI was computed from weight in kilograms divided by height in metres squared (kg/m 2 ). Participants' weight was measured using a portable electronic scale, and their height via a portable stadiometer. BMI values were classified into four categories: 'normal weight' (18.5 ≤ BMI < 25 kg/m 2 ); 'overweight' (25 ≤ BMI < 30 kg/m 2 ); 'obesity' (BMI ≥ 30 kg/m 2 ) ( World Health Organization, 2010 ); in addition to a combined weight group 'excess body weight' ('overweight' + 'obesity')."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 11,
+      "chunk_id": "a2fbcc38-cc49-49a8-8a71-99010f818270",
+      "cited_text": "Table 1. Descriptive characteristics of the analytic sample. Analytic sample (N = 4,942) Mean (SD)/Nr. (%) <cited_table> <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Elevated overall depressive symptoms (CES-D ≥ 4)",
+            ""
+          ],
+          [
+            "wave 9",
+            "636 (12.87%)"
+          ],
+          [
+            "wave 4",
+            "577 (11.68%)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 12,
+      "chunk_id": "ec500e0c-35ca-43c5-9bb7-618f3d60c541",
+      "cited_text": "2.3.3. Mediator: C-reactive protein at wave 6 (2012/13) Non-fasting blood (6 mL) was drawn by a nurse via antecubital venepuncture. Blood samples were centrifuged, and serum was stored at −70 °C until analysis. Serum concentrations of CRP (mg/L) were assessed with the N Latex CRP mono Immunoassay on the Behring Nephelometer II Analyser, at the Royal Victoria Infirmary laboratory in Newcastle (United Kingdom). The detection limit was 0.17 mg/L, and the coefficient of variation (CV) was less than 6%. Further details can be found in the 2004 HSE technical report ( Graig et al., 2006 ). CRP concentrations were log-transformed due to their skewed distribution."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 13,
+      "chunk_id": "49de70dd-eade-49aa-849e-72b97196f2d6",
+      "cited_text": "2.3.2. Outcome: Depressive symptoms at wave 9 (2018/19) Depressive symptoms were ascertained from the 8-item Centre for Epidemiological Studies Depression (CES-D) Scale ( Radloff, 1977 ). The CES-D has shown adequate internal consistency and similar psychometric properties to the full 20-item scale ( Turvey et al., 1999 ). Participants responded to eight items on a dichotomous scale (yes = 1; no = 0), indicating whether in the last two weeks they had experienced a) depressed mood, b) loneliness, c) sadness, d) enjoyment in life, e) happiness, f) lower energy levels, g) restless sleep, and h) effort doing things. Positively phrased items (enjoyment in life, happiness) were reverse coded. Sum scores ranged from 0 to 8, and a validated cut-off score of ≥ 4 was used to denote 'elevated overall depressive symptoms' ( Steffick, 2000 ). Two additional sum scores were computed from a predefined set of individual CES-D items to assess cognitive-affective [items a, b, c, d, and e] and somatic [items f, g, and h] symptom domains. Domain-specific sum scores were further dichotomised, using the upper tertile as an indicator of 'high symptom load', respectively (CES-D ≥ 2 for cognitive-affective symptoms and CES-D ≥ 2 for somatic symptoms). In the present sample, the internal consistency coefficient (Cronbach's alpha) was 0.78 for the 8-item CES-D, 0.77 for the 'cognitive-affective' domain, and 0.57 for the 'somatic' domain ( Cronbach, 1951 )."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 14,
+      "chunk_id": "2ada1a73-8354-4c43-873d-ede2671bfbfc",
+      "cited_text": "2.3.4. Baseline covariates Covariates captured at baseline included sociodemographic, behavioural, and illness-related factors. Sociodemographic variables were age, sex, marital status, education, and wealth. Marital status was divided into two groups (single and married). Education was categorised into three groups (university degree or above, lower than a university degree, and no qualification). Wealth was ascertained from participants' total household wealth, which comprised information on participants' property wealth, financial wealth, physical wealth, and business assets, minus debts. In ELSA, this variable is provided in quintiles, with participants in the highest quintile classified as the wealthiest group."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 15,
+      "chunk_id": "44ae9202-faee-4322-a5b8-9b9e1c9b504f",
+      "cited_text": "Behavioural factors included smoking status (smoker or non-smoker), frequency of alcohol consumed in the last twelve months (daily or less than daily), and sedentary lifestyle (yes or no). Data on sedentary lifestyle were obtained by asking participants whether they had engaged in mild/moderate/vigorous exercise at least once per week. Responses were categorised as 'yes' (no exercise) versus 'no' (mild/moderate/vigorous exercise at least once per week). Chronic conditions were self-reported doctor-diagnosed indications of coronary heart disease, stroke, diabetes, and cancer."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 16,
+      "chunk_id": "0f309b6a-6bf5-44cb-aed7-72ee5aec15e9",
+      "cited_text": "A series of multivariate regression analyses were performed to assess whether the criteria for conducting mediation analysis were met (see Fig. 2 for graphical illustrations). First, hierarchical logistic regression analyses were carried out to examine the associations of baseline BMI categories with subsequent overall, cognitive-affective, and somatic depressive symptoms (step 1, Fig. 2 A), as well as between CRP (wave 6) and subsequent overall, cognitive-affective, and somatic depressive symptoms (step 3, Fig. 2 B). Second, hierarchical linear regressions were conducted to test the associations of baseline BMI categories with CRP (step 2, Fig. 2 B). Potential confounding factors were entered in a stepwise fashion: Model 1 – age, sex, and baseline depressive symptoms (overall depressive symptoms, cognitive-affective symptoms, or somatic symptoms, depending on the outcome of interest; steps 1 and 3) or CRP (step 2); Model 2 – Model 1 and sociodemographic variables; Model 3 – Model 2 and behavioural factors; and Model 4 – Model 3 and chronic conditions. The results are presented as odds ratios (ORs) with 95% accompanying confidence intervals (CI) for logistic regression analyses, and unstandardised coefficients B with 95% CI for linear regressions."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 17,
+      "chunk_id": "efacb3ec-9e12-4bf4-ba79-ed8df4985a58",
+      "cited_text": "Missing values of the exposure, mediator, outcome and confounding variables were estimated using multiple imputation (MI) analysis ( Rubin, 1987 ). Five imputed datasets with 20 iterations were performed, and effect estimates from both the regression and mediation models were pooled according to Rubin's rules ( Rubin, 1987 ). We performed a post-hoc power-analysis using G*Power 3.1 ( Faul et al., 2009 ), which revealed a minimum sample size of 954 (see supplementary material for more details). 2.5. Sensitivity analyses Four sensitivity analyses were conducted. The first tested whether associations observed in the main analyses were attributable to treating the depression scores as categorical rather than continuous variables. Hence, linear regression analyses were conducted to investigate the associations between BMI categories and continuous depressive symptom scores ( Supplementary Table S4 ). Second, mediation analyses were repeated with additional adjustment for antidepressant and anti-inflammatory drugs at wave 6 to determine whether associations occurred independently of drug use ( Supplementary Table S5 ). Third, we repeated mediation analyses using alternative dummy variables as exposures [(1) 'obesity versus normal weight + overweight' (n = 4,942) and (2) 'overweight versus normal weight + obesity' (n = 4,942)] to test whether the categorisation of BMI scores in our main analyses may have resulted in a loss of power ( Supplementary Table S6 ). Lastly, regression analyses stratified by sex were performed to evaluate whether relationships between BMI categories and subsequent depressive symptoms differed between men and women ( Supplementary Table S7 )."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 18,
+      "chunk_id": "7a2cbdda-63e5-4661-8319-6e68b7caa149",
+      "cited_text": "3.2. Step 1: BMI categories and overall/cognitive-affective/somatic depressive symptoms Table 2 shows the results of the hierarchical logistic regression models examining associations of baseline BMI categories with depressive symptoms at a ten-year follow-up. In the minimally adjusted model (Model 1: ORs adjusted for age, sex, and baseline depressive symptoms), overweight (versus normal weight) was not associated with elevated overall (Model 1: OR = 0.999, 95% CI: 0.795, 1.256), cognitive-affective (Model 1: OR = 0.932, 95% CI: 0.758, 1.146), or somatic (Model 1: OR = 1.051, 95% CI: 0.869, 1.271) symptoms. In contrast, obesity (versus normal weight) was associated with elevated overall (Model 1: OR = 1.378, 95% CI: 1.090, 1.743), cognitive-affective (Model 1: OR = 1.250, 95% CI: 1.009, 1.549), and somatic (Model 1: OR = 1.640, 95% CI: 1.348, 1.996) symptoms at follow-up. These associations were attenuated after multivariable adjustment (ORs additionally adjusted for socioeconomic status, lifestyle factors, and reported illnesses) and remained statistically signficant only in the analysis of the somatic symptom domain (Model 4: OR = 1.511, 95% CI: 1.229, 1.858). When combining overweight and obesity into a single BMI category, excess body weight (versus normal weight) was associated with somatic (Model 4: OR = 1.231, 95% CI: 1.029, 1.473), but not cognitive-affective (Model 4: OR = 1.009, 95% CI: 0.831, 1.223) or overall (Model 4: OR = 1.101, 95% CI: 0.889, 1.364) symptoms in multivariable-adjusted analyses."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 19,
+      "chunk_id": "2d8b7a23-d0dd-44e2-8b8f-77834f02a8f7",
+      "cited_text": "Table 2. Associations of baseline excess body weight, overweight, and obesity (versus normal weight) (wave 4, 2008/09) with overall, cognitive-affective, and somatic depressive symptoms at follow-up (wave 9, 2018/19). | Model | Elevated overall symptoms (CES-D ≥ 4) || Elevated cognitive-affective symptoms (upper tertile) || Elevated somatic symptoms (upper tertile) || <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "^^",
+            "OR (95% CI)",
+            "P-value",
+            "OR (95% CI)",
+            "P-value",
+            "OR (95% CI)",
+            "P-value"
+          ],
+          [
+            "Excess body weight",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "(N = 4,942)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Model 1",
+            "1.153 (0.937, 1.418)",
+            "0.178",
+            "1.060 (0.879, 1.277)",
+            "0.543",
+            "1.275 (1.073, 1.516)",
+            "0.006"
+          ],
+          [
+            "Model 2",
+            "1.076 (0.872, 1.329)",
+            "0.495",
+            "0.985 (0.815, 1.192)",
+            "0.878",
+            "1.224 (1.026, 1.460)",
+            "0.025"
+          ],
+          [
+            "Model 3",
+            "1.106 (0.893, 1.369)",
+            "0.356",
+            "1.014 (0.837, 1.230)",
+            "0.885",
+            "1.230 (1.028, 1.471)",
+            "0.023"
+          ],
+          [
+            "Model 4",
+            "1.101 (0.889, 1.364)",
+            "0.379",
+            "1.009 (0.831, 1.223)",
+            "0.931",
+            "1.231 (1.029, 1.473)",
+            "0.023"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 20,
+      "chunk_id": "2b7e4494-2987-46fa-9edf-7976b578589b",
+      "cited_text": "<cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Overweight",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "(N = 3,507)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Model 1",
+            "0.999 (0.795, 1.256)",
+            "0.996",
+            "0.932 (0.758, 1.146)",
+            "0.504",
+            "1.051 (0.869, 1.271)",
+            "0.611"
+          ],
+          [
+            "Model 2",
+            "0.979 (0.777, 1.233)",
+            "0.855",
+            "0.905 (0.734, 1.115)",
+            "0.348",
+            "1.046 (0.862, 1.268)",
+            "0.648"
+          ],
+          [
+            "Model 3",
+            "1.012 (0.802, 1.277)",
+            "0.921",
+            "0.935 (0.757, 1.154)",
+            "0.530",
+            "1.067 (0.878, 1.296)",
+            "0.516"
+          ],
+          [
+            "Model 4",
+            "1.011 (0.800, 1.277)",
+            "0.927",
+            "0.932 (0.755, 1.151)",
+            "0.515",
+            "1.067 (0.878, 1.297)",
+            "0.512"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 21,
+      "chunk_id": "272c91d2-0c7e-4a17-a737-3bdfc0a39feb",
+      "cited_text": "3.3. Step 2: BMI categories and C-reactive protein The results of the hierarchical linear regression models for the associations between baseline BMI categories and CRP at wave 6 are summarised in Table 3 . Compared with normal weight, overweight (Model 4: B = 0.143, SE = 0.027, 95% CI: 0.089, 0.196), obesity (Model 4: B = 0.318, SE = 0.031, 95% CI: 0.256, 0.379), and excess body weight (denoted by the combined weight group: overweight + obesity, Model 4: B = 0.201, SE = 0.026, 95% CI: 0.150, 0.252) were associated with higher CRP, even after controlling for baseline CRP, sociodemographic variables, behavioural factors, and chronic conditions."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 22,
+      "chunk_id": "64c52c61-2128-416f-a10b-68de9cf8f807",
+      "cited_text": "Table 3. Associations of baseline excess body weight, overweight, and obesity (versus normal weight) (wave 4, 2008/09) with C-reactive protein at wave 6 (2012/13). | Model | Log C-reactive protein |||| | ^^ | Unstandardised coefficients || t | P-value | <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "^^",
+            "B (SE)",
+            "95% CI",
+            "",
+            ""
+          ],
+          [
+            "Excess body weight",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "(N = 4,942)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Model 1",
+            "0.190 (0.026)",
+            "0.140, 0.240",
+            "7.41",
+            "<0.001"
+          ],
+          [
+            "Model 2",
+            "0.186 (0.026)",
+            "0.136, 0.236",
+            "7.23",
+            "<0.001"
+          ],
+          [
+            "Model 3",
+            "0.199 (0.026)",
+            "0.148, 0.249",
+            "7.66",
+            "<0.001"
+          ],
+          [
+            "Model 4",
+            "0.201 (0.026)",
+            "0.150, 0.252",
+            "7.74",
+            "<0.001"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 23,
+      "chunk_id": "b0e99237-fd3d-4b8b-bd9c-87486976ce1f",
+      "cited_text": "<cited_table> Open in a new tab Note: Model 1: effect estimates adjusted for age, sex, and baseline C-reactive protein. Model 2: model 1 + education, wealth, and marital status. Model 3: model 2 + smoking status, alcohol consumption, and sedentary lifestyle. Model 4: model 3 + coronary heart disease, stroke, diabetes, and cancer.",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Obesity",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "(N = 2,753)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Model 1",
+            "0.304 (0.031)",
+            "0.244, 0.364",
+            "9.91",
+            "<0.001"
+          ],
+          [
+            "Model 2",
+            "0.294 (0.031)",
+            "0.233, 0.355",
+            "9.52",
+            "<0.001"
+          ],
+          [
+            "Model 3",
+            "0.311 (0.031)",
+            "0.250, 0.372",
+            "9.95",
+            "<0.001"
+          ],
+          [
+            "Model 4",
+            "0.318 (0.031)",
+            "0.256, 0.379",
+            "10.11",
+            "<0.001"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 24,
+      "chunk_id": "ee270be2-6d21-40b9-aeff-ddecd4ee6a3a",
+      "cited_text": "Abbreviations: B, regression coefficient; CI, confidence intervals; SE, Standard error. Excess body weight was denoted by combining participants in the 'overweight' and 'obesity' categories. 3.4. Step 3: C-reactive protein and overall/cognitive-affective/somatic depressive symptoms The results of the hierarchical logistic regression models testing the associations between CRP at wave 6 and depressive symptoms at wave 9 are displayed in Table 4 . Higher CRP was associated with subsequently elevated somatic symptoms (Model 4: OR = 1.156, 95% CI: 1.061, 1.259), and this relationship remained after multivariable adjustment (ORs adjusted for baseline depressive symptoms, sociodemographic variables, lifestyle factors, and chronic conditions). In contrast, no association was found between higher CRP and elevated overall (Model 4: OR = 1.047, 95% CI: 0.944, 1.161) or cognitive-affective (Model 4: OR = 0.985, 95% CI: 0.897, 1.082) symptoms at follow-up."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 25,
+      "chunk_id": "cc8d9ce5-59b8-4da7-9b52-b468b9f00bb7",
+      "cited_text": "Table 4. Associations between C-reactive protein at wave 6 (2012/13) and overall, cognitive-affective, and somatic depressive symptoms at follow-up (wave 9, 2018/19) (N = 4,942). | Mediator | Elevated overall symptoms (CES-D ≥ 4) || Elevated cognitive-affective symptoms (upper tertile) || Elevated somatic symptoms (upper tertile) || <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "^^",
+            "OR (95% CI)",
+            "P-value",
+            "OR (95% CI)",
+            "P-value",
+            "OR (95% CI)",
+            "P-value"
+          ],
+          [
+            "Log C-reactive protein",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Model 1",
+            "1.138 (1.031, 1.257)",
+            "0.011",
+            "1.063 (0.970, 1.164)",
+            "0.190",
+            "1.234 (1.135, 1.340)",
+            "<0.001"
+          ],
+          [
+            "Model 2",
+            "1.066 (0.963, 1.181)",
+            "0.220",
+            "1.005 (0.915, 1.103)",
+            "0.921",
+            "1.171 (1.076, 1.275)",
+            "<0.001"
+          ],
+          [
+            "Model 3",
+            "1.042 (0.940, 1.155)",
+            "0.433",
+            "0.982 (0.894, 1.079)",
+            "0.712",
+            "1.150 (1.055, 1.252)",
+            "0.001"
+          ],
+          [
+            "Model 4",
+            "1.047 (0.944, 1.161)",
+            "0.383",
+            "0.985 (0.897, 1.082)",
+            "0.756",
+            "1.156 (1.061, 1.259)",
+            "0.001"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 26,
+      "chunk_id": "db1aef9e-91e1-4f70-be6a-a52add449bc7",
+      "cited_text": "Table 5. Mediation of the associations of baseline excess body weight and obesity (versus normal weight) (wave 4, 2008/09) with somatic depressive symptoms at wave 9 (2018/19) through C-reactive protein at wave 6 (2012/13) (N = 4,942; N = 2,753)*. | Independent variable (wave 4) | Mediator (wave 6) | Outcome variable (wave 9) | Total indirect effect (a*b) | Total effect (c) | Total direct effect (c') | Total effect mediated | <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Coefficient (Bc CI)",
+            "Coefficient (Bc CI)",
+            "Coefficient (Bc CI)",
+            "%"
+          ],
+          [
+            "Excess body weight*",
+            "CRP",
+            "Somatic symptoms",
+            "0.004 (0.001, 0.006)",
+            "0.023 (−0.000, 0.047)",
+            "0.020 (−0.004, 0.044)",
+            "14.92%"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 27,
+      "chunk_id": "13fd9001-7efd-491d-ae2b-4df7f7d4d877",
+      "cited_text": "Excess body weight. CRP acted as a partial mediator of the association between excess body weight (overweight + obesity) and elevated somatic symptoms, explaining a total of 14.92% (indirect effect: β = 0.004, 95% CI: 0.001, 0.006). No total (β = 0.023, 95% CI: −0.000, 0.047) or direct (β = 0.020, 95% CI: −0.004, 0.044) effect was found in this model. Obesity. There was no indirect effect of CRP on the association between obesity (versus normal weight) and somatic symptoms (indirect effect: β = 0.004, 95% CI: −0.000, 0.010). However, obesity was associated with somatic symptoms (total effect: β = 0.045, 95% CI: 0.016, 0.077; direct effect: β = 0.041, 95% CI: 0.011, 0.073)."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 28,
+      "chunk_id": "3e8bbc41-a497-4b50-ad55-f089688c9e87",
+      "cited_text": "<cited_table> Open in a new tab Note: Effect estimates adjusted for sociodemographic variables (age, sex, education, wealth, and marital status), behavioural factors (smoking status, alcohol consumption, and sedentary lifestyle), chronic conditions (coronary heart disease, stroke, diabetes, and cancer), in addition to baseline C-reactive protein and depressive symptoms. Abbreviations: Bc CI, Bias corrected 95% confidence intervals; CRP, C-reactive protein.",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Obesity",
+            "CRP",
+            "Somatic symptoms",
+            "0.004 (−0.000, 0.010)",
+            "0.045 (0.016, 0.077)",
+            "0.041 (0.011, 0.073)",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 29,
+      "chunk_id": "985f4eb4-1533-4fec-b56b-be70cb8ccf57",
+      "cited_text": "3.6. Sensitivity analyses The results of the first sensitivity analysis examining the associations of BMI categories with continuous overall and domain-specific scores were broadly consistent with those of the main analysis ( Supplementary Table S4 ). The associations of overweight, obesity, and excess body weight (overweight + obesity) with somatic symptoms (overweight: Model 4: B = 0.047, SE = 0.030, 95% CI: −0.011, 0.106; obesity: Model 4: B = 0.174, SE = 0.033, 95% CI: 0.109, 0.240; excess body weight: Model 4: B = 0.095, SE = 0.028, 95% CI: 0.040, 0.149) were stronger than those observed for cognitive-affective symptoms (overweight: Model 4: B = −0.037, SE = 0.038, 95% CI: −0.112, 0.038; obesity: Model 4: B = 0.006, SE = 0.043, 95% CI: −0.078, 0.089; excess body weight: Model 4: B = −0.021, SE = 0.036, 95% CI: −0.091, 0.049). The results also extended the main findings by showing that obesity was related to both somatic (Model 4: B = 0.174, SE = 0.033, 95% CI: 0.109, 0.240) and overall symptoms (Model 4: B = 0.177, SE = 0.064, 95% CI: 0.051, 0.303)."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 30,
+      "chunk_id": "173d383d-a5f9-426c-b0ec-8481a725c333",
+      "cited_text": "The second sensitivity analysis showed that, after additionally adjusting for antidepressant and anti-inflammatory drugs at wave 6, CRP remained a statistical mediator of the prospective association between excess body weight (overweight + obesity) and elevated somatic symptoms, explaining a total of 15.16% (indirect effect: β = 0.003, 95% CI: 0.001, 0.006) ( Supplementary Table S5 and Fig. S1 ). No total (β = 0.018, 95% CI: −0.004, 0.041) or direct (β = 0.016, 95% CI: −0.008, 0.040) effect was found in this model."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 31,
+      "chunk_id": "b033e2fa-9cea-4a9c-ac0b-2e61dc238aae",
+      "cited_text": "The third sensitivity analysis indicated that compared with the BMI category 'normal weight + overweight', there was an indirect effect of CRP on the association between obesity and elevated somatic symptoms (indirect effect: β = 0.003, 95% CI: 0.001, 0.007) ( Supplementary Table S6 and Fig. S2 ). Obesity (versus normal weight + overweight) was associated with somatic symptoms (total effect: β = 0.048, 95% CI: 0.025, 0.073; direct effect: β = 0.045, 95% CI: 0.022, 0.070). Lastly, in multivariable-adjusted, sex-stratified analyses, the prospective associations of overweight, obesity, and excess body weight with elevated overall, cognitive-affective, and somatic depressive symptoms (path c) were stronger in women compared with men ( Supplementary Table S7 )."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 32,
+      "chunk_id": "db01a3b9-11c5-41e7-9b4a-71b063c61f42",
+      "cited_text": "Depression is a heterogeneous mental disorder characterised by varying types of symptom expressions ( Jentsch et al., 2015 ). Symptoms of depression can be broadly categorised into somatic ( e.g., changes in appetite, fatigue, and sleep disturbance) and cognitive-affective symptoms ( e.g., depressed mood, and suicidal ideation) ( American Psychiatric Association, 2013 , Frank et al., 2020 , Iob et al., 2020 ). It has been hypothesised that depression heterogeneity may contribute to variability in the association between excess body weight and depression ( Milaneschi et al., 2019 ). Consistent with this notion, there is some evidence of a stronger association between excess weight and somatic symptoms (e.g., altered appetite and sleep problems), whereas the association with cognitive-affective symptoms ( e.g., unhappiness and loss of interest) appears to be weaker ( Frank et al., 2021 , Wiltink et al., 2013 )."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 33,
+      "chunk_id": "faa86c85-aeeb-476c-8848-7b1f7da94977",
+      "cited_text": "While some longitudinal investigations have reported positive associations between CRP and subsequent depressive symptoms ( Niles et al., 2018 , van den Biggelaar et al., 2007 ), others have yielded mixed or null results ( Au et al., 2015 , Stewart et al., 2009 ). For example, a recent meta-analytic synthesis of longitudinal data ( Mac Giollabhui et al., 2021 ) found that only four of twelve studies on older adults (≥60 years) reported positive associations between CRP and subsequent depressive symptoms ( Das, 2017 , Niles et al., 2018 , van den Biggelaar et al., 2007 , Zalli et al., 2016 ). It has been hypothesised that inconsistencies in findings may be attributable to heterogeneity in symptom profiles, in addition to methodological differences ( Mac Giollabhui et al., 2021 ). Notably, recent evidence suggests that CRP may be primarily associated with somatic rather than cognitive-affective symptoms ( Frank et al., 2021 , Majd et al., 2020 )."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 34,
+      "chunk_id": "f0086620-efc1-4668-bf9a-e015fbc126a5",
+      "cited_text": "The finding that excess body weight (overweight + obesity), particularly obesity, is associated primarily with elevated somatic symptoms at follow-up is consistent with our second hypothesis and coincides with previous findings in this field of research ( Baldofski et al., 2019 , Wiltink et al., 2013 ). One possible explanation for domain-specific effects of obesity is that somatic symptoms may be primarily attributable to subclinical somatic conditions accompanied by obesity, such as altered appetite and sleep problems, which may subsequently induce sickness behaviour and reinforce somatic symptoms of depression ( Lamers et al., 2018 ). Notably, previous evidence suggests that increased appetite is a key factor that drives associations of depression with BMI and CRP ( Lamers et al., 2018 ). Furthermore, a recent genome-wide association study of >25,000 individuals reported that depressed patients with increased appetite and/or weight carried genetic risk variants for both elevated CRP levels and BMI ( Milaneschi et al., 2017 ). These findings and the results presented in this study suggest that excess body weight is associated with a distinct set of depressive symptoms."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 35,
+      "chunk_id": "b12e8aec-4d68-4d29-9f34-8d2ccaeff58d",
+      "cited_text": "We also found evidence for an association of overweight, obesity, and excess body weight (overweight + obesity) with increased levels of CRP at wave 6, independently of baseline CRP, sociodemographic, lifestyle, and illness-related factors. This supports earlier findings showing that in individuals with obesity, adipose tissue dysfunction is a key factor contributing to low-grade inflammation, as indicated by elevated concentrations of CRP and IL-6 ( Yudkin et al., 1999 ). Moreover, the present analysis revealed that higher CRP was associated with subsequently elevated somatic, but not cognitive-affective or overall depressive symptoms ten years later, which provides additional support for the sickness behaviour theory ( Dantzer et al., 2008 ). These results also concur with those reported by White et al. (2017) , showing an association between elevated CRP levels and somatic, rather than cognitive-affective symptoms, after controlling for sociodemographic variables, health conditions, and medication use."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 36,
+      "chunk_id": "ceddb4e5-1cb7-4a1b-828f-d12b4ddb69cb",
+      "cited_text": "One proposed biological mechanism by which obesity may contribute to depression aetiology is systemic low-grade inflammation ( Capuron et al., 2017 ). Systemic low-grade inflammation refers to the continuous production of pro-inflammatory markers in response to immune challenges ( Pietzner et al., 2017 ). According to the inflammation hypothesis of depression ( Alexopoulos and Morimoto, 2011 ), ageing may stimulate aberrant immune responses in the peripheral nervous system (PNS) and impair PNS-CNS (central nervous system) immune communication. These immune-related changes may then induce a series of depressive-like symptoms, also known as 'sickness behaviour' (e.g., low mood, memory deficits, sleep problems, and social withdrawal) ( Dantzer et al., 2008 ). Common markers of systemic inflammation include cytokines, such as interleukin-6 (IL-6) and the acute phase reactant C-reactive protein (CRP) ( Smith et al., 2018 ). Previous evidence shows that higher CRP and IL-6 levels are associated with future depressive symptoms in older adults ( Zalli et al., 2016 ), suggesting potential depressogenic effects of systemic low-grade inflammation."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 37,
+      "chunk_id": "f50c25e8-8cbc-407c-b345-58468809e011",
+      "cited_text": "Systemic low-grade inflammation is also a hallmark of adulthood obesity ( Kanneganti and Dixit, 2012 ). Adipose tissue represents a key determinant for low-grade inflammation ( Yudkin et al., 1999 ). Specifically, macrophage infiltration into obese adipose tissue can induce the secretion of inflammatory factors such as IL-6 ( Xu et al., 2003 ), followed by the synthesis of CRP in the liver ( Shoelson et al., 2007 ). Accordingly, evidence suggests that macrophage markers in visceral adipose tissue are associated with systemic inflammation in patients with obesity ( Lasselin et al., 2014 ). Furthermore, obesity-related inflammation has been found to increase the risk of developing comorbid depression via, for example, alterations in hypothalamic–pituitary–adrenal (HPA) axis function, monoamine metabolism, and neurocircuitry involving primarily the basal ganglia and the subgenual anterior cingulate cortex ( Capuron and Miller, 2011 , Castanon et al., 2014 ). A reduction of inflammatory markers after weight loss has also been shown to alleviate depressive symptomatology in individuals with obesity ( Emery et al., 2007 ). Altogether, these findings suggest that systemic low-grade inflammation may act as a potential mediator of the relationship between excess body weight, in particular obesity, and depressive symptoms ( Capuron et al., 2017 ). To date, however, relatively few studies have investigated the mediating role of systemic inflammation in the association between excess body weight and subsequent depressive symptoms in older adults. A previous prospective cohort study of 3,891 English community-dwelling older adults showed that higher CRP represented a partial mediator of the relationship between obesity and subsequent overall depressive symptoms ( Daly, 2013 ). However, since both CRP and obesity in this study were assessed at the same point in time, temporality could not be inferred, and domain-specific associations were not examined."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 38,
+      "chunk_id": "98c84f50-3fc4-4a2e-9e1c-33f59b0823d5",
+      "cited_text": "Finally, the mediation analysis revealed that CRP acted as a partial mediator of the relationship between excess body weight and somatic symptoms, accounting for a total of 14.92% of this association. This finding is in line with previous evidence supporting the role of obesity-related inflammation in comorbid depression ( Castanon et al., 2014 ). Furthermore, it suggests that adipose tissue promotes pro-inflammatory cytokine secretion and stimulates CRP synthesis ( Penninx et al., 2013 ), which may then activate brain inflammatory processes implicated in depression aetiology ( Miller and Raison, 2016 ). However, although the indirect effect remained following additional adjustment for medication use, it was relatively small in magnitude. This might be due to the fact that CRP cannot directly affect emotion-regulating brain regions as it is not capable of crossing the blood–brain barrier (BBB) ( Miller and Raison, 2016 ). Another explanation is that combining overweight and obesity into a single weight group may have introduced bias. Overweight was not associated with subsequent somatic symptoms in multivariable-adjusted analysis, and only weakly associated with CRP at follow-up. This indicates that obesity is likely to be the driver of the association between excess body weight, CRP, and somatic depressive symptoms. Accordingly, the third sensitivity analysis that compared obesity with 'normal weight + overweight' provided further evidence for a mediating role of CRP in the association between obesity and somatic depressive symptoms. Larger prospective cohort studies are needed to replicate our analyses."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 39,
+      "chunk_id": "269b670d-ece4-4862-8a4d-faf74e625b0c",
+      "cited_text": "The present study has several strengths. The longitudinal design allowed for the assessment of temporality. We used data from a large population-based observational study of older adults living in England. We were able to account for several potential confounders in the analyses. Furthermore, a symptom-focused approach was employed to disentangle potential symptom-specific associations of excess body weight with depression. However, the results of this study should be interpreted in the context of the study's limitations. First, causal inference is not possible given the observational nature of the study. Although our results support a mediating role of systemic low-grade inflammation in the association between excess body weight and somatic depressive symptoms, CRP is not capable of crossing the blood–brain barrier and cannot directly affect depression-related brain regions. Hence, the use of CRP may not precisely capture the causal pathway by which systemic inflammation affects depression-related brain functioning. Future research may therefore benefit from using other markers of inflammation, such as IL-6, a potent stimulator of CRP synthesis, which was, however, not available in ELSA. Second, the assessment of depressive symptom domains was based on a single self-report measure (CES-D), and the risk of self-report bias cannot be excluded. Third, the somatic symptom domain had low internal consistency, although the categorisation of depressive symptoms into subgroups was informed by recent factor-analytic studies of the 8-item CES-D ( Frank et al., 2020 , Iob et al., 2020 ). Fourth, a measure of increased appetite, which has been identified as a key factor driving the association of depression with BMI and CRP ( Lamers et al., 2018 ), was not available in ELSA. Fifth, the ELSA dataset does not include information on other, potentially important confounding factors, such as menopause, which has been found to increase the risk of both obesity and depressive symptoms in women ( Bromberger et al., 2010 , Davis et al., 2012 ). Additionally, ELSA does not feature information on specific dietary patterns, such as Mediterranean diets, which have been linked to weight loss ( Esposito et al., 2011 ), reduced levels of circulating inflammatory markers ( Luciano et al., 2012 ), and a lower risk of depression ( Lassale et al., 2019 ). No data were available on chronic liver disease, a systemic inflammatory disease ( D'Mello et al., 2009 ) which has been associated with increased risk of depression ( Gutteling et al., 2006 ). Factors such as obesity and excessive alcohol intake may also affect liver function ( Angulo et al., 1999 , Savolainen et al., 1993 ), leading to increased levels of circulating CRP ( Yoneda et al., 2007 ). Furthermore, it has been reported that hepatic inflammation triggers the production of CC-chemokine ligand 2/monocyte chemoattractant protein-1 and monocyte infiltration of the brain, resulting in depressive-like behaviours in rodents ( D'Mello et al., 2009 ), with potential extrapolations to humans. Sixth, the generalisability of results is limited to white, older adults. Lastly, relative to the analytical sample, excluded participants were more likely to smoke and to have a lower socioeconomic status. Thus, the study results may not be generalisable to this subpopulation."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 40,
+      "chunk_id": "676216ed-4839-4e46-ae62-379d9b0b58ef",
+      "cited_text": "Dantzer R., O'Connor J.C., Freund G.G., Johnson R.W., Kelley K.W. From inflammation to sickness and depression: when the immune system subjugates the brain. Nat. Rev. Neurosci. 2008;9(1):46–56. doi: 10.1038/nrn2297. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Das A. Depression, inflammation, and physiological risk in late life: a national longitudinal study. Biodemogr. Soc. Biol. 2017;63(2):131–147. doi: 10.1080/19485565.2017.1308245. [ DOI ] [ PubMed ] [ Google Scholar ] Davis S.R., Castelo-Branco C., Chedraui P., Lumsden M.A., Nappi R.E., Shah D., Villaseca P. Understanding weight gain at menopause. Climacteric. 2012;15(5):419–429. doi: 10.3109/13697137.2012.707385. [ DOI ] [ PubMed ] [ Google Scholar ] D'Mello C., Le T., Swain M.G. Cerebral microglia recruit monocytes into the brain in response to tumor necrosis factorα signaling during peripheral organ inflammation. J. Neurosci. 2009;29(7):2089–2102. doi: 10.1523/JNEUROSCI.3567-08.2009. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 41,
+      "chunk_id": "abaa398f-6933-44d2-90ed-07e0f6c0369d",
+      "cited_text": "Conclusion Systemic low-grade inflammation may partially explain the association of excess body weight with somatic depressive symptoms, but not the associations with cognitive-affective or overall depressive symptoms. 1. Introduction As a leading cause of disability, depression poses a significant challenge to public health ( Vos et al., 2017 ). To date, approximately 280 million people are affected by depression globally ( World Health Organization, 2021a ), and an estimated 18% of English adults aged 65 years and older experience elevated depressive symptoms ( Zivin et al., 2010 ). Metabolic conditions such as obesity may contribute to the development of both subclinical depression and major depressive disorder in later life ( Roberts et al., 2003 , Vogelzangs et al., 2009 ). Over the past decades, global obesity rates have nearly tripled, with more than 1.9 billion adults classifying as overweight (25 ≤ body mass index (BMI) < 30 kg/m 2 ) and over 650 million as obese (BMI ≥30 kg/m 2 ) ( World Health Organization, 2021b ). Depression and excess body weight have been independently linked to an array of negative health outcomes, including impaired physical functioning ( Penninx et al., 1999 , Walter et al., 2009 ) and reduced quality of life ( Andreyeva et al., 2007 , Penninx et al., 2013 ). In addition, excess body weight, in particular obesity, has been associated with complex multimorbidity ( e.g., obesity-related cardiovascular, endocrine, digestive, genitourinary, skin, and blood diseases) ( Kivimäki et al., 2022 ) and premature death ( van Dam et al., 2006 ). While overweight and obesity are important conditions in their own right, evidence suggests that they may also contribute to poorer treatment responses to existing antidepressant therapies ( Kloiber et al., 2007 ). With a progressively ageing population, exploring biological mechanisms underlying the association of excess body weight with depression in older adults has become a research priority."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 42,
+      "chunk_id": "9f40d029-735d-47e3-b6df-979088bbc5ce",
+      "cited_text": "Our results may have important implications for future research. The finding that CRP acted as a partial mediator of the prospective relationship between excess body weight and somatic symptoms, but not cognitive-affective or overall symptoms, highlights the importance of considering symptom-specific effects in future research. Furthermore, future research is needed to investigate whether targeting low-grade inflammatory processes in adults with excess body weight and somatic depressive symptoms would improve treatment outcomes. Notably, weight loss interventions, such as bariatric surgery have shown efficacy in lowering both levels of depressive symptoms and inflammatory markers in individuals with obesity ( Emery et al., 2007 ). Future clinical trials should investigate whether these effects are associated with a reduction in all or just specific depressive symptoms."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 43,
+      "chunk_id": "3170e3bf-59f4-404d-999e-dc93fdd05260",
+      "cited_text": "Results In multivariable-adjusted analyses, excess body weight was associated with elevated somatic (OR = 1.231, 95% CI: 1.029, 1.473), but not cognitive-affective or overall depressive symptoms at follow-up. Higher CRP was associated with elevated somatic (OR = 1.156, 95% CI: 1.061, 1.259), but not cognitive-affective or overall depressive symptoms. CRP acted as a partial mediator (14.92%) of the association between excess body weight and elevated somatic, but not cognitive-affective, or overall depressive symptoms."
+    },
+    {
+      "source_id": "a0f2b39f-5007-4e44-b333-a57c81bf16cc",
+      "citation_number": 44,
+      "chunk_id": "1a367edd-a33c-4ffb-8eda-b87954446cc7",
+      "cited_text": "C-reactive protein was based on the geometric mean and interquartile ranges. The cut-off points for the wealth group definition were: Lowest – less than £60 k; 2nd –between £60 k-£201 k; 3rd – between £201 k-£303 k; 4th – between £303 k-£496 k; Highest – more than £496 k. Relative to included participants, those who were excluded from the present analysis due to missing data or CRP levels ≥ 10 mg/L were more likely to be obese (34.33% vs 29.04%, p < 0.001) and current smokers (15.58% vs 12.08%, p < 0.001). Furthermore, they were less likely to have an educational qualification (67.43% vs 78.05%, p < 0.001), drink alcohol (22.56% vs 23.35%, p < 0.001), and to belong to the highest quintile of household wealth (17.85% vs 25.90%, p < 0.001) ( Supplementary Table S3 )."
+    }
+  ]
+}

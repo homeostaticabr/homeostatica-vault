@@ -1,0 +1,136 @@
+{
+  "campos_obrigatorios": [
+    "tipo",
+    "bloco",
+    "resumo",
+    "revisado"
+  ],
+  "placeholders": [
+    "[NOME_DO_AGENTE]",
+    "PROJ-XX",
+    "TODO",
+    "TBD"
+  ],
+  "padroes_numericos": {
+    "perguntas": "\\b(\\d{1,4})\\s+perguntas\\b",
+    "vidas": "\\b(\\d{1,3}(?:[.,]\\d{3})+|\\d{1,4})\\s+vidas\\b",
+    "sessoes_por_semana": "\\b(\\d+(?:[.,]\\d+)?)\\s+sess(?:oes|ões|ao|ão)\\b"
+  },
+  "raizes_de_execucao": [
+    "aprova",
+    "contrata",
+    "mede",
+    "implementa",
+    "revisa",
+    "escala",
+    "publica",
+    "bloqueia",
+    "define",
+    "executa",
+    "valida",
+    "configura",
+    "lanca",
+    "lança",
+    "cria",
+    "atualiza",
+    "negocia",
+    "reduz",
+    "aumenta",
+    "garante",
+    "estabelece"
+  ],
+  "marcadores_de_dono": [
+    "dono",
+    "responsavel",
+    "responsável",
+    "growth",
+    "produto",
+    "comercial",
+    "financeiro",
+    "juridico",
+    "jurídico",
+    "fundador",
+    "founder",
+    "atendimento"
+  ],
+  "marcadores_de_prazo": [
+    "prazo",
+    "mensal",
+    "semanal",
+    "trimestral",
+    "diaria",
+    "diária",
+    "6 meses",
+    "12 meses",
+    "24 meses",
+    "36 meses",
+    "dia 1",
+    "dia 7",
+    "dia 30",
+    "horizonte"
+  ],
+  "boilerplate": [
+    "Este arquivo é referência",
+    "A decisão está em",
+    "O mapa do bloco está em",
+    "Este é o mapa",
+    "Leia os arquivos nessa ordem"
+  ],
+  "excluir_acionabilidade_tipos": [
+    "mapa",
+    "slot",
+    "indice",
+    "norma",
+    "extracao_intermediaria",
+    "auditoria_pos_extracao",
+    "curadoria_v2"
+  ],
+  "excluir_acionabilidade_prefixos": [
+    "99_Arquivo/",
+    "02_Tatico/02.09_Brand/",
+    "03_Operacional/03.2_ProdutoConteudo/03.2.02_TextosDosResultados/",
+    "03_Operacional/03.2_ProdutoConteudo/03.2.03_TextosDasEmocoes/",
+    "AGENTS.md",
+    "PROJECT_STATE.md"
+  ],
+  "tipos_sem_metadados_obrigatorios": [
+    "extracao_intermediaria",
+    "slot",
+    "auditoria_pos_extracao",
+    "curadoria_v2"
+  ],
+  "prefixos_sem_metadados": [
+    "99_Arquivo/",
+    "02_Tatico/02.09_Brand/",
+    "AGENTS.md",
+    "PROJECT_STATE.md"
+  ],
+  "prefixos_sem_mapa": [
+    "99_Arquivo/",
+    "02_Tatico/02.09_Brand/",
+    "03_Operacional/03.2_ProdutoConteudo/03.2.03_TextosDasEmocoes/",
+    "03_Operacional/03.2_ProdutoConteudo/03.2.04_RoteirosDeVideo/03.2.04.02_ProfissionaisSaude/",
+    "03_Operacional/03.2_ProdutoConteudo/03.2.04_RoteirosDeVideo/03.2.04.03_PublicoGeral/",
+    "03_Operacional/03.2_ProdutoConteudo/03.2.07_LivrosEEbooks/",
+    "03_Operacional/03.2_ProdutoConteudo/03.2.08_Dossies/",
+    "03_Operacional/03.4_Marketing/03.4.01_Sintomas/",
+    "03_Operacional/03.4_Marketing/03.4.02_Relatos/",
+    "_planos/"
+  ],
+  "limiares": {
+    "min_palavras": 400,
+    "max_razao_acionavel": 0.03,
+    "min_chars_linha_repetida": 80,
+    "min_palavras_frase": 12,
+    "min_ocorrencias_boilerplate": 3,
+    "max_chars_pacote": 200000
+  },
+  "referencias": {
+    "catalogo_pt": "03_Operacional/03.2_ProdutoConteudo/03.2.03_TextosDasEmocoes/00_ReferenciasCientificas.md",
+    "catalogo_en": "99_Arquivo/99.4_TextosEmocoesIngles/99.4.00_ReferenciasCientificas.md",
+    "artigos_pt": "03_Operacional/03.2_ProdutoConteudo/03.2.03_TextosDasEmocoes",
+    "artigos_en": "99_Arquivo/99.4_TextosEmocoesIngles"
+  },
+  "top_por_categoria": 20,
+  "top_resumo": 10
+}

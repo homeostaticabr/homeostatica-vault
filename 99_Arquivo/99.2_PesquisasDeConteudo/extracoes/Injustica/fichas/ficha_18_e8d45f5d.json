@@ -1,0 +1,514 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Cuevas AG, Wang K, Williams DR, Mattei J, Tucker KL, Falcon LM [1-3].\n- **Exact Full Title:** The Association Between Perceived Discrimination and Allostatic Load in the Boston Puerto Rican Health Study [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychosom Med*, 2019 Sep;81(7):659–667. doi: 10.1097/PSY.0000000000000715; available in PMC (2020 Feb 18) at https://pmc.ncbi.nlm.nih.gov/articles/PMC7026860/ (PMCID: PMC7026860; PMID: 31145378) [1, 4, 5].\n- **Study Design:** Cross-sectional analysis of wave 3 data (collected 2009–2013) from a longitudinal, community-based human cohort study (the Boston Puerto Rican Health Study [BPRHS]) [6].\n- **Population / Sample:** *N* = 882 US-mainland Puerto Rican adults residing in the Boston, Massachusetts metro area (645 women [73.1%] and 237 men [26.9%]; mean age = 63.2 years, SD = 7.7; baseline wave 1 cohort recruited at ages 45–75 years) [6-8].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Psychometric Tools, and Covariates Measured:**\n  - **Major Lifetime Perceived Discrimination:** Assessed with a modified 5-item version of the Major Experiences of Discrimination Scale (4-point frequency scale: 0 = never, 1 = rarely, 2 = sometimes, 3 = often; averaged across items; Cronbach's α = 0.65) [9]. Mean (SD) score was 0.21 (0.42) (imputed: 0.21 [0.01]) [7, 8, 10]. Primary self-reported attributions were the way participants spoke English (28%), \"other reasons\" including physical disability and low socioeconomic position (25%), and ancestry or national origin (18%) [9].\n  - **Everyday Perceived Discrimination:** Assessed with a modified 9-item version of the Everyday Experiences of Discrimination Scale adapted to a past-12-month timeframe (0 = never to 3 = often; averaged across items; Cronbach's α = 0.87) [11]. Mean (SD) score was 0.29 (0.49) (imputed: 0.29 [0.02]) [7, 8, 10]. Primary attributions were the way participants spoke English (33%), \"other reasons\" including physical disability and low socioeconomic position (25%), and ancestry or national origin (14%) [11]. The pairwise correlation between major lifetime and everyday discrimination was moderate (*r* = 0.49) [8].\n  - **Allostatic Load (AL) and Biomarkers:** Operationalized as a 0–11 composite score (M = 5.11, SD = 1.76; imputed M = 5.14, 0.08) summing dysregulation across 11 physiological parameters (1 point assigned for values outside clinical/population cutoffs or relevant medication use; 0 if within normal range) [7, 12]:\n    - *Cardiovascular system:* Systolic blood pressure (SBP > 140 mm Hg) and diastolic blood pressure (DBP > 90 mm Hg) and/or antihypertensive medication (75.2% above cutoff) [12, 13].\n    - *Adipose tissue deposition:* Waist circumference (men > 102 cm; women > 88 cm; 78.7% above cutoff) [12, 13].\n    - *Lipid metabolism / atherosclerotic risk:* Serum high-density lipoprotein cholesterol (HDL-C < 40 mg/dL) and total cholesterol (TC ≥ 240 mg/dL) and/or antilipemic agents (73.0% above cutoff) [12, 13].\n    - *HPA axis:* Serum dehydroepiandrosterone sulfate (DHEA-S: men ≤ 589.5 ng/mL; women ≤ 368.5 ng/mL and/or testosterone medication; 32.7% above/dysregulated cutoff) and urinary cortisol (men ≥ 41.5 μg/g creatinine; women ≥ 49.5 μg/g creatinine; 26.8% above cutoff) [12, 13].\n    - *Glucose metabolism:* Plasma glycosylated hemoglobin (HbA1c > 7.0% and/or antidiabetic medication; 47.4% above cutoff) [12, 13].\n    - *Sympathetic nervous system (SNS):* Urinary norepinephrine (men ≥ 30.5 μg/g creatinine; women ≥ 46.9 μg/g creatinine; 41.6% above cutoff) and urinary epinephrine (men ≥ 2.8 μg/g creatinine; women ≥ 3.6 μg/g creatinine; 66.0% above cutoff) [12, 13].\n    - *Inflammation:* Serum C-reactive protein (CRP > 3 mg/L; 55.6% above cutoff) [12, 13].\n  - **Primary vs. Secondary AL System Sub-scores:** Primary AL system comprised serum DHEA-S, urinary cortisol, urinary epinephrine, urinary norepinephrine, and serum CRP; secondary AL system comprised waist circumference, HbA1c, SBP, DBP, HDL-C, and TC [14].\n  - **Covariates:** Demographic factors (age, sex, marital status), migration factors (language acculturation [0–100], years living in mainland US), socioeconomic status (SES: education, income-to-poverty ratio, current employment) and work history (ever worked > 3 months), health behaviors (alcohol use, smoking status, physical activity via modified Paffenbarger questionnaire, Mediterranean diet score [0–9], insomnia symptoms), and depressive symptoms (Center for Epidemiologic Studies Depression Scale [CES-D, 0–60; M = 18.9, SD = 9.6]) [7, 15, 16].\n\n- **Direction of Significant vs. Non-Significant Effects:**\n  - **Bivariate Correlations:** Major lifetime discrimination correlated positively with AL (*r* = 0.03), whereas everyday discrimination correlated negatively with AL (*r* = −0.02) [8].\n  - **Major Lifetime Perceived Discrimination and AL (Multivariable Regression):** Significantly and positively associated with higher AL across all five sequential models (all *p* < .01): Model 1 (demographics: *b* = 0.50, 95% CI = 0.14 to 0.85), Model 2 (+ migration: *b* = 0.55, 95% CI = 0.18 to 0.93), Model 3 (+ SES/work history: *b* = 0.54, 95% CI = 0.17 to 0.92), Model 4 (+ health behaviors: *b* = 0.57, 95% CI = 0.20 to 0.94), and Model 5 (+ depressive symptoms: *b* = 0.56, 95% CI = 0.19 to 0.92) [17-19].\n  - **Everyday Perceived Discrimination and AL (Multivariable Regression):** Significantly and inversely associated with AL in Model 1 (*b* = −0.42, 95% CI = −0.81 to −0.03, *p* < .05) and Model 2 (*b* = −0.43, 95% CI = −0.82 to −0.03, *p* < .05) [18, 19]. This association became statistically non-significant upon adding SES and work history in Model 3 (*b* = −0.39, 95% CI = −0.80 to 0.02), remained non-significant with health behaviors in Model 4 (*b* = −0.30, 95% CI = −0.74 to 0.14), and remained marginal and non-significant in the fully adjusted Model 5 (*b* = −0.42, 95% CI = −0.87 to 0.04) [10, 18, 19].\n  - **Primary vs. Secondary Systems (Fully Adjusted):** Major lifetime discrimination was significantly associated with higher primary system scores (*b* = 0.31, 95% CI = 0.08 to 0.55) [14]. Everyday discrimination tended toward lower primary system scores (*b* = −0.37, 95% CI = −0.60 to −0.15; reported by authors as non-significant) [14]. Neither discrimination measure was associated with secondary system scores [14].\n  - **Individual AL Indicators (Logistic Regression, Fully Adjusted):** Neither measure was associated with individual AL indicators except CRP and epinephrine [20]. Major lifetime discrimination was associated with higher odds of high CRP (OR = 1.48, 95% CI = 1.05 to 1.91) [20]. Everyday discrimination was associated with lower odds of high CRP (OR = 0.48, 95% CI = 0.08 to 0.89) and lower odds of high epinephrine (OR = 0.39, 95% CI = 0.03 to 0.75) [20].\n  - **Exploratory Sex Interactions:** No significant interaction was observed between sex and major lifetime discrimination (*b* = −0.41, 95% CI = −1.02 to 0.20) or everyday discrimination (*b* = −0.45, 95% CI = −0.97 to 0.08) on AL [21].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Chronic Stress, Allostasis, and Multisystem Dysregulation:** Chronic stress evokes emotional responses that trigger physiological arousal via cortical hormones (e.g., corticosteroids) to maintain metabolic and physiological functioning (Black & Garbutt; Spruill) [22, 23]. Continual hormone release disrupts homeostatic hormone production, damages tissues and organs, and depletes immune capacity to fight disease (Segerstrom & Miller; Papathanassoglou et al.) [22, 23]. AL represents cumulative \"wear and tear on the body\" (McEwen & Stellar), characterized by elevated or reduced activity across cardiovascular, metabolic, immune, SNS, and HPA axis systems (Seeman et al.; Geronimus et al.; Upchurch et al.; Danese & McEwen; Beckie; Glei et al.) [22, 23]. AL increases between ages 20 and 60 and generally plateaus in later life when systems operate outside optimal ranges (Crimmins et al.) [23, 24].\n- **Primary vs. Secondary Regulatory Cascade & Homeostatic Thresholds:** Primary regulatory systems are activated during intensely threatening events and subsequently alter secondary regulatory system activity to meet internal or external demands (McEwen; Herman et al.) [25, 26]. Prior exposure to acute stressors can alter homeostatic thresholds over time, potentially enhancing an individual's ability to counteract threatening and unpredictable stimuli (Romero et al.) [21, 26].\n- **Discrimination, Biological Pathways, and Chronic Disease Disparities:** Perceived discrimination is linked to type 2 diabetes, heart disease, and hypertension (Williams & Mohammed; Lewis et al.; Pascoe & Smart Richman; Paradies et al.) [23, 27], as well as inflammation (IL-6 and CRP; Doyle & Molix), higher circulating E-selectin indicating endothelial dysfunction (Friedman et al.), increased red blood cell oxidative stress (Szanton et al.), and steeper cortisol awakening response (Zeiders et al.) [27, 28]. Everyday discrimination predicted higher AL over time in middle-aged African American women (Upchurch et al.) and was associated with AL in Black (Ong et al.) and White midlife adults (Zilioli et al.) [28, 29]. Positive associations between everyday discrimination and CRP/epinephrine were previously reported in African American adults (Ong et al.) and low-income African American youth (Goosby et al.) [25, 26, 28].\n- **Racial/Ethnic & Puerto Rican Health Disparities:** Black and Hispanic middle-aged and older adults have higher AL than non-Hispanic white adults, presumed to reflect disproportionate adversities (Geronimus et al.; Crimmins et al.; Carlson & Chamberlain; Borrell et al.) [23, 24]. Puerto Ricans experience a disproportionate chronic disease burden relative to other Hispanic/Latino groups (e.g., nearly twice the self-reported cancer and heart disease prevalence of Mexican Americans; higher diabetes prevalence without high school education), with Puerto Rican women reporting more medical conditions than Puerto Rican men [30]. In BPRHS, perceived discrimination previously predicted diabetes, hypertension, heart disease, stroke, and kidney disease (Todorova et al.) [28, 31].\n- **Appraisal, Suppression, Social Mobility, and Personality:** Attributing ambiguous stressful events to discrimination allows negative outcomes to be attributed to faults in others rather than personal shortcomings, supporting meaning-making and coping such as seeking social support (Williams et al.; Major et al.; Crocker et al.; Jackson et al.; Vines et al.) [21, 26]. Conversely, individuals who internalize stigmatization and expect unfair treatment may actively suppress and underreport discriminatory experiences while still experiencing health-damaging effects (Krieger; Krieger & Sidney) [21, 26]. Upwardly mobile African Americans and Hispanics report more discrimination than stable counterparts, potentially due to greater interaction with non-group members (Colen et al.) [21, 26]. High neuroticism and low conscientiousness increase discriminatory appraisals, while perceived discrimination can increase neuroticism and decrease agreeableness and conscientiousness over time (Sutin et al.) [26, 32]. Finally, physical disability and chronic conditions such as diabetes may increase exposure to discrimination in employment or clinical settings (Villanueva-Flores et al.; Dickson et al.) [26, 33].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Chronic stress triggers physiological arousal through cortical hormone release (e.g., corticosteroids) to maintain metabolic control, but continual release disrupts hormones that promote homeostasis, impairs tissues/organs, and depletes immune function [22]. Repeated activation across regulatory systems produces AL—cumulative \"wear and tear\" marked by elevated or reduced physiological activity across cardiovascular, metabolic, immune, SNS, and HPA axis systems operating outside optimal ranges [22, 24]. The authors also note that prior acute stressors may shift homeostatic thresholds (Romero et al.), potentially preparing individuals to adapt physiologically to minor chronic challenges [21, 25].\n- **1. Operational Definition:** Perceived discrimination is defined as life-long and cumulative experiences of unfair treatment [27], operationally divided into: (1) *major lifetime perceived discrimination*, capturing acute, observable events across the lifespan (e.g., being denied a bank loan, prevented from buying a home, or treated unfairly by police/courts) [9, 34]; and (2) *everyday perceived discrimination*, capturing minor day-to-day hassles of mistreatment within the past 12 months (e.g., poorer service at restaurants/stores, being treated with less respect, or being threatened/harassed) [11, 34].\n- **4. Phases / Temporal Progression:** The construct is differentiated by timeframe: major lifetime discrimination captures acute events occurring earlier in life across the entire lifespan, whereas everyday discrimination captures recent minor events within the past 12 months [9, 11, 34]. Across the life course, AL increases between ages 20 and 60 and generally plateaus in later life, with midlife representing a critical period of heightened acute and chronic illness risk [21, 24].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Three cognitive-attributional mechanisms are discussed: (a) externalizing attribution of ambiguous stressful events to discrimination (fault in others rather than one's own shortcomings), which facilitates meaning-making [21]; (b) internalization of stigmatization, where unfair treatment is reasoned as expected and actively suppressed/underreported [21]; and (c) personality-linked appraisal biases, where high neuroticism and low conscientiousness increase the likelihood of appraising negative events as discriminatory [32].\n- **7. Compensatory Behavioral Patterns:** Health behaviors—alcohol consumption, smoking status, physical activity, Mediterranean diet adherence, and sleep/insomnia—were modeled as covariates and noted as potential longitudinal mediators of the discrimination–AL relationship [15, 16, 33]. Psychosocial coping behaviors discussed include seeking social support and active suppression of discriminatory experiences [21].\n- **10. Main Triggers:** Real-world triggers assessed include unfair treatment by police and courts, denial of bank loans, prevention from buying a home, threats or harassment, poorer service at restaurants or stores, and being treated with less respect [9, 11, 34]. Participants most frequently attributed both major lifetime and everyday discrimination to the way they spoke English (28% and 33%, respectively), followed by \"other reasons\" including physical disability and low socioeconomic position (25% each), and ancestry or national origin (18% and 14%) [9, 11].\n- **11. Possible Systemic Origins:** Systemic and contextual factors examined include socioeconomic status (education, income-to-poverty ratio, current employment, work history), migration/acculturation factors (language acculturation and years living in the mainland US), and racial/ethnic minority status [15, 16, 24]. SES and work history attenuated the inverse association between everyday discrimination and AL, and the authors note that higher SES and employment may increase interactions with non-Puerto Ricans and thereby increase exposure to discrimination [19, 21].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Corticosteroids / cortical hormones [22], urinary cortisol, serum DHEA-S, urinary epinephrine, urinary norepinephrine, and serum CRP were directly measured [12, 13]. Cited biochemical pathways include IL-6, circulating E-selectin, and red blood cell oxidative stress [27]. Major lifetime discrimination increased odds of high CRP (OR = 1.48), whereas everyday discrimination lowered odds of high CRP (OR = 0.48) and high epinephrine (OR = 0.39) [20].\n- **14. Systemic Physiological Responses:** Multisystem physiological parameters measured included cardiovascular (SBP, DBP), adipose tissue deposition (waist circumference), lipid metabolism (HDL-C, total cholesterol), glucose metabolism (HbA1c), immune/inflammation (CRP), and insomnia symptoms (20.3% reporting insomnia most of the time) [7, 12, 13]. Cited literature also links discrimination to endothelial dysfunction (E-selectin) and oxidative stress [27].\n- **15. Stress Axes Activation (HPA & SAM):** HPA axis activity was indexed via urinary cortisol and serum DHEA-S, and sympathetic nervous system (SAM) activity via urinary epinephrine and norepinephrine [12, 13]. Major lifetime discrimination was positively associated with the primary regulatory system score (HPA axis, SNS, and inflammation combined) [14, 25]. Conversely, everyday discrimination was associated with lower odds of elevated urinary epinephrine, and tended toward lower primary system scores, which the authors suggest may reflect physiological adaptation to minor stressors [14, 20, 25]. Cited work also notes a steeper cortisol awakening response with perceived discrimination [27].\n- **16. Associated Functional Complaints:** Insomnia symptoms (difficulty falling asleep or waking at night) were assessed as a health-behavior covariate, with 20.3% of participants experiencing insomnia most of the time [7, 15]. Physical disability was reported by participants among \"other reasons\" for discrimination and noted as a potential marker of high AL [9, 33].\n- **18. Subtle or Latent Signs:** AL is explicitly framed as a preclinical indicator of disease capturing multisystem dysregulation (e.g., subclinical elevations in CRP, catecholamines, cortisol, HbA1c, lipids, and blood pressure) prior to overt clinical pathology [5, 12, 27].\n- **19. Protective & Regulation Strategies:** Discussed protective and buffering mechanisms include externalizing attribution of ambiguous negative events to discrimination (enabling meaning-making and seeking social support), potential sociocultural buffers pertinent to Puerto Ricans (familism and social support), prior acute stressor exposure altering homeostatic thresholds to build resilience against minor stressors, and psychosocial interventions targeting discrimination-related stress [21, 33, 35].\n- **20. Integrative Psychophysiological Loop:** Major acute discriminatory events activate primary regulatory systems (HPA axis, SNS, and inflammation/CRP), which in turn alter secondary cardiometabolic systems and accumulate as AL (\"wear and tear\"), increasing risk for chronic disease and physical disability [21, 22, 25, 27]. High AL, physical disability, or multiple chronic conditions may subsequently increase vulnerability to further discrimination in employment or clinical settings [33]. Additionally, perceived discrimination may increase neuroticism and decrease agreeableness and conscientiousness over time, reinforcing discriminatory appraisals and poor health [32].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers comprise SBP, DBP, waist circumference, HDL-C, total cholesterol, DHEA-S, urinary cortisol, plasma HbA1c, urinary norepinephrine, urinary epinephrine, and serum CRP (with cited literature adding IL-6, E-selectin, red blood cell oxidative stress, and cortisol awakening response) [12, 13, 27]. Conditions associated in the text include type 2 diabetes, heart disease, hypertension, stroke, kidney disease, cancer, physical disability, and depressive symptoms [15, 27, 30, 31, 33].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Cross-sectional design:** Precludes causal inference; reverse causality is possible (e.g., individuals with high AL, physical disability, diabetes, or multiple chronic conditions may be more prone to experiencing or reporting discrimination in employment or clinical settings) [33].\n2. **Lack of longitudinal mediation and cultural moderation testing:** Prospective studies are needed to test health behaviors (e.g., smoking, alcohol) as mediators and culturally relevant moderators (e.g., familism, social support) [33].\n3. **Low internal consistency of the major discrimination scale:** The adapted 5-item Major Experiences of Discrimination Scale had relatively low internal consistency (Cronbach's α = 0.65); replication with the complete scale is recommended [9, 33].\n4. **Cross-study comparability of AL and discrimination measures:** Operational definitions of AL differ across studies (e.g., inclusion of DHEA-S and medication use points in this study versus omission in others), and adapted discrimination scales were used, preventing direct score comparisons with prior studies [33].\n5. **Unmeasured competing stressors:** Perceived discrimination may not be the predominant stressor in this Puerto Rican sample, as other stressors are common and may lead to underestimation of stress effects on AL [32].\n6. **Unmeasured personality traits:** Intraindividual traits (e.g., neuroticism, conscientiousness, agreeableness) were not included, which may influence both discriminatory appraisals and longitudinal health risk [32].\n7. **Lack of attribution-stratified analysis:** While general perceived discrimination was a strength, the study did not examine health effects stratified by specific attributions (e.g., race, sex, sexuality) [36].\n\n---\n\n### E. Items Not Covered in This Source\n`2, 3, 6, 8, 9, 12, 17`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Injustice\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "b4f0a7c4-cf83-45e0-b120-4c80ec298f28",
+  "sources_used": [
+    "e8d45f5d-9875-4d18-b17c-c0e01373f470"
+  ],
+  "citations": {
+    "1": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "2": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "3": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "4": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "5": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "6": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "7": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "8": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "9": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "10": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "11": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "12": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "13": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "14": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "15": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "16": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "17": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "18": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "19": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "20": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "21": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "22": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "23": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "24": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "25": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "26": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "27": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "28": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "29": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "30": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "31": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "32": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "33": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "34": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "35": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+    "36": "e8d45f5d-9875-4d18-b17c-c0e01373f470"
+  },
+  "references": [
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 1,
+      "chunk_id": "c97a0496-2e1f-4fc4-b881-8e12ee1fa18d",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Psychosom Med . Author manuscript; available in PMC: 2020 Feb 18. Published in final edited form as: Psychosom Med. 2019 Sep;81(7):659–667. doi: 10.1097/PSY.0000000000000715 Search in PMC Search in PubMed View in NLM Catalog Add to search The Association Between Perceived Discrimination and Allostatic Load in the Boston Puerto Rican Health Study Adolfo G Cuevas Adolfo G Cuevas, PhD 1 Department of Community Health, Tufts University, Medford, Massachusetts"
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 2,
+      "chunk_id": "9007eb1f-e03b-440f-8690-a131c546f04c",
+      "cited_text": "Find articles by Adolfo G Cuevas 1 , Kaipeng Wang Kaipeng Wang, PhD 2 School of Social Work, Texas State University, San Marcos Find articles by Kaipeng Wang 2 , David R Williams David R Williams, PhD, MPH 3 Department of Social and Behavioral Sciences, Harvard T.H. Chan School of Public Health, Boston; Department of African and African American Studies, Harvard University, Cambridge Find articles by David R Williams 3 , Josiemer Mattei Josiemer Mattei, PhD, MPH 4 Department of Nutrition, Harvard T.H. Chan School of Public Health, Boston, Massachusetts"
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 3,
+      "chunk_id": "d8563243-b414-48f2-a2b5-bbb1045a7bc1",
+      "cited_text": "Find articles by Josiemer Mattei 4 , Katherine L Tucker Katherine L Tucker, PhD 5 Department of Biomedical and Nutritional Sciences, University of Massachusetts Lowell. Find articles by Katherine L Tucker 5 , Luis M Falcon Luis M Falcon, PhD 6 College of Fine Arts, Humanities and Social Sciences, University of Massachusetts Lowell. Find articles by Luis M Falcon 6 Author information Copyright and License information 1 Department of Community Health, Tufts University, Medford, Massachusetts 2 School of Social Work, Texas State University, San Marcos 3"
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 4,
+      "chunk_id": "1dc28ac6-43f6-4869-a7b2-651421800033",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC7026860/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 5,
+      "chunk_id": "0609a827-7883-4ba4-b3bf-1c953e0ca0ed",
+      "cited_text": "PMC Copyright notice PMCID: PMC7026860 NIHMSID: NIHMS1552941 PMID: 31145378 The publisher's version of this article is available at Psychosom Med Abstract Objective: Perceived discrimination is a risk factor for poor health among ethnic and racial minority groups. However, few studies have examined the association between major lifetime and everyday perceived discrimination and allostatic load (AL), a preclinical indicator of disease. We examine the association between two measures of discrimination and AL among Puerto Rican adults."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 6,
+      "chunk_id": "e6b5cc2f-5af2-4c02-8946-1de9bdfe84fd",
+      "cited_text": "METHODS Sample Description and Study Design We used cross-sectional data from wave 3 of the longitudinal Boston Puerto Rican Health Study (BPRHS), collected between 2009 and 2013, because this wave was the first to include measures of major lifetime perceived discrimination. The BPRHS was designed to examine the interplay among psychosocial stress, health behaviors, and sociocultural factors and the onset and progression of disease among 1500 US-mainland Puerto Rican adults at wave 1 (i.e., baseline). Participants in this study self-identified as Puerto Rican were between 45 and 75 years old and resided in the Boston, MA metro area. Participants were recruited through door-to-door enumeration and community approaches to obtain a true community-based sample ( 36 ). A battery of questionnaires and tests were completed by participants, including blood, urine, and salivary tests. All participants provided written informed consent. Approval was provided by the institutional review boards at Tufts Medical Center and Northeastern University for the original study and by Tufts University for the secondary analysis."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 7,
+      "chunk_id": "14de5f2c-785f-41f0-a731-d284c1cbe924",
+      "cited_text": "TABLE 1. Descriptive Characteristics Among Participants of Wave 3 of the Boston Puerto Rican Health Study ( N = 882) <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Characteristic",
+            "Mean (SD)/%",
+            "Obs.",
+            "Average Point Estimates With Imputed Data"
+          ],
+          [
+            "AL score (0–11)",
+            "5.11 (1.76)",
+            "636",
+            "5.14 (0.08)"
+          ],
+          [
+            "Major perceived discrimination score (0–3)",
+            "0.21 (0.42)",
+            "866",
+            "0.21 (0.01)"
+          ],
+          [
+            "Everyday perceived discrimination score (0–3)",
+            "0.29 (0.49)",
+            "870",
+            "0.29 (0.02)"
+          ],
+          [
+            "Age, y",
+            "63.2 (7.7)",
+            "882",
+            "63.2 (7.7)"
+          ],
+          [
+            "Sex, %",
+            "",
+            "882",
+            ""
+          ],
+          [
+            "Female",
+            "73.1",
+            "",
+            "73.1"
+          ],
+          [
+            "Male",
+            "26.9",
+            "",
+            "26.9"
+          ],
+          [
+            "Marital status, %",
+            "",
+            "873",
+            ""
+          ],
+          [
+            "Married/living as married, spouse in household",
+            "25.5",
+            "",
+            "25.6"
+          ],
+          [
+            "Married, spouse not in household",
+            "4.8",
+            "",
+            "4.76"
+          ],
+          [
+            "Divorced/separated",
+            "34.0",
+            "",
+            "34.1"
+          ],
+          [
+            "Widowed",
+            "18.0",
+            "",
+            "17.8"
+          ],
+          [
+            "Never married",
+            "17.7",
+            "",
+            "17.7"
+          ],
+          [
+            "Language acculturation score (0–100)",
+            "20.8 (22.8)",
+            "875",
+            "20.8 (0.77)"
+          ],
+          [
+            "Years living in the mainland US, y",
+            "40.1 (11.9)",
+            "865",
+            "40.1 (0.40)"
+          ],
+          [
+            "Income-to-poverty ratio",
+            "147 (422)",
+            "753",
+            "160 (18.8)"
+          ],
+          [
+            "High school/GED or above, %",
+            "52.1",
+            "880",
+            "52.0"
+          ],
+          [
+            "Currently employed, %",
+            "11.8",
+            "881",
+            "11.9"
+          ],
+          [
+            "Ever worked, %",
+            "88.6",
+            "882",
+            "88.5"
+          ],
+          [
+            "Smoking status, %",
+            "",
+            "871",
+            ""
+          ],
+          [
+            "Never smoked",
+            "47.0",
+            "",
+            "46.8"
+          ],
+          [
+            "Formerly smoked",
+            "35.3",
+            "",
+            "35.3"
+          ],
+          [
+            "Currently smoke",
+            "17.8",
+            "",
+            "17.8"
+          ],
+          [
+            "Alcohol use, %",
+            "",
+            "875",
+            ""
+          ],
+          [
+            "Nondrinker",
+            "77.6",
+            "",
+            "77.7"
+          ],
+          [
+            "Moderate drinker",
+            "7.49",
+            "",
+            "7.48"
+          ],
+          [
+            "Heavy drinker",
+            "14.9",
+            "",
+            "14.9"
+          ],
+          [
+            "Physical activity score",
+            "31.0 (5.8)",
+            "877",
+            "31.0 (0.19)"
+          ],
+          [
+            "Mediterranean diet score (0–9)",
+            "4.40 (1.70)",
+            "882",
+            "4.40 (1.70)"
+          ],
+          [
+            "Insomnia symptoms, %",
+            "",
+            "875",
+            ""
+          ],
+          [
+            "Most of the time",
+            "20.3",
+            "",
+            "20.3"
+          ],
+          [
+            "Sometimes or rarely/never",
+            "79.9",
+            "",
+            "79.7"
+          ],
+          [
+            "Depressive symptom score (0–60)",
+            "18.9 (9.6)",
+            "867",
+            "18.9 (0.33)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 8,
+      "chunk_id": "9b2a08bf-f3b3-4632-b0fe-24a90294c745",
+      "cited_text": "RESULTS Descriptive statistics The final study sample consisted of 882 Puerto Rican adult participants, including 645 women and 237 men. The M (SD) age of the sample was 63.2 (7.7) years. Just more than half of the respondents had a high school education (or General Education Development) or more (52.1%). The M (SD) AL score for the whole sample was 5.11 (1.76). The M (SD) major lifetime perceived discrimination score was 0.21 (0.42), and the M (SD) everyday perceived discrimination score was 0.29 (0.49). Even with imputed data, the average point estimates remained relatively the same ( Table 2 ). The pairwise correlation between everyday and lifetime perceived discrimination was moderate ( r = 0.49). Everyday perceived discrimination was negatively correlated with AL ( r = −0.02), whereas lifetime perceived discrimination was positively correlated with AL ( r = 0.03). The variance inflation factor was 1.42, which suggests that there was no multicollinearity issue present in the model ( 50 )."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 9,
+      "chunk_id": "d25b86ba-957b-4486-ba8a-1b4cd7afe254",
+      "cited_text": "Major Lifetime Perceived Discrimination Major lifetime perceived discrimination was measured with a modified version of the Major Experiences of Discrimination Scale ( 34 ), which is designed to capture acute and observable discriminatory experiences. This adapted version asked participants about times and places where they were treated unfairly during their lifetime. The scale uses five items with four frequency response codes (0 = never, 1 = rarely, 2 = sometimes, 3 = often). The scale includes items, such as “Over your entire lifetime, how often have you been treated unfairly or been discriminated against by the police and the courts?”, with higher scores indicating greater reports of major lifetime perceived discrimination. The scores were averaged across items. The scale demonstrates an internal consistency of 0.65 (Cronbach's α). Approximately 28% of the study participants attributed the way they spoke English as the main reason for experiencing major lifetime perceived discrimination. This was followed by “other reasons” (25%) and ancestry or national origin (18%). “Other reasons” included physical disability and low socioeconomic position."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 10,
+      "chunk_id": "b60102a4-5d8f-49f4-bf49-82d4ea59d140",
+      "cited_text": "Results: Respondents had a M (SD) AL score of 5.11 (1.76; range = 0–11). They had an average score of 0.21 (0.42) for major lifetime perceived discrimination (0–3) and 0.29 (0.49) for everyday perceived discrimination (0–3). In a fully adjusted model, major lifetime perceived discrimination was associated with greater AL ( b = 0.56; 95% CI = 0.19 to 0.92), whereas greater everyday perceived discrimination was marginally, but not significantly, associated with lower AL ( b = −0.42; 95% CI = −0.87 to 0.04)."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 11,
+      "chunk_id": "c8f3bd12-a899-4047-b566-d9a8c00718c4",
+      "cited_text": "Everyday Perceived Discrimination Everyday perceived discrimination was measured with a modified version of the Everyday Experiences of Discrimination Scale ( 34 ). Although the original scale does not specify the timeframe ( 34 ), this adapted version asks study participants how often they have experienced discriminatory event in their day-to-day lives within the past 12 months. This version has been used in prior research ( 9 , 44 , 45 ). Similar to the original 9-item scale, this scale uses four frequency response codes (0 = never, 1 = rarely, 2 = sometimes, 3 = often). The scale includes items, such as “In the past 12 months, how often have you been threatened or harassed?” and “In the past 12 months, have you been treated unfairly because of the way you speak English?”, with higher scores indicating greater reports of everyday perceived discrimination. The scores were averaged across items. The scale demonstrates high internal consistency (Cronbach's α = 0.87). Similarly, approximately 33% of the study participants attributed the way they spoke English as the main reason for experiencing everyday discrimination, followed by “other reasons” (25%) and ancestry or national origin (14%). Similar to major lifetime perceived discrimination, “other reasons” included physical disability and low socioeconomic position."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 12,
+      "chunk_id": "fccda9c0-017c-4502-8c8b-77777f7f1427",
+      "cited_text": "Measures Allostatic Load Following previous work using BPRHS data ( 37 ), an AL score was defined based on dysregulation in 11 biomarkers that represent parameters of biological functioning across a range of regulatory systems ( Table 1 ). The score was previously validated by Mattei and colleagues ( 37 ) in this Puerto Rican population by assigning a point to parameters outside of normal values using cutoff values based on clinical recommendations and, when these were not available, on population-based cutoffs; parameters within normal values were assigned a zero. Also consistent with previous work ( 37 - 43 ), a point was assigned to account for relevant medication use (e.g., medication for hypertension, medication for diabetes, lipid-lowering drugs, or testosterone) when the respective parameter was within the established cutoff. The 11 parameters and corresponding systems were as follows: ( a ) systolic blood pressure and ( b ) diastolic blood pressure (cardiovascular system); ( c ) waist circumference (adipose tissue deposition); ( d ) total cholesterol concentration and ( e ) serum high-density lipoprotein cholesterol concentration (HDL, lipid metabolism); ( f ) serum dehydroepiandrosterone sulfate (DHEA-S); ( g ) urine cortisol (HPA axis); ( h ) plasma glycosylated hemoglobin concentration (glucose metabolism); ( i ) urinary norepinephrine and ( j ) epinephrine (sympathetic nervous system); and ( k ) CRP (inflammation). The AL score reflected the summation of dysregulated parameters (i.e., points) across the multiple physiological systems. Final AL scores ranged from 0 to 11."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 13,
+      "chunk_id": "c6c2c96f-f333-4501-ae3e-b5903387c785",
+      "cited_text": "TABLE 2. Descriptive Statistics and Cut Points of AL Indicators Among Participants of Wave 3 of the Boston Puerto Rican Health Study <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Biomarkers by System",
+            "Cutoff",
+            "% Below Cutoff",
+            "% Above Cutoff"
+          ],
+          [
+            "Cardiovascular system",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SBP, mm Hg",
+            "SBP > 140 or DBP > 90 and/or taking antihypertension medications",
+            "24.8",
+            "75.2"
+          ],
+          [
+            "DBP, mm Hg",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Adipose tissue deposition",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Waist circumference, cm",
+            "Men >102; women >88",
+            "21.3",
+            "78.7"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 14,
+      "chunk_id": "318b675d-44a3-449b-aa5e-2acd12c1cd18",
+      "cited_text": "Supplemental Analyses We also examined the associations between both discrimination measures and AL primary and secondary regulatory system scores. Consistent with prior work ( 51 ), the primary AL system included serum DHEA-S and urinary cortisol (HPA axis), urinary epinephrine and norepinephrine (sympathetic nervous system), and serum CRP (inflammation). The secondary system included waist circumference and glycated hemoglobin (metabolic), blood pressure, HDL-C, and total cholesterol (cardiovascular). Greater everyday perceived discrimination tended to be associated with lower primary system score ( b = −0.37; 95% CI = −0.60 to −0.15), although this was not statistically significant, whereas greater major lifetime discrimination was associated with higher primary system scores ( b = 0.31; 95% CI = 0.08 to 0.55), in the fully adjusted models. No associations were observed between everyday and major lifetime discrimination and secondary system score."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 15,
+      "chunk_id": "98383e95-1c0f-482d-bf19-8e99959d5ea1",
+      "cited_text": "Covariates Given the known associations between perceived discrimination and health outcomes, analyses were adjusted for sets of factors, including sociodemographic factors, health behaviors, and depressive symptoms. Sociodemographic factors included age, educational attainment, income-to-poverty ratio, marital status, language-based acculturation, years living in the mainland United States, work history (i.e., having ever worked a job for more than 3 months), and current employment status. Health behaviors included alcohol consumption, smoking status, physical activity, diet quality, and insomnia symptoms. Following previous research ( 36 ), we categorized alcohol consumption as nondrinker versus moderate drinker versus heavy drinker. Moderate drinker was defined as one drink per day or less in females or less than two drinks per day in males. Heavy drinker defined as six drinks or less during one day of drinking or more than one drink per day in females or more than two drinks per day in males. Smoking status was categorized as never (<100 cigarettes in entire life), former, or current smoker. Physical activity was assessed with a modified Paffenbarger questionnaire ( 46 ). A physical activity score was calculated as the sum of hours spent during a typical 24-hour period on various activities (heavy, moderate, light, or sedentary activity as well as sleeping) multiplied by weighting factors that parallel the rate of oxygen consumption associated with each category. Higher scores are indicative of greater physical activity. Diet quality was assessed using the Mediterranean diet score, which captures intake of a variety of food groups (e.g., vegetables, legumes, fruits and nuts, dairy products) in grams per day, adjusted for total energy intake. Further details of the Mediterranean diet for this population can be found elsewhere ( 47 ). The Mediterranean diet score ranged from 0 to 9, with higher values indicating greater adherence to a Mediterranean style diet. Participants were asked questions to assess levels of sleep insomnia, such as “How frequently do you have difficulty falling asleep?” and “How frequently do you have trouble with waking up at night?” The final score was categorized as having insomnia most of the time versus sometimes or rarely/never. The Center for Epidemiologic Studies Depression Scale was used to measure symptoms of depression ( 48 ). Scores range from 0 to 60, with higher scores indicating higher symptom."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 16,
+      "chunk_id": "0c6420c7-c8df-446b-8745-5c4fb13af44c",
+      "cited_text": "Statistical Analysis Given that AL was normally distributed, multivariable regression analyses were used to examine the association between everyday discrimination and AL, following a series of multivariable-adjusted models. Five models were tested. All models included both major lifetime and everyday measures of discrimination to examine their independent association with AL. Model 1 tested the association between major lifetime and everyday perceived discrimination with AL scores, adjusting for demographic factors (age, sex, marital status); model 2 tested the association between major lifetime and everyday perceived discrimination with AL scores, adjusting for demographic factors and migration factors (language acculturation, years living in mainland United States); model 3 added socioeconomic status (SES; i.e., educational attainment, income-to-poverty ratio, and employment status) and work history; model 4 included health behaviors/risk factors (alcohol, tobacco, physical activity, diet quality, and sleep quality); and model 5 included depressive symptoms."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 17,
+      "chunk_id": "89e098ce-b643-4f43-8e88-eba25cba8800",
+      "cited_text": "Open in a new tab SBP = systolic blood pressure; DBP = diastolic blood pressure; HbA1c = glycosylated hemoglobin; HDL-C = high-density lipoprotein cholesterol; DHEA-S = dehydroepiandrosterone sulfate; TC = total cholesterol; CRP = C-reactive protein. Major Lifetime Perceived Discrimination and AL Major lifetime perceived discrimination was positively associated with AL in the first model that included age, sex, and marital status ( b = 0.50; 95% CI = 0.14 to 0.85) ( Table 3 ). The association remained significant after further adjusting for migrant factors in the model ( b = 0.55; 95% CI = 0.18 to 0.93) and again remained significant after including SES and work history ( b = 0.54; 95% CI = 0.17 to 0.92). The relationship between major lifetime perceived discrimination and AL became slightly stronger when health behaviors were included in the model ( b = 0.57; 95% CI = 0.20 to 0.94) and remained relatively unchanged when depressive symptoms was included in the final model ( b = 0.56; 95% CI = 0.19 to 0.92)."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 18,
+      "chunk_id": "d9626615-d7a1-446d-bbf0-ad7851245a33",
+      "cited_text": "TABLE 3. Parameter Estimates of the Association Between Perceived Discrimination and AL: Boston Puerto Rican Health Study | | b (95% Confidence Interval) ||||| | ^^ | Model 1 | Model 2 | Model 3 | Model 4 | Model 5 | | --- | --- | --- | --- | --- | --- | | Major perceived discrimination | 0.50 (0.14 to 0.85) ** | 0.55 (0.18 to 0.93) ** | 0.54 (0.17 to 0.92) ** | 0.57 (0.20 to 0.94) ** | 0.56 (0.19 to 0.92) ** | | Everyday perceived discrimination | −0.42 (−0.81 to −0.03) * | −0.43 (−0.82 to −0.03) * | −0.39 (−0.80 to 0.02) | −0.30 (−0.74 to 0.14) | −0.42 (−0.87 to 0.04) | | Age | 0.05 (0.02 to 0.08) ** | 0.05 (0.02 to 0.07) ** | 0.05 (0.02 to 0.07) ** | 0.05 (0.02 to 0.07) ** | 0.05 (0.02 to 0.08) ** | | Female (ref: male) | −0.06 (−0.47 to 0.36) | −0.09 (−0.53 to 0.35) | −0.06 (−0.53 to 0.41) | −0.06 (−0.59 to 0.47) | −0.11 (−0.64 to 0.43) | | Marital status (ref: married, living as married) | | | | | | | Married, spouse not in HH | 0.27 (−0.44 to 0.99) | 0.25 (−0.48 to 0.98) | 0.26 (−0.47 to 0.10) | 0.12 (−0.59 to 0.84) | 0.15 (−0.56 to 0.86) | | Divorced/separated | −0.06 (−0.47 to 0.35) | −0.05 (−0.46 to 0.35) | −0.06 (−0.45 to 0.33) | −0.10 (−0.49 to 0.29) | −0.12 (−0.51 to 0.27) | | Widowed | −0.04 (−0.52 to 0.44) | −0.04 (−0.52 to 0.45) | −0.07 (−0.57 to 0.43) | −0.15 (−0.66 to 0.36) | −0.20 (−0.72 to 0.31) | | Never married | −0.06 (−0.47 to 0.34) | −0.07 (−0.47 to 0.33) | −0.09 (−0.49 to 0.31) | −0.19 (−0.58 to 0.20) | −0.21 (−0.60 to 0.18) | | Language acculturation | | −0.01 (−0.02 to 0.003) | −0.01 (−0.02 to 0.01) | −0.01 (−0.02 to 0.01) | −0.01 (−0.02 to 0.01) | | Years in the mainland US | | 0.0003 (−0.02 to 0.02) | −0.0002 (−0.02 to 0.02) | −0.0002 (−0.58 to 0.20) | −0.0002 (−0.02 to 0.02) | | Income | | | 0.0003 (−0.00006 to 0.0006) | 0.02 (−0.01 to 0.05) | 0.02 (−0.01 to 0.01) | | Education (ref: less than 5th grade) | | | | | | | 5th–8th grade | | | 0.01 (−0.35 to 0.38) | 0.05 (−0.31 to 0.42) | 0.03 (−0.33 to 0.40) | | 9th–12th grade or GED | | | 0.23 (−0.20 to 0.66) | 0.22 (−0.21 to 0.66) | 0.22 (−0.21 to 0.66) | | Some college or bachelor's degree | | | 0.10 (−0.45 to 0.65) | 0.08 (−0.47 to 0.62) | 0.09 (−0.46 to 0.63) | | At least some graduate school | | | −0.55 (−1.8 to 7.76) | −0.57 (−1.80 to 0.66) | −0.58 (−1.80 to 0.65) | | Currently employed | | | −0.40 (−0.90 to 0.10) | −0.24 (−0.75 to 0.28) | −0.20 (−0.73 to 0.32) | | Ever worked | | | 0.14 (−0.31 to 0.59) | 0.15 (−0.27 to 0.58) | 0.17 (−0.26 to 0.59) | | Smoking (ref: never) | | | | | | | Smoked in the past, but not currently | | | | 0.19 (−0.24 to 0.61) | 0.16 (−0.27 to 0.59) | | Currently smoke | | | | −0.53 (−0.88 to −0.1 7) | 0.12 (−0.38 to 0.63) | | Alcohol use (ref: never) | | | | | | | Moderate | | | | −0.35 (−0.24 to 0.61) | −0.37 (−0.86 to 0.12) | | Heavy | | | | 0.16 (−0.33 to 0.65) | −0.53 (−0.88 to −0.17) | | Physical activity | | | | −0.03 (−0.05 to 0.00) | −0.03 (−0.06 to 0.00) | | Mediterranean diet | | | | 0.05 (−0.03 to 0.13) | 0.05 (−0.03 to 0.13) | | Insomnia symptoms | | | | 0.09 (−0.24 to 0.43) | 0.02 (−0.31 to 0.36) | | Depressive symptom | | | | | 0.02 (−0.00 to 0.03) |"
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 19,
+      "chunk_id": "af170431-dcfd-44e7-b7d6-b7440d2f3bde",
+      "cited_text": "Model 5: model 4 + depressive symptoms. * p < .05. ** p < .01. Everyday Perceived Discrimination and AL Everyday perceived discrimination was inversely associated with AL ( b = −0.42; 95% CI = −0.81 to −0.03) in the first model and remained significant when migration factors were added to the model ( b = −0.43; 95% CI = −0.82 to −0.03). However, the significant association disappeared when SES and work history were included in the model ( b = −0.39; 95% CI = −0.80 to 0.02) and was further attenuated when health behaviors were included in the model ( b = −0.30; 95% CI = −0.74 to 0.14). Although the inclusion of depressive symptoms in the model strengthened the relationship between everyday perceived discrimination and AL, the association was not statistically significant ( b = −0.42; 95% CI = −0.87 to 0.04)."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 20,
+      "chunk_id": "e561433f-40a1-4d45-a248-1d1ac06b8ef8",
+      "cited_text": "We examined the association between everyday and major lifetime perceived discrimination with the individual AL indicators, using logistic regression. Neither major lifetime nor everyday perceived discrimination was associated with the individual AL indicators, with the exception of CRP and epinephrine. Greater everyday perceived discrimination was associated with lower odds of having high CRP (OR = 0.48; 95% CI = 0.08 to 0.89) and lower odds of having high epinephrine (OR = 0.39; 95% CI = 0.03 to 0.75), after adjusting for all covariates. Greater major lifetime perceived discrimination was associated with higher odds of having high CRP (OR = 1.48; 95% CI = 1.05 to 1.91), in the fully adjusted model."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 21,
+      "chunk_id": "2e2ebab5-93ee-4ab1-9e2a-5a06685e15e1",
+      "cited_text": "Exploratory Analyses We tested for interaction effects between perceived discrimination and sex, on AL. No significant interaction was observed between sex and major lifetime perceived discrimination on AL ( b = −0.41; 95% CI = −1.02 to 0.20) or between sex and everyday perceived discrimination on AL ( b = −0.45; 95% CI = −0.97 to 0.08). DISCUSSION As Ong and colleagues ( 24 ) suggest, midlife is a critical period in the life course, because it is marked by high risk of acute and chronic illness. Perceived discrimination can heighten these risks by dysregulating physiological systems. We examined the association between perceived discrimination—major lifetime and everyday—and AL, among middle-aged and older Puerto Rican adults living in the Boston metro area. We found that greater major lifetime perceived discrimination was associated with greater AL, even after adjusting for covariates. Seeman and colleagues ( 7 ) proposed that AL occurs as a result of constant exposure to major acute traumatic events. The frequent activation of multiple physiological systems to respond to acute internal or external challenges alters the balance and responsiveness of physiological systems, producing a wear and tear on the regulatory systems in the brain and body ( 7 , 52 ). The marginally significant association observed between everyday perceived discrimination and AL, after adjustment for major lifetime perceived discrimination, was contrary to our expectations. Albeit insignificant in the full model, the initial association suggested greater everyday perceived discrimination being associated with lower AL. There are three possible explanations for our finding. First, it may be that those who have experienced major lifetime discriminatory events in their lives are more likely to become resilient later in life when facing newer, more minor experiences of discrimination. Romero and colleagues ( 53 ) suggest that prior exposure to stressors can alter the threshold of homeostasis over time. This alteration can give an individual greater ability to counteract threatening and unpredictable stimuli ( 53 ). Prior acute challenges may help prepare individuals to effectively respond to less severe chronic challenges. Another possibility is that appraising ambiguous stressful events to discrimination allows negative outcomes to be attributed to faults in others, rather than one's own shortcomings ( 54 - 56 ). It allows individuals to make meaning of and cope with the stressful events (e.g., seeking social support) ( 57 , 58 ). Respondents in our study who reported lower everyday discrimination may have had difficulty appraising negative events, which may cause health-damaging effects ( 54 , 55 ). The third possible explanation is that participants who reported lower everyday discrimination may be actively suppressing actual discriminatory experiences ( 59 , 60 ). In experiencing unfair treatment, these individuals may have internalized the stigmatization and reasoned with the unfair treatment by finding it to be expected ( 59 ). Therefore, individuals who internalize discrimination may underreport discriminatory experiences but experience its health-damaging effects. Given that SES and work history attenuated the association between everyday perceived discrimination and AL, they may play key roles. Being employed and having higher SES may expose Puerto Ricans to more discriminatory experiences. A recent study finds that upwardly mobile African Americans and Hispanics report more instances of discrimination than their stable counterparts ( 61 ). Despite having potentially more health-related resources and access to care, Puerto Ricans with higher SES and work history may interact with more non-Puerto Ricans and, therefore, increase their exposure to discriminatory experiences. Further examination is needed to clarify this phenomenon and better understand the biological consequences of discrimination."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 22,
+      "chunk_id": "0cdf2588-593f-4419-bfaf-37c731ce2e1f",
+      "cited_text": "Conclusions: Perceived discrimination remains a common stressor and may be a determinant of AL for Puerto Ricans, although the type of perceived discrimination may have differing effects. Further research is needed to better understand the ways in which major lifetime and everyday perceived discrimination operate to effect physiological systems among Puerto Ricans. Keywords: allostatic load, discrimination, dysregulation, Puerto Ricans INTRODUCTION Chronic experience of stress can directly influence health through dysregulation of interrelated physiological systems ( 1 , 2 ). Stress evokes an emotional response that triggers physiological arousal through the release of cortical hormones in an effort to maintain physiological functioning, such as control of metabolic processes ( 3 , 4 ). The continual release of these hormonal chemicals (e.g., corticosteroids) disrupts physiological systems from producing hormones that promote homeostasis ( 5 ). This process affects tissues and organs and depletes the body's immune system to fight disease ( 5 , 6 ). Such dysregulation due to chronic stress, often referred to as allostatic load (AL), is characterized by elevated (or reduced) physiological activity across multiple regulatory systems, including cardiovascular and metabolic processes, immune system, sympathetic nervous system, and the hypothalamic-pituitary-adrenal (HPA) axis ( 7 - 10 ). Therefore, AL represents the “wear and tear on the body” that accumulates by repeated exposure to chronic stress ( 11 )."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 23,
+      "chunk_id": "b5decdd8-a11f-4453-b7dd-2927575b365a",
+      "cited_text": "REFERENCES Beckie TM. A systematic review of allostatic load, health, and health disparities. Biol Res Nurs 2012;14:311–46. [ DOI ] [ PubMed ] [ Google Scholar ] Glei DA, Goldman N, Chuang Y-L, Weinstein M. Do chronic stressors lead to physiological dysregulation? Testing the theory of allostatic load. Psychosom Med 2007;69:769–76. [ DOI ] [ PubMed ] [ Google Scholar ] Black PH, Garbutt LD. Stress, inflammation and cardiovascular disease. J Psychosom Res 2002;52:1–23. [ DOI ] [ PubMed ] [ Google Scholar ] Spruill TM. Chronic psychosocial stress and hypertension. Curr Hypertens Rep 2010;12:10–6. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Segerstrom SC, Miller GE. Psychological stress and the human immune system: a meta-analytic study of 30 years of inquiry. Psychol Bull 2004;130:601–30. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Papathanassoglou ED, Giannakopoulou M, Mpouzika M, Bozas E, Karabinis A. Potential effects of stress in critical illness through the role of stress neuropeptides. Nurs Crit Care 2010;15:204–16. [ DOI ] [ PubMed ] [ Google Scholar ] Seeman TE, McEwen BS, Rowe JW, Singer BH. Allostatic load as a marker of cumulative biological risk: MacArthur studies of successful aging. Proc Natl Acad Sci 2001;98:4770–5. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Geronimus AT, Hicken M, Keene D, Bound J. “Weathering” and age patterns of allostatic load scores among blacks and whites in the United States. Am J Public Health 2006;96:826–33. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Upchurch DM, Stein J, Greendale GA, Chyu L, Tseng C-H, Huang M-H, Lewis TT, Kravitz HM, Seeman T. A longitudinal investigation of race, socioeconomic status, and psychosocial mediators of allostatic load in midlife women: findings from the study of women's health across the nation. Psychosom Med 2015;77:402–12. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Danese A, McEwen BS. Adverse childhood experiences, allostasis, allostatic load, and age-related disease. Physiol Behav 2012;106:29–39. [ DOI ] [ PubMed ] [ Google Scholar ] McEwen BS, Stellar E. Stress and the individual. Mechanisms leading to disease. Arch Intern Med 1993;153:2093–101. [ PubMed ] [ Google Scholar ] Crimmins EM, Johnston M, Hayward M, Seeman T. Age differences in allostatic load: an index of physiological dysregulation. Exp Gerontol 2003;38:731–4. [ DOI ] [ PubMed ] [ Google Scholar ] Crimmins EM, Kim JK, Alley DE, Karlamangla A, Seeman T. Hispanic paradox in biological risk profiles. Am J Public Health 2007;97:1305–10. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Carlson E, Chamberlain R. Allostatic load and health disparities: a theoretical orientation. Res Nurs Health 2005;28:306–15. [ DOI ] [ PubMed ] [ Google Scholar ] Borrell LN, Dallo FJ, Nguyen N. Racial/ethnic disparities in all-cause mortality in US adults: the effect of allostatic load. Public Health Rep 2010;125:810–6. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Williams DR, Mohammed SA. Discrimination and racial disparities in health: evidence and needed research. J Behav Med 2009;32:20. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lewis TT, Cogburn CD, Williams DR. Self-reported experiences of discrimination and health: scientific advances, ongoing controversies, and emerging issues. Annu Rev Clin Psychol 2015;11:407–40. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Pascoe EA, Smart Richman L. Perceived discrimination and health: a meta-analytic review. Psychol Bull 2009;135:531–54. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Paradies Y, Ben J, Denson N, Elias A, Priest N, Pieterse A, Gupta A, Kelaher M, Gee G. Racism as a determinant of health: a systematic review and meta-analysis. PLoS One 2015;10:e0138511. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 24,
+      "chunk_id": "744e4259-93af-42fb-9527-635acdd28321",
+      "cited_text": "AL has been shown to increase between ages 20 and 60 years and to generally remain constant in later life ( 12 ). The increase in AL by age is indicative of the cumulative challenge imposed on various physiological systems across the life course. Crimmins and colleagues ( 12 ) suggest that in the course of a normal lifespan, physiological responses should occur within an optimal range. However, when the body receives significant challenges across a lifespan, physiological systems may begin to operate outside this optimal range, which is AL ( 12 ). Black and Hispanic middle-aged and older adults have higher AL compared with their non-Hispanic white counterparts ( 8 , 13 ). It is presumed that the disproportionate burden of adversities that racial/ethnic minorities experience relative to non-Hispanic whites may be contributing to racial/ethnic differences in AL ( 14 , 15 )."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 25,
+      "chunk_id": "8782abe4-2ae1-4553-91db-65656475332e",
+      "cited_text": "We also found that greater major lifetime discrimination was associated with higher primary system score, whereas greater everyday discrimination tended to be associated with lower primary system score, although the latter was not statistically significant. Primary regulatory systems are typically activated in intensely threatening events, which, in turn, affect the activities of secondary regulatory systems to meet internal or external demands ( 62 , 63 ). Our findings suggest that major lifetime perceived discrimination may lead to primary (e.g., inflammation) physiological disturbances. The negative association between everyday perceived discrimination and primary systems, on the other hand, may be indicative of physiological adaptation to more minor forms of discrimination. Assessing the association between perceived discrimination and the individual parameters of AL give us insight into the previously mentioned findings. Greater major lifetime perceived discrimination was associated with higher odds of having high CRP concentration, which suggests that inflammation may be a potential pathway by which acute forms of discrimination increase the risk of disease for Puerto Ricans. Nevertheless, our findings for everyday perceived discrimination contradicts previous studies. We found that greater everyday perceived discrimination was associated with lower odds of having high CRP and epinephrine concentrations. Previous research reported a positive association between everyday discrimination and CRP among low-income African American youth ( 64 ). Moreover, Ong and colleagues ( 24 ) found a positive association between everyday discrimination and CRP and epinephrine concentrations in African American adults. It is possible that cultural differences in responses to stress exist in differing ethnic groups. Our findings suggest that major lifetime and everyday perceived discrimination may operate differently among Puerto Ricans and have varying physiological effects on individuals. However, our findings need to be replicated to better understand the saliency of perceived discrimination as a risk factor for the different physiological systems."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 26,
+      "chunk_id": "c1277e9b-3390-4b8a-a53a-fa21ca698724",
+      "cited_text": "McEwen BS. Stressed or stressed out: what is the difference? J Psychiatry Neurosci 2005;30:315–8. [ PMC free article ] [ PubMed ] [ Google Scholar ] Romero LM, Dickens MJ, Cyr NE. The Reactive Scope Model - a new model integrating homeostasis, allostasis, and stress. Horm Behav 2009;55:375–89. [ DOI ] [ PubMed ] [ Google Scholar ] Williams DR, John DA, Oyserman D, Sonnega J, Mohammed SA, Jackson JS. Research on discrimination and health: an exploratory study of unresolved conceptual and measurement issues. Am J Public Health 2012;102:975–8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Major B, Quinton WJ, Schmader T. Attributions to discrimination and self-esteem: impact of group identification and situational ambiguity. J Exp Soc Psychol 2003;39:220–31. [ Google Scholar ] Crocker J, Voelkl K, Testa M, Major B. Social stigma: the affective consequences of attributional ambiguity. J Pers Soc Psychol 1991;60:218. [ DOI ] [ PubMed ] [ Google Scholar ] Jackson JS, Knight KM, Rafferty JA. Race and unhealthy behaviors: chronic stress, the HPA axis, and physical and mental health disparities over the life course. Am J Public Health 2010;100:933–9. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Vines AI, Baird DD, Stevens J, Hertz-Picciotto I, Light KC, McNeilly M. Associations of abdominal fat with perceived racism and passive emotional responses to racism in African American women. Am J Public Health 2007;97:526–30. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Krieger N. Racial and gender discrimination: Risk factors for high blood pressure? Soc Sci Med 1990;30:1273–81. [ DOI ] [ PubMed ] [ Google Scholar ] Krieger N, Sidney S. Racial discrimination and blood pressure: the CARDIA Study of young black and white adults. Am J Public Health 1996;86:1370–8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Colen CG, Ramey DM, Cooksey EC, Williams DR. Racial disparities in health among nonpoor African Americans and Hispanics: the role of acute and chronic discrimination. Soc Sci Med 2018;199:167–80. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] McEwen BS. Protection and damage from acute and chronic stress: allostasis and allostatic overload and relevance to the pathophysiology of psychiatric disorders. Ann N YAcad Sci 2004;1032:1–7. [ DOI ] [ PubMed ] [ Google Scholar ] Herman JP, McKlveen JM, Ghosal S, Kopp B, Wulsin A, Makinson R, Scheimann J, Myers B. Regulation of the hypothalamic-pituitary-adrenocortical stress response. Compr Physiol 2016;6:603–21. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Goosby BJ, Malone S, Richardson E, Cheadle JE, Williams D. Perceived discrimination and markers of cardiovascular risk among low-income African American youth. Am J Hum Biol 2015;27:546–52. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Villanueva-Flores M, Valle R, Bornay-Barrachina M. Perceptions of discrimination and distributive injustice among people with physical disabilities: in jobs, compensation and career development. Personnel Rev 2017;46:680–98. [ Google Scholar ] Dickson VV, Howe A, Deal J, McCarthy MM. The relationship of work, self-care, and quality of life in a sample of older working adults with cardiovascular disease. Heart Lung 2012;41:5–14. [ DOI ] [ PubMed ] [ Google Scholar ] Falcón LM, Todorova I, Tucker K. Social support, life events, and psychological distress among the Puerto Rican population in the Boston area of the United States. Aging Ment Health 2009;13:863–73. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sternthal MJ, Slopen N, Williams DR. Racial disparities in health: the impact of multi-dimensional measures of race/ethnicity on the self-reported health status of Latinos. Du Bois Rev 2011;8:95–113. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sutin AR, Stephan Y, Terracciano A. Perceived discrimination and personality development in adulthood. Dev Psychol 2016;52:155–63. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 27,
+      "chunk_id": "4d53c36b-aa3f-43e3-8175-a35f707b7c26",
+      "cited_text": "Life-long and cumulative experiences of unfair treatment, often referred to as perceived discrimination, have been implicated as risk factors for poor health ( 16 ). Perceived discrimination is associated with a variety of poor health outcomes, such as type 2 diabetes, heart disease, and hypertension ( 16 - 19 ). A growing body of research is now illuminating the biological underpinnings that may link perceived discrimination to health outcomes. For instance, greater perceived discrimination is associated with inflammation (interleukin 6 and c-reactive protein [CRP]) ( 20 ), higher circulating E-selectin (indication of endothelial dysfunction) ( 21 ), increased oxidative stress ( 22 ), and steeper cortisol awakening response ( 23 ). However, research focusing on one system or preclinical indicator may not comprehensively capture the effects of perceived discrimination ( 5 , 24 ). Therefore, a multisystem concept, such as AL, can effectively establish associations between perceived discrimination and health-related outcomes ( 1 )."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 28,
+      "chunk_id": "88ca2f4b-7a91-41c7-aedb-eddca376e8ef",
+      "cited_text": "Doyle DM, Molix L. Perceived discrimination as a stressor for close relationships: identifying psychological and physiological pathways. J Behav Med 2014;37:1134–44. [ DOI ] [ PubMed ] [ Google Scholar ] Friedman EM, Williams DR, Singer BH, Ryff CD. Chronic discrimination predicts higher circulating levels of E-selectin in a national sample: the MIDUS study. Brain Behav Immun 2009;23:684–92. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Szanton SL, Rifkind JM, Mohanty JG, Miller ER, Thorpe RJ, Nagababu E, Epel ES, Zonderman AB, Evans MK. Racial discrimination is associated with a measure of red blood cell oxidative stress: a potential pathway for racial health disparities. Int J Behav Med 2012;19:489–95. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zeiders KH, Doane LD, Roosa MW. Perceived discrimination and diurnal cortisol: examining relations among Mexican American adolescents. Horm Behav 2012;61:541–8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ong AD, Williams DR, Nwizu U, Gruenewald TL. Everyday unfair treatment and multisystem biological dysregulation in African American adults. Cultur Divers Ethnic Minor Psychol 2017;23:27–35. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zilioli S, Imami L, Ong AD, Lumley MA, Gruenewald T. Discrimination and anger control as pathways linking socioeconomic disadvantage to allostatic load in midlife. J Psychosom Res 2017;103:83–90. [ DOI ] [ PubMed ] [ Google Scholar ] Dominguez K, Penman-Aguilar A, Chang MH, Moonesinghe R, Castellanos T, Rodriguez-Lainz A, Schieber R. Centers for Disease Control and Prevention (CDC)Vital signs: leading causes of death, prevalence of diseases and risk factors, and use of health services among Hispanics in the United States - 2009–2013. MMWR Morb Mortal Wkly Rep 2015;64:469–78. [ PMC free article ] [ PubMed ] [ Google Scholar ] Arroyo-Johnson C. Racial and Ethnic Heterogeneity in Self-Reported Diabetes Prevalence Trends Across Hispanic Subgroups, National Health Interview Survey, 1997–2012. Prev Chronic Dis Available at: https://www.cdc.gov/pcd/issues/2016/15_0260.htm . AccessedJuly 23, 2017 13. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lucas JW, Freeman G, Adams PF. Health of Hispanic adults: United States, 2010-2014. NCHS Data Brief 2016;1–8. [ PubMed ] [ Google Scholar ] Zsembik BA, Fennell D. Ethnic variation in health and the determinants of health among Latinos. Soc Sci Med 2005;61:53–63. [ DOI ] [ PubMed ] [ Google Scholar ] Heiss G, Snyder ML, Teng Y, Schneiderman N, Llabre MM, Cowie C, Carnethon M, Kaplan R, Giachello A, Gallo L, Loehr L, Avilés-Santa L. Prevalence of metabolic syndrome among hispanics/latinos of diverse background: The Hispanic Community Health Study/Study of Latinos. Diabetes Care 2014;37:2391–9. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ho GYF, Qian H, Kim MY, Melnik TA, Tucker KL, Jimenez-Velazquez IZ, Kaplan RC, Lee-Rey ET, Stein DT, Rivera W, Rohan TE. Health disparities between island and mainland Puerto Ricans. Rev Pan Am J Pub Health 2006;19:331–9. [ DOI ] [ PubMed ] [ Google Scholar ] Lee M-A, Ferraro KF. Perceived discrimination and health among Puerto Rican and Mexican Americans: buffering effect of the Lazo matrimonial? Soc Sci Med 2009;68:1966–74. [ DOI ] [ PubMed ] [ Google Scholar ] Todorova IL, Falcón LM, Lincoln AK, Price LL. Perceived discrimination, psychological distress and health: perceived discrimination, psychological distress and health. Sociol Health Illn 2010;32:843–61. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Williams DR, Yan YU, Jackson JS, Anderson NB. Racial differences in physical and mental health: socio-economic status, stress and discrimination. J Health Psychol 1997;2:335–51. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 29,
+      "chunk_id": "0ff5a999-6d05-4587-a50f-27b3bbd816a6",
+      "cited_text": "Studies that have taken a multisystem approach have shown evidence that greater perceived discrimination, irrespective of whether it was attributed to race or other social reasons, was associated with greater multisystem dysregulation among middle-aged and older adults ( 24 ). For example, in a community-based sample of middle-aged African American women, researchers found that chronic exposure to everyday perceived discrimination predicted higher AL over time ( 9 ). Other researchers found that this association was also present among black ( 24 ) and white adults in their midlife ( 25 )."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 30,
+      "chunk_id": "650d3e01-c506-4984-a835-92749a7fc3d9",
+      "cited_text": "Despite empirical evidence for the associations between discrimination and health outcomes, research has mostly focused on non-Hispanic blacks and whites. Puerto Ricans have a disproportionate burden of a variety of chronic diseases relative to other Hispanics/Latinos ( 26 - 29 ). For example, prevalence of self-reported cancer and heart disease among Puerto Ricans are almost twice that of Mexican Americans ( 26 ). Puerto Ricans without high school education, in particular, have significantly higher prevalence of diabetes than Cuban or Mexican Americans with the same educational attainment ( 27 ). Among Puerto Ricans, women have a disproportionate burden of disease, typically reporting more medical conditions than Puerto Rican men ( 30 , 31 )."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 31,
+      "chunk_id": "e73b91b2-e1bf-4c6d-a5aa-58a5edaff0af",
+      "cited_text": "Emerging research is beginning to implicate exposure to discrimination as a risk factor for poor health for Puerto Ricans ( 32 , 33 ). Researchers using data from the Boston Puerto Rican Health Study, an ongoing longitudinal cohort study of mostly middle-aged and older Puerto Rican adults, previously found that perceived discrimination was a significant predictor of a variety of medical conditions (e.g., diabetes, hypertension, heart disease, stroke, and kidney disease) ( 33 ). There is a need to understand the biological underpinnings linking perceived discrimination to chronic disease for Puerto Ricans. Improving the understanding of the mechanisms underlying the discrimination-health association among Puerto Ricans would be valuable for informing prevention and intervention efforts to reduce health disparities in populations at high risk for discrimination."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 32,
+      "chunk_id": "f0baeb4d-332f-4692-be49-e0097bc1e26e",
+      "cited_text": "Perceived discrimination may not be the predominant stressor in this study sample. Significantly higher average experiences of other stressors are common among Puerto Ricans, ( 51 , 67 ) and we may be underestimating the effects of stress on AL ( 68 ). Further research is needed to understand how discrimination and other stressors individually and cumulatively affect AL. Lastly, future research should consider intraindividual factors, such as personality traits, in the relationship between perceived discrimination and AL. Individuals who score high on neuroticism and low in conscientiousness may be more likely to appraise negative events as discriminatory ( 69 ). Sutin and colleagues ( 69 ) found that perceived discrimination can also increase neuroticism and decrease agreeableness and conscientiousness overtime among middle-aged and older adults, increasing their risk of poor health."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 33,
+      "chunk_id": "fdeccfb4-7f47-4f79-97fa-343cdfb7fb7c",
+      "cited_text": "Limitations The present study was cross-sectional, which precludes the assumption of causality. It is possible that those who have multisystem dysregulations are more likely to report more major lifetime perceived discrimination. Having high AL may be marked by physical disability, and these individuals may be more prone to major lifetime forms of discrimination based on their disability (e.g., being denied a promotion) ( 65 ). It may also be that those with diabetes or multiple conditions that require care may face discrimination when looking for jobs or being at clinical settings ( 66 ). Prospective studies are needed to better understand the directionality of these relationships. Longitudinal designs may also reveal potential mediators (e.g., smoking, alcohol consumption, and other health behaviors) that may help explain our findings. Moreover, future research should examine potential moderators that may be pertinent to Puerto Ricans, such as familism and social support, because they may provide insight into the inverse relationship between everyday perceived discrimination and AL. Another limitation is that the adapted version of the Major Experiences of Discrimination Scale had relatively low Cronbach α. Future studies should replicate the current study using the complete Major Experiences of Discrimination Scale ( 34 ). Participants in this study had a higher mean AL score, more normally distributed AL score, and lower mean everyday perceived discrimination score, compared with participants in similar studies ( 9 , 24 , 45 ). It is important to acknowledge that the operational definition of AL differs across studies ( 1 ). For instance, Tomfohr and colleagues ( 45 ) did not include DHEA-S, whereas, in our study, DHEA-S is included in the operationalization of AL. Upchurch and colleagues ( 9 ) did not include medication use as a point in their AL index nor did they adjust for medication use in the model. Therefore, it is difficult to accurately compare AL scores and distributions across similar studies. Likewise, we used adapted versions of the perceived discrimination scales, which prevents us from directly comparing our study scores with scores from other studies ( 9 , 24 , 45 ). Research looking to replicate these findings should be cognizant of the measures used in this study."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 34,
+      "chunk_id": "f71629cd-96ad-40b1-a221-433e34a2e28e",
+      "cited_text": "Building from previous research ( 9 , 24 , 25 ), the current study examines the association between perceived discrimination and AL in a sample of middle-aged and older Puerto Rican men and women residing in the Boston metro area of Massachusetts. Previous work has mainly focused on the association between everyday perceived discrimination and AL. Everyday perceived discrimination refers to minor daily hassles of mistreatment, such as being treated with less respect than other people or receiving poorer service than other people at restaurants or stores ( 34 ). Perceived discrimination can also include major and observable events, such as being denied a bank loan or prevented from buying a home ( 34 ). This form of discrimination is known as major lifetime perceived discrimination. Not only does major lifetime perceived discrimination differ in magnitude compared with everyday perceived discrimination, it also differs in timeframe ( 35 ). Measures capturing major lifetime perceived discrimination are concerned with major events that may have happened earlier in life, whereas measures capturing everyday perceived discrimination are concerned with more recent minor events (e.g., within the last 12 months). Given these distinctions, it is important to examine the extent to which each form of perceived discrimination is independently associated with AL. Therefore, we hypothesized that there would be evidence of an association between perceived discrimination—major lifetime perceived discrimination and everyday perceived discrimination—and AL."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 35,
+      "chunk_id": "a6daf995-eec6-4d72-8141-8fb1470bfcfa",
+      "cited_text": "CONCLUSIONS In our study, major lifetime perceived discrimination was associated with greater AL among a representative sample of Puerto Ricans in Boston, MA. However, greater everyday perceived discrimination was marginally associated with lower AL. More research is needed to determine causal relationship between both measures of discrimination and AL. Moreover, consideration of sociocultural factors may help elucidate the relationship between discrimination and AL. Nevertheless, psychosocial interventions aimed at reducing discrimination-related stress might help reduce the health consequences of discrimination in Puerto Ricans."
+    },
+    {
+      "source_id": "e8d45f5d-9875-4d18-b17c-c0e01373f470",
+      "citation_number": 36,
+      "chunk_id": "d8c9899d-8e51-4b73-9603-7ca0190c0d46",
+      "cited_text": "To our knowledge, this is the first study to examine the association between perceived discrimination and AL among Puerto Ricans. Despite the previously mentioned limitations, the current study is strengthened by a large sample of Puerto Rican adults, assessment of a variety of preclinical indicators related to disease and illness, and statistical control of important covariates. We further examined sex as an effect modifier but did not find evidence that the association between perceived discrimination and AL differed by sex. Nevertheless, future studies may benefit from examining whether similar results will be obtained, especially when taking the attribution to the discriminatory events into account. Although a strength of this study was the focus on general perceived discrimination, regardless of whether the events were attributed to race or other social categories, future research should explore the health effects of discrimination because of race, sex, sexuality, or other attributes."
+    }
+  ]
+}

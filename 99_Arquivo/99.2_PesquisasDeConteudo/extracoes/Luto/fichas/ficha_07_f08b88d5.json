@@ -1,0 +1,493 @@
+{
+  "answer": "*Note: This source investigates **allostatic load (AL)**—a composite measure of cumulative physiological stress—in healthy older adults rather than **grief** or bereavement specifically [1, 2]. Accordingly, the extraction below reports the exact mechanisms, biomarkers, neuroimaging findings, and cognitive outcomes documented in this study without extrapolating to grief.*\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** Palix C, Chauveau L, Felisatti F, Chocat A, Coulbault L, Hébert O, Mézenge F, Landeau B, Haudry S, Fauvel S, Collette F, Klimecki O, Marchant NL, De La Sayette V, Vivien D, Chételat G, Poisnel G, and the Medit-Ageing Research Group [3, 4].\n- **Exact Full Title:** Allostatic load, a measure of cumulative physiological stress, impairs brain structure but not β-accumulation in older adults: an exploratory study [4, 5].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Frontiers in Aging Neuroscience*, 2025, 17(`[Not reported in source]`):1508677, DOI: `10.3389/fnagi.2025.1508677` (`https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2025.1508677/full`) [4-6].\n- **Study Design:** Cross-sectional exploratory study using baseline data from the Age-Well randomized clinical trial of the Medit-Ageing European Project (NCT02977819) [7, 8].\n- **Population / Sample:** Human; \\\\(N = 111\\\\) cognitively unimpaired, native French-speaking older adults recruited from the general population (aged \\\\(\\ge 65\\\\) years, \\\\(\\ge 7\\\\) years of education) [8, 9]. Mean age was \\\\(68.88 \\pm 3.82\\\\) years (range: 65–83 years; referred to as 65–85 years in the Discussion), with 70 females (63%) and a mean of \\\\(13.23 \\pm 3.19\\\\) years of education (range: 7–22 years) [9, 10]. Neocortical \\\\(\\beta\\\\)-amyloid positivity was present in 41 participants (37%) [9, 11].\n\n### A. Empirical Measurements & Own Findings\n- **Allostatic Load (AL) Composite (18 Biomarkers across 5 Categories):**\n  - *Neuroendocrine:* Serum cortisol, serum dehydroepiandrosterone sulfate (DHEA-S), plasma epinephrine, and plasma norepinephrine [12, 13].\n  - *Immune:* Plasma interleukin-6 (IL-6) and high-sensitivity C-reactive protein (hsCRP) [13, 14].\n  - *Metabolic:* Plasma insulin, serum triglycerides, high-density lipoprotein (HDL) cholesterol, low-density lipoprotein (LDL) cholesterol, and serum creatinine [13, 14].\n  - *Cardiovascular and respiratory:* Systolic blood pressure (SBP), diastolic blood pressure (DBP), pulse pressure, and resting electrocardiogram heart rate variability (HRV) indices—standard deviation of average beat-to-beat intervals (SDNN) and root mean square of successive differences between normal heartbeats (RMSSD) [13, 14].\n  - *Anthropometric:* Body mass index (BMI) and waist-to-hip ratio (WHR) [13, 14].\n  - *Scoring:* Each category was z-transformed and averaged (with HDL, DHEA-S, SDNN, and RMSSD reversed so higher values indicated poorer health), and AL was computed as the z-score of the average of the 5 categories [15].\n- **Neuroimaging Modalities & Global/Regional Findings** (adjusted for age, sex, education, smoking status, and current medication use; Bonferroni threshold \\\\(p < 0.00714\\\\)) [16-19]:\n  - *Gray Matter (GM) Volume (T1-weighted MRI):* **Significant negative association** with AL (\\\\(\\beta = -0.009\\\\), 95% CI \\\\([-1.69 \\times 10^{-5}; -2.71 \\times 10^{-6}]\\\\), \\\\(p = 0.007\\\\)), **surviving Bonferroni correction** [18, 20].\n  - *White Matter (WM) Integrity (Diffusion Kurtosis Imaging [DKI]):* Global WM mean diffusivity (MD) was **positively associated** with AL (\\\\(\\beta = 0.352\\\\), 95% CI \\\\([0.53; 6.86]\\\\), \\\\(p = 0.023\\\\)), and global WM fractional anisotropy (FA) was **negatively associated** with AL (\\\\(\\beta = -0.199\\\\), 95% CI \\\\([-20.20; -0.77]\\\\), \\\\(p = 0.03\\\\)), though **neither survived Bonferroni correction** [18, 20].\n  - *Non-Significant Global Neuroimaging Findings:* No significant associations were found between AL and GM glucose metabolism (18F-FDG-PET: \\\\(\\beta = 0.072\\\\), \\\\(p = 0.54\\\\)), GM brain perfusion (\\\\(\\beta = -0.080\\\\), \\\\(p = 0.40\\\\)), \\\\(\\beta\\\\)-amyloid deposition (AV45-PET: \\\\(\\beta = -0.029\\\\), \\\\(p = 0.75\\\\)), or WM hyperintensities (FLAIR MRI: \\\\(\\beta = 0.051\\\\), \\\\(p = 0.64\\\\)) [16, 18, 20].\n  - *Voxelwise Regional Findings* (voxel-level \\\\(p < 0.001\\\\), cluster-level FWE-corrected \\\\(p < 0.05\\\\)): Higher AL was associated with **lower GM volume** in the prefrontal and orbitofrontal cortex, parahippocampal cortex/gyrus, hypothalamus, mammillary bodies, superior and inferior temporal cortex, insular cortex/gyrus, and basal ganglia (caudate and putamen nuclei), with no significant association in the hippocampus or amygdala [17, 21-23]. Higher AL was associated with **higher WM MD** in the corona radiata, corpus callosum, longitudinal fasciculus, and thalamic radiation, and **lower WM FA** exclusively in the corpus callosum [21, 22].\n- **Neuropsychological Composite Scores** (adjusted for the same covariates; Bonferroni threshold \\\\(p < 0.01\\\\)) [24-26]:\n  - *Selective Attention Composite* (WAIS-IV Digit Symbol Substitution Test; D2-R Test correct items and percentage of errors): **Significant positive association** (\\\\(\\beta = 0.222\\\\), 95% CI \\\\([0.16; 0.69]\\\\), \\\\(p = 0.002\\\\)), **surviving Bonferroni correction**, indicating that higher AL was associated with poorer attentional performance [24, 25, 27].\n  - *Non-Significant Cognitive Composites:* Global cognition (PACC-5: \\\\(\\beta = -0.105\\\\), \\\\(p = 0.96\\\\)), processing speed (TMT A, Stroop reading/naming: \\\\(\\beta = 0.063\\\\), \\\\(p = 0.49\\\\)), executive functions (Digit Span Backward, TMT B, Stroop interference, Verbal Fluency: \\\\(\\beta = -0.210\\\\), \\\\(p = 0.09\\\\)), and episodic memory (CVLT-II, WMS-IV Logical Memory: \\\\(\\beta = -0.090\\\\), \\\\(p = 0.98\\\\)) [24, 25, 27].\n- **Demographic & Category-Specific Complementary Findings:**\n  - *Demographics:* Higher education was negatively associated with AL (\\\\(r = -0.208\\\\), \\\\(p = 0.036\\\\)), and men had significantly higher AL than women (\\\\(p = 0.007\\\\), partial \\\\(\\eta^2 = 0.068\\\\)), whereas age showed no association with AL (\\\\(r = -0.016\\\\), \\\\(p = 0.874\\\\)) [28].\n  - *Individual AL Categories:* In adjusted models, the **anthropometric category** was negatively associated with GM volume and positively associated with WM MD, and the **immune category** was negatively associated with executive functions [29, 30]. Neuroendocrine, metabolic, and cardiorespiratory categories showed no significant associations with global neuroimaging or cognitive outcomes [29, 30]. Between primary mediators and other categories, the Results report a significant negative association between the immune and metabolic categories (surviving Bonferroni correction), whereas the Discussion refers to a link between neuroendocrine and metabolic categories [30, 31].\n\n### B. Secondary Literature & Mechanisms Cited\n- **Allostasis and Allostatic Load Framework:** Introduced by McEwen and Stellar (1993) and developed by McEwen (1998), Seeman et al. (1997, 2001), and Juster et al. (2010), AL models cumulative physiological \"wear and tear\" across multiple systems under chronic everyday stress [2]. Primary mediators (neuroendocrine stress hormones and immune cytokines) trigger secondary cardiovascular, metabolic, and inflammatory adaptations aimed at maintaining stability; repeated or prolonged activation becomes deleterious, predicting cardiovascular disease, earlier mortality, and stress-related conditions (Booth et al., 2015; Guidi et al., 2021; Read and Grundy, 2014; Seplaki et al., 2005) [2, 32].\n- **Stress-Induced Brain Remodeling:** The brain acts as both a regulator of stress responses and a target of stress mediators (Booth et al., 2015; McEwen and Gianaros, 2010) [33]. The hippocampus, amygdala, hypothalamus, and prefrontal cortex undergo structural remodeling under stress (Arnsten, 2015; Arnsten et al., 2015; Marin et al., 2011; McEwen, 2007) [33]. Prior older-adult AL studies reported mixed structural results, including lower GM volume (Ritchie et al., 2017; Zsoldos et al., 2018) versus null GM findings (Booth et al., 2015), and impaired WM integrity (Ritchie et al., 2017) versus null WM integrity (Zsoldos et al., 2018) [23, 33].\n- **Stress, Cognition, and Alzheimer's Disease (AD) Pathways:** Homeostatic disruption and allostatic overload have been proposed to contribute to AD pathogenesis (De Felice et al., 2022; Matos and De Souza-Talarico, 2019), with chronic stress and cortisol dysregulation linked to increased AD risk (Ennis et al., 2017; Prenderville et al., 2015; Saeedi and Rashidy-Pour, 2021) [32, 34]. Chronic stress and elevated cortisol impair attentional control, executive function, and hippocampal-dependent memory (Girotti et al., 2024; Liu et al., 2020; Marin et al., 2011; Seeman, 1997; Stomby et al., 2016), and a meta-analysis (D'Amico et al., 2020) associated higher AL with lower global cognition and executive function [23, 35, 36]. Individual components—cortisol (Lupien et al., 2009; Sapolsky et al., 2000), HRV (Mather and Thayer, 2018), glycaemia (Palix et al., 2022), and WHR (Ronan et al., 2016; Smith et al., 2011)—also relate to brain structure and cognition [37].\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Physiological systems are normally adaptive and resilient to acute, short-term stress via primary neuroendocrine and immune mediators that induce cardiovascular, metabolic, and second-order inflammatory adjustments to preserve stability [2]. However, chronic exposure to fluctuating responses from repeated or prolonged stress disrupts whole-body homeostasis and produces cumulative multi-system dysregulation (allostatic load/overload), leading to physiological dysfunction, structural brain aging, and stress-related disease [2, 23, 32].\n- **11. Possible Systemic Origins:** Empirically, lower educational attainment was associated with higher AL (\\\\(r = -0.208, p = 0.036\\\\)), and men exhibited higher AL than women (\\\\(p = 0.007\\\\)) [10, 28]. Cited literature also notes links between socioeconomic status, race/ethnicity, gender roles, and AL trajectories (Juster et al., 2016; Langellier et al., 2021; McEwen and Gianaros, 2010; Upchurch et al., 2015) [10, 33].\n- **12. Neurobiology (Circuits & Brain Regions):** Higher AL was empirically linked to lower GM volume in aging- and stress-sensitive regions—including the prefrontal and orbitofrontal cortex, hypothalamus, mammillary bodies, insular cortex, basal ganglia (caudate and putamen), superior and inferior temporal cortex, and parahippocampal cortex—as well as disrupted WM microstructure (higher MD in the corona radiata, corpus callosum, longitudinal fasciculus, and thalamic radiation; lower FA in the corpus callosum) [21-23]. Poorer selective attention associated with higher AL shares neural networks with executive functions in the prefrontal cortex [38].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** The AL index incorporated primary neuroendocrine mediators (serum cortisol, DHEA-S, plasma epinephrine, plasma norepinephrine) and immune cytokines/markers (IL-6, hsCRP), alongside metabolic regulators (insulin, triglycerides, HDL, LDL, creatinine) [12-14]. Cited literature links chronic cortisol exposure to prefrontal cortex surface area reduction and hippocampal memory impairment, and cites norepinephrine \\\\(\\alpha\\\\)-1 and dopamine D1 receptor mechanisms in prefrontal stress impairment (Arnsten, 2000) [23, 35, 39].\n- **14. Systemic Physiological Responses:** Measured multi-system responses encompassed cardiovascular and autonomic function (SBP, DBP, pulse pressure, and resting ECG HRV indices SDNN and RMSSD reflecting parasympathetic activity), metabolic regulation (insulin, lipid profile, renal/protein marker creatinine), systemic inflammation (IL-6, hsCRP), and adiposity (BMI, WHR) [13, 14].\n- **15. Stress Axes Activation (HPA & SAM):** Integrated HPA-axis functioning was indexed via serum cortisol and DHEA-S, while sympathetic nervous system (SAM) activity was indexed via plasma epinephrine and norepinephrine, complemented by parasympathetic HRV measures (SDNN, RMSSD) [13].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** An 18-biomarker composite AL index was associated with reduced GM volume, altered WM microstructure, and poorer selective attention in cognitively unimpaired older adults, but not with \\\\(\\beta\\\\)-amyloid accumulation [1, 13, 20, 27]. Cited literature links higher AL to cardiovascular disease, earlier mortality, and potential vulnerability in AD-sensitive temporal and parahippocampal regions [32, 34].\n\n### D. Author-Stated Methodological Limitations\n1. **Metabolic and weight confounds:** Participants with stabilized diabetes, prediabetes (glycemia \\\\(\\le 8.89\\\\) mmol/L), and obesity were included; these conditions influence AL biomarkers (blood pressure, cortisol, cholesterol), and obesity may affect the AL–brain integrity relationship [40].\n2. **Single-timepoint cortisol sampling:** Cortisol was measured from a single morning blood draw, which does not capture diurnal circadian fluctuations [40].\n3. **Lack of consensus on AL definition:** AL measurement precision and cross-study interpretability remain debated due to the absence of a standardized consensus definition [40].\n4. **Small sample size and restricted amyloid range:** The modest sample (\\\\(N = 111\\\\)), narrow age range (65–83 years), limited \\\\(\\beta\\\\)-amyloid variance, and low proportion of \\\\(\\beta\\\\)-amyloid-positive participants (37%) may have constrained power to detect subtle effects (such as age or \\\\(\\beta\\\\)-amyloid associations) [9, 10, 36, 40].\n5. **Cross-sectional design:** Baseline cross-sectional analyses cannot establish causality, temporal progression, or whether observed structural brain changes are reversible [40].\n\n### E. Items Not Covered in This Source\n`1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 16, 17, 18, 19, 20`\n\n🔍 Would you like me to run the same extraction on one of the grief-specific sources in your notebook (such as the studies on Prolonged Grief Disorder or bereavement) so you have direct evidence on grief?",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Grief\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "36e1b26c-3877-4877-ae7f-fb4139ba1f24",
+  "sources_used": [
+    "f08b88d5-d02f-46b2-a2d0-4958bf23d313"
+  ],
+  "citations": {
+    "1": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "2": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "3": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "4": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "5": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "6": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "7": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "8": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "9": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "10": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "11": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "12": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "13": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "14": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "15": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "16": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "17": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "18": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "19": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "20": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "21": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "22": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "23": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "24": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "25": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "26": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "27": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "28": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "29": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "30": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "31": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "32": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "33": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "34": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "35": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "36": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "37": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "38": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "39": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+    "40": "f08b88d5-d02f-46b2-a2d0-4958bf23d313"
+  },
+  "references": [
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 1,
+      "chunk_id": "f6301f02-555e-4fe4-8a6a-a011c1c4b5c9",
+      "cited_text": "Article metrics View details Abstract Introduction: Allostatic load (AL) is a composite score of progressive physiological dysregulations in response to long-term exposure to everyday stress. Despite growing interest, limited research has focused on links with cerebral and cognitive aspects of aging and with markers sensitive to Alzheimer's disease (AD) in a healthy elderly population and with a multimodal approach. Methods: At baseline, 111 older adults (without cognitive impairment) from the Age-Well trial completed blood and anthropometric markers collection, cognitive assessments and multimodal neuroimaging within 3 months."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 2,
+      "chunk_id": "8b4d6169-27c7-45f9-b22b-7d36a7ec2307",
+      "cited_text": "Results: AL was negatively associated with gray matter volume and white matter integrity within frontal and temporal regions and poorer attentional performance. Discussion: AL is linked to structural brain integrity in aging- and stress-sensitive regions but not with AD-related markers ( β -amyloid load) and only in two AD-sensitive brain regions in older adults. These results highlight the potential interest of AL as a sensitive index of stress-induced brain aging. 1 Introduction The concept of Allostatic load (AL), initially proposed by McEwen and Stellar (1993) , refers to the cumulative dysregulation across multiple physiological systems in response to long-term exposure to everyday stress or stress-related wear and tear on the body and brain ( Seeman et al., 1997 ; Juster et al., 2010 ; McEwen, 1998 ). AL is a widely adopted model that captures the body's adaptive response to stress, initiated by primary mediators such as stress hormones (from the neuroendocrine system) and cytokines (from the immune system). These mediators trigger cardiovascular, metabolic and second-order inflammatory changes aimed at maintaining stability, and referred as secondary outcomes ( McEwen, 1998 ). While physiological systems are typically adaptive and resilient to short-term stress, chronic exposure to fluctuating responses due to repeated or prolonged stress can be deleterious, leading to physiological dysfunction and the development of stress-related diseases ( Juster et al., 2010 ; McEwen, 1998 ). Numerous studies have expanded and refined the operationalization of AL, resulting in a composite score that encompasses the key physiological systems most affected by stress. Additionally, various computation methods for calculating AL have been developed, including count-based high-risk quartiles or z-score-based approaches ( Carbone et al., 2022 ; Guidi et al., 2021 ; McLoughlin et al., 2020 )."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 3,
+      "chunk_id": "25e4ac71-48f0-4063-bdb9-866887401ae4",
+      "cited_text": "C P Cassandre Palix 1 L C Léa Chauveau 1 F F Francesca Felisatti 1 A C Anne Chocat 1 L C Laurent Coulbault 1,2 O H Oriane Hébert 1 F M Florence Mézenge 1 B L Brigitte Landeau 1 S H Sacha Haudry 1 S F Séverine Fauvel 1 F C Fabienne Collette 3 O K Olga Klimecki 4 N L Natalie L. Marchant 5 V D Vincent De La Sayette 6 D V Denis Vivien 1,7 G C Gaël Chételat 1 G P Géraldine Poisnel 1 * +9 more T M the Medit-Ageing Research Group Normandie University, UNICAEN, INSERM, U1237, PhIND \"Physiopathology and Imaging of Neurological Disorders\", NeuroPresage Team, Cyceron, Caen, France Department of Biochemistry, Caen Normandy Hospital (CHU de Caen), Caen, France GIGA-CRC In Vivo Imaging and Psychology, Cognitive Neuroscience Research Unit, Liège University, Liège, Belgium Deutsches Zentrum für Neurodegenerative Erkrankungen, DZNE, German Center for Neurodegenerative Disease, Dresden, Germany Division of Psychiatry, University College London, London, United Kingdom Department of Neurology, CHU de Caen, Caen, France Department of Clinical Research, CHU de Caen, Caen, France See more"
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 4,
+      "chunk_id": "75702a46-d73e-4e76-a2e7-ec0d7838991f",
+      "cited_text": "Palix C, Chauveau L, Felisatti F, Chocat A, Coulbault L, Hébert O, Mézenge F, Landeau B, Haudry S, Fauvel S, Collette F, Klimecki O, Marchant NL, De La Sayette V, Vivien D, Chételat G, Poisnel G and the Medit-Ageing Research Group (2025) Allostatic load, a measure of cumulative physiological stress, impairs brain structure but not β-accumulation in older adults: an exploratory study. Front. Aging Neurosci. 17:1508677. doi: 10.3389/fnagi.2025.1508677 Copy citation Export citation file BibTex EndNote Reference Manager Simple Text file Facebook X LinkedIn [](mailto:?subject=Interesting science article: Allostatic load, a measure of cumulative physiological stress, impairs brain structure but not β-accumulation in older adults: an exploratory study&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"Allostatic load, a measure of cumulative physiological stress, impairs brain structure but not β-accumulation in older adults: an exploratory study\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2025.1508677/full)[Email](mailto:?subject=Interesting science article: Allostatic load, a measure of cumulative physiological stress, impairs brain structure but not β-accumulation in older adults: an exploratory study&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"Allostatic load, a measure of cumulative physiological stress, impairs brain structure but not β-accumulation in older adults: an exploratory study\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2025.1508677/full) WeChat Data Sheet 1.docx Guidelines Author guidelines Services for authors Policies and publication ethics Editor guidelines Fee policy Explore Articles Research Topics Journals How we publish Outreach Frontiers Forum Frontiers Policy Labs Frontiers for Young Minds Frontiers Planet Prize Connect Help center Emails and alerts Contact us Submit Career opportunities"
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 5,
+      "chunk_id": "a96322aa-4d85-444c-8b4b-60b4ec1ad244",
+      "cited_text": "Submit your research Search Login ORIGINAL RESEARCH article Front. Aging Neurosci., 30 March 2025 Sec. Alzheimer's Disease and Related Dementias Volume 17 - 2025 | https://doi.org/10.3389/fnagi.2025.1508677 ORIGINAL RESEARCH article Front. Aging Neurosci., 30 March 2025 Sec. Alzheimer's Disease and Related Dementias Volume 17 - 2025 | https://doi.org/10.3389/fnagi.2025.1508677 Allostatic load, a measure of cumulative physiological stress, impairs brain structure but not β -accumulation in older adults: an exploratory study"
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 6,
+      "chunk_id": "4ee46f2f-7ead-4a15-bb0a-71b15216063a",
+      "cited_text": "Summary Keywords allostatic load, aging, Alzheimer's disease, neuroimaging, cognition, stress, brain, amyloid Citation Palix C, Chauveau L, Felisatti F, Chocat A, Coulbault L, Hébert O, Mézenge F, Landeau B, Haudry S, Fauvel S, Collette F, Klimecki O, Marchant NL, De La Sayette V, Vivien D, Chételat G, Poisnel G and the Medit-Ageing Research Group (2025) Allostatic load, a measure of cumulative physiological stress, impairs brain structure but not β -accumulation in older adults: an exploratory study. Front. Aging Neurosci. 17:1508677. doi: 10.3389/fnagi.2025.1508677"
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 7,
+      "chunk_id": "d1fe0233-add0-48f1-a5ad-b65ad7a183c5",
+      "cited_text": "Despite the brain's central role in the stress response and the well-documented impact of chronic stress on brain health, research on the effects of AL remains limited. Moreover, findings are inconsistent, with highly variable and often unreliable methods used to measure AL. Further studies are needed to improve our understanding of the relationship between AL and the cerebral and cognitive aspects of aging, as well as with the early manifestations of AD reflected by AD biomarkers. To meet this need, we assessed, in a cross-sectional study, the links between AL, calculated using a reliable method including 18 biomarkers, and a wide array of complementary neuroimaging and cognitive function measures, in the same population of well-selected healthy older adults. We hypothesized that higher AL scores would be associated with (i) poorer brain integrity specifically in stress-sensitive brain regions, (ii) the presence of AD biomarkers, (iii) and lower cognitive functioning."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 8,
+      "chunk_id": "9209a7e8-e252-4381-ac6f-fdf0baa087f7",
+      "cited_text": "2 Materials and methods 2.1 Participants We included 111 older adults from the baseline visit of the Age-Well randomized clinical trial of the Medit-Ageing European Project (NCT02977819) ( Poisnel et al., 2018 ) (flow diagram in Figure 1 ), sponsored by the French National Institute of Health and Medical Research (INSERM). Participants were recruited from the general population from November 2016 until March 2018. They were all native French speakers, aged over 65 years, educated for at least 7 years and cognitively unimpaired, having performed within the normal range for age and educational level on standardized cognitive tests [Global Cognitive Functioning: Mini-Mental State Examination (MMSE) ( Folstein et al., 1975 ); Executive Functions: Modified Card Sorting Test ( Godefroy O et le GRoupe de Réflexion sur l'Evaluation des Fonctions EXécutives, 2008 ); Verbal Episodic Memory: RL-RI16 test ( Van der Linden et al., 2004 ); Depressive State: Montgomery and Asberg Depression Rating Scale ( Montgomery and Asberg, 1979 ); English Proficiency: Test of Written and Oral Comprehension]. The main exclusion criteria were evidence of major neurological or psychiatric disorders (including an addiction to alcohol or drugs), history of cerebrovascular disease, chronic disease or acute unstable illness (respiratory, cardiovascular, digestive, renal, metabolic, hematologic, endocrine or infectious) and current medication that may interfere with cognitive functioning (psychotropic, antihistaminic with anticholinergic action, anti-Parkinson's, benzodiazepines, steroidal anti-inflammatory long-term treatment, antiepileptic or analgesic drugs) ( Poisnel et al., 2018 ). The full inclusion and exclusion criteria, for the Age-Well trial and the analyses, are detailed in the Supplementary Methods 4 . Participants meeting inclusion criteria underwent a detailed cognitive and psychologic assessment and blood tests, structural MRI, 18 F-fluorodesoxyglucose (FDG)- and AV45-PET scans within a maximum of 3 months. Baseline data were collected from November 2016 until April 2018. All participants gave their written informed consent to participate in the study. The Age-Well randomized clinical trial was approved by the ethics committee (Comité de Protection des Personnes Nord-Ouest III, Caen, France; trial registration number: EudraCT: 2016–002441-36; IDRCB: 2016-A01767-44; ClinicalTrials.gov Identifier: NCT02977819). Participant characteristics are presented in Table 1 ."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 9,
+      "chunk_id": "a0c1f975-2daa-4afa-8792-e17d331dda2e",
+      "cited_text": "Figure 1 Flow diagram of the inclusion process. DHEA, dehydroepiandrosterone; DKI, Diffusion Kurtosis imaging; FDG, 18F-fluorodeoxyglucose; MRI, magnetic resonance imaging; PET, positron emission tomography. Table 1 <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Characteristics",
+            "Mean (SD)",
+            "Range"
+          ],
+          [
+            "N",
+            "111",
+            ""
+          ],
+          [
+            "Age, years",
+            "68.88 (3.82)",
+            "65–83"
+          ],
+          [
+            "Female, no. (%)",
+            "70 (63%)",
+            ""
+          ],
+          [
+            "Education, years",
+            "13.23 (3.19)",
+            "7–22"
+          ],
+          [
+            "Global",
+            "1.2 (0.13)",
+            "0.97–1.70"
+          ],
+          [
+            "β",
+            "41 (37%)",
+            ""
+          ],
+          [
+            "Current smoking status no. (%)",
+            "6 (5%)",
+            ""
+          ],
+          [
+            "Current medication use no. (%)",
+            "51 (46%)",
+            ""
+          ],
+          [
+            "Antihypertensive treatment no. (%)",
+            "39 (35%)",
+            ""
+          ],
+          [
+            "Cardiovascular treatment no. (%)",
+            "42 (38%)",
+            ""
+          ],
+          [
+            "Antidiabetic treatment no. (%)",
+            "2 (2%)",
+            ""
+          ],
+          [
+            "Hypoglycemic treatment no. (%)",
+            "2 (2%)",
+            ""
+          ],
+          [
+            "Hypocholesterolemic treatment no. (%)",
+            "19 (17%)",
+            ""
+          ],
+          [
+            "Anti-inflammatory treatment no. (%)",
+            "2 (2%)",
+            ""
+          ],
+          [
+            "Allostatic load",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 10,
+      "chunk_id": "b47f8635-f2c9-4c44-8e61-8cceabfc4005",
+      "cited_text": "4 Discussion The main goal of the present study was to provide a comprehensive overview of the associations between AL and brain integrity in older adults. Our results showed that AL was negatively associated with GM volume and WM integrity in frontal and temporal regions but not with functional integrity (brain metabolism and perfusion), β -amyloid deposition, or WM hyperintensities. Interestingly, higher AL was also associated with poorer selective attentional performance. We found that AL was higher in men than in women and in participants with lower education, which is consistent with most previous studies ( Juster et al., 2016 ; Kerr et al., 2020 ; Langellier et al., 2021 ; Tampubolon and Maharani, 2018 ; Upchurch et al., 2015 ). In contrast, we found no association between AL and age. This contrasts with previous studies that reported that AL increases with age ( Guidi et al., 2021 ; Moore et al., 2021 ). This discrepancy likely reflects the fact that our population had a limited age range (65–85 years) compared to previous studies (i.e., 18–80 years) ( Guidi et al., 2021 ; Langellier et al., 2021 ; Moore et al., 2021 ; Tampubolon and Maharani, 2018 ; Upchurch et al., 2015 )."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 11,
+      "chunk_id": "d179d35d-052a-489b-9b11-68ad47124b97",
+      "cited_text": "Participant characteristics. BMI, body mass index; WHR, waist-hip-ratio; SBP and DBP, systolic and diastolic blood pressure; RMSSD, root mean square of successive differences between normal heartbeats; SDNN, standard deviation of the average heart beat-to-beat intervals; HDL and LDL, high and low density lipoprotein; hsCRP, high sensibility C-reactive protein; IL-6, interleukin-6; DHEA-S, dehydroepiandrosterone sulfate; SUVR, standard uptake value ratio; PACC-5, Preclinical Alzheimer's Cognitive Composite 5. a β -amyloid status no. (%) refers to the proportion of participants whose neocortical β -amyloid deposition fell above the threshold for β -amyloid positivity. This threshold corresponded to the 99.9th percentile of the neocortical standard uptake value ratio distribution among 45 healthy young individuals younger than 40 years (see details in André et al., 2020 )."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 12,
+      "chunk_id": "f550d67d-71f9-4749-9aec-bdd5170553d5",
+      "cited_text": "<cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Neuroendocrine category",
+            "",
+            ""
+          ],
+          [
+            "DHEA-S, μmol/L",
+            "2.55 (1.65)",
+            "0.20–8.70"
+          ],
+          [
+            "Cortisol, nmol/L",
+            "439.19 (99.79)",
+            "233–736"
+          ],
+          [
+            "Epinephrin, μg/L",
+            "0.04 (0.03)",
+            "0.01–0.16"
+          ],
+          [
+            "Norepinephrin, μg/L",
+            "0.59 (0.22)",
+            "0.22–1.24"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 13,
+      "chunk_id": "78d94870-3199-4c31-ae07-a7fee54b7b86",
+      "cited_text": "2.2 Allostatic load AL was calculated using 18 different biomarkers associated with neuroendocrine, immune, metabolic, cardiorespiratory and anthropometric categories. Neuroendocrine biomarkers included (1) integrated measures of HPA axis functioning: serum cortisol and dehydroepiandrosterone sulfate (DHEA-S) levels, and (2) measures of sympathetic nervous system activity: plasma epinephrine and norepinephrine levels. Immune biomarkers included systemic markers of inflammation: plasma interleukine-6 and high-sensitivity C-reactive protein. Metabolic biomarkers included (1) plasma insulin, a measure of glucose metabolism regulation, (2) serum triglycerides, high-density lipoprotein (HDL) and low-density lipoprotein (LDL) cholesterol levels, to assess lipid metabolism, and (3) serum creatinine, a measure of kidney function, muscle and protein metabolism. Cardiovascular and respiratory biomarkers included (1) systolic, diastolic blood pressure and pulse pressure, to assess cardiovascular functioning and (2) two electrocardiogram measures, a standard deviation of the average heart beat-to-beat intervals (SDNN), and root mean square of successive differences between normal heartbeats (RMSSD), to assess resting heart rate variability and parasympathetic nervous system functioning. Anthropometric biomarkers included (1) waist-to-hip ratio, a measure of adipose tissue deposition and (2) body mass index, a measure of body fat. We selected the biomarkers to include in the AL measure based on the review by Kallen et al. (2021) , which provides a comprehensive analysis of AL biomarkers, emphasizing those with significant variability and relevance in aging populations and offering a valuable framework for assessing cumulative physiological stress and supporting healthy aging interventions ( Kallen et al., 2021 and Supplementary Methods 1 for detailed biological measures)."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 14,
+      "chunk_id": "0eef2085-6906-4389-b9bc-14e4ba6d81ec",
+      "cited_text": "<cited_table> <cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Anthropometric category",
+            "",
+            ""
+          ],
+          [
+            "BMI, kg/m",
+            "26.34 (4.41)",
+            "18.39–44.18"
+          ],
+          [
+            "WHR, cm/cm",
+            "0.91 (4.08)",
+            "0.71–1.15"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 15,
+      "chunk_id": "56479b10-7eff-4282-830c-00197c6f6d0f",
+      "cited_text": "To ensure the robustness of our analyses, we assessed the skewness of all biomarkers and applied appropriate transformations, such as log transformations, to those with significantly non-normal distributions. Outliers were identified using the Grubbs test and their impact was evaluated by conducting analyses both with and without these values. As no significant impact on the results was observed, outliers were retained to preserve sample size. Each of the five categories (i.e., neuroendocrine, immune, metabolic, cardiorespiratory, and anthropometric) was z-transformed and averaged. Before averaging, z-scores derived from HDL, DHEA-S, SDNN and RMSSD were reversed so that increasing values always indicated poorer health. AL was calculated as the z-score of the average of the 5 categories. This scoring allowed us to create an AL score that retained the continuous properties of each physiological variable ( McLoughlin et al., 2020 ; Narbutas et al., 2019 ). Higher values of AL indicate higher multi-system physiological dysregulation."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 16,
+      "chunk_id": "74873f91-2261-4cb8-b6d6-f5528ce9d884",
+      "cited_text": "2.3 Neuroimaging procedure Participants underwent a structural T1, FLAIR and Diffusion Kurtosis imaging (DKI) MRI, as well as 18F-fluorodeoxyglucose (FDG)- and AV45-PET scans, to measure GM volume, WM hyperintensities and integrity [i.e., mean diffusivity (MD) and fractional anisotropy (FA)], brain glucose metabolism, brain perfusion and β -amyloid burden. All examinations were performed at the Cyceron Center (Caen, France). Details of MRI and PET images acquisition and processing are available in previous publications ( Ourry et al., 2021 ; Tomadesso et al., 2018 ) and are described in Supplementary Methods 2 . Briefly, T1-weighted images were processed in SPM12. FLAIR images were segmented by the lesion prediction algorithm LPA ( Schmidt, 2016 ) in SPM12 and corrected using a specific corticospinal tract mask described elsewhere ( Garnier-Crussard et al., 2020 ). DKI images were processed using MRI data for spatial normalization and diffusional kurtosis estimator software for extraction. FDG- and AV45- PET images were processed using MRI data for spatial normalization. The images resulting from the preprocessing, described in Supplementary Methods 2 , were used to extract global neuroimaging values and were then smoothed for the voxel-wise analyses. Average global neuroimaging values were obtained using a binary mask of GM for preprocessed MRI and PET images and of WM for preprocessed DKI images."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 17,
+      "chunk_id": "8515a442-7cd6-4392-b80a-8a1b95d19b33",
+      "cited_text": "To assess whether there was a specific association between AL and (1) each neuroimaging modality, as well as (2) cognitive scores, multilinear regressions were performed using each global neuroimaging value or cognitive scores as a dependent variable, AL as an independent variable and demographics (i.e., age, sex, education) and smoking status and current medication use as covariates. Finally, when a significant link was found between AL and the global value for a specific neuroimaging modality, the corresponding analysis was repeated voxelwise using SPM12, controlling for the same covariates, to further assess the regional specificity of the association. Voxelwise analyses were considered significant at a voxel-level threshold of p < 0.001 and a cluster-level threshold of p < 0.05, corrected for familywise errors (FWE)."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 18,
+      "chunk_id": "806f33b2-d06c-4abb-963a-e69e0634b906",
+      "cited_text": "Table 2 Allostatic load (unstandardized β , [95% CI], p -value) <cited_table>",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Global neuroimaging values",
+            ""
+          ],
+          [
+            "Gray matter volume",
+            "β, −0.009 [95% CI, −1.69e"
+          ],
+          [
+            "Gray matter glucose metabolism",
+            "β"
+          ],
+          [
+            "Gray matter brain perfusion",
+            "β"
+          ],
+          [
+            "β",
+            "β"
+          ],
+          [
+            "White matter hyperintensities",
+            "β"
+          ],
+          [
+            "White matter MD",
+            "β"
+          ],
+          [
+            "White matter FA",
+            "β"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 19,
+      "chunk_id": "6d520a06-80a8-4d34-a91d-01c87f0ae37f",
+      "cited_text": "Multiple linear regressions between AL and global neuroimaging values adjusted for age, sex, education, smoking status and current medication use. FA, fractional anisotropy; MD, mean diffusivity. 1 In a mask of total GM including voxels with a GM probability > 60% and excluding the cerebellum; 2 In a mask of total WM including voxels with a WM probability > 60% and excluding the cerebellum. Bonferroni correction was applied to control for multiple comparisons so that a threshold of p < 0.00714 (0.05/7) was required for results to be considered significant (in bold)."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 20,
+      "chunk_id": "744032d3-018e-4265-b640-57978d248f3c",
+      "cited_text": "3.2 Associations between AL and brain integrity The results of the multiple linear regressions between AL and global neuroimaging values are presented in Table 2 . No association was found between brain glucose metabolism, brain perfusion, β -amyloid deposition, or WM hyperintensities and AL. Negative associations were found between AL and both GM volume and WM FA. WM MD was positively associated with AL. Only the association between AL and GM volume survived the Bonferroni correction ( p = 0.00714; 0.05/7)."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 21,
+      "chunk_id": "8f85cd08-7bcc-4121-bb7e-02c7ddaa44e9",
+      "cited_text": "Voxelwise analyses were conducted to assess the regional specificity of the relationships between AL and GM volume, WM MD and WM FA. The results are presented in Figure 2 . A negative association was observed between AL and GM volumes in the prefrontal and orbitofrontal cortex, parahippocampal cortex, hypothalamus, mammillary bodies, temporal and insular cortex, as well as the basal ganglia (specifically the caudate and putamen nuclei). In terms of WM integrity, AL was positively associated with the corona radiata, corpus callosum, longitudinal fasciculus, and thalamic radiation. Lastly, a negative association between AL and WM FA was identified exclusively in the corpus callosum."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 22,
+      "chunk_id": "9ef214b5-296d-4225-91e0-9cfb636dd040",
+      "cited_text": "Figure 2 Results of the voxelwise correlation analyses illustrating the regional associations with AL. Results of the voxelwise analyses exhibit an association between higher AL and lower gray matter (GM) volume (A) , higher white matter mean diffusivity (MD) (B) , and lower white matter fractional anisotropy (FA) (C) , using magnetic resonance imaging (MRI) in older adults. Analyses were adjusted for age, sex, education, smoking status, and current medication use. Results were obtained at a p < 0.001 (uncorrected) threshold, and only clusters surviving a familywise error–cluster-level correction are reported. (1) Hypothalamus (x = 88, y = 123, z = 60); (2) Orbitofrontal and prefrontal cortex (x = 88, y = 173, z = 61); (3) Basal ganglia (a. Caudate (x = 82, y = 141, z = 76); b. Putamen (x = 196, y = 236, z = 132)); (4) Temporal gyrus (a. (x = 55, y = 141, z = 32); b. (x = 41, y = 141, z = 53)); (5) Insular gyrus (x = 258, y = 236, z = 121); (6) Parahippocampal gyrus (x = 113, y = 196, z = 82); (7) Corona radiata (a. (x = 198, y = 137, z = 207); b. (x = 198, y = 211, z = 218); c. (x = 198, y = 239, z = 174)); (8) Corpus callosum ((MD) (x = 137, y = 169, z = 193); (FA) (x = 186, y = 274, z = 175)); (9) Thalamic radiation (x = 137, y = 201, z = 127); (10) Longitudinal fasciculus (x = 208, y = 201, z = 205). Areas in yellow and red indicate regions negatively associated with AL, while areas in green indicate regions positively associated with AL."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 23,
+      "chunk_id": "4427f3a5-6c4b-46de-bea3-57fd55b5566b",
+      "cited_text": "Our results highlighted a significant link between elevated AL and lower GM volume and WM integrity. Only three previous studies investigated the relationship between AL and brain structure in older adults, and results were heterogeneous. One study did not find a link with GM volume ( Booth et al., 2015 ) whereas the other two found a negative association with GM volume ( Ritchie et al., 2017 ; Zsoldos et al., 2018 ) but among these two studies, only one found a link with WM integrity ( Ritchie et al., 2017 ). These heterogeneous results may be explained by methodological differences as these previous studies only included 10 or fewer biomarkers in the AL score and did not use stress-related markers ( Supplementary Table 1 for detailed differences). In the present study, with an AL score including 18 biomarkers relevant in aging population and including stress-related markers ( Kallen et al., 2021 ), we showed a link between AL and brain structural integrity. In addition, we found that AL was mainly associated with GM volume in the insular cortex, frontal regions (prefrontal cortex and orbitofrontal regions), basal ganglia (caudate and putamen nuclei) and lateral and medial temporal regions (parahippocampal cortex, superior and inferior temporal cortex) and WM integrity in the corpus callosum, corona radiata, thalamic radiation and longitudinal fasciculus. Some of these regions were also found in previous studies - including the insular cortex, superior temporal gyrus and temporal gyrus ( Zsoldos et al., 2018 ). In contrast, no previous study found a link between AL and frontal regions, basal ganglia and WM microstructures. Interestingly, we found that higher AL was related to lower GM volume in prefrontal cortex and hypothalamus, two stress-sensitive brain regions, but not in hippocampus or amygdala. This fronto-temporal pattern of atrophy and the WM microstructures associated with AL encompass brain regions that are sensitive to both normal aging ( Bendlin et al., 2010 ; Fjell et al., 2014 ), and chronic stress ( Arnsten, 2000 ; Arnsten et al., 2015 ; Saeedi and Rashidy-Pour, 2021 ; Stomby et al., 2016 ). These findings reinforce the notion that AL may serve as a marker of stress-related brain aging."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 24,
+      "chunk_id": "202f2e2d-6988-4fbc-b058-0d41e80d591c",
+      "cited_text": "2.4 Neuropsychological examination From an extensive battery of cognitive tests, composite scores for the following domains were created: global cognition (Preclinical Alzheimer's Cognitive Composite 5, PACC5) with Mattis Dementia Rating Scale-2 (Global score), Long-term free recall from the California Verbal Learning Test, second edition (CVLT-II), Digit Symbol Substitution Test from the WAIS IV (Raw note), Long-term free recall from the Logical Memory Test (Story B) from the WMS IV, Category Fluency (number of correct Animals recalled in 2 min); processing speed composite score with TMT A (time to perform the Trail Making Test part A), Stroop Test, reading time (time to complete the word card, reading condition), Stroop Test, naming time (time to complete the color card, naming condition); selective attention composite score with Digit Symbol Substitution Test from the WAIS IV (Raw note), Number of correct items at the D2-R Test, Percentage of errors at the D2-R Test; executive functions composite score with Digit Span Backward from the WAIS IV (Raw note), TMT B (time to perform the Trail Making Test part B), Stroop Test, interference index (time difference between the interference and naming conditions), Verbal Fluency (number of correct P-words recalled in 2 min) and episodic memory composite score with the sum of trials 1–5 from CVLT-II, Short-term free recall from CVLT-II, Long-term free recall from CVLT-II, Short-term recall from Logical Memory (Story B), WMS IV, Long-term recall from the Logical Memory (Story B), WMS IV ( Supplementary Methods 3 )."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 25,
+      "chunk_id": "f4f9e9c5-3a25-46cd-842c-80c4bca18ed3",
+      "cited_text": "Table 3 Allostatic load (unstandardized β , [95% CI], p- value) <cited_table> Multiple linear regressions between AL and cognitive composite scores adjusted for age, sex, education, smoking status, and current medication use.",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Cognitive composite scores",
+            ""
+          ],
+          [
+            "PACC-5",
+            "β"
+          ],
+          [
+            "Processing speed",
+            "β"
+          ],
+          [
+            "Selective attention",
+            "β, 0.222 [95% CI, 0.16; 0.69], p = 0.002"
+          ],
+          [
+            "Executive functions",
+            "β"
+          ],
+          [
+            "Episodic memory",
+            "β"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 26,
+      "chunk_id": "4e70d1dc-50f5-408c-813d-12920d53731f",
+      "cited_text": "PACC-5, Preclinical Alzheimer's Cognitive Composite 5. Bonferroni correction was applied to control for multiple comparisons so that a threshold of p < 0.01 (0.05/5) was required for results to be considered significant (in bold). 3.4 Complementary analyses In order to identify whether and which specific categories of AL were more strongly associated with brain and cognitive measures, we reran our analyses for each category separately (i.e., neuroendocrine, immune, metabolic, cardiorespiratory and anthropometric categories)."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 27,
+      "chunk_id": "ca4d546b-52c9-48bb-8674-5e9825e3bee1",
+      "cited_text": "3.3 Associations between AL and cognitive functioning A positive relationship was found between AL and the selective attention composite score, indicating that a higher AL score was associated with poorer attentional performance (since a higher selective attention composite score reflects lower attentional performance). This latter survived the Bonferroni correction for multiple comparisons. No association was found between global cognition, processing speed, executive functions or episodic memory composite scores and AL. Associations between AL and cognitive composites are presented in Table 3 ."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 28,
+      "chunk_id": "bcd7832b-0828-4e31-9969-93275818b173",
+      "cited_text": "Results were considered significant at a p < 0.05 threshold, then Bonferroni correction was applied to control for multiple comparisons so that results surviving a p ≤ (0.05/number of comparisons) were indicated. 3 Results 3.1 Effect of demographics on AL A negative association was found between education level and AL such as higher education was related to lower AL (Pearson r = −0.208 [95% CI, −0.127; −0.004]; p = 0.036). No association was found between age and AL (Pearson r = −0.016 [95% CI, −0.057–0.049]; p = 0.874). Finally, AL was higher in men than in women ( p = 0.007; partial η 2 = 0.068; power = 0.793)."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 29,
+      "chunk_id": "167dcc80-5f6a-4694-98de-19dece507009",
+      "cited_text": "The associations between global neuroimaging measures, cognitive composite scores, and each AL category are presented in the Supplementary Tables 2, 3 . In the adjusted model, no associations were found between the neuroendocrine, immune, metabolic, or cardiorespiratory categories and global neuroimaging values. However, the anthropometric category was negatively associated with GM volume and positively associated with WM MD, though not with other global neuroimaging measures ( Supplementary Table 2 )."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 30,
+      "chunk_id": "2eb146eb-3140-422b-bfa8-19f02fe92f1b",
+      "cited_text": "In terms of cognition, no associations were observed between the neuroendocrine, metabolic, or anthropometric categories and cognitive composite scores in the adjusted model. The immune category, however, was negatively associated with the executive function composite score, but no associations were found with the other cognitive composite scores ( Supplementary Table 3 ). Additionally, to better understand the potential influence of primary mediators (i.e., neuroendocrine and immune categories) on other physiological systems (metabolic, cardiorespiratory and anthropometric categories), associations between primary mediators and other AL categories were performed. The immune category, however, was negatively associated with the metabolic category, but no associations were found with the other categories (surviving the Bonferroni correction). Results are presented in Supplementary Table 4 ."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 31,
+      "chunk_id": "088b31fe-6bd9-4ae9-a9d9-ee752e6e5b2a",
+      "cited_text": "Furthermore, our complementary analyses to explore the relationships between separate AL categories and the outcome variables, showed that the anthropometric category was significantly associated with brain structural integrity (i.e., GM volume and WM MD) and that the immune category was associated with executive functions. Overall, we did not find significant associations between primary mediators and the other AL categories, except for a link between the neuroendocrine and metabolic categories. While our findings do not fully confirm the theoretical sequence connecting primary stress mediators (neuroendocrine and immune markers) to secondary outcomes (such as metabolic, cardiorespiratory, and anthropometric markers), they do partially align with this framework ( Juster and Misiak, 2023 ). Additionally, our results suggest that the associations found here are not solely driven by primary mediators, highlighting a complex interplay among physiological systems. This reinforces the value of integrating multiple biomarkers into an index to better capture the relationship with stress-related changes in brain function and cognition."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 32,
+      "chunk_id": "2532a342-d795-4882-95ba-595f8f44e143",
+      "cited_text": "Growing evidence suggests that AL increases with age and is associated with poorer health outcomes ( Read and Grundy, 2014 ; Seplaki et al., 2005 ). In later life, higher AL has been found to predict cardiovascular disease and is linked to earlier mortality ( Booth et al., 2015 ; Seeman et al., 1997 , 2001 ; Seplaki et al., 2005 ), as well as the development or worsening of various stress-related conditions ( Guidi et al., 2021 ). Moreover, it has been proposed that the disruption of whole-body homeostasis and the resulting allostatic overload may progressively contribute to the development of Alzheimer's disease (AD) ( De Felice et al., 2022 ; Matos and De Souza-Talarico, 2019 ). However, the neurobiological mechanisms underlying this link remain unclear. To date, no study has examined the relationship between AL and brain structure, function, or β -amyloid deposition in healthy adults—key neuroimaging markers of aging and AD. Therefore, our aim was to further investigate the association of AL with cerebral β -amyloid deposition, as well as brain structure and function, to identify which brain regions—whether AD-sensitive or age-sensitive—are particularly vulnerable to elevated AL in older adults."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 33,
+      "chunk_id": "7cc96c82-95f6-445a-98fc-1bce0f2e18e2",
+      "cited_text": "The brain's central role as both a target of stress and a regulator of the body's responses to stressors is evident in the long-term effects of physiological mediators involved in the stress response ( Booth et al., 2015 ; McEwen and Gianaros, 2010 ). Brain regions including the hippocampus, amygdala, hypothalamus and prefrontal cortex undergo stress-induced structural remodeling, which alters behavioral and physiological responses ( Arnsten, 2015 ; Arnsten et al., 2015 ; Marin et al., 2011 ; McEwen, 2007 ). High AL might be associated with various neurostructural and neurofunctional alterations in different populations (e.g., non-clinical, schizophrenia, overweight) ( Lenart-Bugla et al., 2022 ). Few studies have explored the relationship between AL and stress-sensitive brain regions and the findings across studies have been mixed and sometimes contradictory. While one study found a positive association with hippocampal volume ( Booth et al., 2015 ), another reported no significant relationship with hippocampal or prefrontal cortex volumes ( Zsoldos et al., 2018 ). Higher AL was associated with lower gray matter (GM) volume in some studies ( Ritchie et al., 2017 ; Zsoldos et al., 2018 ), but not in others ( Booth et al., 2015 ), and with lower white matter (WM) volume ( Booth et al., 2015 ; Ritchie et al., 2017 ). Additionally, while Ritchie et al. (2017) observed impaired WM integrity with higher AL, Zsoldos et al. (2018) found no such association. These discrepancies likely stem from significant heterogeneity across studies, including variations in the calculation of AL (e.g., differing numbers of biomarkers, ranging from 9 to 20, or the use of high-risk percentile vs. z-score methods) and the specific brain imaging parameters evaluated ( Supplementary Table 1 ). Although stress is acknowledged as a contributor to brain aging, its exact impact on brain health remains uncertain, underscoring the need for further research."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 34,
+      "chunk_id": "77c897b2-741b-4961-ab7a-0c9b646bacd8",
+      "cited_text": "To our knowledge, our study is the first to investigate the association between AL and functional (i.e., glucose metabolism and perfusion), or molecular (i.e., β -amyloid accumulation) neuroimaging markers. We found that glucose metabolism and perfusion, WM hyperintensities and β -amyloid accumulation were not associated with AL in healthy older adults. While AL is not associated with AD-related neuroimaging markers, such as β -amyloid accumulation, two brain regions sensitive to AD—specifically the inferior temporal cortex and parahippocampus—were found to be related to AL. Although chronic stress and dysfunctions of the stress system have been previously related to the pathophysiology of AD and have been associated with increased risk of AD ( Ennis et al., 2017 ; Prenderville et al., 2015 ; Saeedi and Rashidy-Pour, 2021 ), we did not clearly find this relationship in our population at an asymptomatic stage. Further investigation involving patients along the AD clinical continuum—from subjective cognitive decline to mild cognitive impairment and AD—would provide valuable insights into the potential role of AL in dementia."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 35,
+      "chunk_id": "88cd2beb-dd95-41da-a97f-cef99e366f8c",
+      "cited_text": "Beyond the link with brain integrity, investigating the impact of elevated AL on cognitive abilities is particularly relevant in aging and stress-related impact on brain health. Indeed, much research has explored the association between chronic stress and the decline of specific cognitive functions, such as working and episodic memory, executive control, processing speed, and attention ( Marin et al., 2011 ; Girotti et al., 2024 ). Chronic stress may disrupt attentional processes, which are integral to many other cognitive functions, thereby amplifying its broader impact on cognition ( Liu et al., 2020 ). More specifically, a chronic exposure to stress hormones such as cortisol has been associated with impaired cognitive performance, particularly on hippocampal-dependent memory tasks ( Marin et al., 2011 ; Seeman, 1997 ). Several studies have investigated the association between AL and cognition in older adults ( Booth et al., 2015 ; Juster et al., 2010 ; Karlamangla et al., 2002 ; Narbutas et al., 2019 , 2021 ; Seeman et al., 2001 ) and highlighted that higher AL was related to lower global cognition and executive functions, but not working and episodic memory in healthy younger and older adults ( D'Amico et al., 2020 )."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 36,
+      "chunk_id": "175e9e1f-d49a-43a4-9fe0-3843308bffdc",
+      "cited_text": "We did not find an association between AL and global cognition, executive functions, or processing speed and episodic memory, counter to the findings synthesized in a meta-analysis ( D'Amico et al., 2020 ). This may be explained by the relatively small sample size (i.e., 111 individuals) and age-range of our population (i.e., 65–85 years) compared to studies examined in the meta-analysis (i.e., each study included more than 600 individuals aged 20–74 years or above 50 years only) ( D'Amico et al., 2020 ). However, to the best of our knowledge, our results provide clear evidence that, in older adults, higher AL is associated with reduced selective attentional capacity. This is particularly relevant considering that various aspects of attention, along with other cognitive functions, have been shown to decline with aging ( Commodari and Guarnera, 2008 ; McAvinue et al., 2012 )."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 37,
+      "chunk_id": "432bd711-96ca-45e4-b6eb-aeb8f6ec379f",
+      "cited_text": "Although a substantial body of research has demonstrated associations between individual AL components—such as cortisol ( Lupien et al., 2009 ; Sapolsky et al., 2000 ), heart rate variability ( Mather and Thayer, 2018 ), glycaemia ( Palix et al., 2022 ) and waist-to-hip ratio ( Ronan et al., 2016 ; Smith et al., 2011 )—and brain structure or cognitive function ( Juster et al., 2010 ), relatively few studies have explored these biomarkers collectively. The utility of an aggregate AL score lies in its ability to capture the cumulative burden of chronic stress on multiple physiological systems, providing a more comprehensive measure of stress-related dysregulation than any single biomarker alone ( McEwen and Stellar, 1993 ; Karlamangla et al., 2006 ; Schulkin, 2004 ; Beckie, 2012 ). By examining AL as a multidimensional construct, this study aims to elucidate its broader impact on brain structure and cognitive functioning, beyond the effects of individual biomarkers."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 38,
+      "chunk_id": "9b0aa318-55fc-483e-b74f-9f3ec3099c11",
+      "cited_text": "5 Conclusion The association between AL and brain integrity identified in this study underscores AL's relevance to structural brain health in older adults. The fronto-temporal brain regions and the WM microstructures linked to elevated AL are primarily sensitive to aging and stress. Furthermore, the negative association between AL and selective attention performance—which is known to share neural networks with executive functions, especially in the prefrontal cortex ( Arnsten, 2015 ) and to be affected by both aging and stress—strengthens this interpretation. Notably, we have also demonstrated for the first time that higher AL is not associated with β -amyloid deposition, but rather with several AD-sensitive brain regions. Thus, while AL appears to be a leading measure of stress-induced brain aging, its relationship with AD risk warrants further investigation."
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 39,
+      "chunk_id": "7c3fad0e-d7a6-4904-b62e-e850f0c0bf4d",
+      "cited_text": "Supplementary material The Supplementary material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fnagi.2025.1508677/full#supplementary-material References 1 Abdulraheem Jabbar A. Jalal Majeed M. ( 2020). The effect of serum cortisol on the prediabetes stage under normal and stress state. IOP Conf. Series Mat. Sci. Eng. 928: 052019. doi: 10.1088/1757-899X/928/5/052019 CrossRef Google Scholar 2 André C Rehel S Kuhn E Landeau B Moulinet I Touron E et al. ( 2020). Research Group. Association of Sleep-Disordered Breathing With Alzheimer Disease Biomarkers in Community-Dwelling Older Adults: A Secondary Analysis of a Randomized Clinical Trial. JAMA Neurol. 77, 716– 724. doi: 10.1001/jamaneurol.2020.0311 CrossRef Google Scholar 3 Arnsten A. F. T. ( 2000). Stress impairs prefrontal cortical function in rats and monkeys: role of dopamine D1 and norepinephrine α-1 receptor mechanisms. Prog. Brain Res. 126, 183– 192. doi: 10.1016/S0079-6123(00)26014-7 CrossRef Google Scholar 4 Arnsten A. F. T. ( 2015). Stress weakens prefrontal networks: molecular insults to higher cognition. Nat. Neurosci. 18, 1376– 1385. doi: 10.1038/nn.4087 Pubmed Abstract CrossRef Google Scholar 5 Arnsten A. F. T. Raskind M. A. Taylor F. B. Connor D. F. ( 2015). The effects of stress exposure on prefrontal cortex: translating basic research into successful treatments for post-traumatic stress disorder. Neurobiol. Stress1 , 89– 99. doi: 10.1016/j.ynstr.2014.10.002 Pubmed Abstract CrossRef Google Scholar 6 Beckie T. M. ( 2012). A systematic review of allostatic load, health, and health disparities. Biol. Res. Nurs. 14, 311– 346. doi: 10.1177/1099800412455688 Pubmed Abstract CrossRef Google Scholar 7 Bendlin B. B. Fitzgerald M. E. Ries M. L. Xu G. Kastman E. K. Thiel B. W. et al. ( 2010). White matter in aging and cognition: A cross-sectional study of microstructure in adults aged eighteen to eighty-three. Dev. Neuropsychol. 35, 257– 277. doi: 10.1080/87565641003696775 Pubmed Abstract CrossRef Google Scholar 8 Booth T. Royle N. A. Corley J. Gow A. J. Valdés Hernández M. Del C. et al. ( 2015). Association of allostatic load with brain structure and cognitive ability in later life. Neurobiol. Aging36 , 1390– 1399. doi: 10.1016/j.neurobiolaging.2014.12.020 Pubmed Abstract CrossRef Google Scholar 9 Carbone J. T. Clift J. Alexander N. ( 2022). Measuring allostatic load: approaches and limitations to algorithm creation. J. Psychosom. Res. 163: 111050. doi: 10.1016/j.jpsychores.2022.111050 Pubmed Abstract CrossRef Google Scholar 10 Commodari E. Guarnera M. ( 2008). Attention and aging. Aging Clin. Exp. Res. 20, 578– 584. doi: 10.1007/BF03324887 CrossRef Google Scholar 11 D'Amico D. Amestoy M. E. Fiocco A. J. ( 2020). The association between allostatic load and cognitive function: a systematic and meta-analytic review. Psychoneuroendocrinology121 : 104849. doi: 10.1016/j.psyneuen.2020.104849 Pubmed Abstract CrossRef Google Scholar 12 De Felice F. G. Gonçalves R. A. Ferreira S. T. ( 2022). Impaired insulin signalling and allostatic load in Alzheimer disease. Nat. Rev. Neurosci. 23, 215– 230. doi: 10.1038/s41583-022-00558-9 Pubmed Abstract CrossRef Google Scholar 13 El-Farhan N. Rees D. A. Evans C. ( 2017). Measuring cortisol in serum, urine and saliva – are our assays good enough? Annal. Clin. Biochem. Int. J. Lab. Med. 54, 308– 322. doi: 10.1177/0004563216687335 Pubmed Abstract CrossRef Google Scholar 14 Ennis G. E. An Y. Resnick S. M. Ferrucci L. O'Brien R. J. Moffat S. D. ( 2017). Long-term cortisol measures predict Alzheimer disease risk. Neurology88 , 371– 378. doi: 10.1212/WNL.0000000000003537 Pubmed Abstract CrossRef Google Scholar 15 Fjell A. M. McEvoy L. Holland D. Dale A. M. Walhovd K. B. ( 2014). What is normal in normal aging? Effects of aging, amyloid and Alzheimer's disease on the cerebral cortex and the hippocampus. Prog. Neurobiol. 117, 20– 40. doi: 10.1016/j.pneurobio.2014.02.004 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "f08b88d5-d02f-46b2-a2d0-4958bf23d313",
+      "citation_number": 40,
+      "chunk_id": "d3562847-41df-41a1-9285-83d92749021d",
+      "cited_text": "Our study has several limitations. First, while chronic diseases were an exclusion criterion, participants with diabetes, prediabetes, and obesity were included if their treatments were stabilized and well-balanced. Individuals with a glycemia level higher than 8.89 mmol/L, indicating prediabetes or untreated diabetes, were excluded. These conditions are associated with various biomarkers, including blood pressure, cortisol, and cholesterol levels ( Abdulraheem Jabbar and Jalal Majeed, 2020 ; Fraser et al., 1999 ; Salehi et al., 2019 ). Previous studies have indicated that AL negatively correlates with GM volume and WM integrity, particularly in overweight adults, suggesting that obesity may influence the relationship between AL and brain integrity ( Ottino-González et al., 2018 ; Ottino-González et al., 2017 ). Second, cortisol measurements were obtained from a single blood sample taken in the morning at the same time. Given that cortisol follows a circadian rhythm, previous studies have recommended collecting samples at multiple times throughout the day to better capture overall cortisol levels ( El-Farhan et al., 2017 ). Third, despite efforts to establish a consensual definition, AL remains a concept to be clarified, whose validity is still debated, as pointed out by McCrory et al. (2023) , who stress the difficulties linked to the precision of its measurement and its interpretation from one study to another. Fourth, while the sample distribution is adequate, the relatively small sample size, combined with the limited range of β -amyloid load and the low proportion of β -amyloid-positive participants in this cognitively normal sample, may have constrained our ability to detect subtle effects across certain dimensions, such as age and the relationship between AL and β -amyloid accumulation. Finally, the cross-sectional design of our analyses limits the interpretation of our findings; longitudinal studies are needed to investigate the relationships between AL and brain integrity over time and to determine whether these changes are reversible."
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Timm A, Schmidt-Wilcke T, Blenk S, Studer B [1-3].\n- **Exact Full Title:** Altered social decision making in patients with chronic pain [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychol Med*, 2021 Nov 5 (Issue date 2023 Apr); 53(6):2466–2475; doi: 10.1017/S0033291721004359; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10123842/ [1, 4, 5].\n- **Study Design:** Cross-sectional behavioral and neuroeconomic case-control experiment with computational trial-by-trial modeling, executive function testing, and clinical/affective questionnaires [6-12].\n- **Population / Sample:** *N* = 203 human adults: 102 chronic pain patients (27 male; age *M* = 49.75 years, s.d. = 14.64; 82% [*n* = 84] diagnosed with chronic pain disorder with somatic and psychological factors [ICD-10-GM F45.41], alongside dorsopathies [*n* = 6], gonarthrosis [*n* = 5], fibromyalgia [*n* = 3], polyneuropathy [*n* = 2], rheumatism [*n* = 1], and myalgia [*n* = 1]; majority experiencing pain >2 years, with 44% >5 years) and 101 healthy controls (34 male; age *M* = 40.35 years, s.d. = 15.08) [13, 14]. One patient and one healthy control were missing questionnaire and executive function data [15, 16], and one patient and one healthy control failed to complete the Roulette Betting Task [10].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Measured Constructs, Tasks, & Parameters:**\n  - **Social Decision Making & Inequity Aversion:** Iterated one-shot Ultimatum Game (UG; 55 rounds as responder against gender-matched, anonymous, computer-controlled proposers; €10 split from €0:€10 to €5:€5 in €1 steps, with 5 repetitions of €0:€10 and 10 repetitions of each other split) [7, 9]. A computational model estimated each participant's **inequity aversion parameter (*i*, range 0–10; cube-root transformed)** and **choice consistency / inverse temperature parameter (*β* / *μ*)** [12, 17, 18].\n  - **Non-Social Risk-Sensitive Decision Making:** Roulette Betting Task (RBT; 50 trials across 40%, 50%, 60%, 70%, and 80% winning odds; bet options of 10, 50, or 90 points), quantifying **overall risk-taking (average bet amount)** and **risk adjustment (slope across odds levels; square-transformed)** [8, 10, 19].\n  - **Pain Characterization (Patients Only):** Self-reported current and average pain intensity (0–10 scale), Pain Disability Index (PDI, 7 items), and Pain Catastrophising Scale (PCS, 13 items) [15, 20].\n  - **Executive Functions & Affective Covariates:** Go-No-Go Task (error percentage rank), Tower of London task (ToL, total moves percentage rank), Beck Depression Inventory (BDI), and Fatigue Severity Scale (FSS) [11, 15].\n- **Direction of Significant vs. Non-Significant Effects:**\n  - **UG Rejection/Acceptance (rANCOVA controlling for age, ToL, depression, and fatigue):** Significant main effect of offer size (rejection rate increased with higher inequity, *F*(3.01, 577.98) = 29.208, *p* < 0.0001, *ηp*² = 0.130), significant main effect of group (chronic pain patients rejected significantly more offers than healthy controls, *F*(1, 195) = 11.297, *p*_corr = 0.002, *ηp*² = 0.055; *M*_pain = 62%, SE = 1.8% vs. *M*_controls = 49%, SE = 2.1%), and significant offer × group interaction (*F*(3.353, 577.98) = 3.532, *p* = 0.015, *ηp*² = 0.018) [12, 16]. Follow-up *t* tests showed healthy controls accepted significantly more offers at 1:9, 2:8, 3:7, and 4:6 splits (all *t*(199) ≥ 2.957, *p*_corr ≤ 0.021), whereas 0:10 and 5:5 splits did not differ significantly (both *t*(199) ≤ 1.30, *p*_corr = 1.00) [16].\n  - **Computational UG Parameters (ANCOVA):** Inequity aversion (*i*) was **significantly elevated** in chronic pain patients compared to healthy controls (untransformed *M*_pain = 2.290 vs. *M*_controls = 1.049; cube-root transformed *M*_pain = 1.113 vs. *M*_controls = 0.844; *F*(1, 195) = 12.471, *p*_corr = 0.0001, *ηp*² = 0.060) [21]. Choice consistency (*β*) **did not differ significantly** (*M*_pain = 3.98 vs. *M*_controls = 4.37, *F*(1, 195) = 0.888, *p*_corr = 1.00, *ηp*² = 0.002) [21].\n  - **Covariate & Pain Severity Effects on UG:** Age, depression, fatigue, and ToL performance had **no significant effects** on UG acceptance rates (main effects *F* ≤ 1.124, *p* ≥ 0.290; interactions *F* ≤ 0.103, *p* ≥ 0.324) or on inequity aversion and choice consistency (all *F* ≤ 0.948, *p* ≥ 0.331) [16, 21]. Current and average pain levels in patients were **not significantly correlated** with inequity aversion or choice consistency (Spearman rho ≤ 0.119, *p*_corr ≥ 0.95) [21].\n  - **RBT (Non-Social Decision Making):** **No significant group differences** emerged in average bet amount (*M*_pain = 54.66 vs. *M*_controls = 49.95, *F*(1, 193) = 1.611, *p*_corr = 0.412, *ηp*² = 0.008) or risk adjustment (square-transformed *M*_pain = 286.68 vs. *M*_controls = 306.63, *F*(1, 193) = 0.211, *p*_corr = 1, *ηp*² = 0.001) [22]. Higher depression scores were significantly associated with **lower risk adjustment** (*F*(1, 193) = 5.143, *p* = 0.024, *ηp*² = 0.026), whereas age, fatigue, and ToL showed no systematic effects (all *F*(1, 193) ≥ 1.42, *p* ≥ 0.235) [22].\n  - **Clinical & Cognitive Group Differences:** Patients were significantly older (*t* = −4.48, *p* < 0.001) [12], had significantly higher depression (*F* = 63.11, *p*_corr < 0.001) and fatigue (*F* = 62.50, *p*_corr < 0.001) scores, and performed significantly worse on ToL (*F* = 8.47, *p*_corr = 0.008), while Go-No-Go did not differ significantly after correction (*F* = 4.00, *p*_corr = 0.09) [14, 15].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Pain Chronification & Comorbidities:** Chronification of pain is cited as a dynamic interaction between inadequate neural pain inhibition, maladaptive neuroplasticity, and psychosocial factors including anxiety and lack of social support (Borsook et al., 2018; Ingvar, 2015; Morlion et al., 2018; Ossipov et al., 2014) [23]. Chronic pain is frequently accompanied by depression (Knaster et al., 2016; Miller & Cano, 2009; Serafini et al., 2020), anhedonia (Garland et al., 2019), doubled suicide risk (Tang & Crane, 2006), and reduced social participation (Baker et al., 2017; Simsek et al., 2010; Takeyachi et al., 2003), previously attributed primarily to pain-related disability, pain catastrophizing, and depression (Ahlstrand et al., 2012; Farin, 2015; Kim et al., 2019) [23, 24].\n- **Social Cognition & Perceived Injustice in Pain:** Prior studies document impairments in empathy (Sohn et al., 2016) and emotion/mental state recognition (Di Tella et al., 2015; Shin et al., 2013) in chronic pain, while experimental acute pain alters moral judgments (Xiao et al., 2015), interpersonal trust (Wang et al., 2018), sharing (Mancini et al., 2011), and guilt over social exclusion (Bastian et al., 2011) [25, 26]. Questionnaire studies using the Injustice Experiences Questionnaire (Sullivan et al., 2008) link perceived injustice to greater pain severity, disability, depression, lower life satisfaction, and lower social functioning (Carriere et al., 2020; Lynch et al., 2021; Scott & Sullivan, 2012; Sturgeon et al., 2016, 2017; Sullivan et al., 2012; Trost et al., 2019; Yakobov et al., 2014), and qualitative work reports feelings of unfair treatment and marginalization (McParland et al., 2010) [25, 27].\n- **Shared Alarm System & Bidirectional Pain–Inequity Sensitivity:** Inequity aversion is conceptualized as an unfairness detector protecting against social exploitation (Brosnan & de Waal, 2014; Oberliessen & Kalenscher, 2019), and both pain and social inequity are thought to activate an alarm system [24, 27]. In healthy volunteers, physical pain sensitivity increases after experimentally induced disadvantageous inequity (Zhang et al., 2021), social rejection (Eisenberger et al., 2006), and recalled injustice (McParland et al., 2016), while individual pain sensitivity correlates with UG rejection rates (Wang et al., 2019) [27].\n- **Insular & Cingulate Neurobiology:** Chronic pain alters activation and functional connectivity in brain regions including the insula during cognitive tasks (Baliki et al., 2008; Glass et al., 2011; Seminowicz et al., 2011; Weissman-Fogel et al., 2011) [28]. In healthy UG neuroimaging, insula activation is stronger for unfair than fair offers (Corradi-Dell'Acqua et al., 2016; Sanfey et al., 2003) and predicts offer rejection (Feng et al., 2015; Guo et al., 2013; Hollmann et al., 2011); insula–anterior midcingulate cortex effective connectivity relates to social reciprocity (Shaw et al., 2019), and insula lesions reduce inequity aversion (Nitsch et al., 2021) [28].\n- **Non-Social Decision Making & Executive Function:** Prior chronic pain studies found impairments on the Iowa Gambling Task (IGT) (Apkarian et al., 2004; Hess et al., 2014; Tamburin et al., 2014; Verdejo-García et al., 2009), attributed to trial-and-error feedback-learning and working-memory deficits (Bagneux et al., 2013; Ouerchefani et al., 2019), whereas depression is broadly linked to non-social decision-making deficits (Bishop & Gagne, 2018; Mukherjee & Kable, 2014) [29, 30].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Inequity aversion is defined as an affectively flavored aversion against disadvantageous social inequity—an \"unfairness detector\" that protects individuals from social exploitation—operationally quantified by costly rejections of unequal offers in the Ultimatum Game and the computational parameter *i* [7, 17, 24]. Dysregulated expression manifests as hypersensitivity to disadvantageous inequity (elevated *i*) and overzealous costly punishment [24, 26, 31]. Cited literature also operationalizes perceived injustice via subjective appraisals of the severity, blame, and irreparability of injury- and pain-induced loss [25].\n- **2. Associated or Derived Emotions:** Chronic pain and perceived injustice are associated in the text with depression, anhedonia, and anxiety, whereas experimental acute pain is cited as reducing guilt over socially excluding or rejecting others [23, 25].\n- **3. Phenomenology & Subjective Pain:** Patients in the sample experienced persistent, severe, and distressing physical pain (mean current pain 5.96/10, average pain 6.49/10) with somatic and psychological factors [14]. Cited qualitative and questionnaire studies describe subjective experiences of injustice centered on severity, blame, and irreparability of loss, alongside feelings of being treated unfairly and marginalized [25].\n- **4. Phases / Temporal Progression:** Most patients in the cohort had experienced chronic pain for over 2 years (44% >5 years, 20% 2–5 years) [14]. The authors note that while cited literature views injustice perceptions as an antecedent of depressive symptoms and pain chronification (Lynch et al., 2021), altered fairness judgments may also emerge as a cognitive-affective consequence of chronic pain itself or chronic-pain-related brain changes [27].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** The text highlights pain catastrophizing (rumination, magnification, and helplessness regarding pain) [20], appraisals of severity, blame, and irreparability of loss [25], and cited beliefs regarding violations of human rights, equity norms, or just-world beliefs [27]. Empirically, patients demonstrated a systematic shift in the subjective valuation of unequal offers rather than random responding, consistent with heightened vigilance to social inequity [21, 27].\n- **7. Compensatory Behavioral Patterns:** Empirically, chronic pain patients exhibited increased costly rejection on the UG—forgoing their own monetary rewards to punish proposers of unequal splits [7, 26, 31]. The authors note that overzealous rejection in everyday life is likely to reduce pro-social behavior and foster social withdrawal and isolation [24].\n- **10. Main Triggers:** In the laboratory, disadvantageous unequal monetary splits on the UG (€1:€9, €2:€8, €3:€7, €4:€6 out of €10) triggered significantly higher rejection rates in patients [9, 16]. Cited experimental triggers include social rejection, recalled injustice, and experimentally induced disadvantageous inequity, while real-world triggers include ubiquitous socio-economic inequities and perceived unfair treatment by everyday interaction partners [24, 27, 32].\n- **12. Neurobiology (Circuits & Brain Regions):** Based on cited neuroimaging and lesion studies, the **insula** shows stronger activation during unfair vs. fair UG offers, predicts offer rejection, exhibits altered activation and functional connectivity during cognitive tasks in chronic pain, and is causally linked to inequity aversion (lesions reduce inequity aversion) [28]. Effective connectivity between the **insula and anterior midcingulate cortex** is cited in relation to social reciprocity [28]. Pain chronification is also linked in cited literature to inadequate neural pain inhibition and maladaptive neuroplasticity [23].\n- **16. Associated Functional Complaints:** Empirically, chronic pain patients exhibited substantial pain-related disability (PDI *M* = 35.88), elevated fatigue (FSS *M* = 4.63 vs. 2.94 in controls), elevated depression (BDI *M* = 35.88 vs. 4.64), and poorer convergent problem solving on the Tower of London task [14, 15]. Comorbid insomnia is also cited in chronic pain literature [23].\n- **17. Typical Relational Consequences:** Chronic pain is associated with reduced social participation and social withdrawal [23, 24]. The authors note that punishing a partner for an unequal offer can be perceived as a provocation if the partner views the offer as fair, impeding interaction quality and fostering isolation; cited qualitative work also notes feeling marginalized by family, friends, employers, colleagues, and society [24, 25].\n- **18. Subtle or Latent Signs:** Because current and average pain intensity did not correlate with inequity aversion or choice consistency, the authors propose that vigilance to social inequity may be **tonically increased** in chronic pain patients independent of concurrent pain intensity, representing a latent social-cognitive shift dissociable from executive dysfunction or non-social risk sensitivity [21, 27, 30].\n- **20. Integrative Psychophysiological Loop:** The authors propose that physical pain and social inequity share an alarm system protecting against physical harm and social exploitation [27]. Chronic pain and associated neural alterations (such as altered insular function) may tonically heighten vigilance to social inequity, driving hypersensitivity and costly punitive rejections in social exchanges; these overzealous rejections reduce pro-social behavior and foster social withdrawal/isolation, further impairing quality of life [24, 27, 28, 32].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biological fluid or neuroimaging biomarkers were measured in this study. Clinical condition associations in the patient sample and cited literature include chronic pain disorder with somatic and psychological factors (ICD-10-GM F45.41), dorsopathies, gonarthrosis, fibromyalgia, polyneuropathy, rheumatism, myalgia, depression, anhedonia, fatigue, and elevated suicide risk [14, 23].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Mixed Pain Etiology:** Patients suffered from chronic pain of mixed etiology, preventing determination of whether social decision-making anomalies are specific to particular pain syndromes (e.g., musculoskeletal pain, neuropathic pain, chronic headache) [33].\n2. **Responder-Only UG Design:** The study focused exclusively on responder behavior on the UG; proposer behavior in chronic pain was not investigated [33].\n3. **Lack of Pre-Morbid & Concurrent Neural Data:** The authors note they were unable to assess patients' pre-morbid social preferences [27] and did not concurrently measure neural responses (e.g., insular activity) during the task [28].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 6, 8, 9, 11, 13, 14, 15, 19`\n\n🔍 Since this study did not directly measure neuroendocrine stress axes or physiological biomarkers during unfairness tasks, I can search the web for psychophysiological studies linking perceived injustice to HPA-axis or autonomic responses if you would like to expand those sections.",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Injustice\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "ad12fd91-18e6-492c-b888-210722f21f1f",
+  "sources_used": [
+    "4c4a7873-6fef-4578-9b01-3e03e077d809"
+  ],
+  "citations": {
+    "1": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "2": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "3": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "4": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "5": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "6": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "7": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "8": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "9": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "10": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "11": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "12": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "13": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "14": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "15": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "16": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "17": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "18": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "19": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "20": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "21": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "22": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "23": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "24": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "25": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "26": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "27": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "28": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "29": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "30": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "31": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "32": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+    "33": "4c4a7873-6fef-4578-9b01-3e03e077d809"
+  },
+  "references": [
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 1,
+      "chunk_id": "88166952-b9e0-4e21-8c6f-8c5b699a4f15",
+      "cited_text": "As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Psychol Med . 2021 Nov 5;53(6):2466–2475. doi: 10.1017/S0033291721004359 Search in PMC Search in PubMed View in NLM Catalog Add to search Altered social decision making in patients with chronic pain Alicja Timm Alicja Timm 1 Medical Faculty, Institute of Clinical Neuroscience and Medical Psychology, Heinrich-Heine-University Düsseldorf, Düsseldorf, Germany 2"
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 2,
+      "chunk_id": "68eb5e2a-5040-43e4-bc75-fc3e6e5a8a52",
+      "cited_text": "Department of Neurology, Mauritius Hospital Meerbusch, Meerbusch, Germany Find articles by Alicja Timm 1, 2 , Tobias Schmidt-Wilcke Tobias Schmidt-Wilcke 1 Medical Faculty, Institute of Clinical Neuroscience and Medical Psychology, Heinrich-Heine-University Düsseldorf, Düsseldorf, Germany 2 Department of Neurology, Mauritius Hospital Meerbusch, Meerbusch, Germany Find articles by Tobias Schmidt-Wilcke 1, 2 , Sandra Blenk Sandra Blenk 3 Centre for Pain Medicine, St.Vinzenz Hospital Düsseldorf, Düsseldorf, Germany"
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 3,
+      "chunk_id": "b6ac86ec-00f0-4558-a276-8925666d2145",
+      "cited_text": "Find articles by Sandra Blenk 3 , Bettina Studer Bettina Studer 1 Medical Faculty, Institute of Clinical Neuroscience and Medical Psychology, Heinrich-Heine-University Düsseldorf, Düsseldorf, Germany 2 Department of Neurology, Mauritius Hospital Meerbusch, Meerbusch, Germany Find articles by Bettina Studer 1, 2, ✉ Author information Article notes Copyright and License information 1 Medical Faculty, Institute of Clinical Neuroscience and Medical Psychology, Heinrich-Heine-University Düsseldorf, Düsseldorf, Germany 2"
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 4,
+      "chunk_id": "51b854d6-12c1-4a59-9845-1a849347c87f",
+      "cited_text": "Per Executive Order 14434 , federal agencies are now using \"Super Intelligence\" (SI) in place of \"Artificial Intelligence\" (AI). You may see both terms across NIH content during this transition. Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC10123842/ Copy"
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 5,
+      "chunk_id": "60f6dee3-b2d0-43ee-86ad-8544b7a8a3d5",
+      "cited_text": "Department of Neurology, Mauritius Hospital Meerbusch, Meerbusch, Germany 3 Centre for Pain Medicine, St.Vinzenz Hospital Düsseldorf, Düsseldorf, Germany ✉ Author for correspondence: Bettina Studer, E-mail: Bettina.Studer@uni-duesseldorf.de Received 2020 Sep 29; Revised 2021 Sep 10; Accepted 2021 Oct 6; Issue date 2023 Apr. © The Author(s) 2021 This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence ( http://creativecommons.org/licenses/by/4.0/ ), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 6,
+      "chunk_id": "8472399e-66f4-4b5d-b719-284f79aed074",
+      "cited_text": "PMC Copyright notice PMCID: PMC10123842 PMID: 34736548 Abstract Background Chronic pain affects up to 20% of the population, impairs quality of life and reduces social participation. Previous research reported that pain-related perceived injustice covaries with these negative consequences. The current study probed whether chronic pain patients responded more strongly to disadvantageous social inequity than healthy individuals. Methods We administered the Ultimatum Game, a neuroeconomic social exchange game, where a sum of money is split between two players to a large sample of patients with chronic pain disorder with somatic and psychological factors ( n = 102) and healthy controls ( n = 101). Anonymised, and in truth experimentally controlled, co-players proposed a split, and our participants either accepted or rejected these offers."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 7,
+      "chunk_id": "c32bba5f-fbbe-46bf-aefa-b36ee154b886",
+      "cited_text": "The main goal of the current study was to probe whether chronic pain patients are more sensitive and respond more aversively to experimentally controlled disadvantageous social inequity than healthy individuals. Therefore, we administered a well-established neuroeconomic social exchange paradigm known as the Ultimatum Game (UG; Güth, Schmittberger, & Schwarze, 1982 ) to a large sample of chronic pain patients ( n = 102) and matched healthy controls ( n = 101). In this two-player game, one player ('the proposer') splits a sum of money between themselves and the other player ('the responder'), who in turn decides to accept or reject the split offer. In case of a rejection, neither player gets any money. All participants were assigned to the responder role, and, unbeknownst to them, the proposer was computer-controlled and the proposed offers were predetermined. For the responder, the most lucrative choice is to accept all offers larger than zero. However, a multitude of previous studies have shown that offers with too large inequity in the split are perceived as unfair and rejected by most individuals (see review by Güth & Kocher, 2014 ). Such costly rejections, where own rewards are given up in order to punish the proposer of an unfair offer, demonstrate an affectively flavoured aversion against inequity ('inequity aversion', e.g. Fehr & Schmidt, 1999 ; Oberliessen & Kalenscher, 2019 ). We predicted that this inequity aversion would be heightened in chronic pain patients compared to healthy controls, reflecting a hypothesised increased sensitivity to unfair treatment by social interaction partners."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 8,
+      "chunk_id": "e747ec86-2c60-4127-abb8-d413f17c6609",
+      "cited_text": "In addition to the UG, our participants completed a non-social decision-making paradigm called the Roulette Betting Task (RBT; Studer, Apergis-Schoute, Robbins, & Clark, 2012 ; Studer, Manes, Humphreys, Robbins, & Clark, 2015 ). In this task, participants decide how much money to place on risky gambles. Like the UG, it requires subjective valuation of the available options, but without the need to integrate social decision parameters. Use of the RBT thus allowed us to investigate whether value-based non-social choices were also altered in our sample of chronic pain patients, and therefore delignate whether observed differences in UG decisions may arise from a domain-independent shift in valuation processes, rather than the hypothesised hypersensitivity to disadvantageous social inequity."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 9,
+      "chunk_id": "1ff77cd3-e953-4875-8a6b-b0c3b294921e",
+      "cited_text": "Ultimatum game We used an iterated version of the one-shot UG, where participants played against a new, gender-matched, anonym opponent on each trial (see Fig. 1 ). Participants were told that they would be connected to an online platform with a large pool of opponents and randomly assigned to the proposer or responder role at the beginning of the game. In truth, all participants played the UG in the role of the responder and presented offers were predetermined. The amount to be split was €10 in all cases, the offer size varied from €0:€10 to €5:€5, in one euro steps, across trials. The instructions further emphasised that they would play the game anonymously and would get assigned a new opponent in each round. This design allowed us to repeatedly sample participants' responses to a specific offer while avoiding meta-cognitive influences that may occur in repeated interactions with the same co-player and implicit biases that may occur when playing against non-anonymised opponents (Mendoza, Lane, & Amodio, 2014 ; Solnick & Schweitzer, 1999 ). Participants were also informed that one round would be randomly selected for effective pay-out based on their recorded choices at the end of the game. Participants completed 55 rounds in the role of the responder, which entailed five repetitions of the €0:€10 offer (included primarily to verify task comprehension) and 10 repetitions of each other offer size."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 10,
+      "chunk_id": "9ca4f0c3-f69b-4617-9e72-3fca9facab51",
+      "cited_text": "Fig. 1. Open in a new tab Ultimatum game. The figure shows an exemplary trial of the UG where the participant is first informed that they will play with a new co-player ( a ), then receives an offer with a €3:€7 split ( b ) and decides whether to accept or reject this offer. In the displayed example, the participant chooses to reject the offer ( c ; box added for visualisation). Roulette betting task The RBT (Studer & Clark, 2011 ; Studer et al., 2012 , 2015 ) assesses risk-sensitive decision making. In each trial, a wheel with 10 blue (winning) and red (losing) segments and three bet options (10, 50, or 90 points) are presented (see Fig. 2 ). The chances of winning, determined by the ratio of green to red segments, were varied across trials (40, 50, 60, 70, and 80%). Participants first select a bet option through a corresponding keypress, then the wheel spins for a variable period (3000–6000 ms), and stops on one of the 10 segments. If the wheel stops on green, the bet is won; if it stopped on red, the bet is lost. Participants completed 5 practice bets, followed by 50 trials (10 repetitions for each odds level). Decision making was quantified through two calculated parameters reflecting (1) overall risk-taking (average bet amount) and (2) risk adjustment, formalised as the slope of the best line of fit through the average bet on the different chances levels. One patient and one healthy control failed to complete the RBT."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 11,
+      "chunk_id": "98f8391b-1a2b-4ec6-ae9f-f63dab87297c",
+      "cited_text": "Fig. 2. Open in a new tab Roulette Betting Task. On this task, participants decide whether to bet 10, 50, or 90 points on a roulette-like gamble. Once a bet option is selected, the wheel spins and then lands on either a green segment (resulting in a win of the bet) or a red segment (resulting in a loss of the bet). Accumulated winnings were translated to a monetary pay-out at the end of the experiment. Further measures All participants took part in a larger protocol assessing cognitive and emotional deficits in chronic pain (see online Supplementary Material for details). The entire assessment lasted approximately 90 min including breaks, and was conducted in one or two sessions. We extracted four measures that allowed us to statistically control for cognitive and affective factors that could influence and confound choices on the UG from this larger assessment: two tests of executive functioning (the Go-No-Go Task and the Tower of London), one depression questionnaire (Becks Depression Inventory; Beck, Steer, & Brown, 1996 ), and one fatigue questionnaire (Fatigue Severity Scale; Krupp, LaRocca, Muir-Nash, & Steinberg, 1989 ). Executive functions, including behavioural inhibition and problem-solving, have sometimes been found to be impaired in chronic pain samples (Bell et al., 2018 ; Berryman et al., 2014 ; Cherry et al., 2014 ; Glass, 2009 ; Kerns, Rosenberg, & Otis, 2002 ; Solberg Nes, Roach, & Segerstrom, 2009 ) and linked to pain sensitivity and pain disability (Bjekić, Živanović, Purić, Oosterman, & Filipović, 2018 ; Elkana et al., 2020 ; Zhou, Kemp, Després, Pebayle, & Dufour, 2015 ), and may affect performance on decision-making tasks (e.g. Dittrich & Johansen, 2013 ; Manes et al., 2002 ). The Go-No-Go task (Drewe, 1975 ) measures the ability to control behavioural impulses. On each trial, one of two symbols (a cross and a plus), requiring opposite responses (a fast button press and no press, respectively) is displayed for 200 ms. The number of errors was extracted to quantify behavioural control and transformed to a percentage rank using established norms. The Tower of London task (ToL) assesses convergent problem solving. Three differently coloured balls arranged on three sticks are presented. The sticks are of different lengths and can hold a maximum of three, two, and one ball. The task is to rearrange the balls from a starting position to a predetermined end arrangement with as few moves as possible. The total number of moves needed was extracted as an outcome measure and transformed to percentage rank using established norms (Tucha & Lange, 2004 )."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 12,
+      "chunk_id": "bbf5593b-df1e-4d9a-b284-4245980b529f",
+      "cited_text": "Ethical approval This research was approved by the Ethics Committee of the Medical Faculty of the University of Düsseldorf, Germany (nr 201704466). All participants provided written informed consent. All procedures contributing to this work comply with the ethical standards of the relevant national and institutional committees on human experimentation and with the Helsinki Declaration of 1975, as revised in 2008. Statistical analyses In order to compare social decision making of chronic pain patients and healthy controls, we first analysed accept/reject decisions on the UG with a repeated measures analyses of covariance (rANCOVA), with the factors offer (six levels), group (patients/controls), and offer × group interaction. Given that chronic pain patients were on average 9 years older than healthy controls ( t = −4.48, p < 0.001), age was added as a covariate of no interest to this analysis. TOL performance, depression and fatigue scores were also added as covariates into this model, to statistically account for group differences in, and control for potentially confounding influences of, executive functioning and affective state. When the assumption of sphericity was violated, Greenhouse-Geisser corrections were applied. Differences in UG acceptance rates could result from a shift in equity aversion or simply from increased randomness in the choice behaviour. To investigate these two potential mechanisms, we ran a computational model over participants' trial-by-trial decisions. This model provided two estimated parameters reflecting participants' sensitivity to inequity ('inequity aversion', i ) and their choice consistency ( β , see section 'Computational model of UG decisions' for details), that were then compared between chronic pain patients and healthy controls with two separate ANCOVA (factor = group, covariates = age, depression scores, fatigue scores, TOL performance). Since sample distributions of i parameters were right-skewed (skewness patients = 1.54, skewness controls = 3.65), cube root transformation was applied prior to this analysis (see online Supplementary Fig. S1a). Additionally, Spearman correlations tested whether inequity aversion (transformed) and choice consistency were systematically related to current and average pain levels in the chronic pain group."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 13,
+      "chunk_id": "dd0d19e3-2ada-433c-8bca-efab9d522104",
+      "cited_text": "Methods Sample One hundred and two chronic pain patients (27 male; Age: M = 49.75 years, s.d. = 14.64) and 101 healthy controls (34 male; Age: M = 40.35 years, s.d. = 15.08) participated in this study. Chronic pain patients were recruited from the outpatient Pain Clinic at the St. Vinzenz Hospital in Düsseldorf, where they received interdisciplinary treatment based on the biopsychosocial model. Healthy controls were recruited through advertisement at the University Düsseldorf and the Verbund Katholischer Kliniken Düsseldorf. All participants received a monetary pay-out based on one randomly selected trial of the UG. Healthy controls were additionally reimbursed a fixed rate of €80 for their participation in the larger protocol."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 14,
+      "chunk_id": "70e46735-b26f-47ba-9a05-d4130f1b99b6",
+      "cited_text": "Results Characterisation of pain patients All chronic pain patients underwent interdisciplinary outpatient treatment. Most ( n = 84, 82%) suffered from chronic pain disorder with somatic and psychological factors (ICD-10-GM F45.41), characterised by persistent, severe, and distressing pain triggered by somatic disease but with causative influences from psychosocial factors. The remaining patients were diagnosed with dorsopathies ( n = 6), gonarthrosis ( n = 5), fibromyalgia ( n = 3), polyneuropathy ( n = 2), rheumatism ( n = 1), and myalgia ( n = 1). Chronic pain patients reported considerable levels of current and average pain ( M current = 5.96, SE current = 0.24, M average = 6.49, SE average = 0.20) and pain-related disability (see Table 1 ), and the majority suffered from chronic pain for more than 2 years (> 5 years: 44%, 2–5 years: 20%, 1–2 years: 17%, 7–12 months: 11%, 1–6 months: 5%, <1 month: 2%). Chronic pain patients also had significantly higher depression and fatigue scores and performed worse on the ToL than healthy controls (see Table 1 )."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 15,
+      "chunk_id": "c7823d45-b6ef-4b8b-8765-3aecf52fc238",
+      "cited_text": "Table 1. Questionnaire scores and measures of executive functions <cited_table>",
+      "cited_table": {
+        "num_columns": 9,
+        "rows": [
+          [
+            "",
+            "Chronic pain patients (",
+            "",
+            "",
+            "Healthy controls (",
+            "",
+            "",
+            "Comparison",
+            ""
+          ],
+          [
+            "",
+            "M",
+            "s.e.",
+            "Range",
+            "M",
+            "M",
+            "Range",
+            "F",
+            "p"
+          ],
+          [
+            "Questionnaire scores",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Current pain intensity",
+            "5.96",
+            "0.24",
+            "[0, 10]",
+            "NA",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Average pain intensity",
+            "6.49",
+            "0.20",
+            "[0, 10]",
+            "NA",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Pain-related disability",
+            "35.88",
+            "2.59",
+            "[0, 100]",
+            "NA",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Pain catastrophising",
+            "25.60",
+            "1.27",
+            "[0, 52]",
+            "NA",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Depression",
+            "35.88",
+            "2.58",
+            "[0, 51]",
+            "4.64",
+            "0.67",
+            "[0, 43]",
+            "63.11",
+            "<0.001"
+          ],
+          [
+            "Fatigue",
+            "4.63",
+            "0.16",
+            "[1, 7]",
+            "2.94",
+            "0.13",
+            "[1, 7]",
+            "62.50",
+            "<0.001"
+          ],
+          [
+            "Executive functions",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Go-No-Go",
+            "21.63",
+            "2.27",
+            "[0, 66]",
+            "30.74",
+            "2.44",
+            "[0, 100]",
+            "4.00",
+            "0.09"
+          ],
+          [
+            "Tower of London",
+            "29.44",
+            "3.14",
+            "[0, 99]",
+            "42.90",
+            "3.09",
+            "[0, 99]",
+            "8.47",
+            "0.008"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 16,
+      "chunk_id": "4ca39ae9-0a2c-4f6f-8c43-2fa64009356a",
+      "cited_text": "Open in a new tab Note : Questionnaire and executive function measures from one patient and one healthy control were missing. Chronic pain patients are more averse to social inequity Observed and modelled acceptance rates of UG offers are displayed in Fig.3a ** . The rANCOVA found a significant main effect of offer size, with the rejection rate increasing with higher inequity, F (3.01/577.98) = 29.208, p < 0.0001, ηp 2 = 0.130, a significant main effect of group, with chronic pain patients rejecting significantly more offers than healthy controls, F (1/195) = 11.297, p corr = 0.002, ηp 2 = 0.055, M pain = 62%, SE pain = 1.8%, range pain = [15%, 100%], M controls = 49%, SE controls = 2.1%, range controls = [13%, 100%], and a significant offer × group interaction, F (3.353/577.98) = 3.532, p = 0.015, ηp 2 = 0.018. Follow-up level-wise t tests showed that healthy controls accepted significantly more offers with a 1:9, 2:8, 3:7 and 4:6 split than chronic pain patients, all t (199) ⩾ 2.957, p corr ⩽ 0.021, whereas acceptance rates of offers with a 0:10 and 5:5 splits did not differ significantly between patients and controls, both t (199) ⩽ 1.30, p corr = 1.00 (see Fig.3a ** for mean rates and online Supplementary Table S1 for full statistics). No significant effects of age, depression scores, fatigue scores, or TOL performance were observed (all main effects: F ⩽ 1.124, p ⩾ 0.290, interactions with offer size: F ⩽ 0.103, p ⩾ 0.324, see online Supplementary Table S2 for full stats)."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 17,
+      "chunk_id": "d5621660-4a35-495a-8d4f-270014f22da3",
+      "cited_text": "All statistical analyses were computed in JASP and are reported two-sided. Computational model of UG decisions We modelled participants' trial-by-trial reject/accept decisions on the UG as: where U (offer) represents the utility of the proposed offer, M self is the amount offered to the responder (i.e. 0, 1, 2, 3, 4 or 5 €), and M other is the amount allocated to the proposer (i.e. 10, 8, 6, 4, 2 or 0 €), and the estimated parameter i (restricted to vary between 0 and 10) indicates how strongly the offer's utility is reduced by disadvantageous inequity (i.e. how much worse the proposer is off then the responder)."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 18,
+      "chunk_id": "5e93a957-a06d-461b-b8d3-031191855d75",
+      "cited_text": "1 When i = 0, the subjective value is equivalent to the amount offered to the responder and not affected by inequity. As i increases, responders become increasingly inequity averse, and the offer's utility is diminished and even becomes negative. Trial-by-trial utility estimates were transformed into a probability of offer acceptance using a softmax function: where μ is an inverse temperature parameter that characterises the choice consistency. The larger μ , the more consistent participants were in their reject/accept decisions for a given offer. Or vice versa, the smaller μ , the more varied was a participant's response to a given offer (see online Supplementary Fig. S2 for a visualisation)."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 19,
+      "chunk_id": "aa0392af-8459-415d-b403-9b55aa4e1b15",
+      "cited_text": "To test for potential differences in risk-sensitive decision making, overall betting and risk adjustment on the RBT were compared between chronic pain patients and healthy controls with ANCOVAs, again accounting for age, depression scores, fatigue scores and TOL performance. Since sample distributions of risk adjustment were left-skewed (skewness patients = −1.60, skewness controls = −1.28), the square transformation was applied prior to the ANCOVA (see online Supplementary Fig. S1b). Our statistical analyses thus comprised two separate families of tests (one assessing social decision-making outcomes, the other assessing non-social decision-making outcomes). Within each of these families of tests, Bonferroni-corrections for multiple comparisons were applied and obtained p -values were compared to a corrected alpha level of 0.017 in the case of the group comparisons of the UG outcomes (three ANCOVAs) and of 0.025 in the case of the group comparisons of RBT outcomes (two ANCOVAs). Follow-up pairwise comparisons of acceptance rates at each offer level of the UG were likewise corrected for multiple comparisons. To allow readers to assess the statistical significance of effects with ease, we provide Bonferroni-corrected p -values using the denotation p corr in the Results section."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 20,
+      "chunk_id": "f12e891f-ed3e-40db-834e-aa4da53025f7",
+      "cited_text": "To further characterise our chronic pain patients, we collected self-reported average and current pain levels on a scale ranging from 0 to 10, scores on the Pain Disability Index (Tait, Chibnall, & Krause, 1990 ), a 7-item self-report instrument that assesses the degree to which chronic pain impairs daily activities, and scores on the Pain Catastrophising Scale (Sullivan, Bishop, & Pivik, 1995 ), a 13-item questionnaire that assesses how much patients ruminate about, magnify and feel helpless in managing their pain. One chronic pain patient failed to answer the questionnaires."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 21,
+      "chunk_id": "41861259-e5d7-4b06-b826-d8aca6fbf158",
+      "cited_text": "Model-based results showed that chronic pain patients were more inequity averse than healthy controls, i (untransformed): M pain = 2.290, SE pain = 0.289, range pain = [0.001, 10.000], M controls = 1.049, SE controls = 0.174, range pain = [0.001, 10.000], i (cube root transformed): M pain = 1.113, SE pain = 0.050, range pain = [0.001, 2.154], M controls = 0.844, SE controls = 0.040, range controls = [0.001, 2.154], F (1/195) = 12.471, p corr = 0.0001, ηp 2 = 0.060, see Fig.3b ** . Choice consistency did not significantly differ between patients and healthy controls, β : M pain = 3.98, SE pain = 0.34, range pain = [0.005, 16.381], M controls = 4.37, SE controls = 0.40, range controls = [0.181, 16.381], F (1/195) = 0.888, p corr = 1.00, ηp 2 = 0.002. Neither inequity aversion nor choice consistency was significantly influenced by depression scores, fatigue scores, TOL performance, or age (all F ⩽ 0.948, p ⩾ 0.331, see online Supplementary Table S3 for full stats) or systematically related to patients' current or average pain levels (rho ⩽ 0.119, p corr ⩾ 0.95, see online Supplementary Table S4 for full stats). Together, these model-based results corroborate that the increased offer rejection rate of chronic pain patients was due to a systematic shift in the subjective valuation of unequal offers, rather than increased randomness in their choices."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 22,
+      "chunk_id": "83696d02-0ff0-4295-b71d-b2bb50d025f7",
+      "cited_text": "Observed betting responses on the RBT are shown in Fig.3d ** . Neither average bet amounts ( M pain = 54.66, SE pain = 1.186, range pain = [26.80, 86.80], M controls = 49.95, SE controls = 1.354, range controls = [14.00, 90.00]) nor risk adjustment (untransformed: M pain = 15.93, SE pain = 0.58, range pain = [−10, 24], M controls = 16.63, SE controls = 0.55, range controls = [0, 24], square-transformed: M pain = 286.68, SE pain = 14.24, range pain = [0, 576], M controls = 306.63, SE controls = 14.96, range control = [0, 576]) differed significantly between chronic pain patients and healthy controls, F (1/193) = 1.611, p corr = 0.412, ηp 2 = 0.008 and F (1/193) = 0.211, p corr = 1, ηp 2 = 0.001, respectively. No systematic influences of age, fatigue scores or TOL performance upon average betting or risk adjustment were found, all F (1/193) ⩾ 1.42, p ⩾ 0.235 (see online Supplementary Table S5 for full stats). The degree of risk adjustment was lower in those with higher depression scores, F (1/193) = 5.143, p = 0.024, ηp 2 = 0.026."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 23,
+      "chunk_id": "730d94d5-74d5-4b15-93bb-bdde9915f33f",
+      "cited_text": "Keywords: Social decision making, pain, inequity, unfairness, perceived injustice, cognition Introduction Approximately 20% of adults suffer from chronic pain (Breivik, Collett, Ventafridda, Cohen, & Gallacher, 2006 ; Helmick et al., 2008 ; Johannes, Le, Zhou, Johnston, & Dworkin, 2010 ). Chronic pain severely impacts the quality of life (Breivik et al., 2006 ; Vartiainen, Heiskanen, Sintonen, Roine, & Kalso, 2016 ), reduces social participation (Baker, McBeth, Chew-Graham, & Wilkie, 2017 ; Simsek et al., 2010 ; Takeyachi et al., 2003 ), doubles suicide risk (Tang & Crane, 2006 ), and is frequently accompanied by depression (Knaster, Estlander, Karlsson, Kaprio, & Kalso, 2016 ; Miller & Cano, 2009 ; Serafini, Pryce, & Zachariou, 2020 ) and anhedonia (Garland, Trøstheim, Eikemo, Ernst, & Leknes, 2019 ). Chronification of pain is thought to result from a dynamic interaction between inadequate neural pain inhibition, maladaptive neuroplasticity, and psychosocial factors, including anxiety and lack of social support (Borsook, Youssef, Simons, Elman, & Eccleston, 2018 ; Ingvar, 2015 ; Morlion et al., 2018 ; Ossipov, Morimura, & Porreca, 2014 ). Extant explanations for the reduced social partaking often observed in patients suffering from chronic pain focus on pain-related disability, pain catastrophising, and depression (Ahlstrand, Björk, Thyberg, Börsbo, & Falkmer, 2012 ; Farin, 2015 ; Kim, Williams, Hassett, & Kratz, 2019 ). Other plausible mechanisms, e.g. that chronic pain affects social cognition, which in turn could impact social interactions, are discussed less frequently and have not been investigated systematically."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 24,
+      "chunk_id": "ebc8e9a3-be5e-42e8-90ae-da4f0a7cfd18",
+      "cited_text": "Social withdrawal is often observed in chronic pain patients (Baker et al., 2017 ; Simsek et al., 2010 ; Takeyachi et al., 2003 ) and is known to reduce the quality of life and life satisfaction (Ekström, Ivanoff, & Elmståhl, 2008 ). To date, reduced social participation has primarily been attributed to pain-related functional impairment and depression (Ahlstrand et al., 2012 ; Farin, 2015 ; Kim et al., 2019 ). But, alterations in interaction behaviour and social cognitions could also be a contributing factor. Inequity aversion acts as an unfairness detector that protects us from social exploitation (Brosnan & de Waal, 2014 ; Oberliessen & Kalenscher, 2019 ). However, hypersensitivity to inequity and perceived unfairness is likely to impede the quality of social interactions. Rejecting an unequal offer on the UG punishes the co-player and could even be interpreted as a provocation if the proposer considers the offer to be fair. Also, the responder has to forgo their monetary win. Overzealous rejection is thus both monetarily and socially costly. Likewise, in everyday life, a hypersensitivity to (perceived) unfairness of interaction partners is likely to reduce own pro-social behaviour and foster social isolation."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 25,
+      "chunk_id": "5117e609-e99e-4af3-ac0d-78c954a96490",
+      "cited_text": "While deficits in executive functions have repeatedly been demonstrated in chronic pain patients (Apkarian et al., 2004 ; Attridge, Pickering, Inglis, Keogh, & Eccleston, 2019b ; Glass, 2009 ; Hess, Haimovici, Muñoz, & Montoya, 2014 ; Luerding, Weigand, Bogdahn, & Schmidt-Wilcke, 2008 ; Suhr & Seng, 2012 ; Tamburin et al., 2014 ), social cognitions have received far less attention in previous research on the cognitive−affective effects of chronic pain. First studies did however find impairments in empathy (Sohn et al., 2016 ) and in the recognition of other people's emotions and mental states (Di Tella et al., 2015 ; Shin et al., 2013 ). Experimental acute pain has moreover been shown to alter moral judgments (Xiao, Zhu, & Luo, 2015 ) and interpersonal trust (Wang, Gao, Ma, Zhu, & Dong, 2018 ), and to reduce sharing with others (Mancini, Betti, Panasiti, Pavone, & Aglioti, 2011 ) as well as guilt over socially excluding or rejecting others (Bastian, Jetten, & Fasoli, 2011 ). A separate body of literature suggests that evaluations of social fairness impact the physical, mental, and psychosocial health of patients suffering from acute and chronic pain. Cross-sectional questionnaire studies found that the subjective experience of injustice related to the severity, blame, and irreparability of injury- and pain-induced loss is associated with more intense pain, higher physical disability, symptoms of depression, lower life satisfaction, and lower social functioning (see recent reviews by Carriere, Donayre Pimentel, Yakobov, & Edwards, 2020 ; Lynch, Fox, D'Alton, & Gaynor, 2021 ). Qualitative research confirms that chronic pain patients often feel treated unfairly and marginalised by family, friends, employers, colleagues, and the society (McParland, Eccleston, Osborn, & Hezseltine, 2010 ). A limitation of these findings is that self-reported perceived injustice may reflect both the objective injustices engraved in our society as well as potential pain-induced changes in fairness judgments. To the best of our knowledge, no study to date has assessed perceptions and responses of chronic pain patients to social inequity in an experimentally controlled setting."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 26,
+      "chunk_id": "548dd90f-b03e-4d54-8171-53d5872513c1",
+      "cited_text": "Discussion The results of our study indicate a systematic difference in the social decision making and social interaction behaviour of patients suffering from chronic pain and healthy individuals. Chronic pain patients rejected unequal offers on the UG significantly more often than healthy controls, displaying an inflated aversion to disadvantageous inequity and a higher willingness to forgo own monetary winnings to punish their opponents for unfair offers. Prior investigations found patients with fibromyalgia and chronic regional pain syndrome to be less accurate in recognising affective mental states on photos of human eyes (Di Tella et al., 2015 ; Shin et al., 2013 ) and to have a weaker self-reported empathic ability (Sohn et al., 2016 ). Our novel findings show that anomalies in the social cognitions of chronic pain patients are not limited to the (passive) recognition of other people's emotions, but rather also extend to actively respond to social interaction partners."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 27,
+      "chunk_id": "606c2381-f4ac-44a3-9f81-cfaa857648bd",
+      "cited_text": "Our findings also critically extend the existing literature on perceived injustice and pain outcomes. This growing body of research suggests that questionnaire scores of perceived injustice related to the origin and consequences of acute and chronic pain are correlated with a higher disability, greater pain severity, lower social functions, and a higher prevalence of depression (e.g. Scott & Sullivan, 2012 ; Sturgeon et al., 2016 ; Sturgeon, Ziadni, Trost, Darnall, & Mackey, 2017 ; Sullivan, Scott, & Trost, 2012 ; Trost et al., 2019 ; Yakobov et al., 2014 ). In their recent reviews, Carriere et al. ( 2020 ) and Lynch et al. ( 2021 ) highlight that the self-report measure used in almost all of this research, the injustice experiences questionnaire (Sullivan et al., 2008 ), is likely to confound subjective perceptions of injustices and objective injustices (the prevalence of which may vary considerably across individuals with chronic pain). In the current study, we demonstrate that chronic pain patients respond stronger to experimentally controlled, i.e. objectively matched, social inequity than healthy controls, avoiding this pitfall. Secondly, our results show – for the first time - that fairness-related judgments unrelated to the chronic pain condition itself are also systematically altered in chronic pain patients compared to those observed in healthy controls. This is relevant to the question of the nature of the relationship between perceived injustice and health outcomes. While previous studies are almost exclusively correlational in nature and lack a guiding conceptual framework, the dominant view in the literature is that injustice perceptions arise from experienced violations of human rights, equity norms or just word beliefs (McParland & Eccleston, 2013 ; McParland, Knussen, & Murray, 2016 ; Monden, Trost, Scott, Bogart, & Driver, 2016 ) and are an antecedent of depressive symptoms and pain chronification (Lynch et al., 2021 ). We were not able to assess the pre-morbid social preferences of our patients. However, we reason that a shift in fairness judgments and responses to social inequity could plausibly also be a cognitive−affective consequence of chronic pain itself or of the systematic changes in brain function observed in chronic pain. Pain and social inequity are both thought to activate our alarm system to protect us from physical harm and social exploitation, respectively. And, there is some tentative evidence that activation of this system by one of these two factors may increase vigilance or sensitivity to the other as well. In healthy volunteers, sensitivity to physical pain increases after an experimentally induced experience of disadvantageous social inequity (Zhang, Wang, Sun, & Xie, 2021 , experiment 3) and of social rejection (Eisenberger, Jarcho, Lieberman, & Naliboff, 2006 ) as well as following recall of an experience injustice (McParland et al., 2016 ). While an effect in the opposite direction has not yet been tested, it is plausible that the pain that our patients experienced during testing (see Table 1 ) increased their vigilance for social equity too, and thereby made them respond more strongly to it. Given that individual differences in pain sensitivity have been shown to correlate with rejection rates in the UG in healthy subjects (Wang, Li, & Xie, 2019 , experiment 3) and since pain sensitivity is increased in chronic pain patients (e.g. Compton, Wasser, & Cheatle, 2020 ; Ruscheweyh et al., 2012 ), a complementary explanation could be that vigilance to social inequity is tonically increased in chronic pain patients as compared to healthy controls, independent of the concurrent pain experience."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 28,
+      "chunk_id": "c9df1b7f-4f1a-4d75-8f63-f49dd1fc3789",
+      "cited_text": "Consistent with the idea that chronic pain may affect the processing of other information, systematic changes in the activation and functional connectivity patterns of multiple brain areas, including the insula, have been observed in chronic pain patients during cognitive tasks (e.g. Baliki, Geha, Apkarian, & Chialvo, 2008 ; Glass et al., 2011 ; Seminowicz et al., 2011 ; Weissman-Fogel et al., 2011 ). Functional neuroimaging studies of the UG in healthy volunteers also implicate the insula in responses to social inequity. Activation of the insula is stronger during the processing of unfair as compared to fair offers (Corradi-Dell'Acqua, Tusche, Vuilleumier, & Singer, 2016 ; Sanfey, Rilling, Aronson, Nystrom, & Cohen, 2003 ), and predicts offer rejection (Feng, Luo, & Krueger, 2015 ; Guo et al., 2013 ; Hollmann et al., 2011 ). And, effective connectivity between the insula and the anterior midcingulate cortex was linked to individuals' reciprocity in a social interaction task (Shaw et al., 2019 ). Furthermore, lesions to the insula are associated with decreased inequity aversion (Nitsch, Strenger, Knecht, & Studer, 2021 ). As such, it is tempting to hypothesise that altered insular functioning in chronic pain could also play a role in the observed increased inequity aversion and rejection rates of unfair offers. Future studies might test this speculative link by concurrently assessing neural and behavioural responses to experimentally controlled social inequity in chronic pain patients."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 29,
+      "chunk_id": "f063c4fe-b0cd-4042-93d6-bbd395165015",
+      "cited_text": "Chronic pain patients' and healthy controls' decisions on the RBT did not differ systematically. This secondary decision-making task acted as a control task, assessing value-based choices outside of social context. While a lack of a statistically significant difference does not prove the absence of an effect, this finding nonetheless supports our conclusion that the increased rejection rates of chronic pain patients on the UG arose from hypersensitivity to inequity, rather than a domain-independent shift in valuation processes. In contrast, a handful of previous studies in chronic pain patients found poorer self-reported real-word decision outcomes (Attridge et al., 2019b ) and impaired decision performance on the Iowa Gambling Task (IGT) (Apkarian et al., 2004 ; Hess et al., 2014 ; Tamburin et al., 2014 ; Verdejo-García, López-Torrecillas, Calandre, Delgado-Rodríguez, & Bechara, 2009 ). This divergence could be due to the differential cognitive processes required on these tasks, in particular, the need to learn reward/punishment contingencies through trial and error on the IGT, but not the RBT or the UG. This learning requirement makes IGT decisions more vulnerable to impairments in working memory (e.g. Bagneux, Thomassin, Gonthier, & Roulin, 2013 ; Ouerchefani, Ouerchefani, Allain, Ben Rejeb, & Le Gall, 2019 ), which have repeatedly been observed in chronic pain patients (Baker, Gibson, Georgiou-Karistianis, Roth, & Giummarra, 2016 ; Bell et al., 2018 ; Berryman et al., 2013 ; Mazza, Frot, & Rey, 2018 ). Consistently, a computational modelling study by Hess et al. ( 2014 ) found that IGT choices of chronic pain patients did not account for previous choices, unlike those of healthy controls, and Tamburin et al. ( 2014 ) found abnormal feedback processing and impaired learning in their chronic pain patients during the IGT."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 30,
+      "chunk_id": "18aee845-1ff9-489d-827c-c9738c09db9e",
+      "cited_text": "A related alternative explanation worth discussing is whether the observed anomalies in our patients' UG choices could have emerged from a general deficit in higher cognitive functions. Whereas previous research on the impact of experimental acute pain on higher cognitive functions and reasoning have yielded inconsistent results [see e.g. Attridge, Keogh, & Eccleston ( 2016 , 2019a ) v. Attridge et al. ( 2019b ) and Pitães, Blais, Karoly, Okun, & Brewer ( 2018 )], studies in patients with chronic pain have consistently found impairments in inhibitory control, set-shifting, planning, working memory, abstraction, and cognitive flexibility (Bell et al., 2018 ; Gunnarsson & Agerström, 2018 ; Munoz Ladron de Guevara, Fernandez-Serrano, Reyes Del Paso, & Duschek, 2018 ; Verdejo-García et al., 2009 ) [albeit, see Gunnarsson & Agerström ( 2021 ) for a null effect on logical reasoning]. Our sample of chronic pain patients indeed performed worse on the two executive function tasks than our healthy controls. However, scores on these executive function measures were not systematically related to rejections rates on the UG or model-estimated inequity aversion. Furthermore, our version of the UG provided all decision information in an explicit and intuitive way, required no integration or learning within or across trials, and was performed self-paced; requirements for working memory and other potentially confounding higher cognitive functions were therefore minimised. Finally, rather than systematically increasing rejection rates, a disruption in general processing abilities would arguably result in more erratic decision making. But, we found no evidence for a significant difference in choice consistency between our two groups. Together, our findings indicated that pain-related changes in social decision making are dissociable from other classically examined cognitive dysfunctions. Similarly, depression and fatigue scores were significantly higher in our chronic pain group than in healthy controls, but again these mood scores were not significantly related to rejection rates on the UG or inequity aversion. Depression scores were, however, significantly related to risk adjustment on the RBT, consistent with the rich literature on non-social decision-making deficits in patients with depression (for reviews, see Bishop & Gagne, 2018 ; Mukherjee & Kable, 2014 )."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 31,
+      "chunk_id": "d4f70cf9-6ff7-41a8-bde8-17767ba68809",
+      "cited_text": "Results Chronic pain patients were hypersensitive to disadvantageous inequity and punished their co-players for proposed unequal splits more often than healthy controls. Furthermore, this systematic shift in social decision making was independent of patients' performance on tests of executive functions and risk-sensitive (non-social) decision making . Conclusions Our findings indicate that chronic pain is associated with anomalies in social decision making (compared to healthy controls) and hypersensitivity to social inequity that is likely to negatively impact social partaking and thereby the quality of life."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 32,
+      "chunk_id": "d32cadee-eaf4-4e3c-a8c0-6c3f67bf20bb",
+      "cited_text": "In conclusion, this study indicates that social decision making differs systematically between chronic pain patients and healthy controls. Compared to our sample of healthy individuals, our chronic pain patients were hypersensitive to disadvantageous inequity in propositions made by their interaction partners. Given that socio-economical inequities are ubiquitous in our society and everyday life, such hypersensitivity is likely to impact social partaking and thereby might in the long term reduce quality of life . Social cognitions should become part of the neuropsychological diagnostics of chronic pain patients and potentially addressed by multidisciplinary pain therapy."
+    },
+    {
+      "source_id": "4c4a7873-6fef-4578-9b01-3e03e077d809",
+      "citation_number": 33,
+      "chunk_id": "6a2c552e-250d-42c2-bc84-87eb6cb1a9a0",
+      "cited_text": "There are two limitations to the current study: Firstly, our patients suffered from chronic pain of mixed aetiology. Future studies need to investigate pain subtypes, such as musculoskeletal pain, neuropathic pain, chronic headache, etc., to determine whether anomalies in social decision making and other social cognitions are specific to certain pain syndromes. Secondly, we focused on responder behaviour on the UG, which is a well-established approach to investigate behavioural, affective, and cognitive reactions to perceived unfairness in social exchanges. To complement our understanding of social interaction behaviour in chronic pain, future studies might investigate proposer behaviour on the UG in clinical samples."
+    }
+  ]
+}

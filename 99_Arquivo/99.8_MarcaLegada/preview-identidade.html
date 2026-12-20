@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homeostatica — Preview de Identidade Visual & Design System</title>
+  <!-- Fontes exatamente conforme 00-design-system.md para visualização fiel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Capriola&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Design Tokens preservados integralmente de 00-design-system.md */
+    :root {
+      --color-brand-blue: #121C4F;
+      --color-brand-blue-secondary: #2C3B8E;
+      --color-brand-blue-tertiary: #24327A;
+      --color-brand-green: #14572A;
+      --color-brand-brown: #392E22;
+      --color-brand-violet: #8A7A9B;
+
+      --color-cream-light: #F6F1E7;
+      --color-extra-soft-beige: #FAF7F2;
+      --color-warm-sand: #E9DFC8;
+      --color-soft-beige: #DCCFB6;
+      --color-golden-light: #EDC967;
+
+      /* Cores exclusivas de identificação dos 5 grupos emocionais */
+      --color-emotion-threat: #6F8FA6;
+      --color-emotion-self: #D49A73;
+      --color-emotion-loss: #8A7A9B;
+      --color-emotion-conflict: #A24444;
+      --color-emotion-stress: #7F9F88;
+
+      /* Tokens semânticos de estado */
+      --color-danger: #A24444;
+      --color-success: #2D8A4E;
+      --color-positive: #00674F;
+      --color-warning: #C9A227;
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Public Sans', Arial, sans-serif;
+      --font-geom: 'Montserrat', Arial, sans-serif;
+      --font-logo-current: 'Capriola', 'Public Sans', sans-serif;
+      --font-wordmark: var(--font-serif);
+    }
+
+    [data-wordmark="cormorant"] { --font-wordmark: 'Cormorant Garamond', Georgia, serif; }
+    [data-wordmark="capriola"] { --font-wordmark: 'Capriola', sans-serif; }
+    [data-wordmark="public"] { --font-wordmark: 'Public Sans', sans-serif; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* Uso estrito de --color-brand-brown no corpo em vez de preto puro */
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-extra-soft-beige);
+      color: var(--color-brand-brown);
+      line-height: 1.6;
+    }
+
+    .lab-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--color-soft-beige);
+      padding: 12px 24px;
+    }
+
+    .lab-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .lab-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--color-brand-blue);
+    }
+
+    .lab-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .ctrl-group {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--color-cream-light);
+      border: 1px solid var(--color-soft-beige);
+      padding: 4px;
+      border-radius: 999px;
+    }
+
+    .ctrl-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-brand-brown);
+      padding: 0 8px;
+      opacity: 0.75;
+    }
+
+    .pill-btn {
+      border: none;
+      background: transparent;
+      color: var(--color-brand-brown);
+      font-family: inherit;
+      font-size: 0.77rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .pill-btn.active {
+      background: var(--color-brand-blue);
+      color: var(--color-extra-soft-beige);
+    }
+
+    .wrap {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 32px 24px 72px;
+    }
+
+    .intro-banner {
+      background: var(--color-cream-light);
+      border: 1px solid var(--color-soft-beige);
+      border-radius: 20px;
+      padding: 26px 30px;
+      margin-bottom: 36px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-brand-green);
+      margin-bottom: 6px;
+    }
+
+    h1, h2 {
+      font-family: var(--font-serif);
+      color: var(--color-brand-blue);
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+    }
+
+    .section-head {
+      margin: 44px 0 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--color-soft-beige);
+    }
+
+    .section-head h2 { font-size: 1.95rem; }
+    .section-head p {
+      color: var(--color-brand-brown);
+      margin-top: 6px;
+      max-width: 78ch;
+      font-size: 0.94rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    @media (max-width: 960px) {
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--color-cream-light);
+      border: 1px solid var(--color-soft-beige);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    .card.highlight {
+      border: 2px solid var(--color-brand-blue-secondary);
+      box-shadow: 0 10px 26px -8px rgba(18, 28, 79, 0.12);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--color-warm-sand);
+      color: var(--color-brand-blue);
+    }
+
+    .badge.rec {
+      background: var(--color-brand-green);
+      color: var(--color-extra-soft-beige);
+    }
+
+    .stage-light {
+      background: var(--color-extra-soft-beige);
+      border: 1px solid var(--color-soft-beige);
+      border-radius: 14px;
+      padding: 26px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 14px 0 10px;
+      min-height: 140px;
+    }
+
+    .stage-dark {
+      background: var(--color-brand-blue);
+      color: var(--color-extra-soft-beige);
+      border-radius: 14px;
+      padding: 20px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      min-height: 98px;
+    }
+
+    .lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .lockup-stack {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-align: center;
+    }
+
+    .wordmark {
+      font-family: var(--font-wordmark);
+      font-weight: 600;
+      font-size: 1.7rem;
+      line-height: 1;
+    }
+
+    .scale-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--color-extra-soft-beige);
+      border: 1px solid var(--color-soft-beige);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-top: 10px;
+    }
+
+    .scale-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.68rem;
+      color: var(--color-brand-brown);
+    }
+
+    .mono-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .mono-chip {
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 600;
+    }
+
+    /* Swatches */
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .swatch-card {
+      background: var(--color-extra-soft-beige);
+      border: 1px solid var(--color-soft-beige);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .swatch-color {
+      height: 58px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 7px 10px;
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+
+    .swatch-meta {
+      padding: 9px 10px;
+      font-size: 0.72rem;
+      line-height: 1.45;
+    }
+
+    .swatch-meta code {
+      display: block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.67rem;
+      opacity: 0.85;
+    }
+
+    /* Pílulas das 5 emoções com leitura acessível sobre bege */
+    .emo-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--color-extra-soft-beige);
+      border: 1px solid var(--color-soft-beige);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--color-brand-brown);
+    }
+
+    .emo-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .sim-site {
+      background: var(--color-extra-soft-beige);
+      border: 1px solid var(--color-soft-beige);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    .sim-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 22px;
+      border-bottom: 1px solid var(--color-soft-beige);
+      background: var(--color-cream-light);
+    }
+
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--color-golden-light);
+      color: var(--color-brand-blue);
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 10px 18px;
+      border-radius: 999px;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--color-brand-blue);
+      color: var(--color-extra-soft-beige);
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 10px 18px;
+      border-radius: 999px;
+    }
+
+    .disclaimer-box {
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: var(--color-warm-sand);
+      border-left: 3px solid var(--color-brand-blue);
+      font-size: 0.74rem;
+      color: var(--color-brand-brown);
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body data-wordmark="cormorant">
+
+  <header class="lab-bar">
+    <div class="lab-inner">
+      <div class="lab-title">Homeostatica · Flor de Lótus Simétrica & Design System Consolidado</div>
+      <div class="lab-controls">
+        <div class="ctrl-group" role="group" aria-label="Variação da Logo">
+          <span class="ctrl-label">Logo</span>
+          <button class="pill-btn" data-set-logo="V1" onclick="setLogo('V1')">1 · Traço Fiel</button>
+          <button class="pill-btn active" data-set-logo="V2" onclick="setLogo('V2')">2 · Traço Encorpado</button>
+          <button class="pill-btn" data-set-logo="V3" onclick="setLogo('V3')">3 · Bicolor Institucional</button>
+        </div>
+        <div class="ctrl-group" role="group" aria-label="Fonte do Wordmark">
+          <span class="ctrl-label">Wordmark</span>
+          <button class="pill-btn active" data-set-wordmark="cormorant" onclick="setWordmark('cormorant')">Cormorant</button>
+          <button class="pill-btn" data-set-wordmark="capriola" onclick="setWordmark('capriola')">Capriola (Atual)</button>
+          <button class="pill-btn" data-set-wordmark="public" onclick="setWordmark('public')">Public Sans</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro-banner">
+      <span class="eyebrow">Vetorização do Esboço + Organização do Design System Atual</span>
+      <h1 style="font-size: 2.35rem;">Flor de Lótus Simétrica & Sistema Visual Homeostatica</h1>
+      <p style="margin-top: 8px; max-width: 80ch;">
+        Seu esboço no papel foi vetorizado em <strong>SVG puro</strong> mantendo os <strong>ângulos retos/facetados</strong>, a <strong>simetria axial exata</strong> e as <strong>3 camadas conceituais</strong> (flor de lótus + duas figuras comemorando com braços erguidos + terceira figura menor na base). Toda a paleta e as fontes de <code style="font-size:0.86em;">00-design-system.md</code> — incluindo <code style="font-size:0.86em;">--color-brand-brown</code> (<code style="font-size:0.86em;">#392E22</code>) e <code style="font-size:0.86em;">--color-golden-light</code> (<code style="font-size:0.86em;">#EDC967</code>) — foram preservadas integralmente.
+      </p>
+    </section>
+
+    <!-- SEÇÃO 1: 3 REFINAMENTOS DO ESBOÇO EM SVG PURO -->
+    <div class="section-head">
+      <h2>1. Vetorização do Seu Esboço (3 Refinamentos em SVG Puro)</h2>
+      <p>Grade matemática exata (<code style="font-size:0.85em;">viewBox="0 0 120 120"</code>) com simetria espelhada em torno do eixo central (<code style="font-size:0.85em;">x = 60</code>). Compare o peso do traço em tamanhos grandes, em <strong>16px (favicon)</strong> e em monocromático com <code style="font-size:0.85em;">#392E22</code> (marrom institucional).</p>
+    </div>
+
+    <div class="grid-3">
+      <!-- VARIAÇÃO 1: TRAÇO FIEL -->
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="badge">Variação 1 · Traço Fiel</span>
+        </div>
+        <p style="font-size:0.84rem; margin-top:8px;">
+          Mantém o traço mais leve e arquitetônico (<code style="font-size:0.85em;">stroke: 6</code>), com pontas angulares limpas (<code style="font-size:0.85em;">miter</code>). Muito elegante em capa de livro, papelaria e fundo claro.
+        </p>
+
+        <div class="stage-light">
+          <div class="lockup-stack">
+            <svg width="72" height="72" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Homeostatica V1">
+              <!-- Camada superior (coroa / braços altos) -->
+              <path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+              <!-- Camada média (figura frontal celebrando) -->
+              <path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+              <!-- Camada inferior (cabeça / terceira figura central) -->
+              <path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+            </svg>
+            <div class="wordmark" style="color:#121C4F;">Homeostatica</div>
+          </div>
+        </div>
+
+        <div class="stage-dark">
+          <div class="lockup">
+            <svg width="46" height="46" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#FAF7F2" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#FAF7F2" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#EDC967" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/>
+            </svg>
+            <div class="wordmark" style="font-size:1.35rem; color:#FAF7F2;">Homeostatica</div>
+          </div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-item">
+            <svg width="40" height="40" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            <span>40px</span>
+          </div>
+          <div class="scale-item">
+            <svg width="24" height="24" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            <span>24px</span>
+          </div>
+          <div class="scale-item">
+            <svg width="16" height="16" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            <span>16px</span>
+          </div>
+        </div>
+
+        <div class="mono-row">
+          <div class="mono-chip" style="background:#FAF7F2; color:#392E22; border:1px solid #DCCFB6;">
+            <svg width="24" height="24" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#392E22" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#392E22" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#392E22" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            Mono Marrom
+          </div>
+          <div class="mono-chip" style="background:#392E22; color:#FAF7F2;">
+            <svg width="24" height="24" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#FAF7F2" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#FAF7F2" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#FAF7F2" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            Mono Claro
+          </div>
+        </div>
+      </article>
+
+      <!-- VARIAÇÃO 2: TRAÇO ENCORPADO (RECOMENDADO) -->
+      <article class="card highlight">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="badge">Variação 2 · Traço Encorpado</span>
+          <span class="badge rec">Melhor Legibilidade</span>
+        </div>
+        <p style="font-size:0.84rem; margin-top:8px;">
+          Mesma geometria simétrica do seu esboço, com traço encorpado (<code style="font-size:0.85em;">stroke: 8.5</code>) e respiro calibrado para não fechar nem sumir em <strong>16px</strong>, avatar social ou folheto impresso.
+        </p>
+
+        <div class="stage-light">
+          <div class="lockup-stack">
+            <svg width="72" height="72" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Homeostatica V2">
+              <path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+            </svg>
+            <div class="wordmark" style="color:#121C4F;">Homeostatica</div>
+          </div>
+        </div>
+
+        <div class="stage-dark">
+          <div class="lockup">
+            <svg width="46" height="46" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#FAF7F2" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#FAF7F2" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#EDC967" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+            </svg>
+            <div class="wordmark" style="font-size:1.35rem; color:#FAF7F2;">Homeostatica</div>
+          </div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-item">
+            <svg width="40" height="40" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            <span>40px</span>
+          </div>
+          <div class="scale-item">
+            <svg width="24" height="24" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            <span>24px</span>
+          </div>
+          <div class="scale-item">
+            <svg width="16" height="16" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="9" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="9" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="9" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            <span>16px</span>
+          </div>
+        </div>
+
+        <div class="mono-row">
+          <div class="mono-chip" style="background:#FAF7F2; color:#392E22; border:1px solid #DCCFB6;">
+            <svg width="24" height="24" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#392E22" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#392E22" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#392E22" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            Mono Marrom
+          </div>
+          <div class="mono-chip" style="background:#392E22; color:#FAF7F2;">
+            <svg width="24" height="24" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#FAF7F2" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#FAF7F2" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#FAF7F2" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            Mono Claro
+          </div>
+        </div>
+      </article>
+
+      <!-- VARIAÇÃO 3: BICOLOR INSTITUCIONAL (3 CAMADAS DISTINTAS) -->
+      <article class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="badge">Variação 3 · 3 Camadas em Cor</span>
+        </div>
+        <p style="font-size:0.84rem; margin-top:8px;">
+          Diferencia visualmente as 3 figuras da sua paleta (<code style="font-size:0.85em;">#121C4F</code> Azul, <code style="font-size:0.85em;">#14572A</code> Verde Floresta e <code style="font-size:0.85em;">#C9A227</code> Dourado/Âmbar na base), reforçando a profundidade e os 3 planos.
+        </p>
+
+        <div class="stage-light">
+          <div class="lockup-stack">
+            <svg width="72" height="72" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Homeostatica V3">
+              <path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#14572A" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#C9A227" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+            </svg>
+            <div class="wordmark" style="color:#121C4F;">Homeostatica</div>
+          </div>
+        </div>
+
+        <div class="stage-dark">
+          <div class="lockup">
+            <svg width="46" height="46" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#FAF7F2" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#DCCFB6" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+              <path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#EDC967" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/>
+            </svg>
+            <div class="wordmark" style="font-size:1.35rem; color:#FAF7F2;">Homeostatica</div>
+          </div>
+        </div>
+
+        <div class="scale-row">
+          <div class="scale-item">
+            <svg width="40" height="40" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#14572A" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#C9A227" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            <span>40px</span>
+          </div>
+          <div class="scale-item">
+            <svg width="24" height="24" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#14572A" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#C9A227" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            <span>24px</span>
+          </div>
+          <div class="scale-item">
+            <svg width="16" height="16" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="9" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#14572A" stroke-width="9" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#C9A227" stroke-width="9" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            <span>16px</span>
+          </div>
+        </div>
+
+        <div class="mono-row">
+          <div class="mono-chip" style="background:#FAF7F2; color:#392E22; border:1px solid #DCCFB6;">
+            <svg width="24" height="24" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#392E22" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#392E22" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#392E22" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            Mono Marrom
+          </div>
+          <div class="mono-chip" style="background:#392E22; color:#FAF7F2;">
+            <svg width="24" height="24" viewBox="0 0 120 120"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#FAF7F2" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#FAF7F2" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#FAF7F2" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>
+            Mono Claro
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- SEÇÃO 2: PALETA COMPLETA PRESERVADA -->
+    <div class="section-head">
+      <h2>2. Sua Paleta Completa Organizada (OKLCH · HEX · CMYK)</h2>
+      <p>Todas as cores de <code style="font-size:0.85em;">00-design-system.md</code> documentadas com suas funções exatas: <code style="font-size:0.85em;">--color-brand-brown</code> (<code style="font-size:0.85em;">#392E22</code>) no texto de corpo, os dourados (<code style="font-size:0.85em;">#EDC967</code> e <code style="font-size:0.85em;">#C9A227</code>) nos CTAs/alertas, e as <strong>5 cores emocionais</strong> com regra de uso restrito para identificação de grupos.</p>
+    </div>
+
+    <div class="card">
+      <h3 style="font-size:1rem; color:var(--color-brand-blue); margin-bottom:4px;">Brand Core, Superfícies & Dourados (Preservados)</h3>
+      <div class="swatch-grid">
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#121C4F; color:#FAF7F2;"><span>brand-blue</span><span>15.06:1</span></div>
+          <div class="swatch-meta"><strong>Azul Institucional</strong><code>#121C4F</code><code>oklch(0.254 0.094 269.9)</code><code>CMYK 77/65/0/69</code></div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#2C3B8E; color:#FAF7F2;"><span>blue-secondary</span><span>9.26:1</span></div>
+          <div class="swatch-meta"><strong>Azul Hover / Ação</strong><code>#2C3B8E</code><code>oklch(0.392 0.138 270.9)</code><code>CMYK 69/58/0/44</code></div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#14572A; color:#FAF7F2;"><span>brand-green</span><span>8.10:1</span></div>
+          <div class="swatch-meta"><strong>Verde Floresta</strong><code>#14572A</code><code>oklch(0.404 0.099 150.0)</code><code>CMYK 77/0/52/66</code></div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#392E22; color:#FAF7F2;"><span>brand-brown</span><span>12.38:1</span></div>
+          <div class="swatch-meta"><strong>Marrom Corpo (Sem Preto)</strong><code>#392E22</code><code>oklch(0.310 0.026 69.1)</code><code>CMYK 0/19/40/78</code></div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#EDC967; color:#121C4F;"><span>golden-light</span><span>8.88:1*</span></div>
+          <div class="swatch-meta"><strong>Dourado CTA / Ouro</strong><code>#EDC967</code><code>oklch(0.848 0.124 89.4)</code><code>CMYK 0/15/57/7</code></div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#C9A227; color:#121C4F;"><span>warning / ouro 2</span><span>5.8:1*</span></div>
+          <div class="swatch-meta"><strong>Dourado Moderado</strong><code>#C9A227</code><code>warning / destaque</code><code>CMYK 0/20/81/21</code></div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#FAF7F2; color:#392E22; border-bottom:1px solid #DCCFB6;"><span>extra-soft-beige</span><span>Logado</span></div>
+          <div class="swatch-meta"><strong>Fundo Área Logada</strong><code>#FAF7F2</code><code>oklch(0.977 0.007 80.7)</code><code>CMYK 0/1/3/2</code></div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-color" style="background:#F6F1E7; color:#392E22; border-bottom:1px solid #DCCFB6;"><span>cream-light</span><span>Público</span></div>
+          <div class="swatch-meta"><strong>Fundo Área Pública</strong><code>#F6F1E7</code><code>oklch(0.959 0.014 84.6)</code><code>CMYK 0/2/6/4</code></div>
+        </div>
+      </div>
+
+      <h3 style="font-size:1rem; color:var(--color-brand-blue); margin:20px 0 6px;">Cores dos 5 Grupos Emocionais (Uso Exclusivo de Identificação)</h3>
+      <p style="font-size:0.84rem; margin-bottom:10px;">
+        <strong>Regra documentada:</strong> Estas 5 cores discretas identificam exclusivamente o grupo emocional correspondente (em tags, ícones, bordas laterais ou gráficos). Como são suaves, o rótulo de texto é sempre escrito em <code style="font-size:0.85em;">#392E22</code> (<code style="font-size:0.85em;">brand-brown</code>) para garantir legibilidade total sem alterar suas cores originais:
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <span class="emo-tag"><span class="emo-dot" style="background:#6F8FA6;"></span>Ameaça · #6F8FA6</span>
+        <span class="emo-tag"><span class="emo-dot" style="background:#D49A73;"></span>Autoimagem · #D49A73</span>
+        <span class="emo-tag"><span class="emo-dot" style="background:#8A7A9B;"></span>Perda · #8A7A9B</span>
+        <span class="emo-tag"><span class="emo-dot" style="background:#A24444;"></span>Conflito · #A24444</span>
+        <span class="emo-tag"><span class="emo-dot" style="background:#7F9F88;"></span>Estresse · #7F9F88</span>
+      </div>
+    </div>
+
+    <!-- SEÇÃO 3: SIMULADOR INTEGRADO COM SUAS FONTES E CORES -->
+    <div class="section-head">
+      <h2>3. Simulador nos Canais Reais (Suas Fontes + Sua Paleta + Sua Logo)</h2>
+      <p>Use os controles no topo para alternar a variação da Flor de Lótus (1, 2 ou 3) e comparar o wordmark em <code style="font-size:0.85em;">Cormorant Garamond</code> (editorial) vs. <code style="font-size:0.85em;">Capriola</code> (atual do seu design system) vs. <code style="font-size:0.85em;">Public Sans</code>.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="sim-site">
+        <div class="sim-nav">
+          <div class="lockup" style="gap:10px;">
+            <span class="active-logo-slot" data-size="30"></span>
+            <span style="font-family:var(--font-wordmark); font-weight:700; font-size:1.2rem; color:var(--color-brand-blue);">Homeostatica</span>
+          </div>
+          <span class="btn-cta" style="padding:7px 14px; font-size:0.76rem;">Mapeamento Inicial</span>
+        </div>
+        <div style="padding:26px 24px;">
+          <span style="font-size:0.73rem; font-weight:700; letter-spacing:0.07em; text-transform:uppercase; color:var(--color-brand-green);">Algoritmo Emocional · Autorregulação</span>
+          <h3 style="font-family:var(--font-serif); font-size:2.05rem; line-height:1.1; color:var(--color-brand-blue); margin-top:8px;">
+            Recupere seu equilíbrio interno através da inteligência emocional.
+          </h3>
+          <p style="font-size:0.95rem; margin-top:10px; color:var(--color-brand-brown);">
+            O que sentimos não fica só no peito. Mapeie sinais nos 5 grupos emocionais com privacidade absoluta e bases fisiológicas rastreáveis.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;">
+            <span class="btn-cta">Começar Mapeamento Gratuito</span>
+            <span class="btn-secondary">Conhecer Trilhas</span>
+          </div>
+          <div style="margin-top:20px; padding-top:14px; border-top:1px solid var(--color-soft-beige); display:flex; flex-wrap:wrap; gap:8px;">
+            <span class="emo-tag"><span class="emo-dot" style="background:#6F8FA6;"></span>Ameaça</span>
+            <span class="emo-tag"><span class="emo-dot" style="background:#D49A73;"></span>Autoimagem</span>
+            <span class="emo-tag"><span class="emo-dot" style="background:#8A7A9B;"></span>Perda</span>
+            <span class="emo-tag"><span class="emo-dot" style="background:#A24444;"></span>Conflito</span>
+            <span class="emo-tag"><span class="emo-dot" style="background:#7F9F88;"></span>Estresse</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between; min-height:330px;">
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px;">
+            <div class="lockup" style="gap:10px;">
+              <span class="active-logo-slot" data-size="34"></span>
+              <div>
+                <div style="font-family:var(--font-wordmark); font-weight:700; font-size:1.25rem; color:var(--color-brand-blue); line-height:1;">Homeostatica</div>
+                <div style="font-size:0.64rem; letter-spacing:0.07em; text-transform:uppercase; color:var(--color-brand-brown); opacity:0.75; margin-top:3px;">Folheto Impresso · CMYK</div>
+              </div>
+            </div>
+            <span class="badge">Estatística: <span style="font-family:var(--font-geom); margin-left:4px;">14 Emoções</span></span>
+          </div>
+          <h3 style="font-family:var(--font-serif); font-size:1.75rem; line-height:1.12; color:var(--color-brand-blue);">
+            Ciência da autorregulação aplicada ao dia a dia.
+          </h3>
+          <p style="font-size:0.92rem; margin-top:10px; color:var(--color-brand-brown);">
+            Programa educativo digital em autosserviço para gerenciar a própria homeostase, no seu tempo e sem exposição.
+          </p>
+        </div>
+        <div class="disclaimer-box">
+          <strong>Aviso Educativo:</strong> A Homeostatica e o Algoritmo Emocional têm caráter estritamente educativo e de bem-estar. Não realizam diagnóstico nem substituem atendimento médico ou psicológico. Em crise aguda, ligue <strong>CVV 188</strong> ou <strong>SAMU 192</strong>.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const LOGOS = {
+      V1: (s) => `<svg width="${s}" height="${s}" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="6" stroke-linejoin="miter" stroke-linecap="square"/></svg>`,
+      V2: (s) => `<svg width="${s}" height="${s}" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#14572A" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>`,
+      V3: (s) => `<svg width="${s}" height="${s}" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M 38 58 L 14 18 L 43 44 L 60 12 L 77 44 L 106 18 L 82 58" fill="none" stroke="#121C4F" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 28 102 L 10 56 L 40 78 L 60 44 L 80 78 L 110 56 L 92 102" fill="none" stroke="#14572A" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/><path d="M 46 102 L 60 80 L 74 102" fill="none" stroke="#C9A227" stroke-width="8.5" stroke-linejoin="miter" stroke-linecap="square"/></svg>`
+    };
+
+    function setActive(attr, val) {
+      document.querySelectorAll(`[data-set-${attr}]`).forEach(btn => {
+        btn.classList.toggle('active', btn.dataset[`set${attr.charAt(0).toUpperCase() + attr.slice(1)}`] === val);
+      });
+    }
+
+    function setLogo(key) {
+      document.querySelectorAll('.active-logo-slot').forEach(el => {
+        el.innerHTML = LOGOS[key](el.dataset.size || 32);
+      });
+      setActive('logo', key);
+    }
+
+    function setWordmark(key) {
+      document.body.setAttribute('data-wordmark', key);
+      setActive('wordmark', key);
+    }
+
+    setLogo('V2');
+  </script>
+</body>
+</html>

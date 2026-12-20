@@ -1,0 +1,497 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Hwang G, Blair NOP, Ward BD, McAuliffe TL, Claesges SA, Webber AR, Hainsworth KR, Wang Y, Reynolds CF, Stein EA, Goveas JS [1-4].\n- **Exact Full Title:** Amygdala-centered emotional processing in Prolonged Grief Disorder: Relationship with clinical symptomatology [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Biol Psychiatry Cogn Neurosci Neuroimaging*, 2024 Dec 24 (Issue date 2025 Dec; available in PMC 2025 Dec 24), 10(12):1284–1293, doi: 10.1016/j.bpsc.2024.12.008 / https://pmc.ncbi.nlm.nih.gov/articles/PMC12185774/ [1, 5, 6].\n- **Study Design:** Cross-sectional observational neuroimaging study using task-based functional MRI (fMRI), resting-state fMRI, and generalized psychophysiological interaction (gPPI) analyses [7-10].\n- **Population / Sample:** Seventy-two chronically grieving older adults were initially enrolled (overall sample age reported in abstract as 61.5 ± 8.9 years), equated for age, sex, and time since loss across two groups [7, 11]:\n  - **Probable Prolonged Grief Disorder (PGD):** *n* = 34 enrolled; 1 excluded for excessive head motion (mean framewise displacement > 0.5 mm), yielding *n* = 33 analyzed (mean age 61.8 ± 8.8 years, range 46–82; 28 female, 5 male) [11-13]. Of these, 26 met criteria for a current psychiatric disorder (18 depressive disorder with comorbidities, 1 depressive disorder only, 7 trauma- and stressor-related disorder only) [14].\n  - **Integrated Grief (IG):** *n* = 38 analyzed (mean age 63.5 ± 7.8 years, range 51–79; 35 female, 3 male) [11, 13].\n  - **Antidepressant Use:** 24 participants (34%) across the total sample (PGD: *n* = 16; IG: *n* = 8) were taking stable doses of antidepressants [10, 13, 14].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Tools Measured:**\n  - **PGD Classification:** Prolonged Grief-13 item Revised scale (PG-13-R; PGD ≥ 25, IG < 20) and clinician-administered Structured Clinical Interview for Complicated Grief (SCI-CG) [11].\n  - **Grief-Specific Symptoms:** Inventory of Complicated Grief (ICG) subscales (yearning and preoccupation with the deceased; anger and bitterness; avoidance or proximity seeking), Impact of Event Scale-Revised (IES-R) intrusive thinking subscale, and UCLA Loneliness Scale [15].\n  - **Comorbidities, Cognition & Medical Burden:** Hamilton Depression Rating Scale (HAM-D), Hamilton Anxiety Rating Scale (HAM-A), PTSD Checklist for DSM-5 (PCL-5), Montreal Cognitive Assessment (MoCA), and Cumulative Illness Rating Scale – Geriatrics version (CIRS-G) [15].\n- **Neuroimaging Protocol & Regions of Interest (ROIs):**\n  - Acquired on a GE SIGNA Premier 3T MRI: 7 min 30 s eyes-closed resting-state fMRI and 7 min Hariri emotional faces vs. shapes matching task (fearful, angry, surprised, neutral faces vs. shapes; primary contrast: fearful + angry faces minus shapes) [8, 12].\n  - *A priori* bilateral ROIs: amygdala, dorsal anterior cingulate cortex (dACC), anterior insula (aIns), and dorsolateral prefrontal cortex (dlPFC), analyzed with age, sex, education, log-transformed time since loss, and HAM-D as covariates [7, 12, 16].\n- **Demographic, Clinical & Behavioral Results:**\n  - **Group Differences:** No significant differences in age, sex, time since loss, MoCA, CIRS-G, antidepressant treatment, or fMRI head motion (all *p* > 0.12) [13, 14]. The PGD group had fewer years of education (*p* = 0.010), higher PG-13-R, HAM-D, HAM-A, and PCL-5 scores (*p* < 0.001), higher current psychiatric disorder prevalence (*p* < 0.001), and a higher proportion of spousal loss (58% vs. 53% parental loss in IG; *p* = 0.002) [13, 14].\n  - **Task Behavior:** Overall matching accuracy exceeded 85%, with no group differences in accuracy or reaction time (*p* > 0.2) [17].\n- **Primary Neuroimaging Findings (Direction & Significance):**\n  - **Elevated Right Amygdala Activation:** PGD showed significantly higher right amygdala (R_Amyg) activation to negative emotional stimuli compared to IG (cluster size = 27 voxels, peak MNI = [24, −8, −16], peak *z* = 3.66, *p* corr < 0.05) [18, 19]. R_Amyg activity positively correlated with intrusive thinking in PGD (*r* = 0.37, *p* raw = 0.036), though this did not survive FDR correction [18, 19].\n  - **Null *A Priori* & Contrast Findings:** No significant group activation differences were found in the left amygdala, aIns, dACC, or dlPFC [18], nor in exploratory neutral-minus-shape or surprise-minus-shape contrasts across *a priori* ROIs or whole-brain analyses [10].\n  - **Reduced Task-Dependent Connectivity (gPPI):** PGD exhibited lower task-dependent functional connectivity (FC) between the R_Amyg seed and bilateral posterior cingulate cortex (PCC)/precuneus compared to IG (cluster size = 733 voxels, peak MNI = [6, −46, 16], peak *z* = −4.45, *p* corr < 0.05) [19, 20]. R_Amyg–PCC/precuneus FC negatively correlated with avoidance of loss reminders in PGD (*r* = −0.42, *p* raw = 0.014, *p* FDR = 0.069), but not in IG [19, 20].\n  - **Elevated Resting-State Connectivity (rsFC):** PGD showed higher rsFC between the R_Amyg seed and bilateral thalamus (particularly the mediodorsal thalamic nucleus [MD]) compared to IG (cluster size = 1,040 voxels, peak MNI = [14, −36, 8], peak *z* = 6.044, *p* corr < 0.05) [21, 22]. R_Amyg–thalamus rsFC negatively correlated with loneliness in PGD (*r* = −0.37, *p* raw = 0.032), which did not survive FDR correction [21].\n- **Exploratory Whole-Brain & Moderation Findings (within PGD):**\n  - **Negative Correlations with Avoidance:** Task activation negatively correlated with avoidance of loss reminders in bilateral medial prefrontal cortex (mPFC; peak *r* = −0.671), right pre-/post-central gyrus (peak *r* = −0.672), left supplementary motor cortex + bilateral mPFC (peak *r* = −0.721), left lateral occipital cortex (peak *r* = −0.707), and bilateral ACC (peak *r* = −0.740) [23, 24].\n  - **Positive Correlation with Loneliness:** Task activation in left mPFC extending to subgenual ACC positively correlated with loneliness (peak *r* = 0.767) [23, 24].\n  - **Moderation by Time Since Loss:** More recent loss strengthened the negative correlations between mPFC and avoidance (*z* = 3.33, *p* FDR = 0.003) and between right central gyrus and avoidance (*z* = 3.07, *p* FDR = 0.009) [25].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Nosology & Biobehavioral Attachment Model:** Most bereaved individuals adapt within ~1 year (IG), whereas 7–10% develop PGD (DSM-5-TR, ICD-11), which is clinically distinct from major depressive disorder (MDD) and post-traumatic stress disorder (PTSD) (Mauro et al., 2019; Prigerson et al., 2021, 2022, 1996; Boelen et al., 2003) [26, 27]. In the biobehavioral attachment-based model, PGD is conceptualized as a stress response syndrome resulting from failure to integrate the loss of an attachment figure into mental representations due to maladaptive emotion regulation strategies such as avoidance coping (Shear & Shair, 2005; Shear et al., 2007; Maccallum & Bryant, 2013; Eisma & Stroebe, 2021) [27, 28].\n- **Amygdala, Stress & Emotional Memory:** The amygdala evaluates biological significance, sadness, separation distress, threat detection, and emotional memory storage/retrieval (Pessoa & Adolphs, 2010; Cahill & McGaugh, 1998; Hamann, 2001) [27, 29-31]. Animal and human research demonstrates that acute and chronic stress induce morphological and functional amygdalar changes (Roozendaal, McEwen, & Chattarji, 2009) [27, 29]. Affective loss is linked to larger bilateral amygdalar volumes in healthy young adults (Acosta et al., 2021) [27, 32].\n- **Grief & Trauma Neuroimaging:** Heightened amygdala activation is reported during attentional bias to deceased reminders in acute pet loss (Freed et al., 2009), death-related pictures in complicated grief (Fernandez-Alcantara et al., 2020), subliminal sad faces in PGD and PTSD vs. MDD (Bryant et al., 2021), and trauma-unrelated negative stimuli in PTSD (Armony et al., 2005; Brohawn et al., 2010) [27, 30-34]. In acutely grieving older adults, higher amygdala–posterior Default Mode Network (DMN) rsFC is observed vs. nonbereaved controls, and higher amygdala–Executive Control Network (ECN) connectivity predicts worsening/persistent grief (Chen et al., 2020) [32, 34].\n- **Large-Scale Networks & Autobiographical Memory:** Under the triple network model, the Salience Network (SN: amygdala, aIns, dACC) biases reciprocal interactions between external (ECN: dlPFC) and internal (DMN: mPFC, PCC/precuneus) processing (Seeley et al., 2007; Menon, 2011, 2023; Raichle, 2015) [27, 29, 32, 34-36]. The aIns supports pain and interoceptive salience (Craig, 2009), and dACC supports conflict detection and cognitive control (Bush et al., 2000), with mixed grief-related activation reported (Gundel et al., 2003; Arizmendi et al., 2016; Michel et al., 2023) [34, 35]. PGD features impaired autobiographical memory and difficulty envisioning positive future events (Maccallum & Bryant, 2010, 2011) [31, 37].\n- **Differential Circuits (LLD, Loneliness, Subgenual ACC) & Treatment:** Late-life depression (LLD) exhibits *higher* amygdala–posterior DMN connectivity and reduced amygdalar volumes (Tadayonnejad & Ajilore, 2014; Li et al., 2015; Tamburo et al., 2009; Burke et al., 2011) [31, 37-39]. The mediodorsal thalamus (MD) densely connects with PFC to support cognition and emotion regulation (Parnaudeau et al., 2018) [22, 31]. Loneliness correlates with higher DMN gray matter volume and rsFC (Spreng et al., 2020; Bzdok & Dunbar, 2020), whereas MDD social dysfunction shows diminished DMN FC (Saris et al., 2020) [39, 40]. Subgenual ACC is a target for deep brain stimulation in treatment-resistant MDD (Berlim et al., 2014), predicts depressive rumination (Hamilton et al., 2015), and responds to pro-inflammatory cytokines (O'Connor et al., 2009) and yearning (McConnell et al., 2018) during grief elicitation [39, 41]. Acute depression severity shapes grief trajectories (Reiland et al., 2021), and co-occurring depression in PGD responds to antidepressants only when combined with PGD therapy (Shear et al., 2016) [39, 42].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** The source frames PGD as a chronic pathological stress response to the trauma of losing a loved one [29] and describes the SN as biasing interactions between external (ECN) and internal (DMN) homeostatic processing [32]. Allostasis, allostatic load, and allostatic failure are not explicitly conceptualized or measured.\n- **1. Operational Definition:** Normative/integrated grief (IG) involves adapting to loss and restoring purpose and meaning within approximately one year [26] (operationalized as PG-13-R < 20) [11]. PGD is a distinct DSM-5-TR/ICD-11 disorder affecting ~7–10% of bereaved individuals, characterized by unrelenting, severe, disabling grief lasting over a year [26] (operationalized as PG-13-R ≥ 25 plus SCI-CG criteria) [11].\n- **2. Associated or Derived Emotions:** Core and associated emotional states include intense yearning, sadness, separation distress, emotional pain, anger and bitterness, and loneliness [15, 26, 29], alongside high comorbidity with depressive, anxiety, and bereavement-related PTSD symptoms [13, 14].\n- **3. Phenomenology & Subjective Pain:** Subjective suffering encompasses preoccupation with thoughts/memories of the deceased, intrusive thinking, emotional pain, anger/bitterness, loneliness, and disrupted sense of purpose and meaning in life [15, 26, 40].\n- **4. Phases / Temporal Progression:** Adaptation typically occurs within ~1 year, whereas PGD persists beyond 1 year (sample mean ~36–37 months post-loss) [13, 26]. Moderation analyses indicated that more recent loss strengthened the negative associations between mPFC/right central gyrus activation and avoidance [25].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Characterized by enhanced negative emotional bias [6, 35], attentional bias toward deceased reminders [33], intrusive emotional memories [30], impaired and biased autobiographical memory retrieval with reliance on general memories, difficulty envisioning positive future events [37], failure to integrate death-related reality into mental representations [28, 37], and depressive/grief-related ruminations [41].\n- **7. Compensatory Behavioral Patterns:** Relies on maladaptive emotion regulation strategies, primarily avoidance of reminders of the deceased/loss reminders and proximity seeking [15, 26, 28, 37], as well as reluctance to engage in social activities or distancing from situations triggering painful memories [43].\n- **10. Main Triggers:**\n  - *Laboratory Paradigm:* Hariri emotional face-matching task using fearful and angry faces vs. shapes to probe generalized, non-personalized negative affective reactivity [7, 12, 36]. Cited paradigms include deceased reminders, death-related pictures, and subliminal sad faces [32, 33].\n  - *Real-World Triggers:* Death of a loved one (spouse, child, parent, or other) and reminders of the deceased [13, 19, 26].\n- **11. Possible Systemic Origins:** Grounded in the biobehavioral attachment-based model (failure to integrate loss of an attachment figure) [28]. In this sample, spousal loss was significantly more frequent in PGD (58%) than IG (parental loss 53%), and PGD participants had fewer years of education [13, 14].\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - *Right Amygdala (SN node):* Hyperactivation to negative emotional stimuli in PGD, correlating positively with intrusive thoughts [18, 19].\n  - *Amygdala–Posterior DMN (PCC/precuneus):* Lower task-dependent FC during negative emotional processing in PGD, correlating negatively with avoidance [19, 20, 37].\n  - *Amygdala–Bilateral Thalamus (Mediodorsal Nucleus [MD]):* Higher rsFC in PGD, correlating negatively with loneliness; MD connects densely with PFC to support executive function and emotion regulation [21, 22].\n  - *Whole-Brain Exploratory Regions (within PGD):* Reduced activation in bilateral mPFC, frontal ECN, dorsal ACC, right pre-/post-central gyrus (somatomotor), left supplementary motor cortex, and left lateral occipital cortex correlated with higher avoidance [23, 24, 37, 43]. Elevated left mPFC/subgenual ACC activation correlated with higher loneliness [23, 24, 40, 41].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** No primary biochemical assays were conducted. Antidepressant pharmacotherapy (SSRIs, SSRI+, other monotherapy) was recorded as a sample variable [10, 13, 14]. Secondary literature cited notes that pro-inflammatory cytokines predict subgenual ACC activation during grief elicitation (O'Connor et al., 2009) [39, 41].\n- **17. Typical Relational Consequences:** Severe loneliness (measured via UCLA Loneliness Scale) [15], perceived social isolation [40], social dysfunction [40], and reluctance to participate in social activities due to avoidance of loss reminders [43].\n- **18. Subtle or Latent Signs:** Task-independent resting-state functional connectivity alterations—specifically elevated R_Amyg–bilateral thalamus rsFC—present at rest even in the absence of active emotional task engagement [21, 37].\n- **19. Protective & Regulation Strategies:** Adaptive emotion regulation and top-down cognitive control (ECN/dlPFC) [36, 37], integration of loss into mental representations [26, 28], retrieval of specific positive emotional memories related to the deceased, reducing negative affect reactivity [44], and combined PGD therapy with antidepressants for comorbid depression (cited) [42].\n- **20. Integrative Psychophysiological Loop:** Enhanced bottom-up right amygdala reactivity to negative stimuli [18, 33], combined with reduced task-dependent amygdala–posterior DMN coupling and a failure to reciprocally \"turn up\" SN/ECN regulatory activity while \"turning down\" DMN [37], plus blunted visual (lateral occipital) and somatomotor engagement [43], reinforces intrusive thoughts, avoidance of loss reminders, and loneliness [37, 43, 45].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated neuroimaging markers include R_Amyg reactivity, R_Amyg–PCC/precuneus gPPI, R_Amyg–MD thalamus rsFC, and mPFC/sgACC activation [18, 19, 21, 23]. Cited literature links grief-related subgenual ACC activity to pro-inflammatory markers [41] and links PGD to comorbid MDD, LLD, PTSD, declines in physical health, cognition, and quality of life, and elevated risk of premature mortality and suicide [14, 26, 30, 38].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Modest, Predominantly Female Sample:** Small sample size (*n* = 33 PGD, *n* = 38 IG), predominantly female, which may have contributed to modest *p*-values in brain–symptom correlations [10, 13].\n2. **Cross-Sectional Design:** Precludes causal interpretations regarding neural abnormalities and PGD symptoms [10].\n3. **Task Habituation:** The Hariri emotional face-matching task is known to exhibit habituation effects; a pseudorandomized paradigm in future work may yield stronger results [10].\n4. **Antidepressant Medication:** Stable antidepressant use was permitted to reflect the older grieving population, potentially modifying circuit activity independently of or interactively with PGD pathology (HAM-D was included as a covariate because antidepressant use and depression severity correlated at *p* < 0.001) [10].\n5. **Amygdala-Centric Scope:** Focusing exclusively on amygdala-centered FC cannot exclude regional or circuit abnormalities extending beyond the amygdala to other emotional processing nodes or large-scale networks [10].\n6. **Absence of Positive Stimuli & DSM-5-TR Interview:** Exploratory contrasts for neutral and surprised faces showed no group differences, and positive emotional stimuli (e.g., happy faces) were not examined; future studies should also use the Structured Clinical Interview for Prolonged Grief aligned with DSM-5-TR criteria [10].\n\n---\n\n### E. Items Not Covered in This Source\n`6, 8, 9, 14, 15, 16`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Grief\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "b8fa0565-738c-4a3c-a491-61bc93266c12",
+  "sources_used": [
+    "0e6685ad-3683-4d2e-af99-1ceb076563a4"
+  ],
+  "citations": {
+    "1": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "2": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "3": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "4": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "5": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "6": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "7": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "8": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "9": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "10": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "11": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "12": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "13": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "14": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "15": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "16": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "17": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "18": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "19": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "20": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "21": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "22": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "23": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "24": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "25": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "26": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "27": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "28": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "29": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "30": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "31": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "32": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "33": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "34": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "35": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "36": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "37": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "38": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "39": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "40": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "41": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "42": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "43": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "44": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+    "45": "0e6685ad-3683-4d2e-af99-1ceb076563a4"
+  },
+  "references": [
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 1,
+      "chunk_id": "02a29d8d-4b4c-494b-8f0f-8d246ac3196b",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Biol Psychiatry Cogn Neurosci Neuroimaging . Author manuscript; available in PMC: 2025 Dec 24. Published in final edited form as: Biol Psychiatry Cogn Neurosci Neuroimaging. 2024 Dec 24;10(12):1284–1293. doi: 10.1016/j.bpsc.2024.12.008 Search in PMC Search in PubMed View in NLM Catalog Add to search Amygdala-centered emotional processing in Prolonged Grief Disorder: Relationship with clinical symptomatology Gyujoon Hwang Gyujoon Hwang 1 Department of Psychiatry and Behavioral Medicine, Medical College of Wisconsin, Milwaukee, WI, USA"
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 2,
+      "chunk_id": "ea9e402b-5654-4845-accc-c406c0850e17",
+      "cited_text": "Find articles by Gyujoon Hwang 1 , Nutta-on P Blair Nutta-on P Blair 1 Department of Psychiatry and Behavioral Medicine, Medical College of Wisconsin, Milwaukee, WI, USA Find articles by Nutta-on P Blair 1 , B Douglas Ward B Douglas Ward 1 Department of Psychiatry and Behavioral Medicine, Medical College of Wisconsin, Milwaukee, WI, USA Find articles by B Douglas Ward 1 , Timothy L McAuliffe Timothy L McAuliffe 1 Department of Psychiatry and Behavioral Medicine, Medical College of Wisconsin, Milwaukee, WI, USA"
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 3,
+      "chunk_id": "520812d6-d275-4766-98b5-9ab10636ec2e",
+      "cited_text": "Find articles by Timothy L McAuliffe 1 , Stacy A Claesges Stacy A Claesges 1 Department of Psychiatry and Behavioral Medicine, Medical College of Wisconsin, Milwaukee, WI, USA Find articles by Stacy A Claesges 1 , Abigail R Webber Abigail R Webber 1 Department of Psychiatry and Behavioral Medicine, Medical College of Wisconsin, Milwaukee, WI, USA Find articles by Abigail R Webber 1 , Keri R Hainsworth Keri R Hainsworth 2 Department of Anesthesiology, Medical College of Wisconsin, Milwaukee, WI, USA Find articles by Keri R Hainsworth 2"
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 4,
+      "chunk_id": "be512459-59e0-4fcf-b5eb-8bc3fc483ba3",
+      "cited_text": ", Yang Wang Yang Wang 3 Department of Radiology, Medical College of Wisconsin, Milwaukee, WI, USA Find articles by Yang Wang 3 , Charles F Reynolds Charles F Reynolds 4 Department of Psychiatry, University of Pittsburgh School of Medicine, PA, USA Find articles by Charles F Reynolds 4 , Elliot A Stein Elliot A Stein 5 National Institute on Drug Abuse, Intramural Research Program, Baltimore, MD, USA Find articles by Elliot A Stein 5 , Joseph S Goveas Joseph S Goveas 1 Department of Psychiatry and Behavioral Medicine, Medical College of Wisconsin, Milwaukee, WI, USA"
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 5,
+      "chunk_id": "c1bd67b8-748f-43e5-8885-36ffcc5f0d19",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC12185774/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 6,
+      "chunk_id": "a9553893-15c9-4cfa-9e48-21e50b551457",
+      "cited_text": "Corresponding author: Joseph S. Goveas, MD ( jgoveas@mcw.edu), 8701 Watertown Plank Rd., Milwaukee, WI, 53226, USA Issue date 2025 Dec. PMC Copyright notice PMCID: PMC12185774 NIHMSID: NIHMS2044513 PMID: 39725082 The publisher's version of this article is available at Biol Psychiatry Cogn Neurosci Neuroimaging Abstract Background: Prolonged Grief Disorder is a multidimensional condition with adverse health consequences. We hypothesized that enhanced negative emotional bias characterizes this disorder and underlies its key clinical symptoms."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 7,
+      "chunk_id": "a9d505d3-98e6-4f36-8d6a-c03495232751",
+      "cited_text": "Methods: In a cross-sectional design, chronically grieving older adults (61.5±8.9 years old) experiencing probable Prolonged Grief Disorder (PGD; n =33) were compared with demographic- and time since loss-equated integrated (adaptive) grief participants ( n =38). To probe generalized negative affective reactivity, participants performed an emotional face-matching task during fMRI scanning, and demographic and clinical assessments. Contrast maps (fearful + angry faces (−) shapes) were generated to determine group differences in brain activity within hypothesized affective and regulatory processing regions (amygdala, anterior insula, dorsal anterior cingulate, dorsolateral prefrontal cortex) and in exploratory whole-brain regression analyses."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 8,
+      "chunk_id": "a8cd325c-9537-43a3-a2eb-a89b8217f436",
+      "cited_text": "MRI data acquisition and preprocessing Details about the MRI data acquisition, preprocessing, and quality assurance are provided in the supplement ( Methods S2 ). Briefly, images were collected on a GE SIGNA Premier 3T MRI. Participants completed two runs of whole-brain multiband functional MRI scans (multiband factor = 6, repetition time = 800ms, 2.4mm isotropic voxels): first, while at rest with their eyes closed (resting-state fMRI, 7 min 30 s), and second, while completing the Hariri emotional faces vs. shapes matching task (7 min) ( 27 ). MPRAGE T1-weighted MRI (1mm isotropic voxels, 188×256×256 voxels) and T2-weighted MRI (0.8×0.5×0.5mm 3 voxels, 236×512×512 voxels) were obtained for anatomical co-registration and clinical assessment, respectively."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 9,
+      "chunk_id": "afc34c5d-252d-48c1-9076-b5f23922a32d",
+      "cited_text": "Functional connectivity (FC) analyses Only one cluster within the a priori ROI showed significant group difference in task activation (i.e., amygdala, see Results ) and was used as a seed to perform two distinct seed-based, whole-brain functional connectivity (FC) analyses to investigate broader brain circuitry mechanisms underlying the observed group differential activity: 1) generalized psychophysiological interaction (gPPI) ( 45 ) for FC that was task-dependent, and 2) resting-state functional connectivity (rsFC) to assess task-independent FC. Preprocessed time series within the seed ROI were spatially averaged prior to generating the FC maps."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 10,
+      "chunk_id": "dc87c4ba-6521-4d1c-b6eb-3db76b368c2f",
+      "cited_text": "Despite the novel findings presented, some limitations should be mentioned, including a relatively modest sample size predominantly comprised of female participants and the cross-sectional study design, which precludes causal interpretations. The sample size of this preliminary study is small and may have contributed to the modest p-values when examining the correlations between significant imaging measures derived from group difference findings and grief-specific symptoms ( Figures 1 – 3 ). Importantly, the face-matching task is known to show habituation effects, which may also have contributed to some of the modest p-value findings ( 67 ). In future work, using a pseudorandomized paradigm may produce stronger findings. Additionally, as an observational study, our sample was aimed to represent the older grieving population, and thus stable doses of antidepressant use were allowed, potentially modifying circuit activity due to the pharmacology independent of, or interrelated with, the PGD pathology. As antidepressant use and depressive symptom severity were positively correlated in our sample ( p < 0.001), HAM-D scores were included as a covariate. Moreover, as we focused only on amygdala-centered FC, we cannot exclude the possibility that PGD is additionally characterized by regional and circuit abnormalities that extend beyond the amygdala to other emotional processing nodes and/or additional large-scale brain networks. Finally, although our exploratory analyses of neutral minus shape and surprise minus shape contrasts showed no group differences in either the a priori ROIs or whole-brain analyses, future research should examine neural circuit correlates of positive emotional stimuli (e.g., happy faces) in PGD. Future work should diagnose PGD using the Structured Clinical Interview for Prolonged Grief, which aligns with the DSM-5-TR criteria ( 2 )."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 11,
+      "chunk_id": "96925489-ad86-44cf-8ba9-03f75c533486",
+      "cited_text": "METHODS AND MATERIALS Participants All participants ( n = 72) were assigned to one of two groups of age-, sex-, and time since loss-equated grief participants: 1) probable PGD, defined by Prolonged Grief-13 item Revised scale (PG-13-R) ( 2 ) score ≥ 25 and met PGD criteria in the clinician-administered Structured Clinical Interview for Complicated Grief (SCI-CG) ( 30 ) ( n = 34), and 2) IG, defined by PG-13-R < 20 ( n = 38). For notational convenience, the term “PGD” will be used for the probable PGD group. Participants provided written informed consent according to Institutional Review Board approved protocols at the Medical College of Wisconsin."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 12,
+      "chunk_id": "fa86bcd1-4c3a-45a5-9900-b478ec8abb3b",
+      "cited_text": "One PGD participant was excluded due to excessive head motion in the scanner (i.e., mean framewise displacement > 0.5mm), resulting in a total of 33 PGD and 38 IG participants included in the final analyses. Emotional face-matching task fMRI paradigm Participants completed an emotional face-matching task ( 27 ), consisting of alternating blocks of either emotional expressive faces (fearful, angry, surprised, or neutral) or shapes. To investigate negative emotional processing, we selected fearful plus angry faces minus shapes as the primary contrast of interest (see Methods S3 and Figure S1 ). The AFNI (Analysis of Functional NeuroImages, version 22.3.07) ( 39 ) software was used for all image analyses. The a priori regions of interest (ROI) analysis consisted of bilateral amygdala, dACC ( 40 ), aIns ( 41 ), and dlPFC ( 42 ) ( Figure S2 ). Exploratory whole brain analyses were also performed."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 13,
+      "chunk_id": "58b14047-7284-489b-9da6-dc549a233d3e",
+      "cited_text": "Table 1. Demographic and clinical characteristics <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "Group",
+            "Probable Prolonged Grief Disorder (PGD)",
+            "Integrated grief (IG)",
+            "p"
+          ],
+          [
+            "Age [years]",
+            "61.8 ± 8.8 (46 – 82)",
+            "63.5 ± 7.8 (51 – 79)",
+            "0.40"
+          ],
+          [
+            "Sex [female / male]",
+            "28 / 5",
+            "35 / 3",
+            "0.56"
+          ],
+          [
+            "Education [years]",
+            "15.7 ± 1.8 (12 – 20)",
+            "16.8 ± 1.7 (13 – 20)",
+            "0.010"
+          ],
+          [
+            "Relationship of Deceased [spouse / child / parent / other]",
+            "19 / 4 / 6 / 4",
+            "10 / 0 / 20 / 8",
+            "0.002"
+          ],
+          [
+            "Time since loss [months]",
+            "37.2 ± 38.2 (12.2 – 171.8)",
+            "36.2 ± 35.2 (366 – 4,391)",
+            "0.91"
+          ],
+          [
+            "PG-13-R",
+            "32.1 ± 5.6 (25 – 44)",
+            "12.6 ± 1.9 (10 – 16)",
+            "<0.001"
+          ],
+          [
+            "HAM-D",
+            "14.1 ± 4.5 (7 – 23)",
+            "1.8 ± 1.6 (0 – 6)",
+            "<0.001"
+          ],
+          [
+            "HAM-A",
+            "9.4 ± 4.7 (3 – 21)",
+            "1.1 ± 1.0 (0 – 4)",
+            "<0.001"
+          ],
+          [
+            "PCL-5",
+            "33.9 ± 14.1 (12 – 62)",
+            "2.9 ± 3.1 (0 – 12)",
+            "<0.001"
+          ],
+          [
+            "MoCA",
+            "27.0 ± 2.7 (20 – 30)",
+            "27.7 ± 1.7 (24 – 30)",
+            "0.21"
+          ],
+          [
+            "CIRS-G",
+            "3.9 ± 2.8 (0 – 11)",
+            "3.4 ± 2.8 (0 – 12)",
+            "0.52"
+          ],
+          [
+            "Current psychiatric disorder [depression / anxiety / trauma]",
+            "19 / 8 / 23",
+            "0 / 0 / 0",
+            "<0.001"
+          ],
+          [
+            "Current antidepressant treatment [SSRI+ / SSRI / Other monotherapy / None]",
+            "5 / 7 / 4 / 17",
+            "3 / 4 / 1 / 30",
+            "0.12"
+          ],
+          [
+            "fMRI head motion (FD) [mm]",
+            "0.19 ± 0.08 (0.06 – 0.37)",
+            "0.19 ± 0.09 (0.08 – 0.40)",
+            "0.88"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 14,
+      "chunk_id": "1c277dc8-4b85-457d-9bf4-d5792133fa1a",
+      "cited_text": "There were no group differences in age, sex, time since loss, MoCA, and CIRS-G ( p > 0.2). The PGD group had lower education ( p = 0.010), and higher PG-13-R, HAM-D, HAM-A, and PCL-5 scores ( p < 0.001) compared with the IG group. More PGD participants had lost a spouse (58%), whereas more IG participants had lost a parent (53%) ( p = 0.002; Chi-squared test). The variation inflation factor among the five covariates was less than 1.2, suggesting minimal concern for multicollinearity ( Figure S4 ). Among those with PGD, 26 of 33 met criteria for a current psychiatric disorder: most had a depressive disorder diagnosis with other comorbidities ( n = 18), and others met criteria for depressive disorder only ( n = 1) or trauma- and stressor-related disorder only ( n = 7). Twenty-four (34%) participants (PGD: n = 16; IG: n = 8) were on antidepressants. Demographic and clinical characteristics are summarized in Table 1 ."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 15,
+      "chunk_id": "4ee77375-d518-4a8f-b975-e123e6f0a814",
+      "cited_text": "Grief symptoms were assessed using the Inventory of Complicated Grief (ICG) ( 31 , 32 ) sub-scores for 1) yearning and preoccupation with the deceased, 2) anger and bitterness, and 3) avoidance or proximity seeking ( 32 ); 4) Impact of Event Scale-Revised sub-scale for intrusive thinking ( 33 ); and 5) UCLA loneliness scale for loneliness severity ( 34 ). Current depression severity was assessed using the Hamilton Depression Rating Scale (HAM-D) ( 35 ), anxiety severity by the Hamilton Anxiety Rating Scale (HAM-A) ( 36 ), bereavement-related post-traumatic stress disorder (PTSD) symptom severity by the PTSD Checklist for DSM-5 (PCL-5) ( 37 ), global neurocognitive function by the Montreal Cognitive Assessment (MoCA), and medical illness burden by the Cumulative Illness Rating Scale – Geriatrics version (CIRS-G) ( 38 ). For more details on the study participants and inclusion and exclusion criteria, see Methods S1 ."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 16,
+      "chunk_id": "1327430b-4b63-4f68-8aab-e27b850bc421",
+      "cited_text": "Data analysis Collinearity between potential covariates was assessed by computing the variation inflation factor. Age, sex, education, time since loss (log transformed), and HAM-D were included as covariates in all models. The entire analysis pipeline is summarized in Figure S3 . For voxel-based analyses, statistics were cluster corrected using AFNI's random permutation-based 3dClustSim correction ( 43 , 44 ). Since four bilateral a priori ROIs were tested, a voxel-wise p = 0.005 (< 0.05/8 comparisons, referred here on as p corr < 0.05) was used with a cluster α = 0.05 (see Methods S4 ). The β values of voxels in each significant cluster showing group differences were averaged and correlated with grief-specific symptoms; Benjamini-Hochberg false discovery rate (FDR) corrected p-values are provided whenever significant."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 17,
+      "chunk_id": "82d74f1c-8e7a-4d89-95d9-57521e368ae9",
+      "cited_text": "Open in a new tab * CIRS-G: Cumulative Illness Rating Scale-Geriatric, FD: Framewise Displacement, fMRI: Functional Magnetic Resonance Imaging, HAM-A: Hamilton Anxiety rating scale, HAM-D: Hamilton Depression rating scale, MoCA: Montreal Cognitive Assessment, PCL-5: Post-traumatic Stress Disorder Checklist for DSM-5, SSRI: Selective Serotonin Reuptake Inhibitor, SSRI+: combination treatment including SSRI † Includes participants with multiple diagnoses. Task behavioral performance Participants had an overall task matching accuracy rate greater than 85%. Neither task accuracy nor reaction time differed between the two groups ( p > 0.2; Mann-Whitney test) ( Figure S5 )."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 18,
+      "chunk_id": "70484193-36f9-4649-a52a-f03bc4b1f1b9",
+      "cited_text": "A priori ROI activation during face-matching task PGD participants showed greater activation in the right amygdala (R_Amyg) in response to negative emotional stimuli compared to the IG group ( p corr < 0.05) ( Figure 1A ). This R_Amyg activity positively correlated with intrusive thinking in the PGD group ( r = 0.37, p raw = 0.036). However, this right amygdala activity - intrusion correlation did not survive FDR correction ( Figure 1B ). There were no significant group activation differences in the left amygdala, aIns, dACC or dlPFC. Figure S6 shows the significant one-sample task activation pattern."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 19,
+      "chunk_id": "7e17e046-5a2a-4db9-9c8f-bca7701b6767",
+      "cited_text": "Figure 1. Open in a new tab (A) Right amygdala (R_Amyg) activation to negative emotional stimuli was higher in Prolonged Grief Disorder (PGD) compared to the integrated grief (IG) group (cluster size = 27 voxels, peak MNI coordinate = [24, −8, −16], peak z = 3.66, p corr < 0.05). (B) R_Amyg activity positively correlated with intrusive thinking in PGD ( r = 0.37, p raw = 0.036), although it did not survive FDR correction. Right amygdala functional connectivity (FC) Task-dependent FC: Given the R_Amyg activation group difference, we next performed a whole-brain gPPI analysis, which revealed that the task-dependent FC between the R_Amyg and bilateral posterior cingulate cortex (PCC)/precuneus was lower in the PGD, compared to the IG group ( p corr < 0.05) ( Figure 2A ). Additionally, this R_Amyg–PCC/precuneus FC negatively correlated with avoidance of loss reminders in the PGD ( r = −0.42, p raw = 0.014, p FDR = 0.069), but not in the IG group ( Figure 2B )."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 20,
+      "chunk_id": "4c8267d5-ab6b-4b9a-871b-5b5f632e0f87",
+      "cited_text": "Figure 2. Open in a new tab (A) Whole-brain generalized psychophysiological interaction (gPPI) analysis revealed that task-dependent functional connectivity (FC) between the right amygdala (R_Amyg) seed and posterior cingulate cortex (PCC)/precuneus cluster was lower in the Prolonged Grief Disorder (PGD) compared to the integrated grief (IG) group (cluster size = 733 voxels, peak MNI coordinate = [6, −46, 16], peak z = −4.45, p corr < 0.05; bilateral PCC [46%] + bilateral Precuneus [35%]). (B) This same circuit negatively correlated with avoidance of loss reminders in the PGD ( r = −0.42, p FDR = 0.069), but not in the IG group."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 21,
+      "chunk_id": "69570312-8c44-4439-adf9-6306c87da7f7",
+      "cited_text": "Resting-state FC: Resting-state FC between the R_Amyg and bilateral thalamus was higher in the PGD, compared to the IG group ( p corr < 0.05) ( Figure 3A ). This R_Amyg-Thalamus rsFC negatively correlated with loneliness in the PGD group ( r = −0.37, p raw = 0.032); however, this finding did not survive FDR correction ( Figure 3B ). Figure 3. Open in a new tab (A) Whole-brain resting-state functional connectivity (rsFC) analysis revealed that rsFC between the right amygdala (R_Amyg) seed and bilateral thalamus was higher in the Prolonged Grief Disorder (PGD) compared to the integrated grief (IG) group (cluster size = 1,040 voxels, peak MNI coordinate = [14, −36, 8], peak z = 6.044, p corr < 0.05). (B) This same circuit negatively correlated with loneliness in PGD ( r = −0.37, p raw = 0.032), although it did not survive FDR correction."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 22,
+      "chunk_id": "46e1591a-15e8-4c64-bda8-d083f01ba429",
+      "cited_text": "Higher resting-state functional connections between the right amygdala and bilateral thalamus, particularly the mediodorsal thalamic nucleus [MD], was observed in older individuals with PGD, correlating with lower loneliness levels. The MD is known to provide dense connections with the PFC, which is essential for emotional regulation and executive functions, such as cognitive control, working memory and decision-making ( 54 ). Thus, the heightened amygdala-MD thalamus rsFC may facilitate more efficient emotional processing and better integration of deceased-related memories, helping individuals feel supported by these memories and maintain a stronger connection, thereby reducing loneliness and allowing individuals to navigate their grief effectively. Consequently, weakened amygdala-MD thalamus connectivity may impair PFC connections, leading to emotional dysregulation, executive dysfunction, and heightened loneliness in PGD."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 23,
+      "chunk_id": "ee454291-5d06-4512-80c4-90db983fb204",
+      "cited_text": "Exploratory analyses Relationship between task activation map and clinical measures: In the PGD group, task activation to negative emotional stimuli in bilateral medial prefrontal cortex (mPFC), superior frontal and anterior cingulate cortex (ACC), right pre- and post-central gyrus, and left supplementary motor and lateral occipital cortices negatively correlated with avoidance of loss reminders. Task activation in the left mPFC/subgenual ACC positively correlated with loneliness ( Table 2 and Figure 4 )."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 24,
+      "chunk_id": "c1c0f6bd-a4c9-44be-a04a-e49426a1f9a3",
+      "cited_text": "Table 2. Relationship between whole brain task activation and clinical measures <cited_table>",
+      "cited_table": {
+        "num_columns": 8,
+        "rows": [
+          [
+            "Independent Variable",
+            "Dependent Variable",
+            "Cluster Description Structural",
+            "Cluster Description Functional",
+            "Peak MNI coord. [x, y, z]",
+            "Number of voxels",
+            "Peak",
+            "Avg"
+          ],
+          [
+            "Task activation",
+            "Avoidance",
+            "L/R Med Frontal (55%)",
+            "L/R Default Mode (73%)",
+            "[10, 60, 26]",
+            "914",
+            "−0.671",
+            "−0.534"
+          ],
+          [
+            "",
+            "",
+            "R Pre/Postcentral (94%)",
+            "R Somatomotor (58%)",
+            "[22, −16, 62]",
+            "458",
+            "−0.672",
+            "−0.532"
+          ],
+          [
+            "",
+            "",
+            "L Supple Motor (52%) + L/R Med Frontal (41%)",
+            "L/R Exec Cont (48%) + L/R Default Mode (27%)",
+            "[−8, 14, 54]",
+            "358",
+            "−0.721",
+            "−0.544"
+          ],
+          [
+            "",
+            "",
+            "L Lateral Occipital (97%)",
+            "L Default Mode (38%) + L Visual (27%)",
+            "[−34, −82, 34]",
+            "356",
+            "−0.707",
+            "−0.562"
+          ],
+          [
+            "",
+            "",
+            "L/R Ante Cingulate (81%)",
+            "L/R Exec Cont (39%) + L/R Salience (34%)",
+            "[−8, −10, 32]",
+            "352",
+            "−0.740",
+            "−0.548"
+          ],
+          [
+            "",
+            "Loneliness",
+            "L Med Frontal (36%) + L Ante Cingulate (27%)",
+            "L Default Mode (68%) + L Limbic (22%)",
+            "[−14, 46, −8]",
+            "299",
+            "0.767",
+            "0.558"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 25,
+      "chunk_id": "fa0bab54-9760-48c0-a161-acecca577fc6",
+      "cited_text": "Open in a new tab * MNI coord.: Montreal Neurological Institute coordinate, Exec Cont: Executive Control * Structural description is based on Harvard-Oxford and Automated Anatomical Labeling (AAL) atlases and functional description is based on Schaefer atlas. Figure 4. Open in a new tab Relationship between whole-brain task activation to negative emotional stimuli and grief-specific symptoms in Prolonged Grief Disorder (PGD). (A) Bilateral medial prefrontal cortex (PFC), right pre- and post-central gyrus, left supplementary motor cortex, left lateral occipital cortex, and bilateral anterior cingulate cortex (ACC) activity negatively correlated with avoidance of loss reminders in the PGD, but not in the IG group. Exploratory moderation analyses revealed that the more recent the loss of their loved one, the stronger the negative correlations found between medial PFC and avoidance ( z = 3.33, p FDR = 0.003), as well as right central gyrus and avoidance ( z = 3.07, p FDR = 0.009). (B) Activity in left medial PFC extending to left ACC positively correlated with loneliness in the PGD, but not in the IG group."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 26,
+      "chunk_id": "35240878-ffaa-4752-8a22-a63d648ab0ef",
+      "cited_text": "Conclusions: Dysregulated amygdala-centric neural activity and functional connectivity during processing of negative affective stimuli and at rest appear to differentiate prolonged from integrated grief in older adults. Future investigations using interventions to target amygdala-centric neural circuit abnormalities may provide new insights into the role of enhanced negative bias and related mechanisms underlying PGD and support treatment efficacy. INTRODUCTION Following the death of a loved one, most grieving adults begin to adapt and restore purpose and meaning to life within approximately one year, an outcome known as integrated (or adaptive) grief. However, around 7–10% of individuals develop Prolonged Grief Disorder (PGD), a psychiatric condition recognized in both DSM-5-TR and ICD-11 that is clinically distinct from other bereavement-related disorders such as major depressive disorder (MDD) and post-traumatic stress disorder (PTSD) ( 1 , 2 ). PGD is marked by unrelenting, severe, and disabling grief lasting over a year that significantly disrupts daily life. Core symptoms include intense yearning for or preoccupation with thoughts/memories of the deceased, alongside associated symptoms of emotional pain, anger and bitterness, loneliness, and avoidance of reminders of the deceased. PGD – both in its subsyndromal and syndromal severity - impacts not only mental health but is also associated with declines in physical health, cognition, and quality of life, and increases in risk of premature mortality and suicide ( 3 – 6 ). Despite these profound consequences, the neurobiological distinctions between PGD and those with Integrated Grief (IG), and their relationship with their clinical profiles remain poorly understood."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 27,
+      "chunk_id": "60426602-8320-43b7-8887-f41e4506fef9",
+      "cited_text": "FINANCIAL DISCLOSURES/CONFLICTS STATEMENT All authors report no biomedical financial interests or potential conflicts of interest. Supplement Description: Supplement Methods, Results, and Figures S1–S6 DATA AVAILABILITY Neuroimaging and behavioral data supporting the findings in the current manuscript are available upon a reasonable request. REFERENCES Mauro C, Reynolds CF, Maercker A, Skritskaya N, Simon N, Zisook S, et al. (2019): Prolonged grief disorder: clinical utility of ICD-11 diagnostic guidelines. Psychol Med. 49:861–867. [ DOI ] [ PubMed ] [ Google Scholar ] Prigerson HG, Boelen PA, Xu J, Smith KV, Maciejewski PK (2021): Validation of the new DSM-5-TR criteria for prolonged grief disorder and the PG-13-Revised (PG-13-R) scale. World Psychiatry. 20:96–106. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Prigerson HG, Shear MK, Reynolds CF 3rd (2022): Prolonged Grief Disorder Diagnostic Criteria-Helping Those With Maladaptive Grief Responses. JAMA Psychiatry. 79:277–278. [ DOI ] [ PubMed ] [ Google Scholar ] Prigerson HG, Bierhals AJ, Kasl SV, Reynolds CF 3rd, Shear MK, Newsom JT, et al. (1996): Complicated grief as a disorder distinct from bereavement-related depression and anxiety: a replication study. Am J Psychiatry. 153:1484–1486. [ DOI ] [ PubMed ] [ Google Scholar ] Boelen PA, van den Bout J, de Keijser J (2003): Traumatic grief as a disorder distinct from bereavement-related depression and anxiety: a replication study with bereaved mental health care patients. Am J Psychiatry. 160:1339–1341. [ DOI ] [ PubMed ] [ Google Scholar ] Cozza SJ, Shear MK, Reynolds CF, Fisher JE, Zhou J, Maercker A, et al. (2020): Optimizing the clinical utility of four proposed criteria for a persistent and impairing grief disorder by emphasizing core, rather than associated symptoms. Psychol Med. 50:438–445. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Shear K, Shair H (2005): Attachment, loss, and complicated grief. Dev Psychobiol. 47:253–267. [ DOI ] [ PubMed ] [ Google Scholar ] Shear K, Monk T, Houck P, Melhem N, Frank E, Reynolds C, et al. (2007): An attachment-based model of complicated grief including the role of avoidance. Eur Arch Psychiatry Clin Neurosci. 257:453–461. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Maccallum F, Bryant RA (2013): A Cognitive Attachment Model of prolonged grief: integrating attachments, memory, and identity. Clin Psychol Rev. 33:713–727. [ DOI ] [ PubMed ] [ Google Scholar ] Eisma MC, Stroebe MS (2021): Emotion Regulatory Strategies in Complicated Grief: A Systematic Review. Behav Ther. 52:234–249. [ DOI ] [ PubMed ] [ Google Scholar ] Pessoa L, Adolphs R (2010): Emotion processing and the amygdala: from a 'low road' to 'many roads' of evaluating biological significance. Nat Rev Neurosci. 11:773–783. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Seeley WW, Menon V, Schatzberg AF, Keller J, Glover GH, Kenna H, et al. (2007): Dissociable intrinsic connectivity networks for salience processing and executive control. J Neurosci. 27:2349–2356. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Roozendaal B, McEwen BS, Chattarji S (2009): Stress, memory and the amygdala. Nat Rev Neurosci. 10:423–433. [ DOI ] [ PubMed ] [ Google Scholar ] Acosta H, Jansen A, Kircher T (2021): Larger bilateral amygdalar volumes are associated with affective loss experiences. J Neurosci Res. 99:1763–1779. [ DOI ] [ PubMed ] [ Google Scholar ] Freed PJ, Yanagihara TK, Hirsch J, Mann JJ (2009): Neural mechanisms of grief regulation. Biol Psychiatry. 66:33–40. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Fernandez-Alcantara M, Verdejo-Roman J, Cruz-Quintana F, Perez-Garcia M, Catena-Martinez A, Fernandez-Avalos MI, et al. (2020): Increased Amygdala Activations during the Emotional Experience of Death-Related Pictures in Complicated Grief: An fMRI Study. J Clin Med. 9. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 28,
+      "chunk_id": "af1543f2-7ea5-4f52-8471-7f96e8775f99",
+      "cited_text": "In the biobehavioral attachment-based model, PGD is considered a stress response syndrome that arises from a failure to integrate the loss of an attachment figure into one's own mental representation due to reliance on maladaptive emotional regulation strategies like avoidance coping ( 7 , 8 ). Accordingly, death of a loved one is hypothesized to disrupt, among multiple cognitive and emotional processes, emotional processing and regulatory neuronal systems, which contributes to PGD syndrome ( 9 , 10 )."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 29,
+      "chunk_id": "b715c6ed-ee60-4b38-9ffa-8275008bf996",
+      "cited_text": "The amygdala is a crucial node in processing emotional stimuli ( 11 ) and part of the Salience Network (SN) ( 12 ), which is thought to integrate sensory, emotional, and cognitive information in the service of appropriate allocation of cognitive resources for choice behavior and decision making. In the context of this study, the amygdala is considered vital in influencing perceptions of sadness, separation distress, emotional memory storage and retrieval, and threat detection related to attachment. Both animal and human research indicates that acute and chronic stress can induce morphological and functional changes in the amygdala ( 13 ). Given that PGD is a chronic pathological response to the trauma of losing a loved one, amygdala has become a key focus for understanding the functional neuroanatomy of both acute grief and PGD, particularly regarding distressing symptoms such as intrusive thoughts and emotional dysregulation (e.g., loneliness, emotional pain)."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 30,
+      "chunk_id": "6b7bf09b-7b40-4f32-92fb-95eb113e117e",
+      "cited_text": "From a brain-behavior perspective, higher amygdala activity was associated with more intrusive thinking in individuals with PGD, but not in those with IG. The amygdala plays a crucial role in enhancing explicit memory associated with emotional arousal ( 46 , 47 ). Our findings are consistent with the clinical observation of repeated intrusive emotional memories in PGD ( 9 ). Intriguingly, amygdala hyperactivity while viewing trauma-unrelated emotionally negative stimuli is documented in trauma-exposed PTSD patients ( 48 , 49 ), a condition also marked by intrusive memories. Given the high comorbidity between late-life PGD and bereavement-related PTSD, higher amygdala activation noted herein might associate with a common clinical feature – intrusive thoughts – that transcends these co-existing disorders in chronically grieving older adults."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 31,
+      "chunk_id": "3a4ebbc8-3d6e-4965-9483-bcbbc2d847f6",
+      "cited_text": "Blevins CA, Weathers FW, Davis MT, Witte TK, Domino JL (2015): The Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5): Development and Initial Psychometric Evaluation. J Trauma Stress. 28:489–498. [ DOI ] [ PubMed ] [ Google Scholar ] Miller MD, Paradis CF, Houck PR, Mazumdar S, Stack JA, Rifai AH, et al. (1992): Rating chronic medical illness burden in geropsychiatric practice and research: application of the Cumulative Illness Rating Scale. Psychiatry Res. 41:237–248. [ DOI ] [ PubMed ] [ Google Scholar ] Cox RW (1996): AFNI: software for analysis and visualization of functional magnetic resonance neuroimages. Comput Biomed Res. 29:162–173. [ DOI ] [ PubMed ] [ Google Scholar ] Hong LE, Gu H, Yang Y, Ross TJ, Salmeron BJ, Buchholz B, et al. (2009): Association of nicotine addiction and nicotine's actions with separate cingulate cortex functional circuits. Arch Gen Psychiatry. 66:431–441. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Chang LJ, Yarkoni T, Khaw MW, Sanfey AG (2013): Decoding the role of the insula in human cognition: functional parcellation and large-scale reverse inference. Cereb Cortex. 23:739–749. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Schaefer A, Kong R, Gordon EM, Laumann TO, Zuo XN, Holmes AJ, et al. (2018): Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI. Cereb Cortex. 28:3095–3114. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cox RW, Chen G, Glen DR, Reynolds RC, Taylor PA (2017): FMRI Clustering in AFNI: False-Positive Rates Redux. Brain Connect. 7:152–171. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Eklund A, Nichols TE, Knutsson H (2016): Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates. Proc Natl Acad Sci U S A. 113:7900–7905. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] McLaren DG, Ries ML, Xu G, Johnson SC (2012): A generalized form of context-dependent psychophysiological interactions (gPPI): a comparison to standard approaches. Neuroimage. 61:1277–1286. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cahill L, McGaugh JL (1998): Mechanisms of emotional arousal and lasting declarative memory. Trends Neurosci. 21:294–299. [ DOI ] [ PubMed ] [ Google Scholar ] Hamann S (2001): Cognitive and neural mechanisms of emotional memory. Trends Cogn Sci. 5:394–400. [ DOI ] [ PubMed ] [ Google Scholar ] Armony JL, Corbo V, Clement MH, Brunet A (2005): Amygdala response in patients with acute PTSD to masked and unmasked emotional facial expressions. Am J Psychiatry. 162:1961–1963. [ DOI ] [ PubMed ] [ Google Scholar ] Brohawn KH, Offringa R, Pfaff DL, Hughes KC, Shin LM (2010): The neural correlates of emotional memory in posttraumatic stress disorder. Biol Psychiatry. 68:1023–1030. [ DOI ] [ PubMed ] [ Google Scholar ] Maccallum F, Bryant RA (2010): Impaired autobiographical memory in complicated grief. Behav Res Ther. 48:328–334. [ DOI ] [ PubMed ] [ Google Scholar ] Maccallum F, Bryant RA (2011): Autobiographical memory following cognitive behaviour therapy for complicated grief. J Behav Ther Exp Psychiatry. 42:26–31. [ DOI ] [ PubMed ] [ Google Scholar ] Tadayonnejad R, Ajilore O (2014): Brain network dysfunction in late-life depression: a literature review. J Geriatr Psychiatry Neurol. 27:5–12. [ DOI ] [ PubMed ] [ Google Scholar ] Li W, Ward BD, Xie C, Jones JL, Antuono PG, Li SJ, et al. (2015): Amygdala network dysfunction in late-life depression phenotypes: Relationships with symptom dimensions. J Psychiatr Res. 70:121–129. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Parnaudeau S, Bolkan SS, Kellendonk C (2018): The Mediodorsal Thalamus: An Essential Partner of the Prefrontal Cortex for Cognition. Biol Psychiatry. 83:648–656. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 32,
+      "chunk_id": "1e3b93d4-63c8-4c24-9885-26745341b50b",
+      "cited_text": "Emerging studies suggest that affective loss is associated with larger amygdalar volumes in healthy young adults ( 14 ). Limited evidence from functional MRI (fMRI) studies have revealed heightened amygdala reactivity in response to reminders of the deceased in younger adults experiencing acute grief after losing a pet ( 15 ), and in those with PGD ( 16 ). Importantly, higher amygdala activity to the deceased reminders correlates with sadness intensity and intrusiveness following pet loss ( 15 ). Additionally, older adults experiencing acute grief after losing a loved one exhibit higher resting-state functional connectivity (rsFC) between the amygdala and nodes of the posterior Default Mode Network (DMN), thought to process internal self-referential and autobiographical thinking ( 17 , 18 ), compared to their nonbereaved counterparts ( 19 ). Moreover, during acute grief, higher connectivity between the amygdala and nodes of the Executive Control Network (ECN), thought to be mainly involved in actively maintaining and manipulating information during working memory, are associated with worsening/persistent grief symptoms over time ( 19 ). In general, the SN and its key nodes appear to bias the interaction within and between external (ECN) and internal (DMN) homeostatic processing ( 20 ) with their activity and connectivity patterns tending to be reciprocal."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 33,
+      "chunk_id": "1274b7ef-7840-4744-84ac-567bbe505409",
+      "cited_text": "A handful of functional neuroimaging studies, primarily in younger bereaved individuals, have offered insights into the amygdala's role in processing negative emotions following a loss. For example, among younger adults acutely grieving from a pet loss, heightened activity in the right amygdala was noted during attentional bias toward reminders of the deceased ( 15 ). Individuals with PGD also exhibited higher amygdala activity in response to death-related stimuli that correlated with higher grief severity compared to healthy non-bereaved participants ( 16 ). In one study, both PGD and PTSD individuals compared to those with MDD showed heightened amygdala activity when subliminally processing sad faces ( 26 ). Our amygdala ROI activation findings, in a predominantly older sample with PGD, largely align with this existing literature. This may reflect either a greater bottom-up cue-induced processing of negative – both personalized ( 15 , 16 ) and generalizable (the current study) – emotional stimuli and/or a reduced top-down cognitive control modulation of said activity in PGD across the adult lifespan."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 34,
+      "chunk_id": "d8b8b534-c240-469b-9aa7-d62b9094888b",
+      "cited_text": "Raichle ME (2015): The brain's default mode network. Annu Rev Neurosci. 38:433–447. [ DOI ] [ PubMed ] [ Google Scholar ] Menon V (2023): 20 years of the default mode network: A review and synthesis. Neuron. 111:2469–2487. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Chen G, Ward BD, Claesges SA, Li SJ, Goveas JS (2020): Amygdala Functional Connectivity Features in Grief: A Pilot Longitudinal Study. Am J Geriatr Psychiatry. 28:1089–1101. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Menon V (2011): Large-scale brain networks and psychopathology: a unifying triple network model. Trends Cogn Sci. 15:483–506. [ DOI ] [ PubMed ] [ Google Scholar ] Craig AD (2009): How do you feel--now? The anterior insula and human awareness. Nat Rev Neurosci. 10:59–70. [ DOI ] [ PubMed ] [ Google Scholar ] Bush G, Luu P, Posner MI (2000): Cognitive and emotional influences in anterior cingulate cortex. Trends Cogn Sci. 4:215–222. [ DOI ] [ PubMed ] [ Google Scholar ] Gundel H, O'Connor MF, Littrell L, Fort C, Lane RD (2003): Functional neuroanatomy of grief: an FMRI study. Am J Psychiatry. 160:1946–1953. [ DOI ] [ PubMed ] [ Google Scholar ] Michel CA, Galfalvy HC, Mann JJ, Schneck N (2023): Attentional bias during acute grief predicts clinical outcome in suicide-related bereavement. J Affect Disord. 328:6–12. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Arizmendi B, Kaszniak AW, O'Connor MF (2016): Disrupted prefrontal activity during emotion processing in complicated grief: An fMRI investigation. Neuroimage. 124:968–976. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bryant RA, Andrew E, Korgaonkar MS (2021): Distinct neural mechanisms of emotional processing in prolonged grief disorder. Psychol Med. 51:587–595. [ DOI ] [ PubMed ] [ Google Scholar ] Hariri AR, Tessitore A, Mattay VS, Fera F, Weinberger DR (2002): The amygdala response to emotional stimuli: a comparison of faces and scenes. Neuroimage. 17:317–323. [ DOI ] [ PubMed ] [ Google Scholar ] Drabant EM, McRae K, Manuck SB, Hariri AR, Gross JJ (2009): Individual differences in typical reappraisal use predict amygdala and prefrontal responses. Biol Psychiatry. 65:367–373. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hariri AR, Gorka A, Hyde LW, Kimak M, Halder I, Ducci F, et al. (2009): Divergent effects of genetic variation in endocannabinoid signaling on human threat- and reward-related brain function. Biol Psychiatry. 66:9–16. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bui E, Mauro C, Robinaugh DJ, Skritskaya NA, Wang Y, Gribbin C, et al. (2015): The Structured Clinical Interview for Complicated Grief: Reliability, Validity, and Exploratory Factor Analysis. Depress Anxiety. 32:485–492. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Prigerson HG, Maciejewski PK, Reynolds CF 3rd, Bierhals AJ, Newsom JT, Fasiczka A, et al. (1995): Inventory of Complicated Grief: a scale to measure maladaptive symptoms of loss. Psychiatry Res. 59:65–79. [ DOI ] [ PubMed ] [ Google Scholar ] Simon NM, Wall MM, Keshaviah A, Dryman MT, LeBlanc NJ, Shear MK (2011): Informing the symptom profile of complicated grief. Depress Anxiety. 28:118–126. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Creamer M, Bell R, Failla S (2003): Psychometric properties of the Impact of Event Scale - Revised. Behav Res Ther. 41:1489–1496. [ DOI ] [ PubMed ] [ Google Scholar ] Russell DW (1996): UCLA Loneliness Scale (Version 3): reliability, validity, and factor structure. J Pers Assess. 66:20–40. [ DOI ] [ PubMed ] [ Google Scholar ] Hamilton M (1980): Rating depressive patients. J Clin Psychiatry. 41:21–24. [ PubMed ] [ Google Scholar ] Maier W, Buller R, Philipp M, Heuser I (1988): The Hamilton Anxiety Scale: reliability, validity and sensitivity to change in anxiety and depressive disorders. J Affect Disord. 14:61–68. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 35,
+      "chunk_id": "30a98709-5f3c-45b1-9628-72025769c171",
+      "cited_text": "In addition to the amygdala, the anterior insula (aIns) and dorsal anterior cingulate cortex (dACC) are considered core nodes of the SN ( 20 ) and also play important roles in processing negative emotions. The aIns has been associated with pain, emotions, and introspective processes, contributing to the detection and selection of behaviorally salient stimuli ( 21 ). The dACC is involved in response selection, conflict detection and resolution, and cognitive control and generally works in coordination and is most often co-activated with the aIns ( 22 ). Although findings are mixed, some evidence suggests activation of the aIns and dACC in acute grief ( 23 , 24 ) and in individuals with elevated prolonged grief symptoms ( 16 , 25 ). These limited findings suggest that enhanced affective bias, evidenced by greater reactivity of SN nodes to negative emotional stimuli and dysregulated SN node-centered functional connectivity, may underlie, at least in part, PGD and its core and associated symptoms."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 36,
+      "chunk_id": "578ff3a8-e966-4e9e-898b-26635bc171b9",
+      "cited_text": "Task fMRI experiments using generalizable emotional (i.e., non-personalized) stimuli have the potential to yield broad, construct specific (vs. non-standardized, individual-specific) findings on emotional processing in chronically grieving older adults, who often present with transdiagnostic psychopathologies and varying symptom severity ( 26 ). Unfortunately, there is a dearth of studies employing generalizable, cognitive construct tasks to probe emotional processing neural circuitry in the grieving brain. Therefore, to test the hypothesis that dysregulated emotional processing circuits differentiate older adults with PGD from those with IG, we probed key nodes of the SN known to underlie and bias negative emotional processing, specifically the bilateral amygdala, dACC, and aIns using the well-established Hariri emotional faces and shapes matching task paradigm ( 27 – 29 ). Given that efficient dlPFC function is crucial for top-down regulation during processing of negative emotional stimuli and for adapting to the grieving process, we also investigated this key ECN node. We hypothesized that higher activity in these SN nodes and lower activity in ECN node would distinguish PGD from IG. Building on evidence from acute grief research ( 15 , 19 ), we further postulated that abnormal SN node activity and functional connectivity between these nodes and discrete nodes of the DMN and ECN would characterize PGD participants and correlate with grief-specific symptoms."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 37,
+      "chunk_id": "6addb4b3-f55a-4450-a6b6-3c8387307610",
+      "cited_text": "Individuals experiencing PGD compared to those with IG showed lower task-dependent (but not resting, task independent) FC between the amygdala and posterior nodes of the DMN (i.e., PCC/precuneus) when processing negative emotional stimuli, which correlated with higher levels of avoidance. The DMN is implicated in various aspects of self-referential processing, including active retrieval of autobiographical memories (i.e., time travel recollections), and future planning ( 18 ). PGD is characterized by impaired and biased retrieval of painful memories involving the deceased, a reliance on general memories, and difficulties in envisioning positive future events ( 50 , 51 ). Central to PGD is also poor integration of death-related events and the reality of the loss, often leading to reliance on maladaptive avoidance strategies ( 9 ). This amygdala-DMN finding might be interpreted that in PGD, only when the amygdala is required “online” to receive and process negative affective stimuli does its connectivity strength to DMN weaken, as in those with higher avoidance. Importantly, this connectivity relationship is not seen in the absence of task engagement. This finding points to a distinct neural correlate of PGD as it contrasts with the known late-life depression (LLD) literature demonstrating higher connectivity between the amygdala and the posterior DMN, and greater within DMN connectivity associated with depression severity ( 52 , 53 ). Interestingly, we also observed lower activation a) in the frontal components of the ECN, important for emotional regulation, b) in the medial PFC, a key DMN node that processes memories, and c) in the dorsal ACC, a major SN node that processes and modulates emotional- and reward- related salient stimuli corresponding to greater avoidance behaviors (see Table 2 and Figure 4 ). These findings suggest a possible “turning down” of the DMN and a failure to reciprocally “turn up” the SN and ECN activity, which may underlie grief-related avoidance coping and difficulties in tamping down intrusive thoughts."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 38,
+      "chunk_id": "9d661786-5875-450c-8862-3f8a971753d0",
+      "cited_text": "Consistent with the literature, our older PGD participants also met criteria for multiple psychiatric comorbidities, predominantly depressive disorders. Relatedly, LLD studies have demonstrated amygdalar shape variations ( 63 ), reduced volumes ( 64 ), and abnormal rsFC ( 53 ). Given the high comorbidity of depressive disorders in our PGD sample, we adjusted for potential variance due to depression and explored moderating effects. Despite this, amygdala-centered neural circuit aberrations in PGD persisted, suggesting a role for negative emotional bias in PGD."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 39,
+      "chunk_id": "d28e195c-cb35-4da8-8fbc-cd0125901060",
+      "cited_text": "Spreng RN, Dimas E, Mwilambwe-Tshilobo L, Dagher A, Koellinger P, Nave G, et al. (2020): The default network of the human brain is associated with perceived social isolation. Nat Commun. 11:6393. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bzdok D, Dunbar RIM (2020): The Neurobiology of Social Distance. Trends Cogn Sci. 24:717–733. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Saris IMJ, Penninx B, Dinga R, van Tol MJ, Veltman DJ, van der Wee NJA, et al. (2020): Default Mode Network Connectivity and Social Dysfunction in Major Depressive Disorder. Sci Rep. 10:194. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Berlim MT, McGirr A, Van den Eynde F, Fleck MP, Giacobbe P (2014): Effectiveness and acceptability of deep brain stimulation (DBS) of the subgenual cingulate cortex for treatment-resistant depression: a systematic review and exploratory meta-analysis. J Affect Disord. 159:31–38. [ DOI ] [ PubMed ] [ Google Scholar ] Hamilton JP, Farmer M, Fogelman P, Gotlib IH (2015): Depressive Rumination, the Default-Mode Network, and the Dark Matter of Clinical Neuroscience. Biol Psychiatry. 78:224–230. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] O'Connor MF, Irwin MR, Wellisch DK (2009): When grief heats up: pro-inflammatory cytokines predict regional brain activation. Neuroimage. 47:891–896. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] McConnell MH, Killgore WDS, O'Connor MF (2018): Yearning predicts subgenual anterior cingulate activity in bereaved individuals. Heliyon. 4:e00852. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sabatinelli D, Fortune EE, Li Q, Siddiqui A, Krafft C, Oliver WT, et al. (2011): Emotional perception: meta-analyses of face and natural scene processing. Neuroimage. 54:2524–2533. [ DOI ] [ PubMed ] [ Google Scholar ] Tamburo RJ, Siegle GJ, Stetten GD, Cois CA, Butters MA, Reynolds CF 3rd, et al. (2009): Amygdalae morphometry in late-life depression. Int J Geriatr Psychiatry. 24:837–846. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Burke J, McQuoid DR, Payne ME, Steffens DC, Krishnan RR, Taylor WD (2011): Amygdala volume in late-life depression: relationship with age of onset. Am J Geriatr Psychiatry. 19:771–776. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Reiland H, Banerjee A, Claesges SA, Giuca A, Hillard CJ, Reynolds CF, et al. (2021): The influence of depression on the relationship between loneliness and grief trajectories in bereaved older adults. Psychiatry Research Communications. 1:100006. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Shear MK, Reynolds CF 3rd, Simon NM, Zisook S, Wang Y, Mauro C, et al. (2016): Optimizing Treatment of Complicated Grief: A Randomized Clinical Trial. JAMA Psychiatry. 73:685–694. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Preckel K, Trautwein FM, Paulus FM, Kirsch P, Krach S, Singer T, et al. (2019): Neural mechanisms of affective matching across faces and scenes. Sci Rep. 9:1492. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 40,
+      "chunk_id": "4033e708-ff67-4130-9cb3-f063e305c8d3",
+      "cited_text": "Older adults with PGD also displayed greater medial PFC activation, which corresponded with more intense loneliness. The medial PFC, anterior node of the DMN, is pivotal for mentalizing, self-reflection, and pro-social behavior ( 18 ). Lonely individuals have higher gray matter volume and greater rsFC strength within the DMN ( 55 ). However, the communication strength within the DMN and its interconnections to other networks has also been associated with one's sense of meaning in life and social connections ( 56 ). Moreover, MDD patients with higher social dysfunction exhibit diminished DMN functional connections ( 57 ). While we adjusted for depressive symptoms, it remains plausible that social connection, purpose and meaning in life, and depression status may contribute to the abnormal activity in the DMN nodes among older adults experiencing PGD."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 41,
+      "chunk_id": "a1f80ee0-03af-498b-8315-3baad2b1355d",
+      "cited_text": "The higher subgenual ACC activity associated with intense loneliness highlights the nuanced role of ACC in PGD. Traditionally implicated in affective processing and emotional regulation, subgenual ACC is a key target for deep brain stimulation in treatment-resistant MDD ( 58 ). Increased activity in this region may predict depressive ruminations ( 59 ). Preliminary findings suggest that subgenual ACC activity may also play a role in processing grief, with higher activity during grief elicitation being associated with inflammatory markers ( 60 ) and yearning ( 61 ) in bereaved individuals. Together, these observations imply that subgenual ACC activity in response to generalized or personalized negative emotional stimuli reflects a transdiagnostic construct, which may be linked to heterogeneous clinical presentation of PGD, including loneliness, yearning, and both depressive- and grief-related ruminations."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 42,
+      "chunk_id": "038cf1c6-fc25-4486-924b-6e868653ba71",
+      "cited_text": "It is noteworthy that depression severity during acute grief influences grief trajectories in bereaved older adults ( 65 ). Moreover, depression co-occurring with PGD responds to antidepressants only when combined with PGD therapy ( 66 ), suggesting only partial overlap in underlying circuit dysregulation, helping to explain differential treatment responses in the presence of depression. Thus, the moderating effect of depression may become more evident when examining brain-behavioral correlations in grieving older adults over time."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 43,
+      "chunk_id": "b6e272f7-f745-49d8-90b7-d6519cb54e96",
+      "cited_text": "Our findings of dysregulation within the lateral occipital and somatomotor cortices, areas not typically associated with negative emotional processing per se, may serve distinct disease-related functions. For example, the lateral occipital cortex plays a role in recognizing and interpreting visual information and relaying it to, among other sites, the amygdala ( 62 ). Reduced activation in this region may suggest that individuals with PGD are less responsive to visual cues that evoke negative emotions – whether generalized or grief-specific – corresponding to avoidance of painful reminders of their loss. Whereas lower activation in the somatomotor cortex may reflect weakened physical expressions when processing negative emotions and interacting with their environment. This may foster avoidance behaviors that complicate the grieving process, such as reluctance to participate in social activities or distancing oneself from situations that trigger painful memories of the deceased."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 44,
+      "chunk_id": "77efa2ed-4d4b-4367-996b-c21b72b4485f",
+      "cited_text": "Despite these limitations, our data strongly suggest dysregulated processing in amygdala-centric circuits during computing of negative emotional stimuli and its connections at rest in older adults experiencing PGD. These aberrations may help explain a part of the clinical symptom profile of this heterogeneous syndrome, that of affect dysregulation. Targeting these neural circuit abnormalities with specific treatment interventions, e.g., to enhance the retrieval of specific positive emotional memories related to the deceased and facilitate grief work, reduce negative affect reactivity, and/or enhance top-down cognitive control may be especially efficacious to alleviate clinical severity of prolonged grief and aid in integrating the reality of the loss."
+    },
+    {
+      "source_id": "0e6685ad-3683-4d2e-af99-1ceb076563a4",
+      "citation_number": 45,
+      "chunk_id": "4799d4c2-25f5-4b59-acc9-fe5130880d92",
+      "cited_text": "Moderation analysis: See Results S1 in the supplement for details. DISCUSSION Older individuals experiencing PGD (compared to those with integrated grief (IG)) demonstrated heightened activity in the right amygdala (but not in the aIns, dACC, or dlPFC) to negative emotional stimuli, which correlated positively with their intrusive thoughts. Moreover, lower task-dependent FC between this amygdala region and a cluster encompassing the PCC and precuneus, regions within the posterior DMN, negatively correlated with avoidance of deceased reminders. Furthermore, higher rsFC strength between the right amygdala and bilateral thalamus was seen in those with PGD, which correlated negatively with loneliness. Together, these results are a) consistent with a role for the amygdala and associated circuitry in negative affective stimuli processing and b) suggest that individuals with late-life PGD (vs. those with IG) compute negative affective stimuli with dysregulated amygdala activity and disrupted task-dependent and resting FC between the amygdala and key nodes of the DMN. Importantly, each of these amygdala centric regional and circuit findings are related to specific, clinically relevant PGD symptoms. Our exploratory analyses in PGD further revealed more widespread activation differences underlying negative emotional processing in important nodes of the SN, DMN, limbic and somatomotor networks associated with higher levels of avoidance and loneliness. These findings remained significant after adjusting for multiple covariates, including depression severity, underscoring the potential contributory role of dysregulated negative emotional bias in PGD."
+    }
+  ]
+}

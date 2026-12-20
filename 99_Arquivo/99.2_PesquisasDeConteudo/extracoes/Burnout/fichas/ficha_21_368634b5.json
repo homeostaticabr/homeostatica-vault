@@ -1,0 +1,467 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Rothe N, Schulze J, Kirschbaum C, Buske-Kirschbaum A, Penz M, Wekenborg MK, Walther A [1-3].\n- **Exact Full Title:** Sleep disturbances in major depressive and burnout syndrome: a longitudinal analysis [1, 2].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychiatry Research*, 2020 (Journal Pre-proof; Received 2 October 2019, Revised 13 February 2020, Accepted 16 February 2020), Volume(Issue): `[Not reported in source]`, Pages: `[Not reported in source]`, Reference: PSY 112868, PII: S0165-1781(19)32032-3, DOI: `https://doi.org/10.1016/j.psychres.2020.112868` [1].\n- **Study Design:** Prospective longitudinal cohort study (human population-based cohort; subsample of the Dresden Burnout Study [DBS] with cross-sectional baseline [T1] and longitudinal follow-up [T2] analyses 1–3 years later, \\\\(M_{\\text{days}} = 753.15, SD_{\\text{days}} = 233.15\\\\)) [4-6].\n- **Population / Sample:** General German working population (full-time or part-time employment, aged 18–68 years, recruited via internet and Dresden-area population registry) [7, 8].\n  - Recruited: \\\\(n = 7,131\\\\) (excluded: \\\\(n = 1,011\\\\) no full/part-time job, \\\\(n = 1,696\\\\) missing questionnaire data, \\\\(n = 9\\\\) age requirements) [9].\n  - Baseline (T1): \\\\(N = 4,415\\\\) (\\\\(63.4\\%\\\\) female, \\\\(n = 2,797\\\\); \\\\(M_{\\text{age}} = 42.5\\\\) years, \\\\(SD = 10.6\\\\); \\\\(77.3\\%\\\\) full-time, \\\\(22.7\\%\\\\) part-time) [6, 10, 11]. Subgroups at T1: Comparison/Control group (CG, \\\\(n = 3,245\\\\)), Burnout group (B, \\\\(n = 339\\\\)), Major depressive syndrome group (MD, \\\\(n = 395\\\\)), Comorbid group (Com, \\\\(n = 436\\\\)) [9, 10].\n  - Follow-up (T2): \\\\(n = 1,396\\\\) (\\\\(M_{\\text{age}} = 45.2, SD = 10.4\\\\); \\\\(n_{\\text{female}} = 890\\\\); completed PHQ-9: \\\\(n = 1,284\\\\), MBI-GS: \\\\(n = 1,348\\\\), PSQI: \\\\(n = 1,291\\\\)) [6].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Tools Measured:**\n  - *Major depressive syndrome (MD):* Patient Health Questionnaire-9 (PHQ-9, German version; 9 items, DSM-IV criteria; \\\\(\\alpha = .87\\\\)), analyzed as a continuous sum score (PHQ-9 total) and dichotomously via a validated algorithm (\\\\(\\ge 5\\\\) items endorsed \"on more than half of the days\" or more, including \\\\(\\ge 1\\\\) cardinal symptom of depressive mood/hopelessness or loss of interest/pleasure, with the suicidality item counted if endorsed \"on single days\") [5, 12-15].\n  - *Burnout syndrome (B):* Maslach Burnout Inventory–General Survey (MBI-GS, German version; 16 items), yielding a weighted total score (MBI total, \\\\(\\alpha = .90\\\\)) and three subscale scores: emotional exhaustion (EE, \\\\(\\alpha = .90\\\\)), cynicism (CY, \\\\(\\alpha = .84\\\\)), and reduced efficacy (rE, \\\\(\\alpha = .82\\\\)), with a clinical cut-off of \\\\(\\ge 3.5\\\\) (\\\\(> 3.49\\\\)) [5, 15-18].\n  - *Sleep quality (SQ) and sleep disturbances (SD):* Pittsburgh Sleep Quality Index (PSQI; 19 self-report items across 7 dimensions: subjective SQ, sleep latency, sleep duration, sleep efficiency, sleep disturbances, sleep medication, daytime dysfunction; \\\\(\\alpha = .74\\\\)), with a cut-off \\\\(> 5\\\\) defining \"poor\" sleepers / sleep disturbances (SD) [17, 19].\n  - *Covariates / Confounders:* Age, sex, body mass index (BMI), alcohol use, tobacco use, medication, psychological treatment, and general perceived stress via the Perceived Stress Questionnaire-20 (PSQ-20; \\\\(\\alpha_{\\text{total}} = .94\\\\), \\\\(\\alpha_{\\text{worries}} = .86\\\\), \\\\(\\alpha_{\\text{tension}} = .87\\\\), \\\\(\\alpha_{\\text{joy}} = .87\\\\), \\\\(\\alpha_{\\text{demand}} = .85\\\\)), plus baseline independent variable values and T1–T2 time interval in longitudinal models [19-21].\n  - *Biomarkers, Brain ROIs, Physiological Parameters, and Experimental Tasks:* None measured; all data were self-reported via questionnaires [5, 22, 23].\n- **Exact Direction of Significant vs. Non-Significant Effects:**\n  - *Baseline prevalence of SD (PSQI \\\\(> 5\\\\)):* \\\\(65.3\\%\\\\) in total sample (\\\\(n = 2,885\\\\)), \\\\(56.5\\%\\\\) in CG (\\\\(n = 1,832\\\\)), \\\\(80.5\\%\\\\) in B (\\\\(n = 273\\\\)), \\\\(91.1\\%\\\\) in MD (\\\\(n = 360\\\\)), and \\\\(96.3\\%\\\\) in Com (\\\\(n = 420\\\\)) [24, 25].\n  - *Cross-sectional continuous regressions:* Simple regressions showed positive associations with PSQI total (higher score = worse SQ) for PHQ-9 total (\\\\(\\beta_i = .62, SE = .01, p < .001\\\\)), MBI total (\\\\(\\beta_i = .47, SE = .04, p < .001\\\\)), EE (\\\\(\\beta_i = .51, SE = .03, p < .001\\\\)), CY (\\\\(\\beta_i = .34, SE = .03, p < .001\\\\)), and rE (\\\\(\\beta_i = .22, SE = .05, p < .001\\\\)); covariate adjustment did not significantly alter these results [26, 27].\n  - *Cross-sectional group differences in SQ:* All pairwise group differences were significant in simple (\\\\(F_{3, 4411} = 379.46, R^2 = .21, p < .001\\\\)) and covariate-adjusted multiple regressions (\\\\(F_{18, 4357} = 133.39, R^2 = .36, p < .001\\\\)), with SQ worsening progressively across CG (\\\\(M = 6.4\\\\)) < B (\\\\(M = 8.2\\\\); adjusted \\\\(b = .34, p < .05\\\\)) < MD (\\\\(M = 9.8\\\\); adjusted \\\\(b = 1.41, p < .001\\\\) vs. CG; \\\\(b = 1.07, p < .001\\\\) vs. B) < Com (\\\\(M = 10.7\\\\); adjusted \\\\(b = 1.79, p < .001\\\\) vs. CG; \\\\(b = 1.45, p < .001\\\\) vs. B; \\\\(b = .38, p < .05\\\\) vs. MD) [25, 27-30].\n  - *Cross-sectional logistic regressions (odds of SD):* Significant positive associations for \\\\(\\text{MDStotal}\\\\) (unadjusted OR \\\\(= 10.75, p < .001, 95\\%\\\\) CI: \\\\(8.03\\text{–}14.38\\\\); adjusted OR \\\\(= 2.59, p < .001, 95\\%\\\\) CI: \\\\(1.88\\text{–}3.56\\\\)) and \\\\(\\text{BStotal}\\\\) (unadjusted OR \\\\(= 5.58, p < .001, 95\\%\\\\) CI: \\\\(4.40\\text{–}7.09\\\\); adjusted OR \\\\(= 1.57, p < .01, 95\\%\\\\) CI: \\\\(1.20\\text{–}2.06\\\\)) [31].\n  - *Longitudinal continuous regressions (T1 symptoms \\\\(\\rightarrow\\\\) T2 SQ):* In simple regressions, T1 PHQ-9 total (\\\\(\\beta_i = .18, SE = .02, p < .001\\\\)), MBI total (\\\\(\\beta_i = .12, SE = .07, p < .001\\\\)), EE (\\\\(\\beta_i = .14, SE = .05, p < .001\\\\)), and CY (\\\\(\\beta_i = .08, SE = .05, p = .001\\\\)) significantly predicted T2 PSQI total, whereas rE was non-significant (\\\\(\\beta_i = .03, SE = .07, p > .05\\\\)) [28, 32]. After covariate adjustment, PHQ-9 total (\\\\(\\beta_i = .16, SE = .02, p < .001\\\\)), MBI total (\\\\(\\beta_i = .07, SE = .09, p < .05\\\\)), and EE (\\\\(\\beta_i = .09, SE = .06, p < .05\\\\)) remained significant, while CY (\\\\(\\beta_i = .04, SE = .05, p > .05\\\\)) and rE (\\\\(\\beta_i = .00, SE = .07, p > .05\\\\)) were non-significant [32, 33].\n  - *Longitudinal continuous regressions (T1 SQ \\\\(\\rightarrow\\\\) T2 symptoms):* In simple regressions, T1 PSQI total predicted T2 PHQ-9 total (\\\\(\\beta_i = .07, SE = .04, p < .05\\\\)), MBI total (\\\\(\\beta_i = .08, SE = .01, p < .001\\\\)), EE (\\\\(\\beta_i = .09, SE = .01, p < .001\\\\)), CY (\\\\(\\beta_i = .10, SE = .01, p < .001\\\\)), and rE (\\\\(\\beta_i = .07, SE = .01, p < .05\\\\)) [33, 34]. After covariate adjustment, T1 PSQI total remained a significant predictor **only** for T2 PHQ-9 total (\\\\(\\beta_i = .07, SE = .04, p < .05\\\\)), whereas all burnout outcomes became non-significant (MBI total: \\\\(\\beta_i = .03, SE = .01, p > .05\\\\); EE: \\\\(\\beta_i = .03, SE = .01, p > .05\\\\); CY: \\\\(\\beta_i = .05, SE = .01, p > .05\\\\); rE: \\\\(\\beta_i = -.01, SE = .01, p > .05\\\\)) [34].\n  - *Longitudinal logistic regressions (dichotomous syndromes and SD):*\n    - T1 \\\\(\\text{MDStotal} \\rightarrow\\\\) T2 SD: unadjusted OR \\\\(= 5.92\\\\) (\\\\(p < .001, 95\\%\\\\) CI: \\\\(4.01\\text{–}8.75\\\\)); adjusted OR \\\\(= 2.03\\\\) (\\\\(p < .01, 95\\%\\\\) CI: \\\\(1.28\\text{–}3.23\\\\)) [35].\n    - T1 \\\\(\\text{BStotal} \\rightarrow\\\\) T2 SD: unadjusted OR \\\\(= 2.65\\\\) (\\\\(p < .001, 95\\%\\\\) CI: \\\\(1.90\\text{–}3.70\\\\)); adjusted OR \\\\(= 0.90\\\\) (\\\\(p > .05, 95\\%\\\\) CI: \\\\(0.60\\text{–}1.35\\\\), non-significant) [35].\n    - T1 SD \\\\(\\rightarrow\\\\) T2 \\\\(\\text{MDStotal}\\\\): unadjusted OR \\\\(= 5.32\\\\) (\\\\(p < .001, 95\\%\\\\) CI: \\\\(3.22\\text{–}8.79\\\\)); adjusted OR \\\\(= 2.02\\\\) (\\\\(p < .05, 95\\%\\\\) CI: \\\\(1.15\\text{–}3.57\\\\)) [35, 36].\n    - T1 SD \\\\(\\rightarrow\\\\) T2 \\\\(\\text{BStotal}\\\\): unadjusted OR \\\\(= 3.22\\\\) (\\\\(p < .001, 95\\%\\\\) CI: \\\\(2.20\\text{–}4.72\\\\)); adjusted OR \\\\(= 1.15\\\\) (\\\\(p > .05, 95\\%\\\\) CI: \\\\(0.73\\text{–}1.80\\\\), non-significant) [36].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Nosology and Burnout–Depression Overlap:** Burnout is defined as a work-related construct comprising emotional exhaustion, cynicism, and reduced professional efficacy (Maslach et al., 2001) [37]. Lack of standardized diagnostic criteria and heterogeneous assessment tools have prevented reliable prevalence estimates (Rotenstein et al., 2018) [37]. Whether burnout and MDD are distinct pathologies with overlapping symptoms or facets of a single disorder remains debated (Bianchi et al., 2015), though the German Society of Psychiatry and Psychotherapy, Psychosomatics and Neurology (DGPPN) conceptualizes burnout as a preliminary stage for mental disorders such as MD (Berger et al., 2012) [37-39].\n- **Epidemiology and Systemic Burden of Sleep Disorders:** Sleep disorders (persisting \\\\(> 4\\\\) weeks and impairing occupational behavior; Gärtner et al., 2010; APA, 2013) affect \\\\(15\\text{–}20\\%\\\\) of the general population worldwide (Cao et al., 2017; Ohayon, 1996) and are associated with cardiovascular diseases, diabetes, mortality, and societal/economic costs (Garbarino et al., 2016), as well as elevated stress (Rowshan Ravan et al., 2010; Van Reeth et al., 2000), mental exhaustion, and MDD (Partinen, 2011) [38, 40].\n- **Sleep and Cognitive/Biological Mechanisms in Depression:** Lifetime MDD prevalence is \\\\(20.6\\%\\\\) (Hasin et al., 2018), with insomnia (\\\\(88\\%\\\\)) and hypersomnia (\\\\(27\\%\\\\)) as the most common sleep complaints in depressed outpatients (Yates et al., 2004) and SQ accounting for \\\\(51.3\\%\\\\) of variance in depressive symptoms (Chen et al., 2015; Afonso et al., 2017) [37, 41, 42]. Insomnia predicts MDD progression (Ford & Kamerow, 1989; Johnson et al., 2006) and incident MDD (Fernandez-Mendoza et al., 2015) [42]. Proposed mechanisms linking insufficient sleep to MDD include alterations in the **hypothalamic–pituitary–adrenal (HPA) axis**, **serotonergic activity**, and **neuroplasticity** (Meerlo et al., 2015), alongside depression-specific **anhedonia** (Kalmbach et al., 2017) and **negative repetitive thoughts / poor rumination** (Pillai & Drake, 2015; Thomsen et al., 2003) [39, 43, 44].\n- **Sleep, Arousal, Detachment, and Recovery in Burnout:** Impaired SQ is documented in nurses (OR \\\\(1.85\\text{–}6.85\\\\); Giorgi et al., 2018), anesthesiologists (4.7–9.3-fold risk; Li et al., 2018), and healthcare workers (Peterson et al., 2008) [42, 45]. Shorter pre-workday sleep duration correlates dose-dependently with job strain and burnout (Chin et al., 2015), work difficulties correlate with sleep disturbances (Győrffy et al., 2016), and daytime sleepiness relates to emotional exhaustion while SQ relates to cynicism (Pagnin et al., 2014) [45, 46]. Prior longitudinal findings were mixed—showing unidirectional burnout-to-SQ effects (Li et al., 2017), bidirectional burnout–insomnia links (Armon et al., 2008), sleep deprivation predicting burnout (Söderström et al., 2012), or no association (Jansson-Fröjmark & Lindblom, 2010) [46, 47]. High burnout is characterized by less delayed sleep than MD, but still involves severe sleep problems, difficulty initiating/maintaining sleep, and impaired recovery driven by exhaustion severity rather than depressive mood (Rössler et al., 2017) [7, 48]. Mechanistically, burnout involves mental stress (Rowshan Ravan et al., 2010) and **increased arousal** (Roth, 2007), while **detachment behavior** moderates the work stress–exhaustion link (Sianoja et al., 2018) and high SQ mediates daily recovery from work stress to prevent starting the day already exhausted (Gluschkoff et al., 2016; Söderström et al., 2012) [49, 50]. Work schedules, shift work, and working hours also impact SQ (Chin et al., 2015; Coffey et al., 1988; Figueiro et al., 2016; Fitzpatrick et al., 1999; Győrffy et al., 2016) [51, 52].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Burnout is defined as a work-related syndrome characterized by three dimensions: emotional exhaustion (EE), cynicism (CY), and reduced professional efficacy (rE) (Maslach et al., 2001) [15, 37]. In this study, it is operationalized via the 16-item MBI-GS, using a weighted total score cut-off of \\\\(\\ge 3.5\\\\) to distinguish clinically relevant burnout from sub-clinical burnout (Kalimo et al., 2003) [15, 16]. It is distinguished from major depressive disorder (\\\\(\\ge 2\\\\) weeks of depressed mood and/or anhedonia plus \\\\(\\ge 4\\\\) additional symptoms, including sleep complaints; APA, 2013) [12, 14, 53], although clear diagnostic criteria for burnout are lacking (Rotenstein et al., 2018) and its nosological independence from MDD remains debated (Bianchi et al., 2015) [37, 38].\n- **3. Phenomenology & Subjective Pain:** Burnout manifests subjectively as emotional exhaustion, cynicism, reduced efficacy [15, 37], and perceived stress (worries, tension, lack of joy, environmental demands) [20], accompanied by subjective sleep complaints including poor sleep quality, difficulty initiating and maintaining sleep, daytime dysfunction/sleepiness, and impaired recovery (starting the day already exhausted) [7, 17, 46, 48, 50]. Additionally, psychological syndromes can alter subjective perceptions of physical and mental states such as sleep quality (Achat et al., 2000) [23].\n- **4. Phases / Temporal Progression:** The DGPPN proposes that burnout may represent a preliminary stage in the development of mental disorders such as MD, during which pronounced sleep quality impairment may emerge or reappear (Berger et al., 2012) [39]. Longitudinally over 1–3 years, burnout symptoms (specifically MBI total and EE) act as a unidirectional risk factor predicting subsequent worsening of SQ, whereas impaired SQ does not predict burnout progression in the absence of additional work-related stressors [32-34, 49, 50, 54]. Acutely, insufficient recovery between workdays leads individuals to begin subsequent workdays already exhausted (Söderström et al., 2012) [50].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Within the comorbid/depressive spectrum, negative repetitive thoughts and poor rumination are cited as cognitive processes that impair sleep quality (Pillai & Drake, 2015; Thomsen et al., 2003) [43, 44]. Psychological syndromes can also bias subjective self-appraisal of somatic and sleep states (Achat et al., 2000) [23].\n- **7. Compensatory Behavioral Patterns:** Psychological **detachment behavior** (disengaging from work) is cited as a behavioral moderator that buffers the relationship between work-related stress and emotional exhaustion (Sianoja et al., 2018) [50]. Sleep medication use and psychological treatment were also recorded as behavioral/clinical covariates in the cohort [11, 20].\n- **10. Main Triggers:** Real-world occupational stressors—including work-related stress, job strain, work difficulties, long working hours, workday vs. weekend demands, and shift work / light at night—serve as primary triggers [45, 46, 51, 52, 54, 55]. The authors conclude that work-related stressors are specifically required to trigger clinically relevant increases in burnout symptoms, distinguishing burnout from depression [54, 56].\n- **11. Possible Systemic Origins:** Systemic occupational factors—specifically chronic work-related stress, high job strain, workload, shift schedules, and high-demand occupational settings (e.g., nursing, anesthesiology, medicine, healthcare, teaching, law enforcement)—are identified as the primary contexts driving burnout and associated sleep disruption [42, 45, 46, 50-52, 57-59].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** In secondary literature cited by the authors, chronic sleep restriction/disruption is linked to alterations in **serotonergic activity** and **HPA-axis** regulation (alongside neuroplasticity) as pathways contributing to major depressive syndrome (Meerlo et al., 2015) [44]. However, the authors note that these sleep-induced biological alterations appear insufficient on their own to induce burnout syndrome without concurrent work-related stressors [54].\n- **14. Systemic Physiological Responses:**\n  - *Sleep:* Impaired SQ is a central physiological correlate. In the cohort, \\\\(80.5\\%\\\\) of the burnout group exceeded the PSQI \\\\(> 5\\\\) cut-off for sleep disturbances (\\\\(M = 8.2\\\\)), compared to \\\\(56.5\\%\\\\) in controls (\\\\(M = 6.4\\\\)), \\\\(91.1\\%\\\\) in MD (\\\\(M = 9.8\\\\)), and \\\\(96.3\\%\\\\) in comorbid MD+B (\\\\(M = 10.7\\\\)) [24, 25]. Prior literature links burnout to difficulty initiating and maintaining sleep, daytime sleepiness, impaired recovery, and less delayed sleep than MD [7, 46, 48].\n  - *Arousal:* Burnout is associated with mental stress and **increased arousal**, which directly disrupts sleep initiation and maintenance (Roth, 2007; Rowshan Ravan et al., 2010) [49].\n  - *Systemic health:* Disordered sleep is cited as a risk factor for cardiovascular diseases, diabetes, metabolic syndrome, and mortality (Garbarino et al., 2016; Yoo & Franke, 2013) [40, 59].\n- **15. Stress Axes Activation (HPA & SAM):** Alterations in the **hypothalamic–pituitary–adrenal (HPA) axis** are cited in secondary literature as a consequence of insufficient sleep that contributes to major depressive syndrome (Meerlo et al., 2015) [44]. The authors infer that sleep-related biological axis alterations alone do not suffice to produce burnout [54].\n- **16. Associated Functional Complaints:** Burnout and sleep disturbances co-occur with insomnia, hypersomnia, difficulty initiating/maintaining sleep, impaired recovery, daytime dysfunction/sleepiness, emotional/mental exhaustion, and impaired occupational functioning (Gärtner et al., 2010; Giorgi et al., 2018; Rössler et al., 2017) [7, 17, 38, 45, 46, 48]. Descriptively at baseline, the burnout group showed higher rates of chronic disease (\\\\(32.2\\%\\\\) vs. \\\\(26.3\\%\\\\) in CG) and current medication use (\\\\(50.6\\%\\\\) vs. \\\\(43.1\\%\\\\) in CG), with even higher rates in MD (\\\\(36.2\\%\\\\) chronic disease; \\\\(56.2\\%\\\\) medication) and Com (\\\\(34.9\\%\\\\) chronic disease; \\\\(58.5\\%\\\\) medication) [11].\n- **19. Protective & Regulation Strategies:** **Detachment behavior** (psychologically detaching from work) moderates and buffers the impact of work-related stress on emotional exhaustion (Sianoja et al., 2018) [50]. Additionally, **high sleep quality** enables daily physiological recovery and mediates the relationship between work-related stress and exhaustion (Gluschkoff et al., 2016) [50].\n- **20. Integrative Psychophysiological Loop:** The source delineates two distinct temporal dynamics:\n  - *Bidirectional Depression–Sleep Loop:* Depressive symptoms (e.g., anhedonia, negative repetitive thoughts/rumination) impair sleep quality [39, 43, 44], while chronic sleep disruption alters HPA-axis activity, serotonergic neurotransmission, and neuroplasticity, feeding back to precipitate or worsen major depressive syndrome [44, 60].\n  - *Unidirectional Burnout–Sleep Pathway:* Work-related stressors and heightened arousal/mental stress drive burnout (particularly emotional exhaustion), which impairs sleep quality and prevents daily recovery [49, 50]. Unlike depression, impaired sleep quality alone does not feed back to predict burnout progression unless ongoing work-related stressors are present [50, 54, 56].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biological biomarkers were measured in this study. In the authors' empirical data, both burnout (adjusted OR \\\\(= 1.57\\\\)) and MD (adjusted OR \\\\(= 2.59\\\\)) were cross-sectionally associated with increased odds of sleep disturbances; longitudinally, MD—but not burnout—was bidirectionally associated with sleep disturbances (adjusted OR \\\\(= 2.03\\\\) for MD \\\\(\\rightarrow\\\\) SD; adjusted OR \\\\(= 2.02\\\\) for SD \\\\(\\rightarrow\\\\) MD) [31, 35, 36]. Secondary literature links disordered sleep to cardiovascular diseases, diabetes, mortality (Garbarino et al., 2016), and MDD [40, 42].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Self-report measures only:** All constructs (MD, burnout, SQ) were assessed via self-report questionnaires rather than clinically confirmed diagnoses or standardized clinical interviews [22, 61].\n2. **Low PHQ-9 cut-off:** Using a relatively low PHQ-9 cut-off increased the risk of false positives in the MD group [62].\n3. **Selection bias:** Despite dual recruitment (media/online and 10,000 invitations via the residents' registration office), the sample was \\\\(> 60\\%\\\\) female (\\\\(63.4\\%\\\\)) and exhibited higher mean depressive and burnout symptom levels than general population norms, likely because symptomatic individuals self-selected into the online study [10, 23, 63, 64].\n4. **Subjective perception bias and lack of objective sleep metrics:** Psychological syndromes such as MD can distort subjective perception of sleep quality (Achat et al., 2000); objective sleep measures such as polysomnography were not used [23].\n5. **Instrument asymmetry (MBI-GS vs. PHQ-9):** The MBI-GS lacks items assessing physiological changes, whereas the PHQ-9 includes somatic criteria (e.g., weight, appetite, sleep) [23, 51].\n6. **Omission of working condition variables:** Data on working conditions (e.g., workday vs. weekend, shift work, working hours) were not collected, despite their known influence on SQ [51, 52].\n7. **Variable follow-up intervals:** The T1–T2 interval varied across participants (\\\\(1\\\\) to \\\\(> 3\\\\) years), although including time difference as a covariate explained no significant variance [6, 52].\n8. **Variance loss from dichotomization:** Dichotomizing continuous burnout and SQ scores for odds-ratio analyses reduced statistical variance, potentially explaining null longitudinal OR findings for burnout [65].\n9. **High attrition / uninvited T2 rate:** \\\\(68.4\\%\\\\) of T1 participants dropped out or enrolled in 2018 and had not yet been invited to T2 [6, 12].\n\n---\n\n### E. Items Not Covered in This Source\n- `0, 2, 6, 8, 9, 12, 17, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Occupational Burnout\nADDITIONAL SCOPE: Foco: Burnout ocupacional em público geral e trabalhadores.\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "8d0d1ec1-08e6-4709-91fa-c8613a25581d",
+  "sources_used": [
+    "368634b5-9b69-490d-8fc7-4e116bd72681"
+  ],
+  "citations": {
+    "1": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "2": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "3": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "4": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "5": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "6": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "7": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "8": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "9": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "10": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "11": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "12": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "13": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "14": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "15": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "16": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "17": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "18": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "19": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "20": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "21": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "22": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "23": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "24": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "25": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "26": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "27": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "28": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "29": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "30": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "31": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "32": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "33": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "34": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "35": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "36": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "37": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "38": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "39": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "40": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "41": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "42": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "43": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "44": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "45": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "46": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "47": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "48": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "49": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "50": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "51": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "52": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "53": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "54": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "55": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "56": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "57": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "58": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "59": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "60": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "61": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "62": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "63": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "64": "368634b5-9b69-490d-8fc7-4e116bd72681",
+    "65": "368634b5-9b69-490d-8fc7-4e116bd72681"
+  },
+  "references": [
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 1,
+      "chunk_id": "aec1932e-d8a0-4e30-a75c-4db2f9403881",
+      "cited_text": "Journal Pre-proof Sleep disturbances in major depressive and burnout syndrome: a longitudinal analysis Nicole Rothe , Jara Schulze , Clemens Kirschbaum , Angelika Buske-Kirschbaum , Marlene Penz , Magdalena Katharina Wekenborg , Andreas Walther PII: S0165-1781(19)32032-3 DOI: https://doi.org/10.1016/j.psychres.2020.112868 Reference: PSY 112868 To appear in: Psychiatry Research Received date: 2 October 2019 Revised date: 13 February 2020 Accepted date: 16 February 2020 Please cite this article as: Nicole Rothe , Jara Schulze , Clemens Kirschbaum , Angelika Buske-Kirschbaum , Marlene Penz , Magdalena Katharina Wekenborg , Andreas Walther , Sleep disturbances in major depressive and burnout syndrome: a longitudinal analysis, Psychiatry Research (2020), doi: https://doi.org/10.1016/j.psychres.2020.112868"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 2,
+      "chunk_id": "16cf7577-897e-4b02-a0fc-0f8230b89766",
+      "cited_text": "© 2020 Published by Elsevier B.V. 1 Highlights  lower sleep quality in major depressive syndrome compared to burnout syndrome  bidirectional associations between major depressive syndrome and sleep quality  only unidirectional associations between burnout syndrome and sleep quality  higher risk of sleep disorders in major depressive syndrome than burnout syndrome 2 Sleep disturbances in major depressive and burnout syndrome: a longitudinal analysis Nicole Rothea*, Jara Schulzeb, Clemens Kirschbauma, Angelika Buske-Kirschbauma, Marlene"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 3,
+      "chunk_id": "8ed1045d-293a-41aa-914c-d904dc8ca34c",
+      "cited_text": "Penzac, Magdalena Katharina Wekenborga, Andreas Walthera aBiopsychology, Technische Universität Dresden, Andreas Schubert Bau, 01069 Dresden, Germany b Division of Clinical Psychology and Sexual Medicine, Department of Psychiatry, Social Psychiatry and Psychotherapy, Hannover Medical School, 30625 Hannover, Germany cUniversitätsklinikum Dresden, Klinik und Poliklinik für Psychotherapie und Psychosomatik, 01307 Dresden, Germany *Corresponding author Schulze.jara@mh-hannover.de Clemens.Kirschbaum@tu-dresden.de"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 4,
+      "chunk_id": "084ab232-b695-48fc-8029-1be29ea63936",
+      "cited_text": "a bidirectional association between major depressive or burnout syndromes and SQ. So, we will examine whether SQ can predict major depressive or burnout syndromes and vice versa. Finally, we wanted to investigate the risk of developing major depressive or burnout syndromes depending on SQ and vice versa. 2. Methods 2.1. Participants and study procedure In the present study, data from the Dresden Burnout Study (DBS) were used. Study design, recruitment strategy, and data collection are described in more detail elsewhere (Penz et al.,"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 5,
+      "chunk_id": "203ea372-90d2-4206-af0d-c6d087c997dc",
+      "cited_text": "2018). In brief, the DBS is a prospective study investigating biopsychosocial determinants of burnout. The study was approved by the local ethics committee and conducted in accordance to the Declaration of Helsinki. Registration and data collection started in January 2015 (T1). In addition to the psychometric questionnaires on major depressive syndrome (Patient Health Questionnaire 9, PHQ-9; Löwe et al., 2002), burnout syndrome (Maslach Burnout Inventory- 6 General Survey, MBI-GS;  Büssing and Glaser, 1999) and SQ (Pittsburgh Sleep Quality Index,"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 6,
+      "chunk_id": "40154635-090e-414c-be10-7772e1472aa3",
+      "cited_text": "sample of N = 4,415 for T1 was obtained (see Figure 1). A detailed description of the sample is shown in Table 1. At T2 n = 1,396 individuals (Mage = 45.2; SDage = 10.4; nfemale = 890) participated in the survey. N = 1,284 of them completed the PHQ-9, n = 1,348 completed the MBI-GS and n = 1,291 completed the PSQI. Only participants, who completed the second survey after one to three years (Mdays = 753.15; SDdays = 233.15: M + 1.5*SD = 1102.88 days ≙ 3.02 years), are included in the longitudinal analyses. In sum, 68.4% of the participants dropped"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 7,
+      "chunk_id": "7fc3c697-4664-4dc7-9042-32ea59004758",
+      "cited_text": "maintaining sleep (Rössler et al., 2017). In this study, major depressive symptoms could be linked to different sleep disturbances. However, impaired recovery was affected by the severity of exhaustion, but not to severity of depressive mood (Rössler et al., 2017). Surprisingly, to our knowledge, there are no studies examining whether different syndrome categories like major depressive and burnout syndromes, differ with respect to SQ. Therefore, the current study aimed firstly to examine in a large cohort of the general German"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 8,
+      "chunk_id": "7d1344a8-d259-40bc-b646-e604f05d3216",
+      "cited_text": "PSQI; Buysse et al., 1989), information on sociodemographic factors were obtained. The second survey (T2) started in July 2017. For the present paper data collected until January 2019 were included. Participants of the DBS have been recruited via internet (www.dresdner-burnout- studie.de) and via the population registry mainly of the Dresden area (Penz et al., 2018). Participants were included if: age between 18 and 68 years, a full-time or part-time employment and complete data on the relevant questionnaires at T1. Following these inclusion criteria, a"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 9,
+      "chunk_id": "77f80484-b62d-4d96-b2f1-4d81abfaed8a",
+      "cited_text": "Fig. 1. Flowchart for group division based on Maslach Burnout Inventory General-Survey and Patient Health Questionnaire 9 at T1. Recruited participants  (n = 7,131) Study sample  (n = 4,415) Exclusion due to no full or part time job  (n = 1,011) Exclusion due to missing questionnaire data (n = 1,696) Exclusion due to age requirements  (n = 9) Control group (n = 3,245) Major depressive syndrome group (n = 395) Comorbidity group (n = 436) Burnout group (n = 339) Group analyses 21 Fig. 2. Group differences in PSQI total. Bars represent the group means, while error bars"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 10,
+      "chunk_id": "3ed33b25-38db-4cd2-92c0-98dfb337b2b1",
+      "cited_text": "enforcement officers. Journal of occupational and environmental medicine 55 (1), 99- 103. 18 Tables Table 1. Sociodemographic and descriptive results in total sample and syndrome groups TS N = 4,415 B n = 339 MD n = 395 Com n = 436 CG n = 3,245 Gender, female, n (%) 2,797 (63.4) 215 (63.4) 266 (67.3) 268 (61.5) 2,048 (63.1) Age in years, M (SD) 42.5 (10.6) 43.6 (10.4) 42.0 (10.2) 43.0 (10.5) 42.3 (10.6) Employment, n (%) Full time 3,411 (77.3) 264 (77.9) 300 (75.9) 329 (75.5) 2,518 (77.6)"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 11,
+      "chunk_id": "acc224a8-c3f1-49dd-ae33-7282f184976c",
+      "cited_text": "Part time 1,004 (22.7) 75 (22.1) 95 (24.1) 107 (24.5) 727 (22.4) Chronic disease, n (%) yes 1,257 (28.5) 109 (32.2) 143 (36.2) 152 (34.9) 853 (26.3) Medication, n (%) currently yes 2,046 (46.3) 172 (50.6) 222 (56.2) 255 (58.5) 1,397 (43.1) Psychological disorder, n (%) currently yes or in last 12 month 697 (15.8) 64 (18.9) 132 (33.4) 201 (46.1) 300 (9.2) Psychological treatment, n (%) currently yes 663 (15.0) 59 (17.4) 110 (27.8) 170 (39.0) 324 (10.0) Body-Mass-Index1, n (%)"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 12,
+      "chunk_id": "976bbae9-7e30-4a00-a6c3-c87c41c7ab44",
+      "cited_text": "out or completed their first survey in the year 2018 and have therefore not yet been invited to take part in the second survey. 2.2.  Self-reported measures 2.2.1. Major depressive syndrome The PHQ-9 (Löwe et al., 2002) was used to evaluate major depressive symptoms. The PHQ-9 consists of nine items that examine the criteria of a major depressive disorder based on the Diagnostic and Statistical Manual of Mental Disorders 4 (DSM-IV; American Psychiatric Association, 2003). A sum score can be created from the nine items screening for general major"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 13,
+      "chunk_id": "e8cc21a2-d633-45ab-9be3-58af21fb3d6b",
+      "cited_text": "depressive severity. In order to examine the cross-sectional and longitudinal bidirectional associations between major depressive symptoms and SQ a sum score was used (PHQ-9 total). To clarify, whether differences with regard to SQ exist between the syndrome groups and to estimate the cross- and longitudinal risk for a syndrome to be present when sleep disturbances (SD) are present and vice versa, a validated algorithm by Löwe et al. (2002) was used to discriminate between individuals with a major depressive syndrome and not depressed"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 14,
+      "chunk_id": "58ba2464-9213-483c-bbfd-93d869ae5598",
+      "cited_text": "individuals. To identify a major depressive syndrome, at least five items must be answered with `on more than half of the days´ or more, whereby at least one of the first two items reflecting the cardinal symptoms of a major depression `depressive mood/hopelessness´ or `loss of interest and pleasure´ must be fulfilled. The last criteria with regard to thoughts, plans, or attempts of suicide is also fulfilled if it is answered with `on single days´ (Löwe et al., 2002). To assess the internal consistency, Cronbach’s alpha was calculated and a good internal"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 15,
+      "chunk_id": "794d76f5-7016-4087-8b65-59288c095e0b",
+      "cited_text": "consistency was identified (α = .87). 2.2.2. Burnout syndrome Burnout was assessed using the German version of the MBI-GS (Büssing and Glaser, 1999). The questionnaire consists of 16 items allowing calculation of a weighted total score (MBI total), as well as subscores for the three scales emotional exhaustion (EE), cynicism (CY), and reduced efficacy (rE). In order to examine the cross-sectional and longitudinal bidirectional associations between burnout symptoms and SQ we used the total score (MBI total). To clarify,"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 16,
+      "chunk_id": "8a41a879-bfa1-4bea-ad28-5fa520994489",
+      "cited_text": "whether syndrome group difference with regard to SQ exist and for estimating the cross- and longitudinal risk for a syndrome due to SQ and vice versa, we used a cut-off value to categorize participants into groups. In accordance to previous research, a cut-off value of 3.5 of the sum score of the MBI-GS has been applied to this study in order to differentiate between individuals with `clinically´ relevant burnout and individuals with sub-clinical burnout (Kalimo et al., 7 2003). The internal consistency was assessed by Cronbach’s alpha showing good internal"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 17,
+      "chunk_id": "a0d59544-4a6d-4a3d-9f17-4209ce706847",
+      "cited_text": "consistency for all scales and the total score (αEE = .90; αCY = .84; αrE = .82; αMBI total = .90). 2.2.3. Sleep quality To evaluate the SQ, the PSQI was used (Buysse et al., 1989). The PSQI consists of 19 items evaluating self-reported SQ and further of five items allowing the assessment of SQ by the partner or roommate. The PSQI examines seven different dimensions of sleep (subjective SQ, sleep latency, sleep duration, sleep efficiency, sleep disturbances, sleep medication, daytime dysfunction) that can be converted into an overall score. A high overall score (values > 5)"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 18,
+      "chunk_id": "dd1e77e6-e601-4f4e-913b-819a2f6af7b5",
+      "cited_text": "CG MD group B group Com group MBI-GS < 3.50 < 3.50 > 3.49 > 3.49 PHQ-9 no MD MD (algorithm, Löwe et al., 2002) no MD MD (algorithm, Löwe et al., 2002) Note. MBI-GS = Maslach Burnout Inventory-General Survey; PHQ-9 = Patient Health Questionnaire 9; CG = Comparison group; MD group = Major depressive syndrome group; Com group = comorbid group. Table 3. Results of regression analyses for group differences (control group, burnout group, major depression group, comorbidity group) in Pittsburgh Sleep Quality Index"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 19,
+      "chunk_id": "4731cd66-ad99-4a37-8ba5-5ed6a5c36950",
+      "cited_text": "indicates low SQ, in our manuscript defined as `sleep disturbances (SD)´ and discriminates between “good” and “poor” sleepers (Buysse et al., 1989). Test-retest reliability investigated by previous studies showed a good retest reliability of r = .89 (Backhaus et al., 2002). Internal consistency in our study was acceptable (α = .74). 2.2.4. Confounders In addition to the three described psychometric measures, several variables were used as potential confounders in adjusted analyses. Due to their potential systematic influence on either"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 20,
+      "chunk_id": "752d27de-f262-42d8-8830-8955d064c63a",
+      "cited_text": "SQ, major depressive or burnout syndromes, age, sex, body mass index (BMI), alcohol and tobacco use, medication and psychological treatment were included as covariates in adjusted analyses. In order that the effects cannot be traced back to general stress load, perceived stress are adjusted using the Perceived Stress Questionnaire 20 (PSQ-20; Fliege et al., 2005). This questionnaire consists of 20 items and assesses three dimensions of stress reaction (worries, tension, joy, demand) and perceived environmental stressors (demands). A sum score has been"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 21,
+      "chunk_id": "bf936a8d-9732-4c77-9917-478e689e75a4",
+      "cited_text": "calculated for measuring a general and overall stress level. The internal consistency for all scales is high (αworries = .86; αtension = .87; αjoy = .87; αdemand = .85; αtotal = .94). Longitudinal analyses were adjusted additionally for baseline value of the independent variable and differences of days between T1 and T2. 2.3.  Examination groups Based on the scores on of the PHQ-9 and MBI-GS, participants were categorized into one of the following four symptom groups for analyses of group differences in SQ (see Table 2): a"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 22,
+      "chunk_id": "da455382-78a8-4ab7-8ec4-c528f8984723",
+      "cited_text": "of age, gender, occupation, and health status to be able to make statements about the general connection between major depressive or burnout symptoms and SQ without having to limit ourselves to specific population groups. However, some limitations of our study need to be highlighted. In our study, we used self-report measures. Therefore, the examined constructs, e.g. major depressive and burnout syndrome, are not clinically confirmed diagnoses, but reflect psychometrically determined syndromes. Interestingly, in our total sample (N = 4,415) the mean values of major depressive"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 23,
+      "chunk_id": "74da6113-03ff-4ca8-abac-f1ffeffdd764",
+      "cited_text": "web and encounter the webpage providing the offer to test one’s burnout level. Furthermore, it can be assumed that individuals with mental health problems are more interested in the research field and the improvement of mental health care. Furthermore, suffering from a psychological syndrome, e.g. major depressive syndrome, can change the perception of physical or mental states such as SQ (Achat et al., 2000). Therefore, objective parameters for the quantification of SQ, like polysomnography, should be used in future studies. In addition, the MBI-GS uses only items that do not assess"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 24,
+      "chunk_id": "50350e2e-4557-42e3-854b-c082cbf2a668",
+      "cited_text": "depressive syndrome and the burnout syndrome in parallel with regard to SQ. 4.1.  Summary and integration of results 10 To examine our research questions, we investigate data of a subsample of the Dresden Burnout Study. 65% of our total sample and 91% of the individuals with an identified major depressive syndrome and 81% of individuals with an identified burnout syndrome reached the cut-off value for impaired SQ. To evaluate cross-sectional associations between major depressive and burnout symptoms and SQ, we identified positive relations between symptoms and impaired SQ. Our"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 25,
+      "chunk_id": "c9ab3bc7-39cd-4edc-962f-9885f8320c69",
+      "cited_text": "PHQ9 total, M (SD) 8.4 (5.4) 9.6 (2.9) 15.9 (3.1) 17.6 (3.3) 6.1 (3.5) PSQI total, M (SD) 7.3 (3.4) 8.2 (3.1) 9.8 (3.4) 10.7 (3.2) 6.4 (2.9) PSQI Cutoff (exceeded), n (%) 2,885 (65.3) 273 (80.5) 360 (91.1) 420 (96.3) 1,832 (56.5) PSQ total2, M (SD) 50.2 (21.2) 62.7 (13.9) 69.9 (13.0) 77.3 (11.9) 42.8 (18.3) Note. TS = total sample; B = burnout group; MD = major depression group; Com = comorbidity group, CG = control group; PSQI Cutoff (exceeded) value > 5; 1: nTS = 4,388, nB = 337; nMD = 393; nCom = 434; nCG = 3,224; 2: nTS = 4,403; nB = 339; nMD = 394; nCom = 435; nCG = 3,235; MBI total = Maslach"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 26,
+      "chunk_id": "c468f6bd-b5f7-46df-a7a0-1de4f8c06372",
+      "cited_text": "Windows. 3.  Results 3.1.  Descriptive statistics Sociodemographic data (age, gender, employment, medication, psychological treatment, BMI, alcohol and tobacco use) and descriptive results with respect to the MBI-GS, PHQ-9, PSQI and PSQ are shown in Table 1. 3.2.  Cross-sectional associations between major depressive or burnout symptoms and sleep quality Simple regression analyses showed positive associations between PHQ-9 total and PSQI total (βi = .62; SE = .01; p < .001) and between MBI total and PSQI total (βi = .47; SE = .04; p <"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 27,
+      "chunk_id": "5e7f9dd1-1d57-4d31-9121-2dd6fe64418c",
+      "cited_text": ".001). Further, positive relations were found between subscales of the MBI and PSQI total (EE: βi = .51; SE = .03; p < .001; CY: βi = .34; SE = .03; p < .001; rE: βi = .22; SE = .05; p < .001). Addition of covariates in multiple linear regression analyses did not significantly change the results. Detailed information is presented in supplemental material. 3.3.  Sleep quality differences between syndrome groups Simple regression analyses using dummy variables showed that all group comparisons were"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 28,
+      "chunk_id": "683a34d3-9607-4740-b524-44372173d561",
+      "cited_text": "significant (see Table 3 and Figure 2). Regression coefficient b indicates the direct group differences in PSQI score. Despite the addition of covariates in multiple linear regression analyses, the group differences remained unchanged. 3.4.  Longitudinal associations between major depressive or burnout symptoms and sleep quality and vice versa over time (T1-T2) 9 Simple regression analyses of the longitudinal associations between continuous symptom- related variables as predictors and SQ as criterion showed that PHQ-9 total at T1 was positive"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 29,
+      "chunk_id": "da050e2f-a9b8-420c-a5d3-24d3c8d7e421",
+      "cited_text": "With regard to group differences, we examined potential differences in SQ between the MD, B, Com groups and CG. A priori formulated hypotheses were confirmed revealing burdened groups to significantly differ in SQ measures from the CG, while burdened groups also differed between each other with regard to SQ (decreased SQ for B < MD < Com). A possible explanation for that finding is that syndrome groups differ in their degree of symptom severity, which results in a more affected SQ. It can therefore be assumed that MD is subject to"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 30,
+      "chunk_id": "5d3c4c52-940f-46f1-b22c-3b264ef05b83",
+      "cited_text": "Simple regression Multiple regression1 F3,4411 (R2) b (CI) F18,4357 (R2) b (CI) CG vs. B  379.46 (.21)*** 1.75*** (1.42 - 2.09)  133.39 (.36)*** .34*       (0.02 - 0.66) CG vs. MD     \" 3.33*** (3.02 - 3.64)     \" 1.41*** (1.10 - 1.72) CG vs. Com     \" 4.28*** (3.98 - 4.58)     \" 1.79*** (1.47 - 2.11) B vs MD     \" 1.58*** (1.14 - 2.01)     \" 1.07*** (0.68 - 1.47) B vs. Com     \" 2.53*** (2.10 - 2.95)     \" 1.45*** (1.05 - 1.84) MD vs. Com     \" .95***   (0.55 - 1.36)     \" .38*       (0.00 - 0.75) Note. F (R2) = f statistic test value (coefficient of determination); b (CI) = regression coefficient (95% confidence interval); CG=control group;"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 31,
+      "chunk_id": "e5a5e142-f224-4f22-86f0-7c740bd2f910",
+      "cited_text": "syndromes For all participants who reached the cut-off value for MDStotal or BStotal groups, respectively, there were positive associations between SD and MDStotal (OR = 10.75; p < .001; 95% CI: 8.03 - 14.38) or BStotal (OR = 5.58; p < .001; 95% CI: 4.40 – 7.09) as well. After adjustment for all covariates, the significant results remained for MDStotal (OR = 2.59; p < .001; 95% CI: 1.88 - 3.56) and BStotal (OR = 1.57; p < .01; 95% CI: 1.20 - 2.06). For additional model characteristics and percentage distributions of groups see supplementary material."
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 32,
+      "chunk_id": "4f38d142-3123-45be-a1cc-013ea9a4e470",
+      "cited_text": "associated to PSQI total at T2 (βi = .18; SE = .02; p < .001). MBI total as well as the MBI subdimensions EE and CY at T1 were positive associated to PSQI total at T2 (MBI total: βi = .12; SE = .07; p < .001; EE: βi = .14; SE = .05; p < .001; CY: βi = .08; SE = .05; p = .001; rE: βi = .03; SE = .07; p > .05) as well. In multiple regression analyses PHQ-9 total at T1, MBI total at T1 and EE at T1 were positive associated to PSQI total at T2, but no associations were found between CY at T1, rE at T1 and PSQI total at T2 (PHQ-9: βi = .16; SE = .02; p < .001; MBI"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 33,
+      "chunk_id": "22691d63-2164-44d2-814e-a73a212c1803",
+      "cited_text": "total: βi = .07; SE = .09; p < .05; EE: βi = .09; SE = .06; p < .05; CY: βi = .04; SE = .05; p > .05; rE: βi = .00; SE = .07; p > .05). For additional model characteristics see supplementary material. To evaluate the longitudinal associations between SQ as predictor and continuous symptom-related variables as criteria, simple regression analyses showed positive associations between PSQI total at T1 and PHQ-9 total at T2, MBI total at T2, EE at T2, CY at T2 and rE at T2 (PHQ-9: βi = .07; SE = .04; p < .05; MBI total: βi = .08; SE = .01; p < .001; EE: βi = .09;"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 34,
+      "chunk_id": "7ec561ac-7e6b-4552-88cf-34ec8da03d1c",
+      "cited_text": "SE = .01; p < .001; CY: βi = .10; SE = .01; p < .001; rE: βi = .07; SE = .01; p < .05). Multiple regression analyses confirmed this association for PSQI total at T1 and PHQ-9 total at T2 (PHQ-9: βi = .07; SE = .04; p < .05; MBI total: βi = .03; SE = .01; p > .05; EE: βi = .03; SE = .01; p > .05; CY: βi = .05; SE = .01; p > .05; rE: βi = -.01; SE = .01; p > .05). For additional model characteristics see supplementary material. 3.5.  Risk for developing sleep disorders (SD) based on major depressive and burnout"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 35,
+      "chunk_id": "8ce208a6-b57a-441f-93b4-6e56c0872d02",
+      "cited_text": "3.6.  Longitudinal risk for developing sleep disorders based on major depressive and burnout syndromes and vice versa There were positive associations between MDStotal (OR = 5.92; p < .001; 95% CI: 4.01 - 8.75) or BStotal (OR =2.65; p < .001; 95% CI: 1.90 - 3.70) at T1 and SD at T2 as well. After adjustment for covariates the significant results remained for MDStotal (OR =2.03; p < .01; 95% CI: 1.28 - 3.23) but not for BS group (OR = 0.90; p > .05; 95% CI: 0.60 - 1.35) at T1 and SD at T2. Furthermore, there were positive associations between SD at T1 and MDStotal (OR = 5.32; p <"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 36,
+      "chunk_id": "95479932-b873-4437-9d92-463d66ac0bd7",
+      "cited_text": ".001; 95% CI: 3.22 - 8.79) or BStotal (OR = 3.22; p < .001; 95% CI: 2.20 – 4.72) at T2 as well. After adjustment for covariates significant results were remained for SD at T1 and MDStotal (OR = 2.02; p < .05; 95% CI: 1.15 - 3.57), but not for BStotal (OR = 1.15; p > .05; 95% CI: 0.73 - 1.80) at T2. For additional model characteristics and percentage distributions of groups see supplementary material. 4.  Discussion To our knowledge, this is the first large longitudinal study, which compares the major"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 37,
+      "chunk_id": "4a19cb61-8229-43f8-8b0e-f6a731af0aa5",
+      "cited_text": "Lifetime prevalence of major depression is estimated with 20.6% and parallels the prevalence of sleep disorders (Hasin et al., 2018). The burnout syndrome, is defined as a work-related construct described by three dimensions: emotional exhaustion, cynicism and reduced professional efficacy (Maslach et al., 2001). Due to the lack of clear diagnostic criteria and the heterogeneity of assessment methods, attempts to systematically identify prevalence rates of burnout in specific populations have failed (Rotenstein et al., 2018). It is further a matter of"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 38,
+      "chunk_id": "273edf28-0ac2-46ba-ba90-77cc072b7a04",
+      "cited_text": "debate, whether major depressive disorder and a burnout represent different pathologies with overlapping symptoms, or if they describe different aspects of one disorder (Bianchi et al., 2015). Sleep disorders are defined by persisting (> 4 weeks) disturbances of the sleep pattern causing significant impairment in important functional areas, such as occupational behavior (Gärtner et al., 2010), and are most often encountered as insomnia or hypersomnia in the general population (American Psychiatric Association, 2013). Large population based studies and"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 39,
+      "chunk_id": "3aa9c05a-6474-441e-9624-934fa399e722",
+      "cited_text": "a higher degree of symptom severity, which is further increased by additional work-related stressors (Com group). Furthermore, the German Society of Psychiatry and Psychotherapy, Psychosomatics and Neurology proposes to explain the burnout syndrome as a preliminary stage for mental disorders, such as MD (Berger et al., 2012). This approach suggests that the burnout syndrome may be a stage in the development of MD, during which high levels of SQ impairment may reappear. Kalmbach et al. (2017) reported that depression-specific anhedonia"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 40,
+      "chunk_id": "7d1c5a2b-e9ed-4aea-8c8f-0f7647929de9",
+      "cited_text": "meta-analyses indicate that sleep disorders affect up to 15-20% of the general population worldwide (Cao et al., 2017; Ohayon, 1996), and can be associated with various health problems, such as cardiovascular diseases, diabetes and mortality (Garbarino et al., 2016). As a consequence, sleep disorders create a significant societal and economic burden (Garbarino et al., 2016). Sleep disorders are further strongly linked to increased stress levels (Rowshan Ravan et al., 2010; Van Reeth et al., 2000) and symptoms of mental exhaustion as well as psychiatric"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 41,
+      "chunk_id": "c0e506e2-fea4-459f-968a-9fb44fb493f8",
+      "cited_text": "disorders such as major depressive disorder (Partinen, 2011). Even if sleep complaints are only one of nine possible symptoms for major depressive disorder classification, Chen et al. (2015) reported that 51.3% of variance in major depressive symptoms could be explained by SQ. Patients with major depressive disorders indicate insomnia (88%) and hypersomnia (27%) as the most common subjective sleep complaints (Yates et al., 2004). Associations between SQ and major depressive symptoms are therefore"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 42,
+      "chunk_id": "e1b03d8e-46cf-4512-b7d6-1f7372d28d2f",
+      "cited_text": "well established (Afonso et al., 2017). Furthermore, insomnia was shown to be a significant risk factor for disease progression of a major depressive syndrome (Ford and Kamerow, 1989; Johnson et al., 2006) and de novo major depression appearance (Fernandez-Mendoza et al., 2015). Accumulating data indicate that dysfunctional sleep patterns may also represent a clinically relevant factor in burnout syndrome. For example, impaired SQ has been reported in nurses (Giorgi et al., 2018), anesthesiologists (Li et al., 2018) and healthcare workers (Peterson"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 43,
+      "chunk_id": "64ebff75-6c1f-4a65-8a2d-d91d8f5a29e2",
+      "cited_text": "well- being further research is needed. To examine the predictive value of SQ for the development of major depressive or burnout symptoms and vice versa, we analyzed longitudinal data of two survey waves. Major depressive symptoms significantly predict SQ and vice versa. This bidirectional association between major depressive symptoms and SQ is supported by Kalmbach et al. (2017), reporting a reciprocal association between impaired SQ and depression-specific anhedonia. On the one hand, negative repetitive thoughts, which are highly common in major depressive syndromes,"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 44,
+      "chunk_id": "8a055645-2ab1-4d1d-a093-236687438076",
+      "cited_text": "are associated with impaired SQ (Pillai and Drake, 2015). As a result, individuals with major depressive symptoms may show impaired SQ due to repetitive thoughts or poor rumination (Thomsen et al., 2003), which was confirmed by our data. Furthermore, a review by Meerlo et al. (2015) summarized potential biological mechanisms of the impact of insufficient sleep on the major depressive syndrome. The authors suggested that changes in hypothalamic–pituitary– adrenal axis, serotonergic activity, and changes in neuroplasticity due to insufficient sleep could"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 45,
+      "chunk_id": "1f38bbd3-e748-456b-a119-77d574db02b7",
+      "cited_text": "et al., 2008) suffering from the burnout syndrome. The relevance of SQ for the burnout syndrome development has been shown by Giorgi et al. (2018). They reported that impaired 5 SQ, sleep disturbances and resulting daytime dysfunction in nurses are linked to a higher risk for burnout syndrome ranging between odds ratios (OR) of 1.85 to 6.85 depending on the work setting. Li et al. (2018) reported, that anesthesiologists with impaired SQ have a 4.7 to 9.3-fold increased risk for a burnout syndrome compared to those with good SQ. Furthermore, sleep"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 46,
+      "chunk_id": "fa56a871-b59c-4368-b5b7-af28396184f4",
+      "cited_text": "duration the night before workdays was inversely associated with job strain and burnout symptoms in a dose-dependent manner (Chin et al., 2015). Győrffy et al. (2016) identified a positive association between difficulties at work and sleep disturbances. In addition, there could be an association between daytime sleepiness and emotional exhaustion, as well as between SQ and cynicism (Pagnin et al., 2014). With regard to the direction of association between burnout symptoms and SQ, Li et al. (2017) observed that burnout symptoms have an effect on SQ, but"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 47,
+      "chunk_id": "917b1937-5983-4bfa-87a1-a5e03f491a34",
+      "cited_text": "not vice versa, while Armon et al. (2008) showed that the burnout syndrome predicts insomnia and vice versa. By contrast, Söderström et al. (2012) showed a predictive effect of sleep deprivation on burnout syndrome. However, other studies identified no association between insomnia and the burnout syndrome (Jansson-Fröjmark and Lindblom, 2010). In studies, including measures of major depressive and burnout syndromes, correlation analyses between these syndromes and SQ were mostly performed separately, without"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 48,
+      "chunk_id": "61aac7e3-7be9-4ef9-a160-6bb7a3dc7daa",
+      "cited_text": "considering whether alterations of SQ may be linked to specific major depressive or burnout symptoms (Hanebuth et al., 2012; Lindblom et al., 2006; Rosen et al., 2006). Yoo and Franke (2013) demonstrate that individuals with impaired SQ show higher scores in both, depressive and burnout symptoms. It has further been proven that in contrast to individuals with increased major depressive symptomatology, individuals scoring high in burnout measures showed less delayed sleep but still experienced severe sleep problems and difficulties with initiating and"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 49,
+      "chunk_id": "9b6e3d1e-5e3a-496d-9ca7-c644aeae06e1",
+      "cited_text": "have an influence on the development of a major depressive syndrome. In addition, we could show, that the burnout syndrome is predicting impaired SQ. This indicates that the burnout syndrome can be interpreted as a risk factor for SQ and underlines the results of prior studies (Armon et al., 2008; Pagnin et al., 2014). Burnout symptoms are related to stress and higher arousal. In addition, prior research shows associations between mental stress (Rowshan Ravan et al., 2010) or increased arousal (Roth, 2007) and impaired SQ or insomnia, suggesting that"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 50,
+      "chunk_id": "fdb0eed0-9cd1-4ff6-8b4f-5d563ed854ef",
+      "cited_text": "11 burnout, as stress-related syndrome, critically influences SQ. Furthermore, detachment behavior moderates the association between work-related stress and exhaustion (Sianoja et al., 2018). Consequently, individuals might start a day already exhausted and with a lack of recovery (Söderström et al., 2012). So, it is necessary to have a high SQ to recover from the day in order to mediate the association between work-related stress and exhaustion (Gluschkoff et al., 2016). Interestingly, our data showed, that impaired SQ had no predicting effect on"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 51,
+      "chunk_id": "083ff8d7-b937-4f0f-86df-0af2e1020ebc",
+      "cited_text": "physiological changes, whereas items of the PHQ-9 also consider change in weight, appetite, sleep etc. (see criteria for major depression; American Psychiatric Association, 2013). Further research is needed to elucidate the associations between the emotional or physiological components and SQ. Furthermore, in the present study no data of the working condition of the participants had been included. However, it has been reported that for example workday vs. weekend (Chin et al., 2015) or shift work (Coffey et al., 1988; Figueiro et al., 2016; Fitzpatrick"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 52,
+      "chunk_id": "e21e2259-98d9-4111-b0ee-064669394b4a",
+      "cited_text": "et al., 1999) or other working conditions significantly impact on SQ (e.g. working hours; Győrffy et al., 2016). It also has to be kept in mind that the time interval from T1 to T2 is different from individual to individual, since T2 did not start directly after one year, but up to more than three years later. To address this problem, time differences were included in the analyses as a covariate, resulting in no significant variance elucidation due to time difference. 4.4.  Conclusion In conclusion, this study identified group differences between major depressive and"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 53,
+      "chunk_id": "0fa890af-efb6-4ff9-aec3-5e166b5b1712",
+      "cited_text": "bidirectionally linked to SQ, whereas B is only suggested a risk factor for impaired SQ. Keywords  sleep quality; major depressive disorder; depression; burnout; exhaustion 4 1. Introduction Major depressive disorder is a mental disorder persisting for two or more weeks characterized by at least one of two cardinal symptoms (depressed mood; loss of pleasure and interest) and four out of seven additional symptoms. Sleep complaints are considered one additional symptom frequently occurring in major depression (American Psychiatric Association, 2013)."
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 54,
+      "chunk_id": "49b9b615-9ae7-4da3-9714-d07c36604fac",
+      "cited_text": "burnout symptom severity. These results are in line with Li et al. (2017), but are contrary to the findings by Armon et al. (2008). Armon et al. (2008) examined insomnia and not a continuous variable of SQ. It might therefore be that altered biological mechanisms, such as those considered to justify the influence of SQ on major depressive syndrome, do not seem to be sufficient to induce a burnout syndrome through impaired SQ. It might be that work-related stressors need to occur additionally to trigger a clinically relevant increase in burnout"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 55,
+      "chunk_id": "0b37866c-129f-472b-9ccd-c18d2ac8eeb3",
+      "cited_text": "performance and job-related stress. Journal of Advanced Nursing 13 (2), 245-254. Fernandez-Mendoza, J., Shea, S., Vgontzas, A.N., Calhoun, S.L., Liao, D., Bixler, E.O., 2015. Insomnia and incident depression: role of objective sleep duration and natural history. Journal of Sleep Research 24 (4), 390-398. Figueiro, M.G., Sahin, L., Wood, B., Plitnick, B., 2016. Light at Night and Measures of Alertness and Performance:Implications for Shift Workers. Biological Research For Nursing 18 (1), 90-100."
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 56,
+      "chunk_id": "d30a9888-6d52-4678-be1c-9deba6d3aac4",
+      "cited_text": "burnout syndromes with regard to SQ, which can be interpreted as different degrees of severity and somatization of these syndromes. Furthermore, we observed in the longitudinal analyses that major depressive and burnout symptomatology predicts impaired SQ. Interestingly, 13 impaired SQ does not predict burnout symptomatology, but major depressive symptoms. This indicates work-related specific conditions of burnout syndrome. Source of funding This work was supported by the TU Dresden’s Institutional Strategy (“The Synergetic"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 57,
+      "chunk_id": "2fac1e78-d0db-4a70-ac7b-ee2d32f9e13a",
+      "cited_text": "systematic review.  47 (8), 1047-1061. Giorgi, F., Mattei, A., Notarnicola, I., Petrucci, C., Lancia, L., 2018. Can sleep quality and burnout affect the job performance of shift-work nurses? A hospital cross-sectional study. Journal of Advanced Nursing 74 (3), 698-708. Gluschkoff, K., Elovainio, M., Kinnunen, U., Mullola, S., Hintsanen, M., Keltikangas-Järvinen, L., Hintsa, T., 2016. Work stress, poor recovery and burnout in teachers. Occupational Medicine 66 (7), 564-570. Győrffy, Z., Dweik, D., Girasek, E., 2016. Workload, mental health and burnout indicators"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 58,
+      "chunk_id": "fa078d37-a0ea-4a6e-800c-b3578cc42da0",
+      "cited_text": "among female physicians. Human Resources for Health 14 (1), 12. Hanebuth, D., Aydin, D., Scherf, T., 2012. Burnout and related conditions in managers: a five- year longitudinal study. Psychology of Everyday Activity 5 (2), 4-39. Hasin, D.S., Sarvet, A.L., Meyers, J.L., Saha, T.D., Ruan, W.J., Stohl, M., Grant, B.F., 2018. Epidemiology of Adult DSM-5 Major Depressive Disorder and Its Specifiers in the United States. JAMA Psychiatry 75 (4), 336-346. Ikeda, H., Kayashima, K., Sasaki, T., Kashima, S., Koyama, F., 2017. The relationship between"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 59,
+      "chunk_id": "35b48128-f06a-4e1c-a91b-2def9a2cec8d",
+      "cited_text": "PHYSIOLOGY OF SLEEP (REVIEW)–Interactions between stress and sleep: from basic research to clinical situations. Sleep Medicine Reviews 4 (2), 201-219. Yates, W.R., Mitchell, J., Rush, A.J., Trivedi, M.H., Wisniewski, S.R., Warden, D., Hauger, R.B., Fava, M., Gaynes, B.N., Husain, M.M., Bryan, C., 2004. Clinical features of 17 depressed outpatients with and without co-occurring general medical conditions in STAR*D. General Hospital Psychiatry 26 (6), 421-429. Yoo, H., Franke, W.D., 2013. Sleep habits, mental health, and the metabolic syndrome in law"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 60,
+      "chunk_id": "5468b809-d7e8-4a3f-a99f-fd3e2d60afd9",
+      "cited_text": "depressive syndrome group at T1 a 2.03 times higher risk for SD at T2 compared to individuals without major depressive syndrome, but not for the burnout syndrome group. Individuals with SD at T1 have a 2.02 times higher risk for a major depressive syndrome at T2, but not for the burnout syndrome. This confirms the perspective of a bidirectional relationship between SQ and the major depressive syndrome but not for the burnout syndrome. These results with regard to the major depressive syndrome group are in line with previous research (for review see"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 61,
+      "chunk_id": "a7ca0dff-901a-4e99-b6ac-17076a4b8fa2",
+      "cited_text": "risk (after adjustment for covariates: 1.57) of SD, if you suffer from a burnout syndrome. In comparison, Fernandez-Mendoza et al. (2015) found a much lower OR of 1.82 for incident major depressive syndrome and SD without adjustment for covariates and 1.52 after adjustment for covariates. A possible explanation for this discrepancy to our results could be the potential higher depression scores as well as SD at T1 in the present study which is discussed below. In addition, the PHQ-9 is a rather soft measure compared to standardized interviews or clinician's"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 62,
+      "chunk_id": "093c56a1-89ea-47c6-95c6-19543e750ba4",
+      "cited_text": "judgement. Furthermore, we decided to use a rather low cut-off value in the PHQ-9, increasing the risk to include false-positives in our major depressive syndrome group. Cross-sectional data revealed a higher risk for SD in syndrome groups and vice versa. After adjustment for covariates, longitudinal data suggest that the presence of major depressive syndrome (but not burnout) increases the risk of SD. Furthermore, the risk of demonstrating a major depressive syndrome at follow-up is greater with SD. In our investigation we found for the major"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 63,
+      "chunk_id": "a72ed034-d0ce-46c0-a713-923c4fc58243",
+      "cited_text": "syndrome (M = 8.4; SD = 5.4), burnout syndrome (M = 2.3; SD = 1.1) and emotional exhaustion (M = 3.1; SD = 1.5) are higher than in other studies (Ahola et al., 2006; Kocalevent et al., 2013), indicating a potential selection bias of our sample. During the recruitment process, two different approaches to recruit participants were followed. Participants were recruited through newspaper advertisements, radio reports, and online advertising. In addition, to decrease the selection bias and to increase generalizability based on a balanced and representative sample,"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 64,
+      "chunk_id": "9e519331-15e1-4600-8751-0180d60e247e",
+      "cited_text": "10,000 potential participants were contacted for participation via the residents' registration office (Penz et al., 2018). Although such efforts were made, the sample shows clear indicators for a selection bias (e.g. over 60% female participants, the sample shows higher levels of mental health burden as the general population). A probable cause for the selection bias is that individuals exhibiting depression or burnout symptoms are more likely to participate in the Dresden Burnout Study via the online webpage since they might be looking for support in the"
+    },
+    {
+      "source_id": "368634b5-9b69-490d-8fc7-4e116bd72681",
+      "citation_number": 65,
+      "chunk_id": "a45efa04-09bb-472c-b015-0a1438943f84",
+      "cited_text": "Murphy and Peterson, 2015). Individuals, exhibiting a burnout syndrome at T1 do not necessarily show SD at T2. Although a longitudinal association between the continuous variables burnout and SQ was shown, this association was not observed with regard to OR analysis. Longitudinal analysis did not reveal a higher risk for SD at T2 in individuals exhibiting a burnout syndrome at T1. This can be explained by the fact that the variables were transformed into a dichotomous variable resulting in a reduced statistical variance. The discrepancy of the"
+    }
+  ]
+}

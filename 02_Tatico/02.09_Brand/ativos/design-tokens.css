@@ -1,0 +1,58 @@
+/* Design Tokens Oficiais — homeostatica
+ * Fonte única de verdade para Web, PWA, Slides, PDFs e Impressos.
+ * Alinhado integralmente a 02_Tatico/02.03_DesignSystem.md.
+ * Proibição de branco puro (#FFFFFF) na área logada; #FFFFFF reservado a PDFs para impressão.
+ */
+
+:root {
+  /* 1. Brand Core */
+  --color-brand-blue: #121C4F;           /* oklch(0.254 0.094 269.9) | CMYK 77/65/0/69 */
+  --color-brand-blue-secondary: #2C3B8E; /* oklch(0.392 0.138 270.9) | CMYK 69/58/0/44 */
+  --color-brand-blue-tertiary: #24327A;  /* CMYK 70/59/0/52 — bordas e linhas refinadas */
+  --color-brand-brown: #392E22;          /* oklch(0.310 0.026 69.1)  | CMYK 0/19/40/78 (substitui preto puro) */
+  --color-golden-light: #EDC967;         /* oklch(0.848 0.124 89.4)  | CMYK 0/15/57/7 (CTA / Ouro com texto #121C4F) */
+
+  /* 2. Superfícies e Fundos (Creme Claro #F6F1E7 é o bege principal da marca) */
+  --color-cream-light: #F6F1E7;          /* oklch(0.959 0.014 84.6)  | CMYK 0/2/6/4  (Bege principal da marca) */
+  --color-extra-soft-beige: #FAF7F2;     /* oklch(0.977 0.007 80.7)  | CMYK 0/1/3/2  (Superfície complementar clara) */
+  --color-warm-sand: #E9DFC8;            /* oklch(0.906 0.033 87.3)  | CMYK 0/4/14/9 */
+  --color-soft-beige: #DCCFB6;           /* oklch(0.858 0.037 83.8)  | CMYK 0/6/17/14 */
+  --color-print-white: #FFFFFF;          /* oklch(1.000 0.000 0.0)   | CMYK 0/0/0/0  (Exclusivo impressão PDF) */
+
+  /* 3. Alertas de Sistema (Escala independente tom sobre tom) */
+  --color-alert-success-bg: #EBF4EE;
+  --color-alert-success-border: #B7D7C2;
+  --color-alert-success-text: #14572A;
+
+  --color-alert-warning-bg: #FBF3E0;
+  --color-alert-warning-border: #E5C787;
+  --color-alert-warning-text: #7A530B;
+
+  --color-alert-danger-bg: #FCECEC;
+  --color-alert-danger-border: #E6B4B4;
+  --color-alert-danger-text: #8F1D1D;
+
+  --color-alert-info-bg: #EBF3F7;
+  --color-alert-info-border: #B6D2E0;
+  --color-alert-info-text: #1D5473;
+
+  /* 4. Cores de Grupos Emocionais (Uso EXCLUSIVO para identificação de grupo) */
+  --color-emotion-threat: #6F8FA6;       /* Ameaça */
+  --color-emotion-self: #D49A73;         /* Autoimagem */
+  --color-emotion-loss: #8A7A9B;         /* Perda */
+  --color-emotion-conflict: #A24444;     /* Conflito */
+  --color-emotion-stress: #7F9F88;       /* Estresse */
+
+  /* 5. Tipografia (Capriola e Montserrat removidas; números usam Public Sans tabular-nums lining-nums) */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Public Sans', Arial, Helvetica, sans-serif;
+  --font-geom: 'Public Sans', Arial, Helvetica, sans-serif; /* Mantido por compatibilidade; aplicar font-variant-numeric: tabular-nums lining-nums */
+
+  /* 6. Bordas & Elevação */
+  --radius-sm: 0.5rem;
+  --radius-card-sm: 1rem;
+  --radius-card: 1.5rem;
+  --radius-pill: 9999px;
+  --shadow-card: 0 2px 12px -2px rgba(57, 46, 34, 0.06);
+  --shadow-pop: 0 12px 32px -4px rgba(18, 28, 79, 0.14);
+}

@@ -1,0 +1,597 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Samtani S, Mahalingam G, Lam BCP, Lipnicki DM, Lima-Cost MF [Lima-Costa MF in Ref. 19], Blay SL, Castro-Costa E, Shifu X, Guerchet M, Preux PM, Gbessemehlan A, Skoog I, Najar J, Sterner TR, Scarmeas N, Kim KW, Riedel-Heller S, Röhr S, Pabst A, Shahar S, Numbers K, Ganguli M, Jacobsen E, Hughes TF, Crowe M, Ng TP, Maddock J, Marseglia A, Mélis R, Szcześniak D, Wiegelmann H, Vernooij-Dassen M, Jeon YH, Sachdev PS, Brodaty H; SHARED consortium for the Cohort Studies of Memory in an International Consortium (COSMIC) [1-16].\n- **Exact Full Title:** Associations between social connections and cognition: a global collaborative individual participant data meta-analysis [1, 17].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Lancet Healthy Longev*, 2022 Oct 20 (Issue date 2022 Nov); 3(11):e740–e753; doi: 10.1016/S2666-7568(22)00199-4; PMCID: PMC9750173; PMID: 36273484; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9750173/ [18, 19].\n- **Study Design:** Two-stage individual participant data (IPD) meta-analysis of 13 human longitudinal cohort studies of ageing (linear mixed models within cohorts, pooled via random-effects meta-analysis with restricted maximum likelihood estimation) [20-22].\n- **Population / Sample:** Out of 40,006 participants across 13 cohorts from North America, South America, Europe, Africa, Asia, and Australia, 1,392 individuals with dementia at baseline were excluded, yielding **N = 38,614** participants in the main (partially adjusted) models (58.4% women [22,556/38,614]; mean baseline age 70.50 years, SD 8.67 [women 70.63, SD 8.87 vs. men 70.32, SD 8.38]; mean education 8.48 years, SD 4.88) and **N = 29,718** across 10 cohorts in the fully adjusted models (57.7% women [17,145/29,728 reported]; mean age 70.49 years, SD 8.65; mean education 9.12 years, SD 4.61) [20, 23-25]. Participants were community-dwelling in all cohorts except 50 of 1,045 (4.8%) participants in LEILA75+ (0.1% of the total sample) residing in assisted living facilities [25]. Cohort follow-up ranged from 2 to 15 years, with participant time in study ranging from 0 to 15 years (median 3 years, IQR 2–6) [20, 25].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Measures:**\n  - **Social Connection Markers (Baseline Predictors):** Categorized into **structure** (relationship status [married/in a relationship vs. single/never married], living situation [living with others vs. living alone], frequency of interactions with family and friends [yearly, monthly, weekly vs. never], and engagement in community groups [yearly, monthly, weekly vs. never]), **function** (availability of social support, having a confidante), and **quality** (relationship satisfaction, and loneliness frequency) [23, 26-29].\n  - **Loneliness Assessment:** Available in four cohorts (ELSA, H70, LEILA75+, LRGS TUA) [30]. Only LRGS TUA used a validated scale (UCLA 3-item Loneliness Scale), whereas ELSA, H70, and LEILA75+ used single-item questions harmonized to compare \"never/hardly ever\" vs. \"often\" feeling lonely [23, 30].\n  - **Cognitive Outcomes:** Annual rates of change in Z-scores for **global cognition** (total scores on cognitive screening tests, primarily the Mini-Mental State Examination [MMSE]) and three domain-specific outcomes: **memory**, **language**, and **executive function** [22, 31]. Loneliness–language meta-analysis could not be run because only the H70 study had data [32].\n  - **Covariates:** Main (partially adjusted) models (13 cohorts) controlled for age, sex, and education; fully adjusted models (10 cohorts) additionally controlled for history of diabetes, hypertension, smoking, cardiovascular disease risk (angina, myocardial infarction, other heart disease), and depression [20, 31].\n- **Direction of Significant vs. Non-Significant Effects:**\n  - **Loneliness (Target Construct):** In main models, **never feeling lonely** (vs. often feeling lonely) significantly predicted slower annual decline in **global cognition** (*b* = 0.047, 95% CI 0.018–0.075) and **executive function** (*b* = 0.047, 95% CI 0.017–0.077), with low heterogeneity (*I*² = 0.00–15.11%), and both findings were replicated in fully adjusted models [23, 33]. Loneliness did **not** significantly predict memory decline [33, 34]. No significant sex interactions were observed for loneliness on global cognition (*b* = −0.057, 95% CI −0.140 to 0.027), memory (*b* = −0.039, 95% CI −0.102 to 0.024), or executive function (*b* = 0.042, 95% CI −0.078 to 0.162) [29, 35-37].\n  - **Other Structural Markers (Replicated in Main and Fully Adjusted Models):** Being married or in a relationship predicted slower global cognitive decline (*b* = 0.010, 95% CI 0.000–0.019) [23, 33]. Living with others (vs. living alone) predicted slower decline in global cognition (*b* = 0.007, 95% CI 0.002–0.012), memory (*b* = 0.017, 95% CI 0.006–0.028; *I*² = 58.33%, significant only in North American and South Korean cohorts), and language (*b* = 0.008, 95% CI 0.000–0.015), but not executive function [23, 33, 34]. Weekly interactions with family and friends (*b* = 0.016, 95% CI 0.006–0.026) and monthly interactions predicted slower memory decline, while yearly interactions predicted slower global cognitive decline only in main models (not replicated in fully adjusted models) [23, 32, 33]. Yearly, monthly, and weekly community group engagement predicted slower memory decline (weekly *b* = 0.030, 95% CI 0.007–0.052; *I*² = 37.54–72.19%); in fully adjusted models, monthly community group engagement was associated with faster global cognitive decline [23, 32, 33].\n  - **Null Findings (Function & Relationship Satisfaction):** Degree of social support, having a confidante, and relationship satisfaction did **not** predict cognitive decline across global cognition or any specific domain [23].\n  - **Sex Differences (Interaction Effects):** Significant sex interactions were found for being married/in a relationship on global cognition (*b* = 0.033, 95% CI 0.009–0.578; men *b* = −0.023 vs. women *b* = 0.010), memory (*b* = 0.042, 95% CI 0.010–0.074; men *b* = −0.023 vs. women *b* = 0.024), and executive function (*b* = 0.046, 95% CI 0.011–0.082; men *b* = −0.027 vs. women *b* = 0.017), indicating slower memory decline for married/partnered women (vs. single) and faster global cognitive decline for married/partnered men [28, 29, 38-40]. Living with others showed a significant sex interaction for executive function (*b* = 0.016, 95% CI 0.001–0.031) [39, 40].\n  - **Overall Effect Magnitude:** Significant effect sizes corresponded to an estimated 1–2% reduction in the annual rate of cognitive decline [41].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Social Health & Dementia Risk:** The 2020 *Lancet* Commission (Livingston et al.) estimated that addressing social isolation could prevent 4% of dementia cases worldwide [42-44]. Social health (Huber et al.) encompasses social connections across structure, function, and quality (Holt-Lunstad & Steptoe), as well as the individual's ability to adapt to and manage social challenges (Vernooij-Dassen & Jeon) [42, 44-46].\n- **Cognitive Reserve & Neuroprotection:** Socially stimulating environments are cited as promoting neuroprotective mechanisms (Perry et al.), and social connections are theorized to build cognitive reserve (Vernooij-Dassen et al.; Stern), enabling the brain to cope with neuropathology via alternative pre-existing or compensatory cognitive processes [42, 47, 48].\n- **Bridging and Bonding Pathways (Perry et al.):** Two pathways are cited as linking social connections to cognitive health: (1) **bridging** (loose social ties providing cognitive stimulation) and (2) **bonding** (close social ties providing stress buffering and influencing neuroendocrine and hypothalamic–pituitary–adrenal [HPA] axis function) [41, 42, 47, 49].\n- **Bidirectionality:** Literature is cited indicating a reciprocal relationship between social connections and cognition (Casey et al.; Ybarra et al.), wherein socializing exercises cognitive skills and declining cognition can restrict social connections [34, 46, 49].\n- **Prior Loneliness & Cognition Studies:** Previous meta-analyses (Kuiper et al.; Kelly et al.) linked poor social structure/function to cognitive decline but omitted loneliness [48, 50]. Cohort studies cited include Freak-Poli et al. (reporting that loneliness, rather than social support, predicted cognitive decline and dementia) and Zhou et al. (reporting that high baseline loneliness predicted cognitive decline only in women in a Chinese cohort) [50-53].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:**\n  - Within the source's framework, loneliness is classified as a **quality** marker of social connections, distinct from structural markers (network/living situation, marital status, interaction frequency) and functional markers (social support, confidante availability) [27, 42, 54]. Empirically, it is operationalized as self-reported frequency of feeling lonely (\"hardly ever or never\" vs. \"often\") or lacking companionship (measured via the UCLA 3-item Loneliness Scale in LRGS TUA or single-item frequency questions in ELSA, H70, and LEILA75+) [30].\n- **4. Phases / Temporal Progression:**\n  - The study models longitudinal cognitive trajectories over 0–15 years (median 3 years), demonstrating that baseline loneliness (\"often\" vs. \"never\") predicts faster annual decline in global cognition and executive function [23, 25, 33]. Although annual effect sizes represent a 1–2% reduction in cognitive decline rate, the authors note these effects may accumulate over decades [41]. (Temporal changes in loneliness itself were not measured due to baseline-only social data [55].)\n- **15. Stress Axes Activation (HPA & SAM):**\n  - While no physiological stress markers were measured in this study, the authors cite the **bonding pathway** (Perry et al.), proposing that close social ties buffer stress and modulate the **neuroendocrine system and hypothalamic–pituitary–adrenal (HPA) axis** via psychosocial processes [41, 42]. They hypothesize that feeling connected (vs. feeling lonely) may enhance cognitive reserve by reducing stress, thereby slowing executive function and global cognitive decline [34]. (Sympathetic-adrenal-medullary [SAM] axis activation is not discussed.)\n- **19. Protective & Regulation Strategies:**\n  - Empirically, **never feeling lonely** (vs. often feeling lonely) was associated with slower annual decline in global cognition and executive function, alongside structural protective factors such as living with others, being married or in a relationship, weekly/monthly interactions with family and friends, and community group engagement [23, 33]. Based on these findings, the authors emphasize preserving or enhancing older adults' social relationships, noting that close/bonding ties may operate via stress buffering and loose/bridging ties via cognitive stimulation and regular practice of memory and language [34, 42, 49, 56].\n- **20. Integrative Psychophysiological Loop:**\n  - In the Discussion, the authors outline a bidirectional loop: social connections and feeling connected promote cognitive health through **cognitive stimulation** (practicing memory and language in interactions) and **stress buffering** (modulating neuroendocrine and HPA-axis function), whereas declining cognition can limit the ability to maintain social connections, mutually reinforcing decline over time [34, 41, 49].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - No biological/wet biomarkers or neuroimaging markers were analyzed. Empirically, **often feeling lonely** (vs. never) was associated with faster annual decline in global cognition and executive function, an association that persisted after controlling for diabetes, hypertension, smoking, cardiovascular disease history, and depression [20, 23, 33]. Cited literature further links loneliness to cognitive decline and dementia incidence [50, 51].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Loss of Granularity:** Harmonizing data across 13 cohorts reduced granularity and precluded analyses of more detailed social connection categories [55].\n2. **Unvalidated Measures:** Most contributing cohorts used single-item questions (e.g., for loneliness, interactions, confidante, relationship satisfaction) rather than validated multi-item scales; only one of the four cohorts with loneliness data (LRGS TUA) used a validated scale (UCLA 3-item Loneliness Scale) [27, 30, 55].\n3. **Sparse Data on Quality Markers:** Few cohorts provided data for relationship satisfaction (4 studies) or loneliness frequency (3–4 studies) [30, 55].\n4. **Inability to Compute Composite Scores or Mutually Adjust:** Disparities in available markers across cohorts prevented creating composite scores for structure, function, and quality, and prevented controlling for other social connection markers (e.g., loneliness could confound the association between relationship status and global cognition) [55].\n5. **Different Study Groupings:** Meta-analytic models had to be run with different subsets of cohorts for each predictor–outcome pair [55].\n6. **Potential Reverse Causality:** Cognitive skills are required to maintain social connections; although baseline dementia cases were excluded to mitigate this, reverse causality may still influence results [55].\n7. **Baseline-Only Social Data:** Absence of follow-up social connection data restricted analyses to baseline differences and precluded examining how changes in social connections over time affect cognitive decline [55].\n8. **Unexplored Biopsychosocial Pathways:** The specific biopsychosocial pathways linking social connection structure and function to cognitive stability (or vice versa) were not empirically tested [55].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18` [20, 23, 30, 31, 34, 41, 42, 55].\n\n🔍 Would you like me to run the same strict extraction on another selected source in your notebook, such as the systematic review on the neurobiology of loneliness or the allostatic load paper, to fill in the physiological and neurobiological items (`0, 12, 13, 14, 18`)?",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Loneliness\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "23b2ca1f-59c5-46b8-ac5b-7ba0815e3f0b",
+  "sources_used": [
+    "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a"
+  ],
+  "citations": {
+    "1": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "2": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "3": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "4": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "5": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "6": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "7": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "8": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "9": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "10": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "11": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "12": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "13": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "14": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "15": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "16": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "17": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "18": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "19": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "20": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "21": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "22": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "23": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "24": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "25": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "26": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "27": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "28": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "29": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "30": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "31": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "32": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "33": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "34": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "35": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "36": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "37": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "38": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "39": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "40": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "41": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "42": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "43": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "44": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "45": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "46": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "47": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "48": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "49": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "50": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "51": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "52": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "53": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "54": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "55": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+    "56": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a"
+  },
+  "references": [
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 1,
+      "chunk_id": "a21aaf0f-43e0-4a69-973e-7edd329a2c14",
+      "cited_text": "Search in PMC Search in PubMed View in NLM Catalog Add to search Associations between social connections and cognition: a global collaborative individual participant data meta-analysis Suraj Samtani Suraj Samtani, PhD 1 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia Find articles by Suraj Samtani 1 , Gowsaly Mahalingam Gowsaly Mahalingam, MDataSc 2 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 2,
+      "chunk_id": "db50f898-2c28-4d45-b76d-df23e24b6ff6",
+      "cited_text": "Find articles by Gowsaly Mahalingam 2 , Ben Chun Pan Lam Ben Chun Pan Lam, PhD 3 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia Find articles by Ben Chun Pan Lam 3 , Darren M Lipnicki Darren M Lipnicki, PhD 4 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia Find articles by Darren M Lipnicki 4 , Maria Fernanda Lima-Cost Maria Fernanda Lima-Cost, PhD 5 Center for Studies in Public Health and Aging, René Rachou Research Center, Oswaldo Cruz Foundation, Belo Horizonte, Brazil"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 3,
+      "chunk_id": "ee1b8abf-c517-4e70-9b6b-a04c58413501",
+      "cited_text": "Find articles by Maria Fernanda Lima-Cost 5 , Sergio Luís Blay Sergio Luís Blay, PhD 6 Department of Psychiatry, Federal University of São Paulo, São Paulo, Brazil Find articles by Sergio Luís Blay 6 , Erico Castro-Costa Erico Castro-Costa, PhD 7 Center for Studies in Public Health and Aging, René Rachou Research Center, Oswaldo Cruz Foundation, Belo Horizonte, Brazil Find articles by Erico Castro-Costa 7 , Xiao Shifu Xiao Shifu, MD 8 Department of Geriatric Psychiatry, Shanghai Mental Health Center, Shanghai Jiaotong University School of Medicine, Shanghai, China"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 4,
+      "chunk_id": "5404e958-ca86-4eab-bf5b-81c45d72769a",
+      "cited_text": "Find articles by Xiao Shifu 8 , Maëlenn Guerchet Maëlenn Guerchet, PhD 9 Inserm U1094, IRD UMR270, University of Limoges, CHU Limoges, Epidemiology of Chronic Diseases in Tropical Zone, Institute of Epidemiology and Tropical Neurology, OmegaHealth, Limoges, France Find articles by Maëlenn Guerchet 9 , Pierre-Marie Preux Pierre-Marie Preux, PhD 10 Inserm U1094, IRD UMR270, University of Limoges, CHU Limoges, Epidemiology of Chronic Diseases in Tropical Zone, Institute of Epidemiology and Tropical Neurology, OmegaHealth, Limoges, France"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 5,
+      "chunk_id": "42f63cbf-26bf-429f-8ea7-8194174db0ce",
+      "cited_text": "Find articles by Pierre-Marie Preux 10 , Antoine Gbessemehlan Antoine Gbessemehlan, PhD 11 Inserm U1094, IRD UMR270, University of Limoges, CHU Limoges, Epidemiology of Chronic Diseases in Tropical Zone, Institute of Epidemiology and Tropical Neurology, OmegaHealth, Limoges, France Find articles by Antoine Gbessemehlan 11 , Ingmar Skoog Ingmar Skoog, PhD 12 Department of Psychiatry and Neurochemistry, Neuropsychiatric Epidemiology Unit, Institute of Neuroscience and Physiology, Sahlgrenska Academy, Centre for Ageing and Health, University of Gothenburg, Mölndal, Sweden; Psychiatry, Cognition and Old Age Psychiatry Clinic, Sahlgrenska University Hospital, Gothenburg, Sweden"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 6,
+      "chunk_id": "1273406e-b9d9-45e5-a6f0-0b8478ac9801",
+      "cited_text": "Find articles by Ingmar Skoog 12 , Jenna Najar Jenna Najar, PhD 13 Department of Psychiatry and Neurochemistry, Neuropsychiatric Epidemiology Unit, Institute of Neuroscience and Physiology, Sahlgrenska Academy, Centre for Ageing and Health, University of Gothenburg, Mölndal, Sweden; Psychiatry, Cognition and Old Age Psychiatry Clinic, Sahlgrenska University Hospital, Gothenburg, Sweden Find articles by Jenna Najar 13 , Therese Rydberg Sterner Therese Rydberg Sterner, PhD 14 Department of Psychiatry and Neurochemistry, Neuropsychiatric Epidemiology Unit, Institute of Neuroscience and Physiology, Sahlgrenska Academy, Centre for Ageing and Health, University of Gothenburg, Mölndal, Sweden"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 7,
+      "chunk_id": "cbcc69b3-c06a-479f-a9c6-61038001258f",
+      "cited_text": "Find articles by Therese Rydberg Sterner 14 , Nikolaos Scarmeas Nikolaos Scarmeas, PhD 15 1st Department of Neurology, Aiginition University Hospital of Athens, National and Kapodistrian University of Athens, Athens, Greece; Taub Institute for Research in Alzheimer's Disease and the Aging Brain, The Gertrude H Sergievsky Center, Department of Neurology, Columbia University, New York, NY, USA Find articles by Nikolaos Scarmeas 15 , Ki-Woong Kim Ki-Woong Kim, PhD 16 Department of Neuropsychiatry, Seoul National University Bundang Hospital, Seongnam, South Korea; Department of Psychiatry, Seoul National University College of Medicine and Department of Brain and Cognitive Science, College of Natural Sciences, Seoul National University, Seoul, South Korea"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 8,
+      "chunk_id": "f650c710-e4f4-409b-b2f2-216d8a5e1ec4",
+      "cited_text": "Find articles by Ki-Woong Kim 16 , Steffi Riedel-Heller Steffi Riedel-Heller, PhD 17 Institute of Social Medicine, Occupational Health and Public Health, Faculty of Medicine, University of Leipzig, Leipzig, Germany Find articles by Steffi Riedel-Heller 17 , Susanne Röhr Susanne Röhr, PhD 18 Institute of Social Medicine, Occupational Health and Public Health, Faculty of Medicine, University of Leipzig, Leipzig, Germany; Global Brain Health Institute, Trinity College Dublin, Dublin, Ireland Find articles by Susanne Röhr 18"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 9,
+      "chunk_id": "a7b5579c-63c0-4500-ab40-739c28e96b0a",
+      "cited_text": ", Alexander Pabst Alexander Pabst, PhD 19 Institute of Social Medicine, Occupational Health and Public Health, Faculty of Medicine, University of Leipzig, Leipzig, Germany Find articles by Alexander Pabst 19 , Suzana Shahar Suzana Shahar, PhD 20 Centre for Healthy Aging and Wellness, Faculty of Health Sciences, Universiti Kebangsaan Malaysia, Kuala Lumpur, Malaysia Find articles by Suzana Shahar 20 , Katya Numbers Katya Numbers, PhD 21 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 10,
+      "chunk_id": "0f43a43d-036f-4066-bac1-0e7f81a0afc8",
+      "cited_text": "Find articles by Katya Numbers 21 , Mary Ganguli Mary Ganguli, MD 22 Department of Psychiatry, School of Medicine, University of Pittsburgh, Pittsburgh, PA, USA; Department of Epidemiology, School of Medicine, University of Pittsburgh, Pittsburgh, PA, USA; Department of Neurology, School of Medicine, University of Pittsburgh, Pittsburgh, PA, USA Find articles by Mary Ganguli 22 , Erin Jacobsen Erin Jacobsen, MS 23 Department of Psychiatry, School of Medicine, University of Pittsburgh, Pittsburgh, PA, USA"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 11,
+      "chunk_id": "ac7aa0e3-f2ec-403e-8e68-5743329efdb0",
+      "cited_text": "Find articles by Erin Jacobsen 23 , Tiffany F Hughes Tiffany F Hughes, PhD 24 School of Medicine, University of Pittsburgh, Pittsburgh, PA, USA; Department of Sociology, Anthropology, and Gerontology, Youngstown State University, Youngstown, OH, USA Find articles by Tiffany F Hughes 24 , Michael Crowe Michael Crowe, PhD 25 Department of Psychology, University of Alabama at Birmingham, Birmingham, AL, USA Find articles by Michael Crowe 25 , Tze Pin Ng Tze Pin Ng, PhD 26 Department of Psychological Medicine, Yong Loo Lin School of Medicine, National University of Singapore, Singapore"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 12,
+      "chunk_id": "747837cf-bec5-4193-90aa-b4176b54d11d",
+      "cited_text": "Find articles by Tze Pin Ng 26 , Jane Maddock Jane Maddock, PhD 27 MRC Unit for Lifelong Health and Ageing, University College London, London, UK Find articles by Jane Maddock 27 , Anna Marseglia Anna Marseglia, PhD 28 Division of Clinical Geriatrics, Centre for Alzheimer Research, Department of Neurobiology, Care Sciences, and Society, Karolinska Institutet, Stockholm, Sweden Find articles by Anna Marseglia 28 , René Mélis René Mélis, PhD 29 Department of Geriatrics, Radboud University Medical Centre, Nijmegen, Netherlands"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 13,
+      "chunk_id": "ef7696c5-693f-4dd4-bade-f38463e6a108",
+      "cited_text": "Find articles by René Mélis 29 , Dorota Szcześniak Dorota Szcześniak, PhD 30 Department of Psychiatry, Wroclaw Medical University, Wroclaw, Poland Find articles by Dorota Szcześniak 30 , Henrik Wiegelmann Henrik Wiegelmann 31 Department of Health Care Research, Institute of Public Health and Nursing Research, University of Bremen, Bremen, Germany Find articles by Henrik Wiegelmann 31 , Myrra Vernooij-Dassen Myrra Vernooij-Dassen, PhD 32 Faculty of Medical Sciences, Radboud University, Nijmegen, Netherlands"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 14,
+      "chunk_id": "0d174ac8-d537-4b9f-8d4e-20bf56bdd445",
+      "cited_text": "Find articles by Myrra Vernooij-Dassen 32 , Yun-Hee Jeon Yun-Hee Jeon, PhD 33 Susan Wakil School of Nursing and Midwifery, Faculty of Medicine and Health, University of Sydney, Sydney, NSW, Australia Find articles by Yun-Hee Jeon 33 , Perminder S Sachdev Perminder S Sachdev, PhD 34 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia Find articles by Perminder S Sachdev 34 , Henry Brodaty Henry Brodaty, DSc 35 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 15,
+      "chunk_id": "ac283614-21e1-4ee9-8ac2-78e7f01f7dd0",
+      "cited_text": "Find articles by Henry Brodaty 35 , SHARED consortium for the Cohort Studies of Memory in an International Consortium (COSMIC) Author information Article notes Copyright and License information 1 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia 2 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia 3 Centre for Healthy Brain Ageing, Discipline of Psychiatry, Faculty of Medicine and Health, UNSW Sydney, Sydney, NSW, Australia 4"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 16,
+      "chunk_id": "ccdf325b-ab5b-4516-9d6a-afd292764451",
+      "cited_text": "Lima-Costa MF, Firmo JOA, Uchoa E. Cohort profile: the Bambuí (Brazil) Cohort Study of Ageing. Int J Epidemiol 2011; 40: 862–67 [ DOI ] [ PubMed ] [ Google Scholar ] Xiao S, Li J, Tang M, et al. Methodology of China's national study on the evaluation, early recognition, and treatment of psychological problems in the elderly: the China Longitudinal Aging Study (CLAS). Shanghai Arch Psychiatry 2013; 25: 91–98. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Steptoe A, Breeze E, Banks J, Nazroo J. Cohort profile: the English Longitudinal Study of Ageing. Int J Epidemiol 2013; 42: 1640–48. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Guerchet M, Mbelesso P, Ndamba-Bandzouzi B, et al. Epidemiology of Dementia in Central Africa (EPIDEMCA): protocol for a multicentre population-based study in rural and urban areas of the Central African Republic and the Republic of Congo. Springerplus 2014; 3: 1044. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Thorvaldsson V, Karlsson P, Skoog J, Skoog I, Johansson B. Better cognition in new birth cohorts of 70 year olds, but greater decline thereafter. J Gerontol B Psychol Sci Soc Sci 2017; 72: 16–24. [ DOI ] [ PubMed ] [ Google Scholar ] Dardiotis E, Kosmidis MH, Yannakoulia M, Hadjigeorgiou GM, Scarmeas N. The Hellenic Longitudinal Investigation of Aging and Diet (HELIAD): rationale, study design, and cohort description. Neuroepidemiology 2014; 43: 9–14. [ DOI ] [ PubMed ] [ Google Scholar ] Han JW, Kim TH, Kwak KP, et al. Overview of the Korean Longitudinal Study on Cognitive Aging and Dementia. Psychiatry Investig 2018; 15: 767. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Riedel-Heller SG, Busse A, Aurich C, Matschinger H, Angermeyer MC. Prevalence of dementia according to DSM–III–R and ICD–10: results of the Leipzig Longitudinal Study of the Aged (LEILA75+) part 1. Br J Psychiatry 2001; 179: 250–54. [ DOI ] [ PubMed ] [ Google Scholar ] Shahar S, Omar A, Vanoh D, et al. Approaches in methodology for population-based longitudinal study on Neuroprotective Model for Healthy Longevity (TUA) among Malaysian Older Adults. Aging Clin Exp Res 2016; 28: 1089–104. [ DOI ] [ PubMed ] [ Google Scholar ] Sachdev PS, Brodaty H, Reppermund S, et al. The Sydney Memory and Ageing Study (MAS): methodology and baseline medical and neuropsychiatric characteristics of an elderly epidemiological non-demented cohort of Australians aged 70–90 years. Int Psychogeriatr 2010; 22: 1248–64. [ DOI ] [ PubMed ] [ Google Scholar ] Ganguli M, Snitz B, Vander Bilt J, Chang CH. How much do depressive symptoms affect cognition at the population level? The Monongahela–Youghiogheny Healthy Aging Team (MYHAT) study. Int J Geriatr Psychiatry 2009; 24: 1277–84. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bell T, Dávila AL, Clay O, Markides KS, Andel R, Crowe M. The association between cognitive decline and incident depressive symptoms in a sample of older Puerto Rican adults with diabetes. Int Psychogeriatr 2017; 29: 1317–25. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Niti M, Yap K-B, Kua E-H, Tan C-H, Ng T-P. Physical, social and productive leisure activities, cognitive decline and interaction with APOE-epsilon 4 genotype in Chinese older adults. Int Psychogeriatr 2008; 20: 237–51. [ DOI ] [ PubMed ] [ Google Scholar ] Lipnicki DM, Crawford JD, Dutta R, et al. Age-related cognitive decline and associations with sex, education and apolipoprotein E genotype across ethnocultural groups and geographic regions: a collaborative cohort study. PLoS Med 2017; 14: e1002261. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hughes ME, Waite LJ, Hawkley LC, Cacioppo JT. A short scale for measuring loneliness in large surveys: results from two population-based studies. Res Aging 2004; 26: 655–72. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 17,
+      "chunk_id": "c3f543dc-04a5-4ad6-93c9-68b4848a0e91",
+      "cited_text": "Associations between social connections and cognition: a global collaborative individual participant data meta-analysis - PMC Skip to main content An official website of the United States government Here's how you know Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 18,
+      "chunk_id": "1ce7e965-3355-46fc-bc7e-47df26b2df07",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC9750173/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Lancet Healthy Longev . Author manuscript; available in PMC: 2022 Dec 14. Published in final edited form as: Lancet Healthy Longev. 2022 Oct 20;3(11):e740–e753. doi: 10.1016/S2666-7568(22)00199-4"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 19,
+      "chunk_id": "f454a3ca-f376-4170-997a-fd36a7f0704a",
+      "cited_text": "Issue date 2022 Nov. This is an Open Access article under the CC BY-NC-ND 4.0 license. http://creativecommons.org/licenses/by-nc-nd/4.0/ PMC Copyright notice PMCID: PMC9750173 NIHMSID: NIHMS1848634 PMID: 36273484 The publisher's version of this article is available at Lancet Healthy Longev Summary Background. Poor social connections (eg, small networks, infrequent interactions, and loneliness) are modifiable risk factors for cognitive decline. Existing meta-analyses are limited by reporting aggregate responses, a focus on global cognition, and combining social measures into single constructs. We aimed to investigate the association between social connection markers and the rate of annual change in cognition (ie, global and domain-specific), as well as sex differences, using an individual participant data meta-analysis."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 20,
+      "chunk_id": "73b1ec3c-65aa-4c4f-b402-29f8f76d3fcb",
+      "cited_text": "Methods We harmonised data from 13 longitudinal cohort studies of ageing in North America, South America, Europe, Africa, Asia, and Australia. Studies were eligible for inclusion if they had baseline data for social connection markers and at least two waves of cognitive scores. Follow-up periods ranged from 0 years to 15 years across cohorts. We included participants with cognitive data for at least two waves and social connection data for at least one wave. We then identified and excluded people with dementia at baseline. Primary outcomes were annual rates of change in global cognition and cognitive domain scores over time until final follow-up within each cohort study analysed by use of an individual participant data meta-analysis. Linear mixed models within cohorts used baseline social connection markers as predictors of the primary outcomes. Effects were pooled in two stages using random-effects meta-analyses. We assessed the primary outcomes in the main (partially adjusted) and fully adjusted models. Partially adjusted models controlled for age, sex, and education; fully adjusted models additionally controlled for diabetes, hypertension, smoking, cardiovascular risk, and depression."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 21,
+      "chunk_id": "cb079159-1345-4a3e-ab54-8307a9ad8904",
+      "cited_text": "Outcomes The primary outcomes were the annual rates of change in global cognition and cognitive domain scores over time until final follow-up within each cohort study. The secondary outcomes were the sex differences in the association between social connection structure and the annual rates of change in global cognition and cognitive domain scores. We also conducted exploratory analyses on the sex differences in the association between social connection function or quality and cognitive decline. Statistical analysis We used a two-stage individual participant data meta-analysis to pool effects across studies, 34 which enables controlling for the same covariates across studies rather than relying on aggregate data that is adjusted for different sets of covariates. Furthermore, variables can be defined consistently across studies, thereby reducing methodological heterogeneity. The first stage used linear mixed modelling to estimate the association between social connections and cognitive outcomes within each study. We specified random intercept for participant and fixed effect for time in study (coded as years since baseline). First, we examined the overall linear effect of time in study (unstandardised regression coefficient [ b ]=−0· 015, 95% CI −0· 048 to 0· 018) on cognitive function (ie, global cognition and the cognitive domains) and the quadratic effect of time in study ( b =−0· 013, 95% CI −0· 032 to 0· 005) on cognitive function. As the quadratic time-in-study effect was not significant, we used a linear effect in all analyses involving social connection markers. Model assumptions for linear mixed regression were checked and satisfied by GM. We ran each social connection marker–cognitive outcome model separately because of differences in the availability of social connection markers and cognitive variables across cohort studies. In these models, a significant interaction between a social connection marker at baseline and time in study indicates that the social connection marker was associated with annual rate of cognitive decline."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 22,
+      "chunk_id": "7356fb9a-0102-43f8-b81c-df29a9c4c457",
+      "cited_text": "The second stage pooled the effects across studies by use of random-effects meta-analysis with a restricted maximum likelihood estimator, which is a relatively unbiased and efficient estimator of between-study variance. 35 We examined heterogeneity using the I 2 and τ 2 statistics 36 and bias using Egger's test ( appendix pp 26–27) and funnel plots ( appendix pp 28–31). 37 To examine sex differences in the associations between social connection markers and change in cognition over time, we repeated the analysis with additional terms for the interactions between sex, time in study, and social connection markers and then pooled the interaction effects in the meta-analysis. We present b in the meta-analyses results and forest plots. Unstandardised coefficients from the linear mixed models represent differences in the annual rate of change in cognitive Z scores comparing the target category of the social connection marker with the reference category. A negative b indicates that the predictor is associated with faster decline in cognition, whereas a positive b indicates that the predictor is associated with slower decline in cognition. We conducted sensitivity analyses with complete cases to determine whether the results obtained from multiple imputation for missing data were robust."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 23,
+      "chunk_id": "febd5295-c54b-43fd-a7f2-6ea44bb1e4fc",
+      "cited_text": "Findings Of the 40 006 participants in the 13 cohort studies, we excluded 1392 people with dementia at baseline. 38 614 individual participants were included in our analyses. For the main models, being in a relationship or married predicted slower global cognitive decline ( b =0· 010, 95% CI 0· 000–0· 019) than did being single or never married; living with others predicted slower global cognitive ( b =0· 007, 0· 002–0· 012), memory ( b =0· 017, 0· 006–0· 028), and language ( b =0· 008, 0· 000–0· 015) decline than did living alone; and weekly interactions with family and friends ( b =0· 016, 0· 006–0· 026) and weekly community group engagement ( b =0· 030, 0· 007–0· 052) predicted slower memory decline than did no interactions and no engagement. Never feeling lonely predicted slower global cognitive ( b =0· 047, 95% CI 0· 018–0· 075) and executive function ( b =0· 047, 0· 017–0· 077) decline than did often feeling lonely. Degree of social support, having a confidante, and relationship satisfaction did not predict cognitive decline across global cognition or cognitive domains. Heterogeneity was low ( I 2 =0· 00–15· 11%) for all but two of the significant findings (association between slower memory decline and living with others [ I 2 =58· 33%] and community group engagement, I 2 =37· 54–72· 19%), suggesting robust results across studies."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 24,
+      "chunk_id": "0cad7ff1-fd00-46b6-b2e8-2d75a18d79c6",
+      "cited_text": "We used R studio software version 4.1.2 and R packages mice for multiple imputation, lme4 for linear mixed modelling, and metafor for meta-analyses. Role of the funding source The funder of the study had no role in study design, data collection, data analysis, data interpretation, or writing of the report. Results Of the 40 006 people in the 13 cohorts, we excluded 1392 people living with dementia at baseline (ranging from no participants to 289 participants per study; appendix p 7) and 38 614 participants were included in the analyses. Sample descriptive statistics for age, sex, education, and study timepoints are presented in appendix p 4, for covariates in appendix p 22, and for social connection markers in appendix pp 23–25. Recruitment dates (baseline and final follow-up year) for individual cohorts are provided in the appendix (p 4)."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 25,
+      "chunk_id": "df874b90-e83e-4378-a88f-8729a6af662d",
+      "cited_text": "Follow-up periods ranged from 2 years to 15 years across cohorts, and the time in study for participants ranged from 0 years to 15 years, with a median of 3 years (IQR 2–6). Participants were community dwelling in all cohorts, apart from 50 (4· 8%) of 1045 participants from the LEILA75+ study, who resided in assisted living facilities (50 [0· 1%] of 38 614 of the overall sample). The sample included in the main analyses (13 cohorts, n=38 614) was similar in age at baseline (mean 70· 50 years, SD 8· 67; female mean age 70· 63 years [SD 8· 87 vs male mean age 70· 32 [8· 38]) compared with the sample for the fully adjusted models (ten cohorts, n=29 718, mean 70· 49 years, SD 8· 65, t =−0· 13, df=58 282, p=0· 90; female mean age 70· 72 years [8· 90] vs male mean age 70· 19 years [8· 30]). In the main models, married men were slightly older (mean 69· 79 [SD 7· 83]) than married women (67· 36 [7· 59]).Furthermore, the sample for the main analyses had a similar proportion of women (22 556 [58· 4%] of 38 614 vs 17 145 [57· 7%] of 29 728; χ 2 =3· 50, df=1, p=0· 060) to and fewer years of education (mean 8· 48 years [SD 4· 88] vs 9· 12 years [4· 61]; df=58 282, p<0· 0001) than did the sample for the fully adjusted models."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 26,
+      "chunk_id": "d77b2312-4396-4d31-a2b7-bae3af81b0fc",
+      "cited_text": "Methods Contributing studies and participants We collected and harmonised data from 13 longitudinal cohort studies of ageing from around the world: Bambuí Cohort Study of Ageing (Bambuí, Brazil); 19 China Longitudinal Aging Study (CLAS, China); 20 English Longitudinal Study of Ageing (ELSA, England, UK); 21 Epidemiology of Dementia in Central Africa (EPIDEMCA, Central African Republic and Republic of the Congo); 22 Gothenburg H70 Birth Cohort Studies (the H70 study, Sweden); 23 Hellenic Longitudinal Investigation of Aging and Diet (HELIAD, Greece); 24 Korean Longitudinal Study on Cognitive Aging and Dementia (KLOSCAD, South Korea); 25 Leipzig Longitudinal Study of the Aged (LEILA75+, Germany); 26 Neuroprotective Model for Healthy Longevity among Malaysian Older Adults Towards Using Ageing (LRGS TUA, Malaysia); 27 Sydney Memory and Ageing Study (MAS, Australia); 28 Monongahela-Youghiogheny Healthy Aging Team (MYHAT, USA); 29 Puerto Rican Elderly Health Conditions Study (PREHCO, Puerto Rico); 30 and Singapore Longitudinal Study of Ageing (SLAS, Singapore). 31 We identified studies for inclusion from the Cohort Studies of Memory in an International Consortium (COSMIC) for the Social Health and Reserve in the Dementia Patient Journey (SHARED) consortium. ELSA was identified through a literature search of the longitudinal studies with multiple social connection variables and was not part of COSMIC. Studies were eligible if they had baseline data for social connection markers and at least two waves of cognitive scores (sample characteristics of cohorts are provided in the appendix p 4). We did not apply any date restrictions. Within each study, we included participants who had social data for at least one wave and cognitive data for at least two waves. We excluded participants with dementia at baseline. We conducted an individual participant data meta-analysis to examine the associations between baseline social connections (ie, relationship status, living situation, frequency of interactions with family and friends, engagement in community groups, social support, having a confidante, relationship satisfaction, and loneliness) and change in cognition over time (ie, global cognition, memory, language, and executive function). We used the STROBE reporting checklist to describe our study ( appendix pp 1–2)."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 27,
+      "chunk_id": "86926005-6fc9-48d3-b6f2-63a14a608531",
+      "cited_text": "We harmonised social connection markers (ie, relationship status, living situation, engagement in community groups, interactions with family and friends, having a confidante, relationship satisfaction, and loneliness) by consensus among multiple authors (SSa, GM, DML, Y-HJ, MV-D, and HB) using as many potential questionnaire responses as possible. The measures and harmonisation protocols that were used for the social connection markers are described in the appendix (pp 14–21). Data for relationship status and living situation were derived mostly from demographic questions, and data for social interactions with family and friends, having a confidante, and relationship satisfaction were derived from single questions. Data for engagement with community groups were obtained from single questions that represented different community groups across studies (eg, whether participants played cards, games, bingo, or mahjong in the SLAS study 31 and whether participants attended meetings of retirement clubs or other clubs in the H70 study 23 )."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 28,
+      "chunk_id": "df7f12c2-d9b8-4f50-be34-c53acc591cf4",
+      "cited_text": "Table: Sex differences in the association between social health markers and annual change in cognition by domain in the main analysis I 2 (%) τ 2 Interaction effect of social connection marker, sex, and time in study, b (95% CI) Egger's test, Z score (p value) Simple main effects for men and women (when b is significant; 95% CI) Global cognition <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Structure",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Being married or in a relationship",
+            "0· 00%",
+            "0· 00",
+            "0· 033 (0· 009 to 0· 578)",
+            "−0· 42 (p=0· 68)",
+            "−0· 023 (−0· 045 to −0· 002) for men; 0· 010 (−0· 001 to 0· 021) for women"
+          ],
+          [
+            "Living with others",
+            "14· 96%",
+            "0· 00",
+            "0· 004 (−0· 011 to 0· 018)",
+            "−0· 82 (p=0· 41)",
+            ""
+          ],
+          [
+            "Yearly engagement in community group",
+            "0· 69%",
+            "0· 00",
+            "0· 013 (−0· 015 to 0· 042)",
+            "−0· 39 (p=0· 70)",
+            ""
+          ],
+          [
+            "Monthly engagement in community group",
+            "15· 53%",
+            "0· 00",
+            "−0· 009 (−0· 038 to 0· 019)",
+            "0· 03 (p=0· 97)",
+            "··"
+          ],
+          [
+            "Weekly engagement in community group",
+            "0· 00%",
+            "0· 00",
+            "0· 010 (−0· 013 to 0· 034)",
+            "−0· 30 (p=0· 77)",
+            "··"
+          ],
+          [
+            "Yearly interactions with family and friends",
+            "0· 00%",
+            "0· 00",
+            "0· 039 (−0· 028 to 0· 107)",
+            "0· 44 (p=0· 66)",
+            "··"
+          ],
+          [
+            "Monthly interactions with family and friends",
+            "0· 00%",
+            "0· 00",
+            "0· 006 (−0· 019 to 0· 031)",
+            "−0· 08 (p=0· 94)",
+            ""
+          ],
+          [
+            "Weekly interactions with family and friends",
+            "0· 00%",
+            "0· 00",
+            "0· 004 (−0· 017 to 0· 026)",
+            "0· 11 (p=0· 91)",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 29,
+      "chunk_id": "86815036-2e49-42a4-b788-8a89c873456d",
+      "cited_text": "<cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Function",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "High availability of social support",
+            "0· 45%",
+            "0· 00",
+            "0· 002 (−0· 013 to 0· 014)",
+            "−1· 66 (p=0· 10)",
+            ""
+          ],
+          [
+            "Having a confidante",
+            "0· 00%",
+            "0· 00",
+            "−0· 002 (−0· 023 to 0· 018)",
+            "0· 10 (p=0· 92)",
+            "··"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 30,
+      "chunk_id": "36c09480-eb4e-44cf-8f6e-dd63d8afc87d",
+      "cited_text": "Loneliness frequency data were available in only four studies, 21 , 23 , 26 , 27 of which only LRGS TUA 27 used a validated loneliness scale (UCLA 3-item Loneliness Scale). 33 To allow comparison across response options for loneliness, we used similar items from ELSA 21 (ie, how often the respondent feels lonely: “hardly ever or never”, “some of the time”, “often”), the H70 study 23 (“Feeling lonely”: “never”, “seldom/sometimes”, “often”), LEILA75+ 26 (“I felt lonely”: “rarely or none of the time, less than 1 day”, “some or a little, 1–2 days”, “occasionally or a moderate amount, 3–4 days”, “most or all the time, 5–7 days”), and LRGS TUA 27 (“How often do you feel that you lack companionship?”; “hardly ever”, “some of the time”, “often”)."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 31,
+      "chunk_id": "22262f74-dd2b-4a10-bca2-b01575f19189",
+      "cited_text": "Global cognition, memory, language, and executive function measures, including descriptive statistics and proportion of missing data, are shown in the appendix (pp 5–6). Total scores for cognitive screening tests (ie, the Mini-Mental State Examination in most cohorts) were used to assess global cognition, rather than creating a composite of domain scores. The standardisation process for global cognition and cognitive domain scores is described in the appendix (p 8). Covariates that were included in the models were harmonised in line with previous research by COSMIC. 32 The measures and harmonisation protocols used for the covariates are described in the appendix (pp 9–13). We controlled for age, sex, and education in the main (partially adjusted) models using data from all 13 cohorts. In fully adjusted models, we also controlled for previous history of diabetes, hypertension, smoking, cardiovascular disease risk (ie, previous history of angina, myocardial infarction, and any other heart disease), and depression. Fully adjusted models included ten cohorts with data available for the aforementioned covariates (ie, Bambuí, 19 CLAS, 20 ELSA, 21 the H70 study, 23 HELIAD, 24 KLOSCAD, 25 LEILA75+, 26 LRGS TUA, 27 MAS, 28 and MYHAT 29 )."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 32,
+      "chunk_id": "cb83bd06-5c39-413d-a399-463f0bbd43bf",
+      "cited_text": "Markers are categorised by structure, function, and quality. Data presented are for main (partially adjusted) models. The meta-analytic model for the association between loneliness and language could not be run because data were available for only the H70 study. 23 Figure 4: Associations between social connection markers and executive function. Open in a new tab Markers are categorised by structure, function, and quality. Data presented are for main (partially adjusted) models. Several findings were inconsistent between the main and fully adjusted models. In the fully adjusted models, monthly engagement in a community group was significantly associated with faster global cognitive decline than was never engaging with community groups. In the main models, yearly interactions with family and friends were associated with slower annual decline in global cognition than was never interacting, but this association was not replicated in the fully adjusted models ( appendix pp 26–27). Sensitivity analyses using complete cases for the main models suggested that the overall pattern of findings was consistent ( appendix pp 38–39)."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 33,
+      "chunk_id": "a8b649db-4795-469e-812f-3a3de82e2272",
+      "cited_text": "Longitudinal associations between social connection markers and each of the four cognitive outcomes for the main models are shown in Figures 1 , 2 , 3 , & 4 (detailed results of the main and fully adjusted models are shown in the appendix pp 26–27). Here, we report the results for the main models that were replicated in the fully adjusted models. Being married or in a relationship was associated with slower global cognitive decline than was being single or never married. Living with others was associated with slower global cognitive, memory, and language decline than was living alone. Yearly, monthly, or weekly engagement in a community group was associated with slower annual memory decline than was never engaging with community groups. Additionally, monthly or weekly interactions with family and friends were associated with slower memory decline than was never interacting ( appendix pp 26–27). Never feeling lonely was associated with slower annual decline in global cognition and executive function than was often feeling lonely. Heterogeneity estimates for the results reported here for the main models were low ( I 2 =0· 00–15· 11%), indicating that the findings were largely consistent across studies. The exceptions were for the association between memory and living situation ( I 2 =58· 33%), for which only the North American and South Korean cohorts showed significant results, and for the association between memory and community group engagement ( I 2 =37· 54–72· 19%), which might reflect the different activities assessed in different cohorts. These findings were all replicated in the fully adjusted models (ie, in ten of 13 cohorts)."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 34,
+      "chunk_id": "c408ee33-be70-4182-b06a-8c7dc020c52f",
+      "cited_text": "In terms of cognitive domains, our hypothesis that good social connection structure markers are associated with slow decline across all cognitive domains was partly supported. Living with others was associated with slower decline in memory and language, but not executive function, than was living alone. We also identified that yearly, monthly, and weekly engagement in a community group and monthly and weekly interactions with family and friends were associated with slower memory decline than were no engagement or interactions, although the association of yearly interactions with family and friends and memory was not replicated in fully adjusted models. Our results are in line with another meta-analysis that identified that social connection structure was linked specifically with memory, although the previous meta-analysis did find associations with executive function, which we did not. 8 We also identified an association between social health structure and language, a relationship that was not examined in the previous meta-analysis. 8 Living with others and interacting regularly with the community and with family and friends could provide frequent opportunities to use memory or language skills. 41 Our hypothesis was good social connection function and quality markers are associated with slower decline in memory was not supported. However, never feeling lonely was associated with slower executive function decline than was often feeling lonely. We identified that good social connections structure (ie, being in a relationship and living with others) and quality (ie, never feeling lonely) were associated with slower global cognitive decline than were being single or never married, living alone, and feeling lonely. Importantly, associations between specific social connection markers and specific cognitive domains might be overlooked by focusing solely on global cognition. Feeling connected to others ( vs feeling lonely) might increase cognitive reserve by reducing stress and slowing down memory and executive function decline, whereas interactions with family and friends and community members might provide cognitive stimulation and additional opportunities to practise a variety of cognitive functions, such as memory and language, which is in line with the theorised bridging and bonding pathways and other previous findings. 4 , 8"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 35,
+      "chunk_id": "d2a110d6-0dfe-4adb-87b8-dfc7f37540e9",
+      "cited_text": "<cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Function",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "High availability of social support",
+            "33· 13%",
+            "0· 00",
+            "0· 008 (−0· 019 to 0· 035)",
+            "0· 20 (p=0· 84)",
+            "··"
+          ],
+          [
+            "Having a confidante",
+            "0· 00%",
+            "0· 00",
+            "−0· 005 (−0· 025 to 0· 015)",
+            "−0· 14 (p=0· 89)",
+            "··"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 36,
+      "chunk_id": "c11344a3-7b9b-46ff-930d-a2cbc3c34b99",
+      "cited_text": "<cited_table> <cited_table> Open in a new tab The model results reflect the annual change in cognition ( b [95% CI]) for women compared with men and are controlled for age at baseline, education, and sex. Positive interaction effect b indicates slower annual decline in cognition for women than for men; negative interaction effect b indicates slower annual decline in cognition for men than for women. For sex-stratified analyses, simple main effects positive b indicates slower annual decline in cognition than for the reference group for the specific social connection marker. NR=not reported. *",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Function",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "High availability of social support",
+            "0· 00%",
+            "0· 00",
+            "0· 005 (−0· 008 to 0· 019)",
+            "0· 54 (p=0· 59)",
+            "··"
+          ],
+          [
+            "Having a confidante",
+            "0· 00%",
+            "0· 00",
+            "−0· 024 (−0· 081 to 0· 033)",
+            "0· 23 (p=0· 82)",
+            "··"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 37,
+      "chunk_id": "9846f74f-3d72-4f49-a4d2-635cfe4375d0",
+      "cited_text": "As per our hypothesis, we identified a few sex differences in the associations between social connection markers and cognition, but we did not identify support for our hypothesis that good social health structure markers are associated with a decreased rate of cognitive decline only for men. We identified slower rates of cognitive decline (ie, global cognition and memory) over time for women who were in a relationship or married than for women who were single. These findings are contrary to previous research showing that being in a relationship or married is associated with slower cognitive decline for men only. 18 Although older women might have few social interactions beyond their spouse due to increased house-hold responsibilities, interactions with family and friends outside of the home can provide opportunities for cognitive stimulation. 15 Additionally, women in a relationship or who are married might have greater financial stability and better general and cognitive function. Across the 13 cohorts in our study, the mean age of married men in the main models was 2· 43 years greater than was the mean age of married women. This difference in age might explain slower rates of cognitive decline for married women than for men, as married men are older and might have cognitive decline during marriage, whereas married women might have cognitive decline later in life during widowhood. Sex differences in the association between social connection and cognitive decline are inconclusive; some previous studies have reported no differences, 7 whereas others have reported evidence for women benefiting from interactions with family and friends more than men do when newly diagnosed with dementia. 42 Our exploratory analyses on the sex differences between social connection function and quality markers and cognitive decline showed no significant results."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 38,
+      "chunk_id": "63cf8fad-761d-4015-a9c8-5cd885a4df1f",
+      "cited_text": "In terms of sex differences, examining the pooled interaction effects of social connection markers with sex across cohorts ( table ) identified a few sex differences in the associations between social connection markers and cognitive function. Men, but not women, who were in a relationship or were married had faster cognitive decline in global cognition than those not in a relationship or married. Women, but not men, who were in a relationship or were married had slower decline in memory than those not in a relationship or married."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 39,
+      "chunk_id": "a7bcd7a9-85a0-4d9f-b5a0-0318ba44c108",
+      "cited_text": "<cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Function",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "High availability of social support",
+            "0· 00%",
+            "0· 00",
+            "0· 002 (−0· 011 to 0· 016)",
+            "0· 65 (p=0· 52)",
+            "··"
+          ],
+          [
+            "Having a confidante",
+            "0· 00%",
+            "0· 00",
+            "−0· 001 (−0· 022 to 0· 019)",
+            "0· 25 (p=0· 81)",
+            "··"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 40,
+      "chunk_id": "08c13d74-0639-4106-af60-99bc0bcf1652",
+      "cited_text": "Some models had less than three cohort studies, and we could not compute Egger's test for them. † p<0· 05. ‡ Not enough data points to run analysis. When examining the whole sample, there was a significant sex interaction for living with others and being in a relationship or married, with both factors predicting slower decline in executive function than living alone or being single or never married. Sex differences in the association between social connection markers and annual rate of change in cognition for individual cohorts are shown in the appendix (pp 32–37). Sensitivity analyses using complete cases replicated the pattern of results ( appendix pp 40–41)."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 41,
+      "chunk_id": "882f1a82-1537-4b73-8e24-3299d1d961be",
+      "cited_text": "Poor social connections have been proposed to affect cognitive function via multiple pathways. Strong social ties promote cognitive health via cognitive stimulation and affect the function of the neuroendocrine system and activation of the hypothalamic–pituitary–adrenal axis via psychosocial processes (eg, stress buffering). 4 Being in a relationship or married, living with others, and frequent social interactions might provide opportunities for cognitive stimulation and reduce cognitive decline via the stress buffering pathway. Although our effect sizes represented a 1–2% reduction in the rate of cognitive decline per year, these results might accumulate over decades. Nevertheless, having poor social connections is one contributing factor for cognitive decline and should be considered alongside other risk factors when trying to reduce the risk of cognitive decline."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 42,
+      "chunk_id": "4605eaf1-feb8-4f9c-b0e9-46f5fa591e5e",
+      "cited_text": "Interpretation Good social connections (ie, living with others, weekly community group engagement, interacting weekly with family and friends, and never feeling lonely) are associated with slower cognitive decline. Funding EU Joint Programme–Neurodegenerative Disease Research grant, funded by the National Health and Medical Research Council Australia, and the US National Institute on Aging of the US National Institutes of Health. Introduction The 2020 Lancet Commission on dementia prevention estimated that tackling social isolation could prevent 4% of dementia cases worldwide. 1 Social isolation is one aspect under the umbrella term social health. 2 Social connections, a key concept for social health, have components pertaining to structure (eg, social networks and living situation), function (eg, social support), and quality (eg, loneliness and relationship quality). 3 Socially stimulating environments promote neuroprotective mechanisms, 4 and social connections are theorised to contribute to cognitive reserve, 5 whereby the brain actively copes with neuropathology by using alternative pre-existing or compensatory cognitive processes. 6 Bridging (ie, loose social ties providing cognitive stimulation) and bonding (ie, close social ties buffering stress and influencing function of the neuroendocrine system and the hypothalamic–pituitary–adrenal axis) pathways have been proposed to lead from social connections to cognitive health. 4"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 43,
+      "chunk_id": "bc63b5fc-7117-49cd-b45f-35c6ec8a2caa",
+      "cited_text": "Supplementary Material 1 NIHMS1848634-supplement-1.pdf (6.9MB,pdf) Research in context. Evidence before this study To identify gaps in the literature, we searched Web of Science and PsycINFO for meta-analyses published in English between Jan 1, 2012, and May 5, 2022, with the keywords “(dementia OR alzheimer* OR cognitive dysfunction OR cognitive decline)” AND “(social OR connection* OR relationship* OR friend* OR family OR network OR activit* OR interaction* OR health OR behav* OR support OR participat* OR isolat*)”. Social isolation is a modifiable risk factor for dementia, accounting for about 4% of preventable cases worldwide. Recent meta-analyses have examined several facets of social health. One of these studies reported that poor social health structure and function predicted greater cognitive decline. Another study examined individual social connection markers separately and found that low social participation, infrequent social contact, and loneliness were associated with increased risk of dementia. However, these meta-analyses used aggregated (not individual-level) data from studies with different covariates. Furthermore, most studies focused on global cognition, ignoring potential associations between social connections and specific cognitive domains. Sex differences in the link between social connections and domain-specific cognitive changes are also underexplored. Finally, existing meta-analyses have primarily included data from North America and Europe."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 44,
+      "chunk_id": "dc291ae9-f150-4d18-b3eb-cdfc0a61bcc2",
+      "cited_text": "References Livingston G, Huntley J, Sommerlad A, et al. Dementia prevention, intervention, and care: 2020 report of the Lancet Commission. Lancet 2020; 396: 413–46. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Huber M, Knottnerus JA, Green L, et al. How should we define health? BMJ 2011; 343: d4163. [ DOI ] [ PubMed ] [ Google Scholar ] Holt-Lunstad J, Steptoe A. Social isolation: an underappreciated determinant of physical health. Curr Opin Psychol 2022; 43: 232–37 [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 45,
+      "chunk_id": "2eca7f27-3983-44c8-bdbf-58ac813d98ae",
+      "cited_text": "Although most cohort studies include measures of only social connections, social health has been expanded to include the individual's ability to adapt to and manage challenges that influence their social participation and activities. 43 More theory and measures of this ability to adapt are needed to get an understanding of the dynamic nature of social health. To summarise, harmonised individual participant data from 13 longitudinal cohort studies of ageing were meta-analysed at the participant level to examine the association between social connections and risk of cognitive decline. Better social connection structure (eg, relationship status, living situation, and interaction frequency) and quality (eg, never lonely), but not function (eg, social support and having a confidante), were associated with slower rates of cognitive decline. Additionally, being in a relationship or married was associated with slower decline in memory, but only for women."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 46,
+      "chunk_id": "95027e7f-1c54-4c84-80ae-40e1eb28eb91",
+      "cited_text": "Riley RD, Lambert PC, Abo-Zaid G. Meta-analysis of individual participant data: rationale, conduct, and reporting. BMJ 2010; 340: c221. [ DOI ] [ PubMed ] [ Google Scholar ] Viechtbauer W. Bias and efficiency of meta-analytic variance estimators in the random-effects model. J Educ Behav Stat 2005; 30: 261–93. [ Google Scholar ] Jackson D, White IR, Riley RD. Quantifying the impact of between-study heterogeneity in multivariate meta-analyses. Stat Med 2012; 31: 3805–20. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ 1997; 315: 629–34. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Little RJA, Rubin DB. Statistical analysis with missing data. Hoboken, NJ: John Wiley & Sons, 2019. [ Google Scholar ] Schafer JL, Graham JW. Missing data: our view of the state of the art. Psychol Methods 2002; 7: 147–77. [ PubMed ] [ Google Scholar ] Casey A-NS, Liu Z, Kochan NA, Sachdev PS, Brodaty H. Cross-lagged modeling of cognition and social network size in the Sydney Memory and Ageing Study. J Gerontol B Psychol Sci Soc Sci 2021; 76: 1716–25. [ DOI ] [ PubMed ] [ Google Scholar ] Ybarra O, Burnstein E, Winkielman P, et al. Mental exercising through simple socializing: social interaction promotes general cognitive functioning. Pers Soc Psychol Bull 2008; 34: 248–59. [ DOI ] [ PubMed ] [ Google Scholar ] Donato KM, León-Párez G, Wallston KA, Kripalani S. Something old, something new: when gender matters in the relationship between social support and health. J Health Soc Behav 2018; 59: 352–70. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Vernooij-Dassen M, Jeon Y-H. Social health and dementia: the power of human capabilities. Int Psychogeriatr 2016; 28: 701–03. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 47,
+      "chunk_id": "835a8da2-a750-4700-b276-3a1d713cc521",
+      "cited_text": "Perry BL, McConnell WR, Coleman ME, Roth AR, Peng SY, Apostolova LG. Why the cognitive 'fountain of youth' may be upstream: pathways to dementia risk and resilience through social connectedness. Alzheimers Dement 2022; 18: 934–41. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Vernooij-Dassen M, Moniz-Cook E, Verhey F, et al. Bridging the divide between biomedical and psychosocial approaches in dementia research: the 2019 INTERDEM manifesto. Aging Ment Health 2021; 25: 206–12. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 48,
+      "chunk_id": "39c85709-d85c-4e71-b759-853c4da06a3e",
+      "cited_text": "Stern Y Cognitive reserve in ageing and Alzheimer's disease. Lancet Neurol 2012; 11: 1006–12. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Kuiper JS, Zuidersma M, Zuidema SU, et al. Social relationships and cognitive decline: a systematic review and meta-analysis of longitudinal cohort studies. Int J Epidemiol 2016; 45: 1169–206. [ DOI ] [ PubMed ] [ Google Scholar ] Kelly ME, Duff H, Kelly S, et al. The impact of social activities, social networks, social support and social relationships on the cognitive functioning of healthy older adults: a systematic review. Syst Rev 2017; 6: 259. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 49,
+      "chunk_id": "18057173-846c-4b0a-97c0-b8addc603097",
+      "cited_text": "Discussion In line with our hypothesis that good social connections would be associated with slower cognitive decline over time than would poor social connections, we identified that being married or in a relationship, living with one or more person, and never feeling lonely were associated with slower annual decline in global cognition than were being single or never married, living alone, and often feeling lonely. Our findings regarding relationship status are consistent with a previous meta-analysis, which showed that being married is protective against dementia due to slower cognitive decline. 8 We also identified an association between never feeling lonely and a slower rate of cognitive decline, similar to previous findings. 11 Overall, our findings support previous research and suggest that improved social connection structures (eg, relationship status, living situation, and interaction frequency), quality (eg, loneliness), but not necessarily function (eg, social support), are associated with decreased rates of cognitive decline. Social connections and cognitive function can also have a bidirectional relationship, where each promotes the other, such that having social connections promotes cognitive skills and vice versa. 40 Declining cognition can also limit social connections and vice versa. Our results support both the bridging (ie, cognitive stimulation via doing activities with loose ties) and bonding (ie, stress buffering via close relationships) pathways that have been proposed to lead from social connections to cognitive health. 4"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 50,
+      "chunk_id": "d45069f2-b5b6-46d3-bca4-ce1864809747",
+      "cited_text": "Meta-analyses show associations between poor social connections and increased risk of cognitive decline. A meta-analysis of 43 studies reported that poorer social connection indicators pertaining to both structure and function predicted greater cognitive decline. 7 However, this meta-analysis combined various social connection markers and so could not reach definitive conclusions about specific markers. Another meta-analysis of 39 studies reported that social activity and social support were associated with decline in global cognition and specific cognitive domains. 8 Frequent social activity was associated with improved memory, executive function, visuospatial ability, and processing speed, whereas frequent social support was associated only with improved memory. 8 Existing meta-analyses are limited by the use of aggregated data from studies that adjust differently for potential confounders (eg, one study did not adjust for confounders 9 and another study adjusted for only demographic variables and baseline cognition 10 ). Furthermore, existing evidence about social connection markers and cognitive decline is mainly from North America and Europe, and these meta-analyses have not included loneliness, which is associated with increased cognitive decline in some cohort studies. 11"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 51,
+      "chunk_id": "bc80132e-e00a-486f-ba86-17e2248a6a12",
+      "cited_text": "Sex differences are important to investigate because women have faster cognitive decline than do men in global cognition and executive function. 12 One study reported that increased memory decline was associated with baseline social isolation (ie, a combination of living situation, frequency of social contact, and membership of community or religious groups at baseline) for men and accumulated social isolation (ie, social isolation across multiple waves of the study) for women. 13 Interaction with community groups has been associated with slower cognitive decline for men than for women. 14 Scientific literature on sex differences in the associations between social connection function or quality and cognitive decline, however, is sparse. For instance, social support was reportedly protective against memory decline for only men in one study, 15 whereas high baseline loneliness was associated with cognitive decline for only women in another cohort study. 16"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 52,
+      "chunk_id": "d33892bd-18da-41ce-b39e-3ce055689866",
+      "cited_text": "Freak-Poli R, Wagemaker N, Wang R, et al. Loneliness, not social support, is associated with cognitive decline and dementia across two longitudinal population-based cohorts. J Alzheimers Dis 2022; 85: 295–308. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Levine DA, Gross AL, Briceño EM, et al. Sex differences in cognitive decline among US adults. JAMA Netw Open 2021; 4: e210169. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Read S, Comas-Herrera A, Grundy E. Social isolation and memory decline in later-life. J Gerontol B Psychol Sci Soc Sci 2020; 75: 367–76. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 53,
+      "chunk_id": "6584d5f1-b5e8-4e92-9b38-3a8ec6c39552",
+      "cited_text": "Lee Y, Jean Yeung W-J. Gender matters: productive social engagement and the subsequent cognitive changes among older adults. Soc Sci Med 2019; 229: 87–95. [ DOI ] [ PubMed ] [ Google Scholar ] Liao J, Scholes S. Association of social support and cognitive aging modified by sex and relationship type: a prospective investigation in the English Longitudinal Study of Ageing. Am J Epidemiol 2017; 186: 787–95. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zhou Z, Mao F, Zhang W, Towne SD Jr, Wang P, Fang Y. The association between loneliness and cognitive impairment among older men and women in China: a nationwide longitudinal study. Int J Environ Res Public Health 2019; 16: 16. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Anstey KJ, Peters R, Mortby ME, et al. Association of sex differences in dementia risk factors with sex differences in memory decline in a population-based cohort spanning 20-76 years. Sci Rep 2021; 11: 7710. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Murata C, Saito T, Saito M, Kondo K. The association between social support and incident dementia: a 10-year follow-up study in Japan. Int J Environ Res Public Health 2019; 16: 239. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 54,
+      "chunk_id": "24593912-6b8b-4e56-9f3c-b1757a302640",
+      "cited_text": "Our study had several strengths. Previous meta-analyses or collaborative studies have relied on data from North America and Europe, used combined or conflated social connection markers, used aggregated statistics from studies with diverse sets of covariates, and focused solely on global cognition as the outcome. We harmonised data from 13 longitudinal cohorts, including culturally diverse and low-income and middle-income countries (ie, Brazil, China, and Central African Republic). Our sample was well powered and more representative than were many previous studies examining social connections and cognitive outcomes in older adults. Using an individual participant data meta-analysis, we controlled for the same covariates across studies. Additionally, harmonisation allowed us to examine multiple markers of social connections as risk factors for cognitive decline. We have strictly delineated between structural, functional, and quality markers of social connections. 3 Previous studies have emphasised the need to measure and assess distinct markers of social connections as they might have varying effects on different cognitive domains. 8 We went beyond previous studies by examining associations with memory, executive function, and language, rather than only global cognition. We also examined previously underinvestigated sex differences across multiple social connection markers and change in cognitive function for global cognition and specific cognitive domains."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 55,
+      "chunk_id": "267bbbb0-338b-4965-be32-1100f3851efa",
+      "cited_text": "There were some limitations to our study. Harmonising data from multiple studies entailed a loss of granularity and precluded analyses involving detailed categories of social connection markers. Our results might have been affected by the contributing cohort studies not using validated measures of social connections. For instance, most cohort studies used single questions for concepts such as loneliness instead of validated scales. Few studies provided data for relationship satisfaction (ie, four studies) or loneliness frequency (ie, three studies), emphasising the need for improved quality of data for social connection quality. Disparities in the number of social connection markers between cohort studies meant that we could not compute composite scores for social connection domains (ie, structure, quality, and function) or control for other social connection markers when examining the association between specific social connection markers and cognitive outcomes. It is possible that other social connection markers (eg, loneliness) might confound the relationship between a specific social connection marker and a cognitive outcome (eg, being in a relationship and global cognition). In our study, the meta-analyses models had to be run with different groupings of studies for each social connection predictor–cognitive outcome pair. Future research should investigate the interaction of social connection markers with each other and cognitive outcomes by use of data from studies that included the same set of social connection markers. Reverse causality might affect our results, as cognitive skills are required to maintain social connections, although we excluded people living with dementia at baseline to minimise the risk. Finally, due to the absence of data for social connection markers at follow-up, we examined only baseline differences in social connection markers and were unable to examine changes in social connection markers over time. Future research could investigate if changes in social connections affect the rate of cognitive decline over the course of dementia. The biopsychosocial pathways leading from having good social connection structure and function to stable cognition function (or vice versa) have not been explored."
+    },
+    {
+      "source_id": "61bc7ccd-90bf-4f39-89a6-5e17015cbe8a",
+      "citation_number": 56,
+      "chunk_id": "6d82c82c-8f02-49cf-8ed4-a5c117cf0117",
+      "cited_text": "Added value of this study To our knowledge, this study is the largest individual participant data meta-analysis of the association between social connections and cognition. We showed that good social connections slow cognitive decline not only in global cognition, as previous studies have shown, but also specifically for memory and language. Additionally, we showed that being in a relationship or married was associated with slower memory decline than being single or never married, but only for women. Results from this study are consistent with previous research from Europe and North America, but we included studies from South America, Africa, Asia, and Australia, including low-income and middle-income countries. Implications of all the available evidence Good social health structure and quality appear to slow the annual rate of cognitive decline. There should be greater emphasis on preserving or enhancing older adults' social relationships. We showed effects for specific cognitive domains, and future research could further explore the bidirectional pathways between cognitive domains and social connections. Acknowledgments"
+    }
+  ]
+}

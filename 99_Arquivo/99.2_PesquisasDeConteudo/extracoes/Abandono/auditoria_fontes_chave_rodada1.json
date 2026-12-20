@@ -1,0 +1,797 @@
+[
+  {
+    "ref": "1",
+    "autor": "Ikram et al. (2022)",
+    "uuid": "c67c6a56-fe31-4768-a900-d077a772534f",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 1.2 que ocorrem culpa e baixa autoestima após violência doméstica/ameaças de abandono (1) e, na Seção 4.2, que adversidade infantil cumulativa/violência doméstica eleva o cortisol capilar adulto (B = 1.8 ACEs totais, B = 6.7 violência doméstica) (1).",
+    "titulo_manifesto": "Adverse childhood experiences and implications of perceived stress, anxiety and cortisol among women in Pakistan: a cross-sectional study - PMC",
+    "pergunta": "1) O artigo de Ikram et al. (2022) mediu empiricamente 'culpa' (guilt) e 'baixa autoestima' (low self-esteem) associadas a violência doméstica ou ameaças de abandono, é citação secundária, ou esses construtos não constam na fonte? 2) Sobre o cortisol capilar (B = 1.8 e B = 6.7), os valores e a direcionalidade procedem como achado próprio e o desenho permite inferência causal ('eleva') ou trata-se apenas de associação transversal com defasagem temporal entre a coleta de cortisol (12 meses pós-parto) e os ACEs (36 meses pós-parto)?",
+    "resposta": "### Pergunta 1: Culpa (*guilt*) e baixa autoestima (*low self-esteem*) associadas a violência doméstica ou ameaças de abandono\n\n**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho:**\n* **Desenho e amostra:** Estudo transversal (análise secundária da coorte de nascimentos Bachpan), com amostra humana de 889 mães residentes em vilarejos rurais de Rawalpindi, Paquistão (subamostras de N = 623 para ansiedade e N = 90 para cortisol capilar) [1-3].\n* **Variáveis medidas:** Experiências adversas na infância (ACEs, via versão adaptada de 12 itens do ACE-IQ, excluindo abuso sexual), estresse percebido (PSS-10, α = 0,91), sintomas de ansiedade (GAD-7, α = 0,93) e cortisol capilar (pg/mg) [2, 4-7].\n* **Ameaças de abandono:** Aparecem apenas como parte da definição do item de abuso emocional dentro do domínio *home violence* (\"were threatened/abandoned, thrown out by parents/guardian\"), com prevalência de 33,1% (n = 294) para abuso emocional [8-10].\n* **Resultados sobre abuso emocional:** Os autores declaram explicitamente que não encontraram associações entre os itens de abuso emocional e o cortisol [11].\n* **Culpa (*guilt*) e baixa autoestima (*low self-esteem*):** NÃO CONSTA NA FONTE como variável medida, testada ou analisada empiricamente pelos autores [2, 4-7].\n* **Causalidade:** Não houve prova causal; os modelos lineares generalizados estimaram apenas associações transversais [2, 12, 13].\n\n**(B) O que é apenas citação secundária de outros autores:**\n* Na Discussão, ao levantar hipóteses sobre o motivo de a violência doméstica (*home violence*) ter predito o cortisol capilar, os autores mencionam que ela possivelmente se liga a consequências emocionais como isolamento, medo, culpa (*guilt*) e baixa autoestima (*low self-esteem*), atribuindo essa afirmação à referência 72 (Herrenkohl et al., 2008) [14, 15].\n* A fonte não vincula culpa ou baixa autoestima especificamente a \"ameaças de abandono\", mas ao domínio mais amplo de *home violence* [14].\n\n**(C) VEREDITO PADRONIZADO:**\n`Citação secundária`\n**Justificativa:** Culpa (*guilt*) e baixa autoestima (*low self-esteem*) não foram medidas empiricamente por Ikram et al. (2022), aparecendo apenas na Discussão como hipótese explicativa secundária referente a *home violence* (citando Herrenkohl et al., 2008), enquanto os itens de abuso emocional (que incluem ameaça de abandono) não se associaram ao cortisol [8, 11, 14, 15].\n\n---\n\n### Pergunta 2: Cortisol capilar (B = 1,8 e B = 6,7), direcionalidade, desenho e inferência causal\n\n**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho:**\n* **Desenho e amostra:** Análise transversal exploratória e sem poder estatístico formal (*not statistically powered*) em subamostra de N = 90 mães (de 107 abordadas, 93 forneceram amostras válidas e 90 possuíam dados de cortisol e ACEs) [2, 13, 16, 17].\n* **Defasagem temporal na coleta:** O cortisol capilar (2 cm de cabelo, refletindo produção hormonal do eixo HPA nos 2 meses anteriores) foi coletado aos **12 meses pós-parto**, enquanto os ACEs (autorrelato retrospectivo), PSS e GAD-7 foram coletados aos **36 meses pós-parto** [1, 4, 7, 16, 17].\n* **Números exatos e direção (Tabela 4, Painel 3, betas não padronizados, N = 90):**\n  * **Efeitos significativos positivos (p < 0,05):** Escore contínuo total de ACEs associado a maior cortisol capilar (**B = 1,8**; IC 95% 0,6 a 3,0) [18]; violência doméstica/*home violence* (**B = 6,7**; IC 95% 2,7 a 10,8) [18-20]; violência comunitária/*community violence* (**B = 7,5**; IC 95% 1,4 a 13,6) [18-20]. *(Nota: para PSS, N = 889, foram significativos ACE total B = 1,0, sofrimento psicológico familiar B = 3,0, violência doméstica B = 1,6 e violência comunitária B = 3,0; para GAD-7, N = 623, foram significativos ACE total B = 0,4 e sofrimento psicológico familiar B = 1,6 [18]).*\n  * **Efeitos não significativos no cortisol (p >= 0,05):** Negligência (*neglect*: B = 2,4; IC 95% -2,9 a 7,7) e sofrimento psicológico familiar (*family psychological distress*: B = 0,2; IC 95% -6,2 a 6,6) [18]. *(Nota: para PSS, negligência foi não significativa [B = 1,0]; para GAD-7, negligência [B = -0,8], violência doméstica [B = 0,7] e violência comunitária [B = 1,6] foram não significativas [18]).*\n* **Causalidade:** Não há prova causal. Trata-se exclusivamente de **associação transversal** com defasagem temporal entre os desfechos (12 meses vs. 36 meses), viés de memória nos ACEs e ausência de controle para depressão atual, violência interpessoal atual, IMC, lavagem capilar, estresse recente e doenças [11, 12, 17, 21, 22]. Os próprios autores afirmam que o desenho transversal limita a avaliação de vínculo temporal entre exposição a ACEs e os desfechos [12, 17].\n\n**(B) O que é apenas citação secundária de outros autores:**\n* Na Introdução e na Discussão, os autores citam literatura prévia sobre a relação entre ACEs e hiperatividade ou hipoatividade do eixo HPA, vantagens do cortisol capilar sobre o salivar para estresse crônico e o impacto da violência na reprogramação do eixo HPA (por exemplo, referências 25 a 37, 44, 66 a 69) [21, 23-28].\n\n**(C) VEREDITO PADRONIZADO:**\n`Parcial`\n**Justificativa:** Os valores B = 1,8 (ACE total) e B = 6,7 (*home violence*) e a direcionalidade positiva procedem como achados empíricos próprios do estudo, mas o desenho transversal com coleta defasada (cortisol aos 12 meses pós-parto e ACEs retrospectivos aos 36 meses pós-parto) não permite inferência causal (\"eleva\"), demonstrando apenas associação estatística [1, 12, 17, 18].",
+    "raw": {
+      "answer": "### Pergunta 1: Culpa (*guilt*) e baixa autoestima (*low self-esteem*) associadas a violência doméstica ou ameaças de abandono\n\n**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho:**\n* **Desenho e amostra:** Estudo transversal (análise secundária da coorte de nascimentos Bachpan), com amostra humana de 889 mães residentes em vilarejos rurais de Rawalpindi, Paquistão (subamostras de N = 623 para ansiedade e N = 90 para cortisol capilar) [1-3].\n* **Variáveis medidas:** Experiências adversas na infância (ACEs, via versão adaptada de 12 itens do ACE-IQ, excluindo abuso sexual), estresse percebido (PSS-10, α = 0,91), sintomas de ansiedade (GAD-7, α = 0,93) e cortisol capilar (pg/mg) [2, 4-7].\n* **Ameaças de abandono:** Aparecem apenas como parte da definição do item de abuso emocional dentro do domínio *home violence* (\"were threatened/abandoned, thrown out by parents/guardian\"), com prevalência de 33,1% (n = 294) para abuso emocional [8-10].\n* **Resultados sobre abuso emocional:** Os autores declaram explicitamente que não encontraram associações entre os itens de abuso emocional e o cortisol [11].\n* **Culpa (*guilt*) e baixa autoestima (*low self-esteem*):** NÃO CONSTA NA FONTE como variável medida, testada ou analisada empiricamente pelos autores [2, 4-7].\n* **Causalidade:** Não houve prova causal; os modelos lineares generalizados estimaram apenas associações transversais [2, 12, 13].\n\n**(B) O que é apenas citação secundária de outros autores:**\n* Na Discussão, ao levantar hipóteses sobre o motivo de a violência doméstica (*home violence*) ter predito o cortisol capilar, os autores mencionam que ela possivelmente se liga a consequências emocionais como isolamento, medo, culpa (*guilt*) e baixa autoestima (*low self-esteem*), atribuindo essa afirmação à referência 72 (Herrenkohl et al., 2008) [14, 15].\n* A fonte não vincula culpa ou baixa autoestima especificamente a \"ameaças de abandono\", mas ao domínio mais amplo de *home violence* [14].\n\n**(C) VEREDITO PADRONIZADO:**\n`Citação secundária`\n**Justificativa:** Culpa (*guilt*) e baixa autoestima (*low self-esteem*) não foram medidas empiricamente por Ikram et al. (2022), aparecendo apenas na Discussão como hipótese explicativa secundária referente a *home violence* (citando Herrenkohl et al., 2008), enquanto os itens de abuso emocional (que incluem ameaça de abandono) não se associaram ao cortisol [8, 11, 14, 15].\n\n---\n\n### Pergunta 2: Cortisol capilar (B = 1,8 e B = 6,7), direcionalidade, desenho e inferência causal\n\n**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho:**\n* **Desenho e amostra:** Análise transversal exploratória e sem poder estatístico formal (*not statistically powered*) em subamostra de N = 90 mães (de 107 abordadas, 93 forneceram amostras válidas e 90 possuíam dados de cortisol e ACEs) [2, 13, 16, 17].\n* **Defasagem temporal na coleta:** O cortisol capilar (2 cm de cabelo, refletindo produção hormonal do eixo HPA nos 2 meses anteriores) foi coletado aos **12 meses pós-parto**, enquanto os ACEs (autorrelato retrospectivo), PSS e GAD-7 foram coletados aos **36 meses pós-parto** [1, 4, 7, 16, 17].\n* **Números exatos e direção (Tabela 4, Painel 3, betas não padronizados, N = 90):**\n  * **Efeitos significativos positivos (p < 0,05):** Escore contínuo total de ACEs associado a maior cortisol capilar (**B = 1,8**; IC 95% 0,6 a 3,0) [18]; violência doméstica/*home violence* (**B = 6,7**; IC 95% 2,7 a 10,8) [18-20]; violência comunitária/*community violence* (**B = 7,5**; IC 95% 1,4 a 13,6) [18-20]. *(Nota: para PSS, N = 889, foram significativos ACE total B = 1,0, sofrimento psicológico familiar B = 3,0, violência doméstica B = 1,6 e violência comunitária B = 3,0; para GAD-7, N = 623, foram significativos ACE total B = 0,4 e sofrimento psicológico familiar B = 1,6 [18]).*\n  * **Efeitos não significativos no cortisol (p >= 0,05):** Negligência (*neglect*: B = 2,4; IC 95% -2,9 a 7,7) e sofrimento psicológico familiar (*family psychological distress*: B = 0,2; IC 95% -6,2 a 6,6) [18]. *(Nota: para PSS, negligência foi não significativa [B = 1,0]; para GAD-7, negligência [B = -0,8], violência doméstica [B = 0,7] e violência comunitária [B = 1,6] foram não significativas [18]).*\n* **Causalidade:** Não há prova causal. Trata-se exclusivamente de **associação transversal** com defasagem temporal entre os desfechos (12 meses vs. 36 meses), viés de memória nos ACEs e ausência de controle para depressão atual, violência interpessoal atual, IMC, lavagem capilar, estresse recente e doenças [11, 12, 17, 21, 22]. Os próprios autores afirmam que o desenho transversal limita a avaliação de vínculo temporal entre exposição a ACEs e os desfechos [12, 17].\n\n**(B) O que é apenas citação secundária de outros autores:**\n* Na Introdução e na Discussão, os autores citam literatura prévia sobre a relação entre ACEs e hiperatividade ou hipoatividade do eixo HPA, vantagens do cortisol capilar sobre o salivar para estresse crônico e o impacto da violência na reprogramação do eixo HPA (por exemplo, referências 25 a 37, 44, 66 a 69) [21, 23-28].\n\n**(C) VEREDITO PADRONIZADO:**\n`Parcial`\n**Justificativa:** Os valores B = 1,8 (ACE total) e B = 6,7 (*home violence*) e a direcionalidade positiva procedem como achados empíricos próprios do estudo, mas o desenho transversal com coleta defasada (cortisol aos 12 meses pós-parto e ACEs retrospectivos aos 36 meses pós-parto) não permite inferência causal (\"eleva\"), demonstrando apenas associação estatística [1, 12, 17, 18].",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\n1) O artigo de Ikram et al. (2022) mediu empiricamente 'culpa' (guilt) e 'baixa autoestima' (low self-esteem) associadas a violência doméstica ou ameaças de abandono, é citação secundária, ou esses construtos não constam na fonte? 2) Sobre o cortisol capilar (B = 1.8 e B = 6.7), os valores e a direcionalidade procedem como achado próprio e o desenho permite inferência causal ('eleva') ou trata-se apenas de associação transversal com defasagem temporal entre a coleta de cortisol (12 meses pós-parto) e os ACEs (36 meses pós-parto)?",
+      "conversation_id": "9ad6f589-b925-46c0-b20b-795d6df5c346",
+      "sources_used": [
+        "c67c6a56-fe31-4768-a900-d077a772534f"
+      ],
+      "citations": {
+        "1": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "2": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "3": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "4": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "5": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "6": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "7": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "8": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "9": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "10": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "11": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "12": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "13": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "14": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "15": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "16": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "17": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "18": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "19": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "20": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "21": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "22": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "23": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "24": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "25": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "26": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "27": "c67c6a56-fe31-4768-a900-d077a772534f",
+        "28": "c67c6a56-fe31-4768-a900-d077a772534f"
+      },
+      "references": [
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 1,
+          "chunk_id": "d1afaa64-474e-414f-a7a5-7fb60fc42e47",
+          "cited_text": "PMC Copyright notice PMCID: PMC9014037 PMID: 35428618 Abstract Objectives Adverse childhood experiences (ACEs) are linked to poor maternal mental health. The goal of this study is to examine the associations between ACEs and multiple manifestations of stress (including perceived stress, anxiety and cortisol) among mothers in rural Pakistan. Design This study used a cross-sectional design. Mothers were originally recruited during their third trimester of pregnancy and followed until 36 months post partum. Cortisol was collected at 12 months post partum, and self-report data were collected at 36 months post partum."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 2,
+          "chunk_id": "0746a495-2096-40e6-8446-d02d6443eef5",
+          "cited_text": "Setting All participants reside in rural villages in Rawalpindi, Pakistan. The measures were administered at home visits by field interviewers. Participants Data were collected from 889 mothers. All mothers in the sample provided data on ACEs and perceived stress, 623 provided data on anxiety and 90 provided hair cortisol. Primary and secondary outcomes measures ACEs were captured retrospectively using an adapted version of the ACE International Questionnaire, and represented as a continuous variable and subdomains (neglect, home violence, family psychological distress, community violence). Primary outcomes included perceived stress measured with the Cohen Perceived Stress Scale (PSS) and anxiety measured with the Generalised Anxiety Disorder-7 scale (GAD-7). Hair-derived cortisol was included as a secondary outcome. Generalised linear models with cluster-robust SEs were used to estimate associations between ACEs and the outcome variables."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 3,
+          "chunk_id": "8a125af1-f930-467e-af0b-5d1263115038",
+          "cited_text": "Methods Study design and participants The data in the present analysis come from mothers of the Bachpan cohort, a longitudinal birth cohort of mother–child dyads in rural villages in Rawalpindi, Pakistan, which is north of the Punjab Province (Sikander et al , 2015). 45 In this study, we conducted a secondary analysis using data collected at the 36-month assessment. One of the purposes of the Bachpan cohort was to evaluate the impact of a peer-delivered, community-based perinatal depression intervention, embedded within the cohort, on maternal mental health and child development."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 4,
+          "chunk_id": "624d5376-e16d-47d0-93e4-627045e25afd",
+          "cited_text": "Measures Adverse childhood experiences ACEs were assessed retrospectively at the 36-month data collection period using an adapted 12-item ACE International Questionnaire (WHO, 2018). It has been validated in other LMIC settings, namely Malawi and Nigeria. 4950 The ACE International Questionnaire was adapted to the Pakistani context based on feedback from the local field team to remove the sexual abuse questions. This was mainly due to concerns around stigma. Data collection was conducted in participants' homes, where the team was not able to guarantee privacy and where respondents might feel uncomfortable disclosing information around childhood sexual abuse. The questionnaire was also translated into Urdu. To discern the impacts of different ACE subtypes and methods of representation, we created a summed score and indicators for the theorised domains: neglect, family psychological distress, home violence and community violence ( table 1 ). The domains are dichotomous, representing exposure to any of the ACEs comprising the domain."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 5,
+          "chunk_id": "44c4b9e6-c6bd-48f8-8b6f-4c48b12e01a9",
+          "cited_text": "Open in a new tab Perceived stress Perceived stress was measured using the Perceived Stress Scale (PSS). The PSS is a 10 item instrument that measures the degree to which life situations are appraised as stressful in the last month. 51 The summed score ranges from 0 to 40 and has demonstrated reliability and validity in South Asia. 5253 In the current sample, the PSS demonstrated high reliability (α=0.91). Anxiety Anxiety was measured using the seven-item version of the Generalised Anxiety Disorder-7 screening tool (GAD-7). The frequency of symptoms in the last 2 weeks is assessed on a 4-point Likert scale. The summed score ranges from 0 to 21, with a cut-off of 10 typically representing a clinically significant level to identify probable cases of genaeraliesd anxiety disorder."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 6,
+          "chunk_id": "665f7f4b-4c89-42f0-9bed-d5c565610bcd",
+          "cited_text": "54 The total summed GAD score was used in analyses. The GAD-7 measure has demonstrated reliability and validity in Pakistan. 55 In the current sample, this scale demonstrated high reliability (α=0.93). In the overarching study, the intervention did not show sustained effects on anxiety symptoms. 47 Cortisol Hair samples were collected using a standard protocol: approximately 200 strands of hair were cut from the posterior vertex. Research suggests that 1 cm of hair reflects hormonal output for the previous month."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 7,
+          "chunk_id": "d479e0a7-d1c7-4fa1-9193-aff12326e4e4",
+          "cited_text": "56 The present analysis uses 2 cm of hair, reflecting HPA-axis hormone output for the past 2 months. No participant reported hair treatment, hair product, oral or topical steroid usage. Cortisol was extracted and measured by Dresden LabService using standard liquid chromatography-mass spectrometry. 57 We did not observe any outliers. Levels are reported as pg/mg. Covariates Informed by existing literature, several variables were selected for the models to adjust for design characteristics and to identify potential confounders. These included maternal age, natal family's history of mental illness, participant level of educational attainment, baseline depression, peer-delivered perinatal intervention allocation status and assessor at 36 months."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 8,
+          "chunk_id": "20429819-94c5-404d-8468-b7539d8f9ad2",
+          "cited_text": "Table 1. Adverse childhood experience international domain and question definitions <cited_table>",
+          "cited_table": {
+            "num_columns": 2,
+            "rows": [
+              [
+                "Description",
+                "Question"
+              ],
+              [
+                "Neglect",
+                ""
+              ],
+              [
+                "Emotional neglect",
+                "Caregiver did not understand your problems/worries; did not know what you were doing with your free time"
+              ],
+              [
+                "Physical neglect",
+                "Caregiver did not give you enough food or sending you to school even it could easily been done; too drunk/intoxicated by drugs to take care of you"
+              ],
+              [
+                "Family psychological distress",
+                ""
+              ],
+              [
+                "Alcohol and/or drug misuser in household",
+                "Lived with a household member who was a problem drinker, alcoholic or misused street/prescription drugs"
+              ],
+              [
+                "Incarcerated household member",
+                "Lived with a household member who ever sent to jail or prison"
+              ],
+              [
+                "Someone chronically depressed, mentally ill, institutionalised or suicidal",
+                "Lived with a household member who was depressed, mentally ill or suicidal"
+              ],
+              [
+                "One or no parents, parental separation or divorce",
+                "Parents ever separated/divorced, or father/mother/guardian died"
+              ],
+              [
+                "Home violence",
+                ""
+              ],
+              [
+                "Physical abuse",
+                "You being spanked/slapped/kicked/punched/beaten up; or being hit/cut with an object by parents/guardian"
+              ],
+              [
+                "Emotional abuse",
+                "You were yelled at/screamed at/sworn at/insulted or humiliated, or were threatened/abandoned, thrown out by parents/guardian"
+              ],
+              [
+                "Household member treated violently",
+                "Saw or heard a parent/household member being yelled at/screamed at/sworn at/insulted or humiliated; being slapped/kicked/punched/beaten up; or being hit/cut with an object"
+              ],
+              [
+                "Community violence",
+                ""
+              ],
+              [
+                "Bullying",
+                "Being bullied"
+              ],
+              [
+                "Community violence",
+                "See or hear someone being beaten up, stabbed, shot or being threatened with a knife or gun in real life"
+              ],
+              [
+                "Collective violence",
+                "Forced to go and live in other place; experienced disruption of home due to these events; you or family member or friend killed or beaten up by soldiers, police, gangs or militia"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 9,
+          "chunk_id": "ab1f894b-e5ce-4573-a82d-59dc7d1d274f",
+          "cited_text": "Open in a new tab ACE, adverse childhood experience; PSS, Perceived Stress Scale. Fifty-eight per cent of women experienced at least one ACE ( table 3 ), with a mean (SD; minimum, maximum) total number of ACEs of 1.2 (1.4; 0, 10). Among the 12 specific ACE items, emotional abuse (33.1%), physical abuse (23.5%) and emotional neglect (15.1%) were the most common. The most prevalent ACE domain was home violence (38.3%), followed by neglect (19.9%), family psychological distress (15.8%) and community violence (6.6%) ( table 3 ). The distribution of ACEs was similar across the GAD and cortisol subsamples."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 10,
+          "chunk_id": "0dc39b00-ee2a-4893-8359-98fd68a9e4bd",
+          "cited_text": "Table 3. Maternal ACE characteristics in full sample <cited_table> <cited_table> <cited_table> <cited_table> <cited_table>",
+          "cited_table": {
+            "num_columns": 3,
+            "rows": [
+              [
+                "Description",
+                "Sample, N=889",
+                ""
+              ],
+              [
+                "^^",
+                "N/Mean",
+                "%/SD"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 11,
+          "chunk_id": "97180080-57ef-4e60-9430-478ace32c5b1",
+          "cited_text": "73 Young girls living in households with domestic violence are at risk for developing internalising mental health issues. 74 Importantly, we did not control for current interpersonal violence, which might interact with earlier adverse exposures and mediate HPA axis activity. We also did not find associations between the emotional abuse items and cortisol. Threatening, violent behaviours lead to the activated kinds of outcomes we focused on compared with ones that stem from neglectful experiences, which tend to be emotional in nature."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 12,
+          "chunk_id": "45e7d270-61ca-4615-8953-d682ab03cfdc",
+          "cited_text": "Keywords: epidemiology, mental health, anxiety disorders, adult psychiatry, public health Strengths and limitations of this study. We investigated the impact of adverse childhood experiences (ACEs) in a low-income and middle-income country context, where ACEs have been understudied yet pose a significant public health burden. We modelled subdomains of ACEs to investigate the differential effects of varying types of adversity exposure, in addition to modeling the continuous ACEs score. We also studied multiple related outcomes—perceived stress, anxiety and hair cortisol—to discern nuances among them. The ACEs questionnaire involved recall bias due to questions asking about events that occurred years, if not decades ago, though the ACEs questionnaire was designed to be asked retrospectively. The study design was cross-sectional, limiting the potential to assess a temporal link between ACE exposure and the outcome variables."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 13,
+          "chunk_id": "920e97cb-cfac-43b1-9266-f39816e777e5",
+          "cited_text": "58 Statistical analysis For this cross-sectional analysis, a series of generalised linear models with an identity link were created to estimate coefficients for the total PSS and GAD scores as well for the maternal hair cortisol concentrations. All models used cluster-robust SEs to account for clustering at the village cluster level. The PSS and GAD models were adjusted for baseline depression and treatment allocation status, mother's age at baseline and education level, history of natal family mental health and assessor at 36 months. For each outcome (perceived stress, GAD and hair cortisol), we examined associations with: (1) the number of endorsed ACEs modelled as a continuous indicator and (2) dichotomous indicators for each domain of ACEs (neglect, family psychological distress, home violence and community violence). Since the cortisol subsample was included as an exploratory analysis, which we will build on in future work, the analyses were not statistically powered. Additionally, due to the mental health focus of the intervention, we examined differences in each outcome by intervention group. We also examined whether the association between ACEs and each outcome was moderated by intervention group ( online supplemental table 1 ). Stata V.16.1 was used for data analysis (StataCorp). All presented betas are unstandardised."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 14,
+          "chunk_id": "a6593daf-aed8-4bc4-9249-e626b4a2a769",
+          "cited_text": "In LMICs, home violence in the form of interpersonal violence is particularly common, which is also reflected in our sample. 7071 Home violence was the only domain that significantly predicted cortisol, possibly because it is linked to consequences that are emotional in nature: isolation, fear, guilt, low self-esteem. 72 Violence experienced at home may be internalised to a greater extent because it is physical, occurring closer to the child with a large presence in the child's life. Domestic violence also increases the risk for other kinds of abuse."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 15,
+          "chunk_id": "2030f8b3-444d-45c5-a17d-57a29ce86d0c",
+          "cited_text": "Flores-Torres MH, Comerford E, Signorello L, et al. Impact of adverse childhood experiences on cardiovascular disease risk factors in adulthood among Mexican women. Child Abuse Negl 2020;99:104175. 10.1016/j.chiabu.2019.104175 [ DOI ] [ PubMed ] [ Google Scholar ] Escueta M, Whetten K, Ostermann J, et al. Adverse childhood experiences, psychosocial well-being and cognitive development among orphans and abandoned children in five low income countries. BMC Int Health Hum Rights 2014;14:1–13. 10.1186/1472-698X-14-6 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rutter M. Pathways from childhood to adult life. J Child Psychol Psychiatry 1989;30:23–51. 10.1111/j.1469-7610.1989.tb00768.x [ DOI ] [ PubMed ] [ Google Scholar ] Kendler KS, Hettema JM, Butera F, et al. Life event dimensions of loss, humiliation, entrapment, and danger in the prediction of onsets of major depression and generalized anxiety. Arch Gen Psychiatry 2003;60:789–96. 10.1001/archpsyc.60.8.789 [ DOI ] [ PubMed ] [ Google Scholar ] Koerner N, Dugas MJ. A cognitive model of generalized anxiety disorder: the role of intolerance of uncertainty. worry and its psychological disorders: theory, assessment and treatment, 2006: 201–16. [ Google Scholar ] Shenk CE, Putnam FW, Noll JG. Experiential avoidance and the relationship between child maltreatment and PTSD symptoms: preliminary evidence. Child Abuse Negl 2012;36:118–26. 10.1016/j.chiabu.2011.09.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bhopal S, Verma D, Roy R, et al. The contribution of childhood adversity to cortisol measures of early life stress amongst infants in rural India: findings from the early life stress sub-study of the spring cluster randomised controlled trial (SPRING-ELS). Psychoneuroendocrinology 2019;107:241–50. 10.1016/j.psyneuen.2019.05.012 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Dajani R, Hadfield K, van Uum S, et al. Hair cortisol concentrations in war-affected adolescents: a prospective intervention trial. Psychoneuroendocrinology 2018;89:138–46. 10.1016/j.psyneuen.2017.12.012 [ DOI ] [ PubMed ] [ Google Scholar ] Miller GE, Chen E, Zhou ES. If it goes up, must it come down? Chronic stress and the hypothalamic-pituitary-adrenocortical axis in humans. Psychol Bull 2007;133:25. 10.1037/0033-2909.133.1.25 [ DOI ] [ PubMed ] [ Google Scholar ] Daley D, McCauley M, van den Broek N. Interventions for women who report domestic violence during and after pregnancy in low- and middle-income countries: a systematic literature review. BMC Pregnancy Childbirth 2020;20:1–9. 10.1186/s12884-020-2819-0 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hagaman A, Gallis JA, Bhalotra S, et al. Psychosocial determinants of sustained maternal functional impairment: longitudinal findings from a pregnancy-birth cohort study in rural Pakistan. PLoS One 2019;14:e0225163. 10.1371/journal.pone.0225163 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Herrenkohl TI, Sousa C, Tajima EA, et al. Intersection of child abuse and children's exposure to domestic violence. Trauma Violence Abuse 2008;9:84–99. 10.1177/1524838008314797 [ DOI ] [ PubMed ] [ Google Scholar ] Appel AE, Holden GW. The co-occurrence of spouse and physical child abuse: a review and appraisal. Journal of Family Psychology 1998;12:578–99. 10.1037/0893-3200.12.4.578 [ DOI ] [ Google Scholar ] Widom CS. Childhood victimization: Early adversity and subsequent psychopathology. In: Adversity, stress, and psychopathology, 1998: 81–95. [ Google Scholar ] Sumner JA, Colich NL, Uddin M, et al. Early experiences of threat, but not deprivation, are associated with accelerated biological aging in children and adolescents. Biol Psychiatry 2019;85:268–78. 10.1016/j.biopsych.2018.09.008 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 16,
+          "chunk_id": "a182e4ed-c270-445e-bca0-816a1dd96ac2",
+          "cited_text": "4748 In addition, an equal number of non-depressed pregnant women were recruited and followed in parallel as part of the Bachpan cohort to understand the degree to which the intervention could mitigate the risk of intergeneration transmission of poor mental health from mothers to their children. 47 Women were assessed at baseline (during their third trimester of pregnancy) and at an additional five timepoints: 3, 6, 12, 24 and 36 months post partum. At the 36-month assessment, participants completed questionnaires assessing ACEs, anxiety and perceived stress. In addition, a subsample of participants at the 12-month interview, were asked to provide hair for cortisol assay. Of the 1154 women included at baseline, 889 participated in the 36-month questionnaire, providing information on ACEs and perceived stress. Due to a delay in administering the anxiety assessment, 623 participants provided information on anxiety symptoms. We approached a randomly selected subsample of 107 women for hair cortisol collection, and of those, 93 provided valid samples. Finally, 90 mothers provided both hair cortisol and ACEs measurement. The outcomes were collected at home visits by field interviewers."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 17,
+          "chunk_id": "ee8bb549-4d2f-4fd5-ae51-b819e0b38c0d",
+          "cited_text": "82 These results should be interpreted in the context of several limitations. First, the study design was cross-sectional, limiting the potential to assess a temporal link between ACE exposure and the outcome variables. The cortisol subanalysis included a relatively small sample (n=90). Although this subanalysis was not able to be statistically powered, we intend to build on our findings to inform future work with this measure. Additionally, cortisol may not be as comparable to GAD-7 and PSS as it was measured at a different timepoint (12 months post partum vs 36 months post partum). We did not control for current depression in this sample as it is highly correlated with stress, anxiety and hair cortisol."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 18,
+          "chunk_id": "cca39cd3-316e-4e8b-8d43-2705d0c8cb7d",
+          "cited_text": "Table 4. Maternal ACEs and perceived stress, anxiety symptoms and hair cortisol levels at 36 months post partum | Model | Predictor | Panel 1 || Panel 2 || Panel 3 || | ^^ | ^^ | Stress (PSS), N=889 || Anxiety (GAD-7), N=623 || Hair-derived cortisol, N=90 || | ^^ | ^^ | B | 95% CI | B | 95% CI | B | 95% CI | | --- | --- | --- | --- | --- | --- | --- | --- | | 1 | ACE total | 1.0* | 0.7 to 1.3 | 0.4* | 0.04 to 0.8 | 1.8* | 0.6 to 3.0 | | 2 | Neglect | 1.0 | −0.5 to 2.6 | −0.8 | −2.3 to 0.8 | 2.4 | −2.9 to 7.7 | | 3 | Family psychological distress | 3.0* | 1.3 to 4.7 | 1.6* | 0.3 to 2.9 | 0.2 | −6.2 to 6.6 | | 4 | Home violence | 1.6* | 0.6 to 2.7 | 0.7 | −0.2 to 1.5 | 6.7* | 2.7 to 10.8 | | 5 | Community violence | 3.0* | 1.1 to 4.9 | 1.6 | −0.6 to 3.8 | 7.5* | 1.4 to 13.6 |"
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 19,
+          "chunk_id": "505fa355-17e8-4370-9917-b3d55f3eb4f1",
+          "cited_text": "Results All models featured positive associations between ACE items and PSS. The continuous total ACE score (B=0.4; 95% CI 0.0 to 0.8) was associated with higher anxiety symptoms on the GAD-7. Home violence (B=6.7; 95% CI 2.7 to 10.8) and community violence (B=7.5; 95% CI 1.4 to 13.6) were associated with increased hair cortisol production. Conclusions All four ACE domains were associated with elevated levels of perceived stress, anxiety and cortisol, with varying precision and strength of estimates, indicating that the type of ACE has a differential impact. This study informed our understanding of the differential impact of specific ACEs on perceived stress, anxiety and hypothalamic pituitary adrenal-axis functioning, providing implications for future clinical intervention and research development."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 20,
+          "chunk_id": "6324d4ae-dea1-4b9a-aac2-af9cb2edba94",
+          "cited_text": "Cortisol In the cortisol subsample, experiencing higher levels of ACEs was correlated with higher cortisol levels ( table 4 , panel 3). Of the specific ACEs domains, home violence (model 5, B=6.7; 95% CI 2.7 to 10.8) and community violence (model 6, B=7.5; 95% CI 1.4 to 13.6) were associated with increased hair cortisol. Discussion The purpose of this study was to examine the impact of retrospectively reported ACEs on self-reported perceived stress, anxiety symptoms and hair cortisol in a sample of mothers residing in rural Pakistan. Our results revealed that ACEs are associated with increased perceived stress and anxiety later in adult life. These findings contribute to previous work indicating that the number of ACEs an individual experiences predicts their psychological functioning in adulthood."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 21,
+          "chunk_id": "77a9ba2c-6288-45ac-8517-2515656f8939",
+          "cited_text": "69 Chronic stress may lead to an initial increase of HPA axis activity followed by a decrease in activity due to the HPA axis' negative feedback loop. Our results would suggest that early exposure to violence is associated with increased activation of the HPA axis in adulthood. However, it is important to consider chronic suppression of the HPA axis as a potential outcome of early life stress. Furthermore, we did not control for additional factors that may contribute to hair cortisol concentration, including maternal BMI, hair-washing, recent stress exposure and illness. Future studies would benefit from a larger sample size to more fully investigate the relationship between ACE exposure and cortisol."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 22,
+          "chunk_id": "130bd208-0463-4b91-81e1-89426bd2153b",
+          "cited_text": "3537 In this study, we did not intend to test the effect of ACEs on stress, anxiety and cortisol distinct from other, often comorbid, mental health concerns, such as depression. However, depression may be important to consider in future studies as it may serve as a confounder influencing both retrospective self-report of childhood experiences and reports of stress. In addition, depression may be a mediator linking ACEs to later stress, anxiety and cortisol. Another limitation is that the ACEs questionnaire involved recall bias due to questions asking about events that occurred years, if not decades ago, although the measure we used was designed to be asked retrospectively."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 23,
+          "chunk_id": "4690a4dc-192b-43a9-b606-9f7604410061",
+          "cited_text": "24 A significant potential driver of different findings is the diversity of social, economic and cultural contexts in which the ACEs take place. Hence, studies from multiple geographic regions and population groups make important contributions towards better understanding of how various ACEs may differentially impact mental health. A second area of inquiry focuses on the biological stress-related pathways linking ACEs to various health outcomes. Specifically, there is evidence that ACEs impact stress regulation systems, including the hypothalamic pituitary adrenal (HPA) axis and its end product of cortisol."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 24,
+          "chunk_id": "74e5431a-5ccc-4d75-9ea6-42d3b4f8445e",
+          "cited_text": "25–27 ACEs are associated with both hyperactivation and hypoactivation of the HPA axis, leading to elevated or reduced cortisol levels, respectively. 28–30 Some studies indicate that exposure to acute stress leads to initial hyperactivation of the HPA axis, while chronic, prolonged stress leads to reduced activity of the HPA axis. 3132 Salivary cortisol involves methodological disadvantages, stemming from high sensitivity to short-term confounds, such as circadian rhythm, compared with hair-derived cortisol."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 25,
+          "chunk_id": "2cf63615-132d-4e11-89d6-7feac11766e1",
+          "cited_text": "33–35 Therefore, HPA axis hormones extracted from hair samples capture chronic stress and HPA axis activity over the course of months, which may be an important mediator between early life experiences and later mental health. 3637 The majority of this research has also been conducted in high-income settings, further demonstrating the need for studies to be conducted in low-resource settings including Pakistan. In the current study, we examine how retrospectively reported ACEs are associated with multiple stress-related outcomes later in life including anxiety, perceived stress and hair-derived cortisol in a sample of mothers living in rural Pakistan. We hypothesise that ACEs in all domains will predict heightened levels of perceived stress, anxiety symptoms and hair cortisol. Studies have linked ACEs with experiences of perceived stress,"
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 26,
+          "chunk_id": "df964209-c2b6-46a7-8024-79f62af7456f",
+          "cited_text": "38–40 increased risk for anxiety disorders 41–43 and altered cortisol 293044 in adulthood, although none of this work has been conducted in Pakistan. Perceived stress and anxiety capture related but distinct constructs associated with psychological stress, with perceived stress representing short-term feelings of being overburdened and anxiety representing chronic worry and physiological dysregulation consistent with generalised anxiety disorder (GAD). Cortisol represents a physiological correlate of stress. Understanding how ACEs may differentially relate to these outcomes can shed light on the nuanced associations between childhood experiences and women's well-being."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 27,
+          "chunk_id": "d7073c2e-47ea-45e4-9cfb-36cef65f29ce",
+          "cited_text": "6465 In addition, these findings may reflect the heritability of anxiety disorders. Mothers whose parents suffered from anxiety may be more likely to have experienced family psychological distress as children, and may also be more likely to experience anxiety as adults. 6465 When examining the association between ACEs and hair cortisol, we found that the continuous ACE score or experiencing home violence were significant predictors of increased hair cortisol. This partially aligned with our hypothesis that early adversity is associated with increased HPA axis activity, and a subsequent increase in cortisol production."
+        },
+        {
+          "source_id": "c67c6a56-fe31-4768-a900-d077a772534f",
+          "citation_number": 28,
+          "chunk_id": "bb3b22d5-dca4-4805-b7b9-f0d79f9d84b1",
+          "cited_text": "2566 These results add to the body of evidence linking ACEs to HPA axis hyperactivity. Supporting our results, a study in India analysed hair cortisol in children and found it linked with adversity. 67 Other studies have shown that among early life experiences, violence particularly has a potent impact on re-programming the HPA axis. 68 Past research examining stress exposure and cortisol has been mixed, with studies indicating that both high and low levels of cortisol are associated with chronic stress exposure."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "9",
+    "autor": "Institute of Medicine and National Research Council (2014)",
+    "uuid": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório afirma na Seção 4.2 que maus-tratos precoces crônicos ou institucionalização frequentemente induzem cortisol matinal baixo e curvas diurnas achatadas via regulação negativa de GR e hipermetilação do promotor do gene GR no hipocampo (9).",
+    "titulo_manifesto": "Read \"New Directions in Child Abuse and Neglect Research\" at NAP.edu",
+    "pergunta": "O Capítulo 4 de IOM/NRC (2014) apresenta evidência empírica direta em humanos vivos de que a hipermetilação do promotor do gene GR no hipocampo media/induz cortisol matinal baixo e curvas diurnas achatadas, ou a evidência de metilação hipocampal de GR citada no capítulo provém de estudos pré-clínicos em roedores e de estudo post-mortem em vítimas de suicídio (citações secundárias), sem comprovação causal direta desse mecanismo em crianças/adultos vivos?",
+    "resposta": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho:**\n* **Desenho do capítulo:** O Capítulo 4 de IOM/NRC (2014) não é um estudo empírico primário, mas sim uma revisão narrativa e síntese de consenso da literatura científica sobre as consequências do abuso e da negligência infantil [1-3].\n* **Coleta empírica própria (desenho, espécie/amostra N, variáveis, números exatos e prova causal):** NÃO CONSTA NA FONTE. Os autores do capítulo não mediram nem testaram variáveis biologicamente em amostra própria [3, 4].\n* **Evidência direta em humanos vivos de que a hipermetilação do promotor do gene GR no hipocampo media ou induz cortisol matinal baixo e curvas diurnas achatadas:** NÃO CONSTA NA FONTE.\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão:**\n* **Padrões diurnos de cortisol (curvas achatadas/atenuadas):** A revisão cita estudos observacionais e de intervenção em crianças abusadas, negligenciadas ou institucionalizadas que relatam padrões diurnos de cortisol mais achatados ou atenuados em comparação a crianças de baixo risco (Bernard et al., 2010; Bruce et al., 2000, 2009; Carlson e Earls, 1997; Dozier et al., 2006; Fisher et al., 2007; Gunnar e Vazquez, 2001), sugerindo que isso pode refletir uma regulação negativa (down-regulation) do eixo HPA após hiperativação prévia (Carpenter et al., 2009; Fries et al., 2005) [5]. Tamanho de amostra (\\\\(N\\\\)), valores numéricos exatos de cortisol e testes estatísticos desses estudos: NÃO CONSTA NA FONTE.\n* **Metilação do promotor do gene do receptor de glicocorticoide (GR) no hipocampo em roedores:** O texto cita estudos pré-clínicos experimentais em roedores indicando que a metilação diferencial do promotor do gene do receptor de glicocorticoide no hipocampo esteve associada a diferentes condições de cuidado/criação e foi revertida por mudanças nas condições de cuidado (McGowan et al., 2008; além de referências a McGowan et al., 2011; Meaney e Szyf, 2005; Weaver et al., 2004) [6, 7]. Tamanho de amostra (\\\\(N\\\\)) e números exatos: NÃO CONSTA NA FONTE.\n* **Análises post-mortem em humanos (vítimas de suicídio):** O texto cita análises não experimentais *post-mortem* em humanos (McGowan et al., 2009; Szyf e Bick, 2013), nas quais vítimas adultas de suicídio com histórico de abuso na infância diferiram no mRNA do receptor de glicocorticoide em relação a vítimas adultas de suicídio sem histórico de abuso e a controles [7]. O capítulo ressalta que esses achados são não experimentais e apenas sugerem que a metilação de sítios receptores media a associação entre cuidado precoce e responsividade ao estresse, apontando o campo da epigenética como área para investigação futura sobre mecanismos que alteram a expressão gênica e o comportamento [7, 8]. Tamanho de amostra (\\\\(N\\\\)) e valores numéricos exatos: NÃO CONSTA NA FONTE.\n* **Limitação geral sobre cortisol e desenvolvimento cerebral:** O próprio capítulo afirma explicitamente que ainda não há evidência empírica convincente em humanos de que níveis elevados de cortisol decorrentes de abuso ou negligência persistam tempo suficiente para afetar adversamente o desenvolvimento cerebral, mantendo esses argumentos no plano especulativo [6].\n\n**(C) VEREDITO PADRONIZADO:**\n**Citação secundária** — O Capítulo 4 de IOM/NRC (2014) é uma revisão de literatura que fundamenta a metilação hipocampal do gene GR exclusivamente em citações secundárias de estudos experimentais em roedores e análises não experimentais *post-mortem* em adultos vítimas de suicídio, sem apresentar evidência empírica direta ou causal em humanos vivos de que esse mecanismo induza cortisol matinal baixo ou curvas diurnas achatadas [3, 5, 7, 8].",
+    "raw": {
+      "answer": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho:**\n* **Desenho do capítulo:** O Capítulo 4 de IOM/NRC (2014) não é um estudo empírico primário, mas sim uma revisão narrativa e síntese de consenso da literatura científica sobre as consequências do abuso e da negligência infantil [1-3].\n* **Coleta empírica própria (desenho, espécie/amostra N, variáveis, números exatos e prova causal):** NÃO CONSTA NA FONTE. Os autores do capítulo não mediram nem testaram variáveis biologicamente em amostra própria [3, 4].\n* **Evidência direta em humanos vivos de que a hipermetilação do promotor do gene GR no hipocampo media ou induz cortisol matinal baixo e curvas diurnas achatadas:** NÃO CONSTA NA FONTE.\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão:**\n* **Padrões diurnos de cortisol (curvas achatadas/atenuadas):** A revisão cita estudos observacionais e de intervenção em crianças abusadas, negligenciadas ou institucionalizadas que relatam padrões diurnos de cortisol mais achatados ou atenuados em comparação a crianças de baixo risco (Bernard et al., 2010; Bruce et al., 2000, 2009; Carlson e Earls, 1997; Dozier et al., 2006; Fisher et al., 2007; Gunnar e Vazquez, 2001), sugerindo que isso pode refletir uma regulação negativa (down-regulation) do eixo HPA após hiperativação prévia (Carpenter et al., 2009; Fries et al., 2005) [5]. Tamanho de amostra (\\\\(N\\\\)), valores numéricos exatos de cortisol e testes estatísticos desses estudos: NÃO CONSTA NA FONTE.\n* **Metilação do promotor do gene do receptor de glicocorticoide (GR) no hipocampo em roedores:** O texto cita estudos pré-clínicos experimentais em roedores indicando que a metilação diferencial do promotor do gene do receptor de glicocorticoide no hipocampo esteve associada a diferentes condições de cuidado/criação e foi revertida por mudanças nas condições de cuidado (McGowan et al., 2008; além de referências a McGowan et al., 2011; Meaney e Szyf, 2005; Weaver et al., 2004) [6, 7]. Tamanho de amostra (\\\\(N\\\\)) e números exatos: NÃO CONSTA NA FONTE.\n* **Análises post-mortem em humanos (vítimas de suicídio):** O texto cita análises não experimentais *post-mortem* em humanos (McGowan et al., 2009; Szyf e Bick, 2013), nas quais vítimas adultas de suicídio com histórico de abuso na infância diferiram no mRNA do receptor de glicocorticoide em relação a vítimas adultas de suicídio sem histórico de abuso e a controles [7]. O capítulo ressalta que esses achados são não experimentais e apenas sugerem que a metilação de sítios receptores media a associação entre cuidado precoce e responsividade ao estresse, apontando o campo da epigenética como área para investigação futura sobre mecanismos que alteram a expressão gênica e o comportamento [7, 8]. Tamanho de amostra (\\\\(N\\\\)) e valores numéricos exatos: NÃO CONSTA NA FONTE.\n* **Limitação geral sobre cortisol e desenvolvimento cerebral:** O próprio capítulo afirma explicitamente que ainda não há evidência empírica convincente em humanos de que níveis elevados de cortisol decorrentes de abuso ou negligência persistam tempo suficiente para afetar adversamente o desenvolvimento cerebral, mantendo esses argumentos no plano especulativo [6].\n\n**(C) VEREDITO PADRONIZADO:**\n**Citação secundária** — O Capítulo 4 de IOM/NRC (2014) é uma revisão de literatura que fundamenta a metilação hipocampal do gene GR exclusivamente em citações secundárias de estudos experimentais em roedores e análises não experimentais *post-mortem* em adultos vítimas de suicídio, sem apresentar evidência empírica direta ou causal em humanos vivos de que esse mecanismo induza cortisol matinal baixo ou curvas diurnas achatadas [3, 5, 7, 8].",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nO Capítulo 4 de IOM/NRC (2014) apresenta evidência empírica direta em humanos vivos de que a hipermetilação do promotor do gene GR no hipocampo media/induz cortisol matinal baixo e curvas diurnas achatadas, ou a evidência de metilação hipocampal de GR citada no capítulo provém de estudos pré-clínicos em roedores e de estudo post-mortem em vítimas de suicídio (citações secundárias), sem comprovação causal direta desse mecanismo em crianças/adultos vivos?",
+      "conversation_id": "b82b16fc-fc69-48ac-98db-22c41a1f9326",
+      "sources_used": [
+        "3c224d23-edb3-4ca2-ab1e-b6392154369b"
+      ],
+      "citations": {
+        "1": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+        "2": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+        "3": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+        "4": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+        "5": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+        "6": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+        "7": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+        "8": "3c224d23-edb3-4ca2-ab1e-b6392154369b"
+      },
+      "references": [
+        {
+          "source_id": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+          "citation_number": 1,
+          "chunk_id": "d58e4aa1-1434-4df9-beeb-34da6aaf5aff",
+          "cited_text": "Read \"New Directions in Child Abuse and Neglect Research\" at NAP.edu Dropdown items My Academies Login Personal Library Account settings Logout New Directions in Child Abuse and Neglect Research (2014) Chapter: 4 Consequences of Child Abuse and Neglect Get this book Visit NAP.edu/10766 to get more information about this book, to buy it in print, or to download it as a free PDF. << Previous Chapter: 3 Causality Page 111 Share Cite Bookmark Suggested Citation: \"4 Consequences of Child Abuse and Neglect.\" Institute of Medicine and National Research Council. 2014. New Directions in Child Abuse and Neglect Research . Washington, DC: The National Academies Press. doi: 10.17226/18331."
+        },
+        {
+          "source_id": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+          "citation_number": 2,
+          "chunk_id": "ecfe5952-a74b-4b51-b509-12eb7e827c5e",
+          "cited_text": "This chapter begins by exploring background topics that are important to an understanding of research on the consequences of child abuse and Page 112 Share Cite Bookmark Suggested Citation: \"4 Consequences of Child Abuse and Neglect.\" Institute of Medicine and National Research Council. 2014. New Directions in Child Abuse and Neglect Research . Washington, DC: The National Academies Press. doi: 10.17226/18331. Save Cancel neglect, including an ecological framework and methodological attributes of studies in this field. Next is a review of the research surrounding specific outcomes across the neurobiological, cognitive, psychosocial, behavioral, and health domains, many of which can be seen in childhood, adolescence, and adulthood. The chapter then examines outcomes that are specific to adolescence and adulthood, reviews factors that contribute to individual differences in outcomes, and considers the economic burden of child abuse and neglect. The final section presents conclusions."
+        },
+        {
+          "source_id": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+          "citation_number": 3,
+          "chunk_id": "fa835fbb-84ca-4587-9bd7-229f6038fe53",
+          "cited_text": "The federal government has supported an effort, launched since the 1993 NRC report was issued—the National Survey of Child and Adolescent Well-Being (NSCAW)—to expand understanding of the consequences of child abuse and neglect. This study includes use of multiple data sources and record reviews, as well as interviews with children and youth who have experienced child abuse and neglect, their caretakers, and child welfare workers. Several of its findings are discussed in Chapter 5 . This chapter contains an extensive review of the more recent biologically based studies of child abuse and neglect because of the important advances that have been made in this area. To the extent possible, the"
+        },
+        {
+          "source_id": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+          "citation_number": 4,
+          "chunk_id": "7f2191e7-8132-4612-b9e1-2e1a11de544b",
+          "cited_text": "Page 118 Share Cite Bookmark Suggested Citation: \"4 Consequences of Child Abuse and Neglect.\" Institute of Medicine and National Research Council. 2014. New Directions in Child Abuse and Neglect Research . Washington, DC: The National Academies Press. doi: 10.17226/18331. Save Cancel of adequate input (as in the case of neglect) or the presence of threatening input (as in the case of abuse), either of which can compromise development. The following sections present a review of evidence with respect to key neurobiological systems that are altered as a result of abuse and neglect early in life: the hypothalamic-pituitary-adrenal (HPA) axis of the stress response system; the amygdala, involved in emotion processing and emotion regulation; the hippocampus, involved in learning and memory; the corpus callosum, involved in integrating functions between hemispheres; and the prefrontal cortex, involved in higher-order cognitive functions. The discussion begins, however, with a brief overview of brain development."
+        },
+        {
+          "source_id": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+          "citation_number": 5,
+          "chunk_id": "09d90476-828e-4f5e-840f-0010210c2e26",
+          "cited_text": "The HPA axis is highly sensitive to the effects of early experiences. Diurnal effects typically have been examined as wake-up values and bedtime values because those time points allow assessments of change from nearly the highest reliable waking time point (with 30 minutes post wake-up being the highest) to the lowest waking time point. Daytime values are affected by a number of factors, such as exercise, naps, and travel to work (Larson et al., 1991; Watamura et al., 2002). The most consistent findings involve flatter, more blunted patterns of diurnal regulation among abused or neglected children relative to low-risk children (Bernard et al., 2010; Bruce et al., 2009; Dozier et al., 2006; Fisher et al., 2007; Gunnar and Vazquez, 2001). Similar flattened diurnal rhythms have been found in institutionalized children (Bruce et al., 2000; Carlson and Earls, 1997). Flattened diurnal cortisol patterns may reflect down-regulation of HPA axis activity following earlier hyperactivation (Carpenter et al., 2009; Fries et al., 2005)."
+        },
+        {
+          "source_id": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+          "citation_number": 6,
+          "chunk_id": "bb07c348-a011-4387-b6f4-8786dc560790",
+          "cited_text": "There is as yet no compelling empirical evidence among humans that high levels of cortisol result from abuse or neglect and persist long enough to affect brain development adversely, leaving these arguments speculative. Nonetheless, the evidence is compelling that the HPA axis is perturbed in many cases, and perturbations are associated with a range of health and mental health problems (McEwen, 1998; Yehuda et al., 2002). Studies (e.g., McGowan et al., 2008, 2009, 2011; Meaney and Szyf, Page 123 Share Cite Bookmark"
+        },
+        {
+          "source_id": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+          "citation_number": 7,
+          "chunk_id": "1b3d78cb-14b2-4914-b912-f0c29d634bb0",
+          "cited_text": "Suggested Citation: \"4 Consequences of Child Abuse and Neglect.\" Institute of Medicine and National Research Council. 2014. New Directions in Child Abuse and Neglect Research . Washington, DC: The National Academies Press. doi: 10.17226/18331. Save Cancel 2005; Weaver et al., 2004) have found that the effects of abuse on the stress response are mediated by epigenetic programming of glucocorticoid receptor expression. Differential methylation of the glucocorticoid receptor gene promoter in the hippocampus was found to be associated with different rearing conditions in rodents, and was reversed by changes in caregiving conditions (McGowan et al., 2008). Paralleling these findings among rodents are nonexperimental findings among humans examined in postmortem analyses (McGowan et al., 2009; Szyf and Bick, 2013). Adult suicide victims who had experienced abuse as children differed in glucocorticoid receptor mRNA from adult suicide victims who had not experienced abuse as children and from controls. These findings are consistent with the experimental rodent findings, and suggest that methylation of receptor sites mediates the association between early care and stress responsiveness."
+        },
+        {
+          "source_id": "3c224d23-edb3-4ca2-ab1e-b6392154369b",
+          "citation_number": 8,
+          "chunk_id": "3f6f1847-da86-4336-90e1-2a6fc5ea1814",
+          "cited_text": "Finding: Across human and nonhuman primate studies, perturbations to the HPA system often are seen to be associated with child abuse and neglect. The findings are complex, moderated by a number of factors and seen at some ages and not others. Further, the perturbations sometimes are reflected in atypically high production of cortisol across either basal or reactive contexts and sometimes in atypically low production. Recent work in epigenetics suggests that this may well be an area of future inquiry into the mechanisms whereby abuse or neglect alters gene expression and, in turn, behavior."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "10",
+    "autor": "Tofoli et al. (2011)",
+    "uuid": "386f26a3-ca65-45f6-8bb4-efad2ba30a37",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório afirma na Seção 4.2 (sem ressalva de espécie) que a neurotransmissão serotoninérgica (5-HT) no hipocampo é prejudicada pela elevação crônica de glicocorticoides e pelo isolamento social (10).",
+    "titulo_manifesto": "SciELO Brasil - Early life stress, HPA axis, and depression Early life stress, HPA axis, and depression",
+    "pergunta": "A afirmação de que a neurotransmissão de serotonina (5-HT) no hipocampo é prejudicada por elevação crônica de glicocorticoides e isolamento social consta em Tofoli et al. (2011) como achado em humanos, como citação secundária de estudos pré-clínicos/modelos animais (roedores), ou não consta na fonte?",
+    "resposta": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n* **Desenho:** Revisão de literatura sobre a relação entre estresse precoce, funcionamento do eixo hipotálamo-pituitária-adrenal (HPA) e depressão, sem coleta de dados empíricos originais pelos autores [1-3].\n* **Espécie/amostra (N):** NÃO CONSTA NA FONTE [1-3].\n* **Variáveis medidas/testadas pelos autores:** NÃO CONSTA NA FONTE [1-3].\n* **Números exatos e direção dos efeitos (significativos vs. não significativos):** NÃO CONSTA NA FONTE [1-3].\n* **Prova causal vs. associação/correlação:** NÃO CONSTA NA FONTE como dado empírico próprio, pois o artigo apenas sintetiza achados e hipóteses da literatura prévia [1-3].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n* Na seção de revisão sobre depressão, os autores citam secundariamente que estudos em animais e humanos sugerem que o estresse nas fases iniciais do desenvolvimento pode induzir alterações persistentes na capacidade do eixo HPA de responder ao estresse na vida adulta, aumentando a suscetibilidade à depressão (Glover & O'Connor, 2002) [4].\n* No mesmo parágrafo, citando secundariamente múltiplas linhas de pesquisa (Holsboer, 2000; Joca et al., 2003; Juruena et al., 2004; Figura 2), o texto afirma que uma falha nesse sistema causada por fatores como estresse excessivo, altos níveis de glicocorticoides, isolamento social e sintomas depressivos resulta em dificuldade de adaptação ao estresse e pode predispor à depressão ao prejudicar a neurotransmissão serotoninérgica hipocampal [4].\n* Não consta no texto o uso da sigla \"5-HT\", não consta a qualificação explícita de \"elevação crônica\" nessa passagem específica (apenas \"high glucocorticoid levels\") e não consta a especificação de que essa afirmação provenha de estudos em humanos ou de modelos animais/roedores [4].\n\n**(C) VEREDITO PADRONIZADO**\n**Citação secundária** — Tofoli et al. (2011) não testam essa relação empiricamente, apresentando o prejuízo da neurotransmissão serotoninérgica hipocampal associado a altos níveis de glicocorticoides e isolamento social apenas como citação secundária de outros autores (Holsboer, 2000; Joca et al., 2003; Juruena et al., 2004), sem especificar no texto se o dado provém de humanos ou de modelos roedores e sem empregar os termos \"5-HT\" ou \"elevação crônica\" [4].",
+    "raw": {
+      "answer": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n* **Desenho:** Revisão de literatura sobre a relação entre estresse precoce, funcionamento do eixo hipotálamo-pituitária-adrenal (HPA) e depressão, sem coleta de dados empíricos originais pelos autores [1-3].\n* **Espécie/amostra (N):** NÃO CONSTA NA FONTE [1-3].\n* **Variáveis medidas/testadas pelos autores:** NÃO CONSTA NA FONTE [1-3].\n* **Números exatos e direção dos efeitos (significativos vs. não significativos):** NÃO CONSTA NA FONTE [1-3].\n* **Prova causal vs. associação/correlação:** NÃO CONSTA NA FONTE como dado empírico próprio, pois o artigo apenas sintetiza achados e hipóteses da literatura prévia [1-3].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n* Na seção de revisão sobre depressão, os autores citam secundariamente que estudos em animais e humanos sugerem que o estresse nas fases iniciais do desenvolvimento pode induzir alterações persistentes na capacidade do eixo HPA de responder ao estresse na vida adulta, aumentando a suscetibilidade à depressão (Glover & O'Connor, 2002) [4].\n* No mesmo parágrafo, citando secundariamente múltiplas linhas de pesquisa (Holsboer, 2000; Joca et al., 2003; Juruena et al., 2004; Figura 2), o texto afirma que uma falha nesse sistema causada por fatores como estresse excessivo, altos níveis de glicocorticoides, isolamento social e sintomas depressivos resulta em dificuldade de adaptação ao estresse e pode predispor à depressão ao prejudicar a neurotransmissão serotoninérgica hipocampal [4].\n* Não consta no texto o uso da sigla \"5-HT\", não consta a qualificação explícita de \"elevação crônica\" nessa passagem específica (apenas \"high glucocorticoid levels\") e não consta a especificação de que essa afirmação provenha de estudos em humanos ou de modelos animais/roedores [4].\n\n**(C) VEREDITO PADRONIZADO**\n**Citação secundária** — Tofoli et al. (2011) não testam essa relação empiricamente, apresentando o prejuízo da neurotransmissão serotoninérgica hipocampal associado a altos níveis de glicocorticoides e isolamento social apenas como citação secundária de outros autores (Holsboer, 2000; Joca et al., 2003; Juruena et al., 2004), sem especificar no texto se o dado provém de humanos ou de modelos roedores e sem empregar os termos \"5-HT\" ou \"elevação crônica\" [4].",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nA afirmação de que a neurotransmissão de serotonina (5-HT) no hipocampo é prejudicada por elevação crônica de glicocorticoides e isolamento social consta em Tofoli et al. (2011) como achado em humanos, como citação secundária de estudos pré-clínicos/modelos animais (roedores), ou não consta na fonte?",
+      "conversation_id": "1b459e43-f9bd-48aa-8a1f-b8a0f4c81c8b",
+      "sources_used": [
+        "386f26a3-ca65-45f6-8bb4-efad2ba30a37"
+      ],
+      "citations": {
+        "1": "386f26a3-ca65-45f6-8bb4-efad2ba30a37",
+        "2": "386f26a3-ca65-45f6-8bb4-efad2ba30a37",
+        "3": "386f26a3-ca65-45f6-8bb4-efad2ba30a37",
+        "4": "386f26a3-ca65-45f6-8bb4-efad2ba30a37"
+      },
+      "references": [
+        {
+          "source_id": "386f26a3-ca65-45f6-8bb4-efad2ba30a37",
+          "citation_number": 1,
+          "chunk_id": "2a4ee0ef-de11-4313-8942-eb354ffec45a",
+          "cited_text": "Abstract Text References Publication Dates Abstract Considerable evidence from various studies suggests a preeminent role for early adverse experiences in the development of psychopathology, especially depression. The most recent studies reviewed herein suggest that early life stressors are associated with an increased risk for mood disorders in adulthood. This review examines the emerging literature on the relationship between stress, hypothalamic-pituitary-adrenal (HPA) axis function, and depression and the role of early life stress as an important risk factor for HPA axis dysregulation. The most consistent findings in the literature show increased activity of the HPA axis in depression associated with hypercortisolemia and reduced inhibitory feedback. Moreover, HPA axis changes appear to be state-dependent, tending to improve upon resolution of the depressive syndrome. Interestingly, persistent HPA hyperactivity has been associated with higher rates of relapse. These studies suggest that an evaluation of the HPA axis during antidepressant treatment may help identify patients who are at a higher risk for relapse. These findings suggest that this dysregulation of the HPA axis is partially attributable to an imbalance between glucocorticoid and mineralocorticoid receptors. Evidence has consistently demonstrated that glucocorticoid receptor function is impaired in major depression, but few studies have assessed the activity of mineralocorticoid receptors in depression. Thus, more studies are needed to elucidate this issue."
+        },
+        {
+          "source_id": "386f26a3-ca65-45f6-8bb4-efad2ba30a37",
+          "citation_number": 2,
+          "chunk_id": "6d1ed3ef-d62e-4745-b362-90af922b8919",
+          "cited_text": "early life stress; childhood trauma; depression; treatment-resistant depression; hypothalamic-pituitary-adrenal axis Early life stress, HPA axis, and depression Sandra Marcia de Carvalho Tofoli; Cristiane Von Werne Baes; Camila Maria Severi Martins; Mario Juruena Universidade de São Paulo, Ribeirão Preto, SP, Brazil Correspondence: ABSTRACT Considerable evidence from various studies suggests a preeminent role for early adverse experiences in the development of psychopathology, especially depression. The most recent studies reviewed herein suggest that early life stressors are associated with an increased risk for mood disorders in adulthood. This review examines the emerging literature on the relationship between stress, hypothalamic-pituitary-adrenal (HPA) axis function, and depression and the role of early life stress as an important risk factor for HPA axis dysregulation. The most consistent findings in the literature show increased activity of the HPA axis in depression associated with hypercortisolemia and reduced inhibitory feedback. Moreover, HPA axis changes appear to be state-dependent, tending to improve upon resolution of the depressive syndrome. Interestingly, persistent HPA hyperactivity has been associated with higher rates of relapse. These studies suggest that an evaluation of the HPA axis during antidepressant treatment may help identify patients who are at a higher risk for relapse. These findings suggest that this dysregulation of the HPA axis is partially attributable to an imbalance between glucocorticoid and mineralocorticoid receptors. Evidence has consistently demonstrated that glucocorticoid receptor function is impaired in major depression, but few studies have assessed the activity of mineralocorticoid receptors in depression. Thus, more studies are needed to elucidate this issue."
+        },
+        {
+          "source_id": "386f26a3-ca65-45f6-8bb4-efad2ba30a37",
+          "citation_number": 3,
+          "chunk_id": "2052d876-45e4-45ee-ab73-0bd3dcd74fa6",
+          "cited_text": "The more recent studies reviewed in the present paper suggest that early life stressors are associated with an increased risk for mood disorders in adulthood. This review examined the emerging literature concerning the relationship between stress, HPA axis function, and depression and early life stress as an important risk factor for HPA axis dysregulation. The most consistent findings in the literature show increased activity of the HPA axis in depression associated with hypercortisolemia and reduced inhibitory feedback. These findings suggest that this dysregulation of the HPA axis is partially attributable to an imbalance between GRs and MRs. Evidence has consistently demonstrated that GR function is impaired in major depression, resulting in reduced GR-mediated negative feedback on the HPA axis, but few studies have assessed the activity of MRs in depression. Thus, although a few studies suggested that MR activity remains intact or is possibly oversensitive to compensate for reduced GR function in depressed patients, more studies are needed to elucidate this issue (Young, Lopez, Murphy-Weinberg, Watson, & Akil, 2003; Juruena et al., 2009, 2010; Pariante et al., 2001; Pariante, 2006)."
+        },
+        {
+          "source_id": "386f26a3-ca65-45f6-8bb4-efad2ba30a37",
+          "citation_number": 4,
+          "chunk_id": "6545ecc0-710d-48c9-a285-cd5bf5bc6b04",
+          "cited_text": "Studies conducted in both animals and humans suggest that stress experienced during the early phases of development can induce persistent changes in the ability of the HPA axis to respond to stress in adulthood, increasing the susceptibility to depression (Glover & O'Connor, 2002). Evidence suggests that neurochemical and molecular changes induced by stressful situations and depression trigger changes in the HPA axis. Findings derived from multiple lines of research have provided evidence that during depression, dysfunction of limbic structures, including the hypothalamus and hippocampus, results in hypersecretion of corticotropin-releasing factor (CRF), dehydroepiandrosterone, and vasopressin, which in turn determines HPA activation. A flaw in this system caused by factors such as excessive stress, high glucocorticoid levels, social isolation, and depressive symptoms results in difficulty adapting to stress and can predispose the individual to depression by impairing hippocampal serotonergic neurotransmission (Holsboer, 2000; Joca et al., 2003; Juruena et al., 2004; Figure 2 )."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "12",
+    "autor": "Szeifert, Oláh & Gonda (2025)",
+    "uuid": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "categoria_risco": "causalidade_simples",
+    "afirmacao_relatorio": "O relatório afirma na Seção 6.4 que o apego seguro amortece o risco suicida, mediando 16,5% da relação entre trauma e suicidabilidade (12), e cita (12) na Seção 3.1 para afirmar que tensão aversiva elevada e evitação/entorpecimento medeiam autolesão não suicida e tentativas de suicídio.",
+    "titulo_manifesto": "The mediating role of adult attachment styles between early traumas and suicidal behaviour - PMC",
+    "pergunta": "1) O estudo de Szeifert et al. (2025) reporta empiricamente que o apego seguro media 16,5% da relação entre trauma e comportamento suicida, e qual é o desenho do estudo (transversal vs. longitudinal) para sustentar linguagem causal de amortecimento/mediação? 2) O artigo mediu ou testou 'tensão aversiva' (aversive tension) e 'evitação/entorpecimento' (avoidance/numbing) como mediadores de autolesão não suicida ou tentativas de suicídio, ou apenas estilos de apego adulto (seguro, ansioso, evitativo)?",
+    "resposta": "### Pergunta 1: Mediação de 16,5% pelo apego seguro, desenho do estudo e linguagem causal\n\n**(A) O que os autores mediram e testaram empiricamente**\n* **Desenho e prova causal:** Estudo observacional **transversal** (*cross-sectional*) [1, 2]. Não há prova causal, apenas **associações estatísticas e modelagem preditiva/de mediação** sobre dados transversais; os próprios autores reconhecem que o desenho transversal limita interpretações causais [1-3].\n* **Amostra (humanos):** *N* = 357 adultos (18–85 anos; média = 37,02, DP = 12,86; 33,6% homens e 66,4% mulheres), compostos por 300 participantes clínicos (146 com histórico de tentativa de suicídio e 154 sem histórico) e 57 controles não clínicos (total de 211 sem comportamento suicida) [1, 4, 5].\n* **Variáveis e instrumentos:** Traumas precoces via *Childhood Trauma Questionnaire* (CTQ; escore total e 5 subescalas) [6]; estilos de apego adulto via *Adult Attachment Scale* (AAS; estilos seguro, evitativo e ansioso-ambivalente) [7-9]; histórico de tentativa de suicídio via autorrelato e entrevista clínica estruturada [4]. Modelos ajustados para gênero, idade, local de residência, escolaridade, estado civil e status financeiro subjetivo [3].\n* **Efeitos significativos na mediação (Hayes Process Macro v.4.0) [10, 11]:**\n  * Efeito total do escore total do CTQ sobre comportamento suicida: \\\\(\\beta_c = 0,0194\\\\) (*p* < 0,05; associação positiva) [11].\n  * Efeito direto após inclusão do apego seguro como mediador: \\\\(\\beta_{c'} = 0,016\\\\) (*p* < 0,05) [11].\n  * Efeito indireto via apego seguro: \\\\(\\beta_a \\times \\beta_b = 0,0032\\\\) (*p* < 0,05), com proporção de mediação (**Pm = 16,5%** / 0,165) e ajuste do modelo de pseudo-\\\\(R^2 = 0,157\\\\) (\\\\(\\chi^2(8) = 40,266\\\\), *p* < 0,05) [1, 11, 12].\n* **Outros efeitos significativos vs. não significativos (modelos ajustados):**\n  * *CTQ \\\\(\\rightarrow\\\\) Comportamento suicida (Tabela 4):* significativos para CTQ total (OR = 1,021, *p* = 0,006), abuso emocional (OR = 1,064, *p* = 0,004) e negligência emocional (OR = 1,064, *p* = 0,007); **não significativos** para abuso físico (OR = 1,104, *p* = 0,159), negligência física (OR = 1,063, *p* = 0,103) e abuso sexual (OR = 1,060, *p* = 0,112) [13, 14].\n  * *Apego \\\\(\\rightarrow\\\\) Comportamento suicida (Tabela 5):* **significativo** apenas para apego seguro (OR = −0,091, *p* = 0,004; associação negativa); **não significativos** para apego evitativo (OR = 0,028, *p* = 0,233) e ansioso-ambivalente (OR = 0,040, *p* = 0,059) [11, 15].\n  * *CTQ \\\\(\\rightarrow\\\\) Apego seguro (Tabela 3):* associações negativas significativas com CTQ total (B = −0,039, *p* = 0,004), abuso emocional (B = −0,101, *p* = 0,011), negligência emocional (B = −0,119, *p* = 0,003) e abuso sexual (B = −0,163, *p* = 0,017); **não significativas** para abuso físico (B = −0,068, *p* = 0,898) e negligência física (B = −0,099, *p* = 0,149) [9, 16].\n\n**(B) Citação secundária de outros autores**\n* A caracterização do apego seguro como fator protetor, promotor de resiliência e \"amortecedor psicológico\" (*psychological buffer*) diante da adversidade apoia-se em literatura prévia citada na introdução e na discussão (como Sroufe, 2005; Yang & Oka, 2022; Venta & Sharp, 2014; Taylor et al., 2015) [12, 17, 18].\n\n**(C) VEREDITO PADRONIZADO**\n* **Veredito:** `Parcial`\n* **Justificativa:** O estudo reporta empiricamente a proporção de mediação de 16,5% do apego seguro na relação entre trauma precoce e comportamento suicida [1, 11], mas o desenho transversal impede qualquer inferência causal de amortecimento ou mediação [2].\n\n---\n\n### Pergunta 2: Medição/teste de \"tensão aversiva\" e \"evitação/entorpecimento\" em autolesão não suicida ou tentativas de suicídio\n\n**(A) O que os autores mediram e testaram empiricamente**\n* **\"Tensão aversiva\" (*aversive tension*):** NÃO CONSTA NA FONTE.\n* **\"Evitação/entorpecimento\" (*avoidance/numbing*):** \"Entorpecimento\" (*numbing*) NÃO CONSTA NA FONTE. Os autores mediram exclusivamente **estilos de apego adulto** pela escala AAS (apego seguro, evitativo e ansioso-ambivalente) [7-9], além de não avaliarem sintomas de TEPT ou TEPT complexo [2].\n* **Autolesão não suicida:** Não foi medida nem testada como desfecho; casos classificados como comportamento parassuicida (autolesão não suicida ou gestos sem intenção de morrer) foram **explicitamente excluídos** da amostra [4].\n* **Resultados empíricos para estilos de apego:** Apenas o apego seguro foi apresentado como mediador estatisticamente significativo entre CTQ total e tentativas de suicídio (Pm = 16,5%, *p* < 0,05) [11]; na regressão logística ajustada, o apego evitativo (OR = 0,028, *p* = 0,233) e o ansioso-ambivalente (OR = 0,040, *p* = 0,059) não alcançaram significância estatística como preditores de comportamento suicida [11, 15].\n\n**(B) Citação secundária de outros autores**\n* Na introdução e na discussão, os autores citam literatura prévia ao mencionar que indivíduos com apego evitativo tendem a suprimir ou evitar expressar emoções (*emotional suppression*) [1, 12, 18], que a fragilidade emocional pode favorecer comportamentos de autolesão (*self-harm*) [12], e referenciam estudos sobre autolesão não suicida apenas na lista de referências (Cheng et al., 2023; Liu et al., 2020) [19, 20].\n\n**(C) VEREDITO PADRONIZADO**\n* **Veredito:** `Não consta`\n* **Justificativa:** O artigo não mediu nem testou tensão aversiva ou evitação/entorpecimento e excluiu explicitamente a autolesão não suicida da amostra, avaliando apenas estilos de apego adulto (seguro, evitativo e ansioso-ambivalente) em relação a tentativas de suicídio [4, 7, 8].",
+    "raw": {
+      "answer": "### Pergunta 1: Mediação de 16,5% pelo apego seguro, desenho do estudo e linguagem causal\n\n**(A) O que os autores mediram e testaram empiricamente**\n* **Desenho e prova causal:** Estudo observacional **transversal** (*cross-sectional*) [1, 2]. Não há prova causal, apenas **associações estatísticas e modelagem preditiva/de mediação** sobre dados transversais; os próprios autores reconhecem que o desenho transversal limita interpretações causais [1-3].\n* **Amostra (humanos):** *N* = 357 adultos (18–85 anos; média = 37,02, DP = 12,86; 33,6% homens e 66,4% mulheres), compostos por 300 participantes clínicos (146 com histórico de tentativa de suicídio e 154 sem histórico) e 57 controles não clínicos (total de 211 sem comportamento suicida) [1, 4, 5].\n* **Variáveis e instrumentos:** Traumas precoces via *Childhood Trauma Questionnaire* (CTQ; escore total e 5 subescalas) [6]; estilos de apego adulto via *Adult Attachment Scale* (AAS; estilos seguro, evitativo e ansioso-ambivalente) [7-9]; histórico de tentativa de suicídio via autorrelato e entrevista clínica estruturada [4]. Modelos ajustados para gênero, idade, local de residência, escolaridade, estado civil e status financeiro subjetivo [3].\n* **Efeitos significativos na mediação (Hayes Process Macro v.4.0) [10, 11]:**\n  * Efeito total do escore total do CTQ sobre comportamento suicida: \\\\(\\beta_c = 0,0194\\\\) (*p* < 0,05; associação positiva) [11].\n  * Efeito direto após inclusão do apego seguro como mediador: \\\\(\\beta_{c'} = 0,016\\\\) (*p* < 0,05) [11].\n  * Efeito indireto via apego seguro: \\\\(\\beta_a \\times \\beta_b = 0,0032\\\\) (*p* < 0,05), com proporção de mediação (**Pm = 16,5%** / 0,165) e ajuste do modelo de pseudo-\\\\(R^2 = 0,157\\\\) (\\\\(\\chi^2(8) = 40,266\\\\), *p* < 0,05) [1, 11, 12].\n* **Outros efeitos significativos vs. não significativos (modelos ajustados):**\n  * *CTQ \\\\(\\rightarrow\\\\) Comportamento suicida (Tabela 4):* significativos para CTQ total (OR = 1,021, *p* = 0,006), abuso emocional (OR = 1,064, *p* = 0,004) e negligência emocional (OR = 1,064, *p* = 0,007); **não significativos** para abuso físico (OR = 1,104, *p* = 0,159), negligência física (OR = 1,063, *p* = 0,103) e abuso sexual (OR = 1,060, *p* = 0,112) [13, 14].\n  * *Apego \\\\(\\rightarrow\\\\) Comportamento suicida (Tabela 5):* **significativo** apenas para apego seguro (OR = −0,091, *p* = 0,004; associação negativa); **não significativos** para apego evitativo (OR = 0,028, *p* = 0,233) e ansioso-ambivalente (OR = 0,040, *p* = 0,059) [11, 15].\n  * *CTQ \\\\(\\rightarrow\\\\) Apego seguro (Tabela 3):* associações negativas significativas com CTQ total (B = −0,039, *p* = 0,004), abuso emocional (B = −0,101, *p* = 0,011), negligência emocional (B = −0,119, *p* = 0,003) e abuso sexual (B = −0,163, *p* = 0,017); **não significativas** para abuso físico (B = −0,068, *p* = 0,898) e negligência física (B = −0,099, *p* = 0,149) [9, 16].\n\n**(B) Citação secundária de outros autores**\n* A caracterização do apego seguro como fator protetor, promotor de resiliência e \"amortecedor psicológico\" (*psychological buffer*) diante da adversidade apoia-se em literatura prévia citada na introdução e na discussão (como Sroufe, 2005; Yang & Oka, 2022; Venta & Sharp, 2014; Taylor et al., 2015) [12, 17, 18].\n\n**(C) VEREDITO PADRONIZADO**\n* **Veredito:** `Parcial`\n* **Justificativa:** O estudo reporta empiricamente a proporção de mediação de 16,5% do apego seguro na relação entre trauma precoce e comportamento suicida [1, 11], mas o desenho transversal impede qualquer inferência causal de amortecimento ou mediação [2].\n\n---\n\n### Pergunta 2: Medição/teste de \"tensão aversiva\" e \"evitação/entorpecimento\" em autolesão não suicida ou tentativas de suicídio\n\n**(A) O que os autores mediram e testaram empiricamente**\n* **\"Tensão aversiva\" (*aversive tension*):** NÃO CONSTA NA FONTE.\n* **\"Evitação/entorpecimento\" (*avoidance/numbing*):** \"Entorpecimento\" (*numbing*) NÃO CONSTA NA FONTE. Os autores mediram exclusivamente **estilos de apego adulto** pela escala AAS (apego seguro, evitativo e ansioso-ambivalente) [7-9], além de não avaliarem sintomas de TEPT ou TEPT complexo [2].\n* **Autolesão não suicida:** Não foi medida nem testada como desfecho; casos classificados como comportamento parassuicida (autolesão não suicida ou gestos sem intenção de morrer) foram **explicitamente excluídos** da amostra [4].\n* **Resultados empíricos para estilos de apego:** Apenas o apego seguro foi apresentado como mediador estatisticamente significativo entre CTQ total e tentativas de suicídio (Pm = 16,5%, *p* < 0,05) [11]; na regressão logística ajustada, o apego evitativo (OR = 0,028, *p* = 0,233) e o ansioso-ambivalente (OR = 0,040, *p* = 0,059) não alcançaram significância estatística como preditores de comportamento suicida [11, 15].\n\n**(B) Citação secundária de outros autores**\n* Na introdução e na discussão, os autores citam literatura prévia ao mencionar que indivíduos com apego evitativo tendem a suprimir ou evitar expressar emoções (*emotional suppression*) [1, 12, 18], que a fragilidade emocional pode favorecer comportamentos de autolesão (*self-harm*) [12], e referenciam estudos sobre autolesão não suicida apenas na lista de referências (Cheng et al., 2023; Liu et al., 2020) [19, 20].\n\n**(C) VEREDITO PADRONIZADO**\n* **Veredito:** `Não consta`\n* **Justificativa:** O artigo não mediu nem testou tensão aversiva ou evitação/entorpecimento e excluiu explicitamente a autolesão não suicida da amostra, avaliando apenas estilos de apego adulto (seguro, evitativo e ansioso-ambivalente) em relação a tentativas de suicídio [4, 7, 8].",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\n1) O estudo de Szeifert et al. (2025) reporta empiricamente que o apego seguro media 16,5% da relação entre trauma e comportamento suicida, e qual é o desenho do estudo (transversal vs. longitudinal) para sustentar linguagem causal de amortecimento/mediação? 2) O artigo mediu ou testou 'tensão aversiva' (aversive tension) e 'evitação/entorpecimento' (avoidance/numbing) como mediadores de autolesão não suicida ou tentativas de suicídio, ou apenas estilos de apego adulto (seguro, ansioso, evitativo)?",
+      "conversation_id": "7fbc6178-70d3-4c45-8018-fb1cbb23b2d8",
+      "sources_used": [
+        "2a09fa6e-4401-45af-a6c4-22a8e5a6a793"
+      ],
+      "citations": {
+        "1": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "2": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "3": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "4": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "5": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "6": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "7": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "8": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "9": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "10": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "11": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "12": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "13": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "14": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "15": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "16": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "17": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "18": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "19": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+        "20": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793"
+      },
+      "references": [
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 1,
+          "chunk_id": "db3dab1e-d160-4ced-9044-b8348d506f45",
+          "cited_text": "Our Hungarian cross-sectional study highlights the crucial mediating role that adult attachment styles play in the relationship between early traumas and suicidal behaviour, shaping how individuals process and respond to traumatic experiences. Early traumas, such as abuse or neglect, often disrupt the development of secure attachment, leading to insecure styles in adulthood—such as anxious or avoidant attachment. These insecure attachment styles influence emotional regulation, interpersonal relationships, and coping mechanisms, thereby exacerbating feelings of isolation and despair. For instance, anxious attachment can intensify fear of abandonment and hypersensitivity to rejection, increasing emotional instability and suicidal ideation. Conversely, avoidant attachment may lead to emotional suppression and reluctance to seek support, amplifying feelings of hopelessness. Psychopathological symptoms resulting from early trauma—such as depression and PTSD—are often filtered through these attachment patterns, shaping how distress is experienced and managed. In our research, we analysed the role of adult attachment styles and early traumas in suicidal behaviour. We also examined the mediating effect of attachment style in the relationship between early traumas and suicidal behaviour. A total of 357 subjects between the ages of 18 and 85 (mean = 37.02, SD = 12.86) were included in the analysis; 33.6% were male and 66.4% female. The sample consisted of 146 individuals with a history of suicide, 154 clinical participants without a history of suicide, and 57 from a non-clinical population. The adult attachment scale (AAS) and the childhood trauma questionnaire (CTQ) were used as assessment tools. To model the relationships between variables, logistic regression, generalized linear models, and mediation analyses were conducted. All models were adjusted for basic demographic variables. Our results showed that the severity of emotional abuse (adjusted OR 1.064, p = 0.004), emotional neglect (adjusted OR 1.064, p = 0.007), and overall traumatization measured by the CTQ (adjusted OR 1.021, p = 0.006) significantly predicted a higher risk of suicidal behaviour. In contrast, higher levels of secure attachment style predicted a lower risk of suicide attempt (adjusted OR −0.091, p = 0.004). Additionally, secure attachment style significantly mediated part of the total effect of early traumatization severity on suicidal behaviour (indirect effect = 0.0032, p < 0.05; Pm = 16.5%). We also examined the relationship between early traumas and attachment style and found multiple significant associations. For avoidant attachment, significant associations were observed with the total traumatization score (B = 0.086, p < 0.001) and specific adversities, including emotional abuse, emotional neglect, and physical neglect (B = 0.244–0.319, all p < 0.001). Anxious-ambivalent attachment was associated with the total CTQ score (B = 0.088, p < 0.001), as well as emotional abuse (B = 0.298, p < 0.001), emotional neglect (B = 0.254, p < 0.001), physical abuse (B = 0.248, p < 0.001), and physical neglect (B = 0.261, p = 0.010). A lower level of secure attachment was linked to the overall traumatization score (B = −0.039, p = 0.004), as well as emotional abuse, emotional neglect, and sexual abuse (B = −0.101 to −0.163, all p < 0.05). By mediating the relationship between trauma and suicidal behaviour, adult attachment styles can either perpetuate maladaptive coping strategies or hinder recovery. Understanding this mediating role is crucial for developing interventions that address attachment insecurities while promoting resilience and emotional healing. Therapeutic approaches aimed at fostering secure attachment patterns can help mitigate the effects of early trauma and reduce the risk of suicidal behaviour. These findings underscore the importance of incorporating attachment-focused strategies into trauma-informed care."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 2,
+          "chunk_id": "deee4217-9d2c-41cb-bbb7-c487ef9be3a2",
+          "cited_text": "Strengths and limitations Limitations of this study include its cross-sectional design, which limits causal interpretations, and its reliance on self-reported data of sensitive topics such as childhood trauma and attachment, which may introduce biases such as recall bias. In addition, the specific demographic characteristics of the sample and the lack of representativeness limit the generalisability of the findings. Although the study uses established measure (CTQ), it may not capture the full complexity of traumatic experiences. On the other hand, the study has several strengths. The use of validated instrument enhances measurement reliability, while the Hayes Process macro supports a rigorous examination of mediation effects. The adjustment for demographic variables strengthens the internal validity of the study by reducing the likelihood that the results are confounded by these factors. Additional limitations of this study include the absence of assessments for trauma-related symptoms such as Post-Traumatic Stress Disorder (PTSD) or complex PTSD (CPTSD), which may have influenced the observed associations. Furthermore, the lack of a general population comparison or control group limits the ability to contextualize the findings within a broader population. Finally, the study did not explore whether the mediational pathways linking adverse childhood experiences to mental health outcomes vary according to the specific type of trauma experienced, which could provide important insights for targeted interventions."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 3,
+          "chunk_id": "6ba5d238-032a-4dae-89c1-eec152e7134a",
+          "cited_text": "The Mann-Whitney U test and Pearson's chi-squared test assessed unadjusted associations between early trauma, attachment styles, and suicidal behavior. Generalized linear models examined the relationship between traumatization and attachment. Logistic regression predicted suicide risk separately for traumatization and attachment. All models were adjusted for adjusted for basic demographics (gender, age, location, education, marital and financial status). Response categories of some demographic variables were combined to improve the interpretability, the stability and efficiency of the models. Post-test analysis used the adjusted Wald test."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 4,
+          "chunk_id": "20a1046d-5814-4efe-a078-485d82e9b1fc",
+          "cited_text": "Suicide attempts were assessed using a combination of self-report questionnaires—where participants (inpatients) were asked If they had a history of suicide attempts—and structured clinical interviews conducted by psychiatrists and trained clinical psychologists. Cases classified as parasuicidal behaviour (non-suicidal self-injury or gestures without intent to die) were excluded from the sample. Participants Participants in the patient group were recruited from the Péterfy Sándor Hospital, Crisis Intervention and Psychiatric Ward, Budapest, Hungary. Psychiatric diagnoses were based on the Structured Clinical Interview for DSM-IV and ICD-10 administered by psychiatrists and trained clinical psychologists. Subjects were excluded with acute psychotic episodes, current alcohol or substance abuse, or schizophrenia, history of traumatic brain injury or neurological disorder, or serious medical condition. Healthy control participants were recruited from the Hungarian University of Sports Science, subjects who neither have ever been under psychiatric treatment nor have suicide history. All subjects were involved in the study on a voluntary basis and all of them signed a written informed consent. This study was approved by both Institutional Review Boards, IRB of Péterfy Sándor Hospital and Outpatient Center (approval number 25/2016) and IRB of Hungarian University of Sports Science (approval number MTSE-OKE-KEB/04/2023). The authors assert that all procedures contributing to this work comply with the ethical standards of the relevant national and institutional committees on human experimentation and with the Helsinki Declaration of 1975, as revised in 2013. After signing a written informed consent form, the AAS and CTQ were administered to the involved subjects as paper-pencil tests. 357 subjects were administered to fill out the inventories, 300 clinical and 57 non-clinical subjects, between the ages of 18–85 (mean 37.02; SD 12.86), 33.61% male, 66.39% female. The sample distribution is in line with the literature and clinical experience that women are more represented in psychiatric settings. The demographic characteristics of the sample are listed in (Table 1 ). The frequency of the diagnoses in the clinical group are follows: Anxiety disorders (44.54%), Major depressive disorder (39.22%), Bipolar disorder (14.01%), Borderline Personality Disorder (24.93%), Personality disorder not specified (22.13%), non-clinical sample (15.97%). As a comorbidity in the clinical group, the following addictions occurred: alcohol dependence (25.49%), substance dependence (12.61%), drug dependency (benzodiazepine most frequently) (20.17%), and nicotine dependency (40.46%). 40.89% of the patients have at least one suicide attempt in their history (27,4% male, 72,6% female). This study does not provide a detailed analysis of gender differences for the research questions due to the unequal distribution of genders. The role of diagnosis in suicide attempts was not examined in this study either, since it has already been published in a previous paper."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 5,
+          "chunk_id": "e004563a-105f-42f0-8696-986c9426d933",
+          "cited_text": "Table 1. Demographic characteristics of the samples overall and by the history of suicidal behaviour. Total sample ( n =357) Suicidal behaviour ( n =146) No suicidal behaviour ( n =211) Test statistics i <cited_table> <cited_table>",
+          "cited_table": {
+            "num_columns": 5,
+            "rows": [
+              [
+                "Gender",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Male",
+                "120 (33.6%)",
+                "36 (26.5%)",
+                "84 (38%)",
+                "χ²(1) = 5.023,"
+              ],
+              [
+                "Female",
+                "237 (66.4%)",
+                "100 (73.5%)",
+                "137 (62%)",
+                "^^"
+              ],
+              [
+                "Age mean (SD)/mdn (IQR)",
+                "37.02 (12.86)/35.0 (26–46)",
+                "36.85 (12.56)/35.5 (26–45.75)",
+                "37.13 (13.08)/35.0 (26–48)",
+                "U = 14,922,"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 6,
+          "chunk_id": "c39891fa-ba00-48f9-a60e-b220ef4e4924",
+          "cited_text": "The childhood trauma questionnaire (CTQ) is a widely used self-report instrument designed to assess the severity and frequency of childhood abuse and neglect across five domains: emotional abuse, physical abuse, sexual abuse, emotional neglect, and physical neglect. It consists of 28 items rated on a Likert scale, ranging from 1 (never true) to 5 (very often true) providing both a total trauma score and individual scores for each trauma type. The CTQ demonstrates high internal consistency, with Cronbach's alpha values typically ranging from 0.70 to 0.95 across subscales, indicating strong reliability 37 . The internal reliability for CTQ in the current sample varies Cronbach α = 0.0630–0.914. The Hungarian adaptation was processed by Csernela et al., 2021 38 ."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 7,
+          "chunk_id": "e4385ff4-9cde-4898-a25b-571d3f3940ad",
+          "cited_text": "The adult attachment scale (AAS) is a self-report measure developed to assess attachment patterns in adults, specifically focusing on three dimensions: closeness, dependency, and anxiety. Each dimension reflects core aspects of attachment, with closeness and dependency measuring comfort with intimacy and reliance on others, while anxiety assesses fear of rejection or abandonment. The AAS has demonstrated good internal consistency, with Cronbach's alpha values generally ranging between 0.70 and 0.80 35 . It also has strong construct validity, correlating well with related attachment and interpersonal measures, making it a widely used tool in research on adult attachment. The Hungarian adaptation shows Cronbach α = 0.306 and 0.705 36 ."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 8,
+          "chunk_id": "33651592-ed9c-4a81-a984-0f1f1d18c351",
+          "cited_text": "<cited_table> Open in a new tab i Indicates the application of Pearson's chi-squared test or Mann-Whitney U test. Childhood trauma questionnaire (CTQ) scores illustrate differences in adversity, with a median CTQ score of 45.00 (IQR 33.00–56.00) across the sample. The group of those who attempted suicide scored higher, with a median of 49.00 (IQR 36.00–63.00), while non-attempters had a median of 42.00 (IQR 31.00–52.00). They also scored higher on specific early traumatic experiences measured by the CTQ, with medians of 14.00 for emotional abuse compared to 11.00 for non-attempters, 13.00 for emotional neglect compared to 10.00, 8.00 for physical abuse compared to 6.00, and 6.00 for physical neglect compared to 5.00 for non-attempters. Sexual abuse scores had similar medians (5.00), but with a wider range for attempters. Medians for attachment style show different patterns between suicide attempters and non-attempters. Secure attachment had a median score of 10.00 (IQR 7.00–12.00) for those with a history of suicidal behaviour, slightly lower than the median of 11.00 (IQR 9.00–14.00) for non-attempters. Avoidant attachment had a median of 11.00 (IQR 7.00–16.00) for attempters, slightly higher than the median of 10.00 (IQR 6.00–14.00) for non-attempters. For anxious/ambivalent attachment, the median score for attempters was 12.00 (IQR 8.00–17.00), compared with a median of 10.00 (IQR 5.00–16.00) for non-attempters. This suggests a trend towards greater avoidant and anxious-ambivalent attachment tendencies in those with a history of suicidal behaviour. However, the statistical associations shown in Table 2 are not adjusted for confounding factors. Adjustments were made in subsequent analyses.",
+          "cited_table": {
+            "num_columns": 5,
+            "rows": [
+              [
+                "Attachment style",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Secure Mdn (IQR)",
+                "11.00 (8.00–13.00)",
+                "10.00 (7.00–12.00)",
+                "11.00 (9.00–14.00)",
+                "U = 12011.5,"
+              ],
+              [
+                "Avoidant Mdn (IQR)",
+                "11.00 (7.00–15.00)",
+                "11.00 (7.00–16.00)",
+                "10.00 (6.00–14.00)",
+                "U = 11443.0,"
+              ],
+              [
+                "Anxious-ambivalent Mdn (IQR)",
+                "11.00 (6.00–17.00)",
+                "12.00 (8.00–17.00)",
+                "10.00 (5.00–16.00)",
+                "U = 11232.5,"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 9,
+          "chunk_id": "58742192-52fc-4430-8b0c-c3fdb2c42584",
+          "cited_text": "Table 3. Associations of early traumatic experiences with attachment styles. | | Attachment style |||||| | ^^ | Secure || Avoidant || Anxious-ambivalent || <cited_table> Open in a new tab i",
+          "cited_table": {
+            "num_columns": 7,
+            "rows": [
+              [
+                "^^",
+                "B",
+                "p",
+                "B",
+                "p",
+                "B",
+                "p"
+              ],
+              [
+                "CTQ total",
+                "−0.039",
+                "0.004*",
+                "0.086",
+                "<0.001*",
+                "0.088",
+                "<0.001*"
+              ],
+              [
+                "Emotional abuse",
+                "−0.101",
+                "0.011*",
+                "0.244",
+                "<0.001*",
+                "0.298",
+                "<0.001*"
+              ],
+              [
+                "Emotional neglect",
+                "−0.119",
+                "0.003*",
+                "0.319",
+                "<0.001*",
+                "0.254",
+                "<0.001*"
+              ],
+              [
+                "Physical abuse",
+                "−0.068",
+                "0.898",
+                "0.165",
+                "0.055",
+                "0.248",
+                "0.008*"
+              ],
+              [
+                "Physical neglect",
+                "−0.099",
+                "0.149",
+                "0.294",
+                "<0.001*",
+                "0.261",
+                "0.010*"
+              ],
+              [
+                "Sexual abuse",
+                "−0.163",
+                "0.017*",
+                "0.103",
+                "<0.265",
+                "0.074",
+                "0.465"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 10,
+          "chunk_id": "3a69a8fc-ea0b-4ea0-8ae2-62f7b7a2928f",
+          "cited_text": "Mediation analysis, performed with Hayes Process Macro v.4.0 (Hayes, 2013), tested whether attachment style mediated the link between early trauma and suicidal behavior. Results The study samples The demographic characteristics of the samples overall and by history of suicidal behaviour are shown in (Table 1 ). Significant demographic differences were found in gender, education, marital status and financial status, whereas age and place of residence did not differ significantly between groups. Regarding gender, a significantly higher proportion of females (73.5%) reported suicidal behaviour compared to males (26.5%) (χ²(1) = 5.023, p = 0.025). Educational level also varied, with those with a history of suicidal behaviour being about half as likely to have a university education (26.5%) compared to those without a history of suicidal behaviour (50.7%) (χ²(3) = 20.403, p < 0.001). In terms of marital status, single people were more common in the suicide attempters (45.6%) than in the non-suicidal group (31.2%) (χ²(4) = 14.823, p = 0.005). Subjective financial status showed further differences, with a higher proportion of those with suicidal behaviour reporting poor financial status (20.6%) compared with the no-attempt group (9.5%), while good financial status was more common among those without suicidal behaviour (27.6%) (χ²(4) = 11.671, p = 0.020). Non-significant differences were found in age (with a mean age of around 37 years in both groups) and place of residence, with similar distributions across capital city, regional city, rural town and village."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 11,
+          "chunk_id": "a6ac6ecb-7687-49a4-808f-7157fc532b06",
+          "cited_text": "Table 5. Modelling the associations of attachment styles and suicidal behaviour. | Attachment style | Suicidal behaviour || <cited_table> Open in a new tab i Logistic regression models with entry method, adjusted for gender, age, location, education, marital status and subjective financial status. *The model including the coefficient is significant at a level of p <0.05. Analysing the mediating effect of attachment styles between early traumatic experiences and suicidal behaviour We conducted a mediation analysis that highlighted the mediating role of secure attachment style between the severity of early traumatic experiences (as measured by the CTQ) and risk of suicidal behaviour (Fig. 1 ). Our results indicated significant pathways. The overall effect of CTQ total score on suicidal behaviour was positive (βc = 0.0194, p < 0.05), suggesting that more severe exposure to early traumatic experiences was associated with an increased likelihood of suicidal behaviour. When secure attachment was entered as a mediator, the direct effect of early traumatic experiences (βc′ = 0.016, p < 0.05) was reduced from the unmediated path (path c) and its indirect effect (βa × βb = 0.0032, p < 0.05) was significant. The result indicated that part of the effect of early traumatic experiences on suicide risk was mediated by secure attachment levels. The regression model achieved a pseudo-R² of 0.157 (χ²(8) = 40.266, p < 0.05), reflecting a modest but statistically significant fit. The proportion of mediation (Pm) was 16.5%, meaning that reduced secure attachment accounted for 16.5% of the total effect of early traumatic experiences on suicide risk.",
+          "cited_table": {
+            "num_columns": 3,
+            "rows": [
+              [
+                "^^",
+                "OR",
+                "p"
+              ],
+              [
+                "Secure",
+                "−0.091",
+                "0.004*"
+              ],
+              [
+                "Avoidant",
+                "0.028",
+                "0.233"
+              ],
+              [
+                "Anxious-ambivalent",
+                "0.040",
+                "0.059"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 12,
+          "chunk_id": "c1462d81-11f5-4ba3-a3df-d5b920836d16",
+          "cited_text": "Fig. 1. Open in a new tab Mediating role of secure attachment in the relationship between early traumatic experiences and suicidal behaviour. Percentage of mediation (Pm) = 0.165. ** p < 0.01, * p < 0.05. Discussion Our findings demonstrate that elevated levels of early childhood trauma and insecure attachment styles are significantly associated with an increased risk of suicidal behaviour. Insecure attachment styles not only intensify the detrimental psychological effects of childhood maltreatment but also contribute to persistent emotional vulnerability, characterized by difficulty forming stable emotional bonds, heightened mistrust, and impaired affect regulation 10 , 39 . This emotional fragility, often rooted in early relational trauma, may result in pervasive feelings of abandonment and low self-worth, ultimately fostering maladaptive coping mechanisms such as self-harm or suicidal ideation. Avoidant attachment tendencies may drive individuals to suppress emotional needs and resist seeking support, while anxious attachment may exacerbate dependency and fear of rejection—both dynamics increasing suicide risk 40 . Furthermore, insecure attachment undermines resilience, impedes therapeutic engagement, and is frequently accompanied by psychopathological symptoms such as depression, anxiety, and emotional dysregulation, all of which amplify vulnerability to self-destructive behaviours 21 , 41 . Consistent with these theoretical models, our results revealed that the severity of emotional abuse (adjusted OR = 1.064, p = 0.004), emotional neglect (adjusted OR 1.064, p = 0.007), and cumulative childhood trauma (CTQ total score; adjusted OR 1.021, p = 0.006) significantly predicted increased suicidal behaviour. In contrast, secure attachment served as a protective factor (adjusted OR −0.091, p = 0.004) and partially mediated the relationship between trauma severity and suicidal risk (indirect effect = 0.0032, p < 0.05; Pm = 16.5%), suggesting its role as a psychological buffer in the face of adversity (Taylor et al., 2015). Additional analyses revealed that avoidant attachment was significantly associated with emotional abuse, emotional neglect, and physical neglect (B = 0.244–0.319, all p < 0.001), while anxious-ambivalent attachment correlated with a broader range of adverse experiences, including emotional and physical abuse, neglect, and overall CTQ scores (B = 0.088–0.298, all p < 0.001). Conversely, lower levels of secure attachment were significantly linked with greater exposure to emotional abuse, emotional neglect, and sexual abuse (B = −0.101 to −0.163, all p < 0.05). These findings align with existing literature underscoring the long-term impact of early interpersonal trauma on attachment systems and psychological functioning 42 , 43 , reinforcing the importance of incorporating attachment-based approaches in interventions aimed at mitigating suicide risk among individuals with histories of childhood maltreatment."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 13,
+          "chunk_id": "c4887eac-594e-4b56-b58a-2491f34c51d8",
+          "cited_text": "Generalized linear models, adjusted for gender, age, location, education, marital status and subjective financial status. *The model including the coefficient is significant at a level of p <0.05. The relationship of early traumatic experiences and attachment styles with suicidal behaviour We modelled the relationship between early traumatic experiences and the likelihood of suicidal behaviour by using logistic regression models adjusted for basic demographics (Table 4 ). The overall severity of traumatisation score on the CTQ showed a significant association with the risk of suicidal behaviour, meaning that for every one-point increase in the cumulative CTQ score, the odds of suicidal behaviour increased by 2.1% (OR = 1.021, p = 0.006). Within the CTQ subscales, both emotional abuse (OR 1.064, p = 0.004) and emotional neglect (adjusted OR 1.064, p = 0.007) emerged as significant predictors of suicidal behaviour. Each additional point in the emotional abuse or neglect score was associated with a 6.4% increase in the odds of suicidal behaviour."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 14,
+          "chunk_id": "65aa65e3-6930-4338-a9dd-713d0d5f4e2c",
+          "cited_text": "Table 4. Modelling the associations of early traumatic experiences and suicidal behaviour. | | Suicidal behaviour || <cited_table> Open in a new tab i Logistic regression models with entry method, adjusted for gender, age, location, education, marital status and subjective financial status. *The model including the coefficient is significant at a level of p <0.05.",
+          "cited_table": {
+            "num_columns": 3,
+            "rows": [
+              [
+                "^^",
+                "OR",
+                "p"
+              ],
+              [
+                "Total CTQ",
+                "1.021",
+                "0.006*"
+              ],
+              [
+                "Emotional abuse",
+                "1.064",
+                "0.004*"
+              ],
+              [
+                "Emotional neglect",
+                "1.064",
+                "0.007*"
+              ],
+              [
+                "Physical abuse",
+                "1.104",
+                "0.159"
+              ],
+              [
+                "Physical neglect",
+                "1.063",
+                "0.103"
+              ],
+              [
+                "Sexual abuse",
+                "1.060",
+                "0.112"
+              ]
+            ]
+          }
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 15,
+          "chunk_id": "20747011-4e29-4974-91d6-d1fd1503fdfe",
+          "cited_text": "When we modelled the associations between attachment styles and suicidal behaviour by calculating adjusted odds ratios (Table 5 ), secure attachment showed a significant negative association with suicidal behaviour (OR −0.091, p = 0.004), meaning that a one-point increase in secure attachment was associated with a 91% reduction in the odds of suicidal behaviour (Table 5 ). In contrast, avoidant attachment (OR 0.028, p = 0.233) and anxious-ambivalent attachment (OR 0.040, p = 0.059) did not reach statistical significance in predicting suicidal behaviours."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 16,
+          "chunk_id": "f7d3b9c9-d5f3-4d95-b99c-a85809754e83",
+          "cited_text": "Attachment styles were predicted by a wide range of early traumatic experiences in the sample after controlling for basic demographics. In Table 3 the B-values from the generalized linear models represent the strength and direction of the association between the trauma variables and each attachment style. A positive B-value indicates that a greater severity of early trauma is associated with higher levels of that attachment style, while a negative B-value indicates the opposite. For avoidant attachment, significant associations were observed with total trauma score (B = 0.866, p < 0. 001) and specific adversities including emotional abuse (B = 0.244, p < 0.001), emotional neglect (B = 0.319, p < 0.001), physical neglect (B = 0.294, p < 0.001) and with physical abuse showing marginal significance (B = 0.165, p = 0.055). Anxious-ambivalent attachment showed significant associations with CTQ total score (B = 0.088, p < 0.001), emotional abuse (B = 0.298, p < 0.001), emotional neglect (B = 0.254, p < 0.001), physical abuse (B = 0.248, p = 0.008) and physical neglect (B = 0.261, p = 0.010). The level of secure attachment was negatively associated with total CTQ score (B=−0.039, p = 0.004), emotional abuse (B=-0.101, p = 0.011), emotional neglect (−0.119, p = 0.003) and sexual abuse (B=−0.163, p = 0.017)."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 17,
+          "chunk_id": "7f6ed55b-3cf9-443a-ab0c-c9321e12725d",
+          "cited_text": "Keywords: Early traumas, Attachment styles, Mental disorders, Suicide attempt, Public health Subject terms: Psychology, Health care Introduction This complex area of research lies at the intersection of developmental psychology, mental health, and trauma studies. Attachment styles, which develop in early childhood, have a lasting influence on an individual's mental health throughout the lifespan 1 . Secure attachment is often associated with greater resilience, whereas insecure or disorganized attachment styles can increase vulnerability to mental health disorders 2 . Traumatic experiences during formative years can disrupt typical emotional and psychological development, heightening the risk of later mental health challenges, including suicidal ideation and behaviour 3 – 5 . Early trauma can also shape how adult attachment styles affect suicidal behaviour. For example, individuals with high levels of early trauma may exhibit increased sensitivity to attachment-related stressors, which in turn elevates the risk of suicide 6 – 8 . Suicide attempt is considered a self-initiated, potentially harmful act carried out with the intent to end one's life, which does not result in death. Such behaviour is influenced by a complex interplay of psychological, environmental, and biological factors 9 ."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 18,
+          "chunk_id": "b4fbcb09-671f-4cfe-b796-88ec3755ce70",
+          "cited_text": "Research has demonstrated that adult attachment styles, particularly insecure attachments, and early traumas are significantly associated with suicidal behaviour 8 , 25 . These studies highlight the significant impact of both attachment insecurity and early trauma on the risk for suicidal behaviour 26 , with attachment styles often mediating this relationship. For instance, insecure attachment styles developed due to early trauma can lead to poor emotional regulation, interpersonal challenges, and feelings of hopelessness, all of which increase the risk of suicidality 27 . Avoidant individuals tend to suppress or avoid expressing their emotions, which can lead to accumulated emotional distress. This avoidance of seeking support or expressing vulnerability has been linked to an increased risk of suicidal behaviour as they may feel isolated or unable to manage distressing thoughts alone 28 . This emotional suppression can create an internalized build-up of distress that, without release or external help, may drive them to view suicide as an escape from these intense, unmanageable emotions 19 , 29 . Disorganized attachment is marked by a contradictory mix of seeking closeness and feeling fearful or ambivalent toward relationships. This attachment style reflects the confusion and lack of coherent coping strategies that result when caregivers are both a source of fear and comfort 30 , 31 . It is often associated with the highest risk of suicide due to chaotic relational patterns and internalized trauma 32 . Those with secure attachments typically have better coping mechanisms, resilience, and social support, which can act as protective factors against suicidality even in the presence of trauma, whereas those with insecure attachments may lack these protective factors 19 . Attachment styles may influence how individuals cope with early trauma, psychopathological symptoms (e.g. personality disorders, alcohol dependency, substance abuse), harmful life management and, consequently, their risk of engaging in suicidal behaviour."
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 19,
+          "chunk_id": "75859d46-56ee-49b8-8f11-9f8fa2154c0e",
+          "cited_text": "Cheng, F. et al. The relationship between childhood traumatic experience and suicidal tendency in non-suicidal self-injury behavior patients. BMC Psychiatry . 23 (1), 401 (2023). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Kovács-Tóth, B., Oláh, B., Kuritárné Szabó, I. & Fekete, Z. Psychometric properties of the adverse childhood experiences questionnaire 10 item version (ACE-10) among Hungarian adolescents. Front. Psychol. 14 , 1161620 (2023a). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+        },
+        {
+          "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+          "citation_number": 20,
+          "chunk_id": "64d58436-caab-48af-a505-9ed1dc6071eb",
+          "cited_text": "Chopik, W. J., Edelstein, R. S. & Grimm, K. J. Longitudinal changes in attachment orientation over a 59-year period. J. Personal. Soc. Psychol. 116 (4), 598 (2019). [ DOI ] [ PubMed ] [ Google Scholar ] Berens, A. E. & Nelson, C. A. The science of early adversity: is there a role for large institutions in the care of vulnerable children? Lancet389 (10068), 388–398 (2019). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Liu, R. T., Scopelliti, K. M., Pittman, S. K. & Zamora, A. S. Childhood maltreatment and non-suicidal self-injury: A systematic review and meta-analysis. Lancet Psychiatry . 7 (1), 16–27 (2020). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+        }
+      ]
+    }
+  }
+]

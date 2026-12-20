@@ -1,0 +1,566 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Alia-Klein N, Preston-Campbell RN, Moeller SJ, Parvaz MA, Bachi K, Gan G, Zilverstand A, Konova AB, Goldstein RZ [1-5].\n- **Exact Full Title:** Trait anger modulates neural activity in the fronto-parietal attention network [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *PLoS One*, 2018 Apr 19;13(4):e0194444. doi: 10.1371/journal.pone.0194444; PMCID: PMC5908080; PMID: 29672547; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC5908080/ [1, 6, 7].\n- **Study Design:** Cross-sectional functional magnetic resonance imaging (fMRI) experiment using two separate 2 (group: high trait anger vs. control) × 2 (arousal: high vs. low) mixed factorial models for unpleasant and pleasant visual stimuli [7, 8].\n- **Population / Sample:** Total N = 37 adult males recruited from the general population (native English speakers, medication-free, with no neurological, cardiovascular, endocrinological, metabolic, oncological, or autoimmune diseases, no psychoactive medication in the prior 6 months, negative urine drug screens, and no major psychiatric disorder other than intermittent explosive disorder [IED] or antisocial personality disorder [ASPD]) [9, 10]. Partitioned via median split on the STAXI-2 Trait Anger subscale into:\n  - **High Trait Anger (HTA) group:** n = 20 males (mean age 34.9 ± 8.3 years; Trait Anger score 25.5 ± 1.8; race: 12 Black, 4 Hispanic, 3 Caucasian, 1 Other; handedness: 19 right, 1 left; education: 13.1 ± 1.5 years; Verbal IQ [WRAT-III Reading]: 10.6 ± 3.8; Non-verbal IQ [WASI Matrix Reasoning]: 10.0 ± 2.7) [10, 11]. Within the HTA group, 9 met DSM-IV criteria for an anger/aggression-related disorder (5 IED, 4 ASPD) and 11 had no diagnosis [10-12].\n  - **Control group:** n = 17 males (mean age 32.7 ± 6.5 years; Trait Anger score 11.8 ± 0.49; race: 10 Black, 4 Hispanic, 3 Caucasian, 0 Other; handedness: 16 right, 1 left; education: 13.3 ± 1.59 years; Verbal IQ: 12.1 ± 2.3; Non-verbal IQ: 10.9 ± 2.8; no psychopathology) [10, 11].\n  - Groups were matched on age (*p* = 0.38), race (*p* = 0.82), handedness (*p* = 0.91), education (*p* = 0.62), verbal IQ (*p* = 0.18), and non-verbal IQ (*p* = 0.33) [11]. Post-scan image ratings were collected from a subset of N = 24 participants (HTAs n = 12, controls n = 12) [13].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Psychometric & Clinical Instruments:**\n  - **Trait Anger:** State-Trait Anger Expression Inventory (STAXI-2), Trait Anger subscale [10]. One-sample *t*-tests confirmed that HTAs (25.5 ± 1.8) scored significantly higher and controls (11.8 ± 0.49) scored significantly lower than the 50th percentile normative score for men (both *p* < 0.001) [10].\n  - **Diagnostic Assessment:** Structured Clinical Interview for DSM-IV Axis-I Disorders (SCID-I/P), Structured Clinical Interview for DSM-IV Axis-II Personality Disorders (SCID-II, Cluster B/ASPD), and IED assessment according to DSM-IV criteria (IED-IR) [10].\n  - **Intelligence Estimates:** Wide Range Achievement Test III (WRAT-III) Reading Scale (verbal IQ) and WASI Matrix Reasoning Subtest (non-verbal IQ) [11].\n  - **Subjective Image Ratings:** Visual analogue scale (1–9) assessing arousal (\"How *excited* or *calm* does this make you feel?\") and valence (\"How *pleasant* or *unpleasant* does this make you feel?\") on 12 task images post-scan [13].\n- **Experimental Task & Neuroimaging Protocol:**\n  - **Task:** Passive viewing of International Affective Picture System (IAPS) images selected from normative male rater values (±1 SD from mean arousal) across 4 conditions (100 images selected, 25 per condition; 64 unique images presented across 2 runs, 8 blocks/run, 4 images/block at 6.75 s/image, 20 s fixation cross inter-trial interval): unpleasant high-arousal (violence, bodily mutilation, threat; valence 2.7516 ± 0.35293, arousal 6.0491 ± 0.18666), unpleasant low-arousal (people in distress, accidents; valence 2.88 ± 0.19559, arousal 4.58 ± 0.22630), pleasant high-arousal (nudity, erotica; valence 7.2879 ± 0.27704, arousal 6.6293 ± 0.26090), and pleasant low-arousal (nature scenes, infants; valence 7.0133 ± 0.24203, arousal 4.4130 ± 0.20911) [14-16].\n  - **fMRI Acquisition & Analysis:** 4T Varian/Siemens MRI scanner, T2*-weighted single-shot gradient-echo planar sequence (TE/TR = 20/1600 ms, 4 mm slice thickness, 1 mm gap, 33 coronal slices, 20 cm FOV, 64 × 64 matrix, 90° flip angle, 470 time points) [17]. Whole-brain analysis in SPM8 (voxel-wise *p* < 0.005, cluster extent ≥ 26 voxels / 702 mm³, corrected cluster-level *p* < 0.05 via Monte Carlo simulation) with Marsbar cluster extraction for post-hoc SPSS comparisons [8, 18].\n- **Direction of Significant vs. Non-Significant Findings:**\n  - **Subjective Ratings (Unpleasant Images, n = 24):** Significant main effect of arousal [*F*(1,22) = 12.51, *p* = 0.002], confirming higher arousal ratings for high- vs. low-arousal images [19]. Non-significant main effect of group [*F*(1,22) = 2.76, *p* = 0.11] and non-significant group × arousal interaction [*F*(1,22) = 2.07, *p* = 0.16] [19]. (Pleasant image findings are reported in Supporting Information S1 Table, which is not included in the main text [19-21].)\n  - **Main Effect of Group — HTAs > Controls (Unpleasant Images):** HTAs showed significantly greater left-lateralized BOLD activation across arousal conditions in the left middle occipital gyrus (MOG, BA 18; MNI -27, -97, 4; *T* = 3.69; 44 voxels), left inferior frontal gyrus (IFG, BA 6; MNI -36, 2, 31; *T* = 5.81; 163 voxels), left middle frontal gyrus (MFG, BA 46; MNI -42, 35, 28; *T* = 3.35; 73 voxels), left mid-insula (BA 48; MNI -36, -7, 4; *T* = 3.75; 62 voxels), and left inferior parietal lobule / supramarginal gyrus (IPL, BA 40, 3; MNI -51, -28, 25; *T* = 4.44; 210 voxels) [20, 22].\n  - **Main Effect of Group — Controls > HTAs (Unpleasant Images):** Controls showed significantly greater right-lateralized activation in the right precuneus (BA 19; MNI 27, -82, 34; *T* = 4.71; 73 voxels and BA 7; MNI 21, -58, 58; *T* = 3.97; 62 voxels), right red nucleus (MNI 0, -13, -8; *T* = 4.69; 260 voxels), right postcentral gyrus (BA 5; MNI 18, -55, 70; *T* = 3.97; 54 voxels), and right lingual gyrus (BA 18; MNI 12, -70, 4; *T* = 3.53; 32 voxels) [22].\n  - **Main Effect of Arousal (Unpleasant Images):** High > Low yielded no significant clusters; Low > High yielded bilateral anterior cingulate cortex (ACC, BA 32): left ACC (MNI -15, 38, 16; *T* = 3.75; 54 voxels) and right ACC (MNI 15, 47, 19; *T* = 2.96; 37 voxels) [22].\n  - **Group × Arousal Interaction (Unpleasant Images):** Significant interaction in the left thalamus/pulvinar (MNI -12, -22, 1; *T* = 3.01; 30 voxels) [20, 22]. Post-hoc tests showed increased activation for high > low arousal unpleasant images within HTAs [*t*(19) = 3.20, *p* = 0.003], whereas controls showed no significant difference [*t*(16) = -0.62, *p* = 0.54] [23].\n  - **Null Findings:** No amygdala activation was detected in either HTAs or controls during unpleasant or pleasant visual stimuli [24]. Within the HTA group, no differences in extracted cluster BOLD responses or demographics were observed between participants with an IED/ASPD diagnosis (n = 9) and those without a diagnosis (n = 11) (all *p* > 0.26) [12, 20].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Approach Motivation & Asymmetric Cortical Activity:** Cited motivational systems theory posits that cortical regions are asymmetrically involved in approach and avoidance motivation: approach-related emotions (including anger, as well as assertiveness and competitiveness linked to novelty seeking) are associated with greater left-than-right frontal activity and decreased right frontal activity, whereas avoidance/withdrawal from aversive stimuli is associated with greater right-than-left frontal activity [25, 26].\n- **Attentional Bias & Self-Control:** Cited behavioral and ERP studies indicate that individuals with elevated anger exhibit reduced self-control, attribute disproportionate salience to negative stimuli, and preferentially attend to negatively valenced or threatening cues [27].\n- **Externalizing Psychopathology & Inhibitory Control:** Cited neuroimaging work shows that individuals with IED and cocaine addiction exhibit hyper-reactivity to error commission and left DLPFC positivity correlated with trait anger expression [25]. Other externalizing populations demonstrate reduced prefrontal activity (medial PFC, ACC, PCC, OFC) alongside heightened insula and subcortical responses (amygdala, hippocampus, thalamus) during inhibitory control and emotional tasks [25].\n- **Cardiovascular Hypoarousal:** Prior work by the authors documented reduced blood pressure and reduced OFC response to violent video content in a reactive aggressive sample; cited literature links cardiovascular hypoarousal to ACC, OFC, medial PFC, and amygdala activity interacting with the insula, thalamus, and brainstem [28].\n- **Emotion, Salience, and Attention Networks:** Cited literature implicates the amygdala, insula, medial/lateral PFC, and OFC in general emotional processing, and the amygdala, insula, ventrolateral PFC, and dorsomedial PFC in arousal processing [29]. The PFC and insula form a salience network connected to subcortical structures supporting interoceptive autonomic processing, emotional appraisal, explicit threat evaluation, and visceral affective integration, while coactivating with the ventral fronto-parietal attention network (IFG/DLPFC, IPL) to initiate attentional control and emotional perspective taking [30, 31]. The pulvinar is cited as coordinating bottom-up selective visual attention to motivationally salient stimuli and refining affective processing across dorsal (\"where\") and ventral (\"what\") visual cortices [32]. Rapid amygdala habituation to repeated aversive stimulation is cited as a known phenomenon in block-design fMRI [24].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Anger is defined as a unique high-arousal, approach-related negative emotional state incorporating physiological, affective, cognitive, and behavioral components occurring in response to unpleasant or undesired events [7, 27]. Trait anger reflects an enduring pattern of proneness to experiencing anger [27]. Clinically, Intermittent Explosive Disorder (IED) is defined as the inability to resist aggressive impulses resulting in repeated verbal and/or physical aggression grossly out of proportion to provocation, associated with affect dysregulation, elevated trait anger, and deficits in social-emotional information processing [10].\n- **2. Associated or Derived Emotions:** In the cited literature discussed by the authors, anger is grouped with depression as conditions marked by increased negative emotions [33], contrasted with fear and sadness in motivational asymmetry models of approach versus avoidance [26], and noted alongside disgust and sadness as negative emotions that recruit insular reactivity [30].\n- **3. Phenomenology & Subjective Pain:** Arousal is defined as the intensity of the emotional experience, ranging from calming to exciting or agitating [29]. Empirically, both HTAs and controls rated high-arousal unpleasant images as significantly more arousing than low-arousal unpleasant images, with no significant group difference in subjective arousal ratings despite distinct neural activation patterns [19, 32].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Individuals with elevated trait anger demonstrate an attentional bias characterized by attributing disproportionate salience and preferentially attending to negatively valenced stimuli or threatening cues [27, 31, 32]. This selective attention toward negative cues is conceptualized as being mediated by approach motivation rather than avoidance [25, 26].\n- **7. Compensatory Behavioral Patterns:** Trait anger is linked to approach-oriented motivation, heightened assertiveness and competitiveness (a subcomponent of novelty seeking), reduced self-control, and susceptibility to reactive, impulsive verbal or physical aggression (as observed in IED and ASPD) [10, 26, 27, 34].\n- **10. Main Triggers:** In the experimental protocol, neural responses were triggered by passive viewing of standardized unpleasant IAPS images, specifically high-arousal stimuli depicting violence, bodily mutilation, and threat, and low-arousal stimuli depicting people in distress and accidents [14]. Real-world triggers referenced include unpleasant or undesired events, threatening cues, and interpersonal provocation [10, 27].\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - **Left-Lateralized Ventral Fronto-Parietal Attention & Salience Networks (HTAs > Controls):** HTAs exhibited heightened activation in the left IFG (BA 6), left MFG/DLPFC (BA 46), left mid-insula (BA 48), left IPL/supramarginal gyrus (BA 40, 3), and left MOG (BA 18) during unpleasant image viewing [20, 22]. These regions subserve salience detection, interoceptive autonomic integration, emotional appraisal, explicit threat evaluation, cognitive control, and attentional reorienting [30, 31].\n  - **Left Thalamus / Pulvinar:** A group × arousal interaction showed that HTAs had increased left pulvinar activation to high-arousal versus low-arousal unpleasant images, whereas controls did not [20, 22, 23]. The pulvinar integrates bottom-up visual attention allocation loops, signals motivational salience, and coordinates affective processing across dorsal (\"where\") and ventral (\"what\") visual cortices [32].\n  - **Right-Lateralized Regions (Controls > HTAs):** Controls showed greater activation in the right precuneus (BA 19, BA 7), right red nucleus, right postcentral gyrus (BA 5), and right lingual gyrus (BA 18), interpreted as potentially reflecting arousal modulation, threat response regulation, and avoidance-oriented attentional processes [22, 26].\n  - **Anterior Cingulate Cortex (ACC, BA 32):** Bilateral ACC showed greater activation for low-arousal than high-arousal unpleasant images across both groups [22].\n  - **Amygdala (Null Finding):** No amygdala activation was detected in either group, potentially due to rapid amygdala habituation in block-design paradigms [24].\n- **14. Systemic Physiological Responses:** Cited literature indicates that reactive aggression and high trait anger can be accompanied by autonomic hypoarousal, such as reduced blood pressure during violent video viewing, linked to ACC, OFC, medial PFC, amygdala, insula, thalamus, and brainstem circuitry [28]. Additionally, the mid-insula is noted for its role in interoceptive autonomic processing and visceral affective integration [30].\n- **17. Typical Relational Consequences:** Anger is noted as a frequent precursor to violent or aggressive behavior, including repeated verbal and/or physical aggression out of proportion to provocation in IED [10, 33, 34]. Cited literature also links IFG activation to emotional perspective taking and the degree of interpersonal involvement with emotional stimuli [31].\n- **18. Subtle or Latent Signs:** Although HTAs did not differ from controls in subjective post-scan arousal ratings, they exhibited significant left-lateralized fronto-parietal, insular, and pulvinar hyper-reactivity to unpleasant images [19, 32]. Moreover, these neural differences did not differ between HTAs with a clinical diagnosis (IED/ASPD) and those without, pointing to constitutional, trait-level neural markers [12, 26].\n- **19. Protective & Regulation Strategies:** The PFC/IFG and insula are discussed in cited literature as substrates of cognitive control and emotion regulation [30, 31]. The authors propose that modulating neural reactivity to aversive stimuli in these specific attention and salience networks via biofeedback may represent a candidate therapeutic approach [33, 34].\n- **20. Integrative Psychophysiological Loop:** In high trait anger, bottom-up sensory gating by the left pulvinar to high-arousal unpleasant cues interacts with heightened recruitment of the left-lateralized ventral fronto-parietal attention and insular salience networks [30-32]. Driven by approach motivation rather than avoidance, this circuitry reinforces selective attentional bias and engagement with threatening or negative stimuli, increasing vulnerability to reactive aggression [26, 27, 33].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Left-lateralized BOLD-fMRI activation in the IFG, MFG, mid-insula, IPL, MOG, and left pulvinar is investigated as a neural correlate of trait anger [7, 20, 22, 35]. Psychiatric conditions associated with elevated trait anger in the text include Intermittent Explosive Disorder (7% US lifetime prevalence), Antisocial Personality Disorder, depression, and cocaine addiction (in cited inhibitory dysregulation studies) [10, 25, 33, 34].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Insufficient Power for 3-Way Interaction:** The authors could not perform a 2 × 2 × 2 (valence × arousal × group) analysis due to insufficient statistical power [8].\n2. **Male-Only Sample:** The study included only adult males, leaving generalizability to female adults with high trait anger unknown [24].\n3. **Lack of Behavioral Attentional Bias & Trial-by-Trial Anger Measures:** The study lacked a direct behavioral measure of attentional bias to correlate with pulvinar or IFG signals, as well as trial-by-trial behavioral ratings of anger [31, 32].\n4. **Modest Effect Sizes & Passive Paradigm:** Effect sizes were relatively modest, which the authors note might be strengthened in paradigms requiring active attentional effort rather than passive viewing [31].\n5. **Block Design & Lack of Amygdala Detection:** The block design and stimulus configuration (mixing pleasant and unpleasant blocks varied on arousal) may have influenced subsequent stimulus processing and prevented detection of amygdala activation due to rapid amygdala habituation [24].\n6. **Diagnostic Heterogeneity & Subgroup Sample Size:** The HTA group combined participants with IED (n = 5), ASPD (n = 4), and no diagnosis (n = 11); a larger sample is required for direct subgroup comparisons [11, 24].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 4, 6, 8, 9, 11, 13, 15, 16`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Anger\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "56ddbc71-c59f-49d2-af0f-25b8b6ec73a5",
+  "sources_used": [
+    "483c2bb5-0659-46dd-8475-42f4975c5434"
+  ],
+  "citations": {
+    "1": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "2": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "3": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "4": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "5": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "6": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "7": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "8": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "9": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "10": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "11": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "12": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "13": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "14": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "15": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "16": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "17": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "18": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "19": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "20": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "21": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "22": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "23": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "24": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "25": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "26": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "27": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "28": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "29": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "30": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "31": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "32": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "33": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "34": "483c2bb5-0659-46dd-8475-42f4975c5434",
+    "35": "483c2bb5-0659-46dd-8475-42f4975c5434"
+  },
+  "references": [
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 1,
+      "chunk_id": "7fec09e6-5413-4aff-9eb6-21f5d82f31a0",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice PLoS One . 2018 Apr 19;13(4):e0194444. doi: 10.1371/journal.pone.0194444 Search in PMC Search in PubMed View in NLM Catalog Add to search Trait anger modulates neural activity in the fronto-parietal attention network Nelly Alia-Klein Nelly Alia-Klein 1 Departments of Psychiatry and Neuroscience, Icahn School of Medicine at Mount Sinai, New York, New York, United States of America Conceptualization, Funding acquisition, Project administration, Resources, Supervision, Writing – original draft, Writing – review & editing"
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 2,
+      "chunk_id": "b6965d6e-c14e-44c2-b37b-8384201200f2",
+      "cited_text": "Find articles by Nelly Alia-Klein 1, * , Rebecca N Preston-Campbell Rebecca N Preston-Campbell 2 Battelle Public Health Research & Translational Science, St. Louis, Missouri, United States of America Formal analysis, Methodology, Writing – original draft, Writing – review & editing Find articles by Rebecca N Preston-Campbell 2 , Scott J Moeller Scott J Moeller 3 Department of Psychiatry, Stony Brook University School of Medicine, Stony Brook, New York, United States of America Conceptualization, Formal analysis, Methodology, Supervision, Writing – original draft"
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 3,
+      "chunk_id": "ab9a69e3-cdf5-4601-b382-a9e24e7fe31d",
+      "cited_text": "Find articles by Scott J Moeller 3 , Muhammad A Parvaz Muhammad A Parvaz 1 Departments of Psychiatry and Neuroscience, Icahn School of Medicine at Mount Sinai, New York, New York, United States of America Formal analysis, Methodology, Project administration, Supervision, Writing – original draft Find articles by Muhammad A Parvaz 1 , Keren Bachi Keren Bachi 1 Departments of Psychiatry and Neuroscience, Icahn School of Medicine at Mount Sinai, New York, New York, United States of America Formal analysis, Writing – review & editing"
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 4,
+      "chunk_id": "24e9173b-003b-4552-abed-a6036081ef89",
+      "cited_text": "Find articles by Keren Bachi 1 , Gabriela Gan Gabriela Gan 4 Department of Psychiatry and Psychotherapy, Central Institute of Mental Health, Medical Faculty Manheim, Heidelberg University, Heidelberg, Germany Formal analysis, Writing – original draft Find articles by Gabriela Gan 4 , Anna Zilverstand Anna Zilverstand 1 Departments of Psychiatry and Neuroscience, Icahn School of Medicine at Mount Sinai, New York, New York, United States of America Formal analysis, Methodology, Writing – original draft, Writing – review & editing"
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 5,
+      "chunk_id": "489eab66-4cfd-4dee-9445-22ce6acda38f",
+      "cited_text": "Find articles by Anna Zilverstand 1 , Anna B Konova Anna B Konova 5 Center for Neural Science, New York University, New York, New York Conceptualization, Formal analysis, Writing – original draft Find articles by Anna B Konova 5 , Rita Z Goldstein Rita Z Goldstein 1 Departments of Psychiatry and Neuroscience, Icahn School of Medicine at Mount Sinai, New York, New York, United States of America Conceptualization, Funding acquisition, Resources, Writing – original draft Find articles by Rita Z Goldstein 1 Editor: Alessio Avenanti 6"
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 6,
+      "chunk_id": "3502059b-cad2-4501-8a37-1eac8055a6b0",
+      "cited_text": "Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC5908080/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 7,
+      "chunk_id": "76386ee4-28f9-43c1-abc5-e3ad1ef3aa0d",
+      "cited_text": "Received 2017 Aug 16; Accepted 2018 Mar 2; Collection date 2018. © 2018 Alia-Klein et al This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited. PMC Copyright notice PMCID: PMC5908080 PMID: 29672547 Abstract Anger is considered a unique high-arousal and approach-related negative emotion. The influence of individual differences in trait anger on the processing of visual stimuli is relevant to questions about emotional processing and remains to be explored. Using functional magnetic resonance imaging (fMRI), we explored the neural responses to standardized images, selected based on valence and arousal ratings in a group of men with high trait anger compared to those with normative to low anger scores (controls). Results show increased activation in the left-lateralized ventral fronto-parietal attention network to unpleasant images by individuals with high trait anger. There was also a group by arousal interaction in the left thalamus/pulvinar such that individuals with high trait anger had increased pulvinar activation to the high-arousal (versus low arousal) unpleasant images as compared to controls. Thus, individual differences in trait anger in men are associated with brain regions subserving executive attentional and sensory integration during the processing of unpleasant emotional stimuli, particularly to high arousal images."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 8,
+      "chunk_id": "aacc24d5-8282-4251-9a25-eb558e3a3bb8",
+      "cited_text": "On the second—level, between-group differences and potential interactions were assessed with two separate valance-based flexible factorial models were estimated in SPM8 with a within-subjects factor of arousal (high, low) and a between-subjects factor of group (HTAs, control) using the contrast images mentioned above. Specifically, in the first design, we modeled the effects of brain response to arousing pictures during viewing of unpleasant images using a 2 (image type: unpleasant high-arousal, unpleasant low-arousal) × 2 (group: HTAs, controls) mixed design, and in the second, the effects of brain response to arousing pictures during viewing of pleasant images using a 2 (image type: pleasant high-arousal, pleasant low-arousal) × 2 (group: HTAs, controls) mixed design. Note that we did not perform a 2x2x2 (valance x arousal x group) because we did not have sufficient power to explore a 3-way interaction. To test for significance, a voxel-wise threshold of p < 0.005 was applied, combined with a minimum cluster-extent of 26 contiguous voxels (702 mm 3 ), to yield a corrected cluster-level false positive rate of p <0.05 as determined by Monte Carlo simulations (similar to AlphaSim) [ 50 ] ( http://www2.bc.edu/~slotnics/scripts.htm ). We examined any interaction effects statistically in SPSS using the extracted cluster values from Marsbar ( http://marsbar.sourceforge.net/index.html ) in order to determine, through post-hoc comparisons, what BOLD response was driving the interaction."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 9,
+      "chunk_id": "362b0d67-5b77-45f6-a750-f74b2ddd52dc",
+      "cited_text": "Participants Healthy individuals and those who felt their anger experiences were problematic were recruited from the general population, through newspaper advertisements and word-of-mouth. Inclusion criteria were for native English speaking and not currently taking any medication. Exclusion criteria were the following: 1) any neurological condition, history of seizures, and/or head trauma with loss of consciousness (>30 minutes); 2) use of any psychoactive medication within 6-months prior to the study; 3) history of cardiovascular (e.g., high blood pressure), endocrinological, metabolic, oncological, or autoimmune diseases; 4) contraindications to MRI; 5) history of major psychiatric disorder other than IED or ASPD; 6) current alcohol intoxication or positive urine screens for psychoactive drugs or their metabolites (amphetamine or methamphetamine, cocaine, phencyclidine, benzodiazepines, cannabis, opiates, barbiturates, or inhalants)."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 10,
+      "chunk_id": "39a73ca9-9a73-4669-a161-34c5efd1f091",
+      "cited_text": "Thirty-seven male participants were grouped via median split using the State-Trait Anger Expression Inventory (STAXI-2) [ 3 , 39 , 40 ]. Specifically, the Trait Anger subscale divided subjects to the Trait Anger (HTAs) group [(N = 20, mean ± standard deviation, 25.5 ± 1.8) and control group (N = 17, 11.8 ± 0.49)]. Using a one-sample t-test, the HTAs' mean score was significantly higher, and the controls' was significantly lower, than the normative Trait Anger score at the 50 th percentile for men [ 40 ] (both p < 0.001), indicating that this split was a valid way of partitioning the groups. Participants underwent a comprehensive clinical interview consisting of the Structured Clinical Interview for DSM-IV Axis-I Disorders [ 41 ]; the Structured Clinical Interview for Axis-II personality disorders, specifically Cluster B (Antisocial Personality Disorder; ASPD) [ 42 ]; and an assessment for IED according to DSM-IV criteria (IED-IR) [ 43 ]. The psychiatric disorder IED is defined as the inability to resist aggressive impulses that result in repeated acts of verbal and/or physical aggression that are grossly out of proportion to the experienced provocation, affecting 7% of the US population (lifetime prevalence) [ 44 , 45 ]. This disorder has been associated with affect dysregulation, clinically substantial features of increased levels of trait anger and deficits in social-emotional information processing [ 46 , 47 ]."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 11,
+      "chunk_id": "cb2b72ab-b3b3-4e2d-95ed-fbd1da6952b1",
+      "cited_text": "Based on this clinical interview, nine HTAs had a diagnosis related to anger/aggression, of which five met criteria for IED, and four met criteria for ASPD. No psychopathology was found in controls. Importantly, the groups were matched on age, race, handedness, education, and estimates of verbal and non-verbal intelligence ( Table 1 ). Table 1. Demographics and estimates of intelligence for all study participants. <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Participants (all male)",
+            "Test",
+            "p",
+            "HTAs (n = 20)",
+            "Controls (n = 17)"
+          ],
+          [
+            "a",
+            "t",
+            "0.38",
+            "34.9 ± 8.3",
+            "32.7 ± 6.5"
+          ],
+          [
+            "b",
+            "χ",
+            "0.82",
+            "12 / 4 / 3 / 1",
+            "10 / 4 / 3 / 0"
+          ],
+          [
+            "Handedness (right/left)",
+            "χ",
+            "0.91",
+            "19/1",
+            "16/1"
+          ],
+          [
+            "Education (years)",
+            "t",
+            "0.62",
+            "13.1 ± 1.5",
+            "13.3 ± 1.59"
+          ],
+          [
+            "Verbal IQ: Wide Range Achievement Test III: Reading Scale",
+            "t",
+            "0.18",
+            "10.6 ± 3.8",
+            "12.1 ± 2.3"
+          ],
+          [
+            "Non-verbal IQ: WASI—Matrix Reasoning Subtest",
+            "t",
+            "0.33",
+            "10.0 ± 2.7",
+            "10.9 ± 2.8"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 12,
+      "chunk_id": "0374a7c3-44e9-4232-b20d-ad6b9ba803b9",
+      "cited_text": "Finally, since nine participants within HTAs had anger and/or aggression diagnosis (i.e., IED or ASPD) we conducted additional analyses on brain response to the IAPS images comparing these diagnosed participants to those without a diagnosis related to anger/aggression within HTAs. Within the HTA group only, using SPSS, we compared the brain response between participants with an anger/aggression diagnosis (i.e., IED or ASPD, n = 9) to those participants in the HTA group that did not meet criteria for and anger/aggression diagnosis (n = 11). Here we used independent t-test to compare the extracted values obtained in MARSBAR) for all significant clusters between the groups. No group differences were noted in brain response, or in demographic variables between participants (p > .26)."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 13,
+      "chunk_id": "5ed01ee9-0036-469e-b7f3-8db1bd4c3778",
+      "cited_text": "After exiting the scanner, a subset of participants (HTAs, n = 12; controls, n = 12) completed ratings for a selection of the fMRI task images (12 images); nine unique sequences of 12 images were created. Each picture was accompanied by two questions, measuring arousal and valence, respectively: Arousal: “How excited or calm does this make you feel?” Valence: “How pleasant or unpleasant does this make you feel?” All responses were recorded using a visual analogue scale (1–9; where 1 designated no arousal or unpleasant and 9 designated high arousal or pleasant)."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 14,
+      "chunk_id": "3ff04f14-fd6f-4437-ae53-a254f6057668",
+      "cited_text": "Open in a new tab a Values are frequencies or means ± standard deviation. b Race: Other (Asian / more than one race). Task Participants passively viewed a series of IAPS images [ 48 ], a normed image bank widely used in studies investigating the neural correlates of emotional processing [ 26 ]. This bank is comprised of emotion laden images selected with respect to ratings on the dimensions of valence and arousal. Using normative image values from male raters, and defining levels of arousal based on one standard deviation above or below the mean, we selected an image subset of 100 images (25 per condition) for use in the construction of each unique block presented in the fMRI: unpleasant high-arousal (violence, bodily mutilation, and threat), unpleasant low-arousal (people in distress, accidents), pleasant high-arousal (nudity, erotica), and pleasant low-arousal (nature scenes, infants). Normative means and standard deviations for each image condition and tests comparing the conditions are presented in Table 2 ."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 15,
+      "chunk_id": "f67213f6-6df9-4d6d-a11e-68ecedb23546",
+      "cited_text": "Table 2. Means and standard deviations for valence and arousal for the IPAS pictures in each condition and t-tests testing for significant differences between conditions. <cited_table> Open in a new tab a",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "",
+            "Mean",
+            "SD",
+            "Mean",
+            "SD"
+          ],
+          [
+            "Unpleasant-NA",
+            "2.88",
+            ".19559",
+            "4.58",
+            ".22630"
+          ],
+          [
+            "Unpleasant-HA",
+            "2.7516",
+            ".35293",
+            "6.0491",
+            ".18666"
+          ],
+          [
+            "Pleasant-NA",
+            "7.0133",
+            ".24203",
+            "4.4130",
+            ".20911"
+          ],
+          [
+            "Pleasant-HA",
+            "7.2879",
+            ".27704",
+            "6.6293",
+            ".26090"
+          ],
+          [
+            "Condition comparison",
+            "t-valence",
+            "p-value",
+            "t-arousal",
+            "p-value"
+          ],
+          [
+            "Unpleasant-NA vs Unpleasant-HA",
+            "1.145",
+            ".258",
+            "-6.662",
+            "< 0.001"
+          ],
+          [
+            "Pleasant-HA vs. Pleasant-NA",
+            "-1.436",
+            ".157",
+            "-8.125",
+            "< 0.001"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 16,
+      "chunk_id": "84ef578b-5c42-4ad1-b17c-788cc98a65b0",
+      "cited_text": "Norm values are taken from Lang PB, MM; Cuthbert BN. International Affective Picture System (IAPS): Affective Ratings of Pictures and Instruction Manual. 2005. Each image was presented for 6.75 seconds in blocks of four images of the same type (e.g., unpleasant high-arousal) presented serially. Blocks were separated by a fixation cross (inter trial interval) of 20 seconds, presented before the first image block, but not after the last image block. This fixation cross served as the implicit baseline for our fMRI analyses. Participants completed two runs, each with eight unique blocks (32 images per block; total of 64 different images). Both the blocks and the presentation of the images within each block were pseudorandomized and counterbalanced within and across runs, such that blocks of the same condition were not repeated serially and block sequences of four were not repeated in a run (e.g., ABCD, CDBA). During the task, participants viewed the images through MR-compatible goggles; presentation of stimuli was controlled using an IBM-compatible computer running the E-Prime 2.0 software (Psychology Software Tools, Pittsburgh, PA). Participants were instructed to keep their eyes open, not to move their head or body during the scan, and to press a button to confirm viewing each image. Prior to the first experimental run, participants were familiarized with the paradigm by completing a practice run of three blocks of neutral pictures."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 17,
+      "chunk_id": "1c48e10b-0ec5-4bd5-b8e5-8eaccdc103ef",
+      "cited_text": "Functional MRI Functional magnetic resonance imaging was performed on a 4T whole-body Varian/Siemens MRI scanner. The BOLD-fMRI responses were measured as a function of time using a T2*-weighted single-shot gradient-echo planar sequence (TE/TR = 20/1600 ms, 4 mm slice thickness, 1 mm gap, 33 coronal slices, 20 cm FOV, 64 × 64 matrix size, 90°-flip angle, 200 kHz bandwidth with ramp sampling, 470 time points, and 4 dummy scans to avoid non-equilibrium effects in the fMRI signal). Earplugs (28 dB sound attenuation; Aearo Ear TaperFit 2; Aearo Company) and headphones (30 dB sound attenuation; Commander XG MRI Audio System, Resonance Technology Inc.) were used to minimize scanner noise [ 49 ]."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 18,
+      "chunk_id": "88ebc65a-2d9d-4c99-8e33-12a0e894a379",
+      "cited_text": "Image preprocessing and statistical analyses Data were pre-processed and analysed using SPM8 (Wellcome Department of Cognitive Neurology, London UK) ( http://www.fil.ion.ucl.ac.uk/spm ) running on MATLAB 2007b (Mathworks Inc., Natick, MA). A six-parameter rigid-body transformation (3 rotations, 3 translations) was used for image realignment and to correct for head motion. Criteria for acceptable motion were <2 mm displacement and <2° rotation in any axis in any task run. The realigned datasets were spatially normalized to the standard stereotactic space of the Montreal Neurological Institute (MNI) using a 12-parameter affine transformation (3 translations, 3 rotations, 3 shears, 3 zooms), and a voxel size of 3-mm 3 . An 8-mm full-width-half-maximum Gaussian kernel spatially smoothed the data."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 19,
+      "chunk_id": "6a903bba-a40d-48f2-a92d-13997c6f5a9f",
+      "cited_text": "Image ratings To compare the subjective effects of arousal and group for the unpleasant images, we conducted a 2 x 2 repeated measures analysis of variance (ANOVA) with picture arousal (low vs. high) as the within subjects variable, and group (HTA vs. controls) as the between subjects variable. There was indeed a significant main effect for arousal [unpleasant: F(1,22) = 12.51, p = 0.002], validating the high and low-arousal distinction (high > low) in the task. Neither a main effect of group [unpleasant: F(1,22) = 2.76, p = 0.11], nor a group × arousal interaction [unpleasant: F(1,22) = 2.07, p = 0.16] reached significance [ 26 ]. Identical analyses were used to compare subjective effects of arousal for pleasant images (See Supporting Information)."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 20,
+      "chunk_id": "0be1faa8-76a3-4db3-8b4f-4b2828878a75",
+      "cited_text": "Results Brain response to unpleasant images There was a main effect of group for unpleasant images across arousal conditions such that HTAs showed higher left lateralized activations in the middle occipital gyrus (MGO), inferior frontal gyrus (IFG), middle frontal gyrus (MFG), mid-insula, and inferior parietal lobule (IPL) compared with controls ( Fig 1A ). Importantly, a group × arousal interaction emerged in the left pulvinar/thalamus. Post-hoc analyses revealed that, as compared to controls, HTAs had increased responses for high > low arousal unpleasant images ( Fig 1B ). Table 3 provides these and additional results found during the whole-brain analyses of brain response to unpleasant images. Further analyses showed that diagnosis of IED and ASPD did not drive these results within HTAs. Imaging results for pleasant images are found in the supporting information, S1 Table ."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 21,
+      "chunk_id": "5ee46ba4-bef5-48cb-a0cd-ce773f2fd6e9",
+      "cited_text": "Supporting information S1 Table. Results and discussion. Functional MRI activations to pleasant IAPS conditions of high and low arousal, inclusive of results and discussion on response to pleasant images. (DOCX) Click here for additional data file. (43.9KB,docx) Acknowledgments This work was supported by a grant from the National Institute of Health (nih.gov; R01MH090134 to N.A.K.) and grants from the National Institute on Drug Abuse (drugabuse.gov; 5T32DA007135-32 to R.P-C., K01DA037452 to S.J.M., F32DA033088 to M.A.P., and T32-DA007135-31 to K.B.)."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 22,
+      "chunk_id": "db3a9f62-42f1-41c0-91b3-91d7f780f5b6",
+      "cited_text": "Table 3. Significant activations to unpleasant images revealed by whole brain analysis. <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Contrast",
+            "aBrain Region",
+            "X",
+            "Y",
+            "Z",
+            "T",
+            "Cluster Size"
+          ],
+          [
+            "Main Effect of Arousal",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "High > Low",
+            "none",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Low > High",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Left ACC (BA 32)",
+            "-15",
+            "38",
+            "16",
+            "3.75",
+            "54"
+          ],
+          [
+            "",
+            "Right ACC (BA 32)",
+            "15",
+            "47",
+            "19",
+            "2.96",
+            "37"
+          ],
+          [
+            "Main Effect of Group",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "High Trait Anger > Control",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Left MOG (BA 18)",
+            "-27",
+            "-97",
+            "4",
+            "3.69",
+            "44"
+          ],
+          [
+            "",
+            "Left IFG (BA 6)",
+            "-36",
+            "2",
+            "31",
+            "5.81",
+            "163"
+          ],
+          [
+            "",
+            "Left MFG (BA 46)",
+            "-42",
+            "35",
+            "28",
+            "3.35",
+            "73"
+          ],
+          [
+            "",
+            "Left Insula (BA 48)",
+            "-36",
+            "-7",
+            "4",
+            "3.75",
+            "62"
+          ],
+          [
+            "",
+            "Left IPL Supramarginal (BA 40, 3)",
+            "-51",
+            "-28",
+            "25",
+            "4.44",
+            "210"
+          ],
+          [
+            "Control > High Trait Anger",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Right Precuneus (BA 19)",
+            "27",
+            "-82",
+            "34",
+            "4.71",
+            "73"
+          ],
+          [
+            "",
+            "Right Red Nucleus",
+            "0",
+            "-13",
+            "-8",
+            "4.69",
+            "260"
+          ],
+          [
+            "",
+            "Right Precuneus (BA 7)",
+            "21",
+            "-58",
+            "58",
+            "3.97",
+            "62"
+          ],
+          [
+            "",
+            "Right Postcentral (BA 5)",
+            "18",
+            "-55",
+            "70",
+            "3.97",
+            "54"
+          ],
+          [
+            "",
+            "Right Lingual (BA18)",
+            "12",
+            "-70",
+            "4",
+            "3.53",
+            "32"
+          ],
+          [
+            "Group × Arousal Interaction",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Left Thalamus/pulvinar",
+            "-12",
+            "-22",
+            "1",
+            "3.01",
+            "30"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 23,
+      "chunk_id": "0c415bbe-2aa6-47c9-bb0b-851c1cb978cb",
+      "cited_text": "The average percent signal change for all significant clusters were extracted with and were used to inspect for outliers (i.e., three standard deviations from the mean). No extracted fMRI-BOLD signals for any significant cluster were outside this range; therefore, no data were discarded from the analysis. Extracted data values were used to present the data in graphical form. T-maps were used to present significant clusters ( Fig 1B ). Fig 1. Brain response to unpleasant images. Open in a new tab (A) Main effect of group (HTAs > controls) for unpleasant images across arousal conditions. The HTAs exhibited increased activations within the left IFG/precentral gyrus, MFG, insula, and IPL compared with the control group when viewing unpleasant images. (B) A significant group × arousal interaction for unpleasant images emerged in the left thalamus (pulvinar) driven by the difference in brain response for arousal (high>low) within the HTAs [open bars; t(19) = 3.20, p = 0.003]. In the control group, no difference in the brain response to unpleasant images [diagonal filled bars; t(16) = -0.62, p = 0.54] emerged. Whole-brain significance threshold was set to p < 0.005, combined with a minimum cluster-extent of 26 contiguous voxels (702 mm 3 ), to yield a corrected cluster-level false positive rate of p < 0.05. IFG = inferior frontal gyrus, MFG = middle frontal gyrus, IPL = inferior parietal lobule. Red bars indicate unpleasant high-arousal images; white bars indicate unpleasant low-arousal images. ** p < 0.01."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 24,
+      "chunk_id": "a38aeeba-5a7c-4a63-b902-7ddbf5395fae",
+      "cited_text": "The present study focused on males. The question whether our results extend to female adults with high trait anger is a direction for future research. Although the amygdala is the structure most implicated in emotional processing [ 81 , 82 ] we did not find amygdala activation in either HTAs or controls to the visual stimuli, and more specifically the unpleasant images. One potential reason for lack of amygdala activation could be the configuration of the stimuli presented in one block (pleasant or unpleasant—varied on arousal) may influence the participant's processing for subsequent stimuli. Moreover, activation of the amygdala might not have been detected by the block design of the fMRI paradigm given that the amygdala habituates rapidly under aversive or fear stimulation [ 83 , 84 ]. Additionally we examined the processing of emotional visual stimuli in a high trait anger group which included participants with heterogeneous disorders characterized by aggressive symptoms (ASPD and IED). In the future, the use of a larger sample would allow for direct comparison between these subgroups."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 25,
+      "chunk_id": "c5c23405-6006-4051-80bf-741739cfb7cc",
+      "cited_text": "Currently, the relationship between elevated trait anger and neural activity during emotion processing is not well understood. It is postulated that the approach motivation in anger, modulates the evaluative response to salient stimuli [ 1 , 2 , 29 ]. This motivational theoretical model suggests that cortical regions are asymmetrically involved in approach and avoidance motivation, and that approach-related anger [ 30 ], associated with increased levels of left lateralized brain activity [ 31 , 32 ] and decreased levels of right frontal activity [ 2 ] reflects a bias or selective attention to negatively valenced stimuli. These network functions may share characteristic patterns in externalizing psychopathology. For example, individuals with intermittent explosive disorder (IED) and cocaine addiction show hyper-reactivity to error commission and left DLPFC positivity correlated with increased trait anger expression [ 33 ]. Others vulnerable to externalizing psychopathology have demonstrated reduced prefrontal cortex [medial (MPC), anterior and posterior cingulate cortex (ACC, PCC) and OFC] and increased insula and subcortical responses (amygdala, hippocampus, thalamus [ 34 – 38 ] on behavioral inhibitory control and emotional tasks; yet, little is known about the neural mechanisms underlying elevated trait anger."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 26,
+      "chunk_id": "4103fa81-81a0-4c91-b428-32d5d3b508aa",
+      "cited_text": "Across conditions, consistent with our hypotheses, group differences observed in response to unpleasant images appeared lateralized, where HTAs showed activations on the left hemisphere and controls showed activations on the right hemisphere. This lateralization effect is in line with a motivational system theory that relate aspects of the experience and expression of emotions such as anger, sadness, and fear [ 31 , 32 , 78 ] to specific patterns of regional brain activity. Here, an approach system, involved in approaching/attending to rewarding or appetitive stimuli is associated with greater left than right frontal activity, and an avoidance system, associated withdrawal/avoidance from aversive stimuli, is associated with greater right than left frontal activity [ 1 , 32 , 79 , 80 ]. Evidence suggests that individuals high in trait anger [ 30 ] exhibit increased levels of assertiveness and competitiveness which is a subcomponent of novelty seeking, that is itself associated with approach motivation [ 32 ] and left-dominant frontal neural activity [ 31 ]. Taken together, the increased left lateralized brain responses within the ventral fronto-parietal attention network suggest that individuals high in trait anger may have an attentional bias towards the unpleasant images which might be mediated by approach motivation. Further, right cortical activation seen in the control group may be involved in the modulation of arousal and threat response and avoidance-oriented attentional processes. These differences in activation patterns between groups may stem specifically from basic constitutional differences that underlie trait processes, since within HTAs those with psychiatric diagnosis did not differ from those without a diagnosis."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 27,
+      "chunk_id": "30f063f7-9353-4b44-bc60-ce7af04b146f",
+      "cited_text": "Introduction Anger is considered to be an approach-related emotional state incorporating physiological, affective, cognitive, and behavioral components which occur in response to unpleasant or undesired events [ 1 – 4 ]. The experience and expression of anger is demonstrated as high-arousal emotional reactivity to negatively valenced stimuli [ 2 – 8 ]. Some individuals are prone to experiencing anger, reflecting an enduring trait pattern of response [ 6 , 9 , 10 ]. Evidence has shown that individuals with elevated levels of anger demonstrate reduced self-control [ 11 ] while attributing disproportionate salience and preferentially attending particularly to negatively valenced stimuli or threatening cues [ 9 , 12 – 14 ]."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 28,
+      "chunk_id": "25f69b0c-9d61-48b8-aeee-ea00a9b56ee4",
+      "cited_text": "One important element that may modulate the neural response by individuals with high trait anger is autonomic response characterized by overall low level of physiological arousal. We recently documented reduced blood pressure and reduced OFC response to violent video content in a reactive aggressive sample [ 11 ]. Cardiovascular hypoarousal is directly associated with neural activity within areas of the anterior cingulate cortex, OFC, medial prefrontal cortices, and the amygdala and often in interaction with activity in the insula, and relay regions of the thalamus and brainstem [ 22 ]"
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 29,
+      "chunk_id": "4798883c-b160-4f5d-ba75-439300f429fb",
+      "cited_text": "Functional neuroimaging studies have implicated a network of brain regions subserving the processing of emotional stimuli encompassing the amygdala, insula, and prefrontal cortical (PFC) areas [e.g., medial and lateral PFC, and the orbitofrontal cortex (OFC)] [ 15 – 20 ]. Further, emotional processing of visual stimuli involves the visuospatial-attentional processing network, including the visual cortex, parietal cortex [ 21 ], dorsolateral prefrontal cortex (DLPFC), and thalamus [ 22 ]. These networks are also involved in motivated attention to the significance, or sensory distinctiveness of the stimuli, and are modulated by both stimulus valence (i.e., pleasant or unpleasant) and arousal levels [ 23 , 24 ]. The neural processing of arousal, or the intensity of the experience of an emotion, which can range from calming to exciting or agitating [ 25 ], has been associated with activation in the amygdala, insula, ventrolateral PFC, and dorsomedial PFC [ 25 – 28 ]."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 30,
+      "chunk_id": "33fca58b-8dba-43cc-9c91-872459abcf0f",
+      "cited_text": "More specifically regarding the first result, we found increased engagement of the salience and the fronto-parietal attention networks (i.e., MFG/IFG, mid insula, and parietal regions) in HTAs relative to controls in response to viewing the unpleasant pictures [ 24 ]. The PFC and insula are part of a salience network that has extensive connectivity with the subcortical structures that underlie interoceptive autonomic processing [ 23 ]. Activation in this network, strongly influenced by motivational salience of the stimuli, was heightened while viewing negative images [ 51 ]. Prefrontal regions and insula are involved in the appraisal of emotional stimuli [ 52 – 54 ], emotion regulation, expression of emotion, explicit threat evaluation [ 55 ], and salience detection [ 23 , 24 ]. The insula is commonly activated in tasks that are associated with the processing of negative emotion reactivity [ 56 , 57 ] such as disgust, sadness [ 58 – 60 ], negative and visceral affective sensation and integration [ 53 , 58 , 60 ]. Although part of the salience network, the insula has also been found to coactivate with the ventral fronto-parietal attention network, with greater insular activity reflecting increased attentional bias to salient stimuli [ 61 ]. It has been postulated that increased activation of this region of the insula in emotion tasks involves initiation of attentional control, while engaging higher-order control processes [ 62 ] in tandem with salience discrimination and integration of sensory information [ 63 ]. Taken together, this pattern of neural activity may indicate emotional arousal through activation of the attentional and salience networks."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 31,
+      "chunk_id": "a963f64c-e0d6-4efa-b338-4416e87d21cf",
+      "cited_text": "Increased activation levels in IFG and mid-posterior insula in HTAs was also associated with increased inferior parietal lobule activity, supporting an increased recruitment of the ventral fronto-parietal attention network in individuals with high anger [ 24 , 64 ]. Within this network, the IFG, as part of the broader DLPFC, has been implicated in cognitive control and plays an important role in the processing of emotion mechanisms[ 65 ]. Activation of this region has been observed during various emotional processes such as emotion recognition and evaluation [ 66 , 67 ] and emotional perspective taking [ 68 ] with the degree of activation correlating with the degree of interpersonal involvement with the stimuli [ 68 ]. In this task, activation in the DLPFC potentially reflects an activation of the frontoparietal attention network, suggesting increased attention to the unpleasant images. Thus, one interpretation of the increased activation in the IFG in the HTA group in response to the unpleasant pictures is that the effect of increased activation relative to controls was due to a greater attentional bias towards threatening pictures in men who exhibit elevated levels of trait anger. This interpretation, however, must be tested more directly in future studies. Given the relatively modest effect sizes in these results it is probable that stronger effects can be attained through experimental paradigms that have a clear component of attentional effort."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 32,
+      "chunk_id": "6e3a778f-09a4-4f47-8abd-19c2fb04e19f",
+      "cited_text": "There was no finding of self-report arousal differences between the groups. However, perhaps supporting a heightened arousal specific to HTAs in response to unpleasant images, we found a group × arousal interaction in the left pulvinar. The pulvinar has an integrative function in bottom-up visual attention allocation functional loops, linking it to selective attention [ 69 – 74 ] to motivationally relevant features (salience) of unpleasant visual stimuli [ 75 ]. Additionally, it plays an important role in coordinating and refining affective processing in dorsal and ventral (what and where) visual cortices involved in visual processing [ 76 , 77 ]. Here it appears that unpleasant high-arousal images differentially activate the pulvinar, thereby highlighting its role in automatic, directed attention and the signaling of the salience of the visual stimuli. It is important to note that a valid measure of attentional bias is needed to show a correlation with pulvinar signals in future studies to further validate our hypothesis. Likewise, a behavioral response directly measuring anger after each trial could increase the observed effects and would be better linked the fMRI findings."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 33,
+      "chunk_id": "ef41b5e0-c795-4fdf-9e50-ecc6920249d6",
+      "cited_text": "In conclusion, individuals high in trait anger demonstrate a unique pattern of neural activity distinguished by increased activation in the ventral fronto-parietal attention—salience networks during passive viewing of unpleasant images. Importantly, the activation in the pulvinar further supports our notion of automatic attentional bias to high-arousal unpleasant images in HTAs. In some cases, this increased activation may be associated with biased visual attention and increased engagement which were not observed in response to other types of highly arousing visual stimuli (e.g. pleasant, or pornographic images; supplement). Thus, this study is an important first step in exploring the neural correlates of emotion processing in angry individuals, a direction of research that is essential for uncovering potential effects of increased attention or sensitivity to negatively valenced cues. Insofar as anger is often a precursor to aggressive behavior, our results could also have important clinical implications and are relevant to understanding psychiatric conditions such as antisocial personality disorder, intermittent explosive disorder, and depression that are marked by increased negative emotions such as anger. Reducing the reactivity to salient aversive stimuli of these specific regions/systems through biofeedback and/or pharmacological interventions may be a candidate approach for novel therapeutics."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 34,
+      "chunk_id": "b4363668-a65a-4678-a868-5b5db0d6ce46",
+      "cited_text": "Because anger is often a precursor for violent behavior, there are clinically relevant implications to understanding psychiatric conditions that are marked by elevated levels of anger [i.e., IED, antisocial personality disorder (ASPD)]. As such, modulating neural reactivity to aversive stimuli by individuals with high trait anger through biofeedback for example may be a candidate approach for therapeutic intervention. Methods Ethics statement This research was approved by the Institutional Review Board (IRB) at Stony Brook University. All individuals provided written informed consent in accordance to the IRB prior to study participation."
+    },
+    {
+      "source_id": "483c2bb5-0659-46dd-8475-42f4975c5434",
+      "citation_number": 35,
+      "chunk_id": "1477d123-58a1-48ce-99a9-d8ec734aeb2c",
+      "cited_text": "Discussion In the current study, we investigated the influence of trait anger on the neural response to unpleasant and pleasant visual stimuli, selected based on high and low arousal. To the best of our knowledge, this is the first fMRI investigation that identifies distinct neural circuitry associated with the processing of unpleasant images as a function of elevated trait anger. We documented unique left lateralized activation in the IFG, MFG, and mid-posterior insula during viewing of unpleasant images in HTAs as compared to controls. We further found that HTAs had increased BOLD signal to high-arousing but not low-arousing unpleasant images relative to controls in the thalamus/pulvinar."
+    }
+  ]
+}

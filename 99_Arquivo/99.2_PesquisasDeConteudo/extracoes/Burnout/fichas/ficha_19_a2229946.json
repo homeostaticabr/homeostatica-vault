@@ -1,0 +1,458 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Bennett MM, Tomas CW, Fitzgerald JM [1, 2].\n- **Exact Full Title:** Relationship between heart rate variability and differential patterns of cortisol response to acute stressors in mid-life adults: A data-driven investigation [1, 3].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Stress Health*, 2023 Oct 3 (Issue date: 2024 Jun);40(3):e3327 [3, 4]. DOI: 10.1002/smi.3327; PMCID: PMC12889120; PMID: 37786944; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12889120/ [3, 4].\n- **Study Design:** Human cross-sectional laboratory-based acute stress-induction study using secondary data from the longitudinal Midlife in the United States (MIDUS) Refresher Biomarker Project (2012–2016), analysed via data-driven latent growth mixture modelling (LGMM) and partial Pearson's correlations [5-7].\n- **Population / Sample:** *N* = 386 mid-life and older adults in the United States (mean age = 49.04 years, *SD* = 12.14; 208 female [53.9%]; 281 White [72.80%], 22 Black and/or African American [5.70%], 6 Native American/Alaska Native Aleutian Islander/Eskimo [1.55%], 5 Asian [1.30%], 1 Native Hawaiian/Pacific Islander [0.26%], 19 Other [4.92%], 52 not reported/missing [13.47%]; mean BMI = 30.58 kg/m², *SD* = 7.47) [8]. Of *N* = 863 invited from the MIDUS Refresher Biomarker Project (a substudy of 3,577 MIDUS Refresher adults), *N* = 779 completed the stress protocol, *N* = 701 had complete cortisol data across all five samples plus awakening lag, *N* = 480 had eligible HRV data, and *n* = 32 outliers (±3 SD) and *n* = 52 participants missing covariates were excluded to yield the final *N* = 386 [5, 9, 10]. *Note:* Occupational burnout is not measured or examined in this study [4, 5].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Measured Constructs, Biomarkers, Physiological Parameters, and Tasks:**\n  - **Acute Cognitive Stress Tasks:** A 90-minute standardized laboratory stress-induction protocol comprising two randomized, counter-balanced 6-minute cognitive stress tasks—a computerized Stroop colour-word matching task and the Morgan and Turner Hewitt (MATH) adaptive mental arithmetic task (1- to 3-digit addition/subtraction)—each followed by a 6-minute recovery period after an 11-minute seated baseline [6, 11, 12].\n  - **Salivary Cortisol (nmol/L):** Collected via Salivette® cotton swabs at five timepoints (Cort 1: laboratory arrival; Cort 2: post-practice habituation baseline just prior to stress tasks; Cort 3: immediately after the second task's 6-minute recovery; Cort 4: ~24 minutes after first stressor onset; Cort 5: after a 30-minute rest, ~54 minutes after first stressor onset) and natural-log transformed [9, 13-15]. Two change metrics were computed: **Δ stress-induced cortisol** (Cort 2 baseline to individual peak across Cort 3 and Cort 4) and **Δ post-stress cortisol** (individual peak across Cort 3 and Cort 4 to Cort 5) [15].\n  - **Heart Rate Variability (HRV):** Continuous electrocardiogram (ECG) beat-to-beat R-R intervals partitioned into seven 300-second epochs (HRV 1–2: 11-minute baseline; HRV 3 and HRV 5: during each stress task; HRV 4 and HRV 6: during each recovery period; HRV 7: post-second recovery) [16]. Time-domain root mean square of successive differences (RMSSD) was natural-log transformed, and **HRV Reactivity** was computed as the difference between mean baseline (HRV 1–2) and mean stress (HRV 3, HRV 5) [9, 16, 17].\n  - **Additional Cardiovascular & Health Metrics (Supplementary Material S1):** Blood pressure (BP) and heart rate (HR) reactivity, plus mental and physical health metrics [18-20].\n  - **Covariates:** Age, gender, minutes since awakening to first cortisol sample, hours since last meal, total Metabolic Equivalent of Task (MET) minutes/week, Body Mass Index (BMI), exogenous sex hormone use (yes/no), and antihypertensive medication use (yes/no) [8, 21, 22].\n- **Empirical Findings (Significant vs. Non-Significant Directions):**\n  - **LGMM Cortisol Trajectories:** A 3-class model with covariates provided the optimal fit (BIC = 11,028.63, AIC = 10,945.56, SABIC = 10,962.00, entropy = 0.73), identifying [10, 23, 24]:\n    1. **'Prototypical' subgroup (*n* = 309, 80.05%):** Expected rise, peak, and fall; Cort 3 was significantly higher than Cort 2 baseline (*t*(308) = −2.73, *p* < 0.01), Cort 4 (*t*(308) = 3.05, *p* < 0.01), and Cort 5 (*t*(308) = 4.59, *p* < 0.01) [10, 24, 25].\n    2. **'Rise' subgroup (*n* = 49, 12.69%):** Started low and increased throughout; Cort 3 was significantly higher than baseline (*t*(48) = −3.47, *p* < 0.01), and Cort 5 was significantly higher than Cort 3 (*t*(48) = −2.93, *p* < 0.01) [10, 24, 25].\n    3. **'Decline' subgroup (*n* = 28, 7.25%):** Started high at arrival and declined significantly at each subsequent timepoint following Cort 1 (*p*'s < 0.01) [10, 24, 25].\n  - **Cortisol–HRV Associations Within Subgroups (Bonferroni *α* = 0.008, controlling for antihypertensive medication):**\n    - In the **'prototypical' subgroup**, Δ post-stress cortisol was positively correlated with HRV Reactivity (*r*(306) = 0.19, *p* < 0.001, 95% CI [0.19, 0.68]), indicating that greater HRV during stress was associated with a greater post-stress decline in cortisol from its maximum [4, 26].\n    - Δ post-stress cortisol and HRV Reactivity were **unrelated** in the **'decline' subgroup** (*p* = 0.551), the **'rise' subgroup** (*p* = 0.271), and the combined atypical group (*N* = 77; *r*(75) = −0.13, *p* = 0.269) [18, 26].\n    - Δ stress-induced cortisol was **unrelated** to HRV Reactivity across all three subgroups (*p*'s > 0.05) and in the combined atypical group (*r*(75) = 0.20, *p* = 0.089) [18, 26].\n  - **Additional Cardiovascular & Health Findings:** Greater BP rise during stress was related to greater cortisol decline at recovery **only** in the prototypical group [19]. HRV Reactivity was negatively correlated with HR Reactivity in the prototypical and rise groups [27]. No significant differences emerged between trajectory groups on tested mental and physical health metrics [20].\n  - **Demographic & Covariate Effects:** Men had higher Δ stress-induced cortisol (*t*(384) = −3.37, *p* < 0.01, *d* = 0.32) and Δ post-stress cortisol (*t*(384) = −2.18, *p* = 0.03, *d* = 0.34) than women [28]. Lower BMI was associated with greater Δ post-stress cortisol decrease (*r*(384) = −0.12, *p* = 0.02) [28]. Sex hormone users had lower Δ stress-induced cortisol (*t*(384) = −2.34, *p* = 0.02, *d* = 0.32) and lower HRV Reactivity (*t*(384) = −1.69, *p* = 0.046, *d* = 0.12) than non-users [28, 29]. Fewer minutes since awakening correlated with greater HRV Reactivity (*r*(384) = −0.11, *p* = 0.03) [29]. Age, meal timing, MET minutes/week, and antihypertensive medication were unrelated to HRV or cortisol metrics, and the three LGMM subgroups did not differ on any demographic or lifestyle covariates (*p*'s ≥ 0.13) [22, 28, 29].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **HPA-Axis & Cortisol Dynamics:** Cortisol facilitates increased blood glucose to supply energy for stressor demands and initiates a negative feedback loop via the HPA-axis to inhibit further secretion and restore homeostasis, typically peaking in saliva 20–30 minutes post-stressor onset (Bozovic et al., 2013; Kirschbaum & Hellhammer, 2000; Rotenberg & McGrath, 2016) [30]. Normal salivary cortisol ranges from 0.20–1.41 μg/dl (5.52–28.92 nmol/L) in the morning and 0.04–0.41 μg/dl (1.10–11.32 nmol/L) in the afternoon (Bozovic et al., 2013) [31].\n- **Atypical Cortisol & Health Outcomes:** Blunted cortisol reactivity to acute stress is linked to obesity, addictions, fibromyalgia, bulimia, depression, and insomnia risk (Carroll et al., 2017; Coppens et al., 2018; Reffi et al., 2022), whereas elevated cortisol reactivity is linked to high blood pressure and hypertension (al'Absi et al., 1994; Witbracht et al., 2015) [31]. Interindividual variation is partially influenced by gender, age, corticosteroid-binding globulin, genetic polymorphisms, personality, chronic stress, and social support (Foley & Kirschbaum, 2010), as well as BMI/adiposity (Jackson et al., 2017) and psychiatric status (Zorn et al., 2017) [21, 31, 32].\n- **Vagal Regulation & HRV:** Vagal activity governed by the autonomic nervous system is theorized to exert an inhibitory, top-down influence on the HPA-axis during stress, aiding return to homeostasis (Bozovic et al., 2013; Sloan et al., 2017; Thayer & Sternberg, 2006) [33]. Low HRV is associated with emotion dysregulation, psychopathology, cardiovascular disease, and mortality (Sin et al., 2016; Thayer et al., 2010, 2012), whereas high HRV is associated with context-appropriate biological recovery and emotional control (Thayer et al., 2012; Weber et al., 2010) [33].\n- **Prior Cortisol–HRV & Trajectory Studies:** Lower anticipatory HRV predicted higher stress-induced cortisol (Pulopulos et al., 2018), and stress-induced HRV decreases predicted steeper cortisol increases in adolescents during the Trier Social Stress Test (Glier et al., 2022), though several studies found null associations using mean-difference approaches (Altemus et al., 2001; Bosch et al., 2009; Looser et al., 2010; Marca et al., 2011) [34, 35]. Prior trajectory studies identified three cortisol patterns in resting children (Van Ryzin et al., 2009) and in healthy women under prolonged acute stress, where moderate responders had less negative affect than hyper- or mild-responders (Admon et al., 2017) [27].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n*(Note: This source investigates acute laboratory stress physiology in mid-life adults rather than occupational burnout; items below reflect only mechanisms explicitly documented in this source.)*\n\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Adaptive acute stress responding is characterized by cortisol rising, peaking at 20–30 minutes, and initiating HPA-axis negative feedback to inhibit further secretion and return the body to homeostasis, alongside sustained vagal activity exerting inhibitory top-down regulation on the HPA-axis [30, 33, 36]. Deviations from this prototypical trajectory—manifesting as blunted/declining or persistently rising cortisol profiles—are accompanied by an uncoupling of cortisol recovery from HRV and blood pressure reactivity, reflecting uncoordinated biological stress-response systems [19, 37].\n- **1. Operational Definition:** While occupational burnout is not defined, acute biological stress responding is operationalized through **Δ stress-induced cortisol** (change from habituated baseline to peak), **Δ post-stress cortisol** (change from peak to 54-minute post-onset recovery), and **HRV Reactivity** (change in RMSSD from baseline to stress tasks) [15, 17]. Adaptive responding is defined by a 'prototypical' cortisol rise-and-fall trajectory paired with vagally mediated HRV regulation, whereas 'atypical' responding comprises persistently 'decline' or 'rise' trajectories [4, 10, 33, 37].\n- **2. Associated or Derived Emotions:** Secondary literature cited in the source links low HRV to emotion dysregulation [33], high HRV to greater self-reported control of emotions following stressor cessation [33], and distinct cortisol trajectories ('moderate-response' vs. 'hyper-response' and 'mild-response') to differential stress-induced negative affect [27].\n- **4. Phases / Temporal Progression:** The source details an acute 90-minute temporal progression: arrival (Cort 1), post-practice habituation baseline (Cort 2; 11-minute resting HRV 1–2), two 6-minute cognitive stressors (HRV 3, HRV 5) each followed by 6-minute recovery (HRV 4, HRV 6; Cort 3), peak window at ~24–30 minutes post-stressor onset (Cort 4), and extended 30-minute rest/recovery at ~54 minutes post-onset (Cort 5; HRV 7) [6, 11, 14-16]. Anticipatory, stress-task, and post-stress recovery phases show temporally distinct autonomic–endocrine relationships [34, 36, 38].\n- **10. Main Triggers:** Standardized laboratory acute cognitive stressors: the computerized Stroop colour-word matching task and the Morgan and Turner Hewitt (MATH) adaptive mental arithmetic task [11, 12]. Secondary literature also cites the Trier Social Stress Test (TSST) and Cold Face Test [34, 35].\n- **11. Possible Systemic Origins:** Empirical covariates and cited factors shaping stress reactivity include gender, age, BMI, exogenous sex hormone use, time since awakening, corticosteroid-binding globulin levels, genetic polymorphisms, personality type, chronic stress, and social support [21, 28, 29, 31]. However, distinct cortisol trajectories persisted even after controlling for age, gender, awakening lag, meal timing, physical activity, BMI, and sex hormones, indicating undetermined contributing factors [22, 27, 32].\n- **12. Neurobiology (Circuits & Brain Regions):** No neuroimaging or specific brain regions were measured in the study; mechanistically, the source discusses top-down autonomic nervous system regulation via vagal activity inhibiting the hypothalamic–pituitary–adrenal (HPA) axis [30, 33].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Salivary cortisol (nmol/L) acts to elevate blood glucose for stressor energy demands and triggers HPA-axis negative feedback [13, 30]. Exogenous sex hormones (contraceptives, androgens/anabolic steroids, oestrogens, gonadotropins, progestins, sex hormone combinations, GnRH and analogues) significantly lowered both Δ stress-induced cortisol and HRV Reactivity [21, 28, 29]. Corticosteroid-binding globulin is also cited as a contributor to interindividual cortisol variability [31].\n- **14. Systemic Physiological Responses:** Continuous ECG-derived RMSSD (time-domain index of vagally mediated HRV), heart rate (HR Reactivity negatively correlated with HRV Reactivity in prototypical and rise groups), and blood pressure (greater BP rise during stress correlated with greater post-stress cortisol decline in the prototypical group) [16, 19, 27].\n- **15. Stress Axes Activation (HPA & SAM):** HPA-axis activation exhibits three distinct trajectories ('prototypical' rise-peak-fall, 'decline' from elevated arrival baseline, and 'rise' from low baseline without recovery) [10, 25, 37]. Autonomic/vagal activity exerts an inhibitory influence on HPA-axis activity during stress to facilitate post-stress cortisol decline and homeostasis, but this coordination is absent in atypical cortisol trajectories [26, 33, 36, 37].\n- **16. Associated Functional Complaints:** Authors found no significant differences between trajectory subgroups on tested mental and physical health metrics [20]. Cited literature associates blunted cortisol reactivity with obesity, addictions, fibromyalgia, bulimia, depression, and insomnia risk, and elevated cortisol reactivity with high blood pressure and hypertension [31].\n- **18. Subtle or Latent Signs:** Latent growth mixture modelling (LGMM) uncovers unobserved heterogeneity—specifically 'rise' (12.69%) and 'decline' (7.25%) subgroups—and baseline basal cortisol differences prior to acute stressors that are obscured by traditional mean-difference or area-under-the-curve (AUC) analyses [4, 24, 27, 35].\n- **19. Protective & Regulation Strategies:** Higher vagally mediated HRV during stress is associated with greater post-stress cortisol recovery in prototypical responders [26, 36], and cited literature links high HRV to greater biological recovery and post-stress emotional control [33]. The authors suggest future research should test HRV biofeedback training as a potential intervention for governing prototypical stress responses [36].\n- **20. Integrative Psychophysiological Loop:** In 'prototypical' responders, higher vagally mediated HRV during acute cognitive stress is coupled with steeper post-stress cortisol decline (and greater stress-induced BP rise is similarly coupled with cortisol recovery), supporting a coordinated autonomic–endocrine feedback loop returning the organism to homeostasis; in 'rise' and 'decline' responders, this psychophysiological coupling breaks down [19, 33, 36, 37].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers include salivary cortisol (nmol/L), ECG-derived RMSSD (HRV), heart rate, blood pressure, BMI, and MET minutes/week [13, 16, 18, 21]. Cited literature links low HRV to emotion dysregulation, psychopathology, cardiovascular disease, and mortality, and atypical cortisol responses to metabolic, pain, eating, mood, sleep, and hypertensive conditions [31, 33].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Correlational Design:** Relationships between cortisol and HRV within subgroups are correlational and cannot establish causality (e.g., whether HRV–cortisol coupling drives prototypical responding or vice versa) [20].\n- **Absence of an Anticipatory Stress Phase:** The MIDUS protocol lacked a distinct anticipatory stress phase, precluding investigation of HRV during stress anticipation, which has been shown to relate to cortisol reactivity in temporally distinct ways [38].\n- **Racial Homogeneity:** The sample was largely racially homogeneous (reported as over 80% White in the Discussion; 72.80% White with 13.47% missing in Table 1), limiting generalizability to racially diverse populations [8, 38].\n- **Older Age Demographic:** With a mean age of 49 years, findings may not generalize to younger adults, particularly because HRV tends to decrease with age [38].\n- **Small Atypical Subgroup Sizes:** The 'decline' (*n* = 28) and 'rise' (*n* = 49) subgroups had smaller sample sizes, potentially limiting statistical power to detect associations with mental and physical health outcomes or determine whether atypical profiles reflect maladaptive HPA-axis dysregulation versus healthy variability [20].\n\n---\n\n### E. Items Not Covered in This Source\n`3, 5, 6, 7, 8, 9, 17` *(Additionally, occupational burnout itself is not addressed anywhere in this source; items 0, 1, 2, 4, 10–16, and 18–21 are extracted solely with respect to acute stress, cortisol trajectories, and HRV.)* [4, 5, 37]",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Occupational Burnout\nADDITIONAL SCOPE: Foco: Burnout ocupacional em público geral e trabalhadores.\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "40c5b615-1080-4677-8f1d-80fca7af8892",
+  "sources_used": [
+    "a2229946-44b9-4085-a71c-63b56c227895"
+  ],
+  "citations": {
+    "1": "a2229946-44b9-4085-a71c-63b56c227895",
+    "2": "a2229946-44b9-4085-a71c-63b56c227895",
+    "3": "a2229946-44b9-4085-a71c-63b56c227895",
+    "4": "a2229946-44b9-4085-a71c-63b56c227895",
+    "5": "a2229946-44b9-4085-a71c-63b56c227895",
+    "6": "a2229946-44b9-4085-a71c-63b56c227895",
+    "7": "a2229946-44b9-4085-a71c-63b56c227895",
+    "8": "a2229946-44b9-4085-a71c-63b56c227895",
+    "9": "a2229946-44b9-4085-a71c-63b56c227895",
+    "10": "a2229946-44b9-4085-a71c-63b56c227895",
+    "11": "a2229946-44b9-4085-a71c-63b56c227895",
+    "12": "a2229946-44b9-4085-a71c-63b56c227895",
+    "13": "a2229946-44b9-4085-a71c-63b56c227895",
+    "14": "a2229946-44b9-4085-a71c-63b56c227895",
+    "15": "a2229946-44b9-4085-a71c-63b56c227895",
+    "16": "a2229946-44b9-4085-a71c-63b56c227895",
+    "17": "a2229946-44b9-4085-a71c-63b56c227895",
+    "18": "a2229946-44b9-4085-a71c-63b56c227895",
+    "19": "a2229946-44b9-4085-a71c-63b56c227895",
+    "20": "a2229946-44b9-4085-a71c-63b56c227895",
+    "21": "a2229946-44b9-4085-a71c-63b56c227895",
+    "22": "a2229946-44b9-4085-a71c-63b56c227895",
+    "23": "a2229946-44b9-4085-a71c-63b56c227895",
+    "24": "a2229946-44b9-4085-a71c-63b56c227895",
+    "25": "a2229946-44b9-4085-a71c-63b56c227895",
+    "26": "a2229946-44b9-4085-a71c-63b56c227895",
+    "27": "a2229946-44b9-4085-a71c-63b56c227895",
+    "28": "a2229946-44b9-4085-a71c-63b56c227895",
+    "29": "a2229946-44b9-4085-a71c-63b56c227895",
+    "30": "a2229946-44b9-4085-a71c-63b56c227895",
+    "31": "a2229946-44b9-4085-a71c-63b56c227895",
+    "32": "a2229946-44b9-4085-a71c-63b56c227895",
+    "33": "a2229946-44b9-4085-a71c-63b56c227895",
+    "34": "a2229946-44b9-4085-a71c-63b56c227895",
+    "35": "a2229946-44b9-4085-a71c-63b56c227895",
+    "36": "a2229946-44b9-4085-a71c-63b56c227895",
+    "37": "a2229946-44b9-4085-a71c-63b56c227895",
+    "38": "a2229946-44b9-4085-a71c-63b56c227895"
+  },
+  "references": [
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 1,
+      "chunk_id": "caa9ae3d-bd80-450f-a9e9-4a341fe91461",
+      "cited_text": "Relationship between heart rate variability and differential patterns of cortisol response to acute stressors in mid-life adults: A data-driven investigation Meghan M Bennett Meghan M Bennett 1 Department of Psychology, Marquette University, Milwaukee, Wisconsin, USA Find articles by Meghan M Bennett 1 , Carissa W Tomas Carissa W Tomas 2 Division of Epidemiology and Social Sciences, Institute for Health and Equity, Medical College of Wisconsin, Milwaukee, Wisconsin, USA Find articles by Carissa W Tomas 2 , Jacklynn M Fitzgerald"
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 2,
+      "chunk_id": "ad742d55-70e8-49df-b430-58370b7398bf",
+      "cited_text": "Jacklynn M Fitzgerald 1 Department of Psychology, Marquette University, Milwaukee, Wisconsin, USA Find articles by Jacklynn M Fitzgerald 1 Author information Article notes Copyright and License information 1 Department of Psychology, Marquette University, Milwaukee, Wisconsin, USA 2 Division of Epidemiology and Social Sciences, Institute for Health and Equity, Medical College of Wisconsin, Milwaukee, Wisconsin, USA ✉ Correspondence : Meghan M. Bennett, Department of Psychology, Marquette University, Cramer Hall, 317, 604 N. 16th St., Milwaukee, WI 53233, USA. meghan.bennett@marquette.edu"
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 3,
+      "chunk_id": "0f0795ed-9412-41f6-8de2-6cb54f366073",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC12889120/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Stress Health . Author manuscript; available in PMC: 2026 Feb 11. Published in final edited form as: Stress Health. 2023 Oct 3;40(3):e3327. doi: 10.1002/smi.3327 Search in PMC Search in PubMed View in NLM Catalog Add to search"
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 4,
+      "chunk_id": "f06fdc8a-5edb-4286-a3c4-3e5e8af664c4",
+      "cited_text": "Issue date 2024 Jun. PMC Copyright notice PMCID: PMC12889120 NIHMSID: NIHMS2143634 PMID: 37786944 The publisher's version of this article is available at Stress Health Abstract Cortisol and heart rate variability (HRV) are well-established biomarkers of the human stress response system. While a relationship between cortisol and HRV is assumed, few studies have found evidence of their correlation within single study designs. One complication for isolating such a relationship may lie in individual variability in the cortisol response to stress such that atypical cortisol responding (i.e., elevated or blunted) occurs. To-date, studies on the cortisol response have employed traditional mean-difference-based approaches to examine average magnitude change in cortisol over time. Alternatively, data-driven trajectory modelling, such as latent growth mixture modelling, may be advantageous for quantifying cortisol based on patterns of response over time. Latent growth mixture modelling was used in N = 386 adults to identify subgroups based on trajectories of cortisol responses to stress. The relationship between cortisol and HRV was tested within subgroups. Results revealed a 'prototypical' subgroup characterised by expected rise and fall in cortisol response to stress ( n = 309), a 'decline' subgroup ( n = 28) that declined in cortisol after stress, and a 'rise' subgroup ( n = 49) that increased in cortisol after stress. Within the 'prototypical' subgroup, greater HRV during stress was associated with decline in cortisol after stress from its maximum ( r (306) = 0.19, p < 0.001). This relationship failed to emerge in the 'decline' and 'rise' subgroups ( p > 0.271). Results document different patterns of cortisol response to stress; among those who exhibit a 'prototypical' response, changes in HRV during stress are related to changes in cortisol after stress."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 5,
+      "chunk_id": "9e7f9d30-b91a-4c81-a9fc-0da90a977736",
+      "cited_text": "2 |. METHODS 2.1 |. Participants The Midlife in the United States (MIDUS) Refresher study is a longitudinal investigation of health, well-being, and ageing, which collected self-report written and phone interview data from 3577 adults in the US. The present study used data obtained from the publicly available Midlife in the United States (MIDUS) Refresher Biomarker Project (data available via public repository hosted by the Inter-university Consortium for Political and Social Research: https://www.icpsr.umich.edu ), a sub study of the MIDUS Refresher which involved 863 adults who partook in an acute stress protocol. Data reported herein are from participants who completed survey data and a laboratory-based stress test between the years of 2012 and 2016. Further demographics are described below in Results."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 6,
+      "chunk_id": "ae35613c-3e07-493a-9f61-4ca25f02c2c8",
+      "cited_text": "2.2 |. Procedure Participants stayed overnight at one of three research facilities (i.e., UCLA, University of Wisconsin, Georgetown University) for a 2 day visit. Participants were asked to avoid caffeine and nicotine after midnight. On the morning of the second day, data was collected from participants in response to a standardized laboratory-based experimental stress-induction protocol lasting approximately 90 min (Love et al., 2010). A detailed protocol is available on the Midlife in the United States (MIDUS Refresher): Biomarker Project, 2012–2016 (ICPSR 36901) website ( https://www.icpsr.umich.edu/web/ICPSR/studies/36901 )."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 7,
+      "chunk_id": "03201511-4c99-45f2-bb61-cbca8887c639",
+      "cited_text": "We first used LGMM to examine if individual trajectories of cortisol existed across participants. Subsequently, a number of metrics were calculated to define cortisol and RMSSD changes during the stress tasks. The relationship between cortisol and RMSSD metrics was then tested within subgroups identified via LGMM using partial Pearson's correlation. 2.6.1 |. Latent growth mixture modelling Latent growth mixture modelling was completed using the R version 4.0.2 lcmm package ( Proust-Lima et al., 2017 ). To evaluate 1 to 6 class solutions with and without the inclusion of covariates, 12 models were run. In order to tune hyperparameters, an automatic grid search of 50 random initial values was employed ( Proust-Lima et al., 2017 ). Splines were used as the link function as they are useful for assessing non-linear relationships ( Perperoglou et al., 2019 ). Final model estimates were selected that generated the best-log likelihood estimate following 100 iterations ( Proust-Lima et al., 2017 ). Final class selection was decided when the addition of a class failed to improve fit indices. The highest posterior probability of class membership was used to assign individuals to a trajectory."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 8,
+      "chunk_id": "87602f41-08cf-4b55-904c-6bb23e69d716",
+      "cited_text": "TABLE 1. Sample demographics ( N = 386). <cited_table>",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "",
+            "Mean (SD)"
+          ],
+          [
+            "Age in years",
+            "49.04 (12.14)"
+          ],
+          [
+            "Minutes since awakening to first cortisol sample",
+            "196.41 (60.95)"
+          ],
+          [
+            "Hours since last meal to session start time",
+            "0.97 (0.91)"
+          ],
+          [
+            "Total MET minutes per week",
+            "1463.54 (2069.36)"
+          ],
+          [
+            "Body Mass index (kg/m",
+            "30.58 (7.47)"
+          ],
+          [
+            "",
+            "n"
+          ],
+          [
+            "Gender (female)",
+            "208 (53.9%)"
+          ],
+          [
+            "Race",
+            ""
+          ],
+          [
+            "White",
+            "281 (72.80%)"
+          ],
+          [
+            "Black and/or African American",
+            "22 (5.70%)"
+          ],
+          [
+            "Native American or Alaska Native Aleutian Islander/Eskimo",
+            "6 (1.55%)"
+          ],
+          [
+            "Asian",
+            "5 (1.30%)"
+          ],
+          [
+            "Native Hawaiian or Pacific Islander",
+            "1 (0.26%)"
+          ],
+          [
+            "Other",
+            "19 (4.92%)"
+          ],
+          [
+            "Not reported/data missing",
+            "52 (13.47%)"
+          ],
+          [
+            "Sex hormones (yes)",
+            "350 (9.3%)"
+          ],
+          [
+            "Antihypertensive medication (yes)",
+            "253 (33.9%)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 9,
+      "chunk_id": "cb6930a5-75f2-4d3b-871a-de6658ad7d5d",
+      "cited_text": "2.6 |. Data analysis Of the N = 863 invited to participate, a total of N = 779 individuals completed the stress protocol, of which N = 701 had complete cortisol data available across all 5 samples and data on lag time between awakening and first cortisol sample. To be considered eligible for analysis, participants also needed to have HRV data available for HRV calculations (e.g., spanning both baseline and stress periods). This retained a sample of N = 480 for analyses. Prior to analysis, outliers were reviewed following guidelines from previous cortisol and HRV research ( Pulopulos et al., 2018 ) such that values ±3 SD were removed. Additionally, participants with missing data for relevant covariates ( n = 52) were removed. This retained a final sample size of N = 386. This is higher than the required sample size of N = 304 (estimating α = 0.05) to detect medium-sized effects ( f 2 = 0.15) with a conserved power of 80% (completed using G*Power; Faul et al., 2007 ). Prior to analysis, cortisol and RMSSD values were assessed and found to be not normally distributed and therefore were transformed using the natural log."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 10,
+      "chunk_id": "ecce1db2-c0ec-4e64-b675-7d5dbb227580",
+      "cited_text": "Open in a new tab Note : Bolded lines reflect final model selected. Abbreviations: AIC, Akaike Information Criteria; BIC, Bayesian Information Criteria; SABIC, sample-size-adjusted BIC. Table 3 details final model specifications for the 3-group solution, which controlled for all covariates. The 3-group solution included a 'prototypical' subgroup based on expected rise and fall of cortisol over the testing session ( N = 309, 80% of the sample), a 'decline' subgroup that started high and declined throughout the testing session ( N = 28, 7% of the sample), and a 'rise' subgroup that started low and increased throughout the testing session ( N = 49, 13% of the sample) as shown in Figure 1 . We also evaluated latent classes feeding outliers back into the model ( n = 32) to allow for the possibility that individual variability in extreme psychophysiological responses would alter results. Results remained unchanged such that a 3-group model quantified by similar distributions emerged as the best fit. Thus, in keeping with conventions of other published work ( Pulopulos et al., 2018 ) we excluded outliers and report results accordingly."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 11,
+      "chunk_id": "d7f590ec-72ef-486a-8167-21fef6e19b08",
+      "cited_text": "Briefly, upon arrival at the laboratory participants provided a saliva sample and cardiovascular equipment was then calibrated followed by participants completion of practice trials of two tasks demonstrated to elicit a psychological and HPA-axis stress response ( Skoluda et al., 2015 ): a Stroop colour-word matching task and a mental arithmetic task ( Stroop, 1935 ; Turner et al., 1986 ). Prior to completion, participants sat quietly at rest, to gather baseline measures over 11 min and then were asked to perform the first cognitive stress task. Each stress task lasted 6 min and was followed by a 6 min recovery period; the order of the stress tasks was counter-balanced and randomized across participants."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 12,
+      "chunk_id": "68fbb440-3a42-427d-96fb-005554f6c6e2",
+      "cited_text": "2.3 |. Cognitive stress tasks The Stroop task involved a colour name presented on a computer screen in a font that was either congruent or incongruent with the name (e.g., “blue” presented in a blue font colour or “blue” presented in a red font colour). Participants were instructed to use a keypad to select the answer that matched the font colour as opposed to the colour name. Participants were instructed to do this as quickly and as accurately as possible (Love et al., 2010). The Morgan and Turner Hewitt (MATH; Turner et al., 1986 ) mental arithmetic task presented a series of addition and subtraction problems on a computer screen, each followed by an answer that the participant was asked to indicate using a 'yes/no' selection on the keypad as either correct or incorrect. Participants were asked to complete their responses as quickly and accurately as possible, and problems varied in difficulty ranging from problems of 1-digit to 3-digit numbers. Incorrect responses were followed by problems of lower difficulty, while correct responses were followed by problems of higher difficulty."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 13,
+      "chunk_id": "095ea22b-b19a-4b7d-9ac7-295f144f0329",
+      "cited_text": "2.4 |. Cortisol Throughout the administration of the cognitive stress tasks, participants provided a saliva sample for assay of cortisol ( Bozovic et al., 2013 ). Salivary cortisol is more easily-obtained in a non-invasive way has been shown to not elicit additional stress from the participant during collection ( Bozovic et al., 2013 ). At five pre-designated time points during the laboratory-based stress protocol (see below for further details), participants provided a salivary sample collected via a Salivette ® cotton swab. Swabs were placed directly in the mouth by the participant and saturated, and subsequently placed it back in the storage contained for storage until assay. At the end of each session, saliva samples were stored in a freezer at −80 degrees Fahrenheit. At the time of assay, cortisol samples were thawed and centrifuged at 3000 rpm for 5 min ( Weinstein et al., 2019 ). Assay sensitivity metrics are available at https://www.icpsr.umich.edu/web/NACDA/studies/36901/data-documentation . The unit of cortisol measurement was nanomoles per litre (nmol/L)."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 14,
+      "chunk_id": "8dd9e0d1-8501-46d0-aaee-e38ff6e7acdf",
+      "cited_text": "The first salivary cortisol sample was collected immediately upon arrival to the laboratory, followed by a second sample collected after completion of practice trials of both stress tasks while participants were seated and just prior to administration of the stress tasks, in line with prior literature suggesting the importance of a habituation period in order to avoid elevated cortisol baseline levels ( Goodman et al., 2017 ). A third sample was obtained immediately following the 6 min recovery period of the second cognitive stressor. A fourth sample was taken to reflect a timepoint of approximately 24 min after the onset of the first stress task. A final sample was collected after a 30 min rest period, and therefore approximately 54 min after the onset of the first stress task (Love et al., 2010)."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 15,
+      "chunk_id": "bad63976-1454-4ca2-b82a-4e28313da624",
+      "cited_text": "2.6.2 |. Cortisol metrics Following the calculations from other published work ( Coyle et al., 2020 ; Pulopulos et al., 2018 ), we calculated two cortisol metrics for each individual to quantify cortisol response to stress, which were subsequently used to correlate with HRV metrics within each subgroup defined by LGMM. First, aligned with prior work, 'Δ stress-induced cortisol' was defined as the difference in cortisol from baseline levels to maximum cortisol levels after stress tasks ( Bibbey et al., 2013 ; Coyle et al., 2020 ; Pulopulos et al., 2018 ). Here we used cortisol sample 2 as the baseline measure, as doing so allowed for a habituation period recommended by the literature in order to avoid the confound of elevated cortisol baseline levels upon arrival ( Goodman et al., 2017 ). Second, following the approach of Pulopulos et al. (2018) , 'Δ post-stress cortisol' was calculated as the difference in cortisol from maximum levels after stress tasks to the last cortisol sample (54 min after onset of the first stress task). In both calculations, the maximum cortisol value was each individual's peak cortisol value across samples 3 and 4. This allowed for more precision in capturing variability in interindividual differences in peak cortisol after stress across a 24–30 min window after first stressor onset."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 16,
+      "chunk_id": "4d471566-4657-4960-a277-c2e49e3106f8",
+      "cited_text": "2.5 |. Heart rate variability Throughout the administration of the cognitive stress tasks, participants' cardiovascular reactivity was also collected from continuous measurement of electrocardiogram (ECG) data for assessment of HRV. Beat-to-beat ECG waveforms were calculated to derive indices of HRV defined as variability in the interval between consecutive R waves. Data collected from ECG was analysed with a specified 300 s epoch duration and compartmentalised into 7 epochs. The first two epochs (HRV 1 and HRV 2) captured HRV during an 11 min seated baseline period after completion of practice trials on both stress tasks, and prior to administration of the first stress task. Following, two epochs captured HRV during each of the cognitive stress tasks (HRV 3 and HRV 5) and two during their corresponding recovery periods (HRV 4 and HRV 6), with a final epoch after the second recovery period (HRV 7). During each epoch, the root mean square of successive differences (RMSSD) between heartbeats was calculated. Root mean square of successive differences is a reliable and commonly-used marker of HRV ( Hill & Siebenbrock, 2009 ; Malik et al., 1996 ) and provides a time-domain measure of the vagally mediated changes reflected in HRV ( Shaffer & Ginsberg, 2017 )."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 17,
+      "chunk_id": "b2c8c1b1-ebb8-441c-87cb-e0276fa5ba3f",
+      "cited_text": "2.6.3 |. Heart rate variability metrics To quantify HRV response to stress, we followed the method of previous work assessing adults response to laboratory stress tasks whereby HRV Reactivity is defined as the change in HRV from baseline to stress tasks ( Bibbey et al., 2013 ; Coyle et al., 2020 ; Pulopulos et al., 2018 ). Aligned with previous work that utilises more than one cognitive stress task ( Bibbey et al., 2013 ; Coyle et al., 2020 ), HRV Reactivity was calculated as a difference score between average of the baseline measures taken prior to engagement in the stress tasks (HRV 1 and HRV 2) and average of the stress measures (HRV 3 and HRV 5)."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 18,
+      "chunk_id": "aff71db0-76e0-417b-b509-881da829f08f",
+      "cited_text": "In exploratory analyses we examined whether combining those in the 'decline' and 'rise' subgroups ( N = 77) would assist in boosting power to detect differences. We still found no relationship between Δ stress-induced and HRV Reactivity ( r (75) = 0.20, p = 0.089) nor Δ post-stress cortisol and HRV Reactivity ( r (75) = −0.13, p = 0.269) in the combined 'atypical' group. Finally, we examined the relationship between cortisol and additional cardiovascular metrics (e.g., blood pressure and heart rate) implicated in the biological stress response and tested for differences between groups with regard to mental and physical health (please see Supplementary Material S1 )."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 19,
+      "chunk_id": "b698d4be-fa70-4b5c-b351-864edbba8290",
+      "cited_text": "In additional analyses we examined the relationship between cortisol and other cardiovascular measures (e.g., blood pressure and heart rate) (see Supplementary Material S1 ). In doing so we demonstrated that greater rise in blood pressure during the stress task was related to greater decrease in cortisol at recovery but that this relationship again only existed in individuals within the prototypical group. This suggests that the stress task was physiologically impactful in these individuals. That these relationships were absent in the atypical cortisol groups further points to the possibility that the relationship between biological metrics of the stress response system may not be coordinated in individuals who fail to exhibit a prototypical cortisol response."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 20,
+      "chunk_id": "e4331809-76a5-4773-8551-94efcfee6612",
+      "cited_text": "Importantly, the relationships between cortisol and HRV that emerged in these groups are correlational and do not imply causation. While these results point to the possibility that a compensatory relationship between HRV during stress with cortisol after stress causes 'prototypical' cortisol responding, another equally likely possibility is that exhibiting a 'prototypical' cortisol response facilitates a relationship between HRV during stress and cortisol after stress. Additional work is needed in samples who do not follow a 'prototypical' cortisol stress response to understand how cortisol relates to HRV in these individuals. Furthermore, results of the present study do not allow for inferences as to whether the two 'atypical' response patterns are associated with dysregulation of the HPA-Axis or otherwise reflective of maladaptive responding linked with negative health outcomes. Here, we failed to find differences in some mental and physical health metrics among our groups (see Supplementary Material S1 ). Though notably the atypical groups constituted smaller sample sizes and therefore may lack power to detect effects. Thus, future work is necessary to uncover whether such response profiles hold any deleterious health implications or alternatively represent healthy variability in cortisol responding in larger samples."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 21,
+      "chunk_id": "ca2867a2-4a8c-44cb-ba9e-e98bc5b1231e",
+      "cited_text": "We included several covariates in our LGMM modelling based on already-established associations between these variables and individual differences in cortisol reactivity ( Caballero et al., 2019 ; O'Neal et al., 2016 ; Silvia et al., 2014 ; Sin et al., 2016 ; Zorn et al., 2017 ): age, gender, number of minutes since awakening to first cortisol sample, number of hours since last meal to session start time, total number of Metabolic Equivalent of Task (MET) minutes per week (a physical activity marker), Body Mass Index (BMI), and sex hormones ('Yes/No,' whether currently using any of the following: contraceptives; androgens and anabolic steroids; oestrogens; gonadotropins; progestins; sex hormone combinations; gonadotropin-releasing hormone and analogues). Information regarding these covariates was collected from all participants prior to the in-lab visit, except for time since awakening and time since last meal. Including these variables in the LGMM model as covariates allowed us to examine the presence of individual variability in cortisol response not explained by these factors."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 22,
+      "chunk_id": "f07f3a72-7809-424b-83e7-723ff10257cf",
+      "cited_text": "Finally, because we controlled for demographic differences in the LGMM analysis, we note that subgroups identified via LGMM did not differ with respect to age ( p = 0.73), gender ( p = 0.13), number of minutes since awakening to first cortisol sample ( p = 0.16), number of hours since last meal to session start time ( p = 0.42), total number of MET minutes per week ( p = 0.76), BMI ( p = 0.19), nor use of sex hormones ( p = 0.70). 3.3 |. Relationship between cortisol and heart rate variability within subgroups We used a Bonferroni correction for multiple comparisons to test the relationship between cortisol and HRV within subgroups. The relationship between HRV Reactivity and Δ stress-induced cortisol as well as Δ post-stress cortisol was tested for each of the three subgroups, resulting in six tests total. Effects were considered significant if they surpassed α = 0.008 ( α = 0.05/6 = 0.008). Each of the relationships between cortisol and HRV was tested within each of the three subgroups. Significant relationships are presented in Figure 2 . Additionally, in testing the relationship between HRV Reactivity and cortisol within subgroups we controlled for use of antihypertensive medication (1 = yes) as such medication could impact HRV."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 23,
+      "chunk_id": "c1ef9944-69b8-45ff-8b33-07dc505a7549",
+      "cited_text": "3.2 |. Differential patterns of cortisol responding Examination of individual trajectories of cortisol across participants via LGMM revealed a 3-group solution. Table 2 presents all fit metrics (with and without the inclusion of covariates) for solutions estimating 1 through 6 classes. As model complexity increased to contain three classes, the log-likelihood, AIC, BIC, and SABIC values dropped. The 3-group solution with the inclusion of covariates showed the lowest BIC (11,028.63), retained acceptable latent group sizes (>5%), and was clinically interpretable. The 3-group solution was assessed in relation to the 4-group, 5-group, and 6-group solutions that yielded lower AIC and SABIC. Although the AIC and SABIC values dropped, the change was slight. Moreover, the addition of classes beyond three yielded models with higher BIC values and which all incorporated one or more class sizes that were relatively small (<5%). Thus, the 3-group model was selected for further examination in accordance with recommended guidelines of weighing BIC more heavily than AIC and retaining a smallest class of >5% ( Nguena Nguefack et al., 2020 ; van de Schoot et al., 2017 )."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 24,
+      "chunk_id": "1a921bc0-bae3-4f12-bdd4-77fe4eb85330",
+      "cited_text": "TABLE 2. Latent growth mixture modelling (LGMM) fit metrics ( N = 386). Classes Log-likelihood AIC BIC SABIC Entropy 1 2 3 4 5 6 <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 12,
+        "rows": [
+          [
+            "Without covariates",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "1",
+            "−5521.08",
+            "11,058.17",
+            "11,089.81",
+            "11,064.43",
+            "1.00",
+            "100.00",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "−5490.47",
+            "11,002.94",
+            "11,046.45",
+            "11,011.55",
+            "0.66",
+            "84.72",
+            "15.28",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "−5477.49",
+            "10,982.98",
+            "11,038.36",
+            "10,993.94",
+            "0.72",
+            "80.05",
+            "12.95",
+            "6.99",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4",
+            "−5471.27",
+            "10,976.55",
+            "11,043.80",
+            "10,989.86",
+            "0.75",
+            "79.79",
+            "6.99",
+            "1.81",
+            "11.40",
+            "",
+            ""
+          ],
+          [
+            "5",
+            "−5468.20",
+            "10,976.39",
+            "11,055.51",
+            "10,992.05",
+            "0.67",
+            "43.52",
+            "7.77",
+            "1.55",
+            "37.56",
+            "9.59",
+            ""
+          ],
+          [
+            "6",
+            "−5466.49",
+            "10,978.97",
+            "11,069.96",
+            "10,996.98",
+            "0.73",
+            "40.67",
+            "8.29",
+            "1.55",
+            "38.08",
+            "1.55",
+            "9.84"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 25,
+      "chunk_id": "0b841f82-e15d-47cc-a2d4-2e8b774ae222",
+      "cited_text": "In post-hoc analyses, we examined significant differences in cortisol across time within each of the subgroups. In the 'prototypical' group, cortisol was significantly higher at the timepoint immediately following the second cognitive stress task (Cort 3) with respect to the baseline (Cort 2) ( t (308) = −2.73, p < 0.01), and higher with respect to the fourth (Cort 4) t (308) = 3.05, p < 0.01 and final timepoint (Cort 5) ( t (308) = 4.59, p < 0.01). In the 'decline' group, cortisol was significantly lower at each subsequent timepoint following arrival (Cort 1) ( p's < 0.01). Finally, within the 'rise' group, cortisol at the timepoint immediately following the second cognitive stress task was significantly higher than baseline ( t (48) = −3.47, p < 0.01), and continued rising such that it was significantly higher at the final timepoint compared to immediately following the second cognitive stress task ( t (48) = −2.93, p < 0.01)."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 26,
+      "chunk_id": "94ac51f2-07fd-4f9c-b629-ca1c0a2c5054",
+      "cited_text": "FIGURE 2. Open in a new tab A significant relationship emerged between Δ post-stress cortisol and heart rate variability (HRV) Reactivity for individuals defined by a 'prototypical' cortisol trajectory, while controlling for known covariates. Results showed a significant relationship between cortisol and HRV in the 'prototypical' subgroup only ( n = 309). For this group, Δ post-stress cortisol was positively correlated with HRV Reactivity ( r (306) = 0.19, p < 0.001, 95% CI [0.19, 0.68]), indicating that a greater increase in HRV during stress was associated with a greater decrease in cortisol after stress from its maximum. Findings reflected a small effect size and indicate that, with frequent repeated sampling, 95% of the calculated means fall between 0.19 and 0.68. Notably, Δ post-stress cortisol and HRV Reactivity were unrelated to one another in the 'decline' subgroup ( n = 28) ( p = 0.551) and the 'rise' subgroup ( n = 49) ( p = 0.271). Further, Δ stress-induced cortisol was unrelated with HRV Reactivity across all three subgroups ( p's > 0.05)."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 27,
+      "chunk_id": "32881e2d-76b0-4e34-88b7-5c76d91fde04",
+      "cited_text": "In addition, we also demonstrated that HRV Reactivity was negatively correlated with HR Reactivity, in the prototypical and rise groups, suggesting that HRV metrics reported herein were vagally mediated. Understanding interindividual differences in cortisol responding is critical given links of atypical (blunted or heightened) responding and the onset and progression of physical and mental health disorders ( Coyle et al., 2020 ; Henckens et al., 2016 ; Jones & Gwenin, 2021 ; McEwen, 2008 ). Findings reported herein add to the literature on interindividual differences in cortisol responding. Importantly, we found differential cortisol response trajectories even when controlling for many variables that are known to influence cortisol response, such as age, gender, time since waking, time since last meal, fitness, and use of sex hormones, demonstrating that variability in cortisol response occurs beyond influence of such factors. While variability in magnitude of cortisol secretion is well-researched, differential trajectories have received little attention ( Felt et al., 2017 ). Here, we found evidence for three distinct trajectories of cortisol response to stress aligned with limited prior work conducted in smaller samples also examining trajectories. For example, Van Ryzin et al. (2009) used group-based modelling to examine diurnal salivary cortisol at rest in children ( N = 106) and found evidence for three distinct trajectories, qualified by a 'normative' pattern of change and two 'atypical' patterns (i.e., a blunted and a heightened cortisol response). These authors compared group-based modelling to other analytic approaches and concluded that trajectory analysis is particularly appropriate for detecting changes in heterogenous (vs. homogeneous) samples which may be especially relevant for psychiatric populations, who often present with heterogenous psychopathology ( Van Ryzin et al., 2009 ). Notably, this referenced study examined only resting cortisol and did not evaluate acute stress responses. Studying cortisol responses to a prolonged acute stress task, Admon et al. (2017) found three cortisol trajectories in a sample of healthy women ( N = 79), qualified by 'hyper-response,' 'moderate-response,' and 'mild-response' groups. These authors found that the trajectories were associated with differential patterns of affective response to stress such that the 'moderate-response' group demonstrated less Δ stress-induced negative affect compared to the 'hyper-response' and 'mild-response' groups ( Admon et al., 2017 ). Thus, our findings extend the findings of multiple cortisol trajectories from prior work to a larger and more diverse sample (i.e., across genders). Notably we point out that the trajectories identified here differed in their starting cortisol levels at the baseline time period prior to the acute stressors. That these differences emerged at the first timepoint despite controlling for covariates (e.g., time since awakening), indicates that there are undetermined variables yet to be explored that may be related to interindividual differences in basal cortisol levels. The use of growth curve modelling for cortisol trajectories is gaining traction. Recent models have been developed using an advanced modelling approach that is stochastic and which take into account more precise changes in known pharmacokinetics that influence cortisol concentrations ( Miller et al., 2018 ). These changes are time-dependent and are also influenced by starting basal levels. In accordance, it is becoming increasingly recognized that more common approaches to quantifying cortisol, such as using an area under the curve approach, may be insufficient for capturing important variance in the cortisol response."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 28,
+      "chunk_id": "28f69e4e-8277-49d7-be58-e04947ff40ce",
+      "cited_text": "3 |. RESULTS 3.1 |. Participants Participant demographic information is listed in Table 1 . Gender differences were found in cortisol metrics, such that Δ stress-induced cortisol and Δ post-stress cortisol were higher in men ( M = 0.16, SD = 0.33; M = 0.18, SD = 0.36) compared to women ( M = 0.05, SD = 0.31; M = 0.11, SD = 0.33), t (384) = −3.37, p < 0.01, 95% CI [−0.17, −0.05], Cohen's d = 0.32, and t (384) = −2.18, p = 0.03, 95% CI [−0.14, −0.01], Cohen's d = 0.34, respectively. In addition, individuals with lower BMI experienced a greater decrease in Δ post-stress cortisol ( r (384) = −0.12, p = 0.02), 95% CI [−0.22, −0.02]. Finally, Δ stress-induced cortisol was lower in individuals who used sex hormones ( M = 0.01, SD = 0.23) than for those who did not ( M = 0.11, SD = 0.33), t (384) = −2.34, p = 0.02, 95% CI [−0.18, −0.02], Cohen's d = 0.32. Age and number of minutes since awakening to first cortisol sample were unrelated to cortisol metrics ( p > 0.13)."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 29,
+      "chunk_id": "cd176f71-9834-401e-9700-f56bdeb0be12",
+      "cited_text": "Open in a new tab Note : Data on use of antihypertensive medication was missing for n = 3 participants. With respect to HRV, individuals who used sex hormones exhibited lower HRV Reactivity ( M = −0.07, SD = 0.09) compared to individuals who did not ( M = −0.04, SD = .12), t (384) = −1.69, p = .046, 95% CI[−0.07, 0.01], Cohen's d = 0.12. Additionally, number of minutes since awakening to first cortisol sample was negatively correlated with HRV Reactivity ( r (384) = −0.11, p = .03), 95% CI [−0.21, −0.01], such that less time elapsed was associated with greater HRV Reactivity. Gender, age, and BMI were unrelated to HRV Reactivity ( p = 0.47; p = 0.07; p = 0.16 respectively). Finally, number of hours since last meal to session start time ( p's > 0.06), total number of MET minutes per week ( p's > 0.43), and use of antihypertensive medication ( p's > 0.17) were unrelated to any HRV or cortisol metrics."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 30,
+      "chunk_id": "feb227e2-c5b6-4a33-8044-c354644adde3",
+      "cited_text": "Keywords: cortisol, heart rate variability, HRV, reactivity, stress, trajectory 1 |. INTRODUCTION The hypothalamic pituitary adrenal axis (HPA-Axis) remains the most widely studied biological marker of the stress response as it offers a unique understanding of the body's long-term response to a stressor ( Rotenberg & McGrath, 2016 ). A key output of this system commonly investigated is the secretion of cortisol into the bloodstream ( Bozovic et al., 2013 ). Cortisol facilitates an increase in blood glucose levels, equipping the body with increased energy to face the demands of stressors ( Bozovic et al., 2013 ). Critically, when cortisol levels become high, this initiates a negative feedback mechanism via the HPA-Axis to inhibit the rate of further cortisol secretion ( Bozovic et al., 2013 ). Thus, cortisol acts dynamically by both preparing the body to face a stressor as well as helping the body return to homoeostasis ( Bozovic et al., 2013 ) and, accordingly, follows a pattern in healthy individuals in response to stressors: rising, peaking, and subsequently falling back towards baseline levels ( Kirschbaum & Hellhammer, 2000 ). Peaks in circulating cortisol, measured from saliva, are detected within 20–30 min after the onset of acute stressors ( Kirschbaum & Hellhammer, 2000 )."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 31,
+      "chunk_id": "cae55753-45fc-404b-8e1a-0c95a14cd1fa",
+      "cited_text": "While this pattern of response (rise and fall) of cortisol as indexed in circulation through saliva is associated with a healthy response to stress, there remains sizeable variation among individuals as indexed by magnitude of secretion (i.e., high vs. low) ( Bozovic et al., 2013 ; Kirschbaum & Hellhammer, 1989 ). Notably, atypical responses as qualified by the magnitude of cortisol release are linked to negative health outcomes ( Coyle et al., 2020 ; Fiksdal et al., 2019 ; Henckens et al., 2016 ; Jones & Gwenin, 2021 ; McEwen, 2008 ). For example, blunted cortisol responding to acute stressors is associated with unfavourable health outcomes such as obesity, addictions, fibromyalgia, bulimia, and depression as well as increased risk for insomnia ( Carroll et al., 2017 ; Coppens et al., 2018 ; Reffi et al., 2022 ) while elevated cortisol responding to acute stressors is related to increase risk for high blood pressure and hypertension ( al'Absi et al., 1994 ; Witbracht et al., 2015 ). Together, interindividual differences in cortisol production are partially accounted for by known demographic, biological, and psychological factors such as gender, age, corticosteroid binding globulin levels, genetic polymorphisms, personality type, chronic stress, and social support ( Foley & Kirschbaum, 2010 ). Further likely contributing to such variability is the fact that individuals exhibit significantly different basal levels of cortisol ( Kirschbaum & Hellhammer, 1989 ). As one example, average salivary cortisol levels among healthy subjects range from 0.20–1.41 μg/dl (5.52–28.92 nmol/L) in the morning and between 0.04–0.41 μg/dl (1.10–11.32 nmol/L) in the afternoon ( Bozovic et al., 2013 ). However, these variables do not fully account for explaining inter-individual differences in cortisol secretion to a stressor ( Henckens et al., 2016 ) and remains an area of ongoing investigation. While the aforementioned associations between blunted or exaggerated response to stress and health are important discoveries, it still remains unclear why some individuals experience such profiles. That is, more research is needed on the precise factors related to individual differences in cortisol response to stress."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 32,
+      "chunk_id": "444f3781-e414-444c-8f8a-942f19f54d9b",
+      "cited_text": "In addition to the above effects, we also found evidence of demographic differences in cortisol and HRV response to stress. Effects reported here, specifically that cortisol was lower in individuals using sex hormones and that men had greater cortisol compared to women, aligns with previous work ( Foley & Kirschbaum, 2010 ; Zorn et al., 2017 ). Additionally, the association between higher BMI and greater Δ post-stress cortisol supports previous work showing links between higher BMI and greater cortisol output ( Jackson et al., 2017 ). Finally, we also found that individuals who had a fewer number of minutes since awakening to first cortisol sample exhibited greater HRV Reactivity, as did those who did not use sex hormones (compared to those who did). Notably, in trajectory analyses we added these covariates, controlling for them in the model; yet, different trajectories of cortisol were still evident in our sample. This suggests that there are unaccounted factors other than age, gender, sex hormones, BMI, and time of awakening relative to first cortisol sample that define individuals into different stress response patterns."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 33,
+      "chunk_id": "57c5756e-86a0-4d8f-aba0-5e58fcebeedc",
+      "cited_text": "One such factor is vagal activity based on the fact that it is governed by the autonomic nervous system and is assumed to exert an inhibitory influence on the HPA-Axis during stress. In this way, vagal activity contributes to ushering the return of the body to homoeostasis ( Thayer & Sternberg, 2006 ). Indeed, while cortisol facilitates an increase in heart rate and blood pressure when faced with a stressor, sustained vagal response to stressors also facilitates top-down processes influencing HPA-Axis responding ( Bozovic et al., 2013 ; Sloan et al., 2017 ). Given their shared function, cortisol and vagal activity are widely utilised independent markers of the biological stress response ( Rotenberg & McGrath, 2016 ; Thayer & Sternberg, 2006 ). One common index of vagal activity, heart rate variability (HRV), captures the variation in intervals between heart beats ( Sloan et al., 2017 ) and is specifically cited in its relationship to adaptive stress responding. Low HRV is linked with emotion dysregulation, psychopathology, increased risk for cardiovascular disease, and mortality ( Sin et al., 2016 ; Thayer et al., 2010 , 2012 ), and has been theorized to represent non-adaptive stress responding ( Thayer et al., 2012 ). Conversely, high HRV qualified by a relatively large inter-beat variability, is linked with a greater ability to exhibit context appropriate responses such as greater biological recovery and self-reported control of emotions after cessation of a stressor ( Thayer et al., 2012 ; Weber et al., 2010 )."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 34,
+      "chunk_id": "4c88c094-2cce-4f2d-848b-60d907d54770",
+      "cited_text": "To-date, some limited research has examined the relationship between HRV and cortisol during stress ( Glier et al., 2022 ; Murdock et al., 2017 ; Pulopulos et al., 2018 ). In one such study, Pulopulos et al. (2018) found that lower HRV during anticipation of stress was correlated with higher stress task-induced cortisol ( Pulopulos et al., 2018 ). Other work measured HRV during the Trier Social Stress Test in adolescents, finding that decreases in HRV in response to stress were associated with steeper increases in cortisol reactivity ( Glier et al., 2022 )."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 35,
+      "chunk_id": "39f79859-422a-4e51-bbc6-47adfcea983a",
+      "cited_text": "Despite such findings, a number of studies have failed to find a significant association between cortisol and HRV ( Altemus et al., 2001 ; Bosch et al., 2009 ; Looser et al., 2010 ; Marca et al., 2011 ). Discrepant results demonstrate possible gaps in our understanding of the interplay between cortisol and HRV and, precisely, the conditions whereby a relationship between the two may exist. Notably, these studies have relied on traditional methods for quantifying cortisol reactivity to stress by using mean-difference-based approaches that allow for an assessment of average magnitude change over time. By contrast, to better understand variability in individual differences in cortisol responses to stress, data-driven trajectory modelling, such as latent growth mixture modelling (LGMM), may be advantageous ( Felt et al., 2017 ). This approach enables the identification of interindividual (e.g., between-individual) differences in cortisol change based on intraindividual (e.g., within-individual) change ( Ram & Grimm, 2009 ). Critically, trajectory modelling can offer insight to an individual's entire stress response profile (e.g., rise, peak, and fall over time) and therefore may help to incrementally document interindividual variability in cortisol responding beyond traditional statistical techniques ( Glier et al., 2022 ; Van Ryzin et al., 2009 ). Despite the demonstrated utility of such analyses, they have been relatively underutilised, in part likely due to their requirement of large sample sizes (>200) and multiple sampling time points (≥3) ( Felt et al., 2017 )."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 36,
+      "chunk_id": "95893bee-9216-44da-9008-2cf614ae732e",
+      "cited_text": "Such findings also add to prior work in a sample of healthy adults which found greater HRV during preparation for a stressor was associated with less Δ stress-induced cortisol ( Pulopulos et al., 2018 ). Our results show that this pattern may also extend to one whereby higher HRV during stress is related to decline in cortisol after stress. Evidence here of a significant relationship between cortisol and HRV across stress (during and after) may be related to the fact that this analysis was sufficiently powered to detect such effects, while prior work was conducted in comparatively smaller samples ( N = 213, Murdock et al., 2017 ; N = 171, Pulopulos et al., 2018 ). By employing a data-driven approach to study how cortisol was differentially changing in response to stress across individuals and demonstrating significant effects within some—but not all—groups, suggests that prior studies that failed to find such associations may benefit from considering 'prototypical' versus 'atypical' cortisol response patterns. Notably, greater HRV during stress (an adaptive response) being related to less cortisol after stress (also an adaptive response) in the 'prototypical' group offers empirical evidence in support of literature theorising an inhibitory role of vagal activity on the regulation of the HPA-Axis stress response ( Thayer & Sternberg, 2006 ). Such a relationship may be related to the return of the body to homoeostasis, as evidenced by a decline in cortisol after stress. If true, this suggests that targeting the interplay between cortisol and HRV may be an advantageous therapeutic for governing prototypical response to stress. Future work is needed to test whether there is a mechanistic link between HRV biofeedback training and changes in cortisol."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 37,
+      "chunk_id": "75521c2f-ea00-4541-9388-38c0e79dd81b",
+      "cited_text": "4 |. DISCUSSION This investigation examined whether differential patterns of cortisol exist during acute stressors and subsequently tested whether an association existed between cortisol and HRV within subgroups qualified by differential patterns of cortisol responding. Several important results emerged: first, we found evidence of differential cortisol trajectories over the course of a 90 min stress protocol: three groups emerged with respect to their cortisol release qualified as a 'prototypical' group that exhibited the expected rise, peak, and fall of cortisol in response to stressors (i.e., peaking within 24–30 min of stress exposure and then falling towards baseline levels post-stress), a 'decline' group that started high and steadily declined, and a 'rise' group that started low, increased, and then continued to rise. Second, we found an association between cortisol and HRV that differed based on cortisol trajectories. In the 'prototypical' group, cortisol and HRV Reactivity were correlated. Specifically, higher HRV during the stress protocol was associated with a greater decline in cortisol after stressors compared to peak stress task-induced levels. This relationship was limited to specific timepoints, such that Δ stress-induced cortisol was not associated with HRV. Finally, this relationship only emerged in individuals who exhibited a 'prototypical' cortisol response to stress and was absent in those whose trajectories deviated from this response (i.e., “rise” and “decline” groups). Together, these findings indicate that a relationship between cortisol and HRV changes in response to stress may exist, but might be constrained to a 'prototypical' cortisol response, while deviations from this pattern might be associated with a disruption in the relationship with HRV."
+    },
+    {
+      "source_id": "a2229946-44b9-4085-a71c-63b56c227895",
+      "citation_number": 38,
+      "chunk_id": "0805e817-429d-4ddd-85e4-36779c04173a",
+      "cited_text": "The present study is not without limitations. Of note, the protocol herein lacks a clear anticipatory stress phase and thus does not allow for an investigation of HRV during anticipatory stress, but which has been demonstrated to relate in temporally distinct ways to cortisol stress responding ( Pulopulos et al., 2018 ). Additionally, participants were largely racially homogenous (over 80% white) and more work is needed to examine 'prototypical' response to stress in racially diverse populations ( Sin et al., 2016 ). It is also important to contextualise individuals' biological stress response in this sample to relative age given that this sample was an older demographic. Notably, HRV tends to decrease with age ( Umetani et al., 1998 ). The mean age in the present sample was 49 and thus findings herein may look different in younger adults."
+    }
+  ]
+}

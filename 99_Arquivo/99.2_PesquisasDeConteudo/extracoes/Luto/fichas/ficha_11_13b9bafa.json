@@ -1,0 +1,488 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Cohen M, Granger S, Fuller-Thomson E [1].\n- **Exact Full Title:** The Association Between Bereavement and Biomarkers of Inflammation [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Behavioral Medicine*, 2015;41([Issue not reported in source]):49–59. DOI: `10.1080/08964289.2013.866539` [2, 3]. (Source URL: `https://midus.wisc.edu/findings/pdfs/1330.pdf`).\n- **Study Design:** Cross-sectional secondary analysis of human biomarker and survey data from the Midlife in the United States (MIDUS) II study (Project 1 and Project 4 Biomarkers Project) [1, 4-6].\n- **Population / Sample:** \\\\(N = 529\\\\) community-dwelling adults in the United States (subsample of \\\\(N = 1,255\\\\) MIDUS II Biomarkers participants after excluding 6 siblings, 160 second twin-pair members, and 560 individuals with immune/endocrine-altering conditions or medications) [4, 7-10]. Age range: 34–84 years [11, 12].\n  - **Bereaved group (\\\\(n = 260\\\\), 49.1%):** 135 males (51.9%), 125 females (48.1%); mean age \\\\(54.27 \\pm 11.72\\\\) years (range 34–84); 92.0% White [12, 13]. Experienced the death of a close person 5–63 months prior to assessment (\\\\(M = 1.04 \\pm 0.99\\\\) years): 1 death (\\\\(n = 171\\\\)), 2 deaths (\\\\(n = 47\\\\)), 3 deaths (\\\\(n = 18\\\\)), 4 deaths (\\\\(n = 15\\\\)), 5 deaths (\\\\(n = 9\\\\)) [13].\n  - **Non-bereaved group (\\\\(n = 269\\\\)):** 130 males (48.3%), 139 females (51.7%); mean age \\\\(53.23 \\pm 11.05\\\\) years (range 34–82); 93.5% White [12].\n  - *(Note: Hierarchical regression models in Table 3 analyzed \\\\(N = 484\\\\) [14].)*\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Psychometric Tools, and Health Measures:**\n  - **Bereavement:** Two items assessing whether anyone close died since the MIDUS II Project 1 interview and the number of close persons who died [15].\n  - **Depression:** 20-item Center for Epidemiological Studies Depression (CES-D) scale (0–3 recoded scale; cutoff \\\\(\\ge 16\\\\) for severe depression; \\\\(\\alpha = 0.88\\\\)) [16, 17].\n  - **Subjective Well-being:** 5-item Satisfaction With Life Scale (1–7 scale; \\\\(\\alpha = 0.89\\\\)) [17, 18].\n  - **Quality of Sleep:** 19-item Pittsburgh Sleep Quality Index (PSQI) across 7 components yielding a Global Sleep score (\\\\(\\alpha = 0.65\\\\)) [18, 19].\n  - **Health Status:** Sum of 23 self-reported chronic medical conditions (e.g., heart disease, cancer, arthritis, hypertension, cholesterol problems, asthma, liver disease, glaucoma) [20].\n  - **Body Mass Index (BMI):** Measured via clinical exam (\\\\(\\text{kg/m}^2\\\\), log-transformed) [19, 21].\n  - **Health Behaviors:** Alcohol consumption (days/week in past month), current smoking (yes/no), and regular exercise (\\\\(\\ge 20\\text{ min}\\\\), \\\\(3\\times/\\text{week}\\\\), yes/no) [22].\n- **Biomarkers & Physiological Parameters (Log-Transformed for Analysis):**\n  - **Serum Interleukin-6 (IL-6):** Quantikine High-sensitivity ELISA [23].\n  - **Serum C-Reactive Protein (CRP):** BNII nephelometer particle-enhanced immunonephelometric assay [23, 24].\n  - **Serum Soluble Intercellular Adhesion Molecule-1 (sICAM-1):** ELISA assay [24, 25].\n  - **Serum Soluble E-selectin (sE-selectin):** ELISA assay [25].\n  - **Urine Cortisol:** Enzymatic colorimetric assay and liquid chromatography–tandem mass spectrometry (LC–MS/MS) [25, 26].\n- **Direction of Significant vs. Non-Significant Findings:**\n  - **Bivariate Comparisons (Bereaved vs. Non-bereaved):**\n    - *Significantly higher in bereaved:* Serum IL-6 (\\\\(2.56 \\pm 2.00\\\\) vs. \\\\(2.40 \\pm 2.56\\text{ pg/mL}\\\\); \\\\(t = 2.33, p < .05\\\\); age-adjusted ANCOVA \\\\(F(1,523) = 4.62, p < .05\\\\)) [27-29]; serum sE-selectin (\\\\(43.32 \\pm 23.54\\\\) vs. \\\\(38.80 \\pm 17.74\\text{ ng/mL}\\\\); \\\\(t = 2.13, p < .05\\\\); age-adjusted ANCOVA \\\\(F(1,523) = 4.83, p < .05\\\\)) [27, 28, 30]; number of chronic conditions (\\\\(7.56 \\pm 3.28\\\\) vs. \\\\(6.66 \\pm 3.34\\\\); \\\\(t = 3.10, p < .01\\\\); age-adjusted \\\\(F(1,526) = 4.32, p < .05\\\\)) [30-32]; and BMI (\\\\(28.96 \\pm 5.98\\\\) vs. \\\\(27.91 \\pm 5.17\\\\); \\\\(t = 2.05, p < .05\\\\); age-adjusted \\\\(F(1,526) = 5.48, p < .05\\\\)) [30-32].\n    - *Non-significant differences:* CRP (\\\\(t = -0.41\\\\)), sICAM-1 (\\\\(t = -1.36\\\\)), urine cortisol (\\\\(t = 0.47\\\\)), CES-D depression (\\\\(t = 1.02\\\\); severe depression \\\\(\\ge 16\\\\): 10.8% vs. 8.9%, \\\\(\\chi^2(1) = 0.48, p > .05\\\\)), subjective well-being (\\\\(t = 0.63\\\\)), sleep quality (\\\\(t = 1.33\\\\)), alcohol drinks (\\\\(t = 0.42\\\\)), smoking (\\\\(\\chi^2 = 0.23\\\\)), and regular exercise (\\\\(\\chi^2 = 0.60\\\\)) [28-32].\n  - **Hierarchical Regression Models (Number of Bereavements Predicting Biomarkers):**\n    - *Unadjusted (Model 1):* Number of bereavements positively predicted IL-6 (\\\\(\\beta = .14, p < .01\\\\)) and sE-selectin (\\\\(\\beta = .12, p < .01\\\\)), but not CRP (\\\\(\\beta = .08\\\\)), sICAM-1 (\\\\(\\beta = -.06\\\\)), or urine cortisol (\\\\(\\beta = .02\\\\)) [14, 33].\n    - *Adjusted for demographics, health status, and health behaviors (Model 2):* Number of bereavements remained a significant positive predictor of IL-6 (\\\\(\\beta = .08, p < .05\\\\); text also states \\\\(p < .01\\\\)) and showed a borderline positive association with sE-selectin (\\\\(\\beta = .08, p = .054\\\\)), while remaining non-significant for CRP (\\\\(\\beta = .02\\\\)), sICAM-1 (\\\\(\\beta = -.08\\\\)), and urine cortisol (\\\\(\\beta = .05\\\\)) [14, 34].\n    - *Covariate effects in adjusted models:* BMI and number of chronic conditions positively predicted IL-6, CRP, and sE-selectin; number of chronic conditions negatively predicted urine cortisol (\\\\(\\beta = -.13, p < .01\\\\)) [14, 34-36]. Current smoking positively predicted IL-6, sICAM-1, and cortisol; regular exercise negatively predicted IL-6 and CRP; alcohol frequency negatively predicted cortisol [35, 36]. Depression, subjective well-being, and sleep quality were not significantly associated with any biomarker [35, 36].\n  - **Mediation Analyses (Baron & Kenny / Sobel Test):**\n    - *BMI* partially mediated the positive association between number of bereavements and IL-6 (\\\\(\\beta\\\\) dropped from \\\\(.14, p < .01\\\\) to \\\\(.09, p < .05\\\\); Sobel \\\\(Z = 2.25, p < .05\\\\)) and between number of bereavements and sE-selectin (\\\\(\\beta\\\\) dropped from \\\\(.12, p < .01\\\\) to \\\\(.10, p < .05\\\\); Sobel \\\\(Z = 2.16, p < .05\\\\)) [37-39].\n    - *Number of chronic conditions* partially mediated the association between number of bereavements and IL-6 (\\\\(\\beta\\\\) dropped from \\\\(.13, p < .01\\\\) to \\\\(.10, p < .05\\\\); Sobel \\\\(Z = 2.50, p < .05\\\\)), but did not mediate sE-selectin [38, 39].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Psychological & Psychiatric Sequelae:** Grief reactions are typically strongest in early bereavement but can become intense and prolonged (Stroebe et al.), modulated by relationship to the deceased, nature of death (Stroebe et al.), and prior psychiatric history (Lobb) [40]. Normal grief entails anguish, sadness, yearning, regrets, and loneliness (Shear), while bereavement is also linked to depression, anxiety, and PTSD symptoms (Stroebe et al.; Zisook) [41].\n- **Morbidity & Mortality:** Bereavement is associated with elevated blood pressure (Department of Health and Aging), exacerbation of type 2 diabetes and arthritis (Olsen et al.), heart disease, myocardial infarction (Stroebe et al.), strokes (Chen et al.), cancer, and increased mortality—especially cardiac mortality among widowers (van den Berg et al.; Parkes et al.; Helsing & Sklo) [42, 43].\n- **Neuroendocrine & Immune Pathways:** Chronic stress, depression, and reduced well-being activate the HPA axis and sympathetic nervous system (SNS), increasing cortisol and catecholamine secretion (Anisman et al.; Kiecolt-Glaser et al.) [3]. This neuroendocrine activation drives immune dysregulation, including reduced natural killer cell cytotoxic activity (NKCA) and mitogen-induced T-cell proliferation (Kiecolt-Glaser et al.; Cohen et al.) alongside elevated pro-inflammatory cytokines (IL-1, IL-6, TNF-\\\\(\\alpha\\\\)) and CRP (Kiecolt-Glaser et al.; Dowlati et al.; Howren et al.; Blume et al.) [3, 44].\n- **Prior Bereavement-Immune Inconsistencies:** Early bereavement studies with small samples (\\\\(n = 9\\text{–}26\\\\)) yielded conflicting results on NKCA, T-cell proliferation, and plasma cortisol (Bartrop et al.; Irwin et al.; Beem et al.; Spratt & Denney) [45, 46]. In older women, lifetime sudden/unexpected loss showed a linear positive association with IL-6 and a negative association with insulin-like growth factor-1 (Cankaya et al.) [46, 47].\n- **Health Behaviors & Stress-Buffering:** Grief negatively affects smoking, alcohol/prescription drug abuse, nutrition, physical activity, and weight/BMI (Keynes; Stroebe et al.; Johnson), which independently and via BMI promote inflammation (Okun et al.; O'Connor & Irwin) [47, 48]. While recurring stressors might build coping resilience in some frameworks, multiple bereavements may deplete personal coping resources (Hobfoll) [43, 49]. Acute psychological stress robustly increases circulating IL-6 with marginal effects on CRP (Steptoe et al.) [50], and chronic stress duration influences HPA-axis dynamics (Miller et al.) [51].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** In this study, bereavement is operationally defined as experiencing the death of one or more close persons within the preceding 5 to 63 months, quantified as both binary status and cumulative count of deaths [11, 13, 15]. Conceptually, the paper distinguishes normal grief—characterized by normative distressing emotions following loss—from complicated/prolonged grief and comorbid psychiatric conditions such as depression, anxiety, and PTSD [2, 40, 41].\n- **2. Associated or Derived Emotions:** Bereavement commonly evokes a spectrum of distressing emotions, including anguish, loss, sadness, sorrow, yearning, regrets, and loneliness, and may co-occur with depressive, anxious, and post-traumatic stress symptoms [41].\n- **3. Phenomenology & Subjective Pain:** Grief involves intense and sometimes prolonged psychological suffering, emotional distress, and reduced subjective psychological well-being [2, 40]. In this healthy, unmedicated sample, however, general life satisfaction and depressive symptom scores did not differ significantly from non-bereaved controls [28, 31].\n- **4. Phases / Temporal Progression:** Psychological grief reactions are generally most pronounced in early bereavement, though suffering becomes prolonged and intensified in a subset of individuals [40]. Biologically, the authors note that more recent bereavements may exert different physiological effects than longer-lasting stressors, and that multiple bereavements over time exert a cumulative, dose-response impact on inflammatory biomarkers [49, 51, 52].\n- **7. Compensatory Behavioral Patterns:** Literature cited in the paper links grief to maladaptive health behaviors, including increased smoking, alcohol use/abuse, prescription drug abuse, physical inactivity, poor sleep quality, and altered nutrition leading to weight gain and higher BMI [14, 67, 68, Figure 1]. Empirically, bereaved participants exhibited higher BMI than non-bereaved controls, though self-reported smoking, alcohol frequency, exercise, and sleep quality did not differ by bereavement status [30-32].\n- **10. Main Triggers:** The primary real-world trigger examined is the death of a close person (e.g., spouse, parent, friend) [13, 14, 40], with prior literature also highlighting sudden or unexpected loss as a potent trigger for IL-6 elevation [46, 49].\n- **11. Possible Systemic Origins:** The nature and intensity of grief are shaped by the specific relationship to the deceased (e.g., parent vs. spouse), the nature/cause of death, and prior psychiatric history [40, 53]. Demographic and socioeconomic variables (age, sex, education, income) are noted as potential confounders, though income and education were not significantly related to inflammatory markers in this excluded subsample [34, 54, 55].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - *Cytokines & Acute-Phase Proteins:* IL-6 is a major pro-inflammatory cytokine secreted during psychological stress that stimulates hepatocyte production of CRP [56]. Bereaved participants and those with more bereavements had significantly higher serum IL-6, whereas CRP did not differ significantly [28, 33, 34].\n  - *Endothelial Adhesion Molecules:* ICAM-1 and E-selectin are expressed on endothelial cell surfaces to recruit leukocytes during inflammation [56]. Serum sE-selectin was significantly higher in bereaved participants and showed a borderline adjusted dose-response association with number of bereavements (\\\\(p = .054\\\\)), whereas sICAM-1 was null [28, 33, 34].\n  - *Hormones & Catecholamines:* HPA-axis and SNS activation increase cortisol and catecholamine secretion [3]. While urine cortisol did not differ by bereavement status here, the authors propose catecholamines as a potential alternative mediator linking bereavement to IL-6 in the absence of elevated cortisol or depression [28, 57]. Cited literature also notes reduced insulin-like growth factor-1 following sudden loss [46, 47].\n- **14. Systemic Physiological Responses:** Bereavement-related distress and behavioral shifts drive chronic low-grade systemic inflammation and endothelial activation (via sE-selectin and IL-6) [56, 58, 59]. Cited literature further links grief to immune suppression (reduced NKCA and altered T-cell proliferation), cardiovascular pathology (hypertension, atherosclerosis, heart disease, myocardial infarction, stroke), metabolic dysregulation (type 2 diabetes), and increased BMI [3, 42, 45, 58, 60].\n- **15. Stress Axes Activation (HPA & SAM):** In the conceptual model (Figure 1), psychological grief activates the central nervous system via the HPA axis and sympathetic nervous system (SNS), elevating chronic cortisol and catecholamines [8, Figure 1]. Empirically, urine cortisol showed no significant difference between bereaved and non-bereaved participants and did not predict inflammatory markers—a null finding the authors attribute to excluding participants taking antidepressants or psychiatric medications—while number of chronic conditions was negatively associated with urine cortisol [28, 35, 61].\n- **16. Associated Functional Complaints:** Bereaved participants reported a significantly higher number of chronic medical conditions than non-bereaved participants [30, 31], and the study sample included prevalent conditions such as cholesterol problems (35.0%), arthritis/joint or limb pain (25.0%), hypertension (20.1%), anemia/blood disease (11.7%), heart murmur (11.3%), cancer (10.9%), asthma (9.5%), and osteoporosis/osteopenia (7.9%) [62, 63]. Poor sleep quality is also modeled as a behavioral pathway in Figure 1 [Figure 1, 67].\n- **18. Subtle or Latent Signs:** Even in a relatively healthy, unmedicated sample without elevated clinical depression, bereavement—and particularly multiple recent bereavements—is associated with small-magnitude, subclinical elevations in circulating IL-6 and sE-selectin [28, 31, 59, 64].\n- **19. Protective & Regulation Strategies:** Regular physical exercise (\\\\(\\ge 20\\text{ min}\\\\), \\\\(3\\times/\\text{week}\\\\)) was significantly and negatively associated with both IL-6 (\\\\(\\beta = -.11, p < .01\\\\)) and CRP (\\\\(\\beta = -.08, p < .05\\\\)) in adjusted models [35, 36]. The discussion also notes that while some scholars suggest recurring negative events might foster coping resilience, multiple bereavements appear to deplete personal coping resources [43, 49].\n- **20. Integrative Psychophysiological Loop:** As modeled in Figure 1, psychological grief branches into altered health behaviors (alcohol use, poor sleep quality, higher BMI) and emotional distress (depression, lower psychological well-being) [Figure 1]. Both pathways converge on CNS activation (HPA axis/SNS), increasing chronic cortisol and catecholamines, which—combined with chronic health conditions—sustain chronic low-grade inflammation (elevated IL-6, CRP, and adhesion molecules) [Figure 1, 8, 9, 67]. Empirically, BMI and chronic conditions partially mediated the dose-response link between bereavement count and IL-6, and BMI partially mediated the link with sE-selectin [37-39].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers were serum IL-6, CRP, sICAM-1, sE-selectin, and urine cortisol [11, 23-26]. Elevated pro-inflammatory cytokines, CRP, and endothelial adhesion molecules are described in the literature as risk factors for type 2 diabetes, cardiovascular diseases, atherosclerosis, myocardial infarction, stroke, some cancers, osteoporosis, rheumatoid arthritis, slower wound healing, reduced vaccine efficacy, and elevated mortality [42, 43, 58, 60, 65].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Cross-sectional design:** Prevents causal inference; all findings (including mediation analyses) are correlational and must be interpreted with caution [6, 38].\n2. **Multiple comparisons:** Bivariate analyses were conducted across five different biomarkers, so Type I error from multiple testing cannot be ruled out [6].\n3. **Wide time-since-bereavement window:** Bereavement occurred anywhere from 5 to 63 months prior to biomarker assessment, and more recent losses may have different biological consequences than older ones [6, 51].\n4. **Unmeasured confounders:** The study could not control for pre-bereavement caregiving status, comorbid PTSD (which is independently linked to elevated pro-inflammatory cytokines), relationship to the deceased, or cause of death [51, 53, 66].\n5. **Residual confounding from chronic conditions:** Because 88% of participants had at least one chronic condition, not all illnesses could be excluded, leaving possible residual confounding despite rigorous medication-based exclusions [55, 67, 68].\n6. **Small effect magnitudes & unclear clinical threshold:** Statistically significant differences in IL-6 and sE-selectin between groups were relatively small in absolute magnitude, and there is no consensus on what magnitude of cytokine elevation confers clinical health risk [6, 55, 64, 65].\n7. **Exclusion of medicated/depressed individuals:** Excluding participants on psychiatric medications removed many depressed individuals, likely attenuating group differences in depression and cortisol [61].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 5, 6, 8, 9, 12, 17`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Grief\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "41598442-3f8d-48b4-898f-84e1a1d3766d",
+  "sources_used": [
+    "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a"
+  ],
+  "citations": {
+    "1": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "2": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "3": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "4": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "5": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "6": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "7": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "8": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "9": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "10": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "11": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "12": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "13": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "14": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "15": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "16": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "17": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "18": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "19": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "20": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "21": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "22": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "23": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "24": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "25": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "26": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "27": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "28": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "29": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "30": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "31": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "32": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "33": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "34": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "35": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "36": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "37": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "38": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "39": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "40": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "41": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "42": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "43": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "44": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "45": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "46": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "47": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "48": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "49": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "50": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "51": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "52": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "53": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "54": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "55": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "56": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "57": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "58": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "59": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "60": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "61": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "62": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "63": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "64": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "65": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "66": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "67": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+    "68": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a"
+  },
+  "references": [
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 1,
+      "chunk_id": "fb90307e-16d2-4de9-8c27-025e2077d399",
+      "cited_text": "The Association Between Bereavement and Biomarkers of Inflammation Miri Cohen University of Haifa, School of Social Work Stephen Granger and Esme Fuller-Thomson University of Toronto, Factor Inwentash Faculty of Social Work Bereavement is a major life event that has been associated with a range of negative health outcomes. To assess whether levels of inflammation markers and cortisol vary significantly by bereavement status and/or number of recent bereavements. The study was based on a secondary analysis of data from the Midlife in the United States (MIDUS) II biomarkers"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 2,
+      "chunk_id": "8c97fb3f-64c0-49f3-be6e-cdc766f79c49",
+      "cited_text": "important, but understudied, potential pathway between bereavement and negative health outcomes may be due to the emotional distress, depression and reduced well being experienced during normal and complicated grief. Distress in reaction to chronic stressors, depression and reduced Correspondence should be addressed to Prof. Miri Cohen, Faculty of Social Welfare and Health Sciences, University of Haifa, Mount Carmel, Haifa 31095, Israel. E-mail: cohenm@research.haifa.ac.il BEHAVIORAL MEDICINE, 41: 49–59, 2015"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 3,
+      "chunk_id": "79e7e1b6-9302-4315-864e-2ce7c444d9d3",
+      "cited_text": "Copyright\u0001 Taylor & Francis Group, LLC ISSN: 0896-4289 print / 1940-4026 online DOI: 10.1080/08964289.2013.866539 well-being activate the hypothalamic-pituitary-adrenal (HPA) axis or the sympathetic nervous system.11 This acti- vations results in increased secretion of catecholamines and cortisol11,12 which may cause dysregulation of the immune system, including a decrease in cytotoxic activity, espe- cially decreased natural killer cytotoxic activity and T-cell proliferation in reaction to mytogenic in vitro stimula-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 4,
+      "chunk_id": "2ad67acc-8c3f-4f63-819c-812b289b20de",
+      "cited_text": "the Midlife in the United States (MIDUS) II biomarkers project. In 1995 and 1996, the original MIDUS I survey col- lected data on a nationally representative sample of Ameri- cans aged 25 to 74, obtained through random digit dialing,36 a sample of siblings of many respondents, and national sample of twins. The 1,255 participants in the MIDUS II biomarkers study were comprised of a subsam- ple drawn from the longitudinal follow-up of the MIDUS 1 study (666 drawn from the random digit dialing respond-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 5,
+      "chunk_id": "7e4342eb-19b7-46cb-85f0-43af1ea8d1d2",
+      "cited_text": "ents and 388 from the twins study). An additional 201 respondents were drawn from a supplementary survey of new participants of African Americans from Milwaukee, Wisconsin. Data on demographic and psychosocial varia- bles was obtained through phone interviews and self- administrated questionnaires (called Project 1, MIDUS II). Biomarker data was gathered during 2004–2009, through a two day clinic visit. (Project 4, MIDUS II). The participa- tion rate in the biomarkers study was 39.3%.37 Details on"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 6,
+      "chunk_id": "ae14156f-b6f9-46a4-8f14-8a667707b650",
+      "cited_text": "vated levels of pro-inflammatory cytokines, is a risk factor for health problems should be addressed in future research.62 There are several limitations which must be considered. This is a cross-sectional study, therefore causality cannot be inferred and results are merely correlational. In addition, we conducted bivariate analyses of five different bio- markers, therefore, the problem of multiple comparisons cannot be entirely ruled out. Therefore results should be interpreted with caution. In addition, the bereaved group"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 7,
+      "chunk_id": "83d204af-239f-4c86-a41a-4208a362b7e7",
+      "cited_text": "study protocol and content are available elsewhere.37 The present analysis was based on a subsample of the 1255 participants in the Biomarkers study. As shown in Figure 2, the sibling sample was not included in the present analysis (all 6 participants from the sibling group were not included due to having specific conditions and/or medica- tions that were part of our exclusion criteria) and only the first member of each twin pair was included because genetic relatedness might influence the results."
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 8,
+      "chunk_id": "c8387336-e9cd-4ca0-96e4-9575d5927993",
+      "cited_text": "In consultation with a clinical immunologist MD, we developed the following exclusion criteria to remove the majority of participants who had chronic conditions or/and regularly took medications that have a direct effect on the immune system: Participants were excluded if they regu- larly took medications that could affect the immune or the endocrine system (ie, antihistamines [targeting various allergies], steroid and non-steroid anti-inflammatory [tar- geting inflammatory diseases such as arthritis or asthma],"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 9,
+      "chunk_id": "cfa70be9-7c9b-4d86-8152-93bbc66142ef",
+      "cited_text": "immune suppressive medications, hormone replacements, psychiatric medications, oral contraceptive medications or insulin for diabetes, adrenergic blockers, calcium channel blocking, antibiotics or antiviral, chemotherapy, and car- diac drugs). Patients with the following conditions that could affect neuro-immune parameters were also excluded: fibromyalgia, lupus, Parkinson’s, HIV, cirrhosis, thyroid dysfunction, and insulin-dependent diabetes. The final sam- ple consisted of 529 participants (Figure 2). The number of"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 10,
+      "chunk_id": "cae3a66b-e3c8-40b3-94ab-94415de1541f",
+      "cited_text": "individuals in the final sample who reported each of the main chronic conditions and the main prescribed medica- tions are presented in the Appendix. Biomarker project N = 1,255 Siblings N = 6 Twins = 160 N = 1,089 Chronic diseases/ Medications = 560 Final sample N = 529 FIGURE 2 Diagram of sample exclusions and inclusion criteria. BEREAVEMENT AND BIOMARKERS OF INFLAMMATION 51 Of these 529 respondents in the biomarkers study (Proj- ect 4, MIDUS II) who met our inclusion criteria, 260 reported (49.1%) that they had experienced the death of a"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 11,
+      "chunk_id": "36fa5919-4272-4f53-aa2d-5d77051be9be",
+      "cited_text": "project. After excluding participants suffering from conditions which directly affect immune functions, 529 participants were included (age 34–84 years), of whom 260 experienced the death of a person close to them 5–63months prior to assessment. Levels of interleukin 6 (IL-6), C-reactive protein (CRP), soluble intercellular adhesion molecule-1 (sICAM-I), Soluble E-selectin (sE-selectin) and cortisol were examined controlling for demographic and health characteristics. Bereaved respondents had higher levels of inflammatory biomarkers"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 12,
+      "chunk_id": "c8f168a1-7551-4756-8ee6-4aac55ca5366",
+      "cited_text": "Table 3). TABLE 1 Demographic Characteristics of Participants, by Bereavement Status (N D 529) Bereaved Respondents (N D 260) Non-Bereaved Respondents (N D 269) t-test/x2 Sex (N,%) Male 135 51.9 130 48.3 .41 Female 125 48.1 139 51.7 Age, y (M, SD) 54.27 11.72 53.23 11.05 Range 34–84 34–82 Education .80 Graduated high school or less 77 29.6 77 28.6 Some college or more 183 70.4 192 71.4 Ethnicity1 .63 White 231 92.0 244 93.5 Others 20 8.0 17 6.5 Married or living with a partner (N,%) 193 74.2 195 72.5 .65"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 13,
+      "chunk_id": "801517cd-f5d3-472b-b1be-d3d41f2ed328",
+      "cited_text": "person close to them since the baseline interview (Project 1) of the MIDUS II study. The average time since the bereave- ment was 1.04 years (SD D 0.99 years) with a range from 5 to 63 months. Of the 260 participants who had experienced death of a person, one death event was reported by 171 (32.3%) participants, two death events were reported by 47 participants (8.9%), 3 death events were reported by 18 par- ticipants (3.4%), 4 and 5 death events were reported by 15 (2.8%) and 9 (1.7%) participants, respectively."
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 14,
+      "chunk_id": "3ce22085-3bac-4892-9347-0376f5af7b7d",
+      "cited_text": "selectin. TABLE 3 Hierarchical Regression of the Number of Bereavements on Log-Transformed Inflammatory Biomarkers (N D 484) IL-6 CRP sICAM-1 sE-selectin Urine cortisol Model 1 (unadjusted) No. of close family/friends who have died .14** .08 ¡.06 .12** .02 R2 .02 (.02) .01 (.01) .00 (.00) .01 (.01) .00 (.00) F(1, 493) 9.39** 2.92 1.80 6.93** 0.14 Model 2 (Adjusted) No. of close family/friends who have died .08* .02 ¡.08 .08C .05 Age .20*** .02 .17*** ¡.11* .01 Sex .07 .11** ¡.07 ¡.18** ¡.12* Education .03 ¡.04 .07 .03 .07"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 15,
+      "chunk_id": "85e5b481-0fe1-41dd-8b2b-dcec866e5c6b",
+      "cited_text": "the MIDUS II (Project 4, Biomarkers) wave of data collec- tion (conducted between 2004 and 2009), individuals were asked whether anyone close to the participant had died since their MIDUS II (Project 1) interview was completed. If the participant reported that they had experienced a death since the MIDUS II (Project 1) interview, the number of persons close to the participant who had died since the last interview was recorded. Health Status: Number of Chronic Conditions Health status was determined by respondents’ number of"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 16,
+      "chunk_id": "dc73e5f8-bb75-4379-8f2b-0ab680d6094f",
+      "cited_text": "logical Studies Depression (CES-D) 20-item scale.38 Response items are given on a scale from 1 D rarely or none of the time to 4 D most or all the time. It is a widely used scale for measuring depression39,42 with good psycho- metric properties.40 All items were recoded to a 0–3 scale. Four items were reversed so that high scores reflected higher depression levels. Scores were computed by sum- ming across all items for which there was no missing data. If respondents had missing data on only one of these four"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 17,
+      "chunk_id": "88c71bbe-3f36-4b37-8a0c-92b0845b9d2e",
+      "cited_text": "items, mean substitution was used. Respondents with two or more questions with missing data were excluded from the analysis. A cut-off score of 16 was used to define severe depression. Internal consistency of the scale in the present analysis was 0.88. Subjective Well-being Subjective well-being was measured using the five-item Satisfaction With Life Scale.43 Participants were asked to rate their evaluation of life in general from 1D strongly dis- agree to 7 D strongly agree (eg, “In most ways my life is"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 18,
+      "chunk_id": "7bf9fdfb-255e-467a-a086-2cf6d0f22d47",
+      "cited_text": "close to my ideal,” “The conditions of my life are excellent”). A mean score was calculated. Internal consis- tency of the scale in the present analysis was 0.89. Quality of Sleep Quality of sleep was assessed using the Pittsburgh Sleep Quality (PSQ) index.44 It consists of 19 items measuring 7 components of sleep: Subjective Sleep Quality, Sleep Latency, Sleep Duration, Habitual Sleep Efficiency, Sleep Disturbance, Use of Sleeping Medications, and Daytime Dysfunction. A Global Sleep score was constructed by"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 19,
+      "chunk_id": "8140e758-8dbd-4566-b627-55349b24e341",
+      "cited_text": "summing the 7 sleep components for each case with com- plete data. Global Sleep scores were not computed for cases with a Habitual Sleep Efficiency greater than 100%. Inter- nal consistency of the scale in the present analysis was 0.65. Body Mass Index Body mass index (BMI) was calculated using weight (kg) and height (m) measures gathered by the General Clin- ical Research Centers (GCRC) staff as part of the physical exam. The BMI formula is weight in kilograms divided by height in meters squared. The values were log-transformed"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 20,
+      "chunk_id": "4e18eafd-5a3a-467f-8405-ac0cf26815a3",
+      "cited_text": "chronic conditions. This measure consisted of a list of 23 medical conditions. Respondents were asked to indicate (yes/no) whether they were ever diagnosed with each of the following conditions: glaucoma, heart diseases, cancer, arthritis, liver diseases, high blood pressure, cholesterol problems, or asthma. As described above, the study excluded participants with illnesses or those taking medica- tions that could directly affect the immune system. Depression Depression was assessed using the Center for Epidemio-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 21,
+      "chunk_id": "2b780aed-7833-4dec-bf40-ed76d41c2086",
+      "cited_text": "frequencies were obtained for demographic, health behav- iors, health and depression measures. For CES-D, means (SD) and Cronbach’s alpha were calculated for the sample. Due to the non-normal distribution of biomarkers and BMI, these were log transformed in order to obtain a normal dis- tribution. Differences in demographic and study variables between the bereaved and non-bereaved respondents were assessed with independent t-test for continuous variables and chi-square tests for categorical variables. A hierarchical"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 22,
+      "chunk_id": "78f78c0b-27e6-4263-8538-8038109171e3",
+      "cited_text": "to normalize the distribution. Three Health Behaviors Three health behaviors were used in the present analysis: (1) the average number of days per week the respondent had consumed alcohol during the past month; (2) whether currently smoking (0, no; 1, yes), and; (3) whether the respondent was exercising regularly, defined as at least 20 min 3 £ week, as reported by the participants (0, no; 1, yes). 52 COHEN ET AL. Inflammation Measures Interleukin-6 (IL6) Interleukin-6 (IL6) levels in serum was measured using"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 23,
+      "chunk_id": "310481ab-096f-423b-9c09-dbab23cb7702",
+      "cited_text": "the Quantikine\u0003 High-sensitivity ELISA kit (R & D Sys- tems, Minneapolis, MN). The laboratory inter-assay vari- ability was 13% and the intra-assay coefficient of variance was 4.09%. Reference range was 0.45–9.96 pg/mL.45 C-Reactive Protein (CRP) C-reactive protein (CRP) levels were measured using the BNII nephelometer from Dade Behring utilizing a particle enhanced immunonepholometric assay. Polystyrene par- ticles are coated with monoclonal 239 antibodies to CRP, which in the presence of CRP results in an anti-240 gen"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 24,
+      "chunk_id": "0e7cb7f6-8f92-4651-a655-d67576285016",
+      "cited_text": "agglutinate and increased light intensity that can be mea- sured 241 on a BNII nephelometer (Siemens Healthcare Diagnostics, Deerfield, IL). The intra-assay coefficient of variance was 5.0%. Reference range was > 3 ug/mL.45 Soluble Intercellular Adhesion Molecule-1 (sICAM-I) Soluble intercellular adhesion molecule-1 (sICAM-I) levels were measured by an ELISA assay (Parameter Human sICAM-1 Immunoassay; R&D Systems, Minneapo- lis, MN). The inter-assay coefficient of variance was 2.1%– 5.7% and the intra-assay coefficient of variance was 2.3%–"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 25,
+      "chunk_id": "7ebd483c-9825-4b63-8455-937d98e864dc",
+      "cited_text": "4.4%. Reference range was 237–415 ng/mL.45 Soluble E-selectin (sE-selectin) Soluble E-selectin (sE-selectin) levels were measured by an ELISA assay (Parameter Human sICAM-1 Immunoas- say; R&D Systems, Minneapolis, MN). The inter-assay coefficient of variance was 2.1%–5.7% and the intra-assay coefficient of variance was 2.3%–4.4%. Reference range was 29.1–63.4 ng/mL Cortisol Levels in Urine Cortisol levels in urine were measured with enzymatic colorimetric assay and liquid chromatography–tandem mass spectrometry (LC–MS/MS). Deuterated cortisol [d"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 26,
+      "chunk_id": "1d886fdd-6350-444e-b0d1-474e6066b2a5",
+      "cited_text": "(3)-cortisol] was added to a 0.1-mL urine specimen as an internal standard. Cortisol was extracted from the speci- mens using on-line turbulent flow HPLC and analyzed by liquid chromatography-tandem mass spectrometry using multiple reaction monitoring in positive mode. The inter- assay coefficient of variance were 5.7%–8.8% and intra assay coefficents of variance were 4.7%–5.0%. Reference range was 29.1–63.4 ng/ml (45). Data Collection Procedure Biomarkers were collected for participants of MIDUS II"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 27,
+      "chunk_id": "4fe672cf-e0cf-4272-b798-3e632c2ad61b",
+      "cited_text": "The demographic characteristics of the bereaved and non- bereaved respondents were similar for both groups (see Table 1). The mean age was approximately 54, and 70% had at least a college education. Over 90% of the respond- ents were White. Of the 37 non-White respondents, 16 were African Americans. Both groups had a mean house- hold income above $70,000 per annum. Table 2 reports the means of biomarkers levels, health and health behaviors measures, depression and well-being in the bereaved and non-bereaved groups. The levels of IL-6"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 28,
+      "chunk_id": "e58acc38-4106-4edb-b0c3-854508d89d84",
+      "cited_text": "and of sE-selectin in serum were significantly higher for BEREAVEMENT AND BIOMARKERS OF INFLAMMATION 53 participants who had been bereaved. The difference remained significant after controlling for age, using ANCOVA, F(1, 523)D 4.62, p< .05 for IL-6 and F(1, 523) D 4.83, p< .05 for sE-selectin. Levels of CRP, sICam-1 and of urine cortisol were not significantly different between the two groups. Levels of depression were low and similar for both groups. Using the cut-off score of 16 indicative of"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 29,
+      "chunk_id": "25c82405-b5e2-41a2-89ec-71a3c4957606",
+      "cited_text": "Mean combined income per month2(M, SD) 77,521.21 62,454.80 72,979.71 60,107.82 .73 117 responses missing. 2Spouse and partner’s combined mean income (reported at MIDUS II project 1 study). TABLE 2 Means (SDs) and Differences in Level of Depression, Log-Transformed Inflammatory Biomarkers and Health Behaviors by Bereavement Status Bereaved Respondents (N D 260) Non-Bereaved Respondents (N D 269) Variables M SD M SD t test IL-6 (pg/mL) 2.56 2.00 2.40 2.56 2.33* CPR (ug/ml) 2.12 2.85 2.44 3.99 ¡0.41"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 30,
+      "chunk_id": "f890f367-a659-43b4-8d65-61e853bc38c5",
+      "cited_text": "sICAM-1 (ng/ml) 272.17 101.83 280.62 93.12 ¡1.36 sE-selectin (ngmL/ml) 43.32 23.54 38.80 17.74 2.13* Urine cortisol (ug/dL) 1.27 1.44 1.22 1.26 0.47 Depression (CES-D) 7.75 7.49 7.13 6.82 1.02 Subjective well-being 4.88 1.27 4.95 1.25 0.63 Quality of sleep 5.65 3.37 5.27 3.07 1.33 No. of chronic conditions 7.56 3.28 6.66 3.34 3.10** BMI 28.96 5.98 27.91 5.17 2.05* Alcoholic drinks 1.62 1.61 1.53 1.46 0.42 N % N % Currently smoking (N,%) 27 10.4 37 13.8 .23 Regular exercising (N,%) 209 80.4 221 82.2 .60"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 31,
+      "chunk_id": "0ad6d139-1dbc-4c19-99a3-8ae3b02c86df",
+      "cited_text": "severe depression, 28 (10.8%) of the bereaved respondents and 24 (8.9%) of the non-bereaved respondents were classi- fied as having clinically relevant levels of depression symp- toms. This difference was not statistically significant, x2 (1) D .48, p > .05. Levels of subjective well-being and quality of sleep were also high and similar for both groups. However, the bereaved group reported more chronic condi- tions and had a higher mean BMI. These two differences remained significant when controlling for age in ANCOVA"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 32,
+      "chunk_id": "082ff620-2f6a-480f-9937-f1ba6fdf9079",
+      "cited_text": "analyses, F(1, 526)D 4.32, p< .05; and F(1, 526)D 5.48, p < .05, respectively. Bereaved and non-bereaved respondent did not differ significantly on alcohol consumption or preva- lence of current smokers or regular exercisers. Unadjusted and adjusted regression analyses were con- ducted to further assess the relationship between number of bereavements experienced and each of the biomarkers. Potential confounders such as demographic characteristics, health status and health behaviors were controlled (see"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 33,
+      "chunk_id": "3c7f6b5d-b2e8-491b-a320-157ebd0c9eca",
+      "cited_text": "of bereavements experienced by the respondent in the pre- ceding five years. The association between number of bereavements and levels of CRP, sICAM-1, or cortisol were not significant. The adjusted models, which included demographic, health, and health behaviors in addition to the bereave- ment variable, were significant for the biomarkers. The models explained 27% of levels of IL-6, 22% of CRP, and between 9%–12% of sICAM-1, sE-selectin and cor- tisol levels. After adjustment for these potentially con-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 34,
+      "chunk_id": "c2ef0804-11d1-45fe-8ada-e0dbf16ccef6",
+      "cited_text": "founding variables, the number of bereavements significantly predicted levels of IL-6 (p < .01) and also was in a borderline significant association with sE-selec- tin (p D .054). Levels of IL-6, sICAM-1 and sE-selectin were higher with age. CRP was significantly higher among women, while sE-selectin and cortisol were significantly higher among men. The association of these biomarkers with education was not significant. Significant and strong associations were found for BMI and number of chronic"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 35,
+      "chunk_id": "af29a1cb-260c-4cfc-8a7b-c9aa965d1fca",
+      "cited_text": "conditions with IL-6, CRP, and sE-selectin. Also, num- ber of chronic conditions was negatively associated with levels of cortisol. Current smoking was significantly associated with higher levels of IL-6, sICAM-1, and cortisol. Regular exercise was negatively associated with levels of IL-6 and CRP. while frequency of con- suming alcoholic drinks was negatively associated with levels of cortisol. Depression, subjective well-being and quality of sleep were not significantly associated with any of the dependent variables."
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 36,
+      "chunk_id": "a764924f-f515-4eff-9162-8af2346be421",
+      "cited_text": "BMI .32*** .40*** .07 .20*** .00 # chronic conditions .10* .10* .07 .16** ¡.13** Currently smoke .11* .03 .19*** .07 .11* Regular exercising ¡.11** ¡.08* .01 ¡.03 .01 Alcoholic drinks ¡.05 ¡.06 ¡.06 ¡.02 ¡.10* Depression ¡.02 .06 .00 ¡.02 .05 Subjective well-being ¡.04 .07 ¡.02 ¡.02 ¡.09 Quality of sleep ¡.04 .00 .04 .03 ¡.15 Urine cortisol ¡.06 .05 .04 .05 — R2 (adjusted R2) .22 (.20) .22 (.20) .10 (.08) .12 (.10) .09 (.07) F(13, 481) 10.65*** 10.59*** 4.25*** 4.99*** 4.10*** Notes. Sex: 0, male; 1, female. Currently smoke: 0, no; 1, yes. Regular exercising: 0, no; 1, yes. Depression: 0, \u0002 16; 1, < 16. Cp D .054, *p < .05, **p < .01, ***p< .001."
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 37,
+      "chunk_id": "04b5f59d-ca52-414e-bcae-10f1c82e8bc7",
+      "cited_text": "Finally, BMI and chronic conditions were associated with number of bereavements between the two waves of data collection , b D .10, p < .05 and b D .12, p < .01, respectively) and with IL-6 (b D .34 and b D .22, p < .001, respectively). Therefore, their mediating role was assessed. The association between the number of bereavements and IL-6 was b D .14 (p < .01) and it changed to bD .09 (p< .05) once BMI was entered into the regression. Thus, the Sobel test for mediation was applied. It indicated"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 38,
+      "chunk_id": "49b1f7db-fee4-497b-9360-39139b06a236",
+      "cited_text": "that BMI played a partial mediating role in the relationship (Z D 2.25, p < .05), but caution is needed in interpretation of mediation due to the cross-sectional nature of data col- lection. A similar procedure was used to assess the mediat- ing role of number of chronic conditions. The initial association between number of bereavements and IL-6 changed from b D .13, (p < .01) to b D .10 (p < .05) after number of chronic conditions was added to the equation. The Sobel test for mediation showed that number of chronic"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 39,
+      "chunk_id": "f73859fa-41ce-43ff-b152-dccccd279f49",
+      "cited_text": "conditions may have partially mediated the association between number of bereavements experienced and IL-6 levels (Z D 2.50, p< .05). The association between number of bereavements and sE-selection was changed from b D .12 (p < .01) to .10 (p < .05) when BMI was entered to the regression. The Sobel test showed that BMI partially may have mediated the association (Z D 2.16, p < .05). The number of chronic conditions did not mediate the relation- ship between number of bereavements and levels of sE-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 40,
+      "chunk_id": "67580469-ae7a-419b-927b-198ffe812f8c",
+      "cited_text": "Those who are grieving may experience a number of psy- chological problems in reaction to the death of a significant person.1 Research suggests that psychological grief reac- tions are often most pronounced in early bereavement, although for some, the suffering becomes much more intense and prolonged.2 There are a number of factors that affect the nature and intensity of the grieving process, including relationship (eg parent, spouse), nature of the death,2 and previous psychiatric history of the bereaved.3 In"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 41,
+      "chunk_id": "e3ec8255-7692-40b6-9c01-321a723a4258",
+      "cited_text": "bereavement, individuals often experience a range of dis- tressing emotions (anguish, loss, sadness, sorrow, yearning, regrets, loneliness) which are part of normal grief4 and sometimes depression, anxiety, and post-traumatic stress disorder (PTSD) symptoms, or a combination of these disorders.2 Several studies have shown a relationship between grief and depressive symptoms.5,6 In addition to the mental health consequences of grief, there is a substantial literature indicating potential negative"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 42,
+      "chunk_id": "67dc2218-6943-4064-ac9c-e802ea95b718",
+      "cited_text": "physical health outcomes. Bereaved adults are more vulner- able to high blood pressure,7 exacerbation of type II diabe- tes8 and arthritis symptoms8 than their non-bereaved peers. Furthermore, bereavement is associated with elevated rates of cancer, heart disease,7 myocardial infraction,2 strokes9 and higher mortality.10 The exact pathway through which bereavement impacts health has not been fully clarified. In Figure 1, we propose a conceptual model of potential pathways through which psychological grief could impact chronic inflammation. An"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 43,
+      "chunk_id": "3912919d-36ac-4770-a24b-049ac7ac3578",
+      "cited_text": "resources for effective coping.51 Moreover, the accumulat- ing effect of chronic stressors on inflammatory biomarkers may contribute to the development of chronic diseases and the well-documented higher morbidity and mortality related to bereavement.2,8 Future research is needed to determine if chronic inflammation plays an important pathway between bereavement and the long-documented elevated mortality, particularly cardiac mortality, among widowers.52,53 In contrast to the significant associations found for IL-6,"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 44,
+      "chunk_id": "5ad71988-602a-4857-8e68-9276f79b4357",
+      "cited_text": "linked with increased secretion of cortisol and catechol- amines, increased and sustained secretion of pro-inflamma- tory cytokines, such as IL-1, IL-6, and TNF-a,13,17–20 and higher inflammatory markers, such as CRP.17,18,20,21 Two recent meta-analyses showed a dose–response associations between depression and inflammatory markers such as CRP, IL-1,and IL-6 (22,23). However, several studies have reported a lack of association, or even an inverse associa- tion between depression and IL-6.24–26 Increased levels of"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 45,
+      "chunk_id": "ac3bfc7e-3e07-47a6-ae4e-1c049ffe6004",
+      "cited_text": "studies examining immune functions in relation to bereave- ment. New widows have been found to have reduced cyto- toxic activity, especially Natural Killer Cell Activity (NKCA) and mitogen induced T-cell proliferation27 in comparison to controls.28 However, other studies found no difference in NKCA29 or T-cell proliferation5,30 and one study even found elevated rates of T-cell proliferation.29 Irwin and colleagues found that plasma cortisol levels were significantly elevated among new widows as compared to"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 46,
+      "chunk_id": "26b841d1-3dde-4bb3-b6cb-b772673ed2c1",
+      "cited_text": "controls,28 while other studies found cortisol levels in recently widowed women were similar to matched con- trols.27 These ground breaking studies had very limited power to detect statistical significance due to their very small samples of bereaved respondents ranging from 928,30 to 26 respondents.27 In a more recent study of 75 elderly women, a lifetime history of sudden loss was positively associated with serum IL-6 levels and negatively associated with insulin-like growth factor-1 levels. The number of unexpected losses"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 47,
+      "chunk_id": "fe00257e-88e2-4127-b334-d0f882d06246",
+      "cited_text": "was linearly related to levels of IL-6 and insulin-like growth factor-1.31 Another pathway between bereavement and immune dysregulation may be via changes in health behaviors. There is a large body of evidence suggesting that grief can negatively impact health behaviors including smoking,32 alcohol abuse2,9,32 and prescription drug abuse. Furthermore, bereavement is associated with changes in activity level and nutrition which often results in increase in weight and high body mass index (BMI).2,32,33 Negative"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 48,
+      "chunk_id": "ca14795a-18ef-4a77-9716-846d0a07afad",
+      "cited_text": "health behaviors and especially increased BMI may be directly related to impaired health34,35 or indirectly related through heightened inflammation.33 Empirical information is lacking: It is unclear if there is an association between bereavement and inflammatory markers and if so, which factors, if any, link bereavement with inflammatory markers. The very few existing studies have yielded contrasting results, possibly due to differences in age of respondents and other demographic variables and in the immune parameters studied. The small samples in"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 49,
+      "chunk_id": "488996a8-106c-4bf6-b4d8-53c9b13ce383",
+      "cited_text": "showed higher levels of IL-6 among older women experiencing a sudden loss.31 Previous studies have been inconsistent with respect to the effect of bereavement on cytotoxic immune functions, such as t-cell proliferation and NKCA.27–29,50 It is possible that chronic stressors have an accumulative effect on individuals’ biomarkers. Although some scholars propose that the experience of recurring neg- ative events may improve coping strategies and therefore create resilience, multiple bereavements may drain personal"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 50,
+      "chunk_id": "31fd90bb-92da-46fb-91cf-f72c69895cc2",
+      "cited_text": "levels of CRP were not significantly related to bereavement status in our current study. These findings are in keeping with a recent meta-analysis of the effects of other stress conditions, such as acute psychological stress on levels of circulating inflammatory markers. The meta-analysis con- cluded that psychological stress had a robust effect with respect to increased IL-6 but only a marginal effect for CRP (54). Only a few studies have examined adhesion mole- cules, which serve as biomarkers of level and severity"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 51,
+      "chunk_id": "6043b58b-f1f9-46ba-880d-71e48ebc2f26",
+      "cited_text": "had a substantial range in the time since bereavement (ie, from 5 to 63 months). More recent bereavements may have different biological consequences than those which had a longer-lasting impact.63 Although we controlled for a wide range of potential risk factors (eg, demographic characteristics, health status, and health behaviors) which might influence inflammatory markers and cortisol, we could not control for some important potential confounds such as pre-bereavement caregiving status, comorbid post-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 52,
+      "chunk_id": "82a1bbf4-11b3-41b4-a27d-57516b5fdc88",
+      "cited_text": "potential demographic, personal and health confounders. The present results for IL-6 are in line with previous studies demonstrating higher levels of inflammatory markers in individuals undergoing stressors.14,48,49 More- over, the findings of the present study indicated a dose- response relationship; the more individuals close to partici- pant who had died during the study period, the higher were the levels of IL-6. There have been a few studies examining inflammation among the bereaved. One other study also"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 53,
+      "chunk_id": "a139e779-6f8a-4d99-9383-12b4e14aa477",
+      "cited_text": "Future research should identify important bereavement related characteristics such as participant’s relationship to the deceased, cause of death and time since death. These factors may play a role in the impact of the bereavement on the respondent. The present results may serve to improve identification of bereaved individuals at risk—particularly those experiencing multiple bereavements in a relatively short time period, those with negative health behaviors and indi- viduals with a high BMI or chronic medical conditions."
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 54,
+      "chunk_id": "5b6b0016-5422-43a8-aab9-cbdfa3fb90b2",
+      "cited_text": "many of the studies limited the power to detect an associa- tion, especially in light of the high variability in the normal range of immune and cortisol parameters. Most studies had too few participants to permit controlling for many con- founding health (eg, chronic diseases, medications, health behaviors, BMI) and demographic variables (eg, socioeco- nomic status, age, education) and depression, all variables which may affect hormonal and immune functions. Thus, larger scale studies are needed in order to control for con-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 55,
+      "chunk_id": "4194179a-4ed5-4381-956c-1a628b0d5c3b",
+      "cited_text": "sible, however, that confounding remains and therefore caution should be used in interpretation of the findings. In contrast to previous reports from MIDUS study data,55,60,61 income and education were not related in the present study to inflammatory markers. This difference may emerge from the fact we excluded respondents with certain medical conditions and medications that may affect the inflammation process. It is important to note that several of the statistically sig- nificant differences found in levels of pro-inflammatory"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 56,
+      "chunk_id": "537600d1-3630-426b-8400-d73d0cc0ee87",
+      "cited_text": "tion12,13 and increased inflammation.12,14 Interleukin-6 is a major pro-inflammatory cytokine secreted during infection, trauma, and psychological stress.14,15 It stimulates hepato- cyte production of C-reactive protein (CRP) during inflam- mation. Adhesion molecules, intercellular adhesion molecule-1 (ICAM-1), and E-selection, which are expressed on the surface of endothelial cells and play an important role in recruiting leukocytes, are also up-regu- lated during inflammation.16 Distress in reaction to stressors and depression had been"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 57,
+      "chunk_id": "4dcc6147-1332-4da4-9b31-bdb1e1c8bb9c",
+      "cited_text": "gests levels of cortisol were found to be particularly related to depression.11 In our sample, the effect of bereavement on IL-6 may be mediated through pathways other than depression, such as through catecholamines.56 Another major pathway through which bereavement may affect inflammatory markers is through health behav- iors. Lack of physical exercise, smoking, alcohol use, unhealthy nutrition and lack of sleep are established risk- factors for elevated inflammation markers.34,35 Bereaved individuals are vulnerable to many of these problematic"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 58,
+      "chunk_id": "4ed78d01-2133-4818-947e-70f3b24aa0bf",
+      "cited_text": "of inflammation. In line with the present results, ele- vated levels of sE-selectin were found in a previous study to be associated with the chronic stress of discrim- ination.55 The paucity of studies on adhesion molecules in relation to stress makes it difficult to draw conclu- sions. However, due to the role of adhesion molecules in atherosclerosis,16 further studies on psychological stressors, such as bereavement are important. In this study, neither depression nor well-being levels differed between the bereaved and non-bereaved partici-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 59,
+      "chunk_id": "831045cf-21ae-43a5-9fb4-b3c4f97ccd96",
+      "cited_text": "ing certain medications (eg, psychiatric medications, anti- histamines, hormone replacements, oral contraceptive medications) and specific conditions (eg, fibromyalgia, lupus, Parkinson’s, HIV, cirrhosis, thyroid dysfunction, and insulin dependent diabetes) that may directly affect the immune and hormonal indices. The findings suggest that, even among this relatively healthy sample, the number of recent bereavements was significantly associated in a dose– response relationship with levels of IL-6 and sE-selectin."
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 60,
+      "chunk_id": "e93cb64d-9c92-47b4-a611-3a8514c64691",
+      "cited_text": "pro-inflammatory cytokines (especially IL-6) and CRP and adhesion molecules are known risk factors for the develop- ment and progression of certain aging-related diseases including type 2 diabetes, cardiovascular diseases, some cancers, osteoporosis, and rheumatoid arthritis.12,14 Also, inflammation markers such as CRP, ICAM-1, and E- selectin are associated with the development or acceleration of various diseases, such as diabetes and cardiovascular diseases.16 There are substantial inconsistencies in the findings of"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 61,
+      "chunk_id": "01e9b7f8-3f59-483b-952b-39e883ed1476",
+      "cited_text": "pants. Neither of these factors was related to the measured biomarkers. This finding may be due to the subsample we used. We deliberately excluded individuals receiving anti- depressants or other medication for psychiatric conditions, thereby removing many of the depressed respondents from our analysis. This exclusion criterion may also explain our finding that levels of cortisol were not different between the bereaved and non-bereaved groups and did not predict lev- els of inflammatory biomarkers. Anisman’s research sug-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 62,
+      "chunk_id": "659502e0-af52-44cc-8709-75aad5403f8e",
+      "cited_text": "Ever had heart disease 34 6.4 0 0 Ever had circulation problems 36 6.8 0 0 Ever had heart murmur 60 11.3 0 0 Ever had TIA or CVA 13 2.5 0 0 Ever had anemia/blood disease 62 11.7 0 0 Ever had asthma 50 9.5 0 0 Ever had cancer 58 10.9 0 0 Hypertension 138 20.1 136 25.7 Cholesterol problems 185 35.0 103 19.5 Non-insulin dependent diabetes 14 2.6 4 0.7 Osteoporosis/osteopenia 42 7.9 42 7.9 Thyroid disease 27 5.1 0 0 Arthritis4 132 25.0 0 0 1Only conditions reported at least by 10 participants are described. 2Only use of prescribed medications taken on a regular basis is reported in the table. 3Some discrepancy may exist between self-reports on chronic conditions and regular medication use (eg, participants may report heart disease, but those"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 63,
+      "chunk_id": "c78b0f95-aca2-46d2-a892-47ce88cc2026",
+      "cited_text": "included in the sample had not received any regular medications for heart problems). 4Participants included in this category may have experienced a range of different conditions of joint or limb pain. Participants receiving regular drug treat- ment for arthritis were excluded from the study because of the potential that these drugs could affect the immune or the endocrine system. BEREAVEMENT AND BIOMARKERS OF INFLAMMATION 59 Copyright of Behavioral Medicine is the property of Taylor & Francis Ltd and its content may not be copied or emailed to multiple sites or posted to a listserv without the copyright holder's express written permission. However, users may print, download, or email articles for individual use."
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 64,
+      "chunk_id": "3bb70817-4eec-4d72-8ebe-bbb67fe232a1",
+      "cited_text": "biomarkers between the bereaved and non-bereaved respondents were of relatively small magnitude. Unfortu- nately, there is no clear consensus on what difference in magnitude in levels of cytokines and in other variables is clinically relevant. It is possible that these factors only reached statistical significance due to the large sample size of the current study. However, a study using MIDUS Bio- marker data61 and other studies analyzing much smaller samples13,17 also found small absolute differences in levels"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 65,
+      "chunk_id": "16f0556a-56da-4f19-b8b6-98414105a783",
+      "cited_text": "of cytokines or other inflammatory markers that were statis- tically significant. It is important to mention that the analy- ses conducted in this study were log transformed and controlled for main confounders, steps that increase the soundness of the results. Although several studies link high levels of pro-inflammatory biomarkers to various health problems such as inflammatory diseases, slower wound healing, lower efficiency of vaccines (see Kiecolt-Glaser et al for a review12), the question of what magnitude of ele-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 66,
+      "chunk_id": "da764874-ecc3-422b-b873-bfdb54836674",
+      "cited_text": "traumatic stress disorder (PTSD) and potentially important bereavement-related characteristics. Indeed, many bereaved individuals develop post-traumatic stress disorder (PTSD),2 which was previously found related to higher levels of pro- inflammatory cytokines.64,66 CONCLUSIONS Despite these limitations, this study used a very large sam- ple to examine the relationship between number of recent bereavements and inflammatory markers and cortisol in a healthy population. This study excluded individuals receiv-"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 67,
+      "chunk_id": "a1573db0-5c42-49d2-91c8-85614e7d8615",
+      "cited_text": "associated to pro-inflammatory cytokines (eg, high blood pressure and high cholesterol). However, as almost all chronic conditions may affect immune functions and inflammatory biomarkers and as most participants (88%) had at least one chronic disease, it was impossible to exclude all chronic diseases. In order to 56 COHEN ET AL. be precise in the exclusion process, we did not rely solely on participants’ reports of chronic conditions, but had an expert physician carefully inspect each of the medications"
+    },
+    {
+      "source_id": "13b9bafa-c87d-4d2d-a1ba-a96eb26da00a",
+      "citation_number": 68,
+      "chunk_id": "bd166892-e6a2-4368-a327-e87a0b4f17cc",
+      "cited_text": "participants reported to use regularly. Although this exclu- sion is not optimal, it is important to note that most of the studies that had analyzed the MIDUS data regarding the associations between inflammatory biomarkers and psycho- social factors, included participants with any chronic condi- tions in the study and controlled for the chronic conditions and types of medications.58,59 The exclusion criteria used in our study is more rigorous than simply controlling for potential confounding conditions and medication. It is pos-"
+    }
+  ]
+}

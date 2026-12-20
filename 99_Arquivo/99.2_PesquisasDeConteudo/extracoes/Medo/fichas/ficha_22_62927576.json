@@ -1,0 +1,741 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Mayo LM, Rabinak CA, Hill MN, Heilig M [1, 2].\n- **Exact Full Title:** Targeting the Endocannabinoid System in the Treatment of Posttraumatic Stress Disorder: A Promising Case of Preclinical-Clinical Translation? [1, 3]\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Biol Psychiatry*, 2021 Jul 24 (published in final edited form; issue date 2022 Feb 1), 91(3):262–272, doi: 10.1016/j.biopsych.2021.07.019; PMCID: PMC11097652; PMID: 34598785; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11097652/ [4, 5].\n- **Study Design:** Narrative and translational review (synthesizing preclinical animal models, human behavioral genetics, experimental medicine trials, and clinical trials) [5, 6].\n- **Population / Sample:** Not applicable as primary data (review article synthesizing preclinical rodent models in mice and rats, alongside human samples comprising healthy adults, *FAAH* 385C→A carriers, individuals with PTSD, comorbid PTSD and alcohol use disorder, social anxiety disorder, and major depressive disorder with anxious distress) [7-15].\n\n---\n\n### A. Empirical Measurements & Own Findings\n*(Skipped: This article is a narrative and translational review with no new primary empirical data collected [5, 6]. Earlier primary studies by the authors that are discussed in this review are reported in Section B to preserve epistemic separation.)*\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n\n#### Clinical Context & Fear Extinction Deficits in PTSD\n- PTSD develops in a subset of individuals following exposure to a life-threatening event or threat of serious bodily injury and frequently follows a chronic, severe course with incomplete remission [16]. Initial avoidance of trauma-associated stimuli generalizes over time to benign cues and contexts, producing progressive withdrawal from family, friends, and work [16].\n- Impaired fear extinction contributes to persistent traumatic memories and is associated with decreased activation in the ventromedial prefrontal cortex (vmPFC) and hippocampus alongside increased amygdala activation (Fitzgerald et al.) [16, 17].\n- Prolonged exposure (PE) therapy (weekly sessions over approximately 3 months) promotes extinction learning, but is limited by elevated dropout rates due to distress during trauma-memory recall, persistent subthreshold symptoms, and spontaneous fear renewal because the original fear memory remains intact [18]. First-line selective serotonin reuptake inhibitors (SSRIs) mitigate some symptoms without engaging core pathophysiology and do not add efficacy when combined with PE (Rauch et al.) [19, 20].\n\n#### Endocannabinoid (eCB) System Architecture (Preclinical & Molecular)\n- The eCB system comprises cannabinoid type 1 (CB1) and type 2 (CB2) receptors and two major endogenous ligands: anandamide (AEA; partial agonist at CB1/CB2) and 2-arachidonoyl glycerol (2-AG; full agonist at CB1/CB2) [21].\n- AEA and 2-AG are synthesized on-demand and act retrogradely at presynaptic CB1 receptors to suppress neurotransmitter release [21]. AEA is synthesized primarily by NAPE-PLD (with redundant pathways) and degraded almost exclusively by fatty acid amide hydrolase (FAAH), whereas 2-AG is synthesized from diacylglycerol by diacylglycerol lipase (DAGL) and degraded largely by monoacylglycerol lipase (MAGL) (Blankman & Cravatt) [21, 22].\n\n#### Preclinical Animal Models\n- **CB1 Receptor Agonists:** Systemic or local (amygdala, PFC, hippocampus) CB1 agonists reliably enhance fear extinction—particularly extinction consolidation—and disrupt fear memory reconsolidation in the amygdala, hippocampus, and cortical regions [23]. On stress responses, systemic CB1 agonists exhibit biphasic effects: low doses attenuate hormonal and behavioral stress responses, whereas high doses amplify them [24]. Local basolateral amygdala (BLA) CB1 activation suppresses stress-induced corticosterone secretion and fear extinction impairments [24]. Stress-reducing effects may involve CB1 receptors on glutamatergic neurons, while high-dose stress-amplifying effects may involve CB1 receptors on GABAergic neurons [24].\n- **FAAH Inhibition & AEA:** Elevating AEA locally in the PFC, amygdala, and hippocampus during fear learning facilitates fear memory consolidation [7]. Acute or repeated FAAH inhibition (or AEA uptake inhibition) enhances within-session extinction and long-term extinction consolidation, suppresses learned fear expression, and reduces escape-like behavior to an artificial predator [7]. Mice with a loss-of-function *FAAH* mutation exhibit enhanced fear extinction (Dincheva et al.), and AEA elevations mediate pro-extinction effects of cannabidiol and fluoxetine [7, 25]. Conversely, global NAPE-PLD inhibition or hippocampal FAAH overexpression impairs fear extinction [7]. Regarding stress, central NAPE-PLD inhibition rapidly activates the hypothalamic-pituitary-adrenal (HPA) axis and corticosterone release [26]. Under neutral conditions, tonic AEA in the BLA limits glutamate release; stress triggers corticotropin-releasing factor (CRF) release and CRF1 receptor activation, rapidly inducing FAAH activity, depleting BLA AEA, and disinhibiting glutamatergic neurotransmission [26]. FAAH inhibition prevents stress-induced BLA glutamate elevations, and local BLA FAAH blockade blunts HPA axis activation, anxiety-like behavior, and fear extinction impairments [26].\n- **MAGL Inhibition & 2-AG:** Pre-learning MAGL inhibition dampens fear acquisition, whereas post-learning MAGL inhibition increases fear memory consolidation [27]. Unlike FAAH inhibition, MAGL inhibition enhances conditioned fear expression, enhances defensive flight to a naturalistic predator, impairs short-term fear extinction, and has minimal impact on extinction consolidation [27]. However, genetic or pharmacological DAGL inhibition (depleting 2-AG) also impairs fear extinction, suggesting physiological 2-AG at glutamatergic CB1 receptors supports extinction, whereas supraphysiological 2-AG activates GABAergic CB1 receptors to enhance fear [27]. On stress, glucocorticoids mobilize 2-AG, which can dampen corticosterone responses via GABAergic CB1 receptors, yet MAGL inhibition also increases basal corticosterone, potentiates HPA activation during a social challenge, and prolongs post-stress corticosterone secretion (impairing HPA axis termination) [28]. More consistently, MAGL inhibition reduces acute and sustained stress-induced anxiety and promotes resilience to repeated stress [29].\n\n#### Human Studies (Cross-Sectional, Genetic, Experimental, and Clinical)\n- **Cross-Sectional PTSD Findings:** Patients with PTSD exhibit lower peripheral 2-AG levels overall, while decreased AEA levels correlate with the number and severity of intrusive symptoms [8].\n- **THC Experimental Studies:** In healthy adults, low-dose THC prior to extinction learning did not alter within-session extinction but enhanced extinction memory recall (24 hours and 1 week later), attenuated early-extinction amygdala reactivity, increased vmPFC and hippocampal activation, and increased vmPFC–hippocampal functional connectivity (Rabinak et al.; Hammoud et al.) [9, 30, 31]. In a psychosocial stressor paradigm, 7.5 mg THC reduced negative emotional effects without impairing performance, whereas 12.5 mg THC increased negative affect and subjective distress (Childs et al.) [10, 31].\n- ***FAAH* 385C→A Behavioral Genetics:** The *FAAH* 385C→A loss-of-function mutation causes faster FAAH degradation, lower brain FAAH protein on [11C]CURB PET (Boileau et al.), and ~25% higher peripheral AEA [10, 31, 32]. Lower amygdala FAAH expression correlates with greater vmPFC–amygdala functional connectivity (Green et al.) [10, 31]. Both knock-in mice and human A-allele carriers show enhanced fronto-amygdala connectivity, enhanced fear extinction, and enhanced 24-hour extinction recall (Dincheva et al.; Mayo et al.) [11, 25, 31]. During acute laboratory stress, healthy humans show a transient peripheral AEA increase followed by a recovery decrease coinciding with increased negative affect on facial electromyography (EMG), whereas A-allele homozygotes fail to show recovery AEA decreases and are protected against negative emotion [33]. In comorbid PTSD and alcohol use disorder, A-allele carriers have higher peripheral AEA, less anxiety to a stress script, and greater hyperarousal improvement (Spagnolo et al.) [15, 31]. However, childhood trauma or genetically conferred HPA axis hyper-reactivity may render A-allele carriers more vulnerable to anxiety disorders, and adolescence is a sensitive period for eCB development [15].\n- **Pharmacological FAAH Inhibition:**\n  - *PF-04457845* (Mayo et al.; EudraCT 2016-005013-47; healthy adults, *N* = 45, 4 mg/day for 10 days) produced a nearly 10-fold AEA elevation, had no effect on fear conditioning acquisition, within-session extinction, baseline mood/anxiety, or cortisol, but **enhanced 24-hour extinction recall** (fear-potentiated startle) and **reduced skin conductance response, subjective stress, and negative affect** during stress challenge [12, 32, 34]. Two PF-04457845 PTSD trials (NCT02216097, *N* = 14; EudraCT 2014-002456-90, *N* = 150 women with PTSD and alcohol use disorder) were prematurely terminated after an unrelated off-target fatality with BIA 10-2474 [12, 35].\n  - *JNJ-42165279* (Paulus et al.; NCT01826786; healthy men, *N* = 45, 100 mg/day for 4 days) reduced amygdala, ACC, and insula activation to emotional faces, increased ACC and anterior insula activation during breathing restriction, and had no effect on 1-day fear conditioning/extinction (overnight recall was not tested) [13, 34]. In social anxiety disorder (Schmidt et al.; NCT02432703; *N* = 149, 25 mg/day for 12 weeks), JNJ-42165279 showed no overall effect on the Liebowitz Social Anxiety Scale (with incomplete FAAH inhibition), a significant decrease on the Hamilton Anxiety Rating Scale, greater Clinical Global Impression improvement, no change on the Hamilton Depression Rating Scale, and greater social anxiety improvement in individuals with higher AEA [13, 33, 36]. An ongoing 12-week RCT in PTSD (EudraCT 2020-001965-36; *N* = 90) tests 25 mg twice daily with exposure therapy [13, 36].\n- **Cannabis, THC, and MAGL Clinical Trials:** Ad libitum smoked cannabis over 3 weeks had no effect on PTSD symptoms (Bonn-Miller et al.), though preliminary data show THC modulates threat-related corticolimbic processing in trauma-exposed adults (Rabinak et al.) [37, 38]. Controlled THC trials (NCT02069366, NCT03008005, NCT04080427) and MAGL inhibitor Lu AG06446 trials (NCT04419636 PET; NCT04597450 crossover in *N* = 30 PTSD) have no published results yet [14, 37, 39, 40]. Conversely, the CB1 inverse agonist rimonabant was withdrawn after causing mood and anxiety symptoms, including suicidal ideation [40].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** While the review does not use the terms \"allostasis\" or \"allostatic load,\" it details adaptive stress-buffering and stress-termination mechanisms [26, 28]. Under neutral conditions, tonic AEA signaling in the BLA constrains glutamatergic transmission; acute stress induces CRF/CRF1-mediated FAAH activation, depleting AEA to permit stress responding, while glucocorticoids mobilize 2-AG for stress feedback [26, 28]. Failure of recovery is illustrated by recovery-phase AEA decreases coinciding with heightened negative affect, MAGL-inhibition-induced prolongation of corticosterone secretion (impaired HPA axis termination), and chronic PTSD states characterized by extinction-resistant fear and exaggerated stress responses [28, 33, 41].\n- **1. Operational Definition:** Normative extinction learning establishes a new, safe association without erasing the original fear memory [18]. Dysregulated fear in PTSD is characterized by failure to extinguish traumatic memories, spontaneous renewal of fear, generalization of avoidance from trauma-associated stimuli to benign cues and contexts, and exaggerated stress reactivity [5, 16, 18, 41].\n- **2. Associated or Derived Emotions:** Anxiety (anxiety-like behavior, stress-induced anxiety, social anxiety, and anxiety-related disorders), negative affect/emotionality, subjective distress, and depressive/mood symptoms (including suicidal ideation following CB1 blockade and comorbid major depressive disorder with anxious distress) [10, 12, 13, 15, 24, 29, 33, 40].\n- **3. Phenomenology & Subjective Pain:** Subjective stress, negative affect, difficulty managing distress when recalling traumatic memories during exposure therapy, intrusive trauma symptoms, and hyperarousal [8, 10, 12, 15, 18, 32].\n- **4. Phases / Temporal Progression:** The review delineates fear acquisition, fear memory consolidation, fear expression, memory reconsolidation/destabilization, within-session fear extinction, overnight/long-term extinction consolidation, extinction memory recall/retention (tested at 24 hours and 1 week), and spontaneous renewal of fear [7, 9, 11, 18, 23, 27, 34, 41]. Clinically, initial avoidance of trauma cues generalizes over time to benign contexts, leading to chronic functional impairment, with adolescence identified as a sensitive developmental period for eCB signaling [15, 16].\n- **7. Compensatory Behavioral Patterns:** Avoidance of trauma-associated stimuli generalizing to benign cues and contexts, progressive withdrawal from family, friends, and work life, dropout from exposure-based therapy due to distress, defensive flight/escape-like behavior in preclinical predator models, cannabis use for stress relief and relaxation, and comorbid alcohol or cannabis use/seeking [7, 10, 15, 16, 18, 27, 28, 36].\n- **10. Main Triggers:** Life-threatening events or threat of serious bodily injury, trauma-associated stimuli and reminder cues, childhood trauma, standardized psychosocial stressors, stress scripts, emotional face processing, breathing restriction, and preclinical restraint, social challenge, and predator-exposure paradigms [7, 10, 12, 13, 15, 16, 18, 28].\n- **11. Possible Systemic Origins:** Childhood trauma exposure (which interacts with the *FAAH* 385A allele to increase anxiety and depression risk), genetically conferred HPA axis hyper-reactivity, *FAAH* 385C→A genetic variation, an adolescent sensitive period of endocannabinoid development, and sex/gender differences in PTSD vulnerability and eCB function [10, 11, 15, 42].\n- **12. Neurobiology (Circuits & Brain Regions):** Key regions include the vmPFC, PFC (including infralimbic and prelimbic cortices in preclinical citations), basolateral amygdala (BLA), central/alternate amygdala nuclei, hippocampus (including CA1), anterior cingulate cortex (ACC), anterior insula/insular circuit, and retrosplenial cortex [5, 9, 13, 16, 22-24, 30]. Functional connectivity between the vmPFC/PFC and amygdala mediates top-down fear extinction, while vmPFC–hippocampal activation and connectivity support extinction memory recall [5, 9-11, 16, 42].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Endocannabinoids (AEA, 2-AG), CB1 and CB2 receptors, biosynthetic enzymes (NAPE-PLD, DAGL), degradative enzymes (FAAH, MAGL), exogenous CB1 agonist (THC) and inverse agonist (rimonabant), glutamate (glutamatergic neurons), GABA (GABAergic neurons), CRF and CRF1 receptors, corticosterone/cortisol/glucocorticoids, serotonin (SSRIs/fluoxetine), cannabidiol, and mTOR signaling [7, 19, 21, 22, 24, 26-28, 40, 43].\n- **14. Systemic Physiological Responses:** Skin conductance response (SCR), fear-potentiated startle (FPS), facial EMG, neural responses to breathing restriction, and sleep quality/polysomnography (evaluated as ongoing trial endpoints), alongside non-specific CB1-mediated effects on appetite, cognition, and motor coordination [12-14, 33, 44].\n- **15. Stress Axes Activation (HPA & SAM):** HPA axis activation is regulated by eCB signaling: central NAPE-PLD inhibition activates the HPA axis and corticosterone release, whereas local BLA FAAH blockade blunts HPA activation [26]. Stress-induced CRF/CRF1 signaling activates FAAH to deplete AEA and disinhibit BLA glutamate [26]. Glucocorticoids mobilize 2-AG, though MAGL inhibition produces mixed HPA effects (both dampening corticosterone and increasing basal corticosterone, potentiating social-challenge HPA activation, or prolonging post-stress corticosterone secretion) [28]. In humans, PF-04457845 reduced SCR and subjective stress without altering cortisol [12].\n- **16. Associated Functional Complaints:** Progressive impairment in family, social, and occupational functioning, hyperarousal symptoms, sleep disturbances (assessed via Pittsburgh Sleep Quality Index and polysomnography in ongoing trials), and comorbid alcohol or cannabis use disorders [13-16, 36].\n- **17. Typical Relational Consequences:** Progressive withdrawal from family, friends, and work life in chronic PTSD, social anxiety disorder symptoms, and altered HPA responses during social challenge in preclinical models [13, 16, 28].\n- **18. Subtle or Latent Signs:** Lower baseline peripheral 2-AG, lower peripheral AEA correlating with intrusive symptom severity, altered eCB levels as a potential pre-morbid vulnerability factor, *FAAH* C385A genotype, reduced brain FAAH binding on [11C]CURB PET, and post-extinction resting-state brain dynamics [8-11].\n- **19. Protective & Regulation Strategies:** Prolonged exposure (PE) therapy and internet-based exposure therapy to facilitate extinction learning, alongside endogenous AEA stress-buffering and experimental/clinical eCB potentiation (reported objectively as mechanistic targets) [7, 18, 19, 33, 41, 44].\n- **20. Integrative Psychophysiological Loop:** Stress triggers CRF/CRF1 activation, rapidly elevating FAAH and depleting BLA AEA, which disinhibits glutamatergic neurotransmission, activates the HPA axis, increases anxiety, and impairs fear extinction [26]. In humans, recovery-phase AEA declines coincide with heightened negative affect (facial EMG), while reduced vmPFC/hippocampal control over the amygdala sustains extinction-resistant fear and progressive avoidance [16, 33, 41].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers include peripheral AEA and 2-AG (target engagement and symptom correlations), [11C]CURB PET for central FAAH, *FAAH* 385C→A polymorphism, vmPFC–amygdala and vmPFC–hippocampal fMRI connectivity, fear-potentiated startle, skin conductance response, and facial EMG [8-12, 33]. Associated conditions discussed include PTSD, social anxiety disorder, major depressive disorder with anxious distress, alcohol use disorder, and cannabis use disorder [12, 13, 15, 36].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- Cross-sectional human PTSD studies cannot establish whether altered eCB levels are a vulnerability factor for or a consequence of PTSD [8].\n- Human genetic studies (*FAAH* 385C→A) cannot distinguish developmental effects from direct functional consequences of genetic variation [11, 42].\n- Incomplete FAAH inhibition occurred in the JNJ-42165279 social anxiety trial (25 mg/day), and the 1-day JNJ-42165279 fear conditioning study did not test overnight extinction memory consolidation/recall [13, 33, 34, 36].\n- Sex/gender differences in PTSD development and endocannabinoid function have not been addressed in all studies [42].\n- Two PF-04457845 PTSD trials were prematurely terminated following an unrelated off-target fatality with BIA 10-2474, and multiple ongoing THC, FAAH, and MAGL trials lack published results [12-14, 35, 37, 39, 40].\n- Direct CB1 agonists (THC) show dose-dependent biphasic effects and carry risks of off-target effects on appetite, cognition, and motor coordination [10, 24, 44].\n- Preclinical evidence for MAGL inhibition/2-AG in fear extinction and HPA axis regulation is inconsistent/equivocal, and the circuits mediating high-dose CB1 stress amplification remain poorly characterized [24, 27-29, 44].\n\n---\n\n### E. Items Not Covered in This Source\n`5, 6, 8, 9`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Fear\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "64f82a23-82ad-42f2-b721-12d4d5fd9659",
+  "sources_used": [
+    "62927576-5989-43b9-8b6d-6aca3a7449f6"
+  ],
+  "citations": {
+    "1": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "2": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "3": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "4": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "5": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "6": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "7": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "8": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "9": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "10": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "11": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "12": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "13": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "14": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "15": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "16": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "17": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "18": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "19": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "20": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "21": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "22": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "23": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "24": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "25": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "26": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "27": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "28": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "29": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "30": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "31": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "32": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "33": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "34": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "35": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "36": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "37": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "38": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "39": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "40": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "41": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "42": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "43": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+    "44": "62927576-5989-43b9-8b6d-6aca3a7449f6"
+  },
+  "references": [
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 1,
+      "chunk_id": "bbe13553-bf2c-4f14-82f1-8e301217f9ce",
+      "cited_text": "Targeting the Endocannabinoid System in the Treatment of Posttraumatic Stress Disorder: A Promising Case of Preclinical-Clinical Translation? Leah M Mayo Leah M Mayo 1 Center for Social and Affective Neuroscience, Department of Biomedical and Clinical Science, Linköping University, Linköping, Sweden Find articles by Leah M Mayo 1 , Christine A Rabinak Christine A Rabinak 2 Department of Pharmacy Practice, Translational Neuroscience Program, Psychiatry and Behavioral Neurosciences, Wayne State University, Detroit, Michigan"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 2,
+      "chunk_id": "829806af-d7c2-435b-9cf1-25f0cb2dc17d",
+      "cited_text": "Find articles by Christine A Rabinak 2 , Matthew N Hill Matthew N Hill 3 Department of Cell Biology and Anatomy & Psychiatry, Hotchkiss Brain Institute and the Mathison Centre for Mental Health Research and Education, University of Calgary, Calgary, Alberta, Canada Find articles by Matthew N Hill 3 , Markus Heilig Markus Heilig 4 Center for Social and Affective Neuroscience, Department of Biomedical and Clinical Science, Linköping University, Linköping, Sweden Find articles by Markus Heilig 4 Author information Article notes Copyright and License information 1"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 3,
+      "chunk_id": "f68e846a-4583-41fe-9f14-614dab4534c7",
+      "cited_text": "Targeting the Endocannabinoid System in the Treatment of Posttraumatic Stress Disorder: A Promising Case of Preclinical-Clinical Translation? - PMC Skip to main content An official website of the United States government Here's how you know Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 4,
+      "chunk_id": "2bc95ce1-818a-48b0-9d6c-7a11b05e46f5",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC11097652/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Biol Psychiatry . Author manuscript; available in PMC: 2024 May 16. Published in final edited form as: Biol Psychiatry. 2021 Jul 24;91(3):262–272. doi: 10.1016/j.biopsych.2021.07.019 Search in PMC Search in PubMed View in NLM Catalog Add to search"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 5,
+      "chunk_id": "5f29f273-ff50-499f-bec0-40bbdc8dd84c",
+      "cited_text": "Address correspondence to Leah M. Mayo, Ph.D., at leah.mayo@liu.se. Issue date 2022 Feb 1. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ). PMC Copyright notice PMCID: PMC11097652 NIHMSID: NIHMS1989516 PMID: 34598785 The publisher's version of this article is available at Biol Psychiatry Abstract The endocannabinoid (eCB) system is one the most ubiquitous signaling systems of the brain and offers a rich pharmacology including multiple druggable targets. Preclinical research shows that eCB activity influences functional connectivity between the prefrontal cortex and amygdala and thereby influences an organism's ability to cope with threats and stressful experiences. Animal studies show that CB 1 receptor activation within the amygdala is essential for extinction of fear memories. Failure to extinguish traumatic memories is a core symptom of posttraumatic stress disorder, suggesting that potentiating eCB signaling may have a therapeutic potential in this condition. However, it has been unknown whether animal findings in this domain translate to humans. Data to inform this critical question are now emerging and are the focus of this review."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 6,
+      "chunk_id": "4643673a-f529-4e97-8cf7-62d937c7064c",
+      "cited_text": "We first briefly summarize the biology of the eCB system and the animal studies that support its role in fear extinction and stress responding. We then discuss the pharmacological eCB-targeting strategies that may be exploited for therapeutic purposes: direct CB 1 receptor activation, using Δ 9 -tetrahydrocannabinol or its synthetic analogs; or indirect potentiation, through inhibition of eCB-degrading enzymes, the anandamide-degrading enzyme fatty acid amide hydrolase; or the 2-AG (2-arachidonoyl glycerol)–degrading enzyme monoacylglycerol lipase. We then review recent human data on direct CB 1 receptor activation via Δ 9 -tetrahydrocannabinol and anandamide potentiation through fatty acid amide hydrolase blockade. The available human data consistently support a translation of animal findings on fear memories and stress reactivity and suggest a potential therapeutic utility in humans."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 7,
+      "chunk_id": "e4a28691-e849-4c13-ab54-26356e0c02bb",
+      "cited_text": "Regulation of Fear and Stress by FAAH Inhibitors Fear. Effects of FAAH inhibitors on fear and stress largely parallel those seen with CB 1 receptor agonists, but FAAH inhibitors do not typically exhibit biphasic effects. Endogenous AEA signaling promotes fear learning, and amplifying AEA via inhibition of FAAH enhances fear learning. Elevating AEA signaling locally within the PFC, amygdala, and hippocampus during fear learning can facilitate consolidation of fear memories ( 42 – 44 ). Acute inhibition of FAAH or AEA uptake prior to fear extinction can increase extinction, with evidence for both enhancement of within-session extinction and consolidation of extinction. Repeated administration of a FAAH inhibitor during exposure to reminder cues or extinction training also enhances long-term consolidation of extinction memories ( 45 ). Similarly, acute FAAH inhibition can suppress the expression of learned fear ( 46 ) and reduce escape-like behavior in response to an artificial predator ( 47 ). Enhanced fear extinction is also seen in mice with a loss-of-function FAAH mutation that results in elevated AEA signaling ( 48 ). In fact, elevations in AEA signaling can mediate the pro-extinction effects produced by other drugs, including cannabidiol ( 49 ) and fluoxetine ( 50 ). Conversely, AEA depletion by global inhibition of its biosynthetic enzyme NAPE-PLD ( 51 ) or selective overexpression of FAAH within the hippocampus ( 52 ) impairs fear extinction, suggesting that AEA signaling is necessary for this process. Collectively, these data create a compelling argument that AEA signaling is involved in fear extinction and that its elevation via inhibition of FAAH is capable of augmenting fear extinction, particularly its consolidation."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 8,
+      "chunk_id": "e6a37d03-449d-4cba-adb7-1009053d47bd",
+      "cited_text": "THE eCB SYSTEM IN FEAR AND STRESS: EVIDENCE FROM HUMAN STUDIES Cross-sectional evidence from clinical populations supports the notion that the eCB system is dysregulated in PTSD ( 78 , 79 ). Patients with PTSD have lower peripheral 2-AG levels overall, while decreased AEA levels correlate with the number and severity of intrusive symptoms. However, altered eCB levels may represent a vulnerability factor for PTSD development rather than a consequence of the disorder. Experimental studies are thus critical for assessing the direction and causal relationship between eCB levels and PTSD symptoms, and the use of AEA and 2-AG levels as biomarkers of in vivo FAAH and MAGL inhibitor activity, respectively, may be a key asset for clinical development efforts."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 9,
+      "chunk_id": "17c1866b-289d-4879-9aad-09e934aee4e6",
+      "cited_text": "Experimental Evidence: THC Fear. The role of cannabinoids in fear extinction has recently been characterized in humans. In healthy adults, an acute low dose of THC administered prior to extinction learning enhanced recall of the extinction memory. THC did not affect within-session fear extinction but influenced the ability to successfully recall extinction learning, suggesting that THC affects the ability to maintain and/or successfully retrieve extinction memories [( 80 ), but see ( 81 )]. In subsequent studies, THC administration attenuated amygdala reactivity during early extinction, as well as increased vmPFC and hippocampal activation ( 82 ) and increased functional connectivity between the vmPFC and hippocampus ( 83 ) during an extinction memory recall test 24 hours and 1 week after extinction learning, respectively. THC-induced changes in neural activity during fear extinction were sustained after extinction learning, potentially reflecting ongoing processes involved in consolidation of the extinction memory ( 84 ). Together, these data connect mechanistic insights from rodent studies of fear extinction to human neuropsychopharmacology, providing initial proof of concept for potential clinical utility of targeting cannabinoid receptors in the treatment of PTSD."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 10,
+      "chunk_id": "b657746b-0eec-459e-bfba-67b60f2c3e03",
+      "cited_text": "Stress. Studies suggest that cannabis is commonly used for stress relief and relaxation ( 85 ). In line with this, a controlled laboratory study in healthy adults found that a low dose of THC (7.5 mg) reduced the negative emotional effects of a standardized psychosocial stressor without impacting performance. In contrast, and consistent with preclinical data discussed above, a higher dose of THC (12.5 mg) increased negative affect and subjective distress ( 86 ). Experimental Evidence: FAAH Inhibition Initial human evidence supporting the therapeutic potential of FAAH inhibition comes from behavioral genetic studies. A FAAH 385C→A loss-of-function mutation encodes a FAAH protein that is degraded more rapidly, resulting in reduced FAAH activity and elevated peripheral AEA levels ( 48 , 87 – 89 ). Using [ 11 C]CURB, a positron emission tomography–ligand for FAAH, it has been shown that brain FAAH protein levels are lower in FAAH 385A carriers, providing indirect evidence that levels of AEA in these individuals are likely to be elevated because of reduced peripheral and central FAAH levels ( 90 ). In healthy individuals, lower levels of FAAH expression in the amygdala correlate with greater functional connectivity of the vmPFC and the amygdala—a neural signature of enhanced fear extinction ( 91 )."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 11,
+      "chunk_id": "f707c608-aff4-4c53-ac23-56a15d5aa18b",
+      "cited_text": "Fear. An innovative translational approach has provided convergent biochemical, behavioral, and neural data demonstrating beneficial effects of elevated AEA resulting from reduced FAAH activity ( 48 ). The loss-of-function FAAH 385A allele was inserted into mice, resulting in decreased FAAH activity and concomitantly increased AEA levels. In mice and humans, carriers of the A-allele had enhanced fronto-amygdala connectivity and fear extinction. We subsequently reported similar effects in humans, including a gene dose–dependent effect of the A-allele on peripheral AEA levels ( 87 ). Individuals homozygous for the A-allele showed enhanced fear extinction and recall of extinction learning when tested 24 hours later. These findings have since been replicated by others ( 92 ), showing that fear extinction is related to peripheral AEA levels ( 93 , 94 ). Collectively, the human genetic results consistently support a translational validity of preclinical findings on the role of AEA in consolidation of fear extinction memory ( 95 ) and provide initial proof of principle for FAAH inhibition as a mechanism to enhance fear extinction. However, genetic studies cannot distinguish between developmental and direct functional consequences of genetic variation ( 96 ). This question, which is critical to determine the therapeutic potential of FAAH inhibition, can only be resolved by interventional studies."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 12,
+      "chunk_id": "53809a08-45de-4edd-a300-77bd152ac54e",
+      "cited_text": "Table 1. PTSD-Relevant Clinical Trials for Endocannabinoid-Degrading Enzyme Inhibitors Study Registration Study Population Dosing Information Outcome Measures Effects of Treatment (vs. Placebo) <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "FAAH Inhibition: PF-04457845",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "EudraCT 2016-005013-47 [Mayo",
+            "Healthy adults,",
+            "4 mg/day for 10 days",
+            "Fear-potentiated startle",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Conditioned fear extinction",
+            "No effect"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Recall of extinction (24 hours later)",
+            "Greater"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Stress",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Skin conductance response",
+            "Reduced"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Subjective stress",
+            "Reduced"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Negative affect",
+            "Reduced"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Cortisol",
+            "No effect"
+          ],
+          [
+            "NCT01665573",
+            "Healthy adults,",
+            "Unknown dose, unknown duration",
+            "Psychophysiology",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Conditioned fear extinction",
+            "NA"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Stress",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Cortisol",
+            "NA"
+          ],
+          [
+            "NCT02216097",
+            "PTSD,",
+            "4 mg/day for 7 days",
+            "Neuroimaging",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Emotional faces",
+            "NA"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Fear extinction",
+            "NA"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Fear extinction retention",
+            "NA"
+          ],
+          [
+            "EudraCT 2014-002456-90 (premature termination)",
+            "Comorbid PTSD and AUD,",
+            "4 mg/day for 4 weeks + exposure therapy",
+            "Clinical questionnaires",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Clinician-administered PTSD Scale",
+            "NA"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Alcohol consumption (TLFB)",
+            "NA"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Stress",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Hair cortisol",
+            "NA"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 13,
+      "chunk_id": "98b972e4-f4f0-48ff-ad26-816f6a5b23ee",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "FAAH Inhibition: JNJ-42165279",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "NCT01826786",
+            "Healthy adults,",
+            "100 mg/day for 4 days",
+            "Neuroimaging",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Emotional face processing",
+            "Reduced (amygdala, ACC, insula)"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Breathing restriction",
+            "Increased (ACC, anterior insula)"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Fear conditioning and extinction",
+            "No effect"
+          ],
+          [
+            "NCT02432703",
+            "Social anxiety disorder,",
+            "25 mg/day for 12 weeks",
+            "Clinical questionnaires",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Liebowitz Social Anxiety Scale",
+            "No effect"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Hamilton Anxiety Ratings Scale",
+            "Significant decrease"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Hamilton Depression Rating Scale",
+            "No change (low to start with)"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Clinical Global Impression Scale",
+            "Greater improvement"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Plasma measures",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Drug levels, anandamide",
+            "Higher dose may be needed"
+          ],
+          [
+            "NCT02498392",
+            "MDD + anxious distress,",
+            "25 mg/day for 6 weeks + SSRI",
+            "Clinical questionnaires",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Hamilton Depression Rating Scale",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Hamilton Anxiety Rating Scale",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Plasma drug concentrations",
+            "TBD"
+          ],
+          [
+            "EudraCT 2020-001965-36 (ongoing)",
+            "PTSD (",
+            "25 mg × 2/day, 12 weeks + exposure therapy",
+            "Clinical questionnaires",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Clinician-administered PTSD Scale",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "PTSD Checklist",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Pittsburgh Sleep Quality Index",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Neuroimaging",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Emotion conflict",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Emotion regulation",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Fear-potentiated startle",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Conditioned fear extinction",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Extinction recall",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Stress reactivity",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Skin conductance response",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Subjective stress ratings",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Cortisol",
+            "TBD"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 14,
+      "chunk_id": "fb1461f0-e4c4-48ad-8013-14e00fd94071",
+      "cited_text": "<cited_table> Open in a new tab Ongoing, completed, or terminated studies using PTSD-relevant measures (e.g., fear, stress) or populations involving inhibition of FAAH or MAGL inhibition to augment anandamide or 2-AG, respectively. ACC, anterior cingulate cortex; AUD, alcohol use disorder; FAAH, fatty acid amide hydrolase; MAGL, monoacylglycerol lipase; MDD, major depressive disorder; NA, not available; PTSD, posttraumatic stress disorder; SSRI, selective serotonin reuptake inhibitor; TBD, to be determined; TLFB, timeline follow back. a",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "MAGL Inhibition: Lu AG06446",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "NCT04597450",
+            "PTSD (",
+            "Not reported",
+            "Neuroimaging",
+            ""
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Facial affect recognition",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Threat processing",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Card guessing task",
+            "TBD"
+          ],
+          [
+            "^^",
+            "^^",
+            "^^",
+            "Sleep polysomnography",
+            "TBD"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 15,
+      "chunk_id": "f2e9340e-ed34-4c4c-b271-b6c8eef7ab0d",
+      "cited_text": "There is also evidence of stress-buffering effects of AEA in clinical populations. Individuals with PTSD and comorbid alcohol use disorder who carry the variant A-allele also have higher peripheral AEA levels ( 89 ). Moreover, they self-report less anxiety in response to a stress script and show greater improvements on the PTSD symptom of hyperarousal. Thus, elevating AEA may offer a pharmacological mechanism for treatment of anxiety-related disorders, particularly in patient populations characterized by elevated levels of arousal. However, it should be noted that increased stress load, including exposure to trauma during childhood ( 109 ) or genetically conferred hyper-reactivity of the HPA axis ( 110 ), may render A-allele carriers more vulnerable to developing anxiety-related disorders. Moreover, translational evidence pinpoints a critical sensitive period of endocannabinoid development during adolescence ( 96 ), suggesting that developmental timing of cannabinoid interventions may be particularly critical."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 16,
+      "chunk_id": "c771caac-3490-4f74-a5e3-c2137d8bb18a",
+      "cited_text": "Posttraumatic stress disorder (PTSD) is a debilitating condition that occurs in a subset of people after exposure to a life-threatening event or threat of serious bodily injury ( 1 ). The course of PTSD is chronic and often severe, with many patients taking decades to achieve remission, and remission is frequently incomplete ( 2 , 3 ). Over time, initial avoidance of specific trauma-associated stimuli generalizes to once benign cues and contexts, resulting in progressive withdrawal from family, friends, and work life, which perpetuates impaired functioning. In PTSD, fear extinction deficits contribute to the persistence of traumatic memories. These impairments are associated with decreased activation in the ventromedial prefrontal cortex (vmPFC) and hippocampus, brain regions involved in fear extinction and recall of extinction learning (i.e., extinction retention), as well as increased activation of the amygdala, an area critical to threat responding ( 4 ). Although fear extinction is impaired in patients with PTSD ( 5 ), standardized cognitive behavioral therapy approaches that facilitate extinction learning can ameliorate these deficits ( 6 )."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 17,
+      "chunk_id": "2d41ff99-4c8b-4283-858b-7ba3186bec3c",
+      "cited_text": "Chapman C, Mills K, Slade T, McFarlane AC, Bryant RA, Creamer M, et al. (2012): Remission from post-traumatic stress disorder in the general population. Psychol Med 42:1695–1703. [ DOI ] [ PubMed ] [ Google Scholar ] Fitzgerald JM, DiGangi JA,PhanKL (2018): Functionalneuroanatomy of emotion and its regulation in PTSD. Harv Rev Psychiatry 26:116–128. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Jovanovic T, Norrholm SD, Blanding NQ, Davis M, Duncan E, Bradley B, Ressler KJ (2010): Impaired fear inhibition is a biomarker of PTSD but not depression. Depress Anxiety 27:244–251. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 18,
+      "chunk_id": "61956865-91e8-4340-bb79-c9895ba9be8c",
+      "cited_text": "Interventions to promote extinction learning are the foundation of PTSD treatment, and their efficacy is supported by meta-analyses ( 7 , 8 ). The prototypical example, prolonged exposure (PE) therapy, uses imaginal and in vivo exposures to trauma-associated stimuli to promote extinction learning ( 9 , 10 ). Standard PE treatment consists of weekly sessions conducted over a period of approximately 3 months ( 1 ). PE has shown positive results in well-designed, adequately powered, randomized controlled PTSD trials ( 11 , 12 ). While generally effective, current treatments—even when available to patients—are insufficient. First, exposure-based treatment is associated with an increased dropout rate [see e.g., ( 12 )]. Patients have trouble managing distress during treatment when recalling memories of the traumatic experience. Even if treatment is successful and patients no longer meet criteria for a PTSD diagnosis, subthreshold symptoms often persist ( 13 ). Although extinction learning establishes a new, safe association, the original fear memory persists, and spontaneous renewal of fear is common ( 2 , 8 ). Finally, heterogeneity within PTSD symptomatology results in a diverse patient population, highlighting the need for biomarkers that provide insight into who may benefit most from a given treatment ( 14 )."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 19,
+      "chunk_id": "53ea25cb-ff86-4046-8d24-1e84b9f82f87",
+      "cited_text": "Pharmacotherapy could augment psychotherapy in at least two important ways. By potentiating key biological mechanisms that mediate extinction learning, more robust and lasting results could be achieved, perhaps even with more accessible interventions that are less resource demanding, such as internet-based exposure therapy ( 15 ). Furthermore, pharmacological interventions could help patients tolerate the distress of trauma-memory exposure without interfering with extinction learning mechanisms. Currently available pharmacotherapies for PTSD do not achieve these objectives ( 16 ). First-line pharmacological treatments, such as selective serotonin reuptake inhibitors, mitigate some symptoms of PTSD but fail to engage the core underlying pathophysiology. As a result, these medications are no more effective when used with PE than without ( 11 ), and there is thus a need for novel medications to potentiate fear extinction during exposure therapy. The endocannabinoid (eCB) system plays a key role in fear extinction and buffering of stress ( 17 ), and several strategies that potentiate eCB signaling ( Figure 1 ) are emerging as candidate treatments for PTSD."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 20,
+      "chunk_id": "8bf58456-e4ac-4cc4-9f7f-bf278e9ed901",
+      "cited_text": "Rauch SAM, Kim HM, Powell C, Tuerk PW, Simon NM, Acierno R, et al. (2019): Efficacy of prolonged exposure therapy, sertraline hydrochloride, and their combination among combat veterans with posttraumatic stress disorder: A randomized clinical trial. JAMA Psychiatry 76:117–126. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Schnurr PP, Friedman MJ, Engel CC, Foa EB, Shea MT, Chow BK, et al. (2007): Cognitive behavioral therapy for posttraumatic stress disorder in women: A randomized controlled trial. JAMA 297:820–830. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 21,
+      "chunk_id": "c64a89bd-8fbd-49e1-89ff-b1edbe56fe9f",
+      "cited_text": "THE eCB SYSTEM IN FEAR AND STRESS: PRECLINICAL EVIDENCE An Introduction to the eCB System The eCB system was first characterized as the biochemical target through which Δ 9 -tetrahydrocannabinol (THC), the psychoactive constituent of cannabis, exerts its effects. The eCB system is neuromodulatory and composed of two CB receptors, type 1 (CB 1 ) and type 2 (CB 2 ) ( 18 , 19 ), and two major endogenous ligands, anandamide (AEA) ( 20 ) and 2-AG (2-arachidonoyl glycerol) ( 21 ). THC and AEA are partial agonists at CB 1 and CB 2 receptors, while 2-AG is a full agonist at both receptors. AEA and 2-AG are rapidly synthesized on-demand and act in a retrograde fashion to activate CB 1 receptors and reduce presynaptic neurotransmitter release. The primary biosynthetic enzyme for AEA is NAPE-PLD, although there are multiple redundant pathways for AEA synthesis ( 22 ). Degradation of AEA, however, is almost exclusively mediated by fatty acid amide hydrolase (FAAH) ( 22 , 23 ). 2-AG biosynthesis is mediated by the conversion of diacylglycerol to 2-AG by the enzyme diacylglycerol lipase, while its degradation is largely by monoacylglycerol lipase (MAGL) ( 22 , 24 ) ( Figure 1 )."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 22,
+      "chunk_id": "17047e10-2717-4533-9774-c359a2d12bdf",
+      "cited_text": "Devane WA, Hanus L, Breuer A, Pertwee RG, Stevenson LA, Griffin G, et al. (1992): Isolation and structure of a brain constituent that binds to the cannabinoid receptor. Science 258:1946–1949. [ DOI ] [ PubMed ] [ Google Scholar ] Sugiura T, Kondo S, Sukagawa A, Nakane S, Shinoda A, Itoh K, et al. (1995): 2-Arachidonoylglycerol: A possible endogenous cannabinoid receptor ligand in brain. Biochem Biophys Res Commun 215:89–97. [ DOI ] [ PubMed ] [ Google Scholar ] Blankman JL, Cravatt BF (2013): Chemical probes of endocannabinoid metabolism. Pharmacol Rev 65:849–871. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Deutsch DG, Chin SA (1993): Enzymatic synthesis and degradation of anandamide, a cannabinoid receptor agonist. Biochem Pharmacol 46:791–796. [ DOI ] [ PubMed ] [ Google Scholar ] Blankman JL, Simon GM, Cravatt BF (2007): A comprehensive profile of brain enzymes that hydrolyze the endocannabinoid 2-arachidonoylglycerol. Chem Biol 14:1347–1356. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Morena M, Campolongo P (2014): The endocannabinoid system: An emotional buffer in the modulation of memory function. Neurobiol Learn Mem 112:30–43. [ DOI ] [ PubMed ] [ Google Scholar ] Lin HC, Mao SC, Gean PW (2006): Effects of intra-amygdala infusion of CB 1 receptor agonists on the reconsolidation of fear-potentiated startle. Learn Mem 13:316–321. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lin HC, Mao SC, Su CL, Gean PW (2009): The role of prefrontal cortex CB 1 receptors in the modulation of fear memory. Cereb Cortex 19:165–175. [ DOI ] [ PubMed ] [ Google Scholar ] Pamplona FA, Prediger RD, Pandolfo P, Takahashi RN (2006): The cannabinoid receptor agonist WIN 55,212–2 facilitates the extinction of contextual fear memory and spatial memory in rats. Psychopharmacology (Berl) 188:641–649. [ DOI ] [ PubMed ] [ Google Scholar ] Abush H, Akirav I (2010): Cannabinoids modulate hippocampal memory and plasticity. Hippocampus 20:1126–1138. [ DOI ] [ PubMed ] [ Google Scholar ] Simone JJ, Green MR, Hodges TE, McCormick CM (2015): Differential effects of CB 1 receptor agonism in behavioural tests of unconditioned and conditioned fear in adult male rats. Behav Brain Res 279:9–16. [ DOI ] [ PubMed ] [ Google Scholar ] Sachser RM, Crestani AP, Quillfeldt JA, Mello E Souza T, de Oliveira Alvares L (2015): The cannabinoid system in the retrosplenial cortex modulates fear memory consolidation, reconsolidation, and extinction. Learn Mem 22:584–588. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zubedat S, Akirav I (2017): The involvement of cannabinoids and mTOR in the reconsolidation of an emotional memory in the hippocampal-amygdala-insular circuit. Eur Neuropsychopharmacol 27:336–349. [ DOI ] [ PubMed ] [ Google Scholar ] Santana F, Sierra RO, Haubrich J, Crestani AP, Duran JM, de Freitas Cassini L, et al. (2016): Involvement of the infralimbic cortex and CA1 hippocampal area in reconsolidation of a contextual fear memory through CB 1 receptors: Effects of CP55,940. Neurobiol Learn Mem 127:42–47. [ DOI ] [ PubMed ] [ Google Scholar ] Patel S, Roelke CT, Rademacher DJ, Cullinan WE, Hillard CJ (2004): Endocannabinoid signaling negatively modulates stress-induced activation of the hypothalamic-pituitary-adrenal axis. Endocrinology 145:5431–5438. [ DOI ] [ PubMed ] [ Google Scholar ] Patel S, Roelke CT, Rademacher DJ, Hillard CJ (2005): Inhibition of restraint stress-induced neural and behavioural activation by endogenous cannabinoid signalling. Eur J Neurosci 21:1057–1069. [ DOI ] [ PubMed ] [ Google Scholar ] Hill MN, McLaughlin RJ, Morrish AC, Viau V, Floresco SB, Hillard CJ, Gorzalka BB (2009): Suppression of amygdalar endocannabinoid signaling by stress contributes to activation of the hypothalamicpituitary-adrenal axis. Neuropsychopharmacology 34:2733–2745. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 23,
+      "chunk_id": "0cd36565-9669-4ca1-9244-4530448af8ab",
+      "cited_text": "Regulation of Fear and Stress by CB 1 Receptor Agonists Fear. The impact of CB 1 receptor agonists on fear is dependent on dose, route of administration, and the phase of fear learning during which drug is administered; detailed reviews of this work can be found elsewhere ( 17 , 25 ). The effects of CB 1 receptor agonists specifically on fear extinction are much more consistent. Administration of CB 1 receptor agonists, systemically or locally within the amygdala, PFC, or hippocampus, reliably enhances fear extinction, particularly the consolidation of extinction ( 26 – 32 ). CB 1 receptor agonists can also disrupt the reconsolidation of fear memories through their actions in the amygdala, hippocampus, and several cortical regions ( 26 , 31 , 33 ). Together, these actions suggest that CB 1 receptor agonists can both suppress established fear memories and facilitate their extinction."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 24,
+      "chunk_id": "6f6dc0c6-5486-48c3-a8cf-6cd78c32dcd6",
+      "cited_text": "Stress. Systemic administration of CB 1 receptor agonists exhibits biphasic effects on stress responses, whereby lower doses often attenuate various hormonal and behavioral effects of stress, while higher doses amplify them ( 30 , 34 , 35 ). The basolateral amygdala (BLA) is a critical site of action for the stress-reducing effects of CB 1 receptor activation, as local administration of CB 1 receptor agonists into the BLA suppresses stress-induced corticosterone secretion and impairments in fear extinction ( 36 – 38 ). The neural circuits or cell types through which high-dose CB 1 receptor agonists exert their amplifying effects on the stress response are not well characterized, but potentially involve actions at alternate amygdala nuclei ( 36 , 39 ). Stress-reducing effects of CB 1 receptor activation may involve CB 1 receptors on glutamatergic neurons, while the stress-amplifying effects of high-dose cannabinoids may be mediated by CB 1 receptors on GABAergic (gamma-aminobutyric acidergic) neurons ( 40 , 41 )."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 25,
+      "chunk_id": "cd7cf1ab-2148-439c-9fa6-8cbd5c61f6ca",
+      "cited_text": "Ganon-Elazar E, Akirav I (2009): Cannabinoid receptor activation in the basolateral amygdala blocks the effects of stress on the conditioning and extinction of inhibitory avoidance. J Neurosci 29:11078–11088. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ramot A, Akirav I (2012): Cannabinoid receptors activation and glucocorticoid receptors deactivation in the amygdala prevent the stress-induced enhancement of a negative learning experience. Neurobiol Learn Mem 97:393–401. [ DOI ] [ PubMed ] [ Google Scholar ] Patel S, Cravatt BF, Hillard CJ (2005): Synergistic interactions between cannabinoids and environmental stress in the activation of the central amygdala. Neuropsychopharmacology 30:497–507. [ DOI ] [ PubMed ] [ Google Scholar ] Morena M, Patel S, Bains JS, Hill MN (2016): Neurobiological interactions between stress and the endocannabinoid system. Neuropsychopharmacology 41:80–102. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hillard CJ, Beatka M, Sarvaideo J (2016): Endocannabinoid signaling and the hypothalamic-pituitary-adrenal axis. Compr Physiol 7:1–15. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Morena M, Roozendaal B, Trezza V, Ratano P, Peloso A, Hauer D, et al. (2014): Endogenous cannabinoid release within prefrontallimbic pathways affects memory consolidation of emotional training. Proc Natl Acad Sci U S A 111:18333–18338. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] De Oliveira Alvares L, Genro BP, Diehl F, Quillfeldt JA (2008): Differential role of the hippocampal endocannabinoid system in the memory consolidation and retrieval mechanisms. Neurobiol Learn Mem 90:1–9. [ DOI ] [ PubMed ] [ Google Scholar ] Balogh Z, Szente L, Biro L, Varga ZK, Haller J, Aliczki M (2019): Endocannabinoid interactions in the regulation of acquisition of contextual conditioned fear. Prog Neuropsychopharmacol Biol Psychiatry 90:84–91. [ DOI ] [ PubMed ] [ Google Scholar ] Morena M, Berardi A, Colucci P, Palmery M, Trezza V, Hill MN, Campolongo P (2018): Enhancing endocannabinoid neurotransmission augments the efficacy of extinction training and ameliorates traumatic stress-induced behavioral alterations in rats. Neuropsychopharmacology 43:1284–1296. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Llorente-Berzal A, Terzian AL, di Marzo V, Micale V, Viveros MP, Wotjak CT (2015): 2-AG promotes the expression of conditioned fear via cannabinoid receptor type 1 on GABAergic neurons. Psychopharmacology (Berl) 232:2811–2825. [ DOI ] [ PubMed ] [ Google Scholar ] Heinz DE, Genewsky A, Wotjak CT (2017): Enhanced anandamide signaling reduces flight behavior elicited by an approaching robobeetle. Neuropharmacology 126:233–241. [ DOI ] [ PubMed ] [ Google Scholar ] Dincheva I, Drysdale AT, Hartley CA, Johnson DC, Jing D, King EC, et al. (2015): FAAH genetic variation enhances fronto-amygdala function in mouse and human. Nat Commun 6:6395. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bitencourt RM, Pamplona FA, Takahashi RN (2008): Facilitation of contextual fear memory extinction and anti-anxiogenic effects of AM404 and cannabidiol in conditioned rats. Eur Neuropsychopharmacol 18:849–859. [ DOI ] [ PubMed ] [ Google Scholar ] Gunduz-Cinar O, Flynn S, Brockway E, Kaugars K, Baldi R, Ramikie TS, et al. (2016): Fluoxetine facilitates fear extinction through amygdala endocannabinoids. Neuropsychopharmacology 41:1598–1609. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Mock ED, Mustafa M, Gunduz-Cinar O, Cinar R, Petrie GN, Kantae V, et al. (2020): Discovery of a NAPE-PLD inhibitor that modulates emotional behavior in mice. Nat Chem Biol 16:667–675. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 26,
+      "chunk_id": "67992c8d-cef8-4284-9f0c-13c916009015",
+      "cited_text": "Stress. AEA signaling largely acts to constrain the stress response. Central AEA depletion via inhibition of NAPE-PLD rapidly activates the hypothalamic-pituitary-adrenal (HPA) axis and promotes release of corticosterone ( 51 ). The amygdala is a primary hub through which AEA signaling constrains activation of stress responses ( 40 ). Under neutral conditions, a tonic AEA signal is active at synapses within the BLA, where it limits glutamate release ( 53 ). Exposure to stress drives the release of corticotropin-releasing factor and activates CRF 1 receptors, causing a rapid induction of FAAH activity ( 54 ). This stress-induced increase in FAAH depletes the signaling pool of AEA within the BLA and disinhibits glutamatergic neurotransmission ( 40 ). Inhibition of FAAH can prevent stress-induced increases in glutamate release in the BLA ( 53 ), and local blockade of FAAH within the BLA can blunt stress-induced activation of the HPA axis, anxiety-like behavior, and fear extinction impairments ( 55 , 56 ). Together, these data indicate that stress-induced release of corticotropin-releasing factor triggers rapid elevations in FAAH activity and reductions in AEA signaling and that these contribute to generating a stress response."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 27,
+      "chunk_id": "59b31b4d-7f04-42e1-924b-bb579d3dee16",
+      "cited_text": "Regulation of Fear and Stress by MAGL Inhibitors Fear. Pharmacological and genetic tools to manipulate 2-AG biosynthesis and hydrolysis have emerged more recently ( 57 ). Thus, the impact of 2-AG signaling on fear learning and extinction is not as well characterized as that for AEA. For example, inhibition of MAGL prior to fear learning dampens fear responses during acquisition ( 44 ), but inhibition of MAGL after learning can increase consolidation of fear memory ( 58 ). Contrary to FAAH inhibition, MAGL inhibition enhances fear expression ( 46 ). Similarly, MAGL inhibition enhances defensive flight responses to a naturalistic predator, which is opposite to FAAH inhibition ( 47 ). Also in direct opposition to the effects of FAAH inhibition, pharmacological inactivation of MAGL impairs short-term fear extinction ( 59 ) and has minimal impact on consolidation of extinction ( 45 ). Interestingly, genetic ( 60 ) or pharmacological ( 61 ) inhibition of 2-AG biosynthesis by the diacylglycerol lipase enzyme also results in an impairment of fear extinction. Collectively, 2-AG signaling may promote fear learning similar to other CB 1 receptor agonists, while its role in extinction is more complex. Although 2-AG signaling is requisite for fear extinction, elevating 2-AG signaling robustly impairs fear extinction. The most parsimonious explanation is that endogenous 2-AG acts at CB 1 receptors on glutamate neurons to govern fear extinction, but if 2-AG signaling is dramatically elevated, it activates CB 1 receptors on GABAergic neurons to enhance fear. This biphasic model is consistent with what is known about CB 1 regulation of anxiety ( 62 ); however, it is unclear why these biphasic actions are seen with exogenous CB 1 receptor agonists and elevations in 2-AG signaling but not AEA signaling."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 28,
+      "chunk_id": "9cc7ce1b-a5c7-4567-9991-6d60b1bf9767",
+      "cited_text": "Stress. The regulation of stress-related processes by 2-AG signaling is similarly equivocal. For instance, glucocorticoid hormones released in response to stress mobilize 2-AG signaling ( 63 – 65 ). This dynamic change in 2-AG signaling, however, seems to both dampen some aspects of the stress response, such as reducing corticosterone responses to stress ( 66 , 67 ), and promote some adverse effects of stress, such as elevations in anxiety ( 68 ) and drug seeking ( 69 ). As mentioned above, several of these effects appear to be attributable to actions of 2-AG signaling at CB 1 receptors on GABAergic neurons ( 66 , 68 , 69 ). However, the influence of 2-AG signaling on HPA axis dynamics are not consistent, as MAGL inhibition has been found to also increase basal corticosterone ( 70 ), potentiate HPA axis activation during a social challenge ( 71 ), and prolong corticosterone secretion after exposure to stress, resulting in impaired termination of HPA axis activity ( 67 ). Therefore, the impact of 2-AG signaling on stress-induced regulation of the HPA axis is currently unclear."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 29,
+      "chunk_id": "1d132f0a-fa90-43a4-b5bf-9b972f709cba",
+      "cited_text": "Examination of stress-induced anxiety shows a more consistent and encouraging picture. MAGL inhibition reliably reduces acute anxiety states on stress exposure ( 72 – 74 ), reduces anxiety states that develop over a sustained period after exposure to stress ( 75 , 76 ), and promotes resilience against the development of persistent anxiety after exposure to repeated stress ( 77 ). Collectively, these data create a complex picture regarding the role of 2-AG in regulation of fear and stress responses. Physiologically, 2-AG signaling may be involved in fear extinction, but pharmacological MAGL inhibition can enhance the expression of conditioned fear and impair its extinction. This indicates that supraphysiological elevations in 2-AG signaling enhance fear rather than suppress it. With respect to stress, it is unclear how 2-AG signaling affects HPA axis activity, as studies have reported both dampening and activating effects. Data more consistently indicate that MAGL inhibition suppresses stress-induced anxiety across a multitude of exposure durations and models."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 30,
+      "chunk_id": "b3d9e3ed-57c9-4fef-b6e1-b9c1ef98beeb",
+      "cited_text": "Roberts CJ, Stuhr KL, Hillard CJ (2012): Swim stress differentially affects limbic contents of 2-arachidonoylglycerol and 2-oleoylglycerol. Neuroscience 204:74–82. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Di S, Itoga CA, Fisher MO, Solomonow J, Roltsch EA, Gilpin NW, Tasker JG (2016): Acute stress suppresses synaptic inhibition and increases anxiety via endocannabinoid release in the basolateral amygdala. J Neurosci 36:8461–8470. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] McReynolds JR, Doncheck EM, Li Y, Vranjkovic O, Graf EN, Ogasawara D, et al. (2018): Stress promotes drug seeking through glucocorticoid-dependent endocannabinoid mobilization in the prelimbic cortex. Biol Psychiatry 84:85–94. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Aliczki M, Zelena D, Mikics E, Varga ZK, Pinter O, Bakos NV, et al. (2013): Monoacylglycerol lipase inhibition-induced changes in plasma corticosterone levels, anxiety and locomotor activity in male CD1 mice. Horm Behav 63:752–758. [ DOI ] [ PubMed ] [ Google Scholar ] Aliczki M, Varga ZK, Balogh Z, Haller J (2015): Involvement of 2-arachidonoylglycerol signaling in social challenge responding of male CD1 mice. Psychopharmacology (Berl) 232:2157–2167. [ DOI ] [ PubMed ] [ Google Scholar ] Sciolino NR, Bortolato M, Eisenstein SA, Fu J, Oveisi F, Hohmann AG, Piomelli D (2010): Social isolation and chronic handling alter endocannabinoid signaling and behavioral reactivity to context in adult rats. Neuroscience 168:371–386. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bedse G, Hartley ND, Neale E, Gaulden AD, Patrick TA, Kingsley PJ, et al. (2017): Functional redundancy between canonical endocannabinoid signaling systems in the modulation of anxiety. Biol Psychiatry 82:488–499. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bedse G, Bluett RJ, Patrick TA, Romness NK, Gaulden AD, Kingsley PJ, et al. (2018): Therapeutic endocannabinoid augmentation for mood and anxiety disorders: Comparative profiling of FAAH, MAGL and dual inhibitors. Transl Psychiatry 8:92. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lim J, Igarashi M, Jung KM, Butini S, Campiani G, Piomelli D (2016): Endocannabinoid modulation of predator stress-induced long-term anxiety in rats. Neuropsychopharmacology 41:1329–1339. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ivy D, Palese F, Vozella V, Fotio Y, Yalcin A, Ramirez G, et al. (2020): Cannabinoid CB 2 receptors mediate the anxiolytic-like effects of monoacylglycerol lipase inhibition in a rat model of predator-induced fear. Neuropsychopharmacology 45:1330–1338. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bluett RJ, Báldi R, Haymer A, Gaulden AD, Hartley ND, Parrish WP, et al. (2017): Endocannabinoid signalling modulates susceptibility to traumatic stress exposure. Nat Commun 8:14782. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wilker S, Pfeiffer A, Elbert T, Ovuga E, Karabatsiakis A, Krumbholz A, et al. (2016): Endocannabinoid concentrations in hair are associated with PTSD symptom severity. Psychoneuroendocrinology 67:198–206. [ DOI ] [ PubMed ] [ Google Scholar ] Hill MN, Bierer LM, Makotkine I, Golier JA, Galea S, McEwen BS, et al. (2013): Reductions in circulating endocannabinoid levels in individuals with post-traumatic stress disorder following exposure to the World Trade Center attacks. Psychoneuroendocrinology 38:2952–2961. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rabinak CA, Angstadt M, Sripada CS, Abelson JL, Liberzon I, Milad MR, Phan KL (2013): Cannabinoid facilitation of fear extinction memory recall in humans. Neuropharmacology 64:396–402. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Klumpers F, Denys D, Kenemans JL, Grillon C, van der Aart J, Baas JM (2012): Testing the effects of Δ9-THC and D-cycloserine on extinction of conditioned fear in humans. J Psychopharmacol 26:471–478. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 31,
+      "chunk_id": "9bb77ba1-26cf-45e3-a192-07e81cac5069",
+      "cited_text": "Rabinak CA, Angstadt M, Lyons M, Mori S, Milad MR, Liberzon I, Phan KL (2014): Cannabinoid modulation of prefrontal-limbic activation during fear extinction learning and recall in humans. Neurobiol Learn Mem 113:125–134. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hammoud MZ, Peters C, Hatfield JRB, Gorka SM, Phan KL, Milad MR, Rabinak CA (2019): Influence of Δ9-tetrahydrocannabinol on long-term neural correlates of threat extinction memory retention in humans. Neuropsychopharmacology 44:1769–1777. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rabinak CA, Peters C, Marusak HA, Ghosh S, Phan KL (2018): Effects of acute Δ9-tetrahydrocannabinol on next-day extinction recall is mediated by post-extinction resting-state brain dynamics. Neuropharmacology 143:289–298. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hyman SM, Sinha R (2009): Stress-related factors in cannabis use and misuse: Implications for prevention and treatment. J Subst Abuse Treat 36:400–413. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Childs E, Lutz JA, de Wit H (2017): Dose-related effects of delta-9-THC on emotional responses to acute psychosocial stress. Drug Alcohol Depend 177:136–144. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Mayo LM, Asratian A, Lindé J, Holm L, Nätt D, Augier G, et al. (2020): Protective effects of elevated anandamide on stress and fear-related behaviors: Translational evidence from humans and mice. Mol Psychiatry 25:993–1005. [ DOI ] [ PubMed ] [ Google Scholar ] Sipe JC, Chiang K, Gerber AL, Beutler E, Cravatt BF (2002): A missense mutation in human fatty acid amide hydrolase associated with problem drug use. Proc Natl Acad Sci U S A 99:8394–8399. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Spagnolo PA, Ramchandani VA, Schwandt ML, Kwako LE, George DT, Mayo LM, et al. (2016): FAAH gene variation moderates stress response and symptom severity in patients with posttraumatic stress disorder and comorbid alcohol dependence. Alcohol Clin Exp Res 40:2426–2434. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Boileau I, Tyndale RF, Williams B, Mansouri E, Westwood DJ, Le Foll B, et al. (2015): The fatty acid amide hydrolase C385A variant affects brain binding of the positron emission tomography tracer [11C]CURB. J Cereb Blood Flow Metab 35:1237–1240. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Green DGJ, Kim J, Kish SJ, Tyndale RF, Hill MN, Strafella AP, et al. (2021): Fatty acid amide hydrolase binding is inversely correlated with amygdalar functional connectivity: A combined positron emission tomography and magnetic resonance imaging study in healthy individuals. J Psychiatry Neurosci 46:E238–E246. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zabik NL, Iadipaolo AS, Marusak HA, Peters C, Burghardt K, Rabinak CA (2021): A common genetic variant in fatty acid amide hydrolase is linked to alterations in fear extinction neural circuitry in a racially diverse, nonclinical sample of adults [published online ahead of print May 29]. J Neurosci Res. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Spohrs J, Ulrich M, Grön G, Prost M, Plener PL, Fegert JM, et al. (2021): Fear extinction learning and anandamide: An fMRI study in healthy humans. Transl Psychiatry 11:161. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ney LJ, Matthews A, Hsu C-MK, Zuj DV, Nicholson E, Steward T, et al. (2021): Cannabinoid polymorphisms interact with plasma endocannabinoid levels to predict fear extinction learning. Depress Anxiety 38:1087–1099. [ DOI ] [ PubMed ] [ Google Scholar ] Gunduz-Cinar O, MacPherson KP, Cinar R, Gamble-George J, Sugden K, Williams B, et al. (2013): Convergent translational evidence of a role for anandamide in amygdala-mediated fear extinction, threat processing and stress-reactivity. Mol Psychiatry 18:813–823. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 32,
+      "chunk_id": "9dde94a7-763c-420d-b117-f822d5108ac0",
+      "cited_text": "Thus far, only one study has explored the pharmacological effects of FAAH inhibition on stress responses ( 97 ). In the PF-04457845 study reviewed above, 10 days of FAAH inhibition produced no detectable effects on baseline mood or anxiety. However, on exposure to a laboratory stress challenge, individuals receiving the inhibitor had attenuated subjective and psychophysiological responses as well as less negative emotionality. These effects are similar to, but broader than, those obtained in genetic elevation of AEA, where only reduced negative emotionality after exposure to the laboratory stressor was found ( 87 ). A likely reason for the difference between these observations is that the magnitude of AEA elevation produced by genetic variation, approximately 25%, is modest compared with the nearly 10-fold elevation seen after pharmacological FAAH inhibition. Thus, AEA elevations resulting from pharmacological FAAH inhibition may produce stress-buffering effects that go beyond those observed as a consequence of FAAH C385A genetic variation."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 33,
+      "chunk_id": "40fa8a94-568f-422f-9424-57b52f3067e2",
+      "cited_text": "Individuals with higher anandamide levels had greater improvements in social anxiety; plasma analysis revealed incomplete FAAH inhibition, suggesting that a higher dose may be needed. Stress. The stress-buffering effects of AEA demonstrated in preclinical animal models are supported by initial behavioral genetic studies in humans. Although not entirely consistent across samples, healthy humans exposed to an acute laboratory stressor show a transient increase in peripheral AEA levels [( 87 , 105 , 106 ), but see ( 107 )], followed by a subsequent decrease during recovery ( 87 , 108 ). Humans and mice homozygous for the FAAH 385 A-allele have elevated AEA at baseline and fail to show decreases in AEA levels during stress recovery ( 87 ). In humans, decreased AEA during stress recovery coincides with enhanced negative affect, as indexed via facial electromyography. Individuals homozygous for the Aallele are impervious to stress-induced decreases in AEA and related increases in negative emotion ( 87 ), suggesting that AEA buffers the negative emotional consequences of stress ( 25 )."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 34,
+      "chunk_id": "d81dd1e5-774c-45b7-bbb5-814a206c5e5f",
+      "cited_text": "To date, only two studies have assessed the effects of pharmacological FAAH inhibition on fear learning ( 97 , 98 ). In healthy adults, the effects of FAAH inhibition were evaluated using PF-04457845, a covalent (irreversible) FAAH inhibitor that is orally available, brain penetrant, and able to sustain a complete or near-complete inhibition of FAAH activity for 24 hours on administration once daily ( 99 , 100 ). PF-04457845, administered once daily for 10 days at a dose of 4 mg, was well tolerated and produced enhanced recall of extinction memory when tested 24 hours after extinction learning ( 97 ). In contrast, PF-04457845 did not influence the acquisition of fear conditioning or within-session extinction. The inability of PF-0445785 to facilitate within-session extinction may seem unexpected, because elevated AEA levels in FAAH 385A carriers were associated with enhanced extinction ( 48 , 87 ). The other FAAH inhibitor tested for its effects on conditioned fear, JNJ-42165279 ( 101 ), also failed to facilitate within-session extinction ( 98 ). In the latter study, the authors used a 1-day conditioning paradigm that did not test extinction memory recall after overnight consolidation. It is therefore currently unknown whether JNJ-42165279 is able to promote extinction consolidation."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 35,
+      "chunk_id": "d5e4f550-3900-4225-901a-a051e0ad08d8",
+      "cited_text": "Clinical Trials: FAAH Inhibition The FAAH inhibitor PF-04457845 was originally developed for the treatment of osteoarthritic pain but only showed modest efficacy and was thus terminated in development for this indication ( 113 ). Following preclinical findings supporting a role of FAAH inhibition in fear- and stress-related behaviors, two studies were started in 2014. One was to evaluate the ability of PF-04457845 to attenuate negative emotional responses and facilitate fear extinction in patients with PTSD using a neuroimaging paradigm ( NCT02216097 ). The other study was to evaluate the efficacy of PF-04457845 in combination with PE-based therapy in patients with PTSD and comorbid alcohol use disorder (EudraCT 2014–002456-90). These two, and all other trials with FAAH inhibitors, were abruptly halted when administration of a novel FAAH inhibitor, BIA 10–2474, resulted in a fatality and other serious adverse events in a phase 1 study ( 114 ). However, after nearly 18 months of investigations, both the U.S. Food and Drug Administration and the European Medicines Agency concluded that these adverse events were not mechanism related but rather resulted from off-target toxicity specific to BIA 10–2474. No similar adverse events have been seen in the hundreds of human research participants who have received other FAAH inhibitors, such as PF-04457845 or JNJ-42165279 ( 115 )."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 36,
+      "chunk_id": "1ed70e38-8237-42cf-8cab-aa3c976cf15d",
+      "cited_text": "The FAAH inhibitor JNJ-42165279 ( 101 ) is currently being evaluated for the treatment of PTSD in a 12-week randomized controlled trial of 90 individuals with PTSD that combines evaluation of established clinical end points with neuroimaging and psychophysiology-based experimental biomarkers, including fear extinction and functional magnetic resonance imaging measures of vmPFC–amygdala connectivity (EudraCT 2020–001965-36). The ongoing PTSD study capitalizes on insights from a recent study where JNJ-42165279 was evaluated for social anxiety, which used a dose of 25 mg once daily of JNJ-42165279, and found only modest effects on self-reported ratings of social anxiety. However, a greater reduction in symptoms was seen in individuals with more complete inhibition of FAAH and higher AEA levels ( 116 ). These findings, together with the robust effects observed using the potent, irreversible FAAH inhibitor PF-04457845, highlight a likely need to sustain complete or near-complete FAAH inhibition throughout the 24-hour cycle. In the ongoing PTSD study with JNJ-42165279, a dose of 25 mg twice daily is used to achieve this objective, based on pharmacokinetic and pharmacodynamic modeling. A recent clinical trial reported the efficacy of PF-04457845 as a treatment for cannabis use disorder ( 117 ), which could be particularly valuable in the treatment of comorbid PTSD and cannabis use disorder."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 37,
+      "chunk_id": "d4957f5d-7c5d-4e2b-867f-89b36e74a4ce",
+      "cited_text": "Clinical Trials: THC A recent clinical trial found no effect of ad libitum smoked cannabis on PTSD symptoms over a 3-week period ( 111 ). However, two clinical trials with controlled dosing currently underway may provide a more mechanistic insight, specifically testing the hypothesis that direct activation of CB 1 receptors through administration of THC will enhance recall of fear extinction in patients with PTSD ( NCT02069366 ; NCT03008005 ). Another ongoing clinical trial is testing the ability of THC to increase the effectiveness of exposure-based therapy in PTSD ( NCT04080427 ). Data from a preliminary study found that THC modulated threat-related processing in individuals with PTSD ( 112 ), further supporting the notion that THC may prove advantageous as a pharmacological approach to treating trauma-related psychopathology, particularly when administered together with psychotherapy."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 38,
+      "chunk_id": "0020b5c4-9384-4ad1-a174-45fb400763f2",
+      "cited_text": "Demers CH, Drabant Conley E, Bogdan R, Hariri AR (2016): Interactions between anandamide and corticotropin-releasing factor signaling modulate human amygdala function and risk for anxiety disorders: An imaging genetics strategy for modeling molecular interactions. Biol Psychiatry 80:356–362. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bonn-Miller MO, Sisley S, Riggs P, Yazar-Klosinski B, Wang JB, Loflin MJE, et al. (2021): The short-term impact of 3 smoked cannabis preparations versus placebo on PTSD symptoms: A randomized cross-over clinical trial. PLoS One 16:e0246990. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rabinak CA, Blanchette A, Zabik NL, Peters C, Marusak HA, Iadipaolo A, Elrahal F (2020): Cannabinoid modulation of corticolimbic activation to threat in trauma-exposed adults: A preliminary study. Psychopharmacology (Berl) 237:1813–1826. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Huggins JP, Smart TS, Langman S, Taylor L, Young T (2012): An efficient randomised, placebo-controlled clinical trial with the irreversible fatty acid amide hydrolase-1 inhibitor PF-04457845, which modulates endocannabinoids but fails to induce effective analgesia in patients with pain due to osteoarthritis of the knee. Pain 153:1837–1846. [ DOI ] [ PubMed ] [ Google Scholar ] Moore N (2016): Lessons from the fatal French study BIA-10–2474. BMJ 353:i2727. [ DOI ] [ PubMed ] [ Google Scholar ] van Esbroeck ACM, Janssen APA, Cognetta AB 3rd, Ogasawara D, Shpak G, van der Kroeg M, et al. (2017): Activity-based protein profiling reveals off-target proteins of the FAAH inhibitor BIA 102474. Science 356:1084–1087. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Schmidt ME, Liebowitz MR, Stein MB, Grunfeld J, Van Hove I, Simmons WK, et al. (2021): The effects of inhibition of fatty acid amide hydrolase (FAAH) by JNJ-42165279 in social anxiety disorder: A double-blind, randomized, placebo-controlled proof-of-concept study. Neuropsychopharmacology 46:1004–1010. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] D'Souza DC, Cortes-Briones J, Creatura G, Bluez G, Thurnauer H, Deaso E, et al. (2019): Efficacy and safety of a fatty acid amide hydrolase inhibitor (PF-04457845) in the treatment of cannabis withdrawal and dependence in men: A double-blind, placebo-controlled, parallel group, phase 2a single-site randomised controlled trial. Lancet Psychiatry 6:35–45. [ DOI ] [ PubMed ] [ Google Scholar ] Hill MN, Gorzalka BB (2009): Impairments in endocannabinoid signaling and depressive illness. JAMA 301:1165–1166. [ DOI ] [ PubMed ] [ Google Scholar ] Kida S (2019): Reconsolidation/destabilization, extinction and forgetting of fear memory as therapeutic targets for PTSD. Psychopharmacology (Berl) 236:49–57. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Mizuno I, Matsuda S (2021): The role of endocannabinoids in consolidation, retrieval, reconsolidation, and extinction of fear memory. Pharmacol Rep 73:984–1003. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 39,
+      "chunk_id": "756d8555-0910-40b8-a08a-74ebc36433ce",
+      "cited_text": "Experimental Evidence: MAGL Inhibition A positron emission tomography study has been completed to evaluate central MAGL occupancy by the inhibitor Lu AG06446 ( NCT04419636 ), but results have yet to be published. CLINICAL TRIALS Deficits in retention of fear extinction memory have been observed in PTSD populations, while multiple lines of evidence reviewed above support the ability of direct CB 1 activation or enhanced eCB transmission to promote extinction recall. The cannabinoid system therefore seems to offer opportunities for developing novel PTSD treatments, either by acting on their own or by improving exposure-based therapies that are aimed at extinguishing traumatic memories. Potential benefits in the latter case may include improving the tolerability of exposure-based treatments, resulting in lower dropout rates, and potentially allowing treatment to be shortened while maintaining or improving its efficacy."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 40,
+      "chunk_id": "c851074a-55c7-4fa3-a714-939d9dc36b97",
+      "cited_text": "Clinical Trials: MAGL Inhibition An experimental medicine crossover study in 30 subjects with PTSD has recently been initiated to investigate the effects of MAGL inhibition on neuroimaging biomarkers in this population ( NCT04597450 ). Results have yet to be reported. CONCLUSIONS The first attempt at targeting the endocannabinoid system, via the CB 1 inverse agonist rimonabant, was infamously ended when the drug was pulled off the shelves by the European Medicines Agency. This was due to adverse events consistent with the current model: blockade of endocannabinoid transmission was associated with mood and anxiety symptoms, including suicidal ideation ( 118 ). Although rimonabant had robust efficacy for its approved indication, obesity in type 2 diabetes, these psychiatric symptoms prevented its clinical use. They also supported the notion that enhancing, as opposed to suppressing, cannabinoid signaling may be desirable in mood and anxiety disorders. More effective strategies to exploit the eCB system have since been identified, and the tools to target them are now becoming available for use in humans. Preclinical research has provided overwhelming support for the use of FAAH inhibitors to facilitate the extinction of fear and attenuate anxiety. With proper dosing, THC can produce similar effects. Although support for MAGL inhibitors is less consistent, these could hold promise as well but may critically rely on the identification of the right dosing and level of inhibition."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 41,
+      "chunk_id": "9b3207a1-1b39-4241-a31c-e860def53f16",
+      "cited_text": "In contrast to other areas of neuropsychopharmacology, effects of endocannabinoid modulation on the regulation of fear and stress responses have so far translated from preclinical studies to humans. These effects are particularly encouraging in the context of PTSD treatment, as they target the core pathophysiological mechanisms of extinction-resistant fear and exaggerated stress responses, rather than merely mitigating symptoms. A particularly appealing strategy is to combine eCB-potentiating therapeutics with extinction learning in a PE context, thus promoting the consolidation of the extinction memory, while at the same time making the exposure less aversive. Of note, most studies thus far have focused on pharmacological augmentation of extinction learning, although memory reconsolidation processes are also modulated by cannabinoid function and could potentially be explored ( 119 , 120 ). Targeting the endocannabinoid system to treat PTSD could be a long-awaited successful translation of a mechanism identified and behaviorally characterized in animals and brought all the way into the clinic as a novel treatment for PTSD."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 42,
+      "chunk_id": "ead878fa-33b6-44bb-b581-d62f53b17d14",
+      "cited_text": "In summary, reduced FAAH activity, whether due to genetic variation or pharmacological inhibition, appears to reliably promote recall of fear extinction, in accordance with preclinical findings ( 95 ). Enhanced prefrontal control over the amygdala, a critical component of extinction memory formation, offers a candidate mechanism to mediate this action ( 48 , 102 ). Findings are less consistent regarding within-session extinction, with discrepancies between consequences of elevated AEA conferred via FAAH C385A variation and pharmacological FAAH inhibition ( 48 , 87 , 97 , 98 , 103 ). This discrepancy may suggest that while enhanced consolidation of extinction memory is a direct functional consequence of elevated AEA levels, enhanced within-session extinction in carriers of loss-of-function allele may represent a developmental effect. In addition, sex/gender differences exist in both PTSD development ( 104 ) and endocannabinoid function ( 103 ) but have not been addressed in all studies ( Table 1 )."
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 43,
+      "chunk_id": "22767b89-1d1f-4e72-8f12-bfb369a98c8e",
+      "cited_text": "Zimmermann T, Bartsch JC, Beer A, Lomazzo E, Guggenhuber S, Lange MD, et al. (2019): Impaired anandamide/palmitoylethanolamide signaling in hippocampal glutamatergic neurons alters synaptic plasticity, learning, and emotional responses. Neuropsychopharmacology 44:1377–1388. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Yasmin F, Colangeli R, Morena M, Filipski S, van der Stelt M, Pittman QJ, et al. (2020): Stress-induced modulation of endocannabinoid signaling leads to delayed strengthening of synaptic connectivity in the amygdala. Proc Natl Acad Sci U S A 117:650–655. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Gray JM, Vecchiarelli HA, Morena M, Lee TT, Hermanson DJ, Kim AB, et al. (2015): Corticotropin-releasing hormone drives anandamide hydrolysis in the amygdala to promote anxiety. J Neurosci 35:3879–3892. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Morena M, Leitl KD, Vecchiarelli HA, Gray JM, Campolongo P, Hill MN (2016): Emotional arousal state influences the ability of amygdalar endocannabinoid signaling to modulate anxiety. Neuropharmacology 111:59–69. [ DOI ] [ PubMed ] [ Google Scholar ] Kathuria S, Gaetani S, Fegley D, Valiño F, Duranti A, Tontini A, et al. (2003): Modulation of anxiety through blockade of anandamide hydrolysis. Nat Med 9:76–81. [ DOI ] [ PubMed ] [ Google Scholar ] Bedse G, Hill MN, Patel S (2020): 2-arachidonoylglycerol modulation of anxiety and stress adaptation: From grass roots to novel therapeutics. Biol Psychiatry 88:520–530. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ratano P, Petrella C, Forti F, Passeri PP, Morena M, Palmery M, et al. (2018): Pharmacological inhibition of 2-arachidonoilglycerol hydrolysis enhances memory consolidation in rats through CB 2 receptor activation and mTOR signaling modulation. Neuropharmacology 138:210–218. [ DOI ] [ PubMed ] [ Google Scholar ] Hartley ND, Gunduz-Cinar O, Halladay L, Bukalo O, Holmes A, Patel S (2016): 2-arachidonoylglycerol signaling impairs short-term fear extinction. Transl Psychiatry 6:e749. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Jenniches I, Ternes S, Albayram O, Otte DM, Bach K, Bindila L, et al. (2016): Anxiety, stress, and fear response in mice with reduced endocannabinoid levels. Biol Psychiatry 79:858–868. [ DOI ] [ PubMed ] [ Google Scholar ] Cavener VS, Gaulden A, Pennipede D, Jagasia P, Uddin J, Marnett LJ, Patel S (2018): Inhibition of diacylglycerol lipase impairs fear extinction in mice. Front Neurosci 12:479. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rey AA, Purrio M, Viveros MP, Lutz B (2012): Biphasic effects of cannabinoids in anxiety responses: CB1 and GABA(B) receptors in the balance of GABAergic and glutamatergic neurotransmission. Neuropsychopharmacology 37:2624–2634. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Evanson NK, Tasker JG, Hill MN, Hillard CJ, Herman JP (2010): Fast feedback inhibition of the HPA axis by glucocorticoids is mediated by endocannabinoid signaling. Endocrinology 151:4811–4819. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hill MN, McLaughlin RJ, Bingham B, Shrestha L, Lee TT, Gray JM, et al. (2010): Endogenous cannabinoid signaling is essential for stress adaptation. Proc Natl Acad Sci U S A 107:9406–9411. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hill MN, Karatsoreos IN, Hillard CJ, McEwen BS (2010): Rapid elevations in limbic endocannabinoid content by glucocorticoid hormones in vivo. Psychoneuroendocrinology 35:1333–1338. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hill MN, McLaughlin RJ, Pan B, Fitzgerald ML, Roberts CJ, Lee TT, et al. (2011): Recruitment of prefrontal cortical endocannabinoid signaling by glucocorticoids contributes to termination of the stress response. J Neurosci 31:10506–10515. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "62927576-5989-43b9-8b6d-6aca3a7449f6",
+      "citation_number": 44,
+      "chunk_id": "9b8a52f3-aaa7-43c9-8661-e6a3a96d8706",
+      "cited_text": "The preclinical findings reviewed above have some clear implications for development of clinical PTSD treatments: FAAH inhibitors currently have the most consistent rationale as candidate PTSD treatments. Preclinical research consistently indicates that FAAH inhibition can enhance fear extinction and consolidation and suppress multiple aspects of the stress response, particularly, changes in anxiety and neuroendocrine function. Exogenous direct CB 1 receptor agonists have some promise for the regulation of fear and stress, as they also enhance fear extinction and dampen stress responses. Notably, these effects are highly dependent on dose and may still carry the risk of effects on other CB 1 -mediated functions, such as appetite, cognition, and motor coordination. MAGL inhibitors may have some potential to mitigate stress-induced anxiety, but consistent evidence supporting their utility as PTSD treatments is presently lacking."
+    }
+  ]
+}

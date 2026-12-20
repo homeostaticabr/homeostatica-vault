@@ -1,0 +1,563 @@
+{
+  "answer": "*Note: This source investigates chronic stress, allostatic load (AL), inflammatory mediators, and incident cardiovascular disease (CVD); it does not directly examine or measure **fear** as an emotion or construct [1, 2].*\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** Xu S, Zhang G, Xu Y, Yu C, Wu R, Li Z, Li T, Cui X, Huang X, Zhou S, Han Y, Zhang H, Zhang S, Jiang Y [3, 4].\n- **Exact Full Title:** Allostatic load-cardiovascular disease associations and the mediating effect of inflammatory factors: a prospective cohort study [3-5].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Frontiers in Cardiovascular Medicine* (*Front. Cardiovasc. Med.*), 2026 (published 04/05 January 2026), Volume 12 - 2025 (`[Not reported in source]` for issue and page numbers; article ID 1724572), DOI: `10.3389/fcvm.2025.1724572`, URL: `https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2025.1724572/full` [3-8].\n- **Study Design:** Prospective population-based cohort study (UK Biobank) [1, 3, 9].\n- **Population / Sample:** 205,504 middle-aged adults in the United Kingdom free of CVD at baseline, selected from 502,366 recruited UK Biobank participants after excluding individuals with missing AL components (*n* = 135,124), baseline CVD (*n* = 16,449), or missing prespecified covariates (*n* = 145,289) [1, 9-11]. Over a 13-year follow-up, 18,542 participants developed incident CVD and 186,962 remained non-CVD [10, 11]. Mean baseline age (± SD) was 54.64 ± 8.01 years in the non-CVD group and 59.33 ± 7.13 years in the incident CVD group (*p* < 0.001) [11]. Sex distribution was 99,631 females (53.29%) and 87,331 males (46.71%) in the non-CVD group, compared with 6,243 females (33.67%) and 12,299 males (66.33%) in the incident CVD group (*p* < 0.001) [11].\n\n### A. Empirical Measurements & Own Findings\n- **Allostatic Load (AL) Exposure:** An AL score (range 0–12) was constructed from 12 routinely measured baseline biomarkers [12]. Participants received 1 point for values ≥75th percentile (otherwise 0) on glycated haemoglobin (HbA1c), low-density lipoprotein cholesterol (LDL), total cholesterol (TC), triglycerides (TG), waist-hip ratio (WHR), systolic blood pressure (SBP), diastolic blood pressure (DBP), pulse rate (PR), C-reactive protein (CRP), and creatinine (Cre), and 1 point for values ≤25th percentile (otherwise 0) on high-density lipoprotein cholesterol (HDL) and insulin-like growth factor-1 (IGF-1) [12]. AL was analyzed as seven discrete categories (0, 1, 2, 3, 4, 5, ≥6), tertiles (no-AL, low-AL, high-AL), and a continuous variable with restricted cubic splines [12-14].\n- **Incident CVD Outcome:** Ascertained via linkage to hospitalisation records and death registrations using ICD-10 codes I20, I21, I22, I23, I24, I25, I60, I61, I62, I63, I64, and I69 [15].\n- **Covariates:** Models adjusted for socio-demographic factors (age, race, sex, employment, education, Townsend Poverty Index deprivation, annual household income), lifestyle factors (MET group, alcohol status, BMI, smoking status), and baseline medication use (cholesterol-lowering medication, antihypertensive medication, insulin therapy) [16].\n- **Inflammatory Mediators Screened:** Twelve candidate indices were screened: lymphocyte count, monocyte count, neutrophil count, lymphocyte percentage, monocyte percentage, neutrophil percentage, CRP, neutrophil-lymphocyte ratio (NLR), lymphocyte-monocyte ratio (LMR), platelet-lymphocyte ratio (PLR), systemic immune-inflammation index (SII), and NPAR [13, 14, 17].\n- **Associations Between AL and Incident CVD:**\n  - When modeled continuously, AL showed a positive dose-gradient association with incident CVD risk (*p* < 0.001) [18].\n  - In fully adjusted Cox Model 3 (relative to AL = 0), hazard ratios (HRs) and 95% confidence intervals (CIs) increased progressively across discrete scores: AL = 1: 1.23 (1.14–1.33); AL = 2: 1.46 (1.36–1.58); AL = 3: 1.57 (1.46–1.69); AL = 4: 1.71 (1.59–1.85); AL = 5: 1.88 (1.74–2.03); and AL ≥ 6: 2.15 (1.99–2.33) [18].\n  - Restricted cubic spline analysis demonstrated a significant nonlinear exposure-response relationship (*P*nonlinear < 0.001) [18].\n  - Sensitivity analyses excluding participants who developed CVD within 3 years of baseline yielded analogous results, arguing against reverse causality [18, 19].\n  - Subgroup analyses identified significant interactions between multiple covariates and AL, and individual AL components showed HRs > 1 with CIs not spanning 1 in both Model 3-adjusted and mutually-adjusted (remaining 11 factors) analyses [20].\n- **Inflammatory Mediation Findings:**\n  - Eight inflammatory markers met retention criteria as mediators: neutrophil count, SII, monocyte count, NLR, neutrophil percentage, lymphocyte percentage, lymphocyte count, and NPAR [13, 14, 21].\n  - Contrasts across AL tertiles (no-AL, low-AL, high-AL) showed the largest Cohen's *d* effect sizes between no-AL and high-AL groups, approaching 0.5 for several markers, particularly monocyte count and neutrophil count [13, 22].\n  - Neutrophil count mediated **4.73%** of the association between AL and incident CVD [13, 14, 21, 22].\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Stress & Allostatic Load Framework:** Stress is categorized into epidemiologic, psychological, and biological stress (Cohen et al., 2016) [23, 24]. Allostasis and AL represent the cumulative, multisystem biological cost of repeated or chronic stress exposure (McEwen & Wingfield, 2003; McEwen, 1998; Juster et al., 2010; Sonino et al., 2023) [2, 24-27].\n- **Neuroendocrine-Immune Activation:** Persistent activation of the hypothalamic-pituitary-adrenal (HPA) axis and sympathetic-adrenal-medullary (SAM) system / sympathetic nervous system induces leukocyte demargination with a neutrophil-predominant profile, primes innate immunity, and generates a chronic low-grade pro-inflammatory milieu characterized by elevated IL-6, TNF-α, and CRP (Wirtz & von Känel, 2017; Sher et al., 2020) [2, 23-27].\n- **Endothelial Dysfunction & Atherogenesis:** Sustained inflammation disrupts the homeostatic balance of endothelial-derived vasoactive mediators (nitric oxide and endothelin-1), shifting toward vasoconstrictor predominance and impaired vascular reactivity [26]. Excessive oxidative stress and aberrant activation of redox-sensitive transcription factors such as NF-κB further exacerbate endothelial dysfunction and atherosclerosis (Tollos et al., 2021; Senoner & Dichtl, 2019; Sun & Feinberg, 2012) [13, 24, 26]. Neutrophils and neutrophil extracellular traps (NETs) promote endothelial dysfunction, plaque progression, and thrombosis (Qi et al., 2017; Libby & Soehnlein, 2025) [21, 23, 24].\n- **Epidemiological & Clinical Associations:** Poor diet, physical inactivity, tobacco use, and hazardous alcohol intake act as behavioral drivers of CVD via hypertension, dyslipidemia, dysglycemia, and obesity (Fuchs & Whelton, 2020; Kaminsky et al., 2022) [25, 27]. Prior studies linked high baseline AL to incident CVD and all-cause mortality in a Chinese cohort (Li et al., 2024), as well as reduced overall survival and higher cancer-specific mortality in non-small cell lung cancer and breast cancer (Akinyemiju et al., 2020; Obeng-Gyasi et al., 2022; Guan et al., 2023) [25, 27-29].\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Environmental or psychosocial challenges elicit adaptive physiological responses, whereas repeated or chronic stress exposure generates AL, defined as cumulative multisystem biological wear and tear [2, 28]. Persistent stimulation of stress-responsive systems disrupts the homeostatic balance of endothelial-derived vasoactive substances (nitric oxide and endothelin-1), shifting vascular regulation toward vasoconstriction and impaired reactivity, while driving a graded, non-linear escalation in incident CVD risk [18, 26].\n- **1. Operational Definition:** While fear is not defined in this source, **allostatic load (AL)** is operationally defined as a composite index of multisystem physiological dysregulation calculated from 12 routinely measured biomarkers (scored 0–12 using population 75th and 25th percentile cutoffs) to capture the cumulative biological impact of chronic stress [2, 12, 25].\n- **4. Phases / Temporal Progression:** Sustained or repeated stress exposure leads to persistent neuroendocrine activation, which drives chronic low-grade inflammation, oxidative stress, endothelial dysfunction, atherosclerotic plaque progression, thrombosis, and ultimately incident CVD events over a 13-year follow-up window [2, 10, 21, 23, 25, 26].\n- **11. Possible Systemic Origins:** Socioeconomic deprivation (Townsend Poverty Index), lower household income, lower educational attainment, and unemployment were modeled as covariates and were more prevalent among participants who developed incident CVD [10, 11, 16].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Cited mechanisms involve persistent HPA and SAM neuroendocrine activation, pro-inflammatory cytokines (IL-6, TNF-α, CRP), endothelial vasoactive mediators (nitric oxide and endothelin-1), and activation of the redox-sensitive transcription factor NF-κB [26]. Measured baseline AL biomarkers also encompassed metabolic and endocrine-related indicators, including HbA1c, IGF-1, HDL, LDL, TC, TG, CRP, and Cre [12].\n- **14. Systemic Physiological Responses:**\n  - *Cardiovascular & Autonomic:* Elevated SBP, DBP, and pulse rate; heightened sympathetic tone and autonomic imbalance; vasoconstrictor predominance; impaired vascular reactivity; endothelial dysfunction; atherosclerosis; and thrombosis [12, 21, 26].\n  - *Immune & Inflammatory:* Leukocyte demargination with a neutrophil-predominant profile, NETs formation, and altered peripheral immune indices (neutrophil count, monocyte count, lymphocyte count, neutrophil/lymphocyte percentages, NLR, SII, NPAR, and CRP) [2, 13, 21].\n  - *Metabolic & Anthropometric:* Dysglycemia (HbA1c), dyslipidemia (HDL, LDL, TC, TG), central adiposity (WHR), and renal/metabolic clearance (Cre) [12].\n- **15. Stress Axes Activation (HPA & SAM):** Chronic stress induces persistent activation of the HPA axis and SAM system (sympathetic nervous system), which promotes leukocyte demargination, elevated pro-inflammatory cytokines, oxidative stress, and heightened sympathetic tone [2, 26].\n- **18. Subtle or Latent Signs:** AL functions as a preclinical biomarker of cumulative physiological wear and tear prior to clinical disease onset, and subclinical elevations in routine metabolic, cardiovascular, and leukocyte-derived markers (such as neutrophil and monocyte counts) track with elevated future CVD risk [12, 13, 28].\n- **20. Integrative Psychophysiological Loop:** Chronic environmental or psychosocial stress triggers sustained HPA and SAM activation, which skews leukocyte trafficking toward a neutrophil-predominant profile, elevates pro-inflammatory cytokines (IL-6, TNF-α, CRP), and increases oxidative stress and NF-κB signaling [2, 23, 26]. This inflammatory and oxidative state disrupts endothelial nitric oxide/endothelin-1 balance, promotes NETs-mediated endothelial injury, accelerates plaque progression and thrombosis, and culminates in incident CVD [21, 26].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers include the 12-item AL panel (HbA1c, HDL, LDL, TC, TG, WHR, SBP, DBP, PR, CRP, IGF-1, Cre) and 12 inflammatory indices, with 8 inflammatory markers mediating the AL–incident CVD association (ICD-10 I20–I25, I60–I64, I69) [12, 13, 15]. Cited literature also describes associations between chronic stress/AL and diabetes, non-small cell lung cancer, breast cancer, and all-cause, cardiovascular, and cancer-specific mortality [25, 28].\n\n### D. Author-Stated Methodological Limitations\n- **Single-Time-Point Assessment:** AL and inflammatory biomarkers were measured only at baseline, preventing evaluation of AL trajectories or cumulative duration of high AL (which may attenuate associations toward the null) and introducing potential temporal ambiguity between exposure, mediator, and outcome [21, 30].\n- **Selection Bias:** Excluding approximately 60% of the recruited UK Biobank cohort due to missing AL components and covariates may introduce selection bias [30].\n- **Limited External Validity:** UK Biobank volunteers are generally healthier and more health-conscious than the general population and may differ across geographic, socioeconomic, recruitment, and behavioral contexts [30].\n- **Residual Confounding:** As an observational study, residual and unmeasured confounding cannot be excluded despite extensive covariate adjustment [30, 31].\n- **Measurement & Recall Bias:** Self-reported lifestyle covariates (dietary intake, physical activity, alcohol use, smoking; with recall bias also noted regarding 24-hour self-reported dietary intake) are subject to recall and social desirability biases, and biomarker measurements are subject to laboratory and temporal variability [30, 31].\n\n### E. Items Not Covered in This Source\n- `2, 3, 5, 6, 7, 8, 9, 10, 12, 16, 17, 19`\n\n🧩 Would you like to run this same extraction contract on one of the other sources in your notebook that directly examines fear or threat processing?",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Fear\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "1c4b44ed-54ef-4ada-bf05-9eeb392ceb2c",
+  "sources_used": [
+    "abb83b64-67a6-41f3-a6ad-a7a781e301dc"
+  ],
+  "citations": {
+    "1": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "2": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "3": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "4": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "5": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "6": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "7": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "8": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "9": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "10": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "11": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "12": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "13": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "14": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "15": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "16": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "17": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "18": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "19": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "20": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "21": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "22": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "23": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "24": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "25": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "26": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "27": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "28": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "29": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "30": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "31": "abb83b64-67a6-41f3-a6ad-a7a781e301dc"
+  },
+  "references": [
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 1,
+      "chunk_id": "847e69bf-bebd-4563-a96b-3e38a09f5058",
+      "cited_text": "Article metrics View details 1,1k Views 75 Downloads Abstract Background: Allostatic load (AL) captures multisystem dysregulation that accrues with chronic stress and may shape cardiovascular disease (CVD) risk through neuroendocrine and immune pathways. Robust population-scale evidence clarifying the exposure-response pattern and the extent of inflammatory mediation remains limited. Methods: In the UK Biobank, we analyzed 205,504 adults free of CVD at baseline from 502,366 recruited. An AL score was assembled from 12 routinely measured biomarkers. Incident CVD was ascertained via linkage to hospital and mortality records. We estimated adjusted hazard ratios (HRs) using Cox models and assessed nonlinearity with restricted cubic splines; robustness was evaluated in prespecified subgroups and sensitivity analyses. We also investigated the role of the mediating effect of inflammatory factors in the AL-CVD relationship."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 2,
+      "chunk_id": "e120579a-50cf-45e2-b5c5-c01aad1a392a",
+      "cited_text": "Introduction Cardiovascular disease (CVD) is a group of conditions that affect the heart and blood vessels, including heart attack and stroke ( 1 ). CVD remain the predominant cause of adult mortality worldwide ( 2 ), underscoring the need to refine risk assessment beyond conventional factors. Stress refers to environmental or psychosocial challenges that elicit adaptive physiological responses. Allostatic load (AL) denotes the cumulative, multisystem biological cost of repeated or chronic stress exposure, arising from sustained activation of the hypothalamic-pituitary-adrenal axis and sympathetic nervous system. These neuroendocrine changes promote leukocyte demargination with a neutrophil-predominant profile, oxidative stress, endothelial dysfunction, and pro-atherogenic signaling-plausible pathways by which elevated AL may increase CVD risk."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 3,
+      "chunk_id": "3a4e3e5a-833d-4d6d-88ed-edd7b6063b22",
+      "cited_text": "Summary Keywords allostatic load, cardiovascular disease, UK Biobank, inflammatory factors, prospective Citation Xu S, Zhang G, Xu Y, Yu C, Wu R, Li Z, Li T, Cui X, Huang X, Zhou S, Han Y, Zhang H, Zhang S and Jiang Y (2026) Allostatic load-cardiovascular disease associations and the mediating effect of inflammatory factors: a prospective cohort study. Front. Cardiovasc. Med. 12:1724572. doi: 10.3389/fcvm.2025.1724572 Received 14 October 2025 Revised 17 November 2025 Accepted 20 November 2025 Published 05 January 2026"
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 4,
+      "chunk_id": "2f3fd10a-1d04-44a9-b8ee-c99ee2d784a8",
+      "cited_text": "Figures and Tables Figure 1 View in article Figure 2 View in article Figure 3 View in article Figure 4 View in article Table 1 Baseline characteristics of participants by incident CVD status ( n = 205,504). View in article Copy to clipboard Citation Xu S, Zhang G, Xu Y, Yu C, Wu R, Li Z, Li T, Cui X, Huang X, Zhou S, Han Y, Zhang H, Zhang S and Jiang Y (2026) Allostatic load-cardiovascular disease associations and the mediating effect of inflammatory factors: a prospective cohort study. Front. Cardiovasc. Med. 12:1724572. doi: 10.3389/fcvm.2025.1724572"
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 5,
+      "chunk_id": "036fa576-9418-4a4a-8daa-be1a266282a5",
+      "cited_text": "Volume 12 - 2025 | https://doi.org/10.3389/fcvm.2025.1724572 ORIGINAL RESEARCH article Front. Cardiovasc. Med., 04 January 2026 Sec. Cardiovascular Epidemiology and Prevention Volume 12 - 2025 | https://doi.org/10.3389/fcvm.2025.1724572 Allostatic load-cardiovascular disease associations and the mediating effect of inflammatory factors: a prospective cohort study S X Shuai Xu 1,2 * G Z Ge Zhang 3 Y X Yudi Xu 4 C Y Chaoyang Yu 5 R W Ruhao Wu 6 Z L Zhengrui Li 7 T L Teng Li 6 X C Xinyue Cui 6 X H Xufeng Huang 8 S Z Shujing Zhou 8 Y H Yahui Han 9 H Z Haonan Zhang 6 S Z Shiqian Zhang 6 +5 more Y J Yufeng Jiang 1 Department of Cardiology, The Fourth Affiliated Hospital of Soochow University, Suzhou Dushu Lake Hospital, Medical Center of Soochow University, Suzhou, China Institute for Hypertension, Soochow University, Suzhou, China Department of Cardiology, The First Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan, China Department of Neurology, The First Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan, China Department of Vascular Surgery, First Hospital of Tsinghua University, Beijing, China Department of Respiratory and Critical Care Medicine, The First Affiliated Hospital of Zhengzhou University, Zhengzhou, Henan, China Department of Oral and Maxillofacial Head and Neck Oncology, Ninth People Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China Faculty of Medicine, University of Debrecen, Debrecen, Hungary School of Pharmacy, Harbin Medical University School of Pharmacy, Harbin, China See more"
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 6,
+      "chunk_id": "adeec3ab-3d14-4f1b-8a98-3f577c744504",
+      "cited_text": "All journals All articles Submit your research Search Login Frontiers in Cardiovascular Medicine Sections Sections Aortic Surgery and Endovascular Repair Archive Atherosclerosis and Vascular Medicine Cardiac Rhythmology Cardio-Oncology Cardioneurology Cardiovascular Biologics and Regenerative Medicine Cardiovascular Epidemiology and Prevention Cardiovascular Genetics and Systems Medicine Cardiovascular Imaging Cardiovascular Metabolism Cardiovascular Nursing Cardiovascular Pharmacology and Drug Discovery Cardiovascular Surgery Clinical and Translational Cardiovascular Medicine Coronary Artery Disease General Cardiovascular Medicine Heart Failure and Transplantation Heart Valve Disease Hypertension Intensive Care Cardiovascular Medicine Lipids in Cardiovascular Disease Pediatric Cardiology Precision Cardiology Sex and Gender in Cardiovascular Medicine Structural Interventional Cardiology Thrombosis and Haemostasis"
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 7,
+      "chunk_id": "d04b7445-f1db-44fb-bbac-305f781ec87b",
+      "cited_text": "Articles Research Topics Editorial board About journal About journal Scope Field chief editors Mission & scope Facts Journal sections Open access statement Copyright statement Quality For authors Why submit? Article types Author guidelines Editor guidelines Publishing fees Submission checklist Contact editorial office Submit your research Search Login ORIGINAL RESEARCH article Front. Cardiovasc. Med., 04 January 2026 Sec. Cardiovascular Epidemiology and Prevention"
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 8,
+      "chunk_id": "34473a16-892d-4bf3-b58c-42024a4b8af1",
+      "cited_text": "Volume 12 - 2025 Edited by Zenglei Zhang , Chinese Academy of Medical Sciences and Peking Union Medical College, China Reviewed by Mingxuan Duan , Tsinghua University, China Di Lu , Capital Medical University, China Aditya Bhave , Medical College of Georgia, United States Updates Check for updates Copyright © 2026 Xu, Zhang, Xu, Yu, Wu, Li, Li, Cui, Huang, Zhou, Han, Zhang, Zhang and Jiang. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY) . The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 9,
+      "chunk_id": "de96f7bf-09c4-47af-9b95-d29b1dc983e7",
+      "cited_text": "Herein, we explored the relationship between AL and CVD and whether inflammatory markers served as mediators in their relationship dependent on UK Biobank database. Methods Research design UK Biobank is a large, population-based resource recruiting middle-aged adults across the United Kingdom with harmonized questionnaires, standardized physical measurements, biospecimen collection, and prospective linkage to hospital admissions and mortality registries ( 12 ). The dataset was the UK Biobank cohort comprising 502,366 individuals. For this analysis, we excluded participants with missing AL components ( n = 135,124), evidence of CVD at baseline ( n = 16,449), or missing prespecified covariates ( n = 145,289), yielding 205,504 individuals free of CVD at baseline. Follow-up extended from baseline assessment to the first CVD event, death, loss to follow-up, or end of linkage."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 10,
+      "chunk_id": "79bac484-1d5d-4106-bd3a-e2513ef66d3b",
+      "cited_text": "Results Baseline characteristics A total of 502,366 participants with baseline AL data were identified in the UK Biobank database, of whom 205,504 were ultimately included following the exclusion of individuals with pre-baseline CVD and the deletion of covariates. We have created a flowchart to illustrate our research ( Figure 1 ). During the 13-year follow-up period, 18,542 individuals were diagnosed with CVD. The baseline characteristics of all individuals included in the study are listed in Table 1 . Participants with CVD were found to be more likely to be older, Asian, female, obese, smokers, and individuals with a lower educational attainment, unemployed, and from a poorer socioeconomic status. They were also more likely to have a lower income, a higher MET, and not to be taking lipid-lowering and antihypertensive medications, and not to be using insulin, in comparison to participants without CVD."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 11,
+      "chunk_id": "e6fa38dc-75ef-44c8-a8b7-913609602279",
+      "cited_text": "Figure 1 Study flow diagram for participant inclusion/exclusion from UK biobank, showing final analytic cohort n = 205,504 (non-CVD n = 186,962; incident CVD n = 18,542). Elements: source population; exclusions (missing AL n = 135,124, baseline CVD n = 16,449, missing covariates n = 145,289). “Created in BioRender. Zhang, G. (2025) https://BioRender.com/su0o3sk ”. Table 1 <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Var",
+            "level",
+            "0",
+            "1",
+            "p"
+          ],
+          [
+            "N",
+            "",
+            "1,86,962",
+            "18,542",
+            ""
+          ],
+          [
+            "Age. mean. SD.",
+            "",
+            "54.64 (8.01)",
+            "59.33 (7.13)",
+            "<0.001"
+          ],
+          [
+            "Race…",
+            "Asian",
+            "3,283 (1.76)",
+            "456 (2.46)",
+            "<0.001"
+          ],
+          [
+            "X",
+            "Black",
+            "2,307 (1.23)",
+            "164 (0.88)",
+            ""
+          ],
+          [
+            "X.1",
+            "Mixed and Others",
+            "2,559 (1.37)",
+            "200 (1.08)",
+            ""
+          ],
+          [
+            "X.2",
+            "White",
+            "1,78,813 (95.64)",
+            "17,722 (95.58)",
+            ""
+          ],
+          [
+            "Sex…",
+            "Female",
+            "99,631 (53.29)",
+            "6,243 (33.67)",
+            "<0.001"
+          ],
+          [
+            "X.3",
+            "Male",
+            "87,331 (46.71)",
+            "12,299 (66.33)",
+            ""
+          ],
+          [
+            "BMI.mean.SD.",
+            "",
+            "26.93 (4.53)",
+            "28.25 (4.77)",
+            "<0.001"
+          ],
+          [
+            "Smoke_status…",
+            "Current",
+            "17,006 (9.10)",
+            "2,245 (12.11)",
+            "<0.001"
+          ],
+          [
+            "X.4",
+            "Never",
+            "1,07,917 (57.72)",
+            "8,861 (47.79)",
+            ""
+          ],
+          [
+            "X.5",
+            "Previous",
+            "62,039 (33.18)",
+            "7,436 (40.10)",
+            ""
+          ],
+          [
+            "Alcohol_status…",
+            "Current",
+            "1,76,197 (94.24)",
+            "17,202 (92.77)",
+            "<0.001"
+          ],
+          [
+            "X.6",
+            "Never",
+            "5,648 (3.02)",
+            "654 (3.53)",
+            ""
+          ],
+          [
+            "X.7",
+            "Previous",
+            "5,117 (2.74)",
+            "686 (3.70)",
+            ""
+          ],
+          [
+            "Education_2…",
+            "<High School",
+            "56,471 (30.20)",
+            "5,902 (31.83)",
+            "<0.001"
+          ],
+          [
+            "X.8",
+            ">High School",
+            "1,04,071 (55.66)",
+            "10,291 (55.50)",
+            ""
+          ],
+          [
+            "X.9",
+            "High School",
+            "26,420 (14.13)",
+            "2,349 (12.67)",
+            ""
+          ],
+          [
+            "Employment…",
+            "Employed",
+            "1,27,340 (68.11)",
+            "9,541 (51.46)",
+            "<0.001"
+          ],
+          [
+            "X.10",
+            "Unemployed",
+            "59,622 (31.89)",
+            "9,001 (48.54)",
+            ""
+          ],
+          [
+            "Deprivation.mean.SD.",
+            "",
+            "15.49 (12.52)",
+            "16.29 (13.26)",
+            "<0.001"
+          ],
+          [
+            "Income…",
+            "18,000 to 100,000",
+            "1,46,263 (78.23)",
+            "13,684 (73.80)",
+            "<0.001"
+          ],
+          [
+            "X.11",
+            "Greater than 100,000",
+            "13,531 (7.24)",
+            "859 (4.63)",
+            ""
+          ],
+          [
+            "X.12",
+            "Less than 18,000",
+            "27,168 (14.53)",
+            "3,999 (21.57)",
+            ""
+          ],
+          [
+            "MET_group…",
+            "High",
+            "54,761 (29.29)",
+            "5,611 (30.26)",
+            "<0.001"
+          ],
+          [
+            "X.13",
+            "Low",
+            "33,930 (18.15)",
+            "3,681 (19.85)",
+            ""
+          ],
+          [
+            "X.14",
+            "Moderate",
+            "98,271 (52.56)",
+            "9,250 (49.89)",
+            ""
+          ],
+          [
+            "Medication_Cholesterol…",
+            "No",
+            "1,66,417 (89.01)",
+            "13,365 (72.08)",
+            "<0.001"
+          ],
+          [
+            "X.15",
+            "Yes",
+            "20,545 (10.99)",
+            "5,177 (27.92)",
+            ""
+          ],
+          [
+            "medication_BP…",
+            "No",
+            "1,60,119 (85.64)",
+            "12,578 (67.84)",
+            "<0.001"
+          ],
+          [
+            "X.16",
+            "Yes",
+            "26,843 (14.36)",
+            "5,964 (32.16)",
+            ""
+          ],
+          [
+            "Medication_insulin…",
+            "No",
+            "1,85,791 (99.37)",
+            "18,129 (97.77)",
+            "<0.001"
+          ],
+          [
+            "X.17",
+            "Yes",
+            "1,171 (0.63)",
+            "413 (2.23)",
+            ""
+          ],
+          [
+            "AL_score…",
+            "0",
+            "27,258 (14.58)",
+            "909 (4.90)",
+            "<0.001"
+          ],
+          [
+            "X.18",
+            "1",
+            "33,604 (17.97)",
+            "1,892 (10.20)",
+            ""
+          ],
+          [
+            "X.19",
+            "2",
+            "34,035 (18.20)",
+            "2,822 (15.22)",
+            ""
+          ],
+          [
+            "X.20",
+            "3",
+            "30,654 (16.40)",
+            "3,205 (17.29)",
+            ""
+          ],
+          [
+            "X.21",
+            "4",
+            "24,294 (12.99)",
+            "3,146 (16.97",
+            ""
+          ],
+          [
+            "X.22",
+            "5",
+            "17,216 (9.21)",
+            "2,679 (14.45)",
+            ""
+          ],
+          [
+            "X.23",
+            "6",
+            "10,706 (5.73)",
+            "1,895 (10.22)",
+            ""
+          ],
+          [
+            "X.24",
+            "7",
+            "5,564 (2.98)",
+            "1,168 (6.30)",
+            ""
+          ],
+          [
+            "X.25",
+            "8",
+            "2,453 (1.31)",
+            "533 (2.87)",
+            ""
+          ],
+          [
+            "X.26",
+            "9",
+            "882 (0.47)",
+            "213 (1.15)",
+            ""
+          ],
+          [
+            "X.27",
+            "10",
+            "254 (0.14)",
+            "64 (0.35)",
+            ""
+          ],
+          [
+            "X.28",
+            "11",
+            "34 (0.02)",
+            "13 (0.07)",
+            ""
+          ],
+          [
+            "X.29",
+            "12",
+            "8 (0.00)",
+            "3 (0.02)",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 12,
+      "chunk_id": "b371ef65-2cde-41b6-8e91-b1eccdba1c52",
+      "cited_text": "Assessment of allostatic load Guided by prior literature and UK Biobank variable availability, we constructed an allostatic load (AL) score from 12 routinely measured baseline biomarkers ( 14 ): glycated haemoglobin (HbA1c), high-density lipoprotein cholesterol (HDL), low-density lipoprotein cholesterol (LDL), total cholesterol (TC), triglycerides (TG), waist-hip ratio (WHR), systolic and diastolic blood pressure (SBP and DBP, respectively), pulse rate (PR), C-reactive protein (CRP), insulin-like growth factor-1 (IGF-1) and creatinine (Cre). The collection of these biomarkers occurred at the baseline of the study and subsequently for the purpose of analysis following the diagnosis of CVD. For HbA1c, LDL, TC, TG, WHR, SBP, DBP, PR, CRP, Cre, greater than or equal to the upper quartile of the population (75th percentile) is defined as a score of 1, otherwise 0. For HDL, IGF-1, less than or equal to the lower quartile of the population (25th percentile) is defined as a score of 1, otherwise 0 points. The final score is the sum of the 12 scores, ranging from 0 to 12 (cutoff values for each variable are in Supplementary Table S1 ) ( 15 , 16 ). We parameterized AL in complementary ways: (i) seven-level categories (0, 1, 2, 3, 4, 5, ≥6) to preserve the discrete, integer nature of the score and to display a fine-grained dose–response, and (ii) tertiles to facilitate clinical interpretability, enable parsimonious subgroup reporting, and reduce sparse cells. We additionally modeled AL as continuous with restricted cubic splines to check functional form ( 14 )."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 13,
+      "chunk_id": "f38659a9-29e0-4ea7-87fe-58eb7d4037ad",
+      "cited_text": "Mediation analyses of inflammatory factor on associations of AL with CVD As a stress load score, AL has been demonstrated to influence the development of disease by causing oxidative stress and other mechanisms ( 18 ). Furthermore, the development of CVD has been shown to be closely related to oxidative stress and other factors ( 19 ). Therefore, it can be hypothesised that AL may act on the development of CVD through inflammatory factor mediation. Initially, an analysis was conducted of the common mediating inflammatory factors, and a screening was performed for inflammatory factors that have an impact on the development of CVD. The inflammatory factors that were initially screened included lymphocyte count, monocyte count, neutrophil count, lymphocyte percentage, monocyte percentage, neutrophil percentage, C-reactive protein, neutrophil-lymphocyte ratio (NLR), lymphocyte-monocyte ratio (LMR), platelet-lymphocyte ratio (PLR), systemic immune-inflammation index (SII) and neutrophil-lymphocyte ratio (Npar). ( Supplementary Table S4 ), from which eight potential mediators were identified ( Figure 3A ). The mediator analyses of the eight factors screened for their effects on the development of CVD are shown in Figures 3B–I . The three groups were stratified by AL level tertiles and compared based on high and low levels of the eight potential mediators. Cohen's d values were subsequently calculated to assess effect sizes( Figures 4A–D ). The Cohen's d effect size for the no-AL vs. high-AL group was slightly larger than that of the other groups, with some variables approaching 0.5. This suggests that a high AL state may be associated with significant changes in inflammatory markers. These findings indicate that an increased AL burden could contribute to alterations in inflammation and immune function, particularly in Monocyte_count and Neutrophil_count. As illustrated in Figure 4E , a synthetic analysis of the eight mediators of AL-induced CVD development reveals that 4.73% of the associations between AL and CVD may be mediated by neutrophil_count."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 14,
+      "chunk_id": "103e7de5-0760-46f0-aa7b-47a16e414a43",
+      "cited_text": "Figure 3 Mediation analysis of inflammatory markers for the AL-CVD association. Panel layout: (A) Selection of inflammatory mediators of the AL-CVD association; (B–I) indirect effect estimates and 95% CIs for each candidate mediator (neutrophil count, SII, monocyte count, NLR, neutrophil %, lymphocyte %, lymphocyte count, and NPAR), with proportion mediated annotated. Figure 4 Differences in inflammatory mediators across allostatic load (AL) tertiles and mediation summary. (A–D) Cohen's d for high vs. low levels of eight mediators across no-AL, low-AL, and high-AL groups. (E) Mediation summary showing neutrophil count mediates 4.73% of the AL-CVD association."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 15,
+      "chunk_id": "935f0df4-bf85-4de7-92f1-882644dcf832",
+      "cited_text": "Ethics approval and consent The UK Biobank received ethical approval from the North West Multi-centre Research Ethics Committee (REC 11/NW/03820). All participants provided written informed consent. Use of the resource for this study was approved under UK Biobank application 68136. Incident CVD ascertainment The onset of CVD in the UK Biobank was identified through hospitalisation records and death registrations. CVD was identified according to the International Classification of Diseases (ICD). ICD-10 codes I20, I21, I22, I23, I24, I25, I60, I61, I62, I63, I64 and I69 were used to identify CVD ( 13 )."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 16,
+      "chunk_id": "633ea9c1-0d2d-4d3b-9423-6fdce6b81b3c",
+      "cited_text": "Covariates In this study, covariates included socio-demographic characteristics (age, race, sex, employment, education, deprivation, income), lifestyle factors (MET group, alcohol_status, BMI + smoking_status) and baseline medication use (medication_cholesterol, medication BP, medication insulin). Age (continuous) was determined by baseline or date of birth; race (Asian, black, white, mixed and other), sex (male or female) and employment status (employed or unemployed) were self-reported at baseline. Educational attainment (graduate vs. non-graduate) was dichotomised based on the highest level of formal education received. The Townsend Poverty Index (continuous), constructed on the basis of the postcode of residence, was used to assess socioeconomic deprivation, with higher scores indicating poorer socioeconomic status ( 17 ). Annual household income (less than 18,000, 18,000–100,000 and more than 100,000), smoking (current, ever, never) and alcohol consumption [never, occasional, frequent (daily or almost daily)] were obtained from the baseline questionnaire. Body mass index (continuous) was measured as weight (kilograms)/height (square metres) based on baseline anthropometric data. Receipt of insulin therapy (yes or no), use of antihypertensive medication (yes or no) and use of cholesterol-lowering medication (yes or no) were obtained from the baseline questionnaire."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 17,
+      "chunk_id": "d8e9ccb1-9166-4d6c-91f7-025bf5e6c078",
+      "cited_text": "Supplementary Table S3 Incident CVD risk by discrete AL scores or categories. Adjusted HRs (95% CIs) for incident CVD comparing AL = 1, 2, 3, 4, 5, and ≥6 versus AL = 0 (reference), and/or AL categories (e.g., none, low, high). Includes P for trend and nonlinearity where applicable. Supplementary Table S4 Initial screening of inflammatory indices and mediator selection. Twelve candidate inflammatory indices (lymphocyte, monocyte, neutrophil counts/percentages; CRP; NLR; LMR; PLR; SII; NPAR) with screening metrics and retention status for mediation analyses."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 18,
+      "chunk_id": "ff4c7686-c5a2-40f8-b787-5954517cd1a7",
+      "cited_text": "Associations of AL with CVD The relationship between AL and CVD was examined by developing three COX proportional hazards models. Model 1 was adjusted for age, race, sex, employment, education, deprivation and income. Model 2 was adjusted by adding the MET group, alcohol status, BMI and smoking status to Model 1. Model 3 contains additional adjustments for all covariates in the study. In analyses where AL was modelled as a continuous variable, a positive dose gradient association ( P < .001) was identified between AL score and CVD risk (see Supplementary Table S2 ). In model 3, AL scores of 1, 2, 3, 4, 5, and > = 6 had HR (95% CI) of 1.23 (1.14–1.33), 1.46 (1.36–1.58), 1.57 (1.46–1.69), 1.71 (1.59–1.85), 1.88 (1.74–2.03), and 2.15(1.99–2.33), and a significantly increased risk of CVD among participants with an AL score greater than or equal to 6 (HR 2.15, 95% CI 1.99–2.33)( Figure 2A ). Restricted cubic splines analysis demonstrated a substantial nonlinear relationship (Pnonlinear < 0.001), thereby signifying a nonlinear correlation between AL and the onset of CVD ( Figure 2B ). It is noteworthy that following the exclusion of participants who developed CVD within 3 years of the baseline, the results obtained from the sensitivity analyses were analogous to those previously described, thereby indicating the reliability of the study's findings ( Supplementary Figure S1 )."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 19,
+      "chunk_id": "23477915-7a46-4770-b60a-c9f303b73410",
+      "cited_text": "In the pursuit of elucidating the potential impact of covariates on the risk of AL and CVD, a series of subgroup analyses were conducted, with the study population stratified by age (less than 65 years young adult; or more than 65 years old adult), BMI (less than 25 non-obesity; or more than 25 as obesity) and other relevant covariates. The degree of interaction between the covariates and AL was assessed by means of likelihood tests. In order to test the robustness of the model, sensitivity analyses were conducted. In addition, reverse causality was ruled out by excluding participants who had experienced an outcome event within three years of the baseline."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 20,
+      "chunk_id": "6872599a-3b81-4322-9d99-66df534ea2d7",
+      "cited_text": "In subgroup analyses, the covariates were grouped according to their coefficients. The relationship between AL and CVD in each subgroup was explored, and the interaction of AL with each covariate was calculated. It was found that multiple variables interacted significantly with AL ( Figure 2C , Supplementary Figure S2 , Supplementary Table S3 ) . In a univariate analysis exploring the relationship between individual factors in AL and CVD, Figure 2D demonstrates the relationship between each individual factor (e.g., LDL_C, HDL_C, CRP, etc.) and CVD after correcting for covariates in Model 3. Multiple factors demonstrate HRs greater than 1 and CIs that are narrow and do not span 1, suggesting that these factors significantly increase the risk of CVD. Figure 2E further corrects for the aforementioned covariates in Model 3, as well as the remaining 11 factors, in order to explore the independent associations of each individual factor with CVD when adjusted for a combination of other factors. This adjustment provides a more precise estimate of the independent risk of a single factor with CVD. It was found that multiple factors showed significant associations with CVD under both adjustments."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 21,
+      "chunk_id": "a2098897-2324-4b6c-9d1b-124f7546a1ee",
+      "cited_text": "Discussion To investigated that whether AL is a relevant indicator of CVD, several Cox regression models based on the UK Biobank database were developed, AL was positively associated with CVD risk after adjusting for all covariates included in our study, with AL scores of 1, 2, 3, 4, 5, and > = 6 had hazard ratios(95% CI) of 1.23(1.14–1.33), 1.46(1.36–1.58), 1.57(1.46–1.69), 1.71(1.59–1.85), 1.88(1.74–2.03), and 2.15(1.99–2.33). In subgroup analyses, multiple factors demonstrate HRs greater than 1 and CIs that are narrow and do not span 1, suggesting that these factors significantly increase the risk of CVD. Restricted cubic spline analysis showed a non-linear correlation between AL and the occurrence of CVD. The Cohen's d effect size between the no AL vs. high AL groups suggests that a high AL state may be associated with significant changes in inflammation-related markers. Neutrophil_count, SII, Monocyte_count, NLR, Neutrophil percentage, Lymphocyte_percentage, lymphocyte_count and Npar were identified as mediator between AL and CVD and 4.73% of that association was likely to be mediated by Neutrophil_count. Although neutrophil count mediated 4.73% of the AL–CVD association, even modest indirect effects can be meaningful at population scale. Neutrophils and neutrophil extracellular traps (NETs) contribute to endothelial dysfunction, plaque progression, and thrombosis, consistent with our findings ( 20 , 21 ). However, our mediation analysis is limited by single-time-point biomarker assessment and potential temporal ambiguity between exposure, mediator, and outcome; thus, the proportion mediated should be interpreted cautiously."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 22,
+      "chunk_id": "ba0d3826-c09a-4381-aa85-096a0fdcfec7",
+      "cited_text": "Results: Higher AL tracked with progressively greater CVD risk in a graded, non-linear pattern. Relative to AL = 0, AL> = 6 was associated with HR 2.15 (95% CI 1.99–2.33). Eight inflammatory markers met retention criteria for mediation; neutrophil count mediated 4.73% of the AL-CVD association. Group contrasts across AL tertiles indicated Cohen's d near 0.5 for several markers, largest for no-AL vs. high-AL. Conclusion: Elevated AL is linked to higher incident CVD with a non-linear exposure-response, and neutrophil-centric inflammation accounts for a measurable portion of the association. These findings support integrating stress-biology constructs and inflammatory profiling into cardiovascular risk assessment and prevention frameworks."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 23,
+      "chunk_id": "9558bba2-db88-4fd7-be1d-84f9b2b2fb95",
+      "cited_text": "Stress is commonly categorized in the literature into 3 broad categories: epidemiologic, psychological, and biological stress ( 22 ). Chronic stress biology may accelerate atherosclerosis through sustained neuroendocrine activation that skews leukocyte trafficking and primes innate immunity, increases oxidative stress, and impairs endothelial function ( 23 ). Contemporary vascular immunology work places inflammation at the core of atherogenesis, with evidence that neutrophil-dominated responses and NETs promote plaque growth and thrombosis ( 24 – 26 ). Our results align with this paradigm, indicating that higher AL—an index of multisystem dysregulation—is associated with greater incident CVD, with a measurable neutrophil-related component ( 27 ). AL, as a composite indicator, integrates multiple stress-related biomarkers to assess the cumulative impact of chronic stress on health. By reflecting the dysregulation of physiological systems, AL helps evaluate the long-term effects of stress on disease risk."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 24,
+      "chunk_id": "42c130ce-fd14-404b-9337-b67794b604b6",
+      "cited_text": "Tyrrell J Jones SE Beaumont R Astley CM Lovell R Yaghootkar H et al Height, body mass index, and socioeconomic status: mendelian randomisation study in UK biobank. BMJ (Clinical Research ed.) . ( 2016) 352: i582. 10.1136/bmj.i582 Pubmed Abstract CrossRef Google Scholar Tollos I Theodorakopoulou A Christodoulou GN. Stress and pathophysiological mechanisms for the development of psychosomatic disease. Psychiatriki . ( 2021) 32( 2): 148– 56. 10.22365/jpsych.2021.023 Pubmed Abstract CrossRef Google Scholar Senoner T Dichtl W. Oxidative stress in cardiovascular diseases: still a therapeutic target? Nutrients . ( 2019) 11( 9): 2090. 10.3390/nu11092090 Pubmed Abstract CrossRef Google Scholar Qi H Yang S Zhang L. Neutrophil extracellular traps and endothelial dysfunction in atherosclerosis and thrombosis. Front Immunol . ( 2017) 8: 928. 10.3389/fimmu.2017.00928 Pubmed Abstract CrossRef Google Scholar Zhang G Cui X Zhang L Liu G Zhu X Shangguan J et al Uncovering the genetic links of SARS-CoV-2 infections on heart failure co-morbidity by a systems biology approach. ESC Heart Fail . ( 2022) 9( 5): 2937– 54. 10.1002/ehf2.14003 Pubmed Abstract CrossRef Google Scholar Cohen S Gianaros PJ Manuck SB. A stage model of stress and disease. Perspect Psychol Sci . ( 2016) 11( 4): 456– 63. 10.1177/1745691616646305 Pubmed Abstract CrossRef Google Scholar Hou Y-c Li J-a Cao C Su C Qin Z Zhang G et al Biodegradable Mg alloy modified with bioactive exosomes for cardiovascular stent application. J Magnes Alloys . ( 2024) 12( 12): 4988– 5004. 10.1016/j.jma.2023.05.007 CrossRef Google Scholar Libby P Soehnlein O. Inflammation in atherosclerosis: lessons and therapeutic implications. Immunity . ( 2025) 58( 10): 2383– 401. 10.1016/j.immuni.2025.09.012 Pubmed Abstract CrossRef Google Scholar Zhang G Cui X Qin Z Wang Z Lu Y Xu Y et al Atherosclerotic plaque vulnerability quantification system for clinical and biological interpretability. iScience . ( 2023) 26( 9): 107587. 10.1016/j.isci.2023.107587 Pubmed Abstract CrossRef Google Scholar Zhang G Wang Z Tong Z Qin Z Su C Li D et al AI hybrid survival assessment for advanced heart failure patients with renal dysfunction. Nat Commun . ( 2024) 15( 1): 6756. 10.1038/s41467-024-50415-9 Pubmed Abstract CrossRef Google Scholar Beese S Abshire DA DeJong TL Carbone JT. An evaluation of the all of us research program database to examine cumulative stress. J Am Med Inform Assoc . ( 2024) 31( 12): 2968– 73. 10.1093/jamia/ocae201 Pubmed Abstract CrossRef Google Scholar McEwen BS. Stress, adaptation, and disease. Allostasis and allostatic load. Ann N Y Acad Sci . ( 1998) 840: 33– 44. 10.1111/j.1749-6632.1998.tb09546.x Pubmed Abstract CrossRef Google Scholar Xu S Zhang G Tan X Zeng Y Jiang H Jiang Y et al Plasma olink proteomics reveals novel biomarkers for prediction and diagnosis in dilated cardiomyopathy with heart failure. J Proteome Res . ( 2024) 23( 9): 4139– 50. 10.1021/acs.jproteome.4c00522 Pubmed Abstract CrossRef Google Scholar Sher LD Geddie H Olivier L Cairns M Truter N Beselaar L et al Chronic stress and endothelial dysfunction: mechanisms, experimental challenges, and the way ahead. Am J Physiol Heart Circ Physiol . ( 2020) 319( 2): H488– 506. 10.1152/ajpheart.00244.2020 Pubmed Abstract CrossRef Google Scholar Zhang S Zhang G Wang W Guo S-B Zhang P Wang F et al An assessment system for clinical and biological interpretability in ulcerative colitis. Aging (Albany NY) . ( 2024) 16( 4): 3856– 79. 10.18632/aging.205564 Pubmed Abstract CrossRef Google Scholar Sun X Feinberg MW. NF-κB and hypoxia: a double-edged sword in atherosclerosis. Am J Pathol . ( 2012) 181( 5): 1513– 7. 10.1016/j.ajpath.2012.09.001 Pubmed Abstract CrossRef Google Scholar Zhang S Zhang G Wang M Guo S-B Wang F Li Y et al Artificial intelligence hybrid survival assessment system for robot-assisted proctectomy: a retrospective cohort study. JCO Precis Oncol . ( 2024) 8: e2400089. 10.1200/PO.24.00089 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 25,
+      "chunk_id": "562fb626-7372-4f61-84b6-aa8205f94373",
+      "cited_text": "The principal behavioural drivers of CVD are poor diet, inactivity, tobacco use, and hazardous alcohol intake; these behaviours manifest clinically as raised blood pressure, abnormal glucose and lipid profiles, and overweight/obesity. Prior studies suggest that higher AL relates to adverse cardiometabolic outcomes, but critical gaps persist regarding the shape of the AL-CVD exposure-response in the general population and the contribution of inflammatory pathways ( 3 – 5 ). Interest is growing in AL as a composite index of chronic stress, designed to capture the cumulative impact of sustained stressors and life event ( 6 , 7 ). AL, as a composite indicator, involves the dysregulation of multiple physiological systems ( 8 ). It is hypothesised that chronic stress leads to an overreaction of the immune system manifested as a chronic inflammatory response. Persistent low-grade inflammation may drive the development of several chronic conditions-cardiovascular disease, diabetes, and cancer among them ( 9 , 10 ). A previous Chinese study reported that high baseline AL was associated with an increased risk of incident CVD and all-cause mortality ( 11 ). Despite suggestive evidence, the relationship between AL and incident cardiovascular disease-and the contribution of inflammatory pathways-remains incompletely defined. Using the UK Biobank, we examined how AL relates to new-onset CVD, characterized the exposure-response with restricted cubic splines, and quantified mediation by leukocyte-derived and composite inflammatory indices."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 26,
+      "chunk_id": "6cf62a81-42e0-4e70-9724-a727c3f0c13b",
+      "cited_text": "Extensive investigations by McEwen and colleagues have elucidated the pivotal role of chronic stress in disease pathogenesis through persistent activation of key neuroendocrine pathways, particularly the hypothalamic-pituitary-adrenal (HPA) axis and the sympathetic-adrenal-medullary (SAM) system ( 28 , 29 ). Prolonged stimulation of these stress-responsive systems induces a chronic pro-inflammatory milieu characterized by elevated circulating levels of pro-inflammatory cytokines such as IL-6, TNF-α, and CRP. This sustained inflammatory state disrupts the delicate homeostatic balance of endothelial-derived vasoactive substances, including nitric oxide and endothelin-1, leading to a shift toward vasoconstrictor predominance and impaired vascular reactivity ( 30 , 31 ). Moreover, excessive oxidative stress and aberrant activation of redox-sensitive transcription factors, notably nuclear factor kappa-light-chain-enhancer of activated B cells (NF-κB), further exacerbate endothelial dysfunction and promote the progression of atherosclerosis ( 32 – 34 ). Dysregulation of these central molecular mediators is accompanied by heightened sympathetic tone and autonomic imbalance, which are increasingly recognized as pathophysiological hallmarks of cardiovascular disease development."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 27,
+      "chunk_id": "45c39973-294c-4c5b-aa17-33b71b3cd83c",
+      "cited_text": "References Steptoe A Kivimäki M. Stress and cardiovascular disease. Nat Rev Cardiol . ( 2012) 9( 6): 360– 70. 10.1038/nrcardio.2012.45 Pubmed Abstract CrossRef Google Scholar Roth GA Mensah GA Johnson CO Addolorato G Ammirati E Baddour LM et al Global burden of cardiovascular diseases and risk factors, 1990-2019: update from the GBD 2019 study. J Am Coll Cardiol . ( 2020) 76( 25): 2982– 3021. 10.1016/j.jacc.2020.11.010 Pubmed Abstract CrossRef Google Scholar Fuchs FD Whelton PK. High blood pressure and cardiovascular disease. Hypertension (Dallas, Tex.: 1979) . ( 2020) 75( 2): 285– 92. 10.1161/hypertensionaha.119.14240 Pubmed Abstract CrossRef Google Scholar Kaminsky LA German C Imboden M Ozemek C Peterman JE Brubaker PH. The importance of healthy lifestyle behaviors in the prevention of cardiovascular disease. Prog Cardiovasc Dis . ( 2022) 70: 8– 15. 10.1016/j.pcad.2021.12.001 Pubmed Abstract CrossRef Google Scholar Zhang G Gong S Pang L Hou L He W. Efficacy and safety of apatinib treatment for advanced cholangiocarcinoma after failed gemcitabine-based chemotherapy: an open-label phase II prospective study. Front Oncol . ( 2021) 11: 659217. 10.3389/fonc.2021.659217 Pubmed Abstract CrossRef Google Scholar Juster RP McEwen BS Lupien SJ. Allostatic load biomarkers of chronic stress and impact on health and cognition. Neurosci Biobehav Rev . ( 2010) 35( 1): 2– 16. 10.1016/j.neubiorev.2009.10.002 Pubmed Abstract CrossRef Google Scholar Sonino N Fava GA Lucente M Guidi J. Allostatic load and endocrine disorders. Psychother Psychosom . ( 2023) 92( 3): 162– 9. 10.1159/000530691 Pubmed Abstract CrossRef Google Scholar McEwen BS Wingfield JC. The concept of allostasis in biology and biomedicine. Horm Behav . ( 2003) 43( 1): 2– 15. 10.1016/s0018-506x(02)00024-7 Pubmed Abstract CrossRef Google Scholar Wirtz PH von Känel R. Psychological stress, inflammation, and coronary heart disease. Curr Cardiol Rep . ( 2017) 19( 11): 111. 10.1007/s11886-017-0919-x Pubmed Abstract CrossRef Google Scholar Bartsch H Nair J. Chronic inflammation and oxidative stress in the genesis and perpetuation of cancer: role of lipid peroxidation, DNA damage, and repair. Langenbeck's Arch Surg . ( 2006) 391( 5): 499– 510. 10.1007/s00423-006-0073-1 CrossRef Google Scholar Li Y Chen C Wen Y Wang X Zeng Z Shi H et al Impact of baseline and longitudinal allostatic load changes on incident cardiovascular disease and all-cause mortality: a 7-year population-based cohort study in China. J Affect Disord . ( 2024) 355: 487– 94. 10.1016/j.jad.2024.03.124 Pubmed Abstract CrossRef Google Scholar Lewandowski AJ Rutter MK Collins R. Scientific and clinical impacts of UK biobank in cardiovascular medicine. Circulation . ( 2024) 150( 24): 1907– 9. 10.1161/circulationaha.124.072449 Pubmed Abstract CrossRef Google Scholar Gyftopoulos A Chen YJ Wang L Williams CH Chun YW O'Connell JR et al Identification of novel genetic variants and comorbidities associated with ICD-10-based diagnosis of hypertrophic cardiomyopathy using the UK biobank cohort. Front Genet . ( 2022) 13: 866042. 10.3389/fgene.2022.866042 Pubmed Abstract CrossRef Google Scholar Zhao J Xue E Zhou S Zhang M Sun J Tan Y et al Allostatic load, genetic susceptibility, incidence risk, and all-cause mortality of colorectal cancer. J Natl Cancer Inst . ( 2025) 117( 1): 134– 43. 10.1093/jnci/djae223 Pubmed Abstract CrossRef Google Scholar Seeman TE McEwen BS Rowe JW Singer BH. Allostatic load as a marker of cumulative biological risk: MacArthur studies of successful aging. Proc Natl Acad Sci USA . ( 2001) 98( 8): 4770– 5. 10.1073/pnas.081072698 Pubmed Abstract CrossRef Google Scholar Castagné R Garès V Karimi M Chadeau-Hyam M Vineis P Delpierre C et al Allostatic load and subsequent all-cause mortality: which biological markers drive the relationship? Findings from a UK birth cohort. Eur J Epidemiol . ( 2018) 33( 5): 441– 58. 10.1007/s10654-018-0364-1 CrossRef Google Scholar"
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 28,
+      "chunk_id": "b56405c4-e356-4f75-9516-86cb85661c2a",
+      "cited_text": "AL, a cumulative measure of physiological wear and tear resulting from chronic stress exposure, has emerged as a reliable preclinical biomarker predictive of both all-cause and cardiovascular-specific mortality. The clinical and public health implications of AL are considerable, as early identification of individuals with high AL may facilitate timely interventions to mitigate adverse outcomes. In oncology, elevated AL is also associated with poorer prognoses. For instance, patients with non-small cell lung cancer or breast cancer exhibiting high AL demonstrate significantly reduced overall survival and higher cancer-specific mortality ( 35 – 37 )."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 29,
+      "chunk_id": "0427c832-e27f-49f6-8563-b3ab5b322636",
+      "cited_text": "Zhang G Liu Z Deng J Liu L Li Y Weng S et al Smooth muscle cell fate decisions decipher a high-resolution heterogeneity within atherosclerosis molecular subtypes. J Transl Med . ( 2022) 20( 1): 568. 10.1186/s12967-022-03795-9 Pubmed Abstract CrossRef Google Scholar Akinyemiju T Wilson LE Deveaux A Aslibekyan S Cushman M Gilchrist S et al Association of allostatic load with all-cause and cancer mortality by race and body mass index in the REGARDS cohort. Cancers (Basel) . ( 2020) 12( 6): 1695. 10.3390/cancers12061695 Pubmed Abstract CrossRef Google Scholar Obeng-Gyasi S Li Y Carson WE Reisenger S Presley CJ Shields PG et al Association of allostatic load with overall mortality among patients with metastatic non-small cell lung cancer. JAMA Network Open . ( 2022) 5( 7): e2221626. 10.1001/jamanetworkopen.2022.21626 Pubmed Abstract CrossRef Google Scholar Guan Y Shen J Lu J Fuemmeler BF Shock LS Zhao H. Association between allostatic load and breast cancer risk: a cohort study. Breast Cancer Res . ( 2023) 25( 1): 155. 10.1186/s13058-023-01754-w Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 30,
+      "chunk_id": "592aac14-6b94-477d-8b08-899eb27f0ba0",
+      "cited_text": "AL was measured at baseline only; trajectories and cumulative duration of high AL were unavailable, which may attenuate associations toward the null. Second, exclusions for missing covariates and AL components (≈60% of the recruited cohort) may introduce selection bias. Third, because the UK Biobank comprises volunteers who are typically healthier and more health-conscious than the general population—and may differ from other settings in geography, socioeconomic context, recruitment, and health behaviors—external validity may be limited even if internal associations are generally preserved; external validation is warranted. Fourth, as an observational study, residual and unmeasured confounding cannot be excluded despite extensive adjustment. Finally, self-reported lifestyle covariates (dietary intake, physical activity, alcohol use, and smoking) are subject to recall and social desirability biases, whereas biomarker measurements may incur laboratory and temporal variability."
+    },
+    {
+      "source_id": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+      "citation_number": 31,
+      "chunk_id": "f89b8f93-716c-4bd3-8dcc-eeb6206d50aa",
+      "cited_text": "In summary, stress (represented by higher AL) has been adversely associated with a variety of chronic disease-related health outcomes. And in our study, we investigated the relationship between AL and CVD and found that high AL increases the incidence of CVD, which provides some ideas for the prevention and management of CVD patients. However, this finding needs more evidence to confirm and explore the intrinsic link between AL and CVD. In addition to this, there is still some confounding bias in our study, although we have included as many covariates as possible. In addition, recall bias was also present as AL was collected based on self-reported dietary intake over the past 24 h."
+    }
+  ]
+}

@@ -1,0 +1,793 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Bielawski T, Rejek M, Misiak B [1, 2].\n- **Exact Full Title:** Social defeat predicts the emergence of psychotic-like experiences through the effects on aberrant salience: insights from a network analysis of longitudinal data [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychol Med*. 2025 Jan 6;54(16):4886–4895. doi: 10.1017/S0033291724003209. URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11769911/ [1, 3].\n- **Study Design:** Longitudinal observational cohort study using computer-assisted web interviews at baseline (December 2023) and 6-month follow-up (June 2024), analyzed via cross-sectional and longitudinal regularized partial correlation network analyses (EBICglasso) [4-6].\n- **Population / Sample:** Non-clinical sample of Polish young adults (aged 18–40 years) with no prior history of psychiatric treatment, recruited from a population-representative online panel [5]. Baseline total N = 2241 (mean age 30.3 ± 6.3 years; 53.4% females; 24.9% reporting minority status; 49.4% higher education; 66.7% full-time work status) [7]. At 6-month follow-up, completers comprised n = 1308 (mean age 31.1 ± 5.9 years; 51.8% women, 47.9% men, 0.3% other) and non-completers comprised n = 933 (mean age 29.1 ± 6.6 years; 55.7% women, 44.3% men) [8].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Tools Measured:**\n  - **Social Defeat (SD) Components (baseline only):**\n    - *Humiliation:* 12-item cumulative humiliation subscale of the Humiliation Inventory (Hartling & Luchetta, 1999), assessing lifetime cumulative humiliation (score range 12–60; Cronbach's α = 0.961) [9].\n    - *Perceived Constraints:* Perceived Constraints Scale (8 items, 7-point scale; score range 8–56, lower scores indicate higher perceived constraints; Cronbach's α = 0.893) [10].\n    - *Domain of Control:* Domain of Control Scale (5 items, 10-point scale; score range 10–50, higher scores indicate greater domain control; Cronbach's α = 0.815) [10].\n    - *Socioeconomic Status (SES):* Education level (primary, vocational, secondary, higher), current vocational situation (unemployed, student, employed), and average monthly income categorized by multiples of the 2023 Polish minimum wage [11].\n    - *Perceived Minority Status:* Single self-report item identifying membership in a sexual, religious, cultural minority, or none [12].\n  - **Aberrant Salience (AS) (baseline and 6-month follow-up):** Aberrant Salience Inventory (ASI; 29 yes/no items across five subscales: increased significance, senses sharpening, impending understanding, heightened emotionality, and heightened cognition; Cronbach's α = 0.925) [12].\n  - **Psychotic-Like Experiences (PLEs) (baseline and 6-month follow-up):** Prodromal Questionnaire-16 (PQ-16), analyzing 14 items (excluding items 1 and 7 due to overlap with depressive/anxiety symptoms; score range 0–14) for past-month presence (Cronbach's α = 0.844) and associated distress (0–4 scale; Cronbach's α = 0.859) [13].\n  - **Depressive and Anxiety Symptoms (baseline and 6-month follow-up):** Patient Health Questionnaire-9 (PHQ-9; score range 0–27; Cronbach's α = 0.875) [14] and Generalized Anxiety Disorder-7 (GAD-7; score range 0–21; Cronbach's α = 0.915) [6].\n  - **Biomarkers, Brain ROIs, Physiological Parameters, & Experimental Tasks:** None measured by the authors [4-6, 9-14].\n- **Exact Direction of Significant vs. Non-Significant Effects:**\n  - **Attrition Comparisons (Completers vs. Non-Completers):** Non-completers were significantly younger (p < 0.001), had lower education levels (p < 0.001), higher unemployment (p = 0.008), and higher baseline AS (p = 0.002), PLEs presence (p < 0.001), and PLEs distress (p < 0.001) [7, 8]. No significant differences were observed for baseline humiliation (p = 1.000), domain control (p = 0.616), perceived constraints (p = 0.279), minority status (p = 0.120), income (p = 0.218), depressive symptoms (p = 0.059), or anxiety symptoms (p = 0.150) [8].\n  - **Baseline Network (19/66 non-zero edges; CS-C = 0.75 for edges, 0.52 for bridge expected influence):**\n    - *No direct SD–PLEs links:* No SD component was directly connected to PLEs presence or distress (all edge weights = 0.000) [15, 16].\n    - *Mediation via AS:* Humiliation was directly positively connected to AS (weight = 0.098), and AS was directly positively connected to PLEs presence (weight = 0.333), which strongly connected to PLEs distress (weight = 0.753) [15, 16].\n    - *Mediation via Depressive Symptoms:* Humiliation (weight = 0.119), perceived constraints (weight = −0.058, indicating higher constraints associated with higher depression), and domain control (weight = −0.062) were directly connected to depressive symptoms, which in turn connected directly to PLEs distress (weight = 0.145) [10, 15, 16].\n    - *Additional Humiliation Edges:* Humiliation was directly connected to minority status (weight = 0.055), higher perceived constraints (lower scale score, weight = −0.041), and anxiety symptoms (weight = 0.070) [10, 15, 16].\n    - *Bridge Centrality:* Highest 1-step bridge expected influence overall was observed for depressive symptoms, humiliation, and domain control (2-step: anxiety symptoms instead of domain control); among SD components, humiliation had the highest bridge expected influence [17].\n  - **Longitudinal Network (Baseline SD + 6-Month Follow-Up AS/Psychopathology; 15/66 non-zero edges; CS-C = 0.75 for edges, 0.44 for bridge expected influence):**\n    - *No direct SD–PLEs links:* No baseline SD component was directly connected to follow-up PLEs presence or distress (all weights = 0.000) [18, 19].\n    - *Mediation via AS Replicated:* Baseline humiliation was directly positively connected to follow-up AS (weight = 0.068), and follow-up AS was directly positively connected to follow-up PLEs presence (weight = 0.416; PLEs presence to distress weight = 0.791) [18, 19].\n    - *Mediation via Depressive Symptoms Not Replicated:* Baseline humiliation had no direct edge to follow-up depressive symptoms (weight = 0.000), follow-up anxiety symptoms (weight = 0.000), or perceived constraints (weight = 0.000), although follow-up depressive symptoms remained connected to follow-up PLEs distress (weight = 0.110) [18, 19].\n    - *Additional Baseline Humiliation Edges:* Baseline humiliation remained positively connected to minority status (weight = 0.072) and negatively connected to domain control (weight = −0.117) [18, 19].\n    - *Null Findings for Minority Status & SES:* Perceived minority status and SES indicators (education, employment, income) had no direct edges to AS, depressive symptoms, anxiety symptoms, or PLEs in either network (all weights = 0.000) [16, 19, 20].\n    - *Bridge Centrality:* Highest 1-step bridge expected influence overall was observed for depressive symptoms, PLEs distress, and AS (2-step: PLEs presence); among SD components, humiliation again showed the highest bridge expected influence [17].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Social Defeat (SD) Hypothesis & Dopaminergic Dysregulation:** Prolonged subordinate social status, repeated humiliation, or exclusion from the majority group is hypothesized to alter homeostatic control of dopaminergic neurons in the midbrain and dorsal striatum, leading to increased striatal dopamine activity and elevated psychosis risk (Selten & Cantor-Graae, 2005; Selten et al., 2013; Selten et al., 2020; Selten & Ormel, 2023; Selten, 2023) [21-23]. Preclinical rat data show that social isolation after a single social defeat reduces striatal dopamine transporter binding (Isovich et al., 2001) [22].\n- **Aberrant Salience (AS) & Neurobiology:** AS—the excessive assignment of significance to irrelevant environmental stimuli during the prodromal phase—shares neurobiological mechanisms with schizophrenia involving deregulated dopaminergic and glutamatergic pathways (Howes et al., 2020; Panayi et al., 2023), with glutamatergic dysfunction leading to a hyper-dopaminergic phenotype via deficits in short-term habituation (Panayi et al., 2023) [24, 25].\n- **Humiliation & Status Syndrome:** Cumulative humiliation is defined as repeated, unresolved interpersonal disconnection where individuals cannot maintain growth-fostering relationships (Hartling & Luchetta, 1999) [22]. It is cited as a risk factor for major depression, generalized anxiety (Kendler et al., 2003), self-harm and suicidal behaviors (McLoughlin et al., 2022), and attenuated psychosis/hallucination-like experiences when combined with state anxiety (Toh et al., 2024) [23, 26]. Domain control and perceived constraints reflect the \"status syndrome,\" wherein low perceived social standing and control are linked to broader biological dysregulation and poorer health (Marmot, 2004; Seeman et al., 2014) [22].\n- **Paranoia, Social Exclusion, & Affective Pathway:** Low social rank and SD are linked to paranoid appraisals in virtual reality and early psychosis (Gilbert et al., 2005; Bentall et al., 2012; Allison et al., 2013; Valmaggia et al., 2015), with both AS and paranoia involving heightened sensitivity to neutral stimuli and self-referencing bias (Fenigstein & Vanable, 1992) [27]. Individuals at risk for psychosis show prolonged recovery after social exclusion with persistent paranoid beliefs, negative emotions, and isolation (Lincoln et al., 2021), and chronic depression patients show heightened negative emotions after exclusion (Jobst et al., 2015) [26]. Depression and anxiety are framed as an \"affective pathway\" mediating between trauma/adversity and PLEs (Myin-Germeys & Van Os, 2007; Prochwicz & Gawęda, 2016; Alameda et al., 2020; Cowan & Mittal, 2021) and predicting transition to prodromal psychosis (Varghese et al., 2011; Fusar-Poli et al., 2014) [28].\n- **Minority Status & Socioeconomic Adversity:** Elevated psychosis risk is documented in migrants, disadvantaged/indigenous ethnic minorities facing transgenerational trauma and poverty, and transgender individuals facing discrimination and abuse (van Nierop et al., 2014; James et al., 2016; Hanna et al., 2019; Petrović-van der Deen et al., 2020; Jester et al., 2023), whereas minorities achieving sufficient social status show reduced schizophrenia risk (Nimgaonkar et al., 2000; Suvisaari et al., 2014) [20, 21, 23, 29].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:**\n  - Cited literature posits that prolonged subordinate status, repeated humiliation, or exclusion alters homeostatic control of dopaminergic neurons in the midbrain and dorsal striatum, resulting in increased striatal dopamine activity (Selten & Cantor-Graae, 2005; Selten et al., 2020) [21].\n  - Low status syndrome (low sense of control and low perceived social standing) is cited as being associated with broader biological dysregulation, poorer overall health, and higher rates of clinically relevant morbidities (Seeman et al., 2014) [22].\n- **1. Operational Definition:**\n  - Cumulative humiliation is defined as repeated, unresolved experiences of disconnection from relations with others, operationalized as interpersonal dynamics in which individuals are unable to maintain adequate levels of growth-fostering relationships (Hartling & Luchetta, 1999) [22].\n  - In the present study, it was measured as lifetime cumulative humiliation severity using the 12-item subscale of the Humiliation Inventory (rated from 1 \"not harmed at all\" to 5 \"extremely harmed\") [9].\n- **2. Associated or Derived Emotions:**\n  - In the baseline network, humiliation was directly positively connected to depressive symptoms (weight = 0.119) and anxiety symptoms (weight = 0.070), though these direct edges did not persist at 6-month follow-up [15, 16, 18, 19].\n  - Cited literature links humiliation to major depression, generalized anxiety (Kendler et al., 2003) [23], state anxiety predicting attenuated psychosis (Toh et al., 2024) [26], and persistent negative emotions and feelings of isolation following social exclusion (Jobst et al., 2015; Lincoln et al., 2021) [26].\n- **3. Phenomenology & Subjective Pain:**\n  - Humiliation is captured subjectively as perceived harm from past humiliating experiences and interpersonal disconnection [9, 22].\n  - In the authors' networks, higher humiliation was directly associated with higher perceived constraints (feeling helpless in dealing with life problems; baseline weight = −0.041) [10, 15] and lower domain control (longitudinal weight = −0.117) [18, 19], and indirectly linked to distress associated with PLEs via AS and depressive symptoms [15, 18].\n- **4. Phases / Temporal Progression:**\n  - Longitudinal network data establish a temporal link wherein baseline cumulative humiliation predicts 6-month follow-up AS (weight = 0.068), which in turn predicts follow-up PLEs presence (weight = 0.416) and PLEs distress (weight = 0.791) [18, 19].\n  - Cited literature describes prolonged/repeated humiliation driving prodromal AS and potential transition to psychosis (Howes et al., 2020; Selten et al., 2020) [21, 24], as well as impaired post-exclusion recovery in high-risk individuals where paranoid beliefs, negative emotions, and isolation persist over an extended period (Lincoln et al., 2021) [26].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:**\n  - **Aberrant Salience:** Excessive assignment of significance and relevance to irrelevant environmental stimuli (encompassing increased significance, senses sharpening, impending understanding, heightened emotionality, and heightened cognition) [12, 24].\n  - **Self-Referencing Bias & Paranoid Appraisals:** Cited literature notes that AS and paranoia both involve heightened sensitivity to neutral stimuli creating a self-referencing bias (Fenigstein & Vanable, 1992), and SD history predicts paranoid appraisals of social situations (Valmaggia et al., 2015) [27].\n  - **Perceived Constraints / Low Control Beliefs:** Beliefs of helplessness in dealing with life problems and that other people determine most of what one can and cannot do [10].\n- **10. Main Triggers:**\n  - **Real-World Triggers:** Prolonged subordinate social status, repeated humiliation, exclusion from the majority group, discrimination, victimization, social isolation, and low socioeconomic/occupational standing [20-23, 27, 29].\n  - **Laboratory Paradigms Cited:** Virtual reality (VR) social environments (Valmaggia et al., 2015) [27], social exclusion paradigms (Jobst et al., 2015; Lincoln et al., 2021) [26], and experimental social defeat tests (Shovestul et al., 2023) [30].\n- **11. Possible Systemic Origins:**\n  - Perceived minority status (sexual, religious, cultural) was directly connected to humiliation in both baseline (weight = 0.055) and longitudinal (weight = 0.072) networks, while minority status alone had no direct edges to AS, depression, anxiety, or PLEs [12, 15, 16, 18-20].\n  - Cited literature identifies childhood trauma (Linscott & van Os, 2013; van Nierop et al., 2014) [21, 24], migration and disadvantaged ethnic/indigenous minority status involving transgenerational poverty, trauma, and discrimination (Petrović-van der Deen et al., 2020; Selten et al., 2020) [20, 21], transgender minority disparities and abuse (James et al., 2016; Hanna et al., 2019) [20], and low socioeconomic status and limited social networks (Cooper, 2005; Jester et al., 2023) [22, 29].\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - Cited literature implicates the **midbrain** and **dorsal striatum**, where prolonged subordination and repeated humiliation are hypothesized to alter dopaminergic neuron homeostatic control and increase striatal dopamine activity (Selten & Cantor-Graae, 2005; Selten et al., 2020), alongside reduced striatal dopamine transporter binding in socially defeated and isolated rats (Isovich et al., 2001) [21, 22].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - **Dopamine:** Increased striatal dopamine activity and imbalanced midbrain/dorsal striatal dopaminergic neuron activity (Selten & Cantor-Graae, 2005; Selten et al., 2020; Howes et al., 2020), plus reduced striatal dopamine transporter binding in rats (Isovich et al., 2001) [21, 22, 24, 31].\n  - **Glutamate:** Deregulated glutamatergic pathways cited in AS and schizophrenia (Howes et al., 2020; Panayi et al., 2023), where glutamatergic dysfunction induces a hyper-dopaminergic phenotype through deficits in short-term habituation (Panayi et al., 2023) [24, 25].\n- **17. Typical Relational Consequences:**\n  - Humiliation is conceptualized as repeated, unresolved disconnection from others and an inability to maintain adequate growth-fostering relationships (Hartling & Luchetta, 1999) [22].\n  - Cited literature links social exclusion and low social rank to persistent feelings of isolation and paranoid appraisals of peers and social situations (Allison et al., 2013; Valmaggia et al., 2015; Lincoln et al., 2021) [26, 27].\n- **19. Protective & Regulation Strategies:**\n  - Cited literature indicates that minority groups attaining sufficient social status (e.g., Hutterites, Swedish-speaking minority in Finland) show a reduced risk of developing schizophrenia (Nimgaonkar et al., 2000; Suvisaari et al., 2014) [23]. No specific cognitive, autonomic, or behavioral regulation protocols were tested or detailed.\n- **20. Integrative Psychophysiological Loop:**\n  - In the authors' model integrated with cited neurobiology, minority affiliation or subordinate social position contributes to repeated cumulative humiliation (rather than directly triggering PLEs) [15, 18, 23]. Prolonged humiliation and social defeat are hypothesized to disrupt midbrain and dorsal striatal dopaminergic homeostasis and glutamatergic-dopaminergic signaling [21, 22, 24], manifesting cognitively as aberrant salience (assigning excessive meaning to neutral stimuli) [15, 18, 24]. Aberrant salience—together with an affective pathway of depressive/anxiety symptoms and reduced perceived control at baseline—mediates the emergence of PLEs and associated subjective distress [15, 18, 28].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - **Mental/Physical Conditions Associated:** Psychotic-like experiences (PLEs), psychosis/schizophrenia, bipolar disorder, major depressive disorder, generalized anxiety disorder, and poorer overall health/higher rates of clinically relevant morbidities (via low status syndrome) [22-24].\n  - **Neurobiological Markers Cited (not measured by authors):** Striatal dopamine activity, midbrain/dorsal striatum dopaminergic homeostasis, striatal dopamine transporter binding (rats), and glutamatergic signaling [21, 22, 24].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. Absence of clinical interviews to evaluate underlying psychiatric diagnoses (relying solely on self-reported PLEs) [32].\n2. Inability to record reasons for non-participation at baseline (despite a 70.2% invitation response rate), limiting assessment of sample representativeness [32].\n3. Selective attrition: non-completers had significantly higher baseline AS and PLEs (presence and distress) and differed in age, gender, education, and unemployment, which may explain why the mediating effect of depressive symptoms was not replicated in the longitudinal network [7, 8, 28, 32].\n4. Restricted generalizability due to excluding individuals with a lifetime history of psychiatric treatment [32].\n5. Limited causal inference owing to a relatively short observation period (6 months) and only two assessment time points [5, 32].\n6. Self-assessment of minority status using only a single item [12, 32].\n7. Lack of consensus on which specific components constitute the SD construct, which is consequential in network analysis because adding or removing variables can alter network structure [32].\n8. Relatively small edge coefficients, limiting clinical relevance—potentially resulting from excluding individuals with prior psychiatric treatment and thus observing low symptom levels and variability [32].\n\n---\n\n### E. Items Not Covered in This Source\n`6, 7, 8, 9, 14, 15, 16, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Humiliation\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "b42b75ae-9da4-48e3-a808-e456b7b7565f",
+  "sources_used": [
+    "d5be4a99-2ecf-4453-8009-354c721c7678"
+  ],
+  "citations": {
+    "1": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "2": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "3": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "4": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "5": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "6": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "7": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "8": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "9": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "10": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "11": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "12": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "13": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "14": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "15": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "16": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "17": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "18": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "19": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "20": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "21": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "22": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "23": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "24": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "25": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "26": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "27": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "28": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "29": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "30": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "31": "d5be4a99-2ecf-4453-8009-354c721c7678",
+    "32": "d5be4a99-2ecf-4453-8009-354c721c7678"
+  },
+  "references": [
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 1,
+      "chunk_id": "0a9d0f96-fffd-4cbe-a08a-ab36dbece50b",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Psychol Med . 2025 Jan 6;54(16):4886–4895. doi: 10.1017/S0033291724003209 Search in PMC Search in PubMed View in NLM Catalog Add to search Social defeat predicts the emergence of psychotic-like experiences through the effects on aberrant salience: insights from a network analysis of longitudinal data Tomasz Bielawski Tomasz Bielawski 1 Department of Psychiatry, Wroclaw Medical University, Pasteura 10 Street, 50-367 Wroclaw, Poland Find articles by Tomasz Bielawski 1, ✉"
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 2,
+      "chunk_id": "b2580494-85c2-4e80-8c27-d9e4dca91e5e",
+      "cited_text": ", Maksymilian Rejek Maksymilian Rejek 1 Department of Psychiatry, Wroclaw Medical University, Pasteura 10 Street, 50-367 Wroclaw, Poland Find articles by Maksymilian Rejek 1 , Błażej Misiak Błażej Misiak 1 Department of Psychiatry, Wroclaw Medical University, Pasteura 10 Street, 50-367 Wroclaw, Poland Find articles by Błażej Misiak 1 Author information Article notes Copyright and License information 1 Department of Psychiatry, Wroclaw Medical University, Pasteura 10 Street, 50-367 Wroclaw, Poland ✉"
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 3,
+      "chunk_id": "1746c2a1-b2e0-4919-a993-7a22194f2f69",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC11769911/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 4,
+      "chunk_id": "7bd13bf3-6798-4dd3-8d38-00b490c700d1",
+      "cited_text": "Methods A total of 2241 non-clinical, young adults were assessed at baseline and invited for reassessment after a 6-month follow-up. Self-reports recording the occurrence of PLEs, aberrant salience (AS), depressive, and anxiety symptoms as well as SD characteristics (socioeconomic status, minority status, humiliation, perceived constraints, and domain control) were administered. Two networks were analyzed (the first one covering all baseline measures and the second one with the baseline SD components and follow-up measures of AS and psychopathology)."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 5,
+      "chunk_id": "1d72b21b-66ae-421c-8a38-cbaefbc702c5",
+      "cited_text": "Material and methods Participants The study was based on an online survey. Invitations were sent through the online platform designed for research surveys. Recruitment procedures were implemented in December 2023 and the survey was conducted using computer-assisted web interviews. The participants were recruited from the online panel representative of the Polish population and maintained by a research company. All of them received compensation for participation (equivalent to 10 EUR). The inclusion criteria were age between 18 and 40 years and a lack of prior history of psychiatric treatment. Additionally, participants were selected to reflect the socio demographic characteristics of the Polish population based on data from 2021. Participants were reassessed after 6 months (June 2024). They were assessed with respect to the SD components (at baseline) as well as psychopathological symptoms and AS (at baseline and after 6 months). All participants agreed to participate in an online survey. The study obtained approval from the Bioethics Committee at Wroclaw Medical University, Wroclaw Poland (approval number: 22/2024)."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 6,
+      "chunk_id": "0ae2ce0b-9823-4366-b112-0bf5a845243e",
+      "cited_text": "To record the levels of anxiety symptoms, the Generalized Anxiety Disorder-7 (GAD-7) was used (Linscott & van Os, 2013 ). It records the severity of anxiety symptoms experienced over the preceding two weeks. Responses to each item range from 0 – 'not at all' to 3 – 'nearly every day'. The total score ranges between 0 and 21 (higher scores corresponded with greater levels of anxiety symptoms). In this study, the Cronbach's alpha of the GAD-7 was 0.915 Data analysis There was no missing data in the present dataset, except for those related to monthly income status ( Table 1 ). The general characteristics of participants who completed both assessments (further referred to as completers) and those who were lost to follow-up (further referred to as non-completers) were compared using the Mann–Whitney U test or t tests (in case of continuous variables depending on data distribution) and the c 2 tests (in case of categorical variables). The level of significance was set at p < 0.05. These analyses were carried out in the SPSS software, version 28. Next, two partial correlation networks were estimated using the EBICglasso algorithm (Epskamp, Borsboom, & Fried, 2018 ). The first one was limited to baseline data while the second one included SD components together with follow-up measures of AS and psychopathology. The EBICglasso algorithm is based on the use of the Least Absolute Shrinkage and Selection Operator (LASSO) to regularize the network (Foygel & Drton, 2010 ). The LASSO shrinks small correlation coefficients to zero values to avoid indicating weak associations. Therefore, only significant associations are visualized in the network. The resulting network shows included variables that are presented as nodes connected with edges. Thicker and more saturated edges correspond with stronger associations. To assess the importance of specific nodes, the bridge expected influence was analyzed (Jones, Ma, & McNally, 2021 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 7,
+      "chunk_id": "398f304f-8257-484f-aa8f-0da47b42c9f3",
+      "cited_text": "Results A total of 4756 participants were approached for participation. Among them, 1098 individuals (23.1%) declared a positive lifetime history of psychiatric treatment and 1417 individuals declined to participate in the survey or were unresponsive (29.8%). Finally, 2241 individuals (30.3 ± 6.3 years, 53.4% females) were surveyed ( Table 1 ). The participants were most likely to report a higher education level (49.4%), full-time work status (66.7%), and a monthly income equivalent to 750–1500 USD (53.1%). The minority status was reported by 24.9% participants. Non-completers were younger, had lower education levels, and were more likely to be unemployed ( p < 0.05). They had significantly higher baseline levels of PLEs (in terms of their presence and associated distress) and aberrant salience. Other significant differences between completers and non-completers were not observed."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 8,
+      "chunk_id": "5d396d33-1fc1-45b7-b77d-3821ef1858e5",
+      "cited_text": "Table 1. Descriptive characteristics of the sample <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "",
+            "Completers,",
+            "Non-completers,",
+            "p"
+          ],
+          [
+            "Age, years",
+            "31.1 ± 5.9",
+            "29.1 ± 6.6",
+            "<0.001"
+          ],
+          [
+            "Gender",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Men",
+            "627 (47.9)",
+            "413 (44.3)",
+            "0.049"
+          ],
+          [
+            "Women",
+            "677 (51.8)",
+            "520 (55.7)",
+            ""
+          ],
+          [
+            "Other",
+            "4 (0.3)",
+            "0 (0)",
+            ""
+          ],
+          [
+            "Education",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Primary",
+            "23 (1.8)",
+            "41 (4.4)",
+            "<0.001"
+          ],
+          [
+            "Vocational",
+            "75 (5.7)",
+            "86 (9.2)",
+            ""
+          ],
+          [
+            "Secondary",
+            "489 (37.4)",
+            "419 (44.9)",
+            ""
+          ],
+          [
+            "Higher",
+            "721 (55.1)",
+            "387 (41.5)",
+            ""
+          ],
+          [
+            "Unemployment, yes",
+            "153 (11.7)",
+            "146 (15.6)",
+            "0.008"
+          ],
+          [
+            "Income",
+            "",
+            "",
+            ""
+          ],
+          [
+            "<750 USD",
+            "317 (28.0)",
+            "234 (31.5)",
+            "0.218"
+          ],
+          [
+            "750–1500 USD",
+            "605 (53.5)",
+            "391 (52.6)",
+            ""
+          ],
+          [
+            "1500–2500 USD",
+            "174 (15.4)",
+            "93 (12.5)",
+            ""
+          ],
+          [
+            "2500–3750 USD",
+            "27 (2.4)",
+            "17 (2.3)",
+            ""
+          ],
+          [
+            ">3750 USD",
+            "8 (0.7)",
+            "9 (1.2)",
+            ""
+          ],
+          [
+            "Minority status, yes",
+            "310 (23.7)",
+            "248 (26.6)",
+            "0.120"
+          ],
+          [
+            "Humiliation",
+            "27.0 ± 12.2",
+            "27.0 ± 12.1",
+            "1.000"
+          ],
+          [
+            "Domain control",
+            "35.6 ± 10.9",
+            "35.8 ± 11.1",
+            "0.616"
+          ],
+          [
+            "Perceived constraints",
+            "30.0 ± 9.6",
+            "29.5 ± 9.7",
+            "0.279"
+          ],
+          [
+            "Aberrant salience, baseline",
+            "9.4 ± 7.7",
+            "10.4 ± 7.3",
+            "0.002"
+          ],
+          [
+            "Aberrant salience, follow-up",
+            "9.0 ± 7.9",
+            "–",
+            "–"
+          ],
+          [
+            "Depressive symptoms, baseline",
+            "7.9 ± 5.7",
+            "8.4 ± 5.5",
+            "0.059"
+          ],
+          [
+            "Depressive symptoms, follow-up",
+            "7.7 ± 5.8",
+            "–",
+            "–"
+          ],
+          [
+            "Anxiety symptoms, baseline",
+            "7.2 ± 5.2",
+            "7.6 ± 5.1",
+            "0.150"
+          ],
+          [
+            "Anxiety symptoms, follow-up",
+            "7.1 ± 5.3",
+            "–",
+            "–"
+          ],
+          [
+            "PLEs – presence, baseline",
+            "3.2 ± 3.4",
+            "3.7 ± 3.3",
+            "<0.001"
+          ],
+          [
+            "PLEs – presence, follow-up",
+            "3.0 ± 3.5",
+            "–",
+            "–"
+          ],
+          [
+            "PLEs – distress, baseline",
+            "4.4 ± 5.9",
+            "5.4 ± 6.3",
+            "<0.001"
+          ],
+          [
+            "PLEs – distress, follow-up",
+            "4.3 ± 6.1",
+            "–",
+            "–"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 9,
+      "chunk_id": "29a441c8-fa92-44cd-9526-8da1f3740113",
+      "cited_text": "SD components Humiliation We used the Humiliation Inventory to assess the internal experience of humiliation (Hartling & Luchetta, 1999 ). The inventory consists of 32 self-reported items rated between 1 ('not harmed at all') and 5 ('extremely harmed'). The questionnaire in its original form includes two subscales, i.e. the cumulative humiliation subscale and the fear of humiliation subscale. The first one measures the severity of past humiliating experiences, while the latter one records the level of anticipation and anxiety regarding future humiliating experiences. In our study, we used the first subscale only that is based on 12 items and aims to measure lifetime cumulative humiliation. The total score ranges between 12 and 60 where higher scores reflect higher levels of humiliation experiences. The Cronbach's alpha was 0.961 in the present study."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 10,
+      "chunk_id": "51f8afd8-b097-4861-8742-79866e346c38",
+      "cited_text": "Perceived constraints and domain of control We used the measures developed by Seeman et al. ( 2014 ), which build upon the concepts initially described by Lachman and Weaver ( 1998 ) to assess individual sense of control in the social environment. The first one was the Perceived Constraints Scale (8 items, e.g. 'I often feel helpless in dealing with the problems of life' and 'Other people determine most of what I can and cannot do') with each item rated on a 7-point scale (from 1 – 'strongly agree' to 7 – 'strongly disagree'). The total score ranges between 8 and 56 with lower scores representing higher levels of perceived constraints. The second one was the Domain of Control Scale that includes 5 items (e.g. 'Please rate the amount of control you have over: your work situation these days; your financial situation these days; your contribution to the welfare and well-being of other people these days') rated on a 10-point scale (from 1 – 'total lack of control' to 10 – 'complete control'). The total score ranges between 10 and 50, where higher scores are equivalent to higher levels of domain control. The Cronbach's alpha values for the Perceived Constraints Scale and Domain of Control Scale were 0.893 and 0.815, respectively."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 11,
+      "chunk_id": "cc35215b-d9de-4a63-9d91-7c3a597091f7",
+      "cited_text": "Other SD measures Participants were asked about the level of education, the current vocational situation, an average income per month, and perceived minority status. The level of education was categorized as follows: (1) primary (graduation from primary school only), (2) vocational (gives preparation for professional employment, based on education in basic vocational schools, basic schools or other equivalent schools, or study of crafts); (3) secondary (graduation from a general or vocational secondary school), and (4) higher (obtaining a bachelor's, engineer's, master's, or equivalent degree; this category also included the PhD degree). The current vocational situation was categorized as unemployed (i.e. a lack of employment, or student status), student (in the course of studies, i.e. the first, second, or third degree without full-time job), employed (part-time or full-time job). The average income per month was categorized by multiplying the minimum wage value identified in 2023 in Poland."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 12,
+      "chunk_id": "abfd8492-d286-4ffa-8499-3503287eba90",
+      "cited_text": "The perceived minority status was assessed using a single item: 'Do you feel a part of the minority: (1) sexual minority; (2) religious minority; (3) cultural minority;or (4) none?'. Aberrant salience The Aberrant Salience Inventory (ASI) was used to measure the tendency to assign meaning to irrelevant stimuli. The ASI consists of 29 self-report items with a yes-or-no scoring (rated as 1 or 0). It is based on five subscales (increased significance, senses sharpening, impending understanding, heightened emotionality, and heightened cognition) and has good psychometric properties (Cicero, Kerns, & McCarthy, 2010 ). Several studies have confirmed that the ASI is related to a higher risk of psychosis (Howes et al., 2020 ; Reininghaus et al., 2016 ). The Cronbach's alpha for ASI was 0.925 in the present study."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 13,
+      "chunk_id": "2e62ca98-380f-4f78-84bf-cfd17b4b8a70",
+      "cited_text": "PLEs We used the Prodromal Questionnaire-16 (PQ-16) to record the presence of PLEs over the preceding month (Ising et al., 2012 ). The PQ-16 has been designed to detect psychosis risk states. It consists of 16 true-or-false items that capture various PLEs, along with associated distress rated from 0 (lack of distress) do 4 (significant distress). Two items (i.e. items 1 and 7) might measure depressive and anxiety symptoms. Therefore, we analyzed 14 remaining items with the total score ranging between 0 and 14. In the present study, the Cronbach's alpha value for the presence subscale was found to be 0.844. In turn, the Cronbach's alpha for the distress subscale was 0.859."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 14,
+      "chunk_id": "456ad9b6-6032-417d-a405-4ed0bad08f61",
+      "cited_text": "Depressive and anxiety symptoms Due to the fact that PLEs are widely perceived as transdiagnostic phenomena, the present study also recorded the occurrence of depressive and anxiety symptoms. To assess the levels of depressive symptoms, the Patient Health Questionnaire-9 (PHQ-9) was administered (Kroenke, Spitzer, & Williams, 2001 ). It records the level of depressive symptoms experienced over the preceding two weeks, using a four-point scale. Responses to each item range from 0 – 'not at all' to 3 – 'nearly every day'. The overall score ranges between 0 and 27 (higher scores correspond with greater levels of depressive symptoms). In this study, the Cronbach's alpha of the PHQ-9 was 0.875."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 15,
+      "chunk_id": "381abcc7-987a-40ac-90e1-6a2dcffcd2cc",
+      "cited_text": "The network of baseline measures is shown in Fig. 1a . All nodes were well-connected and 19 edges (out of 66 potential edges, 28.8%) had a non-zero weight ( Table 2 ). The nodes representing SD were not directly connected to the nodes of PLEs. However, two pathways linking SD with PLEs were identified. In the first pathway, the SD components appeared to be associated with PLEs through the mediating effect of AS. Indeed, humiliation was directly connected to the node of AS (weight = 0.098). In turn, the node of AS was directly connected to the node representing the occurrence of PLEs (weight = 0.333). Also, a greater level of humiliation was directly connected to higher levels of perceived constraints (weight = −0.041), depressive symptoms (weight = 0.119), and anxiety symptoms (weight = 0.070) as well as the perceived minority status (weight = 0.055). The second pathway linking SD components with PLEs led through the mediating effect of depressive symptoms. Indeed, depressive symptoms were directly connected to humiliation (weight = 0.119), perceived constraints (weight = −0.058), domain control (weight = −0.062), and the level of distress associated with PLEs (weight = 0.145)."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 16,
+      "chunk_id": "eb9b63a3-a8ac-43be-ac7e-7e41b3544dfc",
+      "cited_text": "Edge weights in the network of baseline measures <cited_table> Open in a new tab ANX, anxiety symptoms; AS, aberrant salience; DEP, depressive symptoms; DC, domain control; H, humiliation; MS, minority status; P1, psychotic-like experiences (presence); P2, psychotic-like experiences (distress); PC, perceived constraints; SES1, socioeconomic status (education); SES2, socioeconomic status (employed or student); SES3, socioeconomic status (income).",
+      "cited_table": {
+        "num_columns": 12,
+        "rows": [
+          [
+            "",
+            "MS",
+            "H",
+            "AS",
+            "PC",
+            "DC",
+            "P1",
+            "P2",
+            "DEP",
+            "ANX",
+            "SES1",
+            "SES2"
+          ],
+          [
+            "H",
+            "0.055",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "AS",
+            "0.000",
+            "0.098",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "PC",
+            "0.000",
+            "−0.041",
+            "0.000",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "DC",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.327",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "P1",
+            "0.000",
+            "0.000",
+            "0.333",
+            "0.000",
+            "0.000",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "P2",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.753",
+            "–",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "DEP",
+            "0.000",
+            "0.119",
+            "0.000",
+            "−0.058",
+            "−0.062",
+            "0.000",
+            "0.145",
+            "–",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ANX",
+            "0.000",
+            "0.070",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.684",
+            "–",
+            "",
+            ""
+          ],
+          [
+            "SES1",
+            "−0.126",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.020",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "–",
+            ""
+          ],
+          [
+            "SES2",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.110",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.256",
+            "–"
+          ],
+          [
+            "SES3",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.053",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.174",
+            "0.574"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 17,
+      "chunk_id": "d2d707da-3fda-4514-a41f-4a040b2e5348",
+      "cited_text": "Open in a new tab ANX, anxiety symptoms; AS, aberrant salience; DEP, depressive symptoms; DC, domain control; H, humiliation; MS, minority status; P1, psychotic-like experiences (presence); P2, psychotic-like experiences (distress); PC, perceived constraints; SES1, socioeconomic status (education); SES2, socioeconomic status (employed or student); SES3, socioeconomic status (income). The bridge expected Influence is illustrated in Fig. 2 . In the network limited to baseline measures, three nodes with the highest bridge expected influence were depressive symptoms, humiliation, and domain control (1-step bridge expected influence) or anxiety symptoms (2-step bridge expected influence). In turn, in the network with baseline SD components and follow-up measures of psychopathology and AS, depressive symptoms, the level of distress related to PLEs, and AS (1-step bridge expected influence) or the level PLEs occurrence (2-step bridge expected influence) were the three nodes with the highest bridge expected influence. In both networks, humiliation was the SD component with the highest bridge expected influence."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 18,
+      "chunk_id": "9da8f167-4e97-4697-961e-1daa51906ad7",
+      "cited_text": "The network of baseline SD components and follow-up measures of psychopathology and AS is shown in Fig. 1b . All nodes were well-connected and 15 edges (out of 66 potential edges, 22.7%) had a non-zero weight ( Table 3 ).The nodes representing SD were not directly connected to the nodes of PLEs. As similar to the network of with baseline measures, the nodes of SD were connected to the of PLEs through the mediating effects of AS. Specifically, humiliation was directly connected to the node of AS (weight = 0.068). In turn, the node of AS was directly connected to the node representing the occurrence of PLEs (weight = 0.416). A greater level of humiliation was associated with minority status (weight = 0.072) and a lower level of domain control (weight = −0.117). As opposed to the network of baseline measures, the mediating effect of depressive symptoms was not observed."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 19,
+      "chunk_id": "61cb29c8-c4df-4e39-a9c4-99165d4dcfde",
+      "cited_text": "Table 3. Edge weights in the network of social defeat and follow-up measures of psychopathology and aberrant salience <cited_table>",
+      "cited_table": {
+        "num_columns": 12,
+        "rows": [
+          [
+            "",
+            "MS",
+            "H",
+            "AS",
+            "PC",
+            "DC",
+            "P1",
+            "P2",
+            "DEP",
+            "ANX",
+            "SES1",
+            "SES2"
+          ],
+          [
+            "MS",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "H",
+            "0.072",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "AS",
+            "0.000",
+            "0.068",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "PC",
+            "0.000",
+            "0.000",
+            "0.000",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "DC",
+            "0.000",
+            "−0.117",
+            "0.000",
+            "0.273",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "P1",
+            "0.000",
+            "0.000",
+            "0.416",
+            "0.000",
+            "0.000",
+            "–",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "P2",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.791",
+            "–",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "DEP",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.110",
+            "–",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ANX",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.714",
+            "–",
+            "",
+            ""
+          ],
+          [
+            "SES1",
+            "−0.140",
+            "0.000",
+            "0.000",
+            "0.039",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "–",
+            ""
+          ],
+          [
+            "SES2",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.130",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.203",
+            "–"
+          ],
+          [
+            "SES3",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.064",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.000",
+            "0.151",
+            "0.621"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 20,
+      "chunk_id": "88340963-e3a2-4f4f-9292-af21f382e4c4",
+      "cited_text": "Increased sensitivity to momentary experiences of outsider status has been reported among individuals with first-episode psychosis (Reininghaus et al., 2016 ). In our study, almost one fourth of participants identified themselves as members of a minority group. However, we did not find any direct association of minority status with depressive and anxiety symptoms, AS, or PLEs. This observation indicates that the minority status requires the occurrence of other risk factors related to SD to trigger the onset of psychopathological symptoms, e.g. repeated humiliation. The relationship between long-term experience of a subordinate position status with psychosis has been widely discussed (Schalbroeck, 2023 ; Selten & Cantor-Graae, 2005 ; Selten & Ormel, 2023 ). One study revealed elevated rates of psychosis among indigenous ethnic groups that historically suffered poverty, trauma, and discrimination on a transgenerational level (Petrović-van der Deen et al., 2020 ). Another study demonstrated significantly higher odds of various psychiatric disorders (including psychotic disorders) in transgender individuals (Hanna et al., 2019 ), a minority experiencing numerous disparities compared to the general population, such as discrimination, economic hardship, and abuse (James et al., 2016 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 21,
+      "chunk_id": "4f8d0130-b493-4799-bc24-43e5f998fe24",
+      "cited_text": "To date, a number of various risk factors have been associated with the development of psychotic disorders including genetic factors (Legge et al., 2021 ), urbanicity (Vassos, Pedersen, Murray, Collier, & Lewis, 2012 ), obstetric complications (Sagué-Vilavella et al., 2022 ), substance abuse (Khokhar, Dwiel, Henricks, Doucette, & Green, 2017 ), and psychosocial stress (Selten & Cantor-Graae, 2005 ). The social defeat (SD) hypothesis suggests that individuals who experience prolonged subordinate social status, repeated humiliation, or exclusion from the majority group are at an elevated risk of developing psychosis. This is thought to alter homeostatic control of dopaminergic neurons in the midbrain and dorsal striatum, which might lead to increased striatal dopamine activity (Selten & Cantor-Graae, 2005 ; Selten, Van Der Ven, & Termorshuizen, 2020 ). The SD hypothesis of psychosis has been widely discussed in the context of increased risk of psychotic disorders in migrants, disadvantaged ethnic minorities, and individuals with persistent low status (Selten et al., 2020 ; van Nierop et al., 2014 ). Although the SD hypothesis of psychosis has attracted research activity for more than a decade, it still receives a fair amount of critique, mainly due to a lack of direct, easily measurable indicators useful in empirical research (Fletcher & Birk, 2022 ; Schalbroeck, 2023 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 22,
+      "chunk_id": "3e83a639-4c39-4a66-9b54-c6c3a27e7c63",
+      "cited_text": "Importantly, SD might be associated with a number of psychological processes being the consequence of low social status that have not been thoroughly investigated so far. One of them is the experience of cumulative humiliation defined as repeated, unresolved experiences of disconnection from relations with others (Hartling & Luchetta, 1999 ), often described in the context of socially rejected groups (Hanna et al., 2019 ; Selten et al., 2020 ). It might also be operationalized as an effect of interpersonal dynamics, where individuals are unable to maintain adequate levels of growth-fostering relationships with others (Hartling & Luchetta, 1999 ). Prolonged humiliation associated with increased dopamine levels and a higher risk of psychosis might be a central facet of the SD hypothesis (Isovich, Engelmann, Landgraf, & Fuchs, 2001 ; Selten, van der Ven, Rutten, & Cantor-Graae, 2013 ; Selten et al., 2020 ). Humiliation might also be closely related to 'domain of control' and 'perceived constrains' – two indicators of an individual's feeling of authority over the results of their own actions, as well as their views on their position in different areas of life activities, such as work, family, and even broader social environments. Both domain control and perceived constraints are hypothesized to reflect perceived status among close ones, often referred to as the status syndrome (Seeman, Stein Merkin, Karlamangla, Koretz, & Seeman, 2014 ). The core of the status syndrome lies in one's sense of control and perceptions of their social standing across various life domains and social hierarchies (Marmot, 2004 ; Seeman et al., 2014 ). Low status syndrome is often associated with a broader biological dysregulation leading to poorer overall health and higher rates of clinically relevant morbidities (Seeman et al., 2014 ). Interestingly, similar indices (low socioeconomic status and limited social network size) have also been associated with psychosis risk (Jester et al., 2023 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 23,
+      "chunk_id": "3b7693f2-785e-4cf3-a5c3-85266265a989",
+      "cited_text": "It is also important to discuss the observation that humiliation appeared to show the greatest bridge centrality among SD components across both networks. The central role of humiliation in our study is not surprising, as it is a multifaceted psychological construct that has long been recognized as a potent risk factor for the development and exacerbation of mental disorders (Kendler, Hettema, Butera, Gardner, & Prescott, 2003 ; McLoughlin, Sadath, McMahon, Kavalidou, & Malone, 2022 ). Moreover, the concept of repeated humiliation has been proposed to be the core aspect of the SD hypothesis (Selten & Ormel, 2023 ). Yet, the authors have not provided empirical evidence to support this hypothesis (Selten & Ormel, 2023 ). It can be hypothesized that repeated humiliation is closely related to low status, a psychosocial construct difficult to measure in the general population in a retrospective, self-descriptive way. In accordance with original accounts of the SD hypothesis (Selten & Ormel, 2023 ; Selten et al., 2020 ), we believe that repeated humiliation, rather than minority status itself, could be a significant indicator of an individual subordinate social position. Being part of a minority group can be an ambiguous experience, as it can be connected to the negative experience of being an outsider (Selten & Ormel, 2023 ). According to the SD hypothesis, it is needed to highlight that negative experiences associated with exclusion from the majority group, rather than representing the minority group itself, might initiate the development of psychosis (Selten, 2023 ). Indeed, some studies have demonstrated that minorities who do attain a sufficient level of social status may demonstrate a reduced risk of developing schizophrenia (Nimgaonkar et al., 2000 ; Suvisaari, Opler, Lindbohm, & Sallmén, 2014 ). These findings, together with those from our study, suggest that repeated experiences of humiliation, rather than minority affiliation alone, may be an important factor contributing to the development of PLEs. These considerations align with the original SD hypothesis of schizophrenia, which highlights prolonged, unwanted outsider status as a crucial element that disrupts dopamine activity, thereby contributing to the development of psychosis (Selten, 2023 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 24,
+      "chunk_id": "fad79b82-10d1-45ff-889e-c01c1c2520c8",
+      "cited_text": "Keywords: depression, humiliation, psychosis, schizophrenia, social defeat Introduction Psychotic-like experiences (PLEs) capture subclinical phenomena that affect up to 7% of the general population (McGrath et al., 2015 ). Studies have shown that PLEs are a transdiagnostic risk factor for multiple mental disorders, including psychosis, bipolar disorder, and major depression (Linscott & van Os, 2013 ; Pain et al., 2018 ). In recent years, a notable shift from investigating categorical diagnostic constructs towards dimensional approaches can be observed, and PLEs constitute an important dimension of symptoms that share etiological risk factors with psychosis (van Os, Linscott, Myin-Germeys, Delespaul, & Krabbendam, 2009 ), and might precede the onset of psychotic disorder (Kaymaz et al., 2012 ). Importantly, PLEs develop as the consequence of multiple psychological processes including, i.e. psychosocial stress, a history of childhood trauma, and cognitive biases (Linscott & van Os, 2013 ). Aberrant salience (AS) is an important example of the latter – a phenomenon of excessive assignment of significance and relevance to irrelevant environmental stimuli, observed during the prodromal phase of psychosis (Howes, Hird, Adams, Corlett, & McGuire, 2020 ). Recent literature posits AS as an important phenomenon that fits into the psychosis risk continuum (Reininghaus et al., 2016 ). Moreover, there is a growing body of evidence suggesting shared neurobiological backgrounds of AS and schizophrenia in terms of deregulated dopaminergic and glutaminergic pathways (Howes et al., 2020 ; Panayi et al., 2023 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 25,
+      "chunk_id": "235ccfe5-4db5-4f41-8b7e-8bb0df6cd6a7",
+      "cited_text": "Panayi, M. C., Boerner, T., Jahans-Price, T., Huber, A., Sprengel, R., Gilmour, G., … Bannerman, D. M. (2023). Glutamatergic dysfunction leads to a hyper-dopaminergic phenotype through deficits in short-term habituation: A mechanism for aberrant salience. Molecular Psychiatry, 28(2), 579–587. doi: 10.1038/s41380-022-01861-8 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Petrović-van der Deen, F. S., Cunningham, R., Manuel, J., Gibb, S., Porter, R. J., Pitama, S., … Lacey, C. (2020). Exploring indigenous ethnic inequities in first episode psychosis in New Zealand – A national cohort study. Schizophrenia Research, 223, 311–318. doi: 10.1016/j.schres.2020.09.004 [ DOI ] [ PubMed ] [ Google Scholar ] Prochwicz, K., & Gawęda, Ł. (2016). Depression and anxiety mediate the relationship between temperament and character and psychotic-like experiences in healthy subjects. Psychiatry Research, 246, 195–202. doi: 10.1016/j.psychres.2016.09.037 [ DOI ] [ PubMed ] [ Google Scholar ] Reininghaus, U., Kempton, M. J., Valmaggia, L., Craig, T. K. J., Garety, P., Onyejiaka, A., … Morgan, C. (2016). Stress sensitivity, aberrant salience, and threat anticipation in early psychosis: An experience sampling study. Schizophrenia Bulletin, 42(3), 712–722. doi: 10.1093/schbul/sbv190 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Robinaugh, D. J., Millner, A. J., & McNally, R. J. (2016). Identifying highly influential nodes in the complicated grief network. Journal of Abnormal Psychology, 125(6), 747. doi: 10.1037/abn0000181 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sagué-Vilavella, M., Amoretti, S., Garriga, M., Mezquida, G., Williams, E., Serra-Navarro, M., … Verdolini, N. (2022). Shaped before birth: Obstetric complications identify a more severe clinical phenotype among patients presenting a first affective or non-affective episode of psychosis. Journal of Psychiatric Research, 151, 461–468. doi: 10.1016/j.jpsychires.2022.05.005 [ DOI ] [ PubMed ] [ Google Scholar ] Schalbroeck, R. (2023). The social defeat hypothesis of schizophrenia: A parsimonious explanation for multiple psychosis risk factors? Psychological Medicine, 53(1), 286–287. doi: 10.1017/S0033291720004092 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Seeman, M., Stein Merkin, S., Karlamangla, A., Koretz, B., & Seeman, T. (2014). Social status and biological dysregulation: The “status syndrome” and allostatic load. Social Science & Medicine, 118, 143–151. doi: 10.1016/j.socscimed.2014.08.002 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Selten, J.-P. (2023). The social defeat hypothesis of schizophrenia is more topical than ever. Reply to Schalbroeck. Psychological Medicine, 53(1), 290–291. doi: 10.1017/S0033291720005176 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Selten, J.-P., & Cantor-Graae, E. (2005). Social defeat: Risk factor for schizophrenia? The British Journal of Psychiatry, 187(2), 101–102. doi: 10.1192/bjp.187.2.101 [ DOI ] [ PubMed ] [ Google Scholar ] Selten, J. P., & Ormel, J. (2023). Low status, humiliation, dopamine and risk of schizophrenia. Psychological Medicine, 53(3), 609–613. doi: 10.1017/S0033291722003816 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Selten, J.-P., van der Ven, E., Rutten, B. P. F., & Cantor-Graae, E. (2013). The social defeat hypothesis of schizophrenia: An update. Schizophrenia Bulletin, 39(6), 1180–1186. doi: 10.1093/schbul/sbt134 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Selten, J.-P., Van Der Ven, E., & Termorshuizen, F. (2020). Migration and psychosis: A meta-analysis of incidence studies. Psychological Medicine, 50(2), 303–313. doi: 10.1017/S0033291719000035 [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 26,
+      "chunk_id": "476f37d3-7f30-4f07-9062-52e5557349ed",
+      "cited_text": "One study revealed that individuals at risk for psychosis show a similar level of initial distress during social exclusion as healthy individuals, but they differ with respect to subsequent recovery (Lincoln, Johnson, Winters, & Laquidara, 2021 ). Specifically, this study revealed that increases in paranoid beliefs, negative emotions, and feelings of isolation persist for an extended time period after the exclusion experience in high-risk individuals. Our findings may be significant in understanding this phenomenon of maladaptive response to social stress, as cumulative experiences of humiliation and AS may contribute to their inability to cope effectively with the experience of social exclusion. Additionally, exposure to social exclusion has been associated with increased levels of negative emotions in individuals with chronic depression, compared to healthy controls (Jobst et al., 2015 ). This may be an important finding in the context of the 'affective pathway' of psychosis development (Myin-Germeys & Van Os, 2007 ). Moreover, our results are complementary to those reported by Toh et al. ( 2024 ), who revealed a relationship between humiliation and hallucination-like experiences. The authors found that the combination of cumulative humiliation and state anxiety might predict the occurrence of perceptual and cognitive disturbances (Toh et al., 2024 ). Interestingly, we used the same scale to assess humiliation in our study (Hartling & Luchetta, 1999 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 27,
+      "chunk_id": "f08e75c3-0e93-490f-b0d0-ed5cb7875dd0",
+      "cited_text": "Discussion The main findings of the present study suggest that there is no direct connection between SD components and PLEs. However, we found that aberrant salience and depressive symptoms serve as the variables that might fully mediate the association between SD and PLEs. However, with respect to depressive symptoms, their mediating effect was only observed within cross-sectional data. Moreover, humiliation appeared to be the SD component that might be most closely related to PLEs. To the best of our knowledge, this is the first study exploring the association between SD and AS. In both networks, AS mediated the association between SD components and PLEs. Several studies have indicated an association between social status, heightened awareness (paranoia), and the development of psychosis (Bentall, Wickham, Shevlin, & Varese, 2012 ; Gilbert, Boxall, Cheung, & Irons, 2005 ). Both AS and paranoid ideation refer to the concept of heightened sensitivity to neutral stimuli that creates a self-referencing bias (Fenigstein & Vanable, 1992 ). Prolonged exposure to victimization and other social adversities has been associated with paranoia in the general population (Bentall et al., 2012 ). Interestingly, one study based on a virtual reality environment revealed that individuals at high risk of psychosis, with a history of SD, present an increased tendency to make paranoid appraisals of social situations (Valmaggia et al., 2015 ). Moreover, a lower social rank has also been linked to paranoid thinking in healthy individuals and in early psychosis (Allison, Harrop, & Ellett, 2013 ; Gilbert et al., 2005 ). Our findings are in agreement with these observations as we found that AS appeared to be associated with humiliation."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 28,
+      "chunk_id": "a502ced8-c5be-47e3-ba53-8d5ffbc84cb5",
+      "cited_text": "Our study also demonstrated the presence of an alternative pathway between SD and PLEs, i.e. through the mediating effect of depressive and anxiety symptoms. However, this pathway was observed only in the network analysis limited to baseline measures. The failure to replicate this observation in the network with follow-up measures of aberrant salience and PLEs might be due to significant differences between completers and non-completers. Indeed, non-completers had significantly higher baseline levels of AS and PLEs. Both groups also differed significantly in terms of age, gender, education, and employment status. In this regard, non-completers might be considered the group with a greater vulnerability to develop clinically relevant psychopathology. However, completers and non-completers did not differ significantly in terms of baseline levels of depressive and anxiety symptoms. A recent systematic review and meta-analysis showed a mediating role of affective symptoms in the pathway between traumatic experiences and PLEs (Alameda et al., 2020 ). Affective symptoms have also been conceptualized in terms of the 'affective pathway' that leads to the development of PLEs, and the emergence of a reactive phenotype of psychosis (Myin-Germeys & Van Os, 2007 ). Our results are in line with those from a recent study linking PLEs with depression and anxiety (Cowan & Mittal, 2021 ), both of which have been described as mediators between personality traits and the occurrence of PLEs (Prochwicz & Gawęda, 2016 ). Other reports have revealed that anxiety and depression are associated with transition to the prodromal phase of psychosis in the group of young adults (Fusar-Poli, Nelson, Valmaggia, Yung, & McGuire, 2014 ; Varghese et al., 2011 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 29,
+      "chunk_id": "ae901940-61c9-4d29-8d95-29e401b38f5f",
+      "cited_text": "Minority status is another SD component as being a part of a socially excluded group is often linked with numerous adversities and social isolation (Hanna et al., 2019 ; Selten et al., 2020 ). The SD hypothesis also needs to be considered in light of individual average income, employment status, and the level of education, commonly referred to as the indices of socioeconomic status (Cooper, 2005 ). Lower socioeconomic status, experiences of discrimination and isolation, and limited social network have been widely associated with psychosis risk (Goldberg & Morrison, 1963 ; Jester et al., 2023 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 30,
+      "chunk_id": "7aa79114-beaf-44ee-a6ee-c8e2aae4e34a",
+      "cited_text": "Findings from the present study indicate that humiliation is the most central component within the SD hypothesis. It might be linked to the occurrence of PLEs through a mediating effect of AS. Altogether reported findings hold important implications from the perspective of public health and clinical practice. They suggest that therapeutic interventions focused on the experience of perceived humiliation might be relevant for individuals representing socially disadvantaged environments. Furthermore, our observations point to a further conceptualization of the SD concept by showing which aspects of this theory might be the most important for developing PLEs that serve as transdiagnostic markers of psychiatric disorders. However, in order to provide insights into causality, longitudinal studies with longer observation periods and multiple assessments are needed. Future studies should specifically focus on salience alterations in socially disadvantaged groups taking into consideration potential neurobiological mechanisms. Moreover, studies based on experimental approaches and ecological momentary assessment may offer further insights the relevance of SD hypothesis (Shovestul, Scharf, Liu, & Dodell-Feder, 2023 )."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 31,
+      "chunk_id": "0a776d26-9b11-4347-b6d7-4dd8ca33f687",
+      "cited_text": "Background Psychotic-like experiences (PLEs) are subclinical phenomena that often precede the onset of psychosis and occur in various mental disorders. Social determinants of psychosis and PLEs are important and have been operationalized within the social defeat (SD) hypothesis. The SD hypothesis posits that low social status and exposure to repeated humiliation can lead to imbalanced dopamine neuron activity, and thus increased risk of psychosis. We aimed to assess the role of dynamic interactions between SD components in shaping the occurrence of PLEs using a network analysis."
+    },
+    {
+      "source_id": "d5be4a99-2ecf-4453-8009-354c721c7678",
+      "citation_number": 32,
+      "chunk_id": "211db463-9add-42c7-bf07-04edd09c32d1",
+      "cited_text": "Results of the present study must be interpreted considering several limitations. We did not evaluate our sample with clinical interviews designed to assess the presence of an underlying psychiatric diagnosis. However, there are reports suggesting that even self-reported PLEs, identified as false positive findings upon a thorough clinical assessment, might predict the development of psychosis (Kaymaz et al., 2012 ). Another point is that we were not able to record reasons of non-participation at baseline and thus insights into representativeness of the sample might be limited. However, it is needed to note that 70.2% of individuals responded to the invitation to participate in the survey. It is also important to note that non-completers had significantly higher levels of AS and PLEs. They also differed significantly in terms of sociodemographic characteristics (age, gender, education, and unemployment status). Some sociodemographic characteristics (i.e. education and unemployment status) were included as the SD components in our study. In this regard, this group might be perceived as the one with a greater vulnerability to develop clinically relevant psychopathology. This limitation might potentially explain as to why we did not replicate a mediating effect of depressive symptoms in the association between SD components and PLEs across both networks. Moreover, generalization of findings should be approached cautiously as individuals with a history of psychiatric treatment were excluded. Also, the conclusions about causality should be approached cautiously due to a relatively short observation period and a limited number of assessment time points. Furthermore, the minority status was self-assessed using only one item. It is further needed to note that there is no consensus about the inclusion of specific components within the SD concept. This is of particular importance for a network analysis, where addition or removal of specific variables might impact the results. Furthermore, observed coefficients were relatively small. Therefore, clinical relevance of observed associations might be limited. This might also be the consequence of limiting the study to participants with a negative history of psychiatric treatment and thus relatively low levels and variability across symptoms and specific psychological mechanisms."
+    }
+  ]
+}

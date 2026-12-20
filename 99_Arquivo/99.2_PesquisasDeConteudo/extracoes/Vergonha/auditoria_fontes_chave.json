@@ -1,0 +1,643 @@
+[
+  {
+    "ref": "2",
+    "autor": "Patel et al. (2025)",
+    "uuid": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma nas Seções 4.2, 5.1, 6.1 e 6.3 que no estresse crônico a inclinação diurna de cortisol é −0.18 ± 0.03 vs −0.31 ± 0.02 (p < 0.001), o cortisol ao deitar é 2.9 ± 0.5 vs 1.8 ± 0.4 ng/mL (p < 0.01), há correlação inversa com IL-6 (r = −0.62, p < 0.01) e TNF-α (r = −0.55, p = 0.02), elevação de CRP (p < 0.001) e desvio imune de Th1 para Th2.",
+    "titulo_manifesto": "Assessment of Hypothalamic–Pituitary–Adrenal (HPA) Axis Function in Chronic Stress: Correlation with Cortisol Rhythms and Immune Markers | European Journal of Cardiovascular Medicine",
+    "pergunta": "No artigo de Patel et al. (2025), os valores numéricos citados (inclinação diurna −0.18 ± 0.03 vs −0.31 ± 0.02, cortisol noturno 2.9 vs 1.8 ng/mL, r = −0.62 para IL-6, r = −0.55 para TNF-α, CRP p < 0.001) e o desvio imunológico de Th1 para Th2 constam como achados empíricos medidos no estudo em humanos, são citações secundárias ou algum deles não consta na fonte?",
+    "resposta": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n\n* **Desenho e amostra:** Estudo transversal (*cross-sectional*) com 60 participantes adultos humanos (25 a 45 anos), divididos igualmente em grupo com estresse psicológico crônico (n = 30; PSS ≥ 20) e grupo controle saudável pareado por idade e sexo (n = 30) [1, 2].\n* **Variáveis medidas:** Escore de estresse percebido (PSS-10), cortisol salivar por ELISA em quatro pontos de um único dia (T1 ao acordar, T2 +30 min, T3 meio da tarde às 15h e T4 ao deitar) para cálculo da inclinação diurna por regressão linear, além de marcadores inflamatórios séricos em jejum (IL-6, TNF-α e PCR/CRP) por ELISA de alta sensibilidade [3, 4].\n* **Efeitos significativos (estresse crônico vs. controle):**\n  * **Escore PSS:** Maior no grupo estresse (26.4 ± 3.2 vs. 12.1 ± 2.5; p < 0.001) [5].\n  * **Cortisol salivar:** Níveis menores em T1 (8.2 ± 1.1 vs. 13.6 ± 1.3 ng/mL; p < 0.001), T2 (9.4 ± 1.2 vs. 15.1 ± 1.5 ng/mL; p < 0.001) e T3 (5.2 ± 0.8 vs. 6.7 ± 1.1 ng/mL; p = 0.002), mas mais elevados ao deitar em T4 (2.9 ± 0.5 vs. 1.8 ± 0.4 ng/mL; p < 0.01) [5, 6].\n  * **Inclinação diurna do cortisol:** Significativamente achatada no grupo estresse (−0.18 ± 0.03 vs. −0.31 ± 0.02; p < 0.001) [1, 6].\n  * **Marcadores inflamatórios:** Níveis elevados no grupo estresse para IL-6 (4.8 ± 0.6 vs. 2.3 ± 0.4 pg/mL; p < 0.001), TNF-α (6.5 ± 0.9 vs. 3.2 ± 0.7 pg/mL; p < 0.001) e CRP (2.9 ± 0.5 vs. 1.1 ± 0.3 mg/L; p < 0.001 na Tabela 3; o resumo agrupa os três marcadores como p < 0.01) [1, 7, 8].\n  * **Correlações:** Associação negativa entre a inclinação do cortisol e IL-6 (r = −0.62, p < 0.01) e entre a inclinação do cortisol e TNF-α (r = −0.55, p = 0.02) [8]. Para CRP, não consta coeficiente de correlação com a inclinação do cortisol (apenas a comparação entre grupos com p < 0.001) [7, 8].\n* **Efeitos não significativos:** Idade (34.2 ± 5.1 vs. 33.6 ± 4.8 anos; p = 0.65), distribuição por sexo (14M/16F vs. 15M/15F; p = 0.80) e IMC (23.8 ± 2.4 vs. 24.1 ± 2.2 kg/m²; p = 0.60) [5, 9].\n* **Causalidade vs. associação:** Não houve prova causal; os próprios autores destacam nas limitações que a natureza transversal do estudo restringe interpretações causais, tendo sido testadas apenas diferenças entre grupos e correlações de Pearson [10, 11].\n\n**(B) O que é apenas citação secundária de outros autores na introdução ou discussão**\n\n* **Desvio imunológico de Th1 para Th2:** Não foi medido no estudo; aparece exclusivamente na Discussão como citação secundária (referência 13) para explicar que o estresse psicológico pode desviar a resposta imune de um perfil dominante Th1 para Th2, favorecendo a imunidade humoral sobre a celular [12].\n* **Outros mecanismos citados secundariamente:** Na Introdução e na Discussão, os autores também recorrem a referências externas para contextualizar ritmo circadiano basal do cortisol, carga alostática, resposta do cortisol ao despertar (CAR), redução da sensibilidade de retroalimentação hipocampal a glicocorticoides, ativação simpática e associação de IL-6, TNF-α e CRP com doenças cardiovasculares, diabetes, depressão e ansiedade [12-18].\n\n**(C) VEREDITO PADRONIZADO**\n\n* `Parcial`: Todos os valores numéricos auditados (inclinação diurna, cortisol noturno, correlações para IL-6 e TNF-α e diferença de CRP entre grupos) constam como achados empíricos medidos na amostra humana do estudo, mas o desvio imunológico de Th1 para Th2 não foi medido pelos autores e aparece apenas como citação secundária na discussão [1, 5-8, 12].\n\n🔍 Posso auditar outra fonte específica do caderno para verificar se há dados primários medindo diretamente o desvio Th1/Th2 em humanos sob estresse crônico ou vergonha.",
+    "raw": {
+      "answer": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n\n* **Desenho e amostra:** Estudo transversal (*cross-sectional*) com 60 participantes adultos humanos (25 a 45 anos), divididos igualmente em grupo com estresse psicológico crônico (n = 30; PSS ≥ 20) e grupo controle saudável pareado por idade e sexo (n = 30) [1, 2].\n* **Variáveis medidas:** Escore de estresse percebido (PSS-10), cortisol salivar por ELISA em quatro pontos de um único dia (T1 ao acordar, T2 +30 min, T3 meio da tarde às 15h e T4 ao deitar) para cálculo da inclinação diurna por regressão linear, além de marcadores inflamatórios séricos em jejum (IL-6, TNF-α e PCR/CRP) por ELISA de alta sensibilidade [3, 4].\n* **Efeitos significativos (estresse crônico vs. controle):**\n  * **Escore PSS:** Maior no grupo estresse (26.4 ± 3.2 vs. 12.1 ± 2.5; p < 0.001) [5].\n  * **Cortisol salivar:** Níveis menores em T1 (8.2 ± 1.1 vs. 13.6 ± 1.3 ng/mL; p < 0.001), T2 (9.4 ± 1.2 vs. 15.1 ± 1.5 ng/mL; p < 0.001) e T3 (5.2 ± 0.8 vs. 6.7 ± 1.1 ng/mL; p = 0.002), mas mais elevados ao deitar em T4 (2.9 ± 0.5 vs. 1.8 ± 0.4 ng/mL; p < 0.01) [5, 6].\n  * **Inclinação diurna do cortisol:** Significativamente achatada no grupo estresse (−0.18 ± 0.03 vs. −0.31 ± 0.02; p < 0.001) [1, 6].\n  * **Marcadores inflamatórios:** Níveis elevados no grupo estresse para IL-6 (4.8 ± 0.6 vs. 2.3 ± 0.4 pg/mL; p < 0.001), TNF-α (6.5 ± 0.9 vs. 3.2 ± 0.7 pg/mL; p < 0.001) e CRP (2.9 ± 0.5 vs. 1.1 ± 0.3 mg/L; p < 0.001 na Tabela 3; o resumo agrupa os três marcadores como p < 0.01) [1, 7, 8].\n  * **Correlações:** Associação negativa entre a inclinação do cortisol e IL-6 (r = −0.62, p < 0.01) e entre a inclinação do cortisol e TNF-α (r = −0.55, p = 0.02) [8]. Para CRP, não consta coeficiente de correlação com a inclinação do cortisol (apenas a comparação entre grupos com p < 0.001) [7, 8].\n* **Efeitos não significativos:** Idade (34.2 ± 5.1 vs. 33.6 ± 4.8 anos; p = 0.65), distribuição por sexo (14M/16F vs. 15M/15F; p = 0.80) e IMC (23.8 ± 2.4 vs. 24.1 ± 2.2 kg/m²; p = 0.60) [5, 9].\n* **Causalidade vs. associação:** Não houve prova causal; os próprios autores destacam nas limitações que a natureza transversal do estudo restringe interpretações causais, tendo sido testadas apenas diferenças entre grupos e correlações de Pearson [10, 11].\n\n**(B) O que é apenas citação secundária de outros autores na introdução ou discussão**\n\n* **Desvio imunológico de Th1 para Th2:** Não foi medido no estudo; aparece exclusivamente na Discussão como citação secundária (referência 13) para explicar que o estresse psicológico pode desviar a resposta imune de um perfil dominante Th1 para Th2, favorecendo a imunidade humoral sobre a celular [12].\n* **Outros mecanismos citados secundariamente:** Na Introdução e na Discussão, os autores também recorrem a referências externas para contextualizar ritmo circadiano basal do cortisol, carga alostática, resposta do cortisol ao despertar (CAR), redução da sensibilidade de retroalimentação hipocampal a glicocorticoides, ativação simpática e associação de IL-6, TNF-α e CRP com doenças cardiovasculares, diabetes, depressão e ansiedade [12-18].\n\n**(C) VEREDITO PADRONIZADO**\n\n* `Parcial`: Todos os valores numéricos auditados (inclinação diurna, cortisol noturno, correlações para IL-6 e TNF-α e diferença de CRP entre grupos) constam como achados empíricos medidos na amostra humana do estudo, mas o desvio imunológico de Th1 para Th2 não foi medido pelos autores e aparece apenas como citação secundária na discussão [1, 5-8, 12].\n\n🔍 Posso auditar outra fonte específica do caderno para verificar se há dados primários medindo diretamente o desvio Th1/Th2 em humanos sob estresse crônico ou vergonha.",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nNo artigo de Patel et al. (2025), os valores numéricos citados (inclinação diurna −0.18 ± 0.03 vs −0.31 ± 0.02, cortisol noturno 2.9 vs 1.8 ng/mL, r = −0.62 para IL-6, r = −0.55 para TNF-α, CRP p < 0.001) e o desvio imunológico de Th1 para Th2 constam como achados empíricos medidos no estudo em humanos, são citações secundárias ou algum deles não consta na fonte?",
+      "conversation_id": "84c4a85d-1ddb-4cd1-988a-3c7194ae8ab8",
+      "sources_used": [
+        "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f"
+      ],
+      "citations": {
+        "1": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "2": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "3": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "4": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "5": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "6": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "7": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "8": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "9": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "10": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "11": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "12": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "13": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "14": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "15": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "16": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "17": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+        "18": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f"
+      },
+      "references": [
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 1,
+          "chunk_id": "653f8c9b-fd44-42d7-85f1-7a1f1a58e900",
+          "cited_text": "Background : Chronic stress is known to dysregulate the hypothalamic–pituitary–adrenal (HPA) axis, leading to altered cortisol secretion and immune system dysfunction. Disruption in diurnal cortisol rhythms has been implicated in various stress-related disorders. This study aimed to evaluate HPA axis function in individuals with chronic stress by analyzing salivary cortisol profiles and circulating immune biomarkers. Materials and Methods: A cross-sectional study was conducted involving 60 participants aged 25–45 years, divided equally into two groups: chronic stress (n=30) and healthy controls (n=30). Stress levels were assessed using the Perceived Stress Scale (PSS). Salivary cortisol samples were collected at four time points: upon awakening, 30 minutes post-awakening, mid-afternoon, and bedtime. Serum levels of interleukin-6 (IL-6), tumor necrosis factor-alpha (TNF-α), and C-reactive protein (CRP) were measured using ELISA. Data were analyzed using independent t-tests and Pearson correlation coefficients. Results : Participants with chronic stress exhibited a significantly flattened diurnal cortisol slope compared to controls (mean slope −0.18 ± 0.03 vs. −0.31 ± 0.02; p<0.001). Morning cortisol levels were markedly lower in the stress group (8.2 ± 1.1 ng/mL) than in controls (13.6 ± 1.3 ng/mL; p<0.001). Elevated levels of IL-6 (4.8 ± 0.6 pg/mL vs. 2.3 ± 0.4 pg/mL), TNF-α (6.5 ± 0.9 pg/mL vs. 3.2 ± 0.7 pg/mL), and CRP (2.9 ± 0.5 mg/L vs. 1.1 ± 0.3 mg/L) were observed in the stressed group (p<0.01 for all). A significant negative correlation was found between cortisol slope and IL-6 levels (r = −0.62, p<0.01). Conclusion : Chronic stress is associated with HPA axis dysregulation, characterized by blunted cortisol rhythms and elevated pro-inflammatory immune markers. These findings underscore the role of stress-induced neuroendocrine-immune interactions in disease susceptibility."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 2,
+          "chunk_id": "2f1d4b13-9bb9-4ce7-bbad-ba38c6f01796",
+          "cited_text": "MATERIALS AND METHODS Study Design and Participants A total of 60 adult participants aged between 25 and 45 years were enrolled. The sample was divided into two groups: 30 individuals experiencing chronic psychological stress and 30 age- and sex-matched healthy controls. Chronic stress was defined based on scores from the Perceived Stress Scale (PSS), with a threshold score of ≥20 indicating high perceived stress levels. Participants with any known endocrine disorders, psychiatric illness, acute infections, or those on corticosteroid or immunosuppressive medications were excluded."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 3,
+          "chunk_id": "aa88900d-7248-4884-a9cb-b7de8b8ad7ad",
+          "cited_text": "Assessment of Stress Stress levels were quantified using the 10-item Perceived Stress Scale (PSS-10), a validated psychological instrument that evaluates perceived stress over the past month. Scores range from 0 to 40, with higher values indicating greater stress. Salivary Cortisol Collection and Analysis Participants were instructed to collect saliva samples at four predefined time points during a single day: immediately after waking (T1), 30 minutes post-waking (T2), mid-afternoon around 3:00 PM (T3), and before bedtime (T4). Saliva was collected using sterile salivette tubes under standard, non-stimulated conditions. Samples were stored at −20°C until analysis."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 4,
+          "chunk_id": "30d5c199-ca54-4f62-9b4d-fb5b9d71a2ea",
+          "cited_text": "Cortisol levels were quantified using a commercially available enzyme-linked immunosorbent assay (ELISA) kit. All samples were analyzed in duplicate to ensure reliability. The diurnal cortisol slope was calculated by plotting cortisol values across the four time points and computing the linear regression slope. Measurement of Immune Markers Venous blood samples were collected from each participant in the morning between 8:00 AM and 9:00 AM after an overnight fast. Serum was separated and stored at −80°C. Levels of interleukin-6 (IL-6), tumor necrosis factor-alpha (TNF-α), and C-reactive protein (CRP) were measured using high-sensitivity ELISA kits, following the manufacturer’s protocols."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 5,
+          "chunk_id": "5f115ee9-d749-460e-abe1-d5bd0914bc2e",
+          "cited_text": "33.6 ± 4.8 0.65 Sex (M/F) 14 / 16 15 / 15 0.80 BMI (kg/m²) 23.8 ± 2.4 24.1 ± 2.2 0.60 PSS Score 26.4 ± 3.2 12.1 ± 2.5 <0.001* *Significant at p < 0.05 As shown in Table 1, participants in the stress group had significantly higher perceived stress scores compared to controls ( p < 0.001). Cortisol Rhythmicity Salivary cortisol measurements across four time points revealed a blunted diurnal slope in the chronic stress group. Morning cortisol (T1) was significantly lower in the stress group (8.2 ± 1.1 ng/mL) compared to controls (13.6 ± 1.3 ng/mL; p < 0.001). The bedtime cortisol (T4) was slightly elevated in stressed participants (2.9 ± 0.5 ng/mL) versus controls (1.8 ± 0.4 ng/mL; p < 0.01), indicating impaired suppression in the evening (Table 2)."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 6,
+          "chunk_id": "880d2e9e-3739-47db-8e9f-fd7bce8aebd4",
+          "cited_text": "Table 2. Salivary Cortisol Levels (ng/mL) at Different Time Points Time Point Chronic Stress Group Control Group p -value T1 – Awakening 8.2 ± 1.1 13.6 ± 1.3 <0.001* T2 – +30 min 9.4 ± 1.2 15.1 ± 1.5 <0.001* T3 – Mid-afternoon 5.2 ± 0.8 6.7 ± 1.1 0.002* T4 – Bedtime 2.9 ± 0.5 1.8 ± 0.4 <0.01* Diurnal Slope −0.18 ± 0.03 −0.31 ± 0.02 <0.001* *Significant at p < 0.05 As illustrated in Table 2, the expected morning-to-evening decline in cortisol was significantly blunted in the stress group, suggesting dysregulation of the HPA axis."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 7,
+          "chunk_id": "a7ef8c28-c521-4779-9849-8e49082d10f6",
+          "cited_text": "Inflammatory Marker Profile Participants with chronic stress had elevated levels of all measured immune markers compared to controls. IL-6 levels were significantly higher in the stress group (4.8 ± 0.6 pg/mL) than in controls (2.3 ± 0.4 pg/mL; p < 0.001). Similar elevations were observed for TNF-α and CRP (Table 3). Table 3. Circulating Inflammatory Biomarkers Marker Chronic Stress Group Control Group p -value IL-6 (pg/mL) 4.8 ± 0.6 2.3 ± 0.4 <0.001* TNF-α (pg/mL) 6.5 ± 0.9 3.2 ± 0.7 <0.001* CRP (mg/L) 2.9 ± 0.5"
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 8,
+          "chunk_id": "3f416819-8f6b-496b-b3c5-1130c224d062",
+          "cited_text": "1.1 ± 0.3 <0.001* *Significant at p < 0.05 Correlation Analysis Pearson’s correlation revealed a strong negative association between cortisol slope and IL-6 levels (r = −0.62, p < 0.01), as well as between cortisol slope and TNF-α (r = −0.55, p = 0.02). These findings support a direct relationship between HPA axis dysregulation and immune system activation. DISCUSSION This study demonstrated that individuals experiencing chronic psychological stress exhibited significant alterations in HPA axis function, as reflected by a flattened diurnal cortisol rhythm, and showed concurrent elevations in systemic inflammatory markers including IL-6, TNF-α, and CRP. These findings support the hypothesis that chronic stress disrupts the neuroendocrine–immune balance, potentially contributing to a pro-inflammatory internal environment."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 9,
+          "chunk_id": "104011d0-2d8d-4a3e-a79c-c6a348cd1f2c",
+          "cited_text": "RESULTS Participant Characteristics The study included 60 participants, equally divided into a chronic stress group and a healthy control group. The mean age in the stress group was 34.2 ± 5.1 years, while that in the control group was 33.6 ± 4.8 years. There was no significant difference in sex distribution or BMI between the groups (Table 1). Table 1. Demographic and Baseline Characteristics of Study Participants Variable Chronic Stress Group (n=30) Control Group (n=30) p -value Age (years) 34.2 ± 5.1"
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 10,
+          "chunk_id": "5bb9660c-cfd2-41ae-83cd-8fa14bbbbc76",
+          "cited_text": "Statistical Analysis Descriptive data were expressed as mean ± standard deviation (SD). Between-group comparisons were performed using independent sample t-tests for normally distributed data and Mann–Whitney U tests for non-parametric data. Pearson correlation coefficients were calculated to assess relationships between cortisol slopes and immune markers. A p -value <0.05 was considered statistically significant. All analyses were conducted using SPSS software, version 25.0 (IBM Corp., Armonk, NY, USA)."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 11,
+          "chunk_id": "e3e14bf1-c1f6-40aa-acba-f7654a506719",
+          "cited_text": "Limitations of the study include its cross-sectional nature, which restricts causal interpretations. Additionally, self-reported measures of stress, although validated, are subjective. Future longitudinal studies with larger cohorts and integrated neuroimaging may help elucidate the directionality of HPA–immune interactions and identify targets for therapeutic modulation. CONCLUSION This study highlights the significant impact of chronic psychological stress on HPA axis dysregulation, demonstrated by a blunted diurnal cortisol rhythm and elevated inflammatory biomarkers. The strong correlation between altered cortisol patterns and immune activation suggests a bidirectional link between neuroendocrine function and systemic inflammation. Early identification and management of stress-related physiological changes may be essential in preventing long-term health consequences associated with chronic stress exposure."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 12,
+          "chunk_id": "bcb5a65e-7cd5-4b73-a4d1-5a128b052e22",
+          "cited_text": "Moreover, psychological stress has been shown to shift immune responses from a Th1-dominant to a Th2-dominant profile, promoting humoral over cellular immunity and increasing vulnerability to infections and inflammatory conditions (13). CRP, an acute-phase reactant regulated by IL-6, is a sensitive marker of systemic inflammation and is frequently elevated in individuals with stress-related psychiatric disorders such as major depression and anxiety (14). Our study reinforces previous observations by suggesting that chronic stress not only alters cortisol secretion patterns but also engages immune pathways that may have downstream clinical implications. These findings underline the importance of early detection of stress-induced HPA axis alterations and advocate for integrating psychosocial interventions in clinical practice to mitigate long-term health risks (15)."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 13,
+          "chunk_id": "7cb25094-cf3a-406d-b2d4-63e66af7ffec",
+          "cited_text": "Keywords   HPA axis   Chronic stress   Cortisol rhythm   Interleukin-6   TNF-α   C-reactive protein   Immune dysregulation.   INTRODUCTION The hypothalamic–pituitary–adrenal (HPA) axis plays a central role in the body’s response to stress, orchestrating a cascade of neuroendocrine signals that culminate in the secretion of cortisol from the adrenal cortex. Cortisol, the primary glucocorticoid in humans, follows a circadian rhythm, peaking shortly after waking and gradually declining throughout the day (1). This tightly regulated diurnal secretion is essential for maintaining homeostasis, modulating metabolism, immune function, and cardiovascular activity (2,3)."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 14,
+          "chunk_id": "daa689dc-f21c-41f3-b397-88e01b16af98",
+          "cited_text": "However, prolonged exposure to psychosocial or physiological stressors may disrupt this rhythmic pattern, leading to altered basal cortisol levels and an overall dysregulation of the HPA axis (4). Chronic stress is associated with either hyperactivation or blunted responsiveness of the HPA axis, manifesting as a flattened diurnal cortisol slope, which has been linked to various physical and mental health conditions, including cardiovascular disease, depression, and impaired cognitive function (5,6)."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 15,
+          "chunk_id": "eb3f9cbe-621f-4812-8995-de00960078b7",
+          "cited_text": "Beyond endocrine disruption, chronic stress exerts profound effects on the immune system. Elevated levels of pro-inflammatory cytokines such as interleukin-6 (IL-6), tumor necrosis factor-alpha (TNF-α), and C-reactive protein (CRP) have been reported in individuals under chronic stress, suggesting a functional link between HPA axis dysregulation and immune activation (7,8). This interaction between the neuroendocrine and immune systems under stress conditions contributes to the pathogenesis of stress-related diseases, including autoimmune and inflammatory disorders (9,10)."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 16,
+          "chunk_id": "d445ac6c-cc23-4795-bcbe-13ff99614cd4",
+          "cited_text": "The observed cortisol profiles in the stressed group deviated markedly from the typical diurnal rhythm, which is characterized by a sharp rise shortly after awakening followed by a gradual decline throughout the day (1). A blunted cortisol awakening response (CAR) and elevated evening cortisol are hallmarks of HPA axis dysregulation and have been linked to allostatic load and maladaptive stress coping mechanisms (2,3). Our findings are consistent with previous research that reported similar flattening of the cortisol slope in individuals with chronic work stress, caregiving responsibilities, and post-traumatic stress disorder (4–6)."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 17,
+          "chunk_id": "f9db471e-cecd-488a-b7c7-158b93eb345e",
+          "cited_text": "The elevated morning and bedtime cortisol concentrations in the stress group also suggest a loss of physiological cortisol suppression, which has been implicated in reduced hippocampal feedback sensitivity to glucocorticoids (7). Such dysregulation may lead to impaired stress recovery, sleep disturbances, and metabolic dysfunction over time (8). Importantly, this disruption in HPA axis activity may not only be a marker of stress but also an active contributor to pathophysiological changes in peripheral systems."
+        },
+        {
+          "source_id": "c61893b6-f5a3-4cf4-a5d4-ffef7a41552f",
+          "citation_number": 18,
+          "chunk_id": "517d5a95-8803-49f1-9aed-38c69abc1336",
+          "cited_text": "Simultaneous elevations in IL-6, TNF-α, and CRP further highlight the inflammatory consequences of chronic stress. Numerous studies have shown that persistent activation of the HPA axis and sympathetic nervous system can result in low-grade systemic inflammation (9,10). IL-6 and TNF-α, in particular, are well-recognized mediators of immune system priming and play a role in the development of chronic diseases including cardiovascular disorders, diabetes, and depression (11,12). The strong inverse correlation between cortisol slope and these inflammatory markers in our study supports a mechanistic link between stress-related endocrine dysfunction and immune dysregulation."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "4",
+    "autor": "Hannibal & Bishop (2014)",
+    "uuid": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório afirma na Seção 0 e na Seção 5.2 que a falha alostática envolve exaustão adrenal/pituitária, resistência a GR, hipocortisolismo basal e reatividade embotada de cortisol ao estresse social agudo, e na Seção 6.1 vincula disfunção de cortisol a dor musculoesquelética e neuropática generalizada.",
+    "titulo_manifesto": "Chronic Stress, Cortisol Dysfunction, and Pain: A Psychoneuroendocrine Rationale for Stress Management in Pain Rehabilitation - PMC",
+    "pergunta": "Na revisão de Hannibal & Bishop (2014), os termos 'falha alostática', 'exaustão adrenal/pituitária' e 'reatividade embotada de cortisol ao estresse social agudo' constam explicitamente na fonte? Além disso, os mecanismos de resistência a GR e disfunção do eixo HPA/dor crônica descritos baseiam-se em estudos clínicos humanos ou em modelos animais pré-clínicos?",
+    "resposta": "**(A) O que os autores mediram/testaram empiricamente neste trabalho:**\n* **Desenho, espécie/amostra (N), variáveis, números exatos e direção dos efeitos:** **NÃO CONSTA NA FONTE**. O artigo de Hannibal e Bishop (2014) é uma revisão narrativa/teórica da literatura, cujo objetivo declarado é revisar a resposta fisiológica ao estresse, demonstrar mecanismos paralelos entre estressores relacionados e não relacionados à dor e defender a triagem e o manejo do estresse na reabilitação da dor [1].\n* **Prova causal vs. associação:** **NÃO CONSTA NA FONTE** qualquer teste empírico próprio ou prova causal conduzida pelos autores neste trabalho [1].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão:**\n* **Termo \"falha alostática\":** **NÃO CONSTA NA FONTE** (o texto menciona apenas a tentativa instintiva do organismo de restaurar a homeostase [2], sem empregar os termos alostase, carga alostática ou falha alostática).\n* **Termo \"exaustão adrenal/pituitária\":** **NÃO CONSTA NA FONTE** com essa redação exata; o texto afirma, com base na literatura revisada, que a reativação crônica da resposta ao estresse exaure o eixo HPA (\"exhausts the HPA axis\") [3], que surtos repetidos exaurem os níveis de cortisol (\"exhaust cortisol levels\") [4, 5] e que há depleção de cortisol [6].\n* **Termo \"reatividade embotada de cortisol ao estresse social agudo\":** **NÃO CONSTA NA FONTE**; a revisão cita apenas redução/embotamento de corticosterona em modelo animal após estresse por contenção repetida e hipocortisolismo após abstinência de morfina [7], além de resposta embotada do cortisol ao despertar (\"blunted cortisol awakening response\") em humanos [8], enquanto cita aumento ou alteração do cortisol diante de estressores laboratoriais e fala em público [9-12].\n* **Mecanismos de resistência ao receptor de glicocorticoide (GR):** A literatura revisada sugere regulação negativa (\"down-regulation\") ou resistência do GR bloqueando a ligação do cortisol, dano ao GR por subprodutos inflamatórios e prejuízo no feedback negativo do CRH [6, 13, 14]. O texto da revisão não explicita se os achados específicos sobre resistência ao GR provêm de ensaios clínicos humanos ou de modelos animais pré-clínicos [6, 13, 14].\n* **Disfunção do eixo HPA e dor crônica (base animal vs. humana):** A revisão combina citações secundárias de **modelos animais pré-clínicos** (em ratos, corticosterona embotada após 2 semanas de contenção repetida e hipocortisolismo após 8 dias de abstinência de morfina [7]; plasticidade sináptica na amígdala e lesões bloqueando a cronificação da dor [15]) e de **estudos observacionais/clínicos em humanos** (48 estudos de fMRI sobre condicionamento do medo [16]; fMRI com cortisol salivar em estresse agudo [17]; dor isquêmica por nocebo revertida por diazepam [11]; estudo com 121 adultos de meia-idade no qual o cortisol embotado ao despertar predisse dor e fadiga no mesmo dia [8]; estudo com 42 pacientes com hérnia de disco lombar associando baixo cortisol ao despertar a intensidade da dor na perna, catastrofização e baixo enfrentamento [8]; e seguimentos longitudinais associando hipocortisolismo a dor musculoesquelética de início recente [18]).\n\n**(C) VEREDITO PADRONIZADO:**\n* **Não consta**\n* **Justificativa:** Os três termos exatos auditados (\"falha alostática\", \"exaustão adrenal/pituitária\" e \"reatividade embotada de cortisol ao estresse social agudo\") não constam explicitamente na fonte, que consiste em uma revisão teórica apoiada em citações secundárias tanto de modelos animais pré-clínicos quanto de estudos humanos para a disfunção do eixo HPA e dor crônica, sem especificar a espécie de origem para os mecanismos de resistência ao GR [1, 6, 7, 13, 15]",
+    "raw": {
+      "answer": "**(A) O que os autores mediram/testaram empiricamente neste trabalho:**\n* **Desenho, espécie/amostra (N), variáveis, números exatos e direção dos efeitos:** **NÃO CONSTA NA FONTE**. O artigo de Hannibal e Bishop (2014) é uma revisão narrativa/teórica da literatura, cujo objetivo declarado é revisar a resposta fisiológica ao estresse, demonstrar mecanismos paralelos entre estressores relacionados e não relacionados à dor e defender a triagem e o manejo do estresse na reabilitação da dor [1].\n* **Prova causal vs. associação:** **NÃO CONSTA NA FONTE** qualquer teste empírico próprio ou prova causal conduzida pelos autores neste trabalho [1].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão:**\n* **Termo \"falha alostática\":** **NÃO CONSTA NA FONTE** (o texto menciona apenas a tentativa instintiva do organismo de restaurar a homeostase [2], sem empregar os termos alostase, carga alostática ou falha alostática).\n* **Termo \"exaustão adrenal/pituitária\":** **NÃO CONSTA NA FONTE** com essa redação exata; o texto afirma, com base na literatura revisada, que a reativação crônica da resposta ao estresse exaure o eixo HPA (\"exhausts the HPA axis\") [3], que surtos repetidos exaurem os níveis de cortisol (\"exhaust cortisol levels\") [4, 5] e que há depleção de cortisol [6].\n* **Termo \"reatividade embotada de cortisol ao estresse social agudo\":** **NÃO CONSTA NA FONTE**; a revisão cita apenas redução/embotamento de corticosterona em modelo animal após estresse por contenção repetida e hipocortisolismo após abstinência de morfina [7], além de resposta embotada do cortisol ao despertar (\"blunted cortisol awakening response\") em humanos [8], enquanto cita aumento ou alteração do cortisol diante de estressores laboratoriais e fala em público [9-12].\n* **Mecanismos de resistência ao receptor de glicocorticoide (GR):** A literatura revisada sugere regulação negativa (\"down-regulation\") ou resistência do GR bloqueando a ligação do cortisol, dano ao GR por subprodutos inflamatórios e prejuízo no feedback negativo do CRH [6, 13, 14]. O texto da revisão não explicita se os achados específicos sobre resistência ao GR provêm de ensaios clínicos humanos ou de modelos animais pré-clínicos [6, 13, 14].\n* **Disfunção do eixo HPA e dor crônica (base animal vs. humana):** A revisão combina citações secundárias de **modelos animais pré-clínicos** (em ratos, corticosterona embotada após 2 semanas de contenção repetida e hipocortisolismo após 8 dias de abstinência de morfina [7]; plasticidade sináptica na amígdala e lesões bloqueando a cronificação da dor [15]) e de **estudos observacionais/clínicos em humanos** (48 estudos de fMRI sobre condicionamento do medo [16]; fMRI com cortisol salivar em estresse agudo [17]; dor isquêmica por nocebo revertida por diazepam [11]; estudo com 121 adultos de meia-idade no qual o cortisol embotado ao despertar predisse dor e fadiga no mesmo dia [8]; estudo com 42 pacientes com hérnia de disco lombar associando baixo cortisol ao despertar a intensidade da dor na perna, catastrofização e baixo enfrentamento [8]; e seguimentos longitudinais associando hipocortisolismo a dor musculoesquelética de início recente [18]).\n\n**(C) VEREDITO PADRONIZADO:**\n* **Não consta**\n* **Justificativa:** Os três termos exatos auditados (\"falha alostática\", \"exaustão adrenal/pituitária\" e \"reatividade embotada de cortisol ao estresse social agudo\") não constam explicitamente na fonte, que consiste em uma revisão teórica apoiada em citações secundárias tanto de modelos animais pré-clínicos quanto de estudos humanos para a disfunção do eixo HPA e dor crônica, sem especificar a espécie de origem para os mecanismos de resistência ao GR [1, 6, 7, 13, 15]",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nNa revisão de Hannibal & Bishop (2014), os termos 'falha alostática', 'exaustão adrenal/pituitária' e 'reatividade embotada de cortisol ao estresse social agudo' constam explicitamente na fonte? Além disso, os mecanismos de resistência a GR e disfunção do eixo HPA/dor crônica descritos baseiam-se em estudos clínicos humanos ou em modelos animais pré-clínicos?",
+      "conversation_id": "9807330c-5915-4a19-89a5-4318b26e1c5d",
+      "sources_used": [
+        "75040d8a-6cb7-4025-8f36-01ac8bad22f6"
+      ],
+      "citations": {
+        "1": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "2": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "3": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "4": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "5": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "6": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "7": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "8": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "9": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "10": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "11": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "12": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "13": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "14": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "15": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "16": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "17": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+        "18": "75040d8a-6cb7-4025-8f36-01ac8bad22f6"
+      },
+      "references": [
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 1,
+          "chunk_id": "217e896e-6afe-4cb1-96e2-a23d465c7d29",
+          "cited_text": "The first aim of the current article is to review the physiologic stress response and convey the parallel mechanisms underpinning maladaptive responses to pain and non–pain-related stressors. The second aim is to underscore the role of the physiologic stress response in exacerbation of the pain experience and the development of chronic symptoms. Finally, the overarching goal of this article is to highlight the importance of addressing and managing the fear-based perception of potential stressors as threatening for the effective and long-term treatment of pain. Although life-threatening psychological symptoms may warrant referral, patient education regarding the juxtaposed psychological and physiologic relationship between pain and stress, in addition to coping skills, may be utilized to minimize pain and disability and maximize quality of life."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 2,
+          "chunk_id": "d81d2cb1-91d1-41ba-bc35-ba54920b5e39",
+          "cited_text": "1 , 2 , 7 , 20 However, the perception of environmental stimuli as threatening or frightening varies by individual; therefore, the same fear-based stressor that evokes a stress response in one individual may be innocuous to another. Fear of the worst possible outcome (eg, unemployment, bankruptcy), fear of social embarrassment, fear of pain, or fear of failure activates the amygdala, a portion of the brain's limbic system. 21 The amygdala responds to fear or danger by initiating an immediate sympathetic response, followed shortly thereafter by a neuroendocrine response, in an instinctive attempt to restore homeostasis and promote survival."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 3,
+          "chunk_id": "51c94b5e-e507-42d4-8977-f84d3ad58f89",
+          "cited_text": "20 , 30 – 32 , 58 Whether the stressor is pain or non–pain-related, cortisol secretion is likely to contribute to the consolidation of fear-based emotional memories that are readily recruited by nonthreatening stimuli and conditioned to reactivate the stress response. The Chronic Stress Response: Influences on Pain Chronic reactivation of a sensitized stress response exhausts the HPA axis, and cortisol dysfunction is commonly implicated in idiopathic pain and inflammation. 14 , 16 , 32 , 36 , 41 Chronic stress-induced hypocortisolism has been well documented and linked to pain somatization disorders, such as fibromyalgia, chronic fatigue syndrome, chronic pelvic pain, and temporomandibular disorder."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 4,
+          "chunk_id": "9f9a63e0-ec6c-4e82-afdd-18e896e3cc5e",
+          "cited_text": "15 , 36 , 41 Although the overall evidence suggests an association between hypocortisolism and chronic pain, several studies have reported hypercortisolism in chronic pain conditions, and the temporal aspects of cortisol dysfunction may depend on the magnitude and duration of perceived threat. 13 , 20 , 22 , 25 For example, short-term exaggerated responses to daily stressors may cause repeated short-term surges of cortisol secretion that rapidly exhaust cortisol levels, presenting as recurrent episodes of hypercortisolism followed by hypocortisolism and pain."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 5,
+          "chunk_id": "764e4d12-5e78-4174-adca-cba48b0cd725",
+          "cited_text": "Conclusion Although stressful events may be an inevitable part life, a prolonged or exaggerated response to pain or non–pain-related stressors may intensify sympathetic and neuroendocrine activity, exhaust cortisol, and perpetuate widespread pain and inflammation. Elevated cortisol levels following acute stress may facilitate the consolidation of fear-based emotional memories and condition a sensitized physiologic stress response. Negative appraisals or maladaptive beliefs, a hypervigilant response to stressful stimuli, cognitive inflexibility, and passive or avoidant coping may contribute to prolonged or frequent activations of the HPA axis. Following chronic reactivation of the HPA axis, cortisol dysfunction and inflammation may directly facilitate pain transmission via impaired modulation or repeated nociceptor activation by inflammatory mediators. Secondary effects of widespread inflammation may include autoimmune hypersensitivities, inflammation-induced widespread oxidative or free radical damage, and idiopathic inflammatory tissue degeneration. Serotonin depletion and hippocampal degeneration are likely to compound the effects of inflammation on pain and depression. However, there are a multitude of mechanisms by which inflammation, stress, and pain are related and the underlying processes are likely multidirectional and cyclical in nature. Future study is needed to identify patients most likely to benefit from stress management and those most appropriate for referral. Ultimately, the early identification of stress and the incorporation of stress management education into pain rehabilitation may facilitate effective pain management, prevent the transition to chronic and depressive symptoms, minimize disability, and improve quality of life."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 6,
+          "chunk_id": "792348f9-f383-41da-81e6-03a753d65583",
+          "cited_text": "The overall literature suggests several possible neuroendocrine alterations underlying cortisol dysfunction: depletion of cortisol, insufficient free (unbound) cortisol, impaired cortisol secretion or CRH function, glucocorticoid receptor (GR) resistance or down-regulation, or hypersensitivity of the negative feedback system. 18 , 36 – 39 Therefore, although cortisol depletion following prolonged or excessive secretion may contribute to its dysfunction, there are additional explanations to consider."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 7,
+          "chunk_id": "012592cf-79b5-4320-a882-47531d0e3e1c",
+          "cited_text": "Regardless of the neuroendocrine mechanisms involved, the long-term effect of chronic stress remains the same: cortisol fails to function. In an animal model, blunted corticosterone (equivalent to cortisol in a rat) levels were observed after 2 weeks of repeated restraint stress, and the constant stress of morphine withdrawal produced hypocortisolism after 8 days. 36 In humans, stress-induced inflammation has been implicated in diseases such as osteoporosis, rheumatoid arthritis, myopathy, fibromyalgia, chronic fatigue syndrome, chronic pelvic pain, temporomandibular joint dysfunction, chronic low back pain, sciatica, and more."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 8,
+          "chunk_id": "dbe0f47e-80f5-461b-91a5-e8553b34b9a2",
+          "cited_text": "14 , 15 , 41 Long-term stress has been shown to attenuate the cortisol awakening response and contribute to morning fatigue, pain, and inflammation. 59 , 60 In a study of 121 middle-aged adults, a blunted cortisol awakening response was predictive of pain and fatigue later that day. 41 Similarly, hypocortisolism has been associated with low back pain, and a low cortisol awakening response was associated with leg pain intensity, pain catastrophizing, and low coping scores in 42 patients diagnosed with lumbar disk herniations."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 9,
+          "chunk_id": "eae07b25-167b-4910-8ed1-31da69a2f174",
+          "cited_text": "15 , 17 Exaggerated or recurrent negative cognitions, rumination or worry, magnification, and helplessness are all maladaptive catastrophizing responses to pain or non–pain-related stress that may prolong cortisol secretion. 30 – 33 Similar alterations in cortisol levels have been reported following laboratory-induced stress, self-reported stress, and a catastrophizing response to pain. 20 , 30 , 31 , 34 , 35 Whether the stress-provoking stimulus is pain or non–pain-related, chronic reactivation of the stress response and repeated surges of cortisol result in cortisol dysfunction."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 10,
+          "chunk_id": "c4821727-d6b1-4364-8279-55d8d6400645",
+          "cited_text": "16 Additionally, stress-induced cortisol secretion may facilitate the formation of a fear-based memory conditioned to elicit a sensitized fight-or-flight response to promote survival and avoidance of future threat. 50 However, these effects may be specific to the fear or stress-provoking stimuli. For example, whereas cortisol secretion during a non–pain-related stress response (eg, public speaking) may distract attention from a concurrent painful stimulus, thereby inhibiting pain, cortisol secretion in response to pain (where pain is the stressor) may intensify its experience and condition a fear-based memory of pain."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 11,
+          "chunk_id": "9addba56-b9c2-4014-a15d-a9882640a45f",
+          "cited_text": "24 , 25 , 49 Importantly, cortisol-induced memory formation may be specific to the focus of attention during an acute stress response, and the prefrontal cortex may exacerbate or attenuate amygdala activity and cortisol secretion. 17 , 20 Human studies have demonstrated that cortisol levels rise in anticipation of a stressful event and elevations vary by magnitude of perceived threat. 13 , 20 , 22 A verbally induced nocebo effect (whereby negative expectation enhances the pain experience) was shown to elicit an increase in pain intensity and cortisol secretion during laboratory-induced ischemic pain, and nocebo-induced pain (but not ischemic pain alone) was successfully reversed with diazepam, a common antianxiety medication."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 12,
+          "chunk_id": "8589d7d1-fbe1-468a-98de-4fd333da7f7a",
+          "cited_text": "24 Similarly, attention to a stressor before or during its occurrence is likely to elevate cortisol secretion and condition a sensitized, fear-based stress response. 20 , 58 Magnification, helplessness, and rumination are 3 catastrophizing responses whereby attention to pain as a stressor, in addition to worry and passive coping, prolong the stress response and elevate cortisol secretion. 30 – 33 Similar alterations in cortisol have been demonstrated in studies examining a catastrophizing response to pain, negative cognitive appraisals or pessimistic beliefs about life events, pre-examination stress in medical students, and work overload in hospital employees."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 13,
+          "chunk_id": "3cd6acf8-ea28-40c8-a28c-daa84866659f",
+          "cited_text": "Under normal conditions, cortisol binds to the GR and acts as an anti-inflammatory. 15 , 36 However, prolonged or excessive cortisol secretion may result in a compensatory down-regulation or resistance of the GR that blocks cortisol binding, similar to the mechanism underlying insulin-resistant diabetes. 28 , 36 It also has been suggested that extreme surges in cortisol may increase its affinity for the mineralocorticoid receptor (MR), and when bound to the MR, cortisol has proinflammatory effects."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 14,
+          "chunk_id": "a7d91402-be1a-4427-8daf-5585a22e5094",
+          "cited_text": "26 In either case, elevated inflammatory by-products may damage the GR, thereby compounding cortisol dysfunction. 39 Additionally, impaired binding to the GR may disrupt the negative feedback mechanism by which cortisol normally inhibits the continued release of CRH when its levels are sufficient. 36 Corticotropin-releasing hormone has been reported to activate inflammatory mast cells, stimulate the release of norepinepherine (a proinflammatory sympathetic neurotransmitter) from the locus coeruleus, and up-regulate glutamate and N-methyl-D-aspartate (NMDA) in the amygdala to condition a fear-based stress response."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 15,
+          "chunk_id": "1f1779a4-8f20-44b5-819e-86470dadb6aa",
+          "cited_text": "23 , 35 , 40 , 51 – 54 Animal studies have demonstrated that cortisol promotes dendritic growth and strengthens synaptic connectivity in the amygdala to facilitate the formation of fear-based emotional memories by increasing glutamate levels, up-regulating NMDA receptors, potentiating prolonged calcium uptake, and increasing levels of brain-derived neurotrophic factor (BDNF). 23 , 35 , 40 , 51 , 55 It also has been reported that lesions of the amygdala block the conditioning of a fear-based stress response and inhibit the progression from acute to chronic pain (ie, chronic reactivation of a fear-based memory of pain)."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 16,
+          "chunk_id": "cc5ec779-0b36-4acb-8f12-c4e8efe619cf",
+          "cited_text": "23 , 40 , 56 In a systematic review of 48 human functional magnetic resonance imaging (fMRI) studies examining brain regions involved in fear conditioning, the amygdala was reported to be the most consistently activated across all studies. 54 Although the role of the amygdala in the fear response is widely accepted, the additional brain regions involved are less agreed upon. The hippocampus, cingulate cortex, insula, caudate, and dentate gyrus have all been considered to play a role in the formation of fear-based memories."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 17,
+          "chunk_id": "29167c31-21ec-4efe-9bbe-d895e5d0df12",
+          "cited_text": "22 , 52 – 54 However, some fMRI studies in humans have shown that during an acute stress response, a decrease in amygdala-hippocampal connectivity was associated with elevated salivary cortisol. 53 , 57 While the hippocampus is a key player in the encoding and retrieval of long-term memory under normal conditions, recent studies hypothesized that humans utilize alternative pathways to consolidate emotional fear-based memories during episodes of acute stress. 23 Furthermore, under normal conditions, the hippocampus may tonically inhibit the amygdala and hypothalamus, thereby reducing hyperactivity of the HPA axis."
+        },
+        {
+          "source_id": "75040d8a-6cb7-4025-8f36-01ac8bad22f6",
+          "citation_number": 18,
+          "chunk_id": "b3e46b8e-70b7-467e-a4ee-abbfb198176f",
+          "cited_text": "33 , 61 Furthermore, long-term follow-up investigations have suggested a predictive relationship between hypocortisolism and new-onset musculoskeletal pain. 38 , 41 Acute pain is a stressful stimulus that is likely to elicit cortisol secretion and is commonly associated with hypercortisolism, whereas repeated or magnified cortisol secretion following maladaptive responses to acute pain or a non–pain-related stressor is likely to perpetuate hypocortisolism and chronic, recurrent pain ( Figure ). 14 ,"
+        }
+      ]
+    }
+  },
+  {
+    "ref": "11",
+    "autor": "Esperidião-Antonio et al. (2017)",
+    "uuid": "d45d673f-9a02-47a5-8415-302f39c3148a",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório cita Esperidião-Antonio et al. (2017) na Seção 4.1 para afirmar que o sistema límbico (amígdala, hipocampo, córtex cingulado, hipotálamo) integra a avaliação emocional com respostas autonômicas e endócrinas.",
+    "titulo_manifesto": "Neurobiology of emotions an update (Esperidião-Antonio etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "pergunta": "Na revisão de Esperidião-Antonio et al. (2017), o artigo aborda especificamente vergonha ou emoções autoconscientes, e os circuitos límbicos descritos (amígdala, hipocampo, córtex cingulado, hipotálamo) são fundamentados em estudos com humanos ou incluem modelos animais pré-clínicos sem ressalva de espécie?",
+    "resposta": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n* **Desenho do estudo:** Revisão narrativa e atualização teórica sobre a neurobiologia das emoções (versão atualizada em inglês do artigo de 2008 dos mesmos autores), sem coleta de dados empíricos ou experimentos originais [1, 2].\n* **Espécie/amostra (N), variáveis, números exatos e direção dos efeitos:** NÃO CONSTA NA FONTE (o trabalho não apresenta amostra experimental, variáveis mensuradas ou testes estatísticos próprios; os autores elaboraram apenas duas imagens neuroanatômicas didáticas, Figuras 1 e 2) [1, 3, 4].\n* **Prova causal vs. associação/correlação:** NÃO CONSTA NA FONTE (por se tratar de revisão bibliográfica, não há teste causal nem análise correlacional original) [1].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n* **Vergonha e emoções autoconscientes:** NÃO CONSTA NA FONTE. O artigo discute apenas prazer e recompensa (incluindo punição/aversão) [5, 6], felicidade [7], empatia e compaixão [8], medo [9], raiva [10], reações de luta ou fuga [11] e tristeza/depressão [12]. Embora cite Fontenelle et al. (2015), cujo título menciona emoções morais [13], o texto utiliza essa referência apenas para tratar da falta de consenso sobre os componentes do sistema límbico e de vias do medo [14-18].\n* **Circuitos límbicos (humanos vs. modelos animais sem ressalva de espécie):** Toda a descrição dos circuitos provém de citações secundárias que combinam estudos em humanos (neuroimagem por fMRI e PET, casos clínicos e lesões) com modelos animais pré-clínicos (ratos, gatos, símios e camundongos knockout), frequentemente sem ressalva explícita de espécie ao descrever os mecanismos:\n  * **Hipotálamo:** A Tabela 1 afirma que estimulação e inibição hipotalâmicas afetam comportamento e emoções de \"animais, incluindo *Homo sapiens sapiens*\", descrevendo efeitos de núcleos específicos sem distinguir quais dados são animais ou humanos [19]. Na seção de raiva, cita estudos clássicos em animais sobre agressão predatória e afetiva (referenciando Flynn, 1967, realizado em gatos) [10, 13], mas segue descrevendo projeções do hipotálamo lateral e substância cinzenta periaquedutal sem especificar a espécie [20].\n  * **Amígdala:** Mescla dados humanos (lesões e fMRI/PET em medo, raiva e tristeza) [9, 16, 18, 21, 22] com descrições sem especificação de espécie (Tabela 2, condicionamento pavloviano do medo e estudos com receptores NMDA) [3, 17, 23], além de comparar lesões do lobo temporal em animais/símios com humanos [24], descrever estimulação elétrica amigdalo-hipotalâmica na agressão sem citar a espécie no trecho [25] e citar camundongos knockout para receptores 5-HT1B [26].\n  * **Córtex cingulado:** Apoia-se sobretudo em achados em humanos (Tabela 1 [27]; fMRI/PET em empatia [28], felicidade [29], tristeza/depressão [22, 30] e atenção executiva [31]), mas também o integra a circuitos descritos a partir de modelos comparativos e estudos com símios, como o sistema mesolímbico [32, 33].\n  * **Hipocampo:** A Tabela 1 menciona remoção hipocampal bilateral em humanos, porém descreve a relação com o sistema imune (IL-1a e IL-2) [34] e a participação no \"centro de punição\" e em circuitos de memória [4, 6] sem especificar a espécie.\n\n**(C) VEREDITO PADRONIZADO**\n**`Parcial`** (justificativa: a revisão não aborda vergonha ou emoções autoconscientes, e sua descrição dos circuitos límbicos baseia-se exclusivamente em citações secundárias que mesclam estudos em humanos e modelos animais pré-clínicos, frequentemente sem ressalva explícita de espécie [1, 3, 10, 17, 19, 25]).\n\n🔍 Posso auditar agora um dos artigos empíricos do caderno focados diretamente em vergonha (como o de neuroimagem ou a meta-análise) para verificar se há dados primários em humanos?",
+    "raw": {
+      "answer": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n* **Desenho do estudo:** Revisão narrativa e atualização teórica sobre a neurobiologia das emoções (versão atualizada em inglês do artigo de 2008 dos mesmos autores), sem coleta de dados empíricos ou experimentos originais [1, 2].\n* **Espécie/amostra (N), variáveis, números exatos e direção dos efeitos:** NÃO CONSTA NA FONTE (o trabalho não apresenta amostra experimental, variáveis mensuradas ou testes estatísticos próprios; os autores elaboraram apenas duas imagens neuroanatômicas didáticas, Figuras 1 e 2) [1, 3, 4].\n* **Prova causal vs. associação/correlação:** NÃO CONSTA NA FONTE (por se tratar de revisão bibliográfica, não há teste causal nem análise correlacional original) [1].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n* **Vergonha e emoções autoconscientes:** NÃO CONSTA NA FONTE. O artigo discute apenas prazer e recompensa (incluindo punição/aversão) [5, 6], felicidade [7], empatia e compaixão [8], medo [9], raiva [10], reações de luta ou fuga [11] e tristeza/depressão [12]. Embora cite Fontenelle et al. (2015), cujo título menciona emoções morais [13], o texto utiliza essa referência apenas para tratar da falta de consenso sobre os componentes do sistema límbico e de vias do medo [14-18].\n* **Circuitos límbicos (humanos vs. modelos animais sem ressalva de espécie):** Toda a descrição dos circuitos provém de citações secundárias que combinam estudos em humanos (neuroimagem por fMRI e PET, casos clínicos e lesões) com modelos animais pré-clínicos (ratos, gatos, símios e camundongos knockout), frequentemente sem ressalva explícita de espécie ao descrever os mecanismos:\n  * **Hipotálamo:** A Tabela 1 afirma que estimulação e inibição hipotalâmicas afetam comportamento e emoções de \"animais, incluindo *Homo sapiens sapiens*\", descrevendo efeitos de núcleos específicos sem distinguir quais dados são animais ou humanos [19]. Na seção de raiva, cita estudos clássicos em animais sobre agressão predatória e afetiva (referenciando Flynn, 1967, realizado em gatos) [10, 13], mas segue descrevendo projeções do hipotálamo lateral e substância cinzenta periaquedutal sem especificar a espécie [20].\n  * **Amígdala:** Mescla dados humanos (lesões e fMRI/PET em medo, raiva e tristeza) [9, 16, 18, 21, 22] com descrições sem especificação de espécie (Tabela 2, condicionamento pavloviano do medo e estudos com receptores NMDA) [3, 17, 23], além de comparar lesões do lobo temporal em animais/símios com humanos [24], descrever estimulação elétrica amigdalo-hipotalâmica na agressão sem citar a espécie no trecho [25] e citar camundongos knockout para receptores 5-HT1B [26].\n  * **Córtex cingulado:** Apoia-se sobretudo em achados em humanos (Tabela 1 [27]; fMRI/PET em empatia [28], felicidade [29], tristeza/depressão [22, 30] e atenção executiva [31]), mas também o integra a circuitos descritos a partir de modelos comparativos e estudos com símios, como o sistema mesolímbico [32, 33].\n  * **Hipocampo:** A Tabela 1 menciona remoção hipocampal bilateral em humanos, porém descreve a relação com o sistema imune (IL-1a e IL-2) [34] e a participação no \"centro de punição\" e em circuitos de memória [4, 6] sem especificar a espécie.\n\n**(C) VEREDITO PADRONIZADO**\n**`Parcial`** (justificativa: a revisão não aborda vergonha ou emoções autoconscientes, e sua descrição dos circuitos límbicos baseia-se exclusivamente em citações secundárias que mesclam estudos em humanos e modelos animais pré-clínicos, frequentemente sem ressalva explícita de espécie [1, 3, 10, 17, 19, 25]).\n\n🔍 Posso auditar agora um dos artigos empíricos do caderno focados diretamente em vergonha (como o de neuroimagem ou a meta-análise) para verificar se há dados primários em humanos?",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nNa revisão de Esperidião-Antonio et al. (2017), o artigo aborda especificamente vergonha ou emoções autoconscientes, e os circuitos límbicos descritos (amígdala, hipocampo, córtex cingulado, hipotálamo) são fundamentados em estudos com humanos ou incluem modelos animais pré-clínicos sem ressalva de espécie?",
+      "conversation_id": "e0edfb78-a5a0-4882-9cf7-28c88ecb5521",
+      "sources_used": [
+        "d45d673f-9a02-47a5-8415-302f39c3148a"
+      ],
+      "citations": {
+        "1": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "2": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "3": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "4": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "5": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "6": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "7": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "8": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "9": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "10": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "11": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "12": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "13": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "14": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "15": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "16": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "17": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "18": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "19": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "20": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "21": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "22": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "23": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "24": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "25": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "26": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "27": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "28": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "29": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "30": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "31": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "32": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "33": "d45d673f-9a02-47a5-8415-302f39c3148a",
+        "34": "d45d673f-9a02-47a5-8415-302f39c3148a"
+      },
+      "references": [
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 1,
+          "chunk_id": "03f7aa4c-ea4b-433f-a6be-d023ceab4abf",
+          "cited_text": "ABSTRACT The ‘nature’ of emotions is one of the archaic themes of Western thought, thematized in differ-ent cultural manifestations – such as art, science, philosophy, myths and religion –, since Ancient times. In the last decades, the advances in neurosciences have permitted the construction of hypotheses that explain emotions, especially through the studies involving the limbic system. To present an updated discussion about the neurobiology of processes relating to emotions – focusing (1) on the main neural structures that relate to emotions, (2) the paths and circuits of greater relevance, (3) the implicated neurotransmitters, (4) the connections that possess neurove-getative control and (5) the discussion about the main emotions – is the objective of this pre-sent article."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 2,
+          "chunk_id": "96eed5a3-0e58-4de6-b098-d57443aab9a0",
+          "cited_text": "From a genuine philosophical problem, the rela-tions between the body and mind and between reason and emotion began being investigated in the theoret-ical ambit of other sciences – such as psychology, psy-choanalysis, biology and medicine –, from the second half of the XIX century and the beginning of the XX century. What marks this period is the scientific inter- \u0001This is an updated English version of the paper: Esperidiao-Antonio V. et al. (2008). Neurobiologia das emoç~oes. Rev. Psiquiatr. Clín., 35, 55–65. \u0001 2017 Institute of Psychiatry and Johns Hopkins University"
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 3,
+          "chunk_id": "35035eaf-7890-48e1-8e0a-cec1f4bfcade",
+          "cited_text": "Figure 1. Structures of the limbic system. Neuroanatomical image prepared by the authors. Table 2. Structures related to the emotions and that are not included, originally, to the circuit of Papez. Structures Comments Amygdala It is activated in situations with marked emotional signifi-cance, such as aggressive or sexual meeting; Is also related to emotional learning and the storage of affect-ive memories. In addition, the amygdala is responsible for the formation of the association between stimuli and rewards."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 4,
+          "chunk_id": "028130ec-dc28-4ed0-99e8-0ebb8371c75a",
+          "cited_text": "For the most part, images certainly provoke activa-tion of the visual occipital cortex (occipital and fusi-form gyri), however, the amygdala can also receive a substantial amount of stimuli coming from the tem-poral areas associated to vision, participating in the formation of memories through the hippocampal or the striatum circuits (Fontenelle et al., 2015). Such Figure 2. Is it possible to propose a “neuroanatomy” of deci-sion-making involving the prefrontal cortex – perhaps a neuro-biology of autonomy? Recent investigations have corroborated to this hypothesis. In this context, the use of reason would be initiated medially by the action of the anterior cingulate cortex (executive attention), which has as a function focusing the per-ceptual and cognitive attention, modulating the activity of the corresponding areas. The dorsolateral areas of the prefrontal cortex would be responsible for the comparison of new and old information. The ultimate adjustment – taking into account the objective of teach individuals and the social contexts – would be realized by an area that is not illustrated, the ventro-medial prefrontal cortex. Neuroanatomical image prepared by Rodrigo Siqueira-Batista (UFV and FADIP) and Vanderson Esperidi~ao Antonio (UFV), inspired by Posner and Raichle (1994)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 5,
+          "chunk_id": "6c005cb4-2a84-47d9-8bd9-e20eb655d57b",
+          "cited_text": "Although there is no precise definition of the neural circuit involved in the complex system of emo-tions (Espiridi~ao Antonio et al., 2008; Esperidi~ao Antonio & Majeski-Colombo, 2012), some neuronal pathways can be described, in a didactic fashion, with-out loosing sight of the fact that they are ultimately functionally integrated. These paths will be discussed in the latter context of the different emotions. The neural bases of emotions Pleasure and reward The most ‘primitive’ emotions that are also well studied by neurophysiologists – with the purpose of establishing their relations with cerebral functioning – are the sensations of rewards (pleasure, satisfactions) and punishment (disgust, aversion), each one having been characterized as their own encephalic circuit."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 6,
+          "chunk_id": "eb0f930e-1135-4a6c-99ee-2c1804a7da84",
+          "cited_text": "The ‘center of reward’ is primarily related to the medial prosencephalic bundle – in the lateral and ventromedial nuclei of the hypothalamus –, having connections with the septum, amygdala, some areas of the thalamus and the ganglions of the base (Lent, 2010; Dror, 2001; Pergher et al., 2006). On the other hand, the ‘punishment center’ is described as being located in the central grey area that surrounds Sylvius’ cerebral aqueduct in the midbrain, extending to the periventricular zones of the hypothalamus and thal-amus, being related to the amygdala and the hippo-campus (Dror, 2001) as well as the medial portions of the hypothalamus and the lateral portions of the teg-mental areas of the midbrain (Ballone, 2002)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 7,
+          "chunk_id": "e6add5fb-d4e7-477c-9bda-e0cc87cb7ac9",
+          "cited_text": "Happiness The experiences nuanced by happiness – response to the identification of facial expressions of joy, and with the visualization of pleasant images and/or the induc-tion of memories of happiness, sexual pleasure and successful competitive stimulation – provokes the acti-vation of basal ganglions, including the ventral corpus striatum and the putamen (Bear, Connors, & Paradiso, 2008; Niculescu, Schork, & Salomon, 2010). The recent revision published by Machado Cantilino (Bogert et al., 2016) demonstrated that the postitive emotions – including joy and happiness – relate with the reduction of activity in the right prefrontal cortex and the increase of activity in the left prefrontal"
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 8,
+          "chunk_id": "198e00b9-863a-49de-b312-3edc88c404b8",
+          "cited_text": "Neuroanatomical descriptions of the lesions of the cerebral-pontocerebellar pathways in individuals with pathological laughter and crying suggest that the cere-bellum is a structure involved in the association between the execution of laughter and crying and the cognitive and situacional context in question; in fact, when such structure is injured there in an incomplete transition of information, provoking inadequate behavior in its context (Burgdorf & Panksepp, 2006). Empathy and compassion The investigations directed towards empathy and compassion have produced interesting results, in neu-roscientific terms. The two concepts are similar, but do not completely overlap. In fact, empathy refers to the ‘union or fusion with all beings or objects (consid-ered animated)’ (Parvizi, Anderson, Martin, Damasio, & Damasio, 2001); in a distinct manner, it is also con-ceived as ‘an action of unconditional welcoming’, with-out judgment (Abbagnano, 2012)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 9,
+          "chunk_id": "2867d100-78d6-4314-a805-20fd13e532aa",
+          "cited_text": "Another important research frontier refers to the neuroendocrine aspects, highlighting that there appears to be a correlation between empathy and the action of certain hormones, such as oxytocin and vasopressin (Wang, Wang, Hu, & Li, 2014). Fear The sensations of fear and anger are related to the existing significant relations between the amygdala and the hypothalamus (Uzefovsky et al., 2015). The amygdala is responsible for the detections, generation and maintenance of the emotions related to fear, as well as those related to the recognition of fearful facial expressions and the coordination of the appro-priate responses to threat and danger (Bear et al., 2008; Mobbs, Hagan, Dalgleish, Silston, & Pr\u0002evost, 2015; De Gelder, Snyder, Greve, Gerard, & Hadjikhani, 2004). An injury of the amygdala in humans produces a reduction in the emotionality and the capacity of recognizing fear. On the other hand, the stimulation of the amygdala can lead to a state of vigilance or of increased attention, anxiety and fear (Ballone, 2002; H€oistad & Barbas, 2008; Lee, Milton, & Everitt, 2006)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 10,
+          "chunk_id": "723d392e-171b-4b26-bed7-9b3102f3e7b5",
+          "cited_text": "Anger Anger is basically manifested by aggressive behaviors, almost always intense, which depend on the involve-ment of diverse structures and organic systems in order to be expressed (Lara & Akiskal, 2006). Furthermore, this behavior also allows for variations according to the stimulus thats evokes it. One of the first structures associated to anger was the hypothalamus, due to studies realized in the 1920s, in which was the description of manifestations of anger in unsuitable situations, after total removal of the telencephalon. However, this same behavior was not observed when the injury extended to the posterior half of the hypothalamus, leading to the conclusion that the posterior hypothalamus would be involved in the expression of anger and aggressive-ness, while the telencephalon would mediate inhibi-tory effects on this behavior (Ballone, 2002). Generally, two behaviors, classically studied in ani-mals, can be describes: a predatory aggression, that has an objective the obtaining of food, and affective aggression, whose purpose is exhibition to other sur-rounding animals or females. During the 1960s, John Flynn identifies that these aggressive behaviors were provoked by the stimulation of specific areas of the hypothalamus, located respectively on the medial and lateral hypothalamus (Beyer, M€unte, G€ottlich, & Kr€amer, 2014)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 11,
+          "chunk_id": "ea5e9a10-f74c-449a-99fe-05eb0e429c0b",
+          "cited_text": "Anger appears to be mainly modulated by the accumbens nucleus and through the dopaminergic and glutamatergic systems, once dopaminergic antidepres-sants and psychostimulants are potentialize fear and the antipsychotics and mood stabilizers can have depressant effects on anger (Jacobs et al., 2012). Fight or flight reactions The hypothalamic projections to the regions of the brainstem – highlighting the nucleus tractus solitarius – are possibly responsible for the direct connections between the hypothalamus and the autonomic nervous system (ANS). In addition to the output pathways, the vagus nerve (CN X), one of the main elements of the ANS (parasympathetic portion), represent an important afferent component, activating superior cerebral areas: its input projections ascend to the forebrain through the parabraquial nucleus and the ceruleus locus, con-necting directly to all of the levels of the forebrain (hypothalamus, amygdala and thalamic regions that control the insula and the orbitofrontal and prefrontal cortex) (Majeski-Colombo, Viana, Pinto, Esperidi~ao-Antônio, & Siqueira-Batista, 2006; Porges, 2003). In this way, the vagus nerve is highlighted in its participa-tion in the integrated response (cognition-emotion), because, besides stimulating the encephalic areas, it produces direct physiological organic reactions (the vagal inputs will determine specific responses, inhibi-tory or excitatory, in various tissues and bodily systems) and also indirect, through the parallel stimulation of other nerves that originate from the next vagal center of the central nervous system."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 12,
+          "chunk_id": "ff402a25-27b5-4f91-bb51-6d7d2cd02c42",
+          "cited_text": "Sadness Sadness and depression can be seen as ‘poles’ of a same process – the first is considered ‘physiological’, and the second, ‘pathological’ – therefore being related to in neurophysiological terms (Bondarenko, Guimar~aes, Braga, & Nalivaiko, 2016; Gelenberg, 2010). The description of the correlation between emotional dysfunctions and damage to the neurocog-nitive functions are more and more frequent. As a matter of fact, depression associates to deficits in stra-tegic areas of the brain, including the limbic regions."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 13,
+          "chunk_id": "6416c87d-af9e-404a-bba3-644a034532ad",
+          "cited_text": "Fitzgerald, D.A., Angstadt, M., Jelsone, L.M., Nathan, P.J., & Phan, K.L. (2006). Beyond threat: amygdala reactivity across multiple expressions of facial affect. Neuroimage, 30, 1441–1448. doi: 10.1016/j.neuroimage.2005.11.003 Flynn, J.P. (1967). The neural basis of aggression in cats. In: Glass D.C.. Neurophysiology and emotion. New York: Rockefeller University Press. Fontenelle, L.F., de Oliveira-Souza, R., & Moll, J. (2015). The rise of moral emotions in neuropsychiatry. Dialogues in Clinical Neuroscience, 17, 411–420."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 14,
+          "chunk_id": "d0ffa1f5-fc64-4beb-aa90-cb6f04c875c7",
+          "cited_text": "related – although not pertinent – to the LS) (Cannon, 1927; Dror, 2001). In a similar manner, the group of anterior nuclei of the thalamus is not con-firmed as a substantive element in the neurobiology of emotions. In point of fact, there still does not exist a perfect accord on the components of the LS. Although the denomination ‘limbic system’ is still used to designate components involved in the cerebral circuits of emotions, this categorization has been receiving critiques in many degrees. For example, the inclusion of diverse anatomical structures in its design, without clear agreement between authors; in fact, the majority of the investigators include, in the LS, the cingulate gyrus, the parahippocampal gyrus, the amygdala, the hypothalamus and the area of the septum. Other structures such as the cerebellum, thal-amus, prefrontal area and hippocampus are not always said to be pertinent to the LS, although these elements possess direct relations to the emotional processes and the autonomic responses (Guyton & Hall, 2011; Machado, 2013; Papez, 1937; Pergher, Grassi-Oliveira, De \u0002Avila, & Stein, 2006). This fact indicates that there is no criteria broadly accepted to decide upon the constitution of the LS (Fontenelle, de Oliveira-Souza, & Moll, 2015). Furthermore, the idea itself of a single system of emotions has been placed in check ever since the identification of different circuits and areas of the CNS that correlate to the disparate states called emotions. Thus, in the present manu-script, the structures consensually recognized by the different authors, as well as those that directly relate to emotions with be included in this discussion about the LS."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 15,
+          "chunk_id": "57ac01d2-614b-4f93-9cd6-1e40dc98940d",
+          "cited_text": "Since the initial descriptions of the LS, realized by Papez, it is believed that the hypothalamus plays a crucial role between the subcortical structures involved in the processing of emotions. Currently, it is recognized that the projections of the amygdala to the cortex contribute to the recognition of experienc-ing fear and other cognitive aspects of the emotional process (Fontenelle et al., 2015). The amygdala is a structure that acts preforms as an essential link between the areas of the cerebral cor-tex, receiving information from all of the sensorial systems. These, in turn, project in a specific form to the amygdaloid nuclei permitting the integration of"
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 16,
+          "chunk_id": "33a0d583-4e7f-4136-8547-a9bcbf30578a",
+          "cited_text": "Sensory inputs to the amygdala are received by the lateral nucleus. The auditive inputs come form the auditive thalamus and the auditive cortex and arrive to the lateral nucleus of the amygdala, stimulating it in the processes of conditioned fear (as described below). This fact is confirmed by functional magnetic resonance studies (fMRI) on humans, in which, dur-ing conditioning, activity in the amygdala and corre-lating activity in the thalamus were observed (Fontenelle et al., 2015; Williams et al., 2006). In add-ition to the auditive cortex and thalamus, ventral areas of the hypothalamus project to the basolateral and basomedial nuclei of the amygdala, and in case of injury to these areas, there is interference in the gen-eration of the conditioning. The central nucleus of the amygdala is responsible for the interface of the motor system, consequentially, injuries to this nucleus reveal alterations in the expression of responses to condi-tioned fear (Fontenelle et al., 2015)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 17,
+          "chunk_id": "15956e81-33e4-4a78-bebe-4184ae9a9b46",
+          "cited_text": "The role of the amygdala in the triggering of fear was better studied in the 1970s and thee 1980s, when the technique of pavlovian fear conditioning was described. This technique consisted of offering and emotionally neutral stimulus, such as the emission of an audible pitch (conditioned stimulus), and associat-ing it to an aversive stimulus, such an electric shock (unconditioned stimulus). After the repeated applica-tion of theses associated stimuli, it was noted that the conditioned stimulus was able to provoke responses typically observed in the presence of danger, such as defense behavior (flight or fight response), activation of the autonomic nervous system (alterations in blood flow and cardiac frequency), neuroendocrine responses (release of pituitary and adrenal hormones), among others (Fontenelle et al., 2015). Situations such as the exposure to loud and subtle sounds, great heights and large visual stimuli that are not identified – that emerge suddenly from the superior part of the field of vision –, produce the so called unconditioned fear, present in many animals. In the human species,"
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 18,
+          "chunk_id": "ccf9fca4-55d9-4ba7-8111-de9483656559",
+          "cited_text": "the unconditioned fear can be produced, for example, by darkness. The conditioned fear, or learned fear, is caused by the majority of stimuli, that become ‘warnings’ that a situation is threatening and can hap-pen again (Gazzaniga et al., 2013). After this discov-ery, it was possible to associate these behaviors to the amygdala, once the injuries in this structure interfered in the acquisition and the expression of the conditions fear (Fontenelle et al., 2015). The investigation of the amygdala through imaging exams, such as positron emission tomography (PET) and fMRI, allowed concluding the this structure is activated even when the analyzed individual is not directly submitted to a situation that provokes fear. In addition, it was observed that the amygdala is not activated only processes that involve the sensation of fear, but also during more positive situations, such as during the recognition of happy facial expressions, leading to the conclusions that the amygdala is involved in the response to importante emotional stimuli, regardless of its pleasant or unpleasant con-text (Bear et al., 2008). It should also be highlighted that the amygdala is related to the ability to ‘read’ ocular movements expressed in facial mimics, during significant emotional manifestations (Gonz\u0002alez-Vill\u0003a et al., 2016; Dejean et al., 2015)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 19,
+          "chunk_id": "aca077a5-bb46-47cf-b784-cc08d9a8eb85",
+          "cited_text": "Parahippocampal gyrus It is related to memory storage; Injurious processes located there produce isolated retrograde amnesia, with preservation of the capacity to store new explicit memories (Gazzaniga et al., 2013). Hypothalamus This structure, for Papez, would constitute the central segment of the limbic system, relating to the vari-ous encephalic areas. Both hypothalamic stimula-tion and inhibition often have profound effects on the behavior and emotions of animals, including Homo sapiens sapiens. Stimulation of the lateral hypothalamus induces thirst, hunger and increases the general level of activity of the animal, some-times leading to fury and/or fighting. The stimula-tion of the ventromedial nucleus causes a contrary situation, that is, a sensation of satiety, reduction of food intake and tranquility (Pergher et al., 2006). The stimulation of periventricular nuclei usually causes fear and punishment reactions. The sex drive can be stimulated mainly in the anterior and posterior portions of the hypothalamus."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 20,
+          "chunk_id": "d5fdf3df-8716-4809-9ed8-93528d17c41b",
+          "cited_text": "The typical behavior of predatory aggression can be verified after stimulating the lateral hypothalamus, which possesses many outputs in the ventral tegmen-tal area through medial prosencephalic bundle. On the other hand, the section of this neuronal bundle does not totally eliminate such behavior, indicating a possibility that the hypothalamus is not the only structure associated to the generation of this behavioral pattern. Affective aggression, in turn, is provoked by stimulus from the periaquedutal gray matter by the lateral hypothalamus through the dorsal longitudinal fascicle (Ballone, 2002)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 21,
+          "chunk_id": "7290f16e-2410-4389-8df7-4c428f2635b6",
+          "cited_text": "A study was carried out with the objective of identi-fying the cerebral areas involved in the processing of anger, utilizing Fmri (Zhao, Sun, Chen, & Yang, 2016). The stimulus received by the participants were furious or neutral voices, simultaneously, and they would choose which one to listen to. The results of the studies showed that the right amygdala and the bilateral super-ior temporal grooves responded to the recognition of anger, regardless of when the voice that denoted anger was chosen or not; therefore, the orbitofrontal cortex and the cuneus (in the medial occipital cortex) showed greatest activation when the furious voice was chosen rather than when it was discarded, indicating possible association of these areas with neural processing of the recognition of fear (Zhao et al., 2016). In addition to this study, there are description of the association of the injuries of the orbitofrontal cortex – especially in the context of the influence of emotion in the process of decision making (Lara & Akiskal, 2006) – to inappro-priate behaviors such as impulsiveness, anger, little expression of happiness and characteristics of double personality disorder (Sander et al., 2005). Furthermore, in another investigation utilizing imaging exams (fMRI), bilateral activation of the amygdala was dem-onstrated during visualization of scared faces, while the observation of the figures that denoted infuriated facial expression provokes stimulation of only the right amygdala. Such fact, besides agreeing with the study described previously (Zhao et al., 2016), makes it pos-sible to reinforce that the amygdala is associated to the perception of threatening facial expressions and that its connection to the other cortical and subcortical struc-tures permit a response to this threat (Berlin, Rolls, & Iversen, 2005; Fitzgerald, Angstadt, Jelsone, Nathan, & Phan, 2006; Suslow et al., 2006)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 22,
+          "chunk_id": "6cd40396-e81f-4af5-8ef6-5c3281b833e4",
+          "cited_text": "Different investigations demonstrated that the real-ization of activities that evoke this sentiment are related to the activation of the central areas, such as the inferior and medial occipital gyri, the fusiform gyrus, the lingual gyrus, the postero-medial and superior gyri and the dorsal amygdala, also highlight-ing the participation of the dorsomedial prefrontal cortex (Barrett & Janata, 2016), which was reinforced in recent studies utilizing musical evocation (Niculescu et al., 2010). Furthermore, in normal indi-viduals it was observed, through positron emission tomography (PET) that the induction of sadness related to: 1) the activation of the limbic regions – subgenual portion of the cingulate gyrus and the anterior insula –; 2) cortical deactivation – right pre-frontal cortex and inferior parietal cortex –; and 3) reduction of glucose metabolism in the prefrontal cor-tex (Goldin et al., 2005). In the same manner, import-ant activation of the subcallosum cingulate cortex (especially in the anterior subgenual/ventral cingulate region) was identified after induction of sadness in the studied individuals; however, in patients with clin-ical depression, hypometabolism or hypofusion was noted in the subcallosum cingulate cortex (Bear et al., 2008)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 23,
+          "chunk_id": "b93b1441-c1d3-4d30-9c05-d0e4023cde9c",
+          "cited_text": "In order to learn the conditions fear, the pathways that transmit information from the stimulus converge at the lateral nucleus of the amygdala, from the the information goes to the central nucleus. This, in turn, establishes a connections with the hypothalamus and the periaquedutal gray matter of the cephalic trunk, evoking, at last, somatic motor responses (LeDoux, 2003; Ballone, 2002). The participation, in this pro-cess, of the basolateral nucli of the amygdala could be confirmed from the observation, in investigational studies of the NMDA receptors of the brain – recep-tors associated to the acquisition, reconsolidation and extinction of memories. It was verified that the amyg-daloid nuclei were the primary location for the actions of drugs that act upon the NMDA receptors, in other words, potentiating (agonist drugs) or extinguishing (antagonist drugs) the memory associated to the con-ditioned fear (H€oistad & Barbas, 2008)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 24,
+          "chunk_id": "4bd41856-daa8-434f-83a3-42d71580f45f",
+          "cited_text": "In addition to the important role of the amygdala in generating fear, this process can also appear to be dependent on the serotonergic, noradrenergic and central GABAnergic system, to the extent that it is known that the mechanism of action of the anti-depressant and anxiolytic pharmaceuticals are depend-ent on the interferences of the habitual conduction of these pathways, when altering the concentration in its receptors (Jacobs, Renken, Aleman, & Cornelissen, 2012). The role of the temporal lobe in the neurobiology of fear should also be highlighted. injuries in this location produce alteration in social and emotional behavior of animals, such as the acquisition of a docile posture by wild and ferocious animals, lost of fear, extreme curiosity, quick forgetfulness, the ten-dency to place everything in mouth and extremely intense sexual impulse (Kluver-Busy syndrome). Although similar disturbances are rare in human being, the affected people react in a similar manner to the simians – condition characterizes by apathy, lethargy and emotional insensibility (Pergher et al., 2006)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 25,
+          "chunk_id": "0b83d9a7-a31d-4949-86b0-537ebe740894",
+          "cited_text": "Fear, such as anger, is and emotion related to the functions of the amygdala, in result of connections to the hypothalamus and other structures (Flynn, 1967). The electric stimulation of the basolateral nucli of the amygdala activate the hypothalamus and the nuclei of the encephalic trunk through the ventral amygdalofu-gal pathway, producing the typical behavior of affect-ive aggression. On the other hand, the stimulation of the corticomedial nuclei provoked inhibitory outputs to the hypothalamus through the temrinal striatum, reducing predatory aggression (Ballone, 2002)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 26,
+          "chunk_id": "b2099049-cc83-48d8-a615-62577a0f93f4",
+          "cited_text": "In addition to the structural components, there are studies that involve the participation of neurotransmitter in the modulation of anger and aggression. Serotonin is one of the neurotransmitters involved in this regulation, which can easily suggest, once the location of the serotonergic neurons on the encephalic trunk’s raphe, the medial prosencephalic bundle, the hypothalamus and in other associated lim-bic structures (Jacobs et al., 2012). This association can be reinforced by studies realized with knockout mice for the 5-HT1B receptors. These specific recep-tors are localized on the nuclei of the rafe, the amyg-dala, the periaquedutal grey matter and the ganglions of the base (Ballone, 2002)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 27,
+          "chunk_id": "110d71b5-80aa-4773-8372-392c991da163",
+          "cited_text": "Berridge, 2004). Figure 1 and Table 1 present the components of the LS, as proposed by Papez. Table 2 exposes additional structures that integrate with the system of emotions (Espiridi~ao Antonio et al., 2008; Esperidi~ao Antonio & Majeski-Colombo, 2012). Table 1. Structures that compose the circuit of Papez. Structures Comments Cingulate gyrus It is related to depression, anxiety, and aggression; in humans, mental retardation is observed in cases of injury to this structure. It assists in determining the contents of memory, with a significant increase in their activity when people lie (Guyton & Hall, 2011)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 28,
+          "chunk_id": "02f46116-c153-46ac-8aa1-3ab1a5d54603",
+          "cited_text": "corroborates to the hypothesis of the existence of an ideomotor component in empathy (Meyza, Bartal, Monfils, Panksepp, & Knapska, 2016). In this sense, Enzy et al. (Enzi, Amirie, & Br€une, 2016) (Sampaio, Camino, & Roazzi, 2009) highlight that empathy is associated to the activity in a complex neural network, including the anterior insula, the anterior and middle cingulate cortex and the lateral prefrontal cortex. The role of the prefrontal cortex appears to be fundamen-tal, consequentially deserving attention from research-ers – especially the ventrolateral prefrontal cortex and the dorsolateral prefrontal cortex (Sampaio et al., 2009; Enzi et al., 2016) –, highlighting that the trans-cranial stimulation of continued current of the latter can ‘modulate’ empathy (Ferrari, 2014)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 29,
+          "chunk_id": "7bd9d6bb-662a-404b-8854-754f982d1c4c",
+          "cited_text": "regions, as well as the association with the increment of activities in the regions of the cingulate gyrus, inferior and middle temporal gyrus, amygdala and ventral striatum (Bogert et al., 2016). Furthermore, it is important to remember that the basal ganglions receive vast innervation from the dopaminergic neu-rons of the mesolimbic system – intimately related to the generation of pleasure – and the dopaminergic system of the ventral striatum (Machado & Cantilino, in press; Suardi, Sotgiu, Costa, Cauda, & Rusconi, 2016). Dopamine acts independently – utilizing opioid and GABAergic receptors on the ventral striatum, the amygdala and on the orbitofrontal cortex – fact related to the affective sates (such as sensorial pleas-ure), while other neuropeptides are involved in the in the generation of the sensation of satisfaction through the homeostatic mechanisms (Li et al., 2016)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 30,
+          "chunk_id": "ea6cd0a2-290b-47be-998a-2e6475f1e68d",
+          "cited_text": "With the objective of evaluating the neurochemical systems involved in the emotional processes, Zubieta et al. (Machado-Vieira, Bressan, Frey, & Soares, 2005) realized a study on humans, observing that, through the stimulation and maintenance of a saddened state and deactivation of the neurotransmitters of the anter-ior rostral cingulate gyrus, the ventral pallidum, the amygdala and the inferior temporal cortex was devel-oped (Machado-Vieira et al., 2005). There is a correl-ation between the increase of the rate of negative feelings and a reduction of the rate of positive feel-ings, confirming the role of mu-opioid receptors in the regulation of the affective human experiences."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 31,
+          "chunk_id": "ea9b460b-094f-4130-9d43-ea5d50b34c51",
+          "cited_text": "Studies show that the executive processes are medi-ated by the frontal lobe, particularly the anterior cin-gulate cortex (ACC) and the prefrontal cortex (PFC). According to these investigation, the medial PFC is involved in associating the cognitive aspect to the emotional one, being responsible for the evaluation and/or cognitive interruption of emotions (Bear et al., 2008; Gamond & Cattaneo, 2016; Morawetz, Bode, Baudewig, & Heekeren, 2016). More recently, it was described that the ACC and the dorsolateral prefrontal cortex (DLPFC) hold the neural bases of the performance of concurrent tasks of central execution. The results show that the cogni-tive processes are modulated by the ACC of the same hemisphere. The ACC is probably positioned in a way that connects information within the brain; this way, it includes reciprocal connections that are important to the motor system and the emotional system. The DLPFC participates in the executive sit-uations, such as coordination of concurrent cognitive processes and selective attention to information of relevant tasks. It is postulated that general human intelligence is a result of a functional integration between the alert system based on the ACC and the executive system based on the DLPFC (Kondo, Osaka, & Osaka, 2004)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 32,
+          "chunk_id": "7355c551-4647-4204-af57-11b68fadf62f",
+          "cited_text": "Substantive advance for the comprehension of the neurobiological phenomenons related to emotion was reached by Joseph Papez, American anatomists that shifted the gaze of an emotional centers perspective, substituting it for a conception of systems. In fact, ini-tially it was believed that the limbic lobe described by Broca would be related to smell, but Papez demon-strated that its different portions were united and coordinated within itself, forming a circuit, which included the cingulate cortex, the hippocampus and the anterior nuclei of the thalamus (Cannon, 1927)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 33,
+          "chunk_id": "b312c9f9-1513-4314-ad01-fba76ddb59bb",
+          "cited_text": "Later studies on simians demonstrated participation of the medial proencephalic bundle on the appetitive stimuli, being able to characterize a certain expect-ation of pleasure. This bundle and its integrated regions (ventral tegmental area, hypothalamus, accum-bens nucleus, anterior cingulate cortex and prefrontal cortex) compose the circuit called mesolimbic system. Dopamine appears to be fundamental in mediating the rewards’ effects. Dopaminergic neurons project from the ventral tegmental area of the midbrain to many areas of the encephalon through the medial prosencephalic bundle. Furthermore, drugs that cause chemical dependency increase the effectiveness of dopamine and provoke its release in the accumbens nucleus, demonstrating the role of this neurotransmit-ter in the mechanisms of reward and/or pleasure (Ballone, 2002). However, the investigations carried out until now continue obtaining ambiguous results, especially in the ambit of pharmacological studies – which indicate that the dopamine’s agonists increase the auto-stimulation rate, while the antagonists decrease this rate – and the lesion studies, that show that the section of the medial prosencephalic bundle, por example, does not provoke significant reduction of the auto-stimulation, as expected (Ballone, 2002)."
+        },
+        {
+          "source_id": "d45d673f-9a02-47a5-8415-302f39c3148a",
+          "citation_number": 34,
+          "chunk_id": "28c18fe4-cbd7-47f0-9f51-e74e42d027fa",
+          "cited_text": "Thalamus The functions are mainly related to sensitivity, motor, emotional behavior and activation of the cerebral cortex (Papez, 1937). Hippocampus The hippocampus has important functions related to behavior and memory (Guyton & Hall, 2011). People undergoing bilateral hippocampal removal can access learned memory but can not learn any new information. This area is also integrated with decision making, because when the hippocampus interprets a neuronal signal as important, it is prob-ably stored in memory (Pergher et al., 2006). Recently the relationship between the hippocampus and the immune system has been demonstrated, identifying that its integrity is fundamental for the normality of the immune response, as well as the interaction of memory with the levels of interleukin 1 alpha (IL-1a) and IL-2. The hippocampus is not currently considered a crucial part of the neurobio-logical systems of emotions."
+        }
+      ]
+    }
+  },
+  {
+    "ref": "13",
+    "autor": "Salimetrics (2011)",
+    "uuid": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório cita Salimetrics (2011) nas Seções 0, 4.2, 5.1 e 6.4 para declínio de DHEA, alopregnanolona e BDNF no estresse crônico, atrito telomérico via redução de telomerase, preservação da telomerase pelo exercício físico, menor duração do sono, menor velocidade da marcha (gait speed) e falha alostática.",
+    "titulo_manifesto": "SBB - Stress, the HPA Axis and Aging – Salimetrics",
+    "pergunta": "No boletim da Salimetrics (2011), todas essas variáveis (alopregnanolona, BDNF, telomerase/telômeros, preservação pelo exercício físico, menor duração do sono, velocidade da marcha e falha alostática) constam efetivamente na fonte? Distinga o que é citação secundária de estudos em humanos versus modelos animais ou termos ausentes.",
+    "resposta": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n\n* **Natureza do documento:** O boletim da Salimetrics (fevereiro de 2011) é uma publicação secundária (*Biobehavioral Research Bulletin*) que não apresenta coleta de dados, experimentos ou testes estatísticos próprios realizados pelos autores do boletim [1, 2].\n* **Ausência de prova causal:** Como o texto apenas resume uma revisão teórica e três artigos externos, não há nenhuma demonstração experimental de causalidade conduzida nesta fonte [3-7].\n* **Variáveis auditadas nos autores do boletim:** Nenhuma das variáveis listadas (alopregnanolona, BDNF, telomerase/telômeros, preservação pelo exercício físico, menor duração do sono, velocidade da marcha ou falha alostática) foi medida ou testada empiricamente pela Salimetrics neste documento [1, 2].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n\n* **Estudos em humanos (resumos de pesquisas empíricas citadas):**\n  * **Velocidade da marcha e menor duração do sono:** Citadas no resumo do estudo observacional *Whitehall II* (Kumari et al., 2010; amostra humana `n = 2802`, idade média de 60,9 anos), no qual amostras salivares de cortisol (6 pontos ao dia), autoavaliação de estresse e velocidade da marcha (*walking/gait speed*) foram analisadas por análise de classes latentes [6]. A curva elevada de cortisol apresentou **associação** (sem prova causal) com idade mais avançada, sexo masculino, tabagismo, estresse no dia da coleta, velocidade da marcha mais lenta (*slower walking speed*) e menor duração do sono (*shorter sleep duration*) [6].\n  * **DHEA-S e envelhecimento cardiovascular (contexto relacionado):** Citado no resumo do estudo observacional longitudinal *CHS-All Stars* (Sanders et al., 2010; coorte de 5.888 homens e mulheres com 65 anos ou mais, com amostras sanguíneas de 989 participantes em 1996/97 e 2005/06), mostrando **associação** entre doença cardiovascular e maior variação nos níveis plasmáticos de DHEA-S [7].\n* **Revisão teórica sem especificação de espécie (humanos vs. modelos animais):**\n  * **Alopregnanolona:** Citada apenas como revisão secundária de Wolkowitz et al. (2010), afirmando que níveis dos neuroesteroides protetores DHEA e alopregnanolona (*allopregnenolone*) estão reduzidos na depressão e no envelhecimento, sem especificar se os dados provêm de humanos ou modelos animais [8].\n  * **BDNF:** Citado apenas na revisão de Wolkowitz et al. (2010), indicando que estresse prolongado e níveis elevados de cortisol podem reduzir (*down-regulate*) os níveis de BDNF, sem especificar se a evidência citada é de humanos ou modelos animais [8].\n  * **Telomerase e telômeros:** Citados apenas na revisão de Wolkowitz et al. (2010), descrevendo que atividade reduzida de telomerase e encurtamento de telômeros podem relacionar-se a alterações de cortisol, estresse oxidativo, citocinas inflamatórias e fatores ambientais (maus-tratos na infância, status socioeconômico e exercício físico), sem especificar modelos animais [9].\n  * **Preservação pelo exercício físico:** O termo *physical exercise* consta apenas na lista de fatores ambientais possivelmente relacionados a alterações de telomerase e telômeros na revisão de Wolkowitz et al. (2010) [9]; a afirmação específica de \"preservação pelo exercício físico\" **NÃO CONSTA NA FONTE**.\n* **Termos ou distinções ausentes na fonte:**\n  * **Falha alostática:** **NÃO CONSTA NA FONTE**. O texto cita secundariamente apenas o conceito de **carga alostática** (*allostatic load*, definida como a carga fisiológica cumulativa da adaptação às demandas da vida) e a **desregulação de sistemas fisiológicos** em resposta a condições sociais adversas (Martin, Grandt & Woods, 2009) [5].\n  * **Modelos animais:** **NÃO CONSTA NA FONTE** nenhuma menção ou distinção explícita envolvendo estudos em modelos animais.\n\n**(C) VEREDITO PADRONIZADO**\n\n**`Parcial`** — A maior parte das variáveis auditadas consta no boletim apenas como citação secundária de estudos em humanos ou de uma revisão teórica sem especificação de espécie, enquanto o termo \"falha alostática\", a noção explícita de \"preservação\" pelo exercício físico e qualquer referência a modelos animais não constam na fonte [5, 6, 8, 9].",
+    "raw": {
+      "answer": "**(A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho**\n\n* **Natureza do documento:** O boletim da Salimetrics (fevereiro de 2011) é uma publicação secundária (*Biobehavioral Research Bulletin*) que não apresenta coleta de dados, experimentos ou testes estatísticos próprios realizados pelos autores do boletim [1, 2].\n* **Ausência de prova causal:** Como o texto apenas resume uma revisão teórica e três artigos externos, não há nenhuma demonstração experimental de causalidade conduzida nesta fonte [3-7].\n* **Variáveis auditadas nos autores do boletim:** Nenhuma das variáveis listadas (alopregnanolona, BDNF, telomerase/telômeros, preservação pelo exercício físico, menor duração do sono, velocidade da marcha ou falha alostática) foi medida ou testada empiricamente pela Salimetrics neste documento [1, 2].\n\n**(B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão**\n\n* **Estudos em humanos (resumos de pesquisas empíricas citadas):**\n  * **Velocidade da marcha e menor duração do sono:** Citadas no resumo do estudo observacional *Whitehall II* (Kumari et al., 2010; amostra humana `n = 2802`, idade média de 60,9 anos), no qual amostras salivares de cortisol (6 pontos ao dia), autoavaliação de estresse e velocidade da marcha (*walking/gait speed*) foram analisadas por análise de classes latentes [6]. A curva elevada de cortisol apresentou **associação** (sem prova causal) com idade mais avançada, sexo masculino, tabagismo, estresse no dia da coleta, velocidade da marcha mais lenta (*slower walking speed*) e menor duração do sono (*shorter sleep duration*) [6].\n  * **DHEA-S e envelhecimento cardiovascular (contexto relacionado):** Citado no resumo do estudo observacional longitudinal *CHS-All Stars* (Sanders et al., 2010; coorte de 5.888 homens e mulheres com 65 anos ou mais, com amostras sanguíneas de 989 participantes em 1996/97 e 2005/06), mostrando **associação** entre doença cardiovascular e maior variação nos níveis plasmáticos de DHEA-S [7].\n* **Revisão teórica sem especificação de espécie (humanos vs. modelos animais):**\n  * **Alopregnanolona:** Citada apenas como revisão secundária de Wolkowitz et al. (2010), afirmando que níveis dos neuroesteroides protetores DHEA e alopregnanolona (*allopregnenolone*) estão reduzidos na depressão e no envelhecimento, sem especificar se os dados provêm de humanos ou modelos animais [8].\n  * **BDNF:** Citado apenas na revisão de Wolkowitz et al. (2010), indicando que estresse prolongado e níveis elevados de cortisol podem reduzir (*down-regulate*) os níveis de BDNF, sem especificar se a evidência citada é de humanos ou modelos animais [8].\n  * **Telomerase e telômeros:** Citados apenas na revisão de Wolkowitz et al. (2010), descrevendo que atividade reduzida de telomerase e encurtamento de telômeros podem relacionar-se a alterações de cortisol, estresse oxidativo, citocinas inflamatórias e fatores ambientais (maus-tratos na infância, status socioeconômico e exercício físico), sem especificar modelos animais [9].\n  * **Preservação pelo exercício físico:** O termo *physical exercise* consta apenas na lista de fatores ambientais possivelmente relacionados a alterações de telomerase e telômeros na revisão de Wolkowitz et al. (2010) [9]; a afirmação específica de \"preservação pelo exercício físico\" **NÃO CONSTA NA FONTE**.\n* **Termos ou distinções ausentes na fonte:**\n  * **Falha alostática:** **NÃO CONSTA NA FONTE**. O texto cita secundariamente apenas o conceito de **carga alostática** (*allostatic load*, definida como a carga fisiológica cumulativa da adaptação às demandas da vida) e a **desregulação de sistemas fisiológicos** em resposta a condições sociais adversas (Martin, Grandt & Woods, 2009) [5].\n  * **Modelos animais:** **NÃO CONSTA NA FONTE** nenhuma menção ou distinção explícita envolvendo estudos em modelos animais.\n\n**(C) VEREDITO PADRONIZADO**\n\n**`Parcial`** — A maior parte das variáveis auditadas consta no boletim apenas como citação secundária de estudos em humanos ou de uma revisão teórica sem especificação de espécie, enquanto o termo \"falha alostática\", a noção explícita de \"preservação\" pelo exercício físico e qualquer referência a modelos animais não constam na fonte [5, 6, 8, 9].",
+      "question": "AUDITORIA CIRÚRGICA DE FONTE ÚNICA: Responda usando EXCLUSIVAMENTE o texto desta fonte específica. Separe explicitamente em tópicos curtos: (A) O que os autores MEDIRAM/TESTARAM empiricamente neste trabalho (desenho, espécie/amostra N, variáveis, números exatos e direção dos efeitos significativos vs. não significativos — deixando explícito se houve prova causal ou apenas associação/correlação); (B) O que é apenas citação secundária de outros autores na introdução, revisão ou discussão; (C) VEREDITO PADRONIZADO para a afirmação auditada — escolha EXATAMENTE um rótulo entre: `Confirmado` | `Parcial` | `Citação secundária` | `Não consta`, seguido de justificativa em 1 frase objetiva. Se algum ponto perguntado NÃO constar no texto, escreva literalmente 'NÃO CONSTA NA FONTE'. Seja objetivo, rigoroso e sem especulação.\n\nPERGUNTA DE AUDITORIA:\nNo boletim da Salimetrics (2011), todas essas variáveis (alopregnanolona, BDNF, telomerase/telômeros, preservação pelo exercício físico, menor duração do sono, velocidade da marcha e falha alostática) constam efetivamente na fonte? Distinga o que é citação secundária de estudos em humanos versus modelos animais ou termos ausentes.",
+      "conversation_id": "31ce54b9-9c9c-4e87-bc68-e3863ad1f1c3",
+      "sources_used": [
+        "c6c8d4d3-8507-4a27-82b1-32b61b586815"
+      ],
+      "citations": {
+        "1": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+        "2": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+        "3": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+        "4": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+        "5": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+        "6": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+        "7": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+        "8": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+        "9": "c6c8d4d3-8507-4a27-82b1-32b61b586815"
+      },
+      "references": [
+        {
+          "source_id": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+          "citation_number": 1,
+          "chunk_id": "6f9475c3-f633-4858-9483-495513415e23",
+          "cited_text": "Biobehavioral Research Bulletin SBB – Stress, the HPA Axis and Aging Drop Date: February 2011 In This Drop: Stress, the HPA Axis and Aging As populations around the world grow increasingly older, the study of factors that can lead to unhealthy aging has become an important focus in bio-behavioral research. In particular, the ever-present psychological and physical stress found in modern societies is thought to be a major environmental factor that can accelerate the aging process, as well as being involved in increases in related diseases such as hypertension, type II diabetes, osteoporosis, cardio-vascular disease, and stroke. Acting largely through two well-known systems, the hypothalamic-pituitary-adrenal (HPA) axis, and the sympathetic-adrenal-medullary (SAM) axis, stress can have an effect on numerous other interlinked systems throughout the body, with important consequences for aging and diseases related to aging."
+        },
+        {
+          "source_id": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+          "citation_number": 2,
+          "chunk_id": "147e64ac-81e5-4349-9104-d7d218944698",
+          "cited_text": "In this edition of The Salivary Bioscience Bulletin, we begin an examination of this topic by first looking at the HPA axis and related systems. The research presented here includes prominent discussions of three of the major hormone end-products of the HPA axis – cortisol, dehydroepiandrosterone (DHEA), and dehydroepiandrosterone sulfate (DHEA-S) – which are thought to be key players in the process of aging. Featured Article Depression Gets Old Fast: Do Stress and Depression Accelerate Cell Aging?"
+        },
+        {
+          "source_id": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+          "citation_number": 3,
+          "chunk_id": "056053d7-95b5-496e-86d9-29df66629922",
+          "cited_text": "Wolkowitz, O.M., Epel, E.S., Reus, V.I., & Mellon, S.H. (2010). Depress Anxiety, 27(4), 327-38. It has been generally recognized that major depression can have a serious impact on the health of the brain and other systems throughout the body. Depressed individuals are known to have higher rates of diseases associated with aging, such as diabetes, osteoporosis, heart disease, stroke, and cognitive problems, as well as elevated risk for early mortality. In this review, the authors present an updated theoretical model of depression that links together details of HPA axis regulation and its effects on other systems in the body, including immune function, protection against oxidative stress, neuroprotective factors, and preservation of DNA integrity. Although the focus of this review is the relationship between major depression and aging, significant portions of it are relevant to the general discussion of stress-related changes that occur with aging, as well as to psychological conditions other than depression."
+        },
+        {
+          "source_id": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+          "citation_number": 4,
+          "chunk_id": "6e877b51-2c88-4615-bd29-23255bfde686",
+          "cited_text": "The authors clearly state that the hypothetical model in this presentation is not meant to be complete or all-encompassing, and that it will not apply to all individuals with major depression. Rather, the intent was to highlight some interesting recent findings and to incorporate them into a broadly-painted overview of stress and depression, which will hopefully stimulate and guide future research. REFERENCES & RELATED RESEARCH Socio-Economic Differentials in Peripheral Biology: Cumulative Allostatic Load"
+        },
+        {
+          "source_id": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+          "citation_number": 5,
+          "chunk_id": "c88e10ec-01f3-4b37-b107-3c6815ea886b",
+          "cited_text": "Martin, S.A., Grandt, D.P., Woods, J.A. Exerc Sport Sci Rev 37(4) (2009): 157-64. In a series of earlier papers by the authors, the concept of allostatic load – a measure of the cumulative physiological burden exacted on the body through attempts to adapt to life's demands – has been introduced and developed. In this discussion they consider the negative effects on health and aging that can result from dysregulation of physiological systems in response to adverse social conditions. Assessment of allostatic load involves measurement of multiple biomarkers, which represent the cardiovascular, metabolic, HPA axis, autonomic nervous, and inflammatory systems. The steroid hormones cortisol and DHEA-S are included as measures of activity in the HPA axis."
+        },
+        {
+          "source_id": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+          "citation_number": 6,
+          "chunk_id": "4ba38e91-1eef-4587-ab61-7d69bad3c710",
+          "cited_text": "Identifying Patterns in Cortisol Secretion in an Older Population: Findings from the Whitehall II Study Kumari, M., Badrick, E., Sacker, A., Kirschbaum, C., Marmot, M., & Chandola, T. (2010). Psychoneuroendocrinology, 35(7), 1091-9. In contrast to the normal diurnal variation for cortisol in healthy individuals, which features high levels in the morning, a peak in production shortly after awakening, and then a steady decline to lowest levels in the late evening, a number of altered patterns have been observed in connection with various psychiatric conditions. These include long-lasting depression, where evening levels do not decline as usual, and chronic fatigue, which is associated with low, flat curves with relatively little variation over the day. In this large study (n=2802), saliva samples were collected at six time points over the course of a day and analyzed for cortisol. Participants (mean age 60.9 year) also provided a self assessment of their stress level on that day, and their walking/gait speed was measured. Using a latent class analysis approach, the study found two basic patterns: a normative curve and a raised curve. The raised curve, which exhibited a higher diurnal level with slower decline over the day, was associated with older age, being male or a smoker, stress on the day of sampling, slower walking speed, and shorter sleep duration."
+        },
+        {
+          "source_id": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+          "citation_number": 7,
+          "chunk_id": "6fcdf74f-af13-4f61-bba2-1e2bc166ec7c",
+          "cited_text": "Cardiovascular Disease is Associated with Greater Incident Dehydroepiandrosterone Sulfate Decline in the Oldest Old: The Cardiovascular Health Study All Stars Study Sanders, J.L., Boudreau, R.M., Cappola, A.R., Arnold, A.M., Robbins, J., Cushman, M., & Newman, A.B. (2010). J Am Geriatr Soc, 58(3), 421-26. The CHS-All Stars study is a four-center, longitudinal, observational, community-based study of the onset, progression, and course of cardiovascular disease in 5,888 men and women (65 or older), which began in 1989/90. Information collected at clinical visits included demographics, vital signs, anthropometric factors, medical history and behaviors, physical function, and psychosocial interviews. Using blood samples collected from 989 of these participants in 1996/97 (mean age 76.3) and again in 2005/06 (mean age 85.2), this paper examines changes in plasma DHEA-S levels in relation to health status. This study with a very old population confirms previous reports that DHEA-S levels are generally lower in women and that they continue to decrease with age. However, the effect of sex was largely attenuated by the age of 79. Additionally, cardiovascular disease was found to be associated with greater change in DHEA-S levels. The authors discuss the differences based on sex, possible interpretations of the association with CVD, and the general value of DHEA-S as a marker of aging."
+        },
+        {
+          "source_id": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+          "citation_number": 8,
+          "chunk_id": "7bd98223-7ba6-46e3-9080-1491876bae7c",
+          "cited_text": "At the same time that inflammatory levels are increased in depression and aging, levels of the protective neurosteroids dehydroepiandrosterone (DHEA) and allopregnenolone are decreased. DHEA has been investigated in particular for its ability to counteract the effects of hyper-cortisolism, and it has been shown to have significant antidepressant effects. Prolonged stress and high levels of cortisol can also down-regulate levels of brain-derived neurotropic factor (BDNF), which serves an important neuroprotective and anti-inflammatory role in nervous tissues."
+        },
+        {
+          "source_id": "c6c8d4d3-8507-4a27-82b1-32b61b586815",
+          "citation_number": 9,
+          "chunk_id": "07400461-3e74-4e8a-888e-1fc4c5c5b035",
+          "cited_text": "A final cause of accelerated cellular aging discussed in the review involves telomeres, which are DNA-protein complexes that protect the ends of linear DNA strands during cell division. Telomeres can be damaged by repeated divisions without adequate presence of telomerase, the enzyme that rebuilds telomere length, or by oxidative damage from elevated levels of free radicals. Reduced telomerase activity and shortening of telomeres can be related to changes in levels of cortisol, oxidative stress, and inflammatory cytokines, along with environmental factors such as childhood maltreatment, socioeconomic status, and physical exercise."
+        }
+      ]
+    }
+  }
+]

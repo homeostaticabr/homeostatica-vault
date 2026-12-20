@@ -1,0 +1,653 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Massullo C, Imperatori C, De Vico Fallani F, Ardito RB, Adenzato M, Palmiero L, Carbone GA, Farina B [1-4].\n- **Exact Full Title:** Decreased brain network global efficiency after attachment memories retrieval in individuals with unresolved/disorganized attachment-related state of mind [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Sci Rep*, 2022 Mar 18, 12([Not reported in source]):4725, doi: 10.1038/s41598-022-08685-0, PMCID: PMC8933467, PMID: 35304536, URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8933467/ [1, 5, 6].\n- **Study Design:** Human pre-post experimental resting-state electroencephalography (EEG) functional connectivity and graph-theoretical network analysis study (before and immediately after the Adult Attachment Interview), with between-group ANCOVA comparing unresolved/disorganized (U/D) vs. organized/resolved (O/R) attachment-related states of mind [5, 7-9].\n- **Population / Sample:** Convenience sample of \\\\(N = 50\\\\) healthy right-handed adults recruited from a university campus (36 females, mean age = \\\\(22.62 \\pm 2.41\\\\) years, age range 18–30 years; no history of neurological/psychiatric disorders, head trauma, or CNS-active drugs in the prior 2 weeks), randomly selected from the lowest (\\\\(N = 25\\\\)) and highest (\\\\(N = 25\\\\)) portions of the Measure of Parenting Style (MOPS) distribution among 146 pre-screened individuals [10, 11]. Based on Adult Attachment Interview (AAI) coding, participants were classified as Organized/Resolved (O/R: \\\\(n = 29\\\\), 58%; 22 females [75.86%]; mean age = \\\\(21.90 \\pm 1.63\\\\) years) or Unresolved/Disorganized (U/D: \\\\(n = 21\\\\), 42%; 14 females [66.66%]; mean age = \\\\(23.62 \\pm 2.94\\\\) years) [12, 13].\n\n---\n\n### A. Empirical Measurements & Own Findings\n*Note on Construct Scope:* This study does not explicitly measure or operationalize \"abandonment\" as an isolated construct; rather, it empirically investigates **unresolved/disorganized (U/D) attachment-related state of mind** (characterized by unresolved loss and/or abuse in relation to primary attachment figures) following retrieval of childhood attachment memories [12, 14, 15].\n\n- **Psychometric & Clinical Measures:**\n  - **Perceived Parenting Style (first 16 years):** Measure of Parenting Style (MOPS; assessing maternal and paternal indifference, over-control, and abuse) [11]. The U/D group scored significantly higher than the O/R group (\\\\(28.48 \\pm 21.49\\\\) vs. \\\\(13.72 \\pm 12.63\\\\); \\\\(t_{29.92} = -3.05, p = .009\\\\)) [12, 13].\n  - **General Psychopathology (last 7 days):** Brief Symptom Inventory (BSI, Italian version; Global Severity Index [GSI], \\\\(\\alpha = 0.94\\\\)) [7, 16]. No significant group difference (\\\\(t_{48} = -0.19, p = .851\\\\)) [12, 13].\n  - **Trait Anxiety:** State-Trait Anxiety Inventory, Trait version (STAI-T, Italian version; \\\\(\\alpha = 0.92\\\\)) [7, 16]. No significant group difference (\\\\(t_{48} = -0.29, p = .776\\\\)) [12, 13].\n  - **Depressive Symptoms (last 2 weeks):** Beck Depression Inventory-II (BDI-II, Italian version; \\\\(\\alpha = 0.93\\\\)) [7, 15]. No significant group difference (\\\\(t_{48} = -1.52, p = .136\\\\)) [12, 13].\n  - **Sociodemographic Covariates:** Groups did not differ in gender (\\\\(\\chi^2 = 0.511, p = .475\\\\)) or years of education (\\\\(t_{48} = -1.52, p = .135\\\\)), but the U/D group was significantly older (\\\\(t_{28.90} = -2.43, p = .022\\\\)) [12, 13].\n- **Experimental Task & Attachment Classification:**\n  - **Adult Attachment Interview (AAI):** Semi-structured interview (~1 h 30 min) used both to activate the attachment behavioral system via retrieval of childhood attachment memories and to classify state of mind (coded via Main et al. system; 20% double-coded: 2-way agreement 100%, \\\\(\\kappa = 1.00\\\\); 4-way agreement 90%, \\\\(\\kappa = 0.80\\\\)) [15, 17]. Within U/D (\\\\(n = 21\\\\)), \\\\(n = 19\\\\) were Unresolved (U) and \\\\(n = 2\\\\) Cannot Classify (CC), with disorganization indicators associated with abuse and/or loss regarding primary attachment figures [12]. Within O/R (\\\\(n = 29\\\\)), \\\\(n = 8\\\\) were Free/Autonomous, \\\\(n = 16\\\\) Dismissing, and \\\\(n = 5\\\\) Entangled/Preoccupied [12].\n- **Neurophysiological & Graph-Theoretical Measures:**\n  - **EEG Acquisition & Source Connectivity:** Eyes-closed resting-state EEG (8–10 min; \\\\(\\ge 180\\\\) s artifact-free trace) recorded pre-AAI (T0) and immediately post-AAI (T1) using 31 scalp electrodes (10–20 system) [7, 18, 19]. Fast Fourier Transform (FFT) and exact Low-Resolution Electromagnetic Tomography (eLORETA) were used to compute lagged phase synchronization (LPS) across 84 Montreal Neurological Institute (MNI) Brodmann-area ROIs (42 per hemisphere) in five frequency bands: delta (0.5–4 Hz), theta (4.5–7.5 Hz), alpha (8–12.5 Hz), beta (13–30 Hz), and gamma (30.5–60 Hz) [20, 21]. Matrices were binarized via the ECOfilter topological threshold [8].\n  - **Network Metrics & ANCOVA Results (controlling for T0 baseline, gender, and age; Bonferroni-corrected \\\\(\\alpha = .01\\\\)):**\n    - **Significant Effect:** Post-AAI global efficiency (\\\\(E_{glob}\\\\)) in the **beta** band (13–30 Hz) was significantly lower in the U/D group (\\\\(0.125 \\pm 0.031\\\\)) compared to the O/R group (\\\\(0.152 \\pm 0.040\\\\); \\\\(F_{T1}(1;49) = 7.60, p = .008\\\\), Cohen's \\\\(d_{ppc2} = 0.662\\\\)) [22, 23].\n    - **Non-Significant Effects:** No significant group differences emerged for post-AAI \\\\(E_{glob}\\\\) in delta (\\\\(p = .740\\\\)), theta (\\\\(p = .797\\\\)), alpha (\\\\(p = .048\\\\), non-significant at \\\\(\\alpha = .01\\\\)), or gamma (\\\\(p = .728\\\\)) [23-25]; local efficiency (\\\\(E_{loc}\\\\)) across any band (delta \\\\(p = .548\\\\), theta \\\\(p = .269\\\\), alpha \\\\(p = .501\\\\), beta \\\\(p = .180\\\\), gamma \\\\(p = .941\\\\)) [22, 26]; modularity (\\\\(Q\\\\)) across any band (delta \\\\(p = .911\\\\), theta \\\\(p = .819\\\\), alpha \\\\(p = .198\\\\), beta \\\\(p = .104\\\\), gamma \\\\(p = .306\\\\)) [22, 27]; or assortativity (\\\\(A_c\\\\)) and betweenness centrality (\\\\(BC\\\\)) across any band (only a near-significant tendency for beta \\\\(BC\\\\)) [22].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Attachment Theory & Internal Working Models (IWMs):** Early repeated caregiver interactions are encoded into IWMs that orient expectations of caregiver responsiveness and remain relatively stable across the lifespan (Bowlby; Cassidy; Main, Kaplan, & Cassidy; Ainsworth; Main; Hesse) [28]. In U/D states of mind, IWMs are dominated by fearful, incoherent, and contradictory expectations, leading to transient impairments in metacognitive monitoring, narrative/memory coherence, executive control, and emotion regulation when activated (Hesse; Liotti; Farina, Liotti, & Imperatori; Lyons-Ruth & Jacobvitz) [14].\n- **Attachment Trauma & Competitive System Activation:** Severe, enduring U/D attachment is conceptualized as \"attachment trauma\" arising from overtly maltreating or neglecting, frightening, or withdrawing caregivers in early childhood (Granqvist et al.; Main & Hesse; Schore; Farina et al.; Isobel et al.) [29]. Repeated threatening and contradictory interactions are hypothesized to trigger simultaneous, competitive activation of the attachment and defensive systems toward the same caregiver, impeding integrated mental development (Liotti; Main & Hesse; Meares) [30].\n- **Neurobiological & Autonomic Disintegration:** Prior neuroimaging and psychophysiological literature links U/D attachment and childhood maltreatment to dysregulated autonomic arousal and heart rate variability (Zingaretti et al.; Oosterman et al.; Dozier & Kobak) [31-33], altered white matter integrity on DTI (Riem et al.) [31, 32], broad structural/functional connectivity alterations (Teicher et al.) [31, 32], disrupted periaqueductal gray (PAG)–default mode network (DMN) connectivity in trauma (Terpou et al.; Lanius et al.) [34, 35], and reduced high-frequency EEG cortical connectivity post-AAI in dissociative patients and non-clinical individuals with dysfunctional parenting (Farina et al.; Adenzato et al.) [36-38].\n- **Network Science & High-Frequency Oscillations:** Brain function relies on a balance between functional integration (\\\\(E_{glob}\\\\), long-range parallel information transfer) and segregation (\\\\(E_{loc}\\\\) and modularity \\\\(Q\\\\)) (Bullmore & Sporns; Sporns; Achard & Bullmore; Latora & Marchiori; Deco et al.) [36, 39]. Large-scale networks in beta and gamma bands support higher-order integrative processes, including emotional awareness (Smith et al.), emotion regulation, executive function, mentalization/social cognition (Mars et al.), and self-coherence/autobiographical memory (Wang; Uhlhaas et al.; Lanius et al.) [40].\n- **Pathway to Clinical Dissociation:** Early U/D attachment is hypothesized to create a predisposition to dissociation (compartmentalization of self-experiences), with subsequent long-lasting traumatic experiences required for clinically relevant dissociative disorders to emerge (Liotti; Holmes et al.; Dutra et al.; Ogawa et al.) [38].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** The source operationalizes **unresolved/disorganized (U/D) attachment-related state of mind** (and its severe form, **attachment trauma**) in contrast to **organized/resolved (O/R)** attachment [14, 28, 29]. O/R individuals display goal-oriented, coherent strategies to seek care and comfort and coherent narratives when recalling attachment memories [14]. U/D individuals exhibit IWMs marked by fearful, incoherent, and contradictory expectations toward attachment figures, disoriented/disorganized memories of trauma or loss, and transient breakdowns in metacognitive monitoring, executive control, and emotion regulation when the attachment system is activated [14].\n- **3. Phenomenology & Subjective Pain:** During retrieval of traumatic attachment memories, individuals with U/D state of mind experience transient alterations in consciousness [41], incoherence of memory, thought, and discourse regarding attachment [14], and—in cited literature—predisposition to compartmentalization of self-experiences [38].\n- **4. Phases / Temporal Progression:** Early repeated caregiver interactions encode stable IWMs that modulate attachment strategies into adulthood [28]. In U/D individuals, early disorganized attachment acts as a developmental predisposition, while cited longitudinal models indicate that subsequent, long-lasting traumatic experiences are necessary for clinical dissociative symptoms to develop [38]. Acutely, retrieval of attachment memories acts as a traumatic trigger causing state-dependent neurophysiological disintegration (reduced beta \\\\(E_{glob}\\\\)) [30, 41].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Cognitive representations are structured as IWMs storing memories of past caregiver interactions and expectations of responsiveness [28]. In U/D states of mind, IWMs are dominated by fearful, incoherent, and contradictory expectations, manifesting as poor narrative coherence, disoriented/disorganized memories of abuse or loss, and transient deficits in autobiographical memory, metacognitive monitoring, and mentalization [14, 28, 41].\n- **7. Compensatory Behavioral Patterns:** O/R individuals use goal-oriented, coherent behavioral strategies to request care and comfort [14]. Conversely, U/D individuals display simultaneous or sequential contradictory behavioral strategies and temporary emotion regulation breakdowns characterized by lapses in behavioral and attentional strategies when confronting attachment memories [14].\n- **10. Main Triggers:**\n  - *Laboratory Trigger:* The Adult Attachment Interview (AAI), a ~1.5-hour semi-structured clinical interview requiring retrieval of childhood emotional and relational memories, which activates the attachment behavioral system [15].\n  - *Real-World / Clinical Triggers:* Activation of traumatic attachment memories, including experiences of abuse and/or loss in relation to primary attachment figures [12, 14, 30, 41].\n- **11. Possible Systemic Origins:** Early and repeated interactions with caregivers [28]; specifically, U/D attachment and attachment trauma are linked to overtly maltreating parents or neglecting, frightening, or withdrawing caregivers in early childhood [29], dysfunctional parenting (indifference, over-control, and abuse) [11, 12], and experiences of abuse and/or loss involving primary attachment figures [12].\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - *Primary Empirical Mechanism:* Across an 84-ROI cortical network (42 Brodmann areas per hemisphere in MNI space) [21], individuals with U/D state of mind show a significant post-AAI decrease in **beta-band (13–30 Hz) global efficiency (\\\\(E_{glob}\\\\))** compared to O/R individuals (\\\\(p = .008, d_{ppc2} = 0.662\\\\)) [22, 23]. Because \\\\(E_{glob}\\\\) indexes long-range parallel information transfer (functional integration) [39, 42] and beta oscillations support large-scale higher-order cognitive and affective integration [40], this reflects a state-dependent impairment in global cortical integration without altering local segregation (\\\\(E_{loc}\\\\), modularity \\\\(Q\\\\)), resilience (\\\\(A_c\\\\)), or centrality (\\\\(BC\\\\)) [22, 25, 38].\n  - *Secondary Literature:* Cited studies link U/D and trauma to altered cortical and cortical-subcortical integration [38], DMN alterations [33], disrupted midbrain periaqueductal gray (PAG)–DMN connectivity [34, 35], and white matter integrity alterations on DTI [31, 32].\n- **14. Systemic Physiological Responses:** Not measured empirically in this study; however, cited secondary literature notes preliminary evidence of dysregulatory and disintegrative effects of U/D attachment on autonomic arousal regulation and heart rate variability (HRV) during attachment memory recall and early adversity [31-33].\n- **17. Typical Relational Consequences:** Early IWMs modulate interactions with attachment figures throughout life [28]. In U/D attachment, threatening and contradictory caregiver interactions produce simultaneous, competitive activation of the attachment and defensive systems at the same moment toward the same person, impairing coherent intersubjective functioning [30].\n- **18. Subtle or Latent Signs:** In this non-clinical sample, U/D and O/R groups showed no differences in general psychological distress (GSI), depression (BDI-II), or trait anxiety (STAI-T) [12, 13], nor in network segregation (\\\\(E_{loc}\\\\), \\\\(Q\\\\)) [22, 25]. Yet, U/D individuals exhibited a latent, state-dependent reduction in beta-band \\\\(E_{glob}\\\\) specifically triggered by attachment memory retrieval, indicating subclinical vulnerability in neural integration even in the absence of psychiatric disorder [25, 37, 38].\n- **20. Integrative Psychophysiological Loop:** Repeated frightening, neglecting, or abusive early caregiving encodes contradictory U/D IWMs [14, 29] \\\\(\\rightarrow\\\\) simultaneous and competitive activation of attachment and defensive systems toward the same figure [30] \\\\(\\rightarrow\\\\) retrieval of attachment memories (e.g., via AAI) acts as a traumatic trigger [30] \\\\(\\rightarrow\\\\) state-dependent reduction in beta-band cortical global efficiency (\\\\(E_{glob}\\\\)), impairing long-range neural integration [22, 25, 41] \\\\(\\rightarrow\\\\) transient breakdown of higher-order integrative mental functioning (metacognitive monitoring, autobiographical memory, mentalization, emotion regulation, and behavioral/attentional control) [14, 41].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - *Investigated Biomarker:* Resting-state EEG beta-band (13–30 Hz) global efficiency (\\\\(E_{glob}\\\\)) post-AAI [22, 23].\n  - *Descriptive Literature Associations:* U/D attachment shows high prevalence across psychiatric disorders and is described as a trans-diagnostic risk factor for psychopathology, clinical severity, and treatment resistance [28, 29], as well as a developmental predisposition to dissociative disorders (when compounded by later trauma) [38] and borderline personality disorder (noted as a target clinical population for future replication) [43].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Small Number of EEG Electrodes:** Recordings used only 31 scalp electrodes [19, 43].\n2. **Poor Spatial Resolution of EEG:** Intrinsic spatial resolution limitations of surface EEG [43].\n3. **Limited Scope of Network Metrics:** Authors note that future studies should evaluate a broader range of network metrics, including nodal-level metrics [43].\n4. **Non-Clinical, Small Convenience Sample:** Generalizability is limited; findings require replication in larger samples and clinical populations (e.g., patients with borderline personality disorder) [11, 38, 43].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 2, 6, 8, 9, 13, 15, 16, 19`\n\n---\n🔍 If you'd like to audit the remaining excluded sources in your notebook for the unaddressed physiological and biochemical pillars (such as HPA/SAM stress axes, cortisol, and autonomic markers), just select them and run the next extraction.",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Abandonment\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "033942f3-d08e-4fc9-8263-512ae3427c07",
+  "sources_used": [
+    "194716ae-0802-4ade-93e2-12771e56597f"
+  ],
+  "citations": {
+    "1": "194716ae-0802-4ade-93e2-12771e56597f",
+    "2": "194716ae-0802-4ade-93e2-12771e56597f",
+    "3": "194716ae-0802-4ade-93e2-12771e56597f",
+    "4": "194716ae-0802-4ade-93e2-12771e56597f",
+    "5": "194716ae-0802-4ade-93e2-12771e56597f",
+    "6": "194716ae-0802-4ade-93e2-12771e56597f",
+    "7": "194716ae-0802-4ade-93e2-12771e56597f",
+    "8": "194716ae-0802-4ade-93e2-12771e56597f",
+    "9": "194716ae-0802-4ade-93e2-12771e56597f",
+    "10": "194716ae-0802-4ade-93e2-12771e56597f",
+    "11": "194716ae-0802-4ade-93e2-12771e56597f",
+    "12": "194716ae-0802-4ade-93e2-12771e56597f",
+    "13": "194716ae-0802-4ade-93e2-12771e56597f",
+    "14": "194716ae-0802-4ade-93e2-12771e56597f",
+    "15": "194716ae-0802-4ade-93e2-12771e56597f",
+    "16": "194716ae-0802-4ade-93e2-12771e56597f",
+    "17": "194716ae-0802-4ade-93e2-12771e56597f",
+    "18": "194716ae-0802-4ade-93e2-12771e56597f",
+    "19": "194716ae-0802-4ade-93e2-12771e56597f",
+    "20": "194716ae-0802-4ade-93e2-12771e56597f",
+    "21": "194716ae-0802-4ade-93e2-12771e56597f",
+    "22": "194716ae-0802-4ade-93e2-12771e56597f",
+    "23": "194716ae-0802-4ade-93e2-12771e56597f",
+    "24": "194716ae-0802-4ade-93e2-12771e56597f",
+    "25": "194716ae-0802-4ade-93e2-12771e56597f",
+    "26": "194716ae-0802-4ade-93e2-12771e56597f",
+    "27": "194716ae-0802-4ade-93e2-12771e56597f",
+    "28": "194716ae-0802-4ade-93e2-12771e56597f",
+    "29": "194716ae-0802-4ade-93e2-12771e56597f",
+    "30": "194716ae-0802-4ade-93e2-12771e56597f",
+    "31": "194716ae-0802-4ade-93e2-12771e56597f",
+    "32": "194716ae-0802-4ade-93e2-12771e56597f",
+    "33": "194716ae-0802-4ade-93e2-12771e56597f",
+    "34": "194716ae-0802-4ade-93e2-12771e56597f",
+    "35": "194716ae-0802-4ade-93e2-12771e56597f",
+    "36": "194716ae-0802-4ade-93e2-12771e56597f",
+    "37": "194716ae-0802-4ade-93e2-12771e56597f",
+    "38": "194716ae-0802-4ade-93e2-12771e56597f",
+    "39": "194716ae-0802-4ade-93e2-12771e56597f",
+    "40": "194716ae-0802-4ade-93e2-12771e56597f",
+    "41": "194716ae-0802-4ade-93e2-12771e56597f",
+    "42": "194716ae-0802-4ade-93e2-12771e56597f",
+    "43": "194716ae-0802-4ade-93e2-12771e56597f"
+  },
+  "references": [
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 1,
+      "chunk_id": "7cd23f79-aa36-4378-8c73-2c8e0ddc5f35",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC8933467/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Sci Rep . 2022 Mar 18;12:4725. doi: 10.1038/s41598-022-08685-0 Search in PMC Search in PubMed View in NLM Catalog Add to search Decreased brain network global efficiency after attachment memories retrieval in individuals with unresolved/disorganized attachment-related state of mind Chiara Massullo"
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 2,
+      "chunk_id": "f01350ff-62ac-4f89-a11a-429ee0ec1063",
+      "cited_text": "Chiara Massullo 1 Department of Education, Roma Tre University, Rome, Italy Find articles by Chiara Massullo 1 , Claudio Imperatori Claudio Imperatori 2 Cognitive and Clinical Psychology Laboratory, Department of Human Sciences, European University of Rome, Rome, Italy Find articles by Claudio Imperatori 2 , Fabrizio De Vico Fallani Fabrizio De Vico Fallani 3 Inria, Paris, France Find articles by Fabrizio De Vico Fallani 3 , Rita B Ardito Rita B Ardito 4 Department of Neuroscience “Rita Levi Montalcini”, University of Turin, Via Cherasco, 15, 10126 Turin, Italy"
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 3,
+      "chunk_id": "d0451a2a-4326-402a-97d8-b4c2f48159d6",
+      "cited_text": "Find articles by Rita B Ardito 4, ✉ , Mauro Adenzato Mauro Adenzato 5 Department of Psychology, University of Turin, Turin, Italy Find articles by Mauro Adenzato 5 , Luigia Palmiero Luigia Palmiero 2 Cognitive and Clinical Psychology Laboratory, Department of Human Sciences, European University of Rome, Rome, Italy Find articles by Luigia Palmiero 2 , Giuseppe Alessio Carbone Giuseppe Alessio Carbone 2 Cognitive and Clinical Psychology Laboratory, Department of Human Sciences, European University of Rome, Rome, Italy"
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 4,
+      "chunk_id": "102f1be6-b886-46d5-bf7e-f582456083be",
+      "cited_text": "Find articles by Giuseppe Alessio Carbone 2 , Benedetto Farina Benedetto Farina 2 Cognitive and Clinical Psychology Laboratory, Department of Human Sciences, European University of Rome, Rome, Italy Find articles by Benedetto Farina 2 Author information Article notes Copyright and License information 1 Department of Education, Roma Tre University, Rome, Italy 2 Cognitive and Clinical Psychology Laboratory, Department of Human Sciences, European University of Rome, Rome, Italy 3 Inria, Paris, France 4 Department of Neuroscience “Rita Levi Montalcini”, University of Turin, Via Cherasco, 15, 10126 Turin, Italy 5"
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 5,
+      "chunk_id": "6ff66bca-3d65-4fcf-8841-eed010182a07",
+      "cited_text": "PMC Copyright notice PMCID: PMC8933467 PMID: 35304536 Abstract The main aim of the study was to examine how brain network metrics change after retrieval of attachment memories in individuals with unresolved/disorganized (U/D) attachment-related state of mind and those with organized/resolved (O/R) state of mind. We focused on three main network metrics associated with integration and segregation: global (E glob ) efficiency for the first function, local (E loc ) efficiency and modularity for the second. We also examined assortativity and centrality metrics. Electroencephalography (EEG) recordings were performed before and after the Adult Attachment Interview (AAI) in a sample of 50 individuals previously assessed for parenting quality. Functional connectivity matrices were constructed by means of the exact Low-Resolution Electromagnetic Tomography (eLORETA) software and then imported into MATLAB to compute brain network metrics. Compared to individuals with O/R attachment-related state of mind, those with U/D show a significant decrease in beta E glob after AAI. No statistically significant difference among groups emerged in E loc and modularity metrics after AAI, neither in assortativity nor in betweenness centrality. These results may help to better understand the neurophysiological patterns underlying the disintegrative effects of retrieving traumatic attachment memories in individuals with disorganized state of mind in relation to attachment."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 6,
+      "chunk_id": "d310fef2-8ffc-4b66-8fb9-f764e4e0e06b",
+      "cited_text": "Associated Data This section collects any data citations, data availability statements, or supplementary materials included in this article. Supplementary Materials Supplementary Figure 1. (301.1KB,docx) Supplementary Table 1. (25.6KB,docx) Supplementary Table 2. (15KB,docx) Supplementary Table 3. (14.6KB,docx) Data Availability Statement The data that support the findings of this study are available from the first author upon request. Articles from Scientific Reports are provided here courtesy of Nature Publishing Group"
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 7,
+      "chunk_id": "90e2827d-7e44-4d70-887d-0fd0bc4ceb9d",
+      "cited_text": "Experimental procedure The experiment was conducted on two different days. On the first day, after providing written informed consent, participants completed an inclusion/exclusion criteria checklist (already used in 57 ) and a battery of self-report questionnaires in their Italian version, including: the Brief Symptom Inventory (BSI 58 ), the Trait-version of the State-Trait Anxiety Inventory (STAI-T 59 ), and the Beck Depression Inventory-II (BDI-II 60 ). On the second day of the experimental procedure, each participant underwent the AAI 61 . For each subject, two eye-closed resting-state (RS) EEG recordings have been performed prior and after AAI (i.e., pre-AAI and post-AAI). The whole experimental procedure was carried out in the Cognitive and Clinical Psychology Laboratory of the European University of Rome."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 8,
+      "chunk_id": "35a272f3-4d2b-4bc2-9bcc-172a902d83f3",
+      "cited_text": "Figure 1. Open in a new tab Overview of EEG recording, processing, and network analysis procedure. Network analysis After network construction, we used a topological threshold, namely “ECOfilter” 80 in order to obtain binarized matrices on which we computed graph theoretical metrics. Specifically, as principal analyses, we computed (i) E glob as a measure of functional integration 32 , (ii) E loc and (iii) modularity (Q) as measures of network functional segregation 32 , 36 . In addition, as exploratory analyses, we computed (iv) assortativity as a measure of resilience 32 , 49 , and (v) betweenness centrality (BC) as a measure of node importance 32 , 50 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 9,
+      "chunk_id": "71db4818-5265-4922-aa74-917633b1cdb1",
+      "cited_text": "To investigate the effect of retrieval of attachment memories on brain network metrics across frequency bands in U/D vs O/R participants, we used analysis of covariance (ANCOVA). Specifically, the brain network metrics for each frequency band at T1 (i.e., post AAI) were considered as dependent variables, with group (i.e., O/R vs U/D participants) as a between-subject factor. Network metrics for each frequency band at T0 (i.e., pre AAI) were included as covariates to control for baseline EEG values (see for example 82 – 84 ). Due to the different network properties (i.e., small-worldness) showed by males and females in EEG RS networks 85 , we also added gender as a further covariate. Finally, in the case of differences in age and measures of general psychological distress (GSI), depression, or anxiety, we add these variables as additional covariates."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 10,
+      "chunk_id": "81c58f6c-4620-4776-8af7-a5fcaf8c453b",
+      "cited_text": "Materials and methods Participants The enrolment procedure lasted from October 2017 to May 2018 and was performed by posting advertisements around the university campus. Participants aged between 18 and 30 years were included in the study. Exclusion criteria were: (i) left-handedness, (ii) history of neurological and/or psychiatric disorders, (iii) head trauma, (iv) having taken Central Nervous System active drugs in the two weeks prior to experiment participation. Socio-demographic data, and inclusion/exclusion criteria were assessed using a checklist of dichotomous items."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 11,
+      "chunk_id": "7b1a4bfe-5c9a-47b5-bb96-a5357590d4e8",
+      "cited_text": "We chose a sample of 50 individuals which is almost double the number used in a previous EEG study combining cortical connectivity with AAI 20 and which showed acceptable power even to detect large size differences. Given the low prevalence (i.e., approximately 17%) of U/D individuals in student samples 13 and the time and expense associated with administering the AAI 51 – 53 , 146 participants were pre-screened for quality of parenting using the Measure of Parenting Style (MOPS 54 ), a self-report questionnaire assessing mother' and father' perceived parental styles (i.e., indifference, over-control, and abuse) during their first 16 years of life. According to the empirical data showing the association between dysfunctional parenting and unresolved/disorganized attachment 55 , in order to identify two groups with a similar ratio of U/D and O/R participants, of the 146 individuals pre-screened, we enrolled for the experimental session (i.e., EEG recordings and AAI) a convenience sample of 50 participants (36 females, mean age = 22.62 ± 2.41 years) scoring in the lowest (N = 25) and highest (N = 25) portions of the MOPS scores distribution. Specifically, the 146 participants were divided into two groups based on the median scores of the MOPS maternal and paternal scales (6 and 5, respectively). Sixty-three participants (i.e., 43.2%) who scored both ≥ 6 and ≥ 5 were classified as having highly dysfunctional parenting. In contrast, eighty-three (i.e., 56.8%) individuals were classified as having low dysfunctional parenting. Finally, participants from the lowest (i.e., N = 25) and highest portions (i.e., N = 25) of the MOPS score distribution were randomly selected. These participants are the same involved in our previous EEG study 56 . All participants provided their written informed consent. The study was conducted according to the Helsinki declaration standards and the research project was approved by the European University's ethics review board."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 12,
+      "chunk_id": "13c40e8f-be19-4d58-b7ef-07a7786e9aab",
+      "cited_text": "Results AAI coding shows that, of the total sample (i.e., n = 50), n = 29 individuals were classified as Organized/Resolved (O/R = 58%; 22 females) and n = 21 individuals were classified as having Unresolved/Disorganized (U/D = 42%; 14 females) state of mind in relation to attachment. Indicators of state-of-mind disorganization in relation to attachment or unresolved state of mind were associated with experiences of abuse and/or loss in relation to primary attachment figures. In the U/D group, n = 19 interviews were classified primarily as Unresolved (U), and n = 2 were classified as Cannot Classify (CC). In the O/R group, n = 8 were classified primarily as Free/Autonomous, n = 16 as Dismissing, and n = 5 as Entangled/Preoccupied. Sociodemographic and clinical data for both groups are shown in Table 1 . The groups did not differ with respect to gender and education level, but they did differ with respect to age ( p = .022). The groups did not differ with respect to other clinical variables such as general psychological distress (GSI), depression (BDI) and trait anxiety (STAI-T). As expected, the U/D group had a higher MOPS total score compared to the O/R group ( p = .009)."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 13,
+      "chunk_id": "af9784a7-6a07-498f-9f0d-ba63303be271",
+      "cited_text": "Table 1. Clinical and sociodemographic features of groups. <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "",
+            "O/R (N = 29)",
+            "U/D (N = 21)",
+            "Test",
+            "p"
+          ],
+          [
+            "Females—N (%)",
+            "22 (75.86%)",
+            "14 (66.66%)",
+            "χ",
+            ".475"
+          ],
+          [
+            "Age—M ± SD",
+            "21.90 ± 1.63",
+            "23.62 ± 2.94",
+            "t",
+            ".022"
+          ],
+          [
+            "Education (years)—M ± SD",
+            "15.24 ± 1.88",
+            "16.00 ± 1.52",
+            "t",
+            ".135"
+          ],
+          [
+            "MOPS—M ± SD",
+            "13.72 ± 12.63",
+            "28.48 ± 21.49",
+            "t",
+            ".009"
+          ],
+          [
+            "BDI-II—M ± SD",
+            "11.41 ± 9.85",
+            "16.19 ± 12.42",
+            "t",
+            ".136"
+          ],
+          [
+            "STAI-T—M ± SD",
+            "46.90 ± 12.08",
+            "48.00 ± 15.17",
+            "t",
+            ".776"
+          ],
+          [
+            "GSI—M ± SD",
+            ".68 ± .75",
+            ".72 ± .63",
+            "t",
+            ".851"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 14,
+      "chunk_id": "57ac94c6-6925-4ab2-920a-dc3513d69548",
+      "cited_text": "Individuals who developed organized IWMs of attachment show, both in childhood and in adulthood, goal oriented and coherent strategies to request care and comfort 4 , 7 , 8 and coherent states of mind when recalling attachment memories in adulthood 9 . Conversely, individuals showing an unresolved/disorganized (U/D) state of mind exhibit IWMs dominated by fearful, incoherent and contradictory expectations towards attachment figures, simultaneous or sequential contradictory behavioral strategies, poor coherence of narratives such as disoriented and/or disorganized memories of trauma or loss 9 . When activated in experimental or clinical settings, U/D IWMs usually lead to disorganized states of mind characterized by transient impairments in metacognitive monitoring, incoherence of memory, thought, and discourse concerning attachment, and a general loss of executive control over high-level mental regulation 9 – 11 . Furthermore, individuals with unresolved attachment-related state of mind show temporary emotion regulation breakdown (e.g., behavioral and attentional strategies lapses) when facing attachment experiences memories 12 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 15,
+      "chunk_id": "21bfb0b8-a2c6-48ef-b461-412ea613ef71",
+      "cited_text": "The BDI-II 64 is a self-report assessing depressive symptoms in the 2 weeks prior to administration. It is composed by 21 items on which responses are rated on a 4-point Likert scale which ranges from 0 to 3 (0 = not at all; 3 = extremely), such that higher scores reflect higher depressive symptoms (total score range = 0–63). In the present sample, the Cronbach's alpha for the total score was 0.93. Adult Attachment Interview (AAI) The AAI 61 is a semi-structured interview which requires the subject to retrieve memories of attachment experiences occurred during childhood (i.e., emotional and relational) triggering the activation of attachment system 10 , 41 , 61 . This clinical interview has been developed to evaluate the attachment related current state of mind respect to attachment experiences with caregivers 9 . Previous rigorous works (i.e., meta-analyses, psychometric studies) on the AAI demonstrated its good psychometric properties (i.e., stability, predictive and discriminant validity) in both non-clinical and clinical samples 65 , 66 . Accordingly, in the current study, the AAI has been used both for classifying individual's attachment-related state of mind in terms of U/D vs. O/R, and to trigger the activation of the attachment behavioral system. The AAI was administered by a trained clinical psychologist in a quiet and comfortable room, and the average time for each interview was approximately 1 h and 30 min."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 16,
+      "chunk_id": "45b056c6-0df6-4b68-855f-a7b2318b8e05",
+      "cited_text": "The BSI 62 is a 53-item inventory (Likert scale ranging from 0 = not at all to 4 = extremely ) assessing general psychopathological symptoms experienced in the last 7 days. This inventory provides 9 symptomatologic dimensions and a general measure of psychological distress (i.e., Global Severity Index, GSI). The Cronbach's alpha in the current sample was 0.94 for the GSI. The STAI-T 63 is a widely used self-report inventory to evaluate trait-anxiety composed of 20 items rated on a 4-point Likert scale (1 = almost never; 4 = almost always), with total score ranging 20–80 (higher scores reflect higher levels of trait anxiety). The Cronbach's alpha in the current sample was 0.92 for the STAI-T total score."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 17,
+      "chunk_id": "a6468645-a555-4afc-a31c-d37cb60592d6",
+      "cited_text": "In the current study, AAI transcripts were coded by means of the Main et al. 67 coding system by an experimenter certified (R.B.A) as reliable by Mary Main and Erik Hesse, University of Berkeley, California. As in previous works (e.g. 68 ), 20% of the AAIs (N = 10) were double-coded by another certified AAI coder (L.P.) who was also trained and certified as reliable by Mary Main and Erik Hesse. Inter-rater agreement for the two-way analysis (U/D vs. O/R) was 100%, kappa = 1.00; inter-rater agreement for the four-way analysis (Free/Autonomous, Dismissing, Entangled/Preoccupied, Unresolved and/or Cannot Classify) was 90%, kappa = 0.80. All coders were blind to all other measures and participant information. Disagreements between coders for the two-way analysis were resolved through conferencing until consensus was reached."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 18,
+      "chunk_id": "9a645403-3a2f-41e6-8b4a-8785a1837f8f",
+      "cited_text": "EEG recordings and processing The EEG data, acquisition procedure, and processing methods used in the current study are described in Adenzato et al. 56 . For each participant, eye-closed RS EEG recordings have been performed before and immediately after (i.e., 8–10 min for each person who takes part to the experiment) the interview, corresponding to pre-AAI and post-AAI condition, respectively. RS EEG was performed in University EEG Lab allowing rest condition (i.e., comfortable armchair, semi-darkened and isolated from noise room). Considering the possible effects of alcohol and/or caffeine on EEG traces, participants were asked not to drinking alcohol or caffeine before EEG recording session (i.e., 4/6 h before)."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 19,
+      "chunk_id": "7212a6cf-69ff-4a41-b6d5-46cd3b96dfb4",
+      "cited_text": "EEG recordings were performed with 31 standard scalp electrodes according to the 10–20 system [for detailed information about recording sites, reference electrodes, impedances, sampling frequency, band-pass filters see 56]. Artifact rejection procedure was described in detail in a previous work of our team 57 . For each participant and for each condition (i.e., before and after AAI), we consider at least 180 s of artifact-free EEG trace even if not consecutive. The Micromed System Plus digital EEGraph (Micromed© S.p.A., Mogliano Veneto, TV, Italy) was used for all EEG recordings."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 20,
+      "chunk_id": "47e026f6-9ec3-437c-9ec0-dc7bb9a39598",
+      "cited_text": "Functional connectivity and network construction In the current study, the Fast Fourier Transform (FFT) was computed by means of the exact Low-Resolution Electromagnetic Tomography (eLORETA) software for frequency decomposition of the EEG trace considering the following frequency bands: delta (0.5–4 Hz); theta (4.5–7.5 Hz); alpha (8–12.5 Hz); beta (13–30 Hz); gamma (30.5–60 Hz). EEG connectivity analysis was performed using the eLORETA software, a validated tool for localizing brain electric activity based on multichannel surface EEG recordings 69 , which is characterized by satisfactory localization agreement with different multi-modal imaging techniques (e.g. 70 – 72 ). The regularization parameter for eLORETA was α ≥ 0."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 21,
+      "chunk_id": "82581024-3037-412f-adc6-6f7be2cfb4ba",
+      "cited_text": "According to previous studies 73 – 75 , by means of eLORETA and according to the Montreal Neurological Institute (MNI) atlas 76 , we computed connectivity across all 84 Regions of Interest (ROIs), 42 for each hemisphere, in order to have a complete view of the brain connectivity 73 . Specifically, we chose the “ROI-maker#2 method” available in the eLORETA software selecting 42 distinct Brodmann areas (BAs) for the left and right hemispheres. As recommended 77 , 78 , the “single nearest voxel” option (i.e., each ROI consisted of a single voxel, the one that is closest to the center of mass of the ROI) was chosen and the neuroanatomical MNI coordinates were computed by the eLORETA software (the table of all considered ROIs with the relative coordinates is reported in Supplementary Table 1 ). Then we computed the lagged phase synchronization (LPS) to obtain connectivity matrices. The LPS is a measure of “ similarity of two time series by means of the phases of the analyzed signal ” 79 and its values range 0–1, respectively for no synchronization and maximum one. Connectivity matrices were used for network construction: an 84-by-84 functional network was constructed for each frequency band for each subject. More in detail, we imported connectivity weighted and undirected matrices for each subject and for each frequency band into MATLAB. These matrices reflected connectivity among 84 ROIs which represented the nodes of the network and the edges of the network were weighted by LPS connectivity. Figure 1 shows an overview of the EEG recording, processing, and network analysis procedure."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 22,
+      "chunk_id": "537db0e0-2b0c-434f-bfd9-0bfa0ec8d23e",
+      "cited_text": "Open in a new tab M mean, SD standard deviation, F females, O/R organized state of mind in relation to attachment, U/D unresolved/disorganized state of mind in relation to attachment, MOPS measure of parenting style, BDI-II Beck Depression Inventory-II, STAI-T Trait scale of State and Trait Anxiety Inventory, GSI Global Severity Index. Significant values in bold. Regarding the functional connectivity results, Fig. 2 shows the averaged network matrices in the two conditions considered (i.e., pre-AAI and post-AAI) for both groups (i.e., O/R and U/D). The connectivity weighted matrices for both groups, conditions, and all frequency bands are shown in Supplementary Fig. 1 . As regarding brain network measures, ANCOVA analysis (Table 2 ) shows that groups significantly differ in E glob metric post-AAI in beta frequency band [O/R group = .152 ± .040 (M ± SD); U/D group = .125 ± .031 (M ± SD); F T1 (1;49) = 7.60; p = .008]. ANCOVA analysis showed no significant differences between groups for either E loc (Table 3 ) and the Q metric (Table 4 ). We also did not find statistically significant differences between groups for the A c and BC metrics. Only a tendency near to significance has emerged for the BC metric in the beta frequency band. Full data on A c and BC results are presented in Supplementary Tables 2 and 3 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 23,
+      "chunk_id": "3b2bfe9d-9422-4f06-a409-dd78dc1d6b9a",
+      "cited_text": "Figure 2. Open in a new tab Averaged network matrices for all standard frequency bands (i.e., delta, theta, alpha, beta and gamma) for both conditions (i.e., pre AAI and post AAI), for both groups (i.e., U/D unresolved/disorganized state of mind in relation to attachment group, O/R organized/resolved state of mind in relation to attachment group). Points on matrices axes represent ROIs going from 1 to 84. Table 2. ANCOVAs results for global efficiency (E glob ). <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Variable",
+            "Time",
+            "O/R (N = 29) M ± SD",
+            "U/D (N = 21) M ± SD",
+            "Test statistics",
+            "Cohen's"
+          ],
+          [
+            "E",
+            "T0",
+            ".167 ± .043",
+            ".164 ± .032",
+            "F",
+            ".025"
+          ],
+          [
+            "^^",
+            "T1",
+            ".158 ± .037",
+            ".154 ± .045",
+            "^^",
+            "^^"
+          ],
+          [
+            "E",
+            "T0",
+            ".161 ± .039",
+            ".161 ± .038",
+            "F",
+            ".026*"
+          ],
+          [
+            "^^",
+            "T1",
+            ".163 ± .031",
+            ".164 ± .040",
+            "^^",
+            "^^"
+          ],
+          [
+            "E",
+            "T0",
+            ".140 ± .027",
+            ".131 ± .024",
+            "F",
+            ".382"
+          ],
+          [
+            "^^",
+            "T1",
+            ".142 ± .033",
+            ".123 ± .034",
+            "^^",
+            "^^"
+          ],
+          [
+            "E",
+            "T0",
+            ".157 ± .035",
+            ".",
+            "F",
+            ".662"
+          ],
+          [
+            "^^",
+            "T1",
+            ".152 ±",
+            ".125 ±",
+            "^^",
+            "^^"
+          ],
+          [
+            "E",
+            "T0",
+            ".151 ± .034",
+            ".141 ± .036",
+            "F",
+            ".452*"
+          ],
+          [
+            "^^",
+            "T1",
+            ".147 ± .042",
+            ".153 ± .035",
+            "^^",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 24,
+      "chunk_id": "63c2f1a1-8a1d-4179-bb3a-f625397f3e9a",
+      "cited_text": "E glob , E loc , and Q ANCOVAs were performed separately, applying a formal Bonferroni correction for each family of comparisons by dividing the limit of significance by the number of comparisons (i.e., five frequency bands: delta, theta, alpha, beta and gamma). Thus, the threshold level for significance was p = .05/5 = .01. To determine the effect size, Cohen's d ppc2 values were calculated ( 86 ; equation number 8). Similarly, also for A c and BC the same statistical analyses have been performed. All statistical analyses were performed using SPSS (version 18.0)."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 25,
+      "chunk_id": "fb395416-728d-4b80-b516-d078fc6b1c99",
+      "cited_text": "Two main results have emerged. Partly in agreement with our hypothesis, the results show that, after exposure to AAI, compared with individuals with O/R state of mind, the individuals with U/D showed reduced global efficiency in the beta frequency band. There were no statistically significant differences in the other frequency bands examined. Contrary to expectations, there were no significant differences in local efficiency and modularity when comparing the groups after AAI. Similarly, no statistically significant differences emerged for the metrics of assortativity and betweenness centrality, suggesting that activation of attachment memories is more likely to affect cortical connectivity for the integrative network metric than for the metrics of segregation, resilience, and centrality. These results appear particularly interesting given the absence of differences in clinical variables (i.e., BDI, STAI-T, and GSI scores). In other words, our results suggest that U/D state of mind in absence of psychiatric diagnosis or psychopathological conditions could affect integration but not segregation and alter optimal mental functioning based on the balance between segregation and integration of information 33 – 35 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 26,
+      "chunk_id": "10b08d2f-0478-44b0-804a-b0b2be7cd524",
+      "cited_text": "Open in a new tab Mean and standard deviation values for T1 are not adjusted for covariates (i.e., gender, age, and baseline EEG brain network metrics). Significant tests are reported in bold. M mean, SD standard deviation, E glob global efficiency, O/R organized/resolved group, U/D unresolved/disorganized group, T0 pre Adult Attachment Interview, T1 post Adult Attachment Interview. *Absolute value. Table 3. ANCOVAs results for local efficiency (E loc ). <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Variable",
+            "Time",
+            "O/R (N = 29) M ± SD",
+            "U/D (N = 21) M ± SD",
+            "Test statistics",
+            "Cohen's"
+          ],
+          [
+            "E",
+            "T0",
+            ".095 ± .062",
+            ".099 ± .058",
+            "F",
+            ".114*"
+          ],
+          [
+            "",
+            "T1",
+            ".104 ± .050",
+            ".115 ± .057",
+            "^^",
+            "^^"
+          ],
+          [
+            "E",
+            "T0",
+            ".098 ± .053",
+            ".100 ± .055",
+            "F",
+            ".512"
+          ],
+          [
+            "^^",
+            "T1",
+            ".136 ± .047",
+            ".110 ± .056",
+            "^^",
+            "^^"
+          ],
+          [
+            "E",
+            "T0",
+            ".160 ± .071",
+            ".159 ± .062",
+            "F",
+            ".175*"
+          ],
+          [
+            "^^",
+            "T1",
+            ".161 ± .073",
+            ".172 ± .076",
+            "^^",
+            "^^"
+          ],
+          [
+            "E",
+            "T0",
+            ".148 ± .043",
+            ".143 ± .056",
+            "F",
+            ".524*"
+          ],
+          [
+            "^^",
+            "T1",
+            ".137 ± .067",
+            ".158 ± .047",
+            "^^",
+            "^^"
+          ],
+          [
+            "E",
+            "T0",
+            ".150 ± .066",
+            ".160 ± .067",
+            "F",
+            ".163"
+          ],
+          [
+            "^^",
+            "T1",
+            ".142 ± .053",
+            ".141 ± .065",
+            "^^",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 27,
+      "chunk_id": "f9f83b2c-f6f9-4d99-aa90-cff61a49a753",
+      "cited_text": "Open in a new tab Mean and standard deviation values for T1 are not adjusted for covariates (i.e., gender, age, and baseline EEG brain network metrics). M mean, SD standard deviation, E loc local efficiency, O/R organized/resolved group, U/D unresolved/disorganized group, T0 pre Adult Attachment Interview, T1 post Adult Attachment Interview. *Absolute value. Table 4. ANCOVA's results for modularity (Q). <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Variable",
+            "Time",
+            "O/R (N = 29) M ± SD",
+            "U/D (N = 21) M ± SD",
+            "Test statistics",
+            "Cohen's"
+          ],
+          [
+            "Q—delta",
+            "T0",
+            ".390 ± .115",
+            ".382 ± .111",
+            "F",
+            ".130*"
+          ],
+          [
+            "^^",
+            "T1",
+            ".362 ± .120",
+            ".369 ± .132",
+            "^^",
+            "^^"
+          ],
+          [
+            "Q—theta",
+            "T0",
+            ".392 ± .106",
+            ".392 ± .114",
+            "F",
+            ".063"
+          ],
+          [
+            "^^",
+            "T1",
+            ".407 ± .094",
+            ".400 ± .113",
+            "^^",
+            "^^"
+          ],
+          [
+            "Q—alpha",
+            "T0",
+            ".324 ± .091",
+            ".287 ± .097",
+            "F",
+            ".116"
+          ],
+          [
+            "^^",
+            "T1",
+            ".307 ± .083",
+            ".259 ± .096",
+            "^^",
+            "^^"
+          ],
+          [
+            "Q—beta",
+            "T0",
+            ".394 ± .071",
+            ".378 ± .105",
+            "F",
+            ".329"
+          ],
+          [
+            "^^",
+            "T1",
+            ".376 ± .104",
+            ".331 ± .105",
+            "^^",
+            "^^"
+          ],
+          [
+            "Q—gamma",
+            "T0",
+            ".369 ± .109",
+            ".333 ± .123",
+            "F",
+            ".659*"
+          ],
+          [
+            "^^",
+            "T1",
+            ".357 ± .119",
+            ".398 ± .106",
+            "^^",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 28,
+      "chunk_id": "6be53da5-ce33-462a-9e97-8b312d11ec83",
+      "cited_text": "Subject terms: Psychology, Cognitive neuroscience, Social neuroscience Introduction Attachment trauma is of paramount importance from a clinical perspective because, along with other forms of childhood maltreatment, it is considered the most significant predictor of poor mental health across the lifespan and is also associated with clinical severity and treatment resistance, particularly because of its disorganizing and dysregulating effects on high level mental functioning 1 – 3 . According to attachment theory 4 , early and repeated interactions with caregivers are encoded in memory and form internal working models (IWMs) of the self and attachment figures. IWMs are cognitive structures in which memories of past interactions with caregivers are stored and orient expectations towards their responsiveness to requests for care and comfort 4 . Although IWMs may change as a result of later attachment experiences, early IWMs appear to remain stable over time and modulate interactions with attachment figures throughout life 5 , 6 , providing the basis for individual differences in adult attachment strategies and states of mind."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 29,
+      "chunk_id": "61d46914-d844-4ca7-ace4-8deaec4cfd12",
+      "cited_text": "U/D attachment shows a high prevalence in clinical samples in various psychiatric disorders 13 , suggesting that it could be considered a trans-diagnostic risk factor for psychopathology 14 . U/D individuals also frequently reported early childhood trauma such as repeated interactions with an overtly maltreating parent or with a neglecting, frightening, or withdrawing caregiver in early childhood 15 – 17 . For all these reasons, the term attachment trauma has been proposed to describe the most severe and enduring forms of U/D attachment 11 , 18 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 30,
+      "chunk_id": "8dfe4bb4-3231-457a-9ec9-cc071f89f342",
+      "cited_text": "From a clinical point of view, several authors hypothesized that the repeated threatening and contradictory interactions of attachment disorganization could lead to a simultaneous and competitive activation of the attachment and defensive systems at the same moment towards the same person 10 , 16 , 93 , resulting in an intersubjective process that hamper the integrated and organized development of mental functions 15 , 94 . Therefore, it has been suggested that, in individuals with U/D states of mind, activation of attachment memories may act as a traumatic trigger for disintegrative processes that impair optimal functioning of higher-order mental functions in ways that are not different from other trauma-related pathogenic processes involving executive and regulatory functions, self-related processes, social cognition, and mentalization 11 , 20 , 56 , 90 , 95 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 31,
+      "chunk_id": "1e9beb2e-06ba-4733-a577-8436dd082632",
+      "cited_text": "In recent decades, brain imaging techniques have been used repeatedly to elucidate mechanisms related to the pathophysiology of U/D. In particular, some studies provided preliminary evidence for the hypothesis of dysregulatory and disintegrative effects of U/D attachment on both autonomic arousal regulation and brain connectivity 19 – 22 , which is thought to form the neurophysiological basis of emotion regulation, risk detection, cognitive abilities, reward system, self-consciousness, social cognition, and autobiographical memory 23 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 32,
+      "chunk_id": "f9f54f4d-48aa-4442-8a63-9c07310dc804",
+      "cited_text": "Zingaretti P, et al. Heart rate variability in response to the recall of attachment memories. Attach. Hum. Dev. 2020;22(6):643–652. doi: 10.1080/14616734.2019.1680712. [ DOI ] [ PubMed ] [ Google Scholar ] Farina B, et al. Memories of attachment hamper EEG cortical connectivity in dissociative patients. Eur. Arch. Psychiatry Clin. Neurosci. 2014;264(5):449–458. doi: 10.1007/s00406-013-0461-9. [ DOI ] [ PubMed ] [ Google Scholar ] Riem M, et al. General psychopathology factor and unresolved-disorganized attachment uniquely correlated to white matter integrity using diffusion tensor imaging. Behav. Brain Res. 2019;359:1–8. doi: 10.1016/j.bbr.2018.10.014. [ DOI ] [ PubMed ] [ Google Scholar ] Oosterman M, et al. Autonomic reactivity in relation to attachment and early adversity among foster children. Dev Psychopathol. 2010;22(1):109–118. doi: 10.1017/S0954579409990290. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Teicher MH, et al. The effects of childhood maltreatment on brain structure, function and connectivity. Nat. Rev. Neurosci. 2016;17(10):652. doi: 10.1038/nrn.2016.111. [ DOI ] [ PubMed ] [ Google Scholar ] Bullmore E, Sporns O. Complex brain networks: Graph theoretical analysis of structural and functional systems. Nat. Rev. Neurosci. 2009;10(3):186–198. doi: 10.1038/nrn2575. [ DOI ] [ PubMed ] [ Google Scholar ] Sporns O. Networks of the Brain. MIT Press; 2010. [ Google Scholar ] Sporns O. Network attributes for segregation and integration in the human brain. Curr. Opin. Neurobiol. 2013;23(2):162–171. doi: 10.1016/j.conb.2012.11.015. [ DOI ] [ PubMed ] [ Google Scholar ] Achard S, Bullmore E. Efficiency and cost of economical brain functional networks. PLoS Comput. Biol. 2007;3(2):e17. doi: 10.1371/journal.pcbi.0030017. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Latora V, Marchiori M. Efficient behavior of small-world networks. Phys. Rev. Lett. 2001;87(19):198701. doi: 10.1103/PhysRevLett.87.198701. [ DOI ] [ PubMed ] [ Google Scholar ] Newman ME. Modularity and community structure in networks. Proc. Natl. Acad. Sci. 2006;103(23):8577–8582. doi: 10.1073/pnas.0601602103. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Newman MEJ. Fast algorithm for detecting community structure in networks. Phys. Rev. E. 2004;69(6):066133. doi: 10.1103/PhysRevE.69.066133. [ DOI ] [ PubMed ] [ Google Scholar ] Reichardt J, Bornholdt S. Statistical mechanics of community detection. Phys. Rev. E. 2006;74(1):016110. doi: 10.1103/PhysRevE.74.016110. [ DOI ] [ PubMed ] [ Google Scholar ] Rubinov M, Sporns O. Complex network measures of brain connectivity: Uses and interpretations. Neuroimage. 2010;52(3):1059–1069. doi: 10.1016/j.neuroimage.2009.10.003. [ DOI ] [ PubMed ] [ Google Scholar ] Gordon EM, et al. Three distinct sets of connector hubs integrate human brain function. Cell Rep. 2018;24(7):1687–16954. doi: 10.1016/j.celrep.2018.07.050. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Deco G, et al. Rethinking segregation and integration: Contributions of whole-brain modelling. Nat. Rev. Neurosci. 2015;16(7):430–439. doi: 10.1038/nrn3963. [ DOI ] [ PubMed ] [ Google Scholar ] Park H-J, Friston K. Structural and functional brain networks: from connections to cognition. Science. 2013;342:6158. doi: 10.1126/science.1238411. [ DOI ] [ PubMed ] [ Google Scholar ] Mohagheghian F, et al. Altered effective brain network topology in tinnitus: An EEG source connectivity analysis. Biomed. Signal Process. Control. 2021;64:102331. [ Google Scholar ] van der Hart O. Trauma-related dissociation: An analysis of two conflicting models. Eur. J. Trauma Dissociat. 2021;5(4):100210. [ Google Scholar ] Liotti, G.A.a.d.D.a.t.d.d.D.-V.a.b. Attachment and dissociation . in Dissociation and the Dissociative Disorders: DSM-V and Beyond (Dell, P.F. & O'Neil, J.A. Eds.). 53–65. (Routledge, 2009)."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 33,
+      "chunk_id": "83b34964-9484-4ce0-975b-d0b204dead0e",
+      "cited_text": "Farina, B. & Mears, R. The traumatic disintegration dimension. in Dissociation and the Dissociative Disorders: Past, Present, Future (Dorahy, M. & Gold, S. Eds.). (Routledge, 2022). Schimmenti A. The Relationship Between Attachment and Dissociation: Theory, Research and Clinical Implications, in Dissociation and The Dissociative Disorders: Past, Present, Future. Routlegde; 2022. [ Google Scholar ] Dozier M, Kobak RR. Psychophysiology in attachment interviews: Converging evidence for deactivating strategies. Child Dev. 1992;63(6):1473–1480. [ PubMed ] [ Google Scholar ] Phaf H, Rotteveel M. Affective monitoring: A generic mechanism for affect elicitation. Front. Psychol. 2012;3:47. doi: 10.3389/fpsyg.2012.00047. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wang XJ. Neurophysiological and computational principles of cortical rhythms in cognition. Physiol. Rev. 2010;90(3):1195–1268. doi: 10.1152/physrev.00035.2008. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Miskovic V, Schmidt LA. Cross-regional cortical synchronization during affective image viewing. Brain Res. 2010;1362:102–111. doi: 10.1016/j.brainres.2010.09.102. [ DOI ] [ PubMed ] [ Google Scholar ] Singer, W. The ongoing search for the neuronal correlate of consciousness in Open MIND (M. T. & W. J. M. Eds.) (MIND Group, 2014). Uhlhaas P, et al. Neural synchrony in cortical networks: History, concept and current status. Front. Integr. Neurosci. 2009;3:17. doi: 10.3389/neuro.07.017.2009. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Imperatori C, et al. Modification of EEG power spectra and EEG connectivity in autobiographical memory: A sLORETA study. Cogn. Process. 2014;15(3):351–361. doi: 10.1007/s10339-014-0605-5. [ DOI ] [ PubMed ] [ Google Scholar ] Gander M, Buchheim A. Attachment classification, psychophysiology and frontal EEG asymmetry across the lifespan: A review. Front. Hum. Neurosci. 2015;9:79. doi: 10.3389/fnhum.2015.00079. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Newman ME. Assortative mixing in networks. Phys. Rev. Lett. 2002;89(20):208701. doi: 10.1103/PhysRevLett.89.208701. [ DOI ] [ PubMed ] [ Google Scholar ] Kintali, S. Betweenness Centrality: Algorithms and Lower Bounds. arXiv preprint:arXiv:0809.1906 (2008). Thomson P, Jaque SV. Adverse childhood experiences (ACE) and adult attachment interview (AAI) in a non-clinical population. Child Abuse Negl. 2017;70:255–263. doi: 10.1016/j.chiabu.2017.06.001. [ DOI ] [ PubMed ] [ Google Scholar ] Ardito RB, et al. Attachment representations in adults with congenital blindness: Association with maternal interactive behaviors during childhood. Psychol. Rep. 2004;95(1):263–274. doi: 10.2466/pr0.95.1.263-274. [ DOI ] [ PubMed ] [ Google Scholar ] Adenzato M, Ardito RB, Izard E. Impact of maternal directiveness and overprotectiveness on the personality development of a sample of individuals with acquired blindness. Soc. Behav. Personal. Int. J. 2006;34(1):17–26. [ Google Scholar ] Parker G, et al. The development of a refined measure of dysfunctional parenting and assessment of its relevance in patients with affective disorders. Psychol. Med. 1997;27(5):1193–1203. doi: 10.1017/s003329179700545x. [ DOI ] [ PubMed ] [ Google Scholar ] Manassis K, et al. Assessing attachment: convergent validity of the adult attachment interview and the parental bonding instrument. Aust. N. Z. J. Psychiatry. 1999;33(4):559–567. doi: 10.1080/j.1440-1614.1999.00560.x. [ DOI ] [ PubMed ] [ Google Scholar ] Adenzato M, et al. Activating attachment memories affects default mode network in a non-clinical sample with perceived dysfunctional parenting: An EEG functional connectivity study. Behav. Brain Res. 2019;372:112059. doi: 10.1016/j.bbr.2019.112059. [ DOI ] [ PubMed ] [ Google Scholar ] Imperatori C, et al. Default mode network alterations in individuals with high-trait-anxiety: an EEG functional connectivity study. J. Affect. Disord. 2019;246:611–618. doi: 10.1016/j.jad.2018.12.071. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 34,
+      "chunk_id": "45427e35-eaad-43bb-b55b-8afd07900199",
+      "cited_text": "Lippard ET, Nemeroff CB. The devastating clinical consequences of child abuse and neglect: Increased disease vulnerability and poor treatment response in mood disorders. Am. J. Psychiatry. 2020;177(1):20–36. doi: 10.1176/appi.ajp.2019.19010020. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Terpou BA, et al. The effects of trauma on brain and body: A unifying role for the midbrain periaqueductal gray. J. Neurosci. Res. 2019;97(9):1110–1140. doi: 10.1002/jnr.24447. [ DOI ] [ PubMed ] [ Google Scholar ] Bowlby J. Attachment and Loss. London: Hogarth Press; 1982. [ Google Scholar ] Cassidy J. Emotion regulation: Influences of attachment relationships. Monogr. Soc. Res. Child Dev. 1994;59(2–3):228–249. [ PubMed ] [ Google Scholar ] Main, M., Kaplan, N. & Cassidy, J. Security in infancy, childhood, and adulthood: A move to the level of representation. in Monographs of the Society for Research in Child Development . 66–104. (1985). Ainsworth, M.D.S. Attachment: Retrospect and prospect . in The Place of Attachment in Human Behavior (Parkes, J.S.-H.E. C. M. Eds.). 3–30. (Basic Books, 1982). Main M. Cross-cultural studies of attachment organization: Recent studies, changing methodologies, and the concept of conditional strategies. Hum. Dev. 1990;33(1):48–61. [ Google Scholar ] Hesse, E. The adult attachment interview: Protocol, method of analysis, and empirical studies. in Handbook of Attachment: Theory, Research, and Clinical Applications (Cassidy, P. R. Ed.). 552–598. (The Guilford Press, 2018). Liotti G. Trauma, dissociation, and disorganized attachment: Three strands of a single braid. Psychother. Theory Res. Pract. Train. 2004;41(4):472. [ Google Scholar ] Farina B, Liotti M, Imperatori C. The role of attachment trauma and disintegrative pathogenic processes in the traumatic-dissociative dimension. Front. Psychol. 2019;10:933. doi: 10.3389/fpsyg.2019.00933. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lyons-Ruth, K. & Jacobvitz, D. Attachment disorganization: Unresolved loss, relational violence, and lapses in behavioral and attentional strategies. in Handbook of Attachment: Theory, Research, and Clinical Applications (Cassidy, P. R. Ed.). 520–554. (The Guilford Press, 1999). Bakermans-Kranenburg MJ, van IJzendoorn MH. The first 10,000 adult attachment interviews: Distributions of adult attachment representations in clinical and non-clinical groups. Attach. Hum. Dev. 2009;11(3):223–263. doi: 10.1080/14616730902814762. [ DOI ] [ PubMed ] [ Google Scholar ] Luyten P, Campbell C, Fonagy P. Borderline personality disorder, complex trauma, and problems with self and identity: A social-communicative approach. J. Pers. 2020;88(1):88–105. doi: 10.1111/jopy.12483. [ DOI ] [ PubMed ] [ Google Scholar ] Granqvist P, et al. Disorganized attachment in infancy: a review of the phenomenon and its implications for clinicians and policy-makers. Attach. Hum. Dev. 2017;19(6):534–558. doi: 10.1080/14616734.2017.1354040. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Main, M. & Hesse, E. Parents' unresolved traumatic experiences are related to infant disorganized attachment status: Is frightened and/or frightening parental behavior the linking mechanism? in Attachment in the Preschool Years: Theory, Research, and Intervention (Greenberg, M.T., Cicchetti, D. & Cummings, E. M. Eds.). 161–182. (University of Chicago Press, 1990). Schore, A.N. Attachment trauma and the developing right brain: Origins of pathological dissociation. in Dissociation and the Dissociative Disorders: DSM-V and Beyond (Dell, P.F., O'Neil, J.A. Eds.). 107–141. (Taylor & Francis Group, 2009). Isobel S, Goodyear M, Foster K. Psychological trauma in the context of familial relationships: A concept analysis. Trauma Violence Abuse. 2019;20(4):549–559. doi: 10.1177/1524838017726424. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 35,
+      "chunk_id": "97cc0b00-f83b-4438-973f-443412ba1744",
+      "cited_text": "Pascual-Marqui RD, et al. Assessing interactions in the brain with exact low-resolution electromagnetic tomography. Philos. Trans. A Math. Phys. Eng. Sci. 1952;2011(369):3768–3784. doi: 10.1098/rsta.2011.0081. [ DOI ] [ PubMed ] [ Google Scholar ] Canuet L, et al. Resting-state EEG source localization and functional connectivity in schizophrenia-like psychosis of epilepsy. PLoS ONE. 2011;6(11):e27863. doi: 10.1371/journal.pone.0027863. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Olbrich S, et al. Functional connectivity in major depression: Increased phase synchronization between frontal cortical EEG-source estimates. Psychiatry Res. Neuroimaging. 2014;222(1–2):91–99. doi: 10.1016/j.pscychresns.2014.02.010. [ DOI ] [ PubMed ] [ Google Scholar ] De Vico Fallani F, Latora V, Chavez M. A topological criterion for filtering information in complex brain networks. PLoS Comput. Biol. 2017;13(1):e1005305. doi: 10.1371/journal.pcbi.1005305. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bullmore E, Sporns O. The economy of brain network organization. Nat. Rev. Neurosci. 2012;13(5):336–349. doi: 10.1038/nrn3214. [ DOI ] [ PubMed ] [ Google Scholar ] Roberts, J.E. & Bell, M.A. Two- and Three-Dimensional Mental Rotation Tasks Lead to Different Parietal Laterality for Men and Women. 2003(0167-8760 (Print)). [ DOI ] [ PubMed ] Pantazis D, et al. A novel ANCOVA design for analysis of MEG data with application to a visual attention study. Neuroimage. 2009;44(1):164–174. doi: 10.1016/j.neuroimage.2008.07.012. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Harmon-Jones E, Sigelman J. State anger and prefrontal brain activity: Evidence that insult-related relative left-prefrontal activation is associated with experienced anger and aggression. J. Pers. Soc. Psychol. 2001;80(5):797. [ PubMed ] [ Google Scholar ] Miraglia F, et al. Small-worldness characteristics and its gender relation in specific hemispheric networks. Neuroscience. 2015;310:1–11. doi: 10.1016/j.neuroscience.2015.09.028. [ DOI ] [ PubMed ] [ Google Scholar ] Morris SB. Estimating effect sizes from pretest-posttest-control group designs. Organ. Res. Methods. 2008;11(2):364–386. [ Google Scholar ] Smith R, et al. Higher levels of trait emotional awareness are associated with more efficient global information integration throughout the brain: A graph-theoretic analysis of resting state functional connectivity. Soc. Cognit. Affect. Neurosci. 2018;13(7):665–675. doi: 10.1093/scan/nsy047. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Terpou BA, et al. The hijacked self: Disrupted functional connectivity between the periaqueductal gray and the default mode network in posttraumatic stress disorder using dynamic causal modeling. NeuroImage Clin. 2020;27:102345. doi: 10.1016/j.nicl.2020.102345. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Mars RB, et al. On the relationship between the \"default mode network\" and the \"social brain\". Front. Hum. Neurosci. 2012;6:189. doi: 10.3389/fnhum.2012.00189. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lanius RA, Terpou BA, McKinnon MC. The sense of self in the aftermath of trauma: Lessons from the default mode network in posttraumatic stress disorder. Eur. J. Psychotraumatol. 2020;11(1):1807703. doi: 10.1080/20008198.2020.1807703. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Meares R. A Dissociation Model of Borderline Personality Disorder (Norton Series on Interpersonal Neurobiology) WW Norton & Company; 2012. [ Google Scholar ] Jacobvitz D, Reisz S. Disorganized and unresolved states in adulthood. Curr. Opin. Psychol. 2019;25:172–176. doi: 10.1016/j.copsyc.2018.06.006. [ DOI ] [ PubMed ] [ Google Scholar ] Van der Hart, O., Nijenhuis, E.R. & Steele, K. The Haunted Self: Structural Dissociation and the Treatment of Chronic Traumatization . (WW Norton & Company, 2006). Carlson, E.A., Yates, T. M., & Sroufe, L. A. Dissociation and Dissociative Disorders: DSM-V and Beyond. 39–52. (Routledge, 2009)."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 36,
+      "chunk_id": "e63716d3-bd4b-40c3-97c2-f401eccde099",
+      "cited_text": "By examining changes in the balance between segregation and integration of information 32 – 35 and integrative/disintegrative processes 32 , 36 , these metrics may be particularly useful for understanding the pathophysiology of U/D attachment, which is thought to be characterized by dis-integration of high-level mental functioning 37 – 40 . To our knowledge no studies have investigated the functional connectivity patterns associated with U/D attachment using network analysis. Therefore, the main aim of the current study was to investigate how network metrics in electroencephalography (EEG) frequency bands change after exposure to the Adult Attachment Interview (AAI) in individuals with a U/D state of mind compared to those with organized/resolved (O/R) one. Indeed, a highly demanding task such as AAI, which involves highly integrated cognitive and affective processes (e.g., autobiographical memory, metacognitive monitoring, emotional regulation) 41 , requires integrative mental activity that can be observed in large-scale cortical network 20 . For the above reasons, in this study we have focused mainly on network metrics that reflect functional integration (i.e., global efficiency) and functional segregation (i.e., local efficiency and modularity). In accordance with the view that the U/D state of mind is characterized by dis-integration of high-level mental functioning 37 – 40 , we hypothesized that retrieval of attachment memories in individuals with the U/D state of mind might alter network efficiency (both global and local) as well as modularity in the frequency bands (i.e., beta and gamma) involved in higher-order integrative mental functions 42 – 47 . Considering that network analysis offers many other measures for studying cerebral function and that “ a relatively untapped area of research is that of neurophysiological correlates of unresolved attachment pattern in adults ” 48 , we exploratively investigated other network metrics. Specifically, we computed assortativity 49 and betweenness centrality (BC) 50 which are, respectively, measures of resilience (i.e., the vulnerability of a network) and centrality (i.e., the relevance of nodes in a given network) 32 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 37,
+      "chunk_id": "f6614067-0843-4b82-a085-a32dea11cf25",
+      "cited_text": "In agreement with previous studies 20 , 56 , these results suggest that AAI is a very demanding task that requires highly integrated mental activity in terms of cognitive and affective processes and an increase in global efficiency that may be associated with increased widespread functional connectivity in healthy individuals. Since global efficiency is considered a measure of network integration 27 , our results may shed light on pathogenic functional network processes related to activation of attachment memories in individuals with U/D state of mind without psychiatric disorder."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 38,
+      "chunk_id": "2a3c61eb-b66b-4ec8-af0f-a8109cbf0c43",
+      "cited_text": "The present results seem to be in agreement with previous studies reporting altered integration between cortical and cortical-subcortical structures in clinical samples 1 , 20 , 23 . However, there are some differences worth investigating. For example, a previous EEG study on functional connectivity 20 reported that dissociative patients had lower functional connectivity among widespread cortical regions in high frequency bands after exposure to AAI, compared to controls. This suggests that this pattern may reflect poor integrative mental processes required during retrieval of attachment-related memories, which are known to be impaired in these patients, but also more generally in individuals with a disorganized state of mind in relation to attachment 9 , 10 . Nevertheless, in our study we did not observe changes in segregation metrics, that we expected to be indicative of dissociation. It could be argued that our sample in the present study did not show clinical symptoms of dissociation and that the possible relationship between segregation changes and dissociation should be investigated in clinical samples with compartmentalization symptoms 96 . Indeed, Liotti 97 hypothesized that the threatening and paradoxical intersubjective experience of disorganized attachment may constitute only a predisposition to later dissociation regarded as compartmentalization of self-experiences and that other subsequent and long-lasting traumatic experiences after early disorganized attachment are necessary for clinically relevant dissociative symptoms to develop. This hypothesis has been supported by controlled longitudinal studies 98 , 99 . We, therefore, argue that in our non-clinical sample disorganized attachment-related memories temporarily impaired global integrative capacity without affecting the more stable segregation functioning that likely plays a role in dissociative disorders 11 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 39,
+      "chunk_id": "5d5a2087-d3d0-4dc0-88a1-9a4b944a501e",
+      "cited_text": "An important advance in neuroscience research that represents a significant new approach to studying the functional and structural organization of brain connectivity is network analysis 24 . This method is based on graph theory and provides valuable information about the balance between segregation and integration processes that define brain function through a wide range of metrics 24 – 26 . In the field of brain network analysis, one measure of parallel information transfer in the brain functional network is efficiency, which can be computed as global (E glob ) and local (E loc ) efficiency. These efficiency metrics offer several advantages for evaluating the properties of functional brain networks from both conceptual and technical perspectives 27 . Particularly, while E glob is considered to assess long range information transfer referring to integration capacity, E loc is a measure of short range (i.e., local) information exchanging 28 referring to segregation capacity. Another metric that evaluates such specific capacity is modularity, which is considered an advanced measure of segregation quantifying the extent to which the whole network can be divided into non-overlapping and defined groups of nodes 29 – 32 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 40,
+      "chunk_id": "d8bf9b28-4c03-4536-807e-de199ea331d4",
+      "cited_text": "It has been reported in the literature that high-frequency oscillations (i.e., beta and gamma oscillations) and, in particular, dynamic, large-scale brain networks operating at these frequencies appear to be involved in higher-order cognitive processes, including sensorimotor integration, consciousness, attention, memory, and affective processes 42 – 46 . Indeed, it is well known that high globally efficient information exchange across all the network and functional connectivity would promote highly integrated mental processes such as emotional awareness 87 and emotion regulation 44 , 88 , executive cognitive functions 81 , social cognition and mentalization 89 and self-related mental processes such as autobiographical memory, self-consciousness and its properties of self-coherence, self‐continuity, self-embodiment, and sense of agency 88 , 90 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 41,
+      "chunk_id": "0582de13-5116-4324-828d-388121734847",
+      "cited_text": "According to this literature, our finding seems to suggest that the decrease in cortical global efficiency observed in the U/D group may reflect state-dependent impairments in higher-order affective, cognitive, and metacognitive processes triggered by traumatic attachment memories of AAI and affecting mentalization, autobiographical memory, and emotion regulation. Consistently, U/D state of mind is associated with high-level alterations in integrative mental functioning, leading to impairments in cognitive, meta-cognitive and emotional regulation 11 , 20 , 56 , 91 . Indeed, individuals with U/D attachment-related state of mind show signs of impaired mental integration when discussing potentially traumatic experiences (e.g., transient alterations in consciousness) 9 , 92 ."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 42,
+      "chunk_id": "79943c90-e2f1-4098-96cd-a55967dedae7",
+      "cited_text": "E glob estimates the efficiency of distant information exchanging in the network. It is inversely correlated with the topological distance between nodes and is described as the numerical average of the inverse shortest path length between all pairs of nodes in the network 28 , 32 . Therefore, higher E glob values reflect higher capability of parallel information exchanging and higher integration of processes 81 . E loc is a measure related to the clustering coefficient and described as the E glob calculated on the neighborhood of nodes 28 , 32 . In the context of complex functional networks such as the brain, E loc is considered a measure of functional segregation 32 . In the current study, the local efficiency of the entire network (E loc ) was computed as the average of the local efficiency over all nodes in the network."
+    },
+    {
+      "source_id": "194716ae-0802-4ade-93e2-12771e56597f",
+      "citation_number": 43,
+      "chunk_id": "44056d70-ee3d-4de0-b7ec-cfbc4aa3fcd5",
+      "cited_text": "Although potentially interesting, our study has some limitations related to EEG, such as the small number of electrodes considered and the intrinsic limit of EEG, which is known to have poor spatial resolution. Future studies should overcome these limitations and investigate integrative/disintegrative processes and, more generally, the topology of functional brain networks related to attachment by considering a broader range of network metrics, including nodal ones to gain a more comprehensive insight into the functioning of large-scale networks in individuals with different attachment-related states of mind after activation of the attachment system. Moreover, future studies should either replicate or discard these data in larger and clinical (e.g., patients with borderline personality disorder) samples. In conclusion, even if there are some aspects limiting the generalizability of these findings, to our knowledge, this is the first study exploring network metrics such as those of efficiency following exposure to AAI in individuals with disorganized and organized state of mind in relation to attachment. Our results show that, compared to individuals with O/R attachment-related state of mind, those with U/D have lower global efficiency after exposure to AAI suggesting poor network integration. These data may help to better understand the neurophysiological patterns underlying the disintegrative effects of retrieving traumatic attachment memories in individuals with disorganized state of mind in relation to attachment."
+    }
+  ]
+}

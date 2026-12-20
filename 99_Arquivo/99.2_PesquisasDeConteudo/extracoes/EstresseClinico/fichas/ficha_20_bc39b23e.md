@@ -1,0 +1,89 @@
+## Source (20) — Individual‐level interventions for reducing occupational stress in healthcare workers - PMC
+
+- **UUID:** `bc39b23e-d520-4ff3-9d62-ac907bbba4e6`
+- **URL:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10175042/
+- **Char count:** `982992` | **Extracted:** 05/12/2026 16:59
+
+### 0. Vancouver Metadata & Study Profile
+- **Authors:** Tamminga SJ, Emal LM, Boschman JS, Levasseur A, Thota A, Ruotsalainen JH, Schelvis RMC, Nieuwenhuijsen K, Molen HF [1-5].
+- **Exact Full Title:** Individual‐level interventions for reducing occupational stress in healthcare workers [1].
+- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Cochrane Database of Systematic Reviews*, 2023, 2023(5):CD002892; DOI: 10.1002/14651858.CD002892.pub6; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10175042/ [1].
+- **Study Design:** Cochrane systematic review and random-effects meta-analysis of human randomised controlled trials (RCTs), comprising 109 individually randomised trials and 8 cluster-RCTs (second update of the 2006 Cochrane Review) [6-10].
+- **Population / Sample:** 117 included RCTs with a total of 11,119 randomised healthcare workers across diverse clinical disciplines (including nurses, physicians, resident physicians, nursing assistants, allied health professionals, physiotherapists, respiratory therapists, social workers, counsellors, psychologists, emergency medical technicians, and direct care workers) [8, 10-23]. Thirty-two studies had ≥ 50 participants per study arm, and 85 studies had < 50 participants per study arm [12, 24].
+
+---
+
+### A. Empirical Measurements & Own Findings
+- **Constructs & Psychometric Instruments Measured:**
+  - **Primary Outcomes (Stress Symptoms & Burnout):** Validated and standardised self-report questionnaires, including the Maslach Burnout Inventory (MBI; 43 studies—utilising the Emotional Exhaustion subscale [MBI-EE] when no summary score was available), Perceived Stress Scale (PSS; 29 studies), Perceived Stress Questionnaire (PSQ), Depression Anxiety Stress Scale (DASS-stress), General Health Questionnaire (GHQ), Oldenburg Burnout Inventory (OBI), Copenhagen Burnout Inventory (CBI), Visual Analogue Scale (VAS) for stress symptoms, Shirom-Melamed Burnout Questionnaire (SMBQ), List of Stress Symptoms (LSS), Copenhagen Psychosocial Questionnaire (COPSOQ), and Stress in General Scale [8, 9, 25-31]. Several included trials also administered the Professional Quality of Life (ProQOL) scale, capturing Burnout, Compassion Satisfaction, and Compassion Fatigue / Secondary Traumatic Stress subscales [32-38].
+  - **Secondary Outcomes:** Psychological symptoms of anxiety and depression (reported in 21 studies using the State-Trait Anxiety Inventory [STAI], Beck Depression Inventory [BDI/BDI-II], Hospital Anxiety and Depression Scale [HADS], DASS, Center for Epidemiologic Studies Depression Scale [CES-D], Brief Symptom Inventory [BSI], Patient Health Questionnaire [PHQ-9], Generalized Anxiety Disorder Scale [GAD-7], and Smith Anxiety Scale) and cost-effectiveness measures (ICERs, incremental cost-per-QALY, cost-benefit ratios) [26, 34, 39-43].
+  - **Follow-up Timeframes:** Short term (≤ 3 months post-intervention), medium term (> 3 to 12 months), and long term (> 12 months) [8, 25].
+  - **Intervention Categorisation:** (1) Focus attention **on** the experience of stress (thoughts, feelings, behaviour); (2) Focus attention **away** from the experience of stress via psychological disengagement; (3) Alter work-related risk factors on an individual level; and (4) Combine two or more approaches [7, 44, 45].
+
+- **Direction of Significant vs. Non-Significant Meta-Analytic Effects (vs. No Intervention / Wait List / Placebo / No Stress-Reduction Intervention):**
+  - **1. Focus ON the experience of stress:**
+    - *Short term (≤ 3 months):* Significant reduction in stress symptoms (SMD −0.37, 95% CI −0.52 to −0.23; 41 RCTs, N = 3,645; low-certainty evidence; I² = 77%; 95% prediction interval −1.19 to 0.45), equivalent to 4.6 fewer points (95% CI 6.4 to 2.8 fewer) on the MBI-EE (0–54 scale) [24, 46, 47]. Sensitivity analysis excluding high-risk-of-bias studies (31 RCTs) yielded SMD −0.49 (95% CI −0.67 to −0.31) [48].
+    - *Medium term (> 3 to 12 months):* Significant reduction in stress symptoms (SMD −0.43, 95% CI −0.71 to −0.14; 19 RCTs, N = 1,851; low-certainty evidence; I² = 88%; 95% prediction interval −1.70 to 0.84), equivalent to 5.3 fewer points (95% CI 8.7 to 1.7 fewer) on the MBI-EE [24, 46, 49]. Sensitivity analysis excluding high-risk-of-bias studies (8 RCTs) yielded SMD −0.41 (95% CI −0.65 to −0.17) [48].
+    - *Long term (> 12 months):* Non-significant / very uncertain effect (MD 0.40, 95% CI −1.50 to 2.30; 1 RCT, N = 68; very low-certainty evidence) [24, 50].
+    - *Psychological symptoms (anxiety and depression):* Non-significant at short term (SMD −0.27, 95% CI −0.58 to 0.03; 8 RCTs, N = 742) and no differences at medium term (3 RCTs, N = 196; no pooled estimate) [51, 52].
+  - **2. Focus AWAY from the experience of stress:**
+    - *Short term (≤ 3 months):* Significant reduction in stress symptoms (SMD −0.55, 95% CI −0.70 to −0.40; 35 RCTs, N = 2,366; low-certainty evidence; I² = 68%; 95% prediction interval −1.33 to 0.23), equivalent to 6.8 fewer points (95% CI 8.6 to 4.9 fewer) on the MBI-EE [53, 54].
+    - *Medium term (> 3 to 12 months):* Significant reduction in stress symptoms (SMD −0.41, 95% CI −0.79 to −0.03; 6 RCTs, N = 427; low-certainty evidence), equivalent to 5.0 fewer points (95% CI 9.7 to 0.4 fewer) on the MBI-EE [53, 55].
+    - *Long term (> 12 months):* No data available [56].
+    - *Psychological symptoms (anxiety and depression):* Significant reduction at short term (SMD −1.07, 95% CI −1.95 to −0.19; 7 RCTs, N = 378); no data for medium or long term [56, 57].
+  - **3. Focus on work-related risk factors on an individual level:**
+    - *Short term (≤ 3 months):* Very uncertain / inconsistent (1 RCT showed reduction: SMD −1.23, 95% CI −2.21 to −0.26; 2 RCTs showed no difference; no pooled estimate; 3 RCTs, N = 87; I² = 70%; very low-certainty evidence) [57, 58].
+    - *Psychological symptoms (medium term):* Non-significant (MD −1.07, 95% CI −2.90 to 0.76; 1 RCT, N = 110) [59].
+  - **4. Combination of intervention types:**
+    - *Short term (≤ 3 months):* Significant reduction in stress symptoms (SMD −0.67, 95% CI −0.95 to −0.39; 15 RCTs, N = 1,003; low-certainty evidence; I² = 77%; 95% prediction interval −1.75 to 0.41), equivalent to 8.2 fewer points (95% CI 11.7 to 4.8 fewer) on the MBI-EE [60, 61].
+    - *Medium term (> 3 to 12 months):* Non-significant / borderline (SMD −0.48, 95% CI −0.95 to 0.00; 6 RCTs, N = 574; low-certainty evidence; I² = 87%) [62, 63].
+    - *Long term (> 12 months):* Non-significant (MD −1.80, 95% CI −5.74 to 2.14; 1 RCT, N = 88; very low-certainty evidence) [64].
+    - *Psychological symptoms (anxiety and depression):* Non-significant at short term (4 RCTs, N = 192; no pooled estimate), medium term (1 RCT, N = 91; MD −2.20, 95% CI −5.88 to 1.48), and long term (1 RCT, N = 88; MD −2.10, 95% CI −5.43 to 1.23) [65-67].
+  - **5. Head-to-Head Comparisons:**
+    - *Focus ON vs. Focus AWAY:* No differences in stress symptoms at short term (3 RCTs, N = 193; no pooled estimate) or medium term (2 RCTs), and no differences in psychological symptoms at short term (1 RCT) or > 3 to 12 months (1 RCT, N = 38; SMD 0.24, 95% CI −0.39 to 0.88) [68-70].
+    - *Combination vs. Focus ON:* No differences in stress symptoms at short term (1 RCT, N = 24) or medium term (1 RCT, N = 24); no data for psychological symptoms [71-73].
+
+---
+
+### B. Secondary Literature & Mechanisms Cited
+- **Etiology & Epidemiology in Healthcare Workers:** Healthcare workers face elevated risk of occupational stress due to organisational factors and imbalances between demands, skills, and social support, which can impair service provision and care quality (Tawfik 2019) [74-76]. Prolonged exposure overwhelms coping capacities and can gradually develop into a Stress-Related Disorder (SRD) (van der Molen 2020) [76]. Global SRD prevalence is difficult to establish due to inconsistent case definitions (De Hert 2020), though burnout symptoms are reported in 30% to 70% of physicians and nurses (Bridgeman 2018) and 56% of anaesthesiologists (Sanfilippo 2017; De Hert 2020) [77].
+- **Symptom Domains:** Stress and SRDs manifest physically (headaches, muscle tension or pain), mentally (impaired concentration), behaviourally (interpersonal conflicts), and emotionally (emotional instability) (van Dam 2021) [76, 78].
+- **Conceptual Models & Coping Mechanisms:** Stress is divided into 'stressors' (environmental characteristics or thoughts causing adverse reactions) and 'strain' (the individual's adverse reaction) (Bamber 2006; Beehr 1987; Knapp 1988) [79]. Cognitive-behavioural approaches aim to modify stressor perception and prevent chronic outcomes (burnout, depression, somatic illness), whereas disengagement/relaxation approaches aim to induce mental and bodily calm to counteract stress agitation by shifting attention away from unpleasant thoughts and feelings (Creswell 2014; Mahdizadeh 2019; Fang 2015; Borges 2021) [79, 80].
+- **Autonomic Breathing Mechanism (cited in an included trial protocol):** Conscious breathing provides direct access to the autonomic nervous system, where inhalation stimulates the sympathetic nervous system (increasing heart rate) and exhalation stimulates the parasympathetic nervous system (decreasing heart rate), enabling mindful breathing to calm the body and mind or energise the nervous system when fatigued or depressed (Burg & Michalak 2011; Mason et al. 2013) [81].
+- **Comparison with Prior Reviews:** Unlike Richardson 2008 (which found larger effects for CBT across general occupations), the authors suggest that healthcare workers frequently confront unmodifiable, inevitable stressors (e.g., patient death, permanent loss of quality of life), where passive coping/disengagement (relaxation, meditation) may be as well-suited as active cognitive-behavioural coping [82]. Prior reviews also reported mixed or positive effects for mindfulness and physical relaxation (Jung 2021; Spinelli 2019; Zhang 2021; Kunzler 2020) [83-85].
+
+---
+
+### C. Deep Extraction by 7-Pillar Items
+- **1. Operational Definition:** The review notes that there is currently no clear definition of work-related stress or consensus case definition for SRDs [77, 78]. It conceptualises stress via two distinct components: 'stressors' (environmental characteristics or thoughts triggering adverse reactions) and 'strain' (the individual's adverse reaction) [79]. The target clinical spectrum spans low levels of stress to moderate distress and burnout, which may or may not progress to depression and anxiety [78]. On the MBI-EE subscale (0–54), scores < 18 indicate low emotional exhaustion and > 36 indicate high emotional exhaustion [86, 87]. (While individual included trials measured Compassion Fatigue and Secondary Traumatic Stress via ProQOL [e.g., 93, 280, 500, 510], the review itself does not provide separate operational definitions for those constructs.)
+- **2. Associated or Derived Emotions:** Stress and burnout are described as co-occurring with or potentially leading to emotional instability, anxiety, and depression [26, 39, 76, 78, 79]. One included trial (Barattucci 2019) specifically targeted recognition of primary emotions (astonishment, disgust, fear, anger, joy/happiness, sadness, and shame) and regulation of anger and fear [88].
+- **3. Phenomenology & Subjective Pain:** Subjective manifestations include perceived distress, emotional exhaustion, depersonalisation, reduced personal accomplishment, impaired concentration, and emotional burden [25, 76, 78, 89].
+- **4. Phases / Temporal Progression:** Prolonged exposure to work-related stressors overwhelms coping capacities, leading to work-related stress, which can gradually progress into a Stress-Related Disorder (SRD), severe distress, burnout, depression, or somatic/psychosomatic illness [74-76, 79].
+- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Within included CBT and resilience interventions, targeted cognitive patterns include automatic thoughts, cognitive distortions, central beliefs/schemas, inefficient attitudes, negative self-statements, and stressor appraisal processes (e.g., Bagheri 2019, Lee 1994, Riley 2017, Sawyer 2021) [90-93].
+- **7. Compensatory Behavioral Patterns:** Documented behavioural manifestations include interpersonal conflicts [76, 78] and fear-driven avoidance behaviours that inhibit proactive engagement and professional socialisation (Frogeli 2020) [94].
+- **10. Main Triggers:** Real-world occupational triggers include organisational factors, imbalances between job demands, skills, and social support, irregular shift schedules, heavy workloads, transition into a new profession, and inevitable clinical events such as patient death or informing patients of permanent loss of quality of life [74, 75, 82, 94, 95].
+- **11. Possible Systemic Origins:** Systemic contributors include organisational healthcare structures, shift-work scheduling, high-acuity clinical environments (e.g., ICU, emergency, oncology, aged care), and workplace culture surrounding mistakes and socialisation [74, 75, 94-96].
+- **14. Systemic Physiological Responses:** Reported physical and autonomic responses include headaches, muscle tension or pain, insomnia/sleep disturbances, gastrointestinal discomfort, fatigue, and cardiovascular/autonomic parameters (blood pressure and heart rate measured in West 1984 and Amutio 2015; sympathetic/parasympathetic heart rate modulation via inhalation/exhalation described in an included yoga intervention) [76, 78, 81, 93, 97, 98].
+- **16. Associated Functional Complaints:** Functional complaints include headaches, muscle tension or pain, impaired concentration, insomnia, gastrointestinal discomfort, and fatigue [76, 78, 93, 95].
+- **17. Typical Relational Consequences:** Relational impacts include conflicts with other people, communication challenges with patients, colleagues, and supervisors, and deterioration in healthcare service provision and quality of care [74-76, 78, 96].
+- **19. Protective & Regulation Strategies:**
+  - *Attention ON Stress:* Cognitive-behavioural therapy, assertiveness training, coping skills training, communication skills training, mindfulness-based stress reduction (MBSR), emotional intelligence/regulation training, and compassion fatigue resiliency programs [44, 90, 92, 97, 99, 100].
+  - *Attention AWAY from Stress:* Relaxation techniques, progressive muscle relaxation (PMR), stretch-release relaxation, massage and aromatherapy massage, mindfulness meditation, yoga, Tai Chi, Qigong, art-based therapy, music, acupuncture/auriculotherapy, and proactive sleep/recovery behaviours [22, 44, 95, 99, 101-103].
+  - *Individual Work-Factor Modification & Combined Approaches:* Adjusting work schedules/workloads, identifying stressors with supervisors, peer-support reflection groups, and multimodal programs combining cognitive, relaxation, and work-focused strategies [7, 11, 44, 104-106].
+- **20. Integrative Psychophysiological Loop:** One included CBT protocol (Bagheri 2019) explicitly models that physiological, cognitive, and behavioural processes interact reciprocally, with cognitive appraisals driving emotional outcomes and subsequent behavioural consequences [90].
+- **21. Biomarkers & Associations with Physical/Mental Conditions:** Chronic occupational stress and burnout are associated with progression to anxiety, depression, and psychosomatic disorders [75, 78, 79]. Physiological/biomarker indices referenced in individual included trials (though not meta-analysed in this review) include systolic and diastolic blood pressure (West 1984) [98], heart rate and blood pressure (Amutio 2015) [97], salivary cortisol (Hilcove 2021; deSouza 2021 protocol) [16, 107], and hair cortisol (2 cm segments, pg/mg, listed in Dahlgren 2022 trial registration) [89].
+
+---
+
+### D. Author-Stated Methodological Limitations
+- **High Risk of Bias:** Most included RCTs had high risk of bias in at least two domains; only four studies had no high-risk domains and no more than two unclear-risk domains [108, 109]. The most pervasive limitation was lack of blinding of participants and personnel (performance bias) and unblinded self-reported outcome assessment (detection bias), meaning observed effects may be partially attributable to placebo effects [24, 109].
+- **Attrition & Missing Data:** 25% of included studies had attrition rates exceeding 20% without clear reporting of whether loss to follow-up was random [110]; nine included studies could not be entered into meta-analyses due to missing data or incompatible dichotomous outcomes [111].
+- **Small Sample Sizes & Imprecision:** 85 of 117 trials had < 50 participants per study arm, contributing to very serious imprecision in several comparisons [12, 24, 73, 112].
+- **Substantial Heterogeneity & Inconsistency:** Considerable statistical heterogeneity (I² = 68% to 88%) was observed across main comparisons, likely reflecting variation in intervention mechanisms within broad categories [47, 49, 54, 57, 61, 63, 109].
+- **Publication Bias & Unreported Compliance:** Funnel plots showed asymmetry (missing negative/null studies) for short- and medium-term comparisons, indicating potential publication bias [47, 49, 54, 61]. Additionally, compliance was unreported in approximately 50% of studies, precluding subgroup analysis by adherence [113].
+- **Scarcity of Long-Term Evidence:** Very few trials assessed outcomes beyond 12 months post-intervention, leaving long-term effectiveness unknown [24, 50, 56, 64, 114, 115].
+
+---
+
+### E. Items Not Covered in This Source
+`0, 6, 8, 9, 12, 13, 15, 18`

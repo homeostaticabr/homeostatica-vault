@@ -1,0 +1,922 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Reading SR [1].\n- **Exact Full Title:** Relationship between Psychosocial Stress and Allostatic Load: Findings from the MIDUS study [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** University of California, Los Angeles (Doctoral dissertation, Doctor of Philosophy in Epidemiology), 2015; `[Journal, Volume(Issue), DOI: Not reported in source]`; URL: https://escholarship.org/content/qt472889td/qt472889td_noSplash_cec8e434a3f6688969ecfd35a9bd624a.pdf [1, 2].\n- **Study Design:** Cross-sectional observational analysis nested within a national longitudinal cohort (Midlife Development in the United States, MIDUS II Resurvey and Biomarker Project), utilizing linear mixed-effect regression models to account for twin-pair clustering [3-6].\n- **Population / Sample:** English-speaking, non-institutionalized adults (ages 34–84 in the biomarker sample) from the MIDUS II Biomarker Project (`n = 1,255`, comprising `n = 1,054` from the national random-digit dial [RDD] and twin RDD subsamples plus `n = 201` from the Milwaukee African-American supplemental sample; 39.3% response rate among 3,191 eligible participants) [7-11]. The final analytic sample was `n = 1,182` (`n = 73` excluded due to missing data), with a mean age of 54.39 years (SD = 11.71) [11, 12]; in the biomarker sample, 56.8% were female, 76.04% non-Hispanic white, 17.39% non-Hispanic black, 3.29% Hispanic, and 3.29% non-Hispanic other [13, 14].\n\n---\n\n### A. Empirical Measurements & Own Findings\n*Note on Target Construct:* This dissertation does not measure **humiliation** as a standalone or explicitly named emotion/construct. It investigates overall psychosocial stress and 11 specific stress domains—including interpersonal and social-evaluative domains such as **discrimination** (e.g., being treated with less courtesy or respect, called names or insulted, threatened or harassed, ethnic/racial/sexual slurs or jokes, and being ignored or not taken seriously) [15-18], **perceived inequality** (including a family item on experiencing *\"shame and embarrassment\"* due to problems with children) [19], **relationship stress**, and **early life stress** (including verbal/physical assault by parents) [20, 21]—in relation to **allostatic load** [3].\n\n- **Dependent Variable (Allostatic Load):** A composite score (range 0–7) summing seven biological system subscale scores (range 0–1 each, representing the proportion of component biomarkers in the high-risk quartile: top 25% for most markers; bottom 25% for blood DHEA-S and parasympathetic HRV markers) derived from 24 biomarkers collected during an overnight General Clinical Research Center (GCRC) visit [7, 22-27]:\n  - *Sympathetic Nervous System (SNS):* 12-hour urine epinephrine (µg/g creatine) and urine norepinephrine (µg/g creatine) [22, 24].\n  - *Parasympathetic Nervous System (PNS / Heart Rate Variability):* SDRR (msec), RMSSD, low-frequency spectral power, and high-frequency spectral power [24].\n  - *Hypothalamic-Pituitary-Adrenal (HPA) Axis:* 12-hour urine cortisol (µg/g creatine) and blood DHEA-S (µg/dL) [22, 25].\n  - *Inflammation:* IL-6 (pg/mL), fibrinogen (mg/dL), CRP (mg/L), sE-Selectin (ng/mL), and sICAM-1 (ng/mL) [25].\n  - *Cardiovascular System:* Resting systolic blood pressure (mmHg), resting diastolic blood pressure (mmHg), and resting heart rate (bpm) [25].\n  - *Metabolic – Glucose Metabolism:* Glycosylated hemoglobin (HbA1c), fasting glucose (mg/dL), and insulin resistance (HOMA-IR) [25].\n  - *Metabolic – Lipids:* Body mass index (BMI), waist-to-hip ratio, triglycerides (mg/dL), HDL cholesterol (mg/dL), and LDL cholesterol (mg/dL) [25].\n  - Mean allostatic load in the analytic sample (`n = 1,182`) was 1.954 (SD = 1.139, range 0–5.567) [12, 28].\n\n- **Independent Variables & Covariates/Moderators:**\n  - *Psychosocial Stress:* A standardized **Summary Index Measure of Overall Stress** (z-score sum of 11 domains) and each of the 11 individual domains: (1) psychological work stress, (2) physical work stress, (3) work-family spillover stress, (4) perceived inequality, (5) relationship stress, (6) neighborhood stress, (7) discrimination, (8) current financial stress, (9) past year problems in the immediate family, (10) stressful life experiences, and (11) early life stress [20, 29, 30].\n  - *Sociodemographics & Health Behaviors:* Age, gender, race/ethnicity, family-adjusted poverty-to-income ratio, educational attainment, marital status, weekly physical activity (minutes), smoking status, and alcohol use [31-34].\n  - *Psychosocial Resources (22 scales):* 6 Psychological Well-Being scales (Ryff: autonomy, environmental mastery, personal growth, positive relations with others, purpose in life, self-acceptance) [35], 9 Coping scales (Carver et al.: positive reinterpretation and growth, active coping, planning, focus on and venting of emotions, denial, behavioral disengagement, using food to cope, problem-focused coping, emotion-focused coping) [36, 37], and 7 Personality Trait scales (neuroticism, extraversion, openness to experience, two versions of conscientiousness, agreeableness, agency) [5, 38, 39].\n\n- **Primary Empirical Findings (Significant vs. Non-Significant Effects):**\n  - *Overall Stress → Allostatic Load (Aims 1 & 2):* Non-significant in the minimally adjusted model (Model 1, `n = 1,242`: \\\\(\\beta = 0.0108\\\\), SE = 0.0354, 95% CI \\\\([-0.0591, 0.0807]\\\\)) [40], but **statistically significant and positive** after adjusting for sociodemographics (Model 2, `n = 1,195`: \\\\(\\beta = 0.1402\\\\), 95% CI \\\\([0.0659, 0.2146]\\\\), \\\\(p = 0.0003\\\\)) and after additional adjustment for health behaviors (Model 3, `n = 1,182`: \\\\(\\beta = 0.1302\\\\), 95% CI \\\\([0.0551, 0.2054]\\\\), \\\\(p = 0.0008\\\\)) [34, 40, 41].\n  - *Individual Stress Domains → Allostatic Load (Fully Adjusted Model 3, `n = 1,182`):* Four domains were **statistically significant positive predictors**: **discrimination** (\\\\(\\beta = 0.1317\\\\), 95% CI \\\\([0.0654, 0.1980]\\\\), \\\\(p = 0.0001\\\\)), **current financial stress** (\\\\(\\beta = 0.1116\\\\), 95% CI \\\\([0.0481, 0.1751]\\\\), \\\\(p = 0.0007\\\\)), **stressful life experiences** (\\\\(\\beta = 0.0908\\\\), 95% CI \\\\([0.0148, 0.1668]\\\\), \\\\(p = 0.0197\\\\)), and **perceived inequality** (\\\\(\\beta = 0.0838\\\\), 95% CI \\\\([0.0043, 0.1633]\\\\), \\\\(p = 0.0391\\\\)) [42-46]. The remaining seven domains were **non-significant** in Model 3: psychological work stress (\\\\(\\beta = 0.0099\\\\)), physical work stress (\\\\(\\beta = 0.0456\\\\)), work-family spillover stress (\\\\(\\beta = -0.0238\\\\)), relationship stress (\\\\(\\beta = 0.0620\\\\)), neighborhood stress (\\\\(\\beta = 0.0592\\\\)), past year problems in the immediate family (\\\\(\\beta = 0.0407\\\\)), and early life stress (\\\\(\\beta = 0.0442\\\\)) [44-48].\n  - *Sociodemographic & Health Behavior Moderation (Aim 3):* **Age** moderated the overall stress–allostatic load association, with ages 55–62 showing a weaker association than ages 34–45 (\\\\(\\beta = -0.2227\\\\), \\\\(p = 0.0301\\\\) individually; \\\\(\\beta = -0.2544\\\\), \\\\(p = 0.0143\\\\) in the combined moderator model) [49-52]; ages 55–62 also attenuated the effects of discrimination (\\\\(\\beta = -0.2131\\\\) individually; \\\\(\\beta = -0.2255\\\\) simultaneously), psychological work stress, physical work stress (simultaneous model), and neighborhood stress (ages 55–62 and 63–84) [53-60]. **Race/ethnicity** moderated overall stress among Hispanic participants (\\\\(\\beta = -0.3440\\\\) individually; \\\\(\\beta = -0.3408\\\\), \\\\(p = 0.0451\\\\) in the combined model; negative slope, based on `n = 38` Hispanics) [50-52, 61]. **Marital status (widowed)** amplified the associations of relationship stress (\\\\(\\beta = 0.3457\\\\), \\\\(p = 0.0025\\\\)), past year family problems (\\\\(\\beta = 0.2895\\\\), \\\\(p = 0.0032\\\\)), stressful life experiences (\\\\(\\beta = 0.3772\\\\), \\\\(p < 0.01\\\\)), and neighborhood stress (\\\\(\\beta = 0.3881\\\\), \\\\(p = 0.0120\\\\) simultaneously) with allostatic load [56, 62-64]. Gender, income, education, physical activity, smoking, and alcohol use were **not** significant moderators in unstratified overall stress models [49, 65, 66].\n  - *Psychosocial Resource Moderation (Aim 4):* **None** of the 22 psychosocial resource scales moderated the overall stress–allostatic load relationship in the full analytic sample [39, 67, 68]. In **stratified analyses**, 11 moderators reached significance within specific subgroups: among ages 46–54, active coping amplified (\\\\(\\beta = 0.0734, p = 0.0137\\\\)) and behavioral disengagement attenuated (\\\\(\\beta = -0.0636, p = 0.0450\\\\)) the stress–allostatic load slope [69-71]; using food to cope moderated in females (\\\\(\\beta = -0.0441, p = 0.0470\\\\)) and males (\\\\(\\beta = 0.0706, p = 0.0177\\\\)), while focus on and venting of emotions amplified the slope in males (\\\\(\\beta = 0.0410, p = 0.0447\\\\)) [72-75]; and among college graduates (BA/BS+), environmental mastery (\\\\(\\beta = -0.0210, p = 0.0060\\\\)), positive relations with others (\\\\(\\beta = -0.0209, p = 0.0141\\\\)), self-acceptance (\\\\(\\beta = -0.0164, p = 0.0294\\\\)), conscientiousness v1 (\\\\(\\beta = -0.2209, p = 0.0464\\\\)), and agreeableness (\\\\(\\beta = -0.2065, p = 0.0479\\\\)) buffered high stress, whereas focus on and venting of emotions (\\\\(\\beta = 0.0351, p = 0.0454\\\\)) amplified it [76, 77].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Foundational Stress & Allostasis Frameworks:** The dissertation cites Claude Bernard and Walter Cannon on homeostasis and constancy of the *milieu intérieur* [78, 79], Hans Selye on the stereotypical biological stress response [79, 80], Sterling and Eyer (1988) on *allostasis* (\"stability through change\") [78, 81], and McEwen and Stellar (1993) and McEwen (1998, 2000) on *allostatic load* as cumulative physiological wear and tear [82-85].\n- **Cascade of Stress Mediators:** Citing McEwen (1998) and McEwen & Seeman (1999, 2009), primary mediators (adrenal steroids, catecholamines, DHEA, prolactin, growth hormones, immune cytokines, excitatory amino acids) induce primary cellular effects (enzymes, receptors, ion channels, structural proteins via genomic or second-messenger pathways), producing secondary tissue/organ outcomes and tertiary clinical diseases [84-87].\n- **Animal / Preclinical Models Cited:** McEwen (2000) and Albeck et al. (1997) reported deficient hypothalamic corticotropin-releasing factor (CRF) expression in subordinate rats severely affected by chronic social stress, linked to failure to mount a hormonal stress response [88-90]. Uno et al. (1989) demonstrated permanent hippocampal nerve cell loss in primates exposed to prolonged, fatal stress [89, 91], and Manuck et al. (1991) reported increased abdominal fat and atherosclerosis in primates under chronic stress [89, 91].\n- **Human Epidemiological & Clinical Literature Cited:**\n  - *Psychosocial Stress & Discrimination:* Clark et al. (2007) linked Perceived Stress Scale scores to primary mediators of allostatic load [88, 90]; Pascoe & Smart Richman (2009) and Brody et al. (2014) linked perceived discrimination to poorer health and elevated allostatic load in African American adolescents, with emotional support buffering this association [92-94].\n  - *Immune, Cardiovascular, & Disease Outcomes:* Segerstrom & Miller (2004) and Cohen et al. (1997, 1999) linked psychosocial stress to cytokine dysregulation, immune suppression, and upper respiratory infection susceptibility [89, 95-98]; INTERHEART (Rosengren et al. 2004), Krantz & McCeney (2002), and Kivimäki et al. (2012) linked psychosocial stressors and job strain to coronary heart disease and myocardial infarction [96, 97, 99].\n  - *Allostatic Load & Morbidity/Mortality:* The MacArthur Studies of Successful Aging (Seeman et al. 1997, 2001; Karlamangla et al. 2002, 2006) associated high allostatic load with cognitive/physical decline, cardiovascular disease, and 7-year mortality, and reductions in allostatic load with lower mortality risk [100-105]. Additional cited studies linked high allostatic load to chronic fatigue syndrome symptoms and bodily pain (Maloney et al. 2006; Goertzel et al. 2006), sleep apnea and insomnia (Chen et al. 2014), periodontal disease (Sabbah et al. 2008), earlier menarche (Allsworth et al. 2005), pediatric asthma (Bahreinian et al. 2013), and hypertension, diabetes, and arthritis (Mattei et al. 2010) [100, 106-110].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n*(Note: Because this source examines general psychosocial stress, discrimination, and allostatic load rather than humiliation specifically, the items below extract the source's psychophysiological mechanisms as they apply to psychosocial stress and social-evaluative/interpersonal stressors.)*\n\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Homeostasis maintains constancy of the internal environment via optimal set points, whereas allostasis (\"stability through change\") maintains physiological stability across fluctuating optimal operating ranges in the cardiovascular, immune, autonomic/central nervous, and metabolic systems [78, 81, 83]. Chronic over-activity or inactivity of these systems produces **allostatic load** through four pathways (McEwen 1998): (1) *repeated \"hits\"* from frequent novel stressors; (2) *lack of adaptation* to repeated identical stressors; (3) *prolonged response* (inability to shut off the stress response, impaired recovery); and (4) *inadequate response* (failure to mount an adequate initial response, triggering compensatory cascades in linked regulatory systems) [83, 111-113].\n- **7. Compensatory Behavioral Patterns:** The conceptual model (Figure 3.1) positions behavioral responses (fight-or-flight, diet, smoking, alcohol consumption, and exercise) as downstream reactions to perceived stress that directly shape physiologic responses and allostatic load [82, 114]. Empirically, coping styles—including active coping, planning, denial, behavioral disengagement, using food to cope, and focus on/venting of emotions—were tested as moderators of overall stress on allostatic load, showing subgroup-specific effects (e.g., food coping and emotional venting amplifying allostatic load at high stress in men; behavioral disengagement buffering high stress in ages 46–54) [36, 37, 69, 71, 73, 75, 115].\n- **10. Main Triggers:** Real-world psychosocial triggers measured include 11 domains, of which **discrimination** (lifetime, daily interpersonal slights/insults/harassment, and chronic job discrimination), **current financial stress**, **stressful life experiences**, and **perceived inequality** significantly predicted higher allostatic load [15-17, 42-46]. In the GCRC laboratory protocol, participants underwent a psychophysiology challenge consisting of two 6-minute cognitive challenges followed by a 6-minute standing challenge [22].\n- **11. Possible Systemic Origins:** Systemic and contextual factors examined include early life stress (child-adolescent stressors, parental relationship, verbal/physical assault by parents), socioeconomic standing (family-adjusted poverty-to-income ratio, educational attainment), neighborhood stress, racial/ethnic discrimination, and marital status (widowhood) [20, 21, 33, 116, 117].\n- **12. Neurobiology (Circuits & Brain Regions):** The dissertation cites primate evidence that prolonged, extreme psychosocial stress causes permanent loss of nerve cells in the **hippocampus** (Uno et al. 1989) and rodent evidence of deficient **hypothalamic** CRF expression in subordinate rats severely affected by chronic social stress (Albeck et al. 1997; McEwen 2000) [88-91]. It also notes that the MIDUS II Neuroscience Project collected EEG and MRI data (`n = 331`) on central brain circuitry and morphology, though those neuroimaging data were not analyzed in this dissertation [118, 119].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Primary allostatic mediators cited include adrenal steroids (cortisol), catecholamines (epinephrine, norepinephrine), DHEA/DHEA-S, prolactin, growth hormones, immune cytokines (e.g., IL-6), and local tissue mediators such as excitatory amino acids, alongside hypothalamic CRF and arginine vasopressin mRNA in animal social stress models [24, 25, 86, 88, 90]. Empirically measured biochemical markers included 12-hour urine epinephrine, norepinephrine, and cortisol, and blood DHEA-S and IL-6 [22, 24, 25].\n- **14. Systemic Physiological Responses:** Seven regulatory systems were empirically indexed: sympathetic nervous system (urinary catecholamines), parasympathetic nervous system (HRV: SDRR, RMSSD, low- and high-frequency spectral power), HPA axis (urine cortisol, blood DHEA-S), inflammation/immune (IL-6, fibrinogen, CRP, sE-Selectin, sICAM-1), cardiovascular (resting SBP, DBP, heart rate), glucose metabolism (HbA1c, fasting glucose, HOMA-IR), and lipid metabolism (BMI, waist-to-hip ratio, triglycerides, HDL, LDL) [24, 25]. Sleep efficiency (Actiwatch-64) and bone densitometry were also collected in MIDUS II [22].\n- **15. Stress Axes Activation (HPA & SAM):** Both the **SAM/sympathetic** (urine epinephrine and norepinephrine) and **HPA** (urine cortisol and blood DHEA-S) axes are core components of the allostatic load index [24, 25]. The text highlights that chronic stress can produce either prolonged/hyperactive responses (failure to shut off) or blunted/inadequate hormonal stress responses (e.g., deficient hypothalamic CRF in subordinate rats) [88, 89, 111, 112].\n- **16. Associated Functional Complaints:** Cited literature links high allostatic load to poorer cognitive and physical functioning, increased bodily pain and greater symptom frequency/intensity in chronic fatigue syndrome patients, and sleep disturbances including sleep apnea, insomnia, and short sleep duration [100, 101, 106, 109].\n- **17. Typical Relational Consequences:** Relational domains measured include spouse/partner strain, family and friend strain (criticism, demands, letting one down), marital risk, and past-year problems in the immediate family [120-122]. Empirically, widowhood significantly amplified the adverse association between relationship stress, past-year family problems, and stressful life experiences with allostatic load [62, 63, 123].\n- **19. Protective & Regulation Strategies:** Cited literature indicates that emotional support buffers the association between perceived discrimination and allostatic load [92, 93]. Empirically, among college-educated adults (BA/BS+), higher environmental mastery, positive relations with others, self-acceptance, conscientiousness, and agreeableness buffered the relationship between overall psychosocial stress and allostatic load; among adults ages 46–54, behavioral disengagement buffered high stress [69, 71, 76, 77].\n- **20. Integrative Psychophysiological Loop:** Figure 3.1 illustrates a multi-layer loop in which environmental stressors, major life events, and trauma interact with individual differences (genes, development, experience) to shape perceived stress (threat, helplessness, vigilance), which drives both behavioral responses (fight-or-flight, diet, smoking, drinking, exercise) and physiologic responses, culminating in either adaptation (allostasis) or cumulative wear and tear (allostatic load) [82, 84-87, 114].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** The 24-biomarker allostatic load index was positively associated with overall psychosocial stress, discrimination, financial stress, stressful life experiences, and perceived inequality [34, 41, 44-46]. Cited literature links elevated allostatic load to cardiovascular disease, myocardial infarction, hypertension, diabetes, arthritis, periodontal disease, pediatric asthma, earlier menarche, chronic fatigue syndrome, sleep disorders, and 7-year mortality [96, 100, 106, 107, 109, 110].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Lack of Generalizability:**\n   - *Landline Telephone Sampling:* MIDUS I (1995) recruited via landline RDD, excluding households without landlines (which disproportionately under-represented Southern African-Americans, lower-income individuals, rural residents, those with <12 years of education, poorer health, and household heads under age 25) [124].\n   - *Attrition and Refusal Rates:* Cumulative attrition across waves (60.8% MIDUS I response; 56.7% MIDUS II resurvey; 39.3% MIDUS II biomarker participation, with 45.1% refusing due to travel [32%], family obligations [22.5%], being too busy [22.4%], or lack of interest [22.1%]) resulted in a biomarker sample significantly more likely to hold a college degree than the national sample [125-127].\n   - *Non-Equal-Probability Sampling & Limited Diversity:* Oversampling of twins, siblings, five metropolitan areas, and Milwaukee African-Americans limited representativeness, and the biomarker sample remained predominantly non-Hispanic white (76.04%, with only `n = 38` Hispanics and `n = 39` non-Hispanic others in the analytic sample) [14, 61, 128, 129].\n2. **Cross-Sectional Assessment:** Data were analyzed at a single time-point rather than longitudinally, preventing control for baseline allostatic load or evaluation of how changes in psychosocial stress, health behaviors, or sociodemographics over time affect allostatic load [6, 128, 130].\n3. **Analytic Modeling Assumptions:** All findings are subject to the statistical assumptions of the linear mixed-effect regression modeling approach [128].\n\n---\n\n### E. Items Not Covered in This Source\n`1, 2, 3, 4, 5, 6, 8, 9, 18` *(Note: Item `1` is not covered for humiliation; items `2–6`, `8–9`, and `18` are not addressed in this source.)*\n\n---\n🔍 Since this dissertation examines general psychosocial stress and allostatic load without isolating humiliation, I can extract the next source in your notebook that directly addresses public humiliation, shaming, or social defeat so we can map the emotion-specific mechanisms.",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Humiliation\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "10a06b4c-ea53-49ae-bd97-d8bf54ff8cf3",
+  "sources_used": [
+    "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b"
+  ],
+  "citations": {
+    "1": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "2": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "3": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "4": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "5": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "6": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "7": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "8": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "9": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "10": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "11": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "12": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "13": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "14": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "15": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "16": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "17": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "18": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "19": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "20": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "21": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "22": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "23": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "24": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "25": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "26": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "27": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "28": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "29": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "30": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "31": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "32": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "33": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "34": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "35": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "36": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "37": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "38": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "39": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "40": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "41": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "42": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "43": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "44": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "45": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "46": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "47": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "48": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "49": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "50": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "51": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "52": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "53": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "54": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "55": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "56": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "57": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "58": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "59": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "60": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "61": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "62": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "63": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "64": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "65": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "66": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "67": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "68": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "69": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "70": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "71": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "72": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "73": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "74": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "75": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "76": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "77": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "78": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "79": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "80": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "81": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "82": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "83": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "84": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "85": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "86": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "87": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "88": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "89": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "90": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "91": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "92": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "93": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "94": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "95": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "96": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "97": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "98": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "99": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "100": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "101": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "102": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "103": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "104": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "105": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "106": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "107": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "108": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "109": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "110": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "111": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "112": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "113": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "114": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "115": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "116": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "117": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "118": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "119": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "120": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "121": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "122": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "123": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "124": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "125": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "126": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "127": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "128": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "129": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+    "130": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b"
+  },
+  "references": [
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 1,
+      "chunk_id": "45a5e046-0b90-488a-a411-6b86b93043c1",
+      "cited_text": "UNIVERSITY OF CALIFORNIA Los Angeles Relationship between Psychosocial Stress and Allostatic Load: Findings from the MIDUS study A dissertation submitted in partial satisfaction of the requirements for the degree of Doctor of Philosophy in Epidemiology by Stephanie Rummans Reading 2015 © Copyright by Stephanie Rummans Reading 2015 ABSTRACT OF THE DISSERTATION Relationship between Psychosocial Stress and Allostatic Load: Findings from the MIDUS study"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 2,
+      "chunk_id": "51e10c03-b3d4-488a-86ba-911e082202a4",
+      "cited_text": "evaluating how the experience of psychosocial stress was related to one conceptualization of ‘stress’ as it impacts the human body, allostatic load. Allostatic load, proposed as ‘the cost of chronic exposure to fluctuating or heightened neural or neuroendocrine response resulting from repeated or chronic environmental challenge that an individual reacts to as being particularly stressful’ has been identified in the medical literature as mechanism that is associated with numerous negative health events, especially with regards to overall worse cardiovascular and"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 3,
+      "chunk_id": "600ce34c-f5d9-4a23-8f17-9f79318c8e0b",
+      "cited_text": "immune system health. Our aim was to identify the extent to which a cumulative measure of psychosocial stress was related to allostatic load, as well as, identify the relative contributions of eleven specific dimensions of stress to that relationship. We also evaluated whether and how these relationships were moderated by sociodemographic, health behavior and psychosocial resource characteristics, to better understand how psychosocial stress was related to allostatic load across various sub-populations. Data for the analyses were obtained from the Midlife"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 4,
+      "chunk_id": "bbf5e12d-777f-4067-b2cf-a1eee66e0318",
+      "cited_text": "Development in the United States (MIDUS) study, a national, longitudinal investigation with a purpose to investigate the role of the behavioral, psychological and social factors that account for the age related variations in health and well-being across a national sample of Americans. As presented within the written dissertation, further information is provided for readers as an overall introduction to the dissertation (Chapter 1), additional details regarding our proposed aims (Chapter 2), the background and significance for our line of inquiry (Chapter 3), the analytical"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 5,
+      "chunk_id": "15dc6a06-1fac-4f31-8044-6579c85b3ecd",
+      "cited_text": "conscientiousness v2 MIDUS II resurvey = 0.68, Milwaukee = 0.61; agreeableness MIDUS II resurvey = 0.80, Milwaukee = 0.71; agency MIDUS II resurvey = 0.81, Milwaukee = 0.71). 4.9 Statistical Methods Pre-Regression Analyses All statistical analyses were conducted using the SAS software statistical package version 9.3. Before conducting any of our linear mixed effect regression models, with mixed effect analyses used due to the clustering in our sample by twin pairs, multiple steps were taken to"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 6,
+      "chunk_id": "55b7c5eb-430a-41b6-a39c-a2ba0c6f459a",
+      "cited_text": "7.2 Data Not Assessed Longitudinally The second notable limitation is that our data for this study come from one time-point and are not assessed longitudinally. Therefore, we are unable to control for allostatic load at baseline or examine factors that may influence a participant’s prior allostatic load and compare it to their present allostatic load. This also applies to our other measures. We are not able to assess changes in our summary index measure of overall stress or our eleven summary index"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 7,
+      "chunk_id": "43eb2e7a-ac1d-42d2-904d-043ade189ce3",
+      "cited_text": "Milwaukee was recruited to augment the African-American racial representation in the MIDUS sample. Biological data were then collected on a smaller subset (n=1,255) of those individuals from MIDUS II who were part of the (a) national random-digit dial sample, (b) the random-digit dial sample of twin pairs or (c) the African-American sample from Milwaukee, WI who were also willing to travel to one of three General Clinical Research Centers (GCRC) for an overnight visit. Of those individuals who were recruited to participate in this biological subsample, 39.3%"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 8,
+      "chunk_id": "4e164c97-a51d-4d4f-9671-41ebae418c94",
+      "cited_text": "agreed. Individuals who participated in this biological protocol were not different from the overall MIDUS II sample in terms of age, gender, race/ethnicity, marital status or income, but were more likely to have a college degree [29]. For the present analyses, our sample was restricted to those individuals from this biological subset (n=1,255), due to the data collection necessary for our outcome measure of allostatic load, to accomplish the following specific aims: AIM 1 To assess the relationships of (a) our summary index measure of overall stress and (b) each of"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 9,
+      "chunk_id": "8bef81f6-6ed1-40af-a895-2688b7486997",
+      "cited_text": "who participated in the MIDUS I main study and included English speaking, non- institutionalized adults, between the ages of 24 and 75, residing within the 48 coterminous United States. For the MIDUS I main study, a total of 7,108 individuals were recruited to participate, with 6,329 of these participants completing all of MIDUS I measures, coming from one of four national population subsamples [28]. These subsamples included (1) a national random digit dial (RDD) sample, (2) an RDD oversample in of one of five (Boston, Atlanta,"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 10,
+      "chunk_id": "6c3c46bb-791f-4b1b-aeb9-3a2f8bae2620",
+      "cited_text": "those individuals who completed all of the components of the MIDUS II resurvey study and were also part of either the national RDD or the twin RDD subsample population (n=1,054). The second group contained those individuals who completed all of the study components to be a member of the MIDUS II Milwaukee supplemental sample (n=201). Out of the 3,191 individuals who were eligible to participate in the biomarker study, complete information was obtained from a total of 1,255 participants (39.3% response rate) [87]."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 11,
+      "chunk_id": "bcfd8453-fe71-4b74-91ad-50dc6c4a5e16",
+      "cited_text": "113 TABLE 5.1: Comparison of the sociodemographic and health behavior characteristics between the MIDUS II biomarker study participants, those who were excluded and the analytic sample Biomarker Sample  (n=1,255) Excluded (n=73) Analytic Sample         (n=1,182) n % Mean (SD) Range n % Mean (SD) Range n % Mean (SD) Range Sociodemographics             Age (years)   54.52 (11.72) 34 – 84   56.71 (11.78) 35 – 83   54.39 (11.71) 34 – 84 First Quartile 325 25.90 40.40 (3.148) 34 – 45 13 17.81 39.38 (2.567) 35 – 43 312 26.40 40.45 (3.166) 34 – 45 Second Quartile 332 26.45 50.08 (2.641) 46 – 54 17 23.29 50.29 (2.443) 46 – 54 315 26.65 50.06 (2.655) 46 – 54"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 12,
+      "chunk_id": "8a4f0326-dc7d-4dd8-bc70-0baf5a8e0452",
+      "cited_text": "Biomarker Sample  (n=1,255) Excluded (n=73) Analytic Sample  (n=1,182) n Mean (SD) Range n Mean (SD) Range n Mean (SD) Range Allostatic Load 1,242 1.967 (1.149) 0 – 5.567 60 2.226 (1.326) 0.2000 – 4.737  1.954 (1.139) 0 – 5.567 Psychosocial Stressorsa Summary Index Measure of Overall Stress*  0.0961 (0.9816) -2.138 – 2.262  0.0339 (1.111) -1.745 – 2.262  0.1000 (0.9735) -2.138 – 2.262 Psychological Work Stress*  0.3204 (0.7941) -0.7799 – 1.571  0.1053 (0.7997) -0.7799 – 1.571  0.3337 (0.7921) -0.7799 – 1.571"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 13,
+      "chunk_id": "bb5a75ed-1356-49bb-95b4-a4200208631f",
+      "cited_text": "compared with the national sample (Table 7.1) [29]. Regardless, more than half of the MIDUS II biomarker study participants came from the lower educational category. This result, combined with the similarity on income, indicates that the MIDUS II biomarker study sample is particularly useful for inquiries related to social inequalities in health—a major thematic focus in publications from the MIDUS studies thus far [29]. TABLE 7.1: Comparison of the Sociodemographic and Health Characteristics between the Project I (MIDUS II resurvey) and Project 4 (MIDUS II biomarker project) Samples"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 14,
+      "chunk_id": "5f5ad981-0ac1-49bb-ae25-f2990303e52e",
+      "cited_text": "African-Americans located across neighboring towns and cities across the country. Once including this MIDUS II oversample of African Americans from Milwaukee, there was still a very limited distribution of racial/ethnic groups (76.04% were non-Hispanic white and 17.39% were non-Hispanic black; only 3.29% were Hispanic and non-Hispanic ‘other’ accounted, again, for only 3.29%) in the MIDUS II biomarker study. Therefore, further studies should reassess any MIDUS findings in a more racially and ethnically diverse population."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 15,
+      "chunk_id": "414593c3-48e4-464c-a1ee-c8eb418c94d1",
+      "cited_text": "discrimination and chronic job discrimination. The lifetime discrimination composite scale had eleven questions that included “How many times in your life have you been discriminated against in each of the following ways because of such things as your race, ethnicity, gender, age, religion, physical appearance, sexual orientation or other characteristics: (1) You were discouraged by a teacher or advisor from seeking higher education? (2)  You were denied a scholarship? (3) You were not hired for a job? (4) You were not given a promotion? (5) You"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 16,
+      "chunk_id": "23860f1d-c21e-410e-a43a-168affadf4d0",
+      "cited_text": "were fired? (6) You were prevented from renting or buying a home in the neighborhood you wanted? (7) You were prevented from remaining in a neighborhood because neighbors made life so uncomfortable? (8) You were hassled by the police? (9) You were denied a bank loan? (10) You were denied or provided inferior medical care? (11) You were denied or provided inferior service by a plumber, car mechanic, or other service provided?”. The daily discrimination composite scale had nine items that included “You are treated with less courtesy than other"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 17,
+      "chunk_id": "4ca50b46-06bd-47a8-a1bb-5963e4716465",
+      "cited_text": "people.”, “You are treated with less respect than other people.”, “You receive poorer service than other people at restaurants or stores.”, “People act as if they think you are not smart.”, “People act as if they are afraid of you.”, “People act as if they think you are dishonest.”, “People act as if they think you are not as good as they are.”, “You are called names or insulted.” and “You are threatened or harassed.”. The chronic job discrimination composite scale had six questions that included “How often do you think you are unfairly given the jobs that no one else wanted to"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 18,
+      "chunk_id": "fe083c9b-7978-4b68-a7c3-56a91335957d",
+      "cited_text": "do?”, “How often are you watched more closely than other workers?”, “How often does your supervisor or boss use ethnic, racial or sexual slurs or jokes?”, “How often do your co-workers use ethnic, racial or sexual slurs or jokes?”, “How often do you feel that you are ignored or not taken seriously by your boss?” and “How often has a co-worker with less experience and qualifications than you gotten promoted before you?”. The response options for each of the questions in the lifetime discrimination composite scale were a count, indicating the number of"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 19,
+      "chunk_id": "5aadaa4e-6d6f-46e3-89a8-39415a9d7ae5",
+      "cited_text": "life resources [72]. These composite scales included perceived inequality in the family, perceived inequality in the home and perceived inequality in the work place. The perceived inequality in the family composite scale had six items that included “I feel good about the opportunities I have been able to provide for my children.”, “It seems to me that family life with my children has been more negative than most people’s.”, “Problems with my children have caused me shame and embarrassment at times.”, “As a family, we have not had the resources to do many fun things"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 20,
+      "chunk_id": "5eb97f59-9a5f-4c19-b1b6-263206315083",
+      "cited_text": "summary index measure of overall stress. These eleven component psychosocial stress domains included (1) psychological work stress, (2) physical work stress, (3) work-family spillover stress, (4) perceived inequality, (5) relationship stress, (6) neighborhood stress, (7) discrimination, (8) current financial stress, (9) past year problems in the immediate family, (10) stressful life experiences and (11) early life stress. Drs. David Williams and Natalie Slopen from the Harvard School of Public Health compiled and scored each domain (as described below)."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 21,
+      "chunk_id": "027b7d9f-3a2d-4b1f-85cc-69c6446b30b8",
+      "cited_text": "stress [111-115]. These composite scales included count of child-adolescent specific stress experiences, relationship with parents and verbal or physical assault by parents (conflict tactics inventory) [116]. The count of child-adolescent specific stress experiences composite scale had nine questions that included “The following questions are about experiences that you may have had as a child or teenager. Did you have any of the following experiences as a child or teenager: (1) Repeated a year of school? (2) Sent away from home because you did something wrong? (3)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 22,
+      "chunk_id": "4965e1bc-bc21-455c-b72c-7cb9b49eeab0",
+      "cited_text": "relationship between the summary index measure of overall stress with allostatic load, such that a stronger relationship will be seen among females (as the literature has shown that women are more physiologically reactive to stress, such as through experiencing higher cortisol reactivity, compared to men), in younger ages (due to the literature showing that allostatic load scores in older individuals, >60 years of age, level off and remain remarkably constant) and among those who engage in poor health behaviors (currently smoke, have low levels of physical activity and"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 23,
+      "chunk_id": "deac8ea3-6edb-4cf9-8419-77d81af2edd9",
+      "cited_text": "4.4 Dependent Variable: Allostatic Load For the present investigation, we incorporated the use of one dependent variable to assess the relationship between the experience of psychosocial stress with allostatic load in our linear mixed effect regression models. This primary dependent variable was a previously developed measure of allostatic load that was created by the UCLA MIDUS allostatic load research group, using biological data from twenty-four available biomarkers, representing seven major biological"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 24,
+      "chunk_id": "877087a5-56aa-448f-af45-3af1b7526eb7",
+      "cited_text": "system subscales, collected through the MIDUS II biomarker study (Table 4.1) [16]. To create the measure of allostatic load, the first step was to carefully review the univariate distributions of each of the twenty-four available biomarker parameters, checking for TABLE 4.1: Twenty-Four Component Biomarkers of Seven Biological System Subscales Biological System Subscales Component Biomarkers Sympathetic Nervous System Urine Epinephrine (ug/g creatine) Urine Norepinephrine (ug/g creatine) Parasympathetic Nervous System SDRR (msec) RMSSD Low Frequency Spectral Power High Frequency Spectral Power"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 25,
+      "chunk_id": "d9ceedb7-5f15-4961-b109-9e7f4ba7e5c1",
+      "cited_text": "Hypothalamic Pituitary Adrenal Axis  Urine Cortisol (ug/g creatine) Blood DHEA-S (ug/dL) Inflammation IL-6 (pg/mL) Fibrinogen (mg/dL) CRP (mg/L) sE-Selectin (ng/M1) sICAM-1 (ng/M1) Cardiovascular System Resting Systolic Blood Pressure (mmHg) Resting Diastolic Blood Pressure (mmHg) Resting Heart Rate (bpm) Metabolic-Glucose Metabolism Glycosylated Hemoglobin (HbA1c) Fasting Glucose (mg/dL) Insulin Resistance (HOMA-IR) Metabolic-Lipids BMI Waist-to-Hip Ratio Triglycerides (mg/dL) HDL Cholesterol (mg/dL) LDL Cholesterol (mg/dL)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 26,
+      "chunk_id": "210fa44b-4574-44a3-9980-c8395afdbb12",
+      "cited_text": "the top quartile (25%) of plausible values indicated being in a state of “high-risk”. However, for some of the biomarker parameters (blood DHEA-S and the four biomarkers representing the parasympathetic nervous system), being in a state of “high-risk” meant being within a range of values in the bottom quartile (25%) of plausible values. The specific cut-point value, for each of the biomarker parameters, was then determined by comparing the MIDUS participant samples to the clinically used biomarker cut-points, as well as, the cut-points adopted by the National Health"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 27,
+      "chunk_id": "c6ab239c-3ee2-40b9-bb77-e7e5ce5cd0ac",
+      "cited_text": "together and the mean of those values was calculated (score range, 0-1). Each score reflected the proportion of the subscale’s component biomarkers for which the subject was classified into the high-risk group. Subscale scores were created for all of the participants who had valid data for at least half of the biomarker parameters within the given subscale. These seven subscale scores were then added together to create the overall score for the measure of allostatic load (score range, 0-7). In order for a participant to receive an overall score for allostatic load, at least six of the"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 28,
+      "chunk_id": "8904457e-12e7-435d-a8c6-4bfd082d34dd",
+      "cited_text": "the same when comparing the full biomarker sample to our analytic sample. The means and standard deviations for each of these variables were also nearly identical, when comparing the analytic to the biomarker sample. The mean allostatic load score for the participants in our analytic sample was 1.954 (SD=1.139), compared to 1.967 (SD=1.149) for the individuals in the full biomarker sample, with a range of scores seen from 0 to 5.567 for both samples. The mean summary index measure of overall stress value for the participants in our analytic sample was"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 29,
+      "chunk_id": "6350fc2f-3b5c-4203-9052-bdf7fe01fb5c",
+      "cited_text": "allostatic load (n=13). 4.5 Independent Variables: Psychosocial Stress Domains For the present investigation, we incorporated the use of twelve independent variables to assess the relationship between the experience of psychosocial stress with allostatic load in our linear mixed effect regression models. Our first, and primary, independent variable was a single summary index measure of overall stress. The remaining eleven, secondary, independent variables were each of the component psychosocial stress domains that, together, comprised our"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 30,
+      "chunk_id": "626b6ed2-0659-4652-bda0-ae31cc9a7f50",
+      "cited_text": "numeric value per participant. This summary index measure of overall stress score was then, also, standardized using a z-score to have a mean of zero and a standard deviation of one. Imputation Flags For some participants, there were certain component psychosocial stress domains that were not applicable due to the life circumstances of the individual. These included (1) participants who ‘were not married or living with a partner in a marriage-like relationship’ would not experience “relationship stress” or “past year problems in the immediate family” related to"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 31,
+      "chunk_id": "d38f3741-3fa1-4a77-a8b1-e1cf4ab1e82f",
+      "cited_text": "scores. We will examine how (1) a summary index measure of overall stress is associated with allostatic load and also (2) how eleven specific psychosocial stress domains are associated with allostatic load, with each domain being a component of the summary index measure of overall stress. To further evaluate these associations, we will also examine the moderating role of six sociodemographic characteristics (age, gender, race/ethnicity, income, educational attainment and marital status) and three health behavior characteristics (physical activity, smoking status"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 32,
+      "chunk_id": "a6e80b40-b866-497a-8910-2e8fafd70ce8",
+      "cited_text": "psychosocial stress domains; if the respondent was ineligible, the participant was given the lowest possible score on that particular component psychosocial stress domain. These three imputation flags were then used as control variables in our linear mixed effect regression models. 4.6 Analysis Covariates: Sociodemographic Characteristics For the present investigation, we incorporated the use of six sociodemographic characteristics. These characteristics included age, gender, race/ethnicity, income, educational"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 33,
+      "chunk_id": "297a153d-dba0-429b-801d-99102d2cafe7",
+      "cited_text": "creating a distinct category for “Hispanics”. Income The participant’s household income was classified as a family-adjusted poverty to income ratio calculated using the information collected from his/her responses to questions from the MIDUS II resurvey telephone interview and SAQ or, for the Milwaukee supplemental sample, the MIDUS II in-person interview and SAQ. These questions asked the participant’s household size, the number of children the participant had under the age of 18, his/her age, the year his/her"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 34,
+      "chunk_id": "bf77907b-500e-49e3-a37e-5fc770b61c4e",
+      "cited_text": "following model added further adjustment for sociodemographic characteristics (age, gender, race/ethnicity, income, educational attainment and marital status). The final model added adjustment for health behavior characteristics (physical activity, smoking status and alcohol use). The model adjusting for sociodemographic characteristics found the summary index measure of overall stress to be a statistically significant predictor of allostatic load (β=0.1402, CI: [0.0659, 0.2146], p=0.0003) and, with additional adjustment of the health behavior characteristics, the"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 35,
+      "chunk_id": "10fee64d-bb29-4860-ba92-b2921c84191c",
+      "cited_text": "opinions.”, “I have confidence in my opinions, even if they are contrary to the general consensus.”, “It’s difficult for me to voice my own opinions on controversial matters.”, “I tend to worry about what other people think of me.” and “I judge myself by what I think is important, not by the values of what others think is important.”. Environmental mastery was assessed by the items:  “In general, I feel I am in charge of the situation in which I live.”, “The demands of everyday life often get me down.”, “I do not fit"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 36,
+      "chunk_id": "0546d9cb-f464-4bb7-8bdb-1a049ec1c17c",
+      "cited_text": "Planning included the items “I make a plan of action.”, “I try to come up with a strategy about what to do.”, “I think about how I might best handle the problem.” and “I think hard about what steps to take.”. Focus on and venting of emotions included the items “I get upset and let my emotions out.”, “I get upset, and am really aware of it.”, “I let my feelings out.” and “I feel a lot of emotional distress and find myself expressing those feelings a lot.”. Denial, included the items “I say to myself ‘this isn’t real’.”, “I refuse to believe that it"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 37,
+      "chunk_id": "87b5d124-5294-4b95-b3c6-565b50bb5503",
+      "cited_text": "has happened.”, “I pretend that it hasn’t really happened.” and “I act as though it hasn’t even happened.”. Behavioral disengagement included the items “I admit to myself that I can’t deal with it, and quit trying.”, “I give up trying to reach my goal.”, “I give up the attempt to get what I want.” and “I reduce the amount of effort I’m putting into solving the problem.”. The seventh scale, using food to cope, had two items that included “I eat more than I usually do.” and “I eat more of my favorite foods to make myself feel better.” The response"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 38,
+      "chunk_id": "6f0b8fc2-5004-47f2-b55e-515897f9b492",
+      "cited_text": "conscientiousness, agreeableness and agency). CHAPTER IV. Methods 4.1 Overview of the Midlife Development in the United States (MIDUS) Study The Midlife Development in the United States (MIDUS) study is a national, longitudinal investigation that was initially funded by the MacArthur Foundation Research Network on Successful Midlife Development and subsequently by the National Institute on Aging. Through a collaborative effort from researchers in the areas of psychology, sociology, epidemiology,"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 39,
+      "chunk_id": "7586c499-f4c2-4f89-a3b6-682368231166",
+      "cited_text": "(neuroticism, extraversion, openness to experience, conscientiousness (two versions), agreeableness and agency) with respect to the relationship between the summary index measure of overall stress with allostatic load. As seen in Tables 5.34A and 5.34B (for the psychological well-being scales), 5.35A, 5.35B and 5.35C (for the coping scales) and 5.36A and 5.36B (for the personality trait scales), none of the psychosocial resource characteristics were found to be statistically significant moderators with respect to the relationship between the summary index"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 40,
+      "chunk_id": "7b6f5919-3732-439c-ba5c-7b2d367fd957",
+      "cited_text": "Model 2b (n=1,195) Model 3c  (n=1,182) Estimate (SE) 95% CI Estimate (SE) 95% CI Estimate (SE) 95%CI Summary Index Measure of Overall Stress 0.0108 (0.0354) (-0.0591, 0.0807) 0.1402 (0.0376) (0.0659, 0.2146)*** 0.1302 (0.0379) (0.0551, 0.2054)*** ***p<0.001 aAdjusted for data collection site, current employment status, whether or not the participant had a child(ren) and whether or not the participant was married bAdjusted for Model 1 covariates and age, gender, race/ethnicity, family-adjusted poverty to income ratio, educational attainment and marital status cAdjusted for Model 2 covariates and average number of minutes of physical activity per week, lifetime smoking status and past month alcohol use"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 41,
+      "chunk_id": "17dbede7-2a62-4e15-acd1-98c88bcd427b",
+      "cited_text": "summary index measure of overall stress continued to be a statistically significant predictor of allostatic load (β=0.1302, CI: [0.0551, 0.2054], p=0.0008). Analysis of Main Effects: Component Psychosocial Stress Domains As seen in Table 5.4, the following thirty-three analyses repeated these same three models, but substituted the summary index measure of overall stress with each of the component psychosocial stress measures. In the base model, adjusting for data collection site and the imputation flags (as indicated above), it was found that psychological work stress (β=-0.1437,"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 42,
+      "chunk_id": "73ac9973-1e06-4691-a313-31ff1f96b5b8",
+      "cited_text": "0.0905], p=0.7324) and work-family spillover stress (β=-0.0189, CI: [-0.0984, 0.0606], p=0.6384) were no longer statistically significant predictors of allostatic load. After further adjustment for the health behavior characteristics, the same four component psychosocial stress measures found to be statistically significant after adjustment for the sociodemographic characteristics, remained statistically significant predictors of allostatic load, which included perceived inequality (β=0.0838, CI: [0.0043, 0.1633], p=0.0391), discrimination"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 43,
+      "chunk_id": "16dc05f5-8c8a-404a-848f-72372f37a600",
+      "cited_text": "(β=0.1317, CI: [0.0654, 0.1980], p=0.0001), current financial stress (β=0.1116, CI: [0.0481, 0.1751], p=0.0007), and stressful life experiences (β=0.0908, CI: [0.0148, 0.1668], p=0.0197). However stressful life experiences became a slightly less statistically significant predictor of allostatic load after controlling for the health behavior characteristics (CI: [0.0405, 0.1888], p=0.0027 to CI: [0.0148, 0.1668], p=0.0197). 5.3 Aim 3 Individual Moderation Models: Summary Index Measure of Overall Stress"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 44,
+      "chunk_id": "3af586f6-6aa5-4f04-bf6b-5b7bb08d37f0",
+      "cited_text": "Physical Work Stress1 -0.0326 (0.0331) (-0.0981, 0.0329) 0.0400 (0.0328) (-0.0249, 0.1049) 0.0456 (0.0327) (-0.0191, 0.1103) Work-Family Spillover Stress1 -0.1294 (0.0399) (-0.2083, -0.0505)** -0.0189 (0.0402) (-0.0984, 0.0606) -0.0238 (0.0396) (-0.1023, 0.0547) Perceived Inequality1,2 0.0592 (0.0382) (-0.0162, 0.1346) 0.1011 (0.0401) (0.0217, 0.1804)* 0.0838 (0.0401) (0.0043, 0.1633)* Relationship Stress3 -0.0427 (0.0365) (-0.1147, 0.0294) 0.0669 (0.0346) (-0.0017, 0.1354) 0.0620 (0.0345) (-0.0063, 0.1304)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 45,
+      "chunk_id": "7600a19f-2342-4bde-95e4-5143668a6ea2",
+      "cited_text": "Neighborhood Stress 0.0406 (0.0455) (-0.0492, 0.1304) 0.0720 (0.0462) (-0.0195, 0.1634) 0.0592 (0.0454) (-0.0307, 0.1490) Discrimination1 0.0570 (0.0332) (-0.0085, 0.1226) 0.1306 (0.0339) (0.0636, 0.1976)*** 0.1317 (0.0335) (0.0654, 0.1980)*** Current Financial Stress 0.0662 (0.0307) (0.0054, 0.1269)* 0.1318 (0.0324) (0.0677, 0.1959)*** 0.1116 (0.0321) (0.0481, 0.1751)*** Past Year Problems in the Immediate Family2,3 -0.0386 (0.0347) (-0.1071, 0.0299) 0.0490 (0.0331) (-0.0164, 0.1144) 0.0407 (0.0325) (-0.0236, 0.1050)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 46,
+      "chunk_id": "7097e111-466f-4153-91fd-c8e8c7efdd89",
+      "cited_text": "Stressful Life Experiences 0.1218 (0.0357) (0.0514, 0.1923)*** 0.1147 (0.0375) (0.0405, 0.1888)** 0.0908 (0.0384) (0.0148, 0.1668)* Early Life Stress 0.0058 (0.0368) (-0.0668, 0.0784) 0.0442 (0.0350) (-0.0250, 0.1134) 0.0442 (0.0342) (-0.0235, 0.1119) *p<0.05; **p<0.01; ***p<0.001 aAdjusted for data collection site bAdjusted for Model 1 covariates and age, gender, race/ethnicity, family-adjusted poverty to income ratio, educational attainment and marital status cAdjusted for Model 2 covariates and average number of minutes of physical activity per week, lifetime smoking status and past month alcohol use 1Adjusted for current employment status 2Adjusted for whether or not the participant had a child(ren) 3Adjusted for whether or not the participant was married"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 47,
+      "chunk_id": "7c2a38a9-04c1-4546-b8db-53e9377d2dd9",
+      "cited_text": "psychosocial stress domains, with one exception, demonstrated a positive association with allostatic load, as was hypothesized. The one exception was work-family spillover stress, which showed a negative, though non-statistically significant, association with allostatic load (β=- 0.0238, CI: [-0.1023, 0.0547], p=0.5489). Four of the summary index component psychosocial stress domains (perceived inequality, discrimination, current financial stress and stressful life experiences) were found to be statistically significantly associated with allostatic load,"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 48,
+      "chunk_id": "d307b29e-376c-45e1-b5bc-d27345ca54ae",
+      "cited_text": "116 TABLE 5.4: Examining, individually, the eleven summary index component psychosocial stress domains, as predictors of allostatic load, through linear mixed effect regression analyses unadjusted and adjusted for sociodemographic and health behavior characteristics Model 1a (n=1,242) Model 2b (n=1,195) Model 3c (n=1,182) Estimate (SE) 95% CI Estimate (SE) 95% CI Estimate (SE) 95% CI Psychological Work Stress1 -0.1437 (0.0555) (-0.2533, -0.0340)* -0.0190 (0.0553) (-0.1284, 0.0905) 0.0099 (0.0535) (-0.0961, 0.1159)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 49,
+      "chunk_id": "88d585c2-25f2-436a-b401-c5d1d1f4cd1e",
+      "cited_text": "Using the fully adjusted model (i.e., adjustment for both the sociodemographic and health behavior characteristics), twelve analyses were conducted that examined the possible moderating role of each of the sociodemographic and health behavior characteristics, individually, with respect to the relationship between the summary index measure of overall stress with allostatic load. It was found that being between the ages of 55 and 62 (reference=ages 34-45, β=-0.2227, CI: [-0.4235, 0.0219], p=0.0301; Table 5.5), being Hispanic (reference=non-Hispanic White, β=-"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 50,
+      "chunk_id": "62ce9346-ff52-4327-ad28-6ba8db9e7f89",
+      "cited_text": "the three characteristics that were found to be statistically significant moderators in the previous models (age, race/ethnicity and marital status) were examined together and it was found that being between the ages of 55 and 62 (reference=ages 34-45, β=-0.2544, CI: [-0.4570, -0.0519], p=0.0143) and being Hispanic (reference=non-Hispanic White, β=-0.3408, CI: [-0.6739, - 0.0077], p=0.0451) continued to be statistically significant moderators with respect to the relationship between the summary index measure of overall stress with allostatic load. However,"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 51,
+      "chunk_id": "dee0dc7d-cf58-45f9-ad3c-0bb009db3d6b",
+      "cited_text": "SIM x Ages 34-45 (REF)   – –     SIM x Ages 46-54   0.0117 (0.0955) (-0.1776, 0.2011)     SIM x Ages 55-62   -0.2227 (0.1013) (-0.4235, 0.0219)*     SIM x Ages 63-84   -0.1306 (0.1100) (-0.3486, 0.0874) Gender SIM x Female (REF)     – – SIM x Male     -0.0653 (0.0656) (-0.1953, 0.0647) Race/Ethnicity SIM x Non-Hispanic White (REF)       – – SIM x Non-Hispanic Black       0.0927 (0.0827) (-0.0713, 0.2566) SIM x Non-Hispanic Other       -0.1628 (0.1466) (-0.4533, 0.1276) SIM x Hispanic       -0.3440 (0.1563) (-0.6537, -0.0343)* *p<0.05; **p<0.01; ***p<0.001 All models adjusted for data collection site + current employment status + whether or not the participant had a child(ren) + whether or not the participant was married + age + gender + race/ethnicity + family-adjusted poverty to income ratio + educational attainment + marital status + average number of minutes of physical activity per week + lifetime smoking status + past month alcohol use"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 52,
+      "chunk_id": "fcd8287a-03a9-4675-9d91-81d596cc03b4",
+      "cited_text": "126 TABLE 5.12: Examining, individually, the moderating role of age, race/ethnicity and marital status with respect to the relationship between the component psychosocial stress domain, psychological work stress, with allostatic load among the participants in our analytic sample (n=1,182) Model 1:  Age (Quartiles) Model 2:  Race/Ethnicity Model 3:  Marital Status Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Main Effects       Psychological Work Stress (PsWS) 0.0734 (0.0842) (-0.0934, 0.2402) -0.0078 (0.0579) (-0.1224,0.1068) 0.0251 (0.0631) (-0.0998, 0.1500) Age (years; quartiles)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 53,
+      "chunk_id": "6d69314f-a000-4d2b-92d1-36b9b8c22fc0",
+      "cited_text": "139 TABLE 5.25: Examining, simultaneously, the moderating role of age, race/ethnicity and marital status with respect to the relationship between the component psychosocial stress domain, discrimination, with allostatic load among the participants in our analytic sample (n=1,182) Model:  Age, Race/Ethnicity and Marital Status Estimate  (SE) 95%  CI Main Effects   Discrimination (DI) 0.2070 (0.0686) (0.0709, 0.3430) Age (years; quartiles) Ages 34-45 (REF) – – Ages 46-54 0.3107 (0.0837) (0.1447, 0.4767) Ages 55-62 0.8091 (0.0895) (0.6316, 0.9866) Ages 63-84 1.013 (0.0950) (0.8244, 1.201)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 54,
+      "chunk_id": "2fa7c9f1-ccef-485d-8efe-47a832a832e9",
+      "cited_text": "examined the possible moderating role of age, race/ethnicity and marital status, both individually and the three characteristics simultaneously, with respect to the relationship between each of the eleven summary index component psychosocial stress domains with allostatic load. For psychological work stress, as seen in Tables 5.12 and 5.13, when examined both individually and the three characteristics simultaneously, it was found that being between the ages of 55 and 62 (reference=ages 34-45, β=-0.2262, CI: [-0.4376, -0.0148], p=0.0362 and β=-"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 55,
+      "chunk_id": "89f4b33f-6052-489b-9c8c-5cd43f1f1132",
+      "cited_text": "simultaneously, with respect to the relationship between physical work stress with allostatic load. For work-family spillover stress (Tables 5.16 and 5.17) and perceived inequality (Tables 5.18 and 5.19), no characteristics were found to be statistically significant moderators, when examined individually or the three characteristics simultaneously, with respect to the relationship between work-family spillover stress or perceived inequality with allostatic load. For relationship stress, as seen in Tables 5.20 and 5.21, when examined both individually"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 56,
+      "chunk_id": "cde7e395-9d29-412e-a29c-7d64bc82f3ce",
+      "cited_text": "with respect to the relationship between neighborhood stress with allostatic load. It was also found that being widowed (reference=married or living with someone in a marriage-like relationship, β=0.3881, CI: [0.0870, 0.6892], p=0.0120) was a statistically significant moderator, when the three characteristics were examined simultaneously, with respect to the relationship between neighborhood stress with allostatic load. Additionally, when examined both individually and the three characteristics simultaneously, being between the ages 63 and 84 (reference=ages"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 57,
+      "chunk_id": "ef1eb291-fb8d-48ad-b811-d0908a8c5239",
+      "cited_text": "0.4099, -0.0410], p=0.0171, respectively) was a statistically significant moderator with respect to the relationship between discrimination with allostatic load. For current financial stress (Tables 5.26 and 5.27), no characteristics were found to be statistically significant moderators, when examined individually or the three characteristics simultaneously, with respect to the relationship between current financial stress with allostatic load. For past year problems in the immediate family, as seen in Tables 5.28 and 5.29, when"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 58,
+      "chunk_id": "3f8acff3-be66-4fc9-a498-021d062949f4",
+      "cited_text": "128 TABLE 5.14: Examining, individually, the moderating role of age, race/ethnicity and marital status with respect to the relationship between the component psychosocial stress domain, physical work stress, with allostatic load among the participants in our analytic sample (n=1,182) Model 1:  Age (Quartiles) Model 2:  Race/Ethnicity Model 3:  Marital Status Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Main Effects       Physical Work Stress (PhWS) 0.0504 (0.0553) (-0.0591, 0.1599) 0.0472 (0.0386) (-0.0294, 0.1237) 0.0558 (0.0406) (-0.0246, 0.1361) Age (years; quartiles)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 59,
+      "chunk_id": "c1b495af-410a-4ba6-9458-ee21045a00e0",
+      "cited_text": "138 TABLE 5.24: Examining, individually, the moderating role of age, race/ethnicity and marital status with respect to the relationship between the component psychosocial stress domain, discrimination, with allostatic load among the participants in our analytic sample (n=1,182) Model 1:  Age (Quartiles) Model 2:  Race/Ethnicity Model 3:  Marital Status Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Main Effects       Discrimination (DI) 0.2105 (0.0614) (0.0888, 0.3323) 0.1246 (0.0431) (0.0392, 0.2099) 0.1286 (0.0424) (0.0446, 0.2126) Age (years; quartiles)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 60,
+      "chunk_id": "b217fa6d-a440-48b5-967a-cdc5087160dc",
+      "cited_text": "140 TABLE 5.26: Examining, individually, the moderating role of age, race/ethnicity and marital status with respect to the relationship between the component psychosocial stress domain, current financial stress, with allostatic load among the participants in our analytic sample (n=1,182) Model 1:  Age (Quartiles) Model 2:  Race/Ethnicity Model 3:  Marital Status Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Main Effects       Current Financial Stress (CFS) 0.1016 (0.0581) (-0.0135, 0.2167) 0.1417 (0.0356) (0.0711, 0.2123) 0.0872 (0.0389) (0.0101, 0.1642) Age (years; quartiles)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 61,
+      "chunk_id": "779459a9-7629-47d3-bba5-74b1be8afa8c",
+      "cited_text": "potential moderator, with respect to the summary index measure of overall stress with allostatic load, by removing the four individuals with the highest allostatic load scores, but race/ethnicity was still a statistically significant moderator (before removal: β=-0.3440, CI: [-0.6537, -0.0343], p=0.0298 and after removal: β=-0.2822, CI: [-0.5632, -0.0012], p=0.0490) of the summary index measure of overall stress. However, it is important to note, that we only had 38 Hispanic individuals in our analytic sample and 39 non-Hispanic others. Therefore, drawing any"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 62,
+      "chunk_id": "ac2b6692-6c83-4bd4-a11f-26b4a9e21fff",
+      "cited_text": "and the three characteristics simultaneously, it was found that being widowed (reference=married or living with someone in a marriage-like relationship, β=0.3457, CI: [0.1244, 0.5670], p=0.0025 and β=0.3577, CI: [0.1096, 0.6057], p=0.0051, respectively) was a statistically significant moderator with respect to the association between relationship stress with allostatic load. Additionally, being non-Hispanic other (reference=non-Hispanic White, β =-0.3086, CI: [- 0.5899, -0.0274], p=0.0318 and β =-0.3094, CI: [-0.5864, -0.0325], p=0.0289) was found to be a"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 63,
+      "chunk_id": "ea82a31f-80cd-4453-9cbe-b4bf0b62ca1b",
+      "cited_text": "examined both individually and the three characteristics simultaneously, it was found that being widowed (reference=married or living with someone in a marriage-like relationship, β=0.2895, CI: [0.0992, 0.4797], p=0.0032 and β=0.2125, CI: [0.0012, 0.4238] p=0.0488, respectively) was a statistically significant moderator with respect to the relationship between past year problems in the immediate family with allostatic load. It was also found that being non-Hispanic black (reference=non-Hispanic White, β=0.2183, CI: [0.0516, 0.3851], p=0.0108) was a statistically"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 64,
+      "chunk_id": "80299d67-bdad-45d2-bd89-c23b4b49a9ba",
+      "cited_text": "146 TABLE 5.32: Examining, individually, the moderating role of age, race/ethnicity and marital status with respect to the relationship between the component psychosocial stress domain, early life stress, with allostatic load among the participants in our analytic sample (n=1,182) Model 1:  Age (Quartiles) Model 2:  Race/Ethnicity Model 3:  Marital Status Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI Main Effects       Early Life Stress (ELS) 0.0747 (0.0670) (-0.0581, 0.2074) 0.0408 (0.0399) (-0.0382, 0.1197) 0.0359 (0.0425) (-0.0483, 0.1201) Age (years; quartiles)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 65,
+      "chunk_id": "2620a86c-765f-4cd0-84ac-cacc06df4126",
+      "cited_text": "118 TABLE 5.6: Examining, individually, the moderating role of the family-adjusted poverty to income ratio, educational attainment and marital status with respect to the relationship between the summary index measure of overall stress with allostatic load among the participants in our analytic sample (n=1,182)  Model 1a: Income Ratio (Continuous)  Model 2a: Income Ratio (Quartiles)  Model 3: Educational Attainment   Model 4: Marital Status Estimate  (SE) 95%  CI Estimate  (SE) 95%  CI"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 66,
+      "chunk_id": "05612446-ed68-4bf7-a4d5-5da2e066351c",
+      "cited_text": "120 TABLE 5.8: Examining, simultaneously, the moderating role of the sociodemographic characteristics with respect to the relationship between the summary index measure of overall stress with allostatic load among the participants in our analytic sample (n=1,182) Model: Sociodemographic Characteristics Estimate (SE) 95% CI Main Effects Summary Index Measure (SIM) 0.1826 (0.1063) (-0.0283, 0.3935) Age (years; quartiles) Ages 34-45 (REF) – – Ages 46-54 0.2889 (0.0900) (0.1103, 0.4674)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 67,
+      "chunk_id": "317dc26a-7269-4fed-81a8-cb73247607e5",
+      "cited_text": "measure of overall stress with allostatic load. Simultaneous Psychosocial Resource Moderation Models The following four analyses, also using the fully adjusted model, examined the possible moderating role of, collectively, for model (1) the six psychological well-being scales, for model (2) the nine coping scales, for model (3) the seven personality trait scales and for model (4) all of the twenty-two psychosocial resource scales with respect to the relationship between the summary index measure of overall stress with allostatic load. As seen in Tables 5.37 (models 1-"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 68,
+      "chunk_id": "7dbe9930-3b59-4445-9c0b-11055a80800c",
+      "cited_text": "scales, nine coping scales and seven personality trait scales. We found none of these psychosocial resource characteristics to be statistically significant moderators, with respect to the relationship between the summary index measure of overall stress with allostatic load. However, when examining the moderating role of these psychosocial resource characteristics across age, gender and educational attainment strata, eleven psychosocial resource characteristics were found to be statistically significant moderators, with respect to the relationship between the"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 69,
+      "chunk_id": "dc5c6fe0-83f5-4b01-9903-721ac33b40c6",
+      "cited_text": "coping scales) and 5.41A and 5.41B (for the personality trait scales), to examine the possible moderating role of each of the twenty-two psychosocial resource characteristics, individually, by four age quartiles (ages 34-45, ages 46-54, ages 55-62 and ages 63-84), with respect to the relationship between the summary index measure of overall stress with allostatic load. Among the individuals ages 46 to 54, active coping (β=0.0734, CI: [0.0170, 0.1297], p=0.0137; Table 40A) and behavioral disengagement (β=-0.0636, CI: [-0.1256, -0.0016], p=0.0450; Table 40B)"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 70,
+      "chunk_id": "1723936b-3047-4913-8e71-7ab56b00d8a6",
+      "cited_text": "summary index measure of overall stress with allostatic load, within a select few sociodemographic subgroups. Age Stratified Analyses For those individuals who were between the ages of 46-54, two coping scales: active coping and behavioral disengagement were found to be statistically significant moderators, with respect to the relationship between the summary index measure of overall stress with allostatic load. Individuals who reported higher levels of active coping exhibited the strongest relationship"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 71,
+      "chunk_id": "e4739cd9-0863-48ff-964a-6ed038d80e06",
+      "cited_text": "between the summary index measure of overall stress with allostatic load, such that at low levels of overall psychosocial stress these individuals had the lowest allostatic load scores but at high levels of overall psychosocial stress these individuals had the highest allostatic load scores. Thus, indicating that at higher levels of overall psychosocial stress, active coping may be problematic. The reverse relationship was seen with regards to behavioral disengagement. Individuals who reported the lowest levels of behavioral disengagement exhibited the strongest relationship"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 72,
+      "chunk_id": "402d62af-dd17-47bd-8a26-3cfe7f06a073",
+      "cited_text": "Forty-four analyses were conducted, using the fully adjusted model, as seen Tables 5.42A and 5.42B (for the psychological well-being scales), 5.43A, 5.43B and 5.43C (for the coping scales) and 5.44A and 5.44B (for the personality trait scales), to examine the moderating role of each of the twenty-two psychosocial resource characteristics, individually, by gender (males vs. females), with respect to the relationship between the summary index measure of overall stress with allostatic load. Among females, using food to cope (β=-0.0441, CI: [-0.0876, -0.0006],"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 73,
+      "chunk_id": "0bc387dc-68f5-4b1f-abb2-ee45ac6135d6",
+      "cited_text": "p=0.0470; Table 5.43C) was found to be a statistically significant moderator with respect to the relationship between the summary index measure of overall stress with allostatic load. Among males, using food to cope (β=0.0706, CI: [0.0138, 0.1274], p=0.0177; Table 5.43C) and focus on and venting of emotions (β=0.0410, CI: [0.0011, 0.0809], p=0.0447; Table 5.43B) were found to be statistically significant moderators with respect to the relationship between the summary index measure of overall stress with allostatic load. There were no other psychosocial resource"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 74,
+      "chunk_id": "e97a54b0-c5cf-4fc2-9c4c-fc340262cd22",
+      "cited_text": "strongest relationship between the summary index measure of overall stress with allostatic load, such that at low levels of overall psychosocial stress these individuals had the lowest allostatic load scores. However, at high levels of overall stress, their allostatic load scores converged with the individuals who used food to cope, such that there was no differentiation seen across women who have varying degrees of using food to cope with respect to their allostatic load scores. Therefore, it may be that at low levels of overall psychosocial stress, using food to cope is"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 75,
+      "chunk_id": "190bf322-607d-4fa3-9362-e19e48e90415",
+      "cited_text": "harmful for women, but this effect washes out at higher levels of overall psychosocial stress. In contrast, among males, using food to cope was again found to be a statistically significant moderator, as was the coping scale: focus on and venting of emotions, with respect to the relationship between the summary index measure of overall stress with allostatic load. Among individuals who reported higher levels of both, using food to cope and focus on and venting of emotions, the strongest relationships were seen between the summary index measure"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 76,
+      "chunk_id": "68dd8617-4091-48ba-a11e-83349f7c73d4",
+      "cited_text": "5.45B), self-acceptance (β=-0.0164, CI: [-0.0310, -0.0017], p=0.0294; Table 5.45B), focus on and venting of emotions (β=0.0351, CI: [0.0008, 0.0695], p=0.0454; Table 5.46B), the shorter version of conscientiousness (β=-0.2209, CI: [-0.4380, -0.0037], p=0.0464; Table 5.47A) and agreeableness (β=-0.2065, CI: [-0.4111, -0.0020], p=0.0479; Table 5.47B) were each found to be statistically significant moderators with respect to the relationship between the summary index measure of overall stress with allostatic load. There were no other psychosocial resource"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 77,
+      "chunk_id": "f50a6ca3-3c30-46a1-a771-498a058523d0",
+      "cited_text": "environmental mastery, positive relations with others and self-acceptance, having these psychological well-being characteristics appeared to be protective against greater allostatic load at higher levels of psychosocial stress. However, at lower levels of psychosocial stress, having greater psychological well-being was associated with having the highest levels of allostatic load. For focus on and venting of emotions, using this coping style was associated with the greatest increase in allostatic load scores as overall levels of psychosocial stress increased. For"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 78,
+      "chunk_id": "bcab87e9-fc0c-4008-a5a8-013f5c02a833",
+      "cited_text": "their environmental demands” [2]. This contrasts with the earlier concept of homeostasis, which emphasizes the “importance of maintaining constancy of ones \"milieu intérieur\" as the hallmark of healthy functioning” [2]. Whereas the latter focuses on optimal set points, the former highlights optimal operating ranges as the benchmark for normalcy and stability. Both of these terms, allostasis and homeostasis, have their uses in human physiology, with allostasis being an essential component of the body’s ability to maintain homeostasis, but allostasis becomes a more"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 79,
+      "chunk_id": "0c1d0a85-7fad-465b-9886-5584bdbc0684",
+      "cited_text": "29. Love, G.D., et al., Bioindicators in the MIDUS national study: protocol, measures, sample, and comparative context. J Aging Health, 2010. 22(8): p. 1059-80. 30. Stress, in Oxford Dictionary, F. McPherson, Editor 2013, Oxford University Press: New York, NY. 31. Gross, C.G., Claude Bernard and the Constancy of the Internal Environment. The Neuroscientist, 1998. 4(5): p. 380-385. 32. Cannon, W.B., Organization For Physiological Homeostasis. Physiological Reviews, 1929. IX: p. 399-431. 33. Brown, T.M. and E. Fee, Walter Bradford Cannon: Pioneer Physiologist of Human Emotions. Am J Public Health, 2002. 92(10): p. 1594-1595."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 80,
+      "chunk_id": "5d3ab35b-accd-4cb5-9f43-5f4c3df68ab2",
+      "cited_text": "biological stress continues to evolve with the help of present day scientific stress researchers in working to clarify what is meant by the notion of the “biological stress response” and also in identifying some of the more prominent aspects of the biological stress response that may be responsible for the precipitation of disease, one, for example, being allostatic load. 3.2 Allostasis and Allostatic Load In order to understand what is meant by ‘allostatic load’, one must first understand what"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 81,
+      "chunk_id": "98999e13-21c0-4eb4-af9e-8aa6b13498c9",
+      "cited_text": "is meant by the term ‘allostasis’. Allostasis, a concept first developed by Peter Sterling and Joseph Eyer in 1988, literally means “stability through change”. It has been used to describe how the physiological parameters of the human body co-vary when there is a change in the behavioral or psychological state of the organism [39]. In order to maintain healthy functioning, allostasis “requires the ongoing adjustments of ones internal physiologic milieu and the result is the physiologic systems exhibiting fluctuating levels of activity as they respond to and adapt to meet"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 82,
+      "chunk_id": "cdec1992-5e5c-4f2b-ae6b-3c21fa1bedd4",
+      "cited_text": "identify the aspects of stress that may be responsible for the precipitation of disease. One of these proposed aspects is the accumulation of dysregulated patterns of activity in major physiological regulatory systems (i.e., allostatic load, ‘the cost of chronic exposure to fluctuating or heightened neural or neuroendocrine response resulting from repeated or chronic environmental challenge that an individual reacts to as being particularly stressful’ [1]). A growing body of evidence has suggested that individuals who experience a high level of allostatic load are at a significantly"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 83,
+      "chunk_id": "557eeca1-55b1-4f2f-8f3c-1c803a640e4e",
+      "cited_text": "suitable term when describing our biological systems such as the cardiovascular system, the immune system, the autonomic and central nervous system and even our metabolic machinery, which require operating within a set range in order to sustain healthy functioning [4]. It is then the failure of these systems to operate within their normal ranges over a prolonged period of time (the inability to turn-on or shut-off the response) or after excessive ‘wear and tear that the body experiences’ due to repeated cycles of the body attempting to maintain allostasis that can lead to"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 84,
+      "chunk_id": "ab4e8c23-8d83-4d45-99af-26ba5d2fc978",
+      "cited_text": "what has been called “allostatic load” and what has been hypothesized as a mechanism leading individuals to disease [1, 40]. In a review paper published in 1998 in the New England Journal of Medicine titled ‘Protective and Damaging Effects of Stress Mediators’, Dr. Bruce McEwen provided the following illustration that demonstrated how the idea of ‘stressors’ and ‘perceived stress’ relate to the concepts of ‘allostasis’ and ‘allostatic load’ (Figure 3.1) [40]. In the illustration, the concepts of allostasis and allostatic load are described as ‘a cascade of cause and effect that"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 85,
+      "chunk_id": "67d94da5-9725-4bef-b4ae-fccfd999e3c1",
+      "cited_text": "outcomes and of the primary mediators’ [41]. As depicted over time, allostatic load, proposed in 1993 by Dr. McEwen and Dr. Eliot Stellar as ‘the cost of chronic exposure to fluctuating or heightened neural or neuroendocrine response resulting from repeated or chronic environmental challenge that an individual reacts to as being particularly stressful’ [1], ‘can accumulate and the overexposure to mediators of neural, endocrine and immune system stress can have adverse effects on various organ systems leading an individual to disease’."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 86,
+      "chunk_id": "cd263c22-c6f5-4570-aa26-09698cbd8a60",
+      "cited_text": "begins with the primary stress mediators leading to primary effects and then to secondary and tertiary outcomes’. The primary stress mediators of allostasis, or the chemical messengers that are released as a part of allostasis, include the ‘adrenal steroids and catecholamines, DHEA, prolactin, growth hormones and the cytokines related to the immune system, as well as, local tissue mediators like the excitatory amino acids’ [41]. The primary effects are considered ‘cellular events, like enzymes, receptors, ion channels or structural proteins induced genomically"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 87,
+      "chunk_id": "de871c29-cd2c-4c5b-8fad-4933e3038b46",
+      "cited_text": "or phosphorylated via second messenger systems that are regulated as part of allostasis by the FIGURE 3.1: The Stress Response and Development of Allostatic Load primary mediators’ [41]. Secondary outcomes are the ‘integrated processes that reflect the cumulative outcome of the primary effects in a tissue/organ specific manner in response to the primary mediators’ [41]. The tertiary outcomes are then the ‘actual diseases or disorders which are the result of allostatic load that is predicted from the extreme values of the secondary"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 88,
+      "chunk_id": "d37f5ecf-f265-4725-ac6a-acd54cd7c48b",
+      "cited_text": "psychological stress, assessed via the Perceived Stress Scale (i.e., the experience of life as unpredictable, uncontrollable and overloaded), with allostatic load and found that there was a statistically significant association between this experience of psychological stress and selected primary mediators of allostatic load [129]. Dr. Bruce McEwen, one of the pioneers of allostatic load research, also found there to be a biological connection between psychosocial stress and allostatic load when he identified the hypothalamic CRF expression as being deficient in"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 89,
+      "chunk_id": "4a0fab27-271c-41fc-9c4c-2bf32d9a2304",
+      "cited_text": "subordinate rats that are most severely affected by the psychosocial stress experience [130, 131], with this reduced hypothalamic CRF linked to a failure to show a hormonal stress response. Also, it has been shown that prolonged and extreme exposure to psychosocial stress can lead to, over months to years, permanent loss of nerve cells in the hippocampus [132], enhancement of abdominal fat in primate animals [133] and poorer immune system function such as an increase in vulnerability to infections including the common cold [134]. Therefore, this preliminary"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 90,
+      "chunk_id": "1e03d675-e61a-42d6-beb1-6ebc87e070d6",
+      "cited_text": "129. Clark, M.S., M.J. Bond, and J.R. Hecker, Environmental stress, psychological stress and allostatic load. Psychol Health Med, 2007. 12(1): p. 18-30. 130. McEwen, B.S., Allostasis and allostatic load: implications for neuropsychopharmacology. Neuropsychopharmacology, 2000. 22(2): p. 108-24. 131. Albeck, D.S., McKittrick, C.R., Blanchard, D.C., Blanchard, R.J., Nikulina, J., McEwen, B.S., Sakai, R.R., Chronic Social Stress alters levels of Corticotropin-Releasing factor and Arginine Vasopressin mRNA in rat brain. Journal of Neuroscience, 1997. 17: p. 4895-4903."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 91,
+      "chunk_id": "e1efb7dc-3c89-4d49-85be-96857b440cb3",
+      "cited_text": "132. Uno, H., Ross, T., Else, J., Suleman, M., Sapolsky, R., Hippocampal Damage Associated with Prolonged and Fatal Stress in Primates. Journal of Neuroscience, 1989. 9: p. 1709 - 1711. 133. Manuck, S.B., Kaplan, J.R., Muldoon, M.F., Adams, M.R., Clarkson, T.B., The Behavioral Exacerbation of Atherosclerosis and its Inhibition by Propranolol. Stress, Coping and Disease, ed. P.M. McCabe, Schneiderman, N., Field, T.M., Skyler, J.S. 1991, Hove and London, Lawrence Erlbaum Associates. 134. Cohen, S., Doyle, W.J., Skoner, D.P., Rabin, B.S., Gwaltney, J.M., Social Ties and Susceptibility to the Common Cold. Journal of the American Medical Association, 1997. 277: p. 1940 - 1944."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 92,
+      "chunk_id": "1566c2b5-da7f-4a06-a8b6-99bdfc2b5b1f",
+      "cited_text": "lessen this association between perceived discrimination with allostatic load [136]. Thus, even though experiencing harder to modify forms of stress have been shown in our analyses to be the most strongly associated with allostatic load, there may be methods to lessen these associations through the use of advantageous psychosocial resources. 6.2 Aim 3 In addition to examining these main effects, associating the experience of psychosocial stress with allostatic load, we also assessed the question of possible moderation of those"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 93,
+      "chunk_id": "24b85df1-48ca-4e07-82dd-b3a576aaa4e6",
+      "cited_text": "adolescents, who may experience greater racial discrimination compared to their non-Hispanic white counterparts [136]. This experience of racial discrimination is greatly out of the control of the individual, making it very difficult to manage. It is then this lack of ability to manage or control this type of stress experience that could potentially lead to higher levels of allostatic load compared to individuals who experience more controllable stressors, especially when these stressors are chronic. However, having high levels of emotional support has also been shown to"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 94,
+      "chunk_id": "f670ac8e-0fa5-4a1e-a616-d59ced56ebe1",
+      "cited_text": "135. Pascoe, E.A. and L. Smart Richman, Perceived discrimination and health: a meta-analytic review. Psychol Bull, 2009. 135(4): p. 531-54. 136. Brody, G.H., et al., Perceived discrimination among African American adolescents and allostatic load: a longitudinal analysis with buffering effects. Child Dev, 2014. 85(3): p. 989-1002. 137. Pampel, F.C., P.M. Krueger, and J.T. Denney, Socioeconomic Disparities in Health Behaviors. Annu Rev Sociol, 2010. 36: p. 349-370. 138. Blumberg, S.J., J.V. Luke, and M.L. Cynamon, Telephone coverage and health survey estimates: evaluating the need for concern about wireless substitution. Am J Public Health, 2006. 96(5): p. 926-31."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 95,
+      "chunk_id": "12f139da-d1c1-4167-84b2-05d2728d92e6",
+      "cited_text": "physical health outcomes and with overall lowered functional measures of the immune system [18-27]. A possible explanation for this relationship is that one of the effects of experiencing one or more psychosocial stressors is to increase ones level of allostatic load and, thereby, predispose the individual to such adverse health outcomes. Upon further investigation it may also be that (1) certain psychosocial stressors are more strongly associated with allostatic load compared to other psychosocial stressors, (2) that a cumulative measure of psychosocial stress, comprised of"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 96,
+      "chunk_id": "0f0d2d18-aba6-47dc-92fd-d5a1210c03b6",
+      "cited_text": "surprise that the experience of psychosocial stress has been associated with the occurrence of both negative mental and physical health outcomes and with lowered functional measures of the immune system [25, 26]. Specifically, studies have shown that psychosocial stress can negatively affect the cardiovascular system (e.g., increasing ones risk for the development of coronary heart disease (CHD) [50, 51] and incident myocardial infarctions [24]), increase the progression of disease for individuals living with HIV/AIDS [26, 52], contribute to negative effects on almost"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 97,
+      "chunk_id": "2dfad6e8-a95e-44a9-88ed-ca21c5b6c0d2",
+      "cited_text": "22. Steptoe, A., Invited review. The links between stress and illness. J Psychosom Res, 1991. 35(6): p. 633-44. 23. Cohen, S., W.J. Doyle, and D.P. Skoner, Psychological stress, cytokine production, and severity of upper respiratory illness. Psychosom Med, 1999. 61(2): p. 175-80. 24. Rosengren, A., et al., Association of psychosocial risk factors with risk of acute myocardial infarction in 11119 cases and 13648 controls from 52 countries (the INTERHEART study): case-control study. Lancet, 2004. 364(9438): p. 953-62."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 98,
+      "chunk_id": "bd4d3bf7-674d-41b9-a08c-8b3c79821e8f",
+      "cited_text": "25. Segerstrom, S.C. and G.E. Miller, Psychological stress and the human immune system: a meta-analytic study of 30 years of inquiry. Psychol Bull, 2004. 130(4): p. 601-30. 26. Cohen, S., D. Janicki-Deverts, and G.E. Miller, Psychological stress and disease. JAMA, 2007. 298(14): p. 1685-7. 27. Cuesta, J.M. and M. Singer, The stress response and critical illness: a review. Crit Care Med, 2012. 40(12): p. 3283-9. 28. Brim, O.G., Baltes, Paul B., Bumpass, Larry L., Cleary, Paul D., Featherman, David L., Hazzard, William R., Kessler, Ronald C., Lachman, Margie E., Markus, Hazel R., Marmot, Michael G., Rossi, Alice S., Ryff, Carol D., Shweder, Richard A., National Survey of Midlife Development in the United States (MIDUS), 1995-1996. ICPSR02760-v8, Ann Arbor, MI: Inter-university Consortium for Political and Social Research [distributor], 2011-10-25. http://doi.org/10.3886/ICPSR02760.v8."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 99,
+      "chunk_id": "1d367d16-642f-4db9-a9a6-1ae8417fdc17",
+      "cited_text": "48. Bahreinian, S., et al., Allostatic load biomarkers and asthma in adolescents. Am J Respir Crit Care Med, 2013. 187(2): p. 144-52. 49. Lazarus, R.S., Psychological Stress and the Coping Process. 1966, New York, NY: McGraw-Hill International Book Company. 50. Krantz, D.S. and M.K. McCeney, Effects of psychological and social factors on organic disease: a critical assessment of research on coronary heart disease. Annu Rev Psychol, 2002. 53: p. 341-69. 51. Kivimaki, M., et al., Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data. Lancet, 2012. 380(9852): p. 1491-7."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 100,
+      "chunk_id": "534606bb-5142-4987-a2fc-f6fb2a77974d",
+      "cited_text": "increased risk for worse health outcomes compared to those individuals with a low level of allostatic load. These worse health outcomes include poorer cognitive and physical functioning, a greater number of school absences due to illness among children, an increased incidence of cardiovascular disease, periodontal disease and 7-year mortality, as well as, suppression of the immune system with an elevated susceptibility to inflammatory and autoimmune disturbances. [2-12]. In light of such evidence, it is clear that further efforts are needed to identify the ways in"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 101,
+      "chunk_id": "a2e9c952-63f2-4a11-99da-3c98a009b875",
+      "cited_text": "adverse health events associated with physiological system failure. Thus, having a higher level of allostatic load has been hypothesized as one possible mechanism that may increase an individual’s risk and susceptibility to disease and disability. Studies that examine the effects of high allostatic load have found instances of both cognitive and physical impairment among those with high allostatic load scores [42]. Data from the MacArthur Studies of Successful Aging have shown that higher allostatic load scores,"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 102,
+      "chunk_id": "1a2538d3-d447-407d-b9e2-72c470df203a",
+      "cited_text": "nerve cells. Nonetheless, in light of such evidence associating high allostatic load with negative health outcomes, new research has shown that reductions in allostatic load levels are associated with a reduced mortality risk [9]. However, to date, there have been no interventions created to target the systematic reduction of allostatic load in any high-risk or general population of individuals. Indeed, the full array of factors that predispose an individual to higher allostatic load remains to be identified, making it difficult to crate such an intervention, but one potentially"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 103,
+      "chunk_id": "6a23f891-1886-4eac-b55f-c2e9dd6e40f3",
+      "cited_text": "REFERENCES 1. McEwen, B.S. and E. Stellar, Stress and the individual. Mechanisms leading to disease. Arch Intern Med, 1993. 153(18): p. 2093-101. 2. Seeman, T.E., et al., Price of adaptation--allostatic load and its health consequences. MacArthur studies of successful aging. Arch Intern Med, 1997. 157(19): p. 2259-68. 3. Johnston-Brooks, C.H., et al., Chronic stress and illness in children: the role of allostatic load. Psychosom Med, 1998. 60(5): p. 597-603. 4. McEwen, B.S., Stress, adaptation, and disease. Allostasis and allostatic load. Ann N Y Acad Sci, 1998. 840: p. 33-44."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 104,
+      "chunk_id": "15dded7f-3401-45b1-befc-bce143f1d6de",
+      "cited_text": "5. McEwen, B.S. and T. Seeman, Protective and damaging effects of mediators of stress. Elaborating and testing the concepts of allostasis and allostatic load. Ann N Y Acad Sci, 1999. 896: p. 30-47. 6. Seeman, T.E., et al., Allostatic load as a marker of cumulative biological risk: MacArthur studies of successful aging. Proc Natl Acad Sci U S A, 2001. 98(8): p. 4770-5. 7. Karlamangla, A.S., et al., Allostatic load as a predictor of functional decline. MacArthur studies of successful aging. J Clin Epidemiol, 2002. 55(7): p. 696-710."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 105,
+      "chunk_id": "ba4f260c-5b49-48c6-b8af-503ca3037a0a",
+      "cited_text": "8. Korte, S.M., et al., The Darwinian concept of stress: benefits of allostasis and costs of allostatic load and the trade-offs in health and disease. Neurosci Biobehav Rev, 2005. 29(1): p. 3-38. 9. Karlamangla, A.S., B.H. Singer, and T.E. Seeman, Reduction in allostatic load in older adults is associated with lower all-cause mortality risk: MacArthur studies of successful aging. Psychosom Med, 2006. 68(3): p. 500-7. 10. Maloney, E.M., et al., Chronic fatigue syndrome and high allostatic load. Pharmacogenomics, 2006. 7(3): p. 467-73."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 106,
+      "chunk_id": "e9947372-efb9-446b-84ce-af9ffdfbe6b9",
+      "cited_text": "have been shown among high-risk subgroups, for example chronic fatigue syndrome patients, where a high level of allostatic load was significantly associated with overall worse health, increased bodily pain, poorer physical functioning and greater general symptom frequency and intensity [10, 44]. Among a minority group of Puerto Ricans living in the United States, from the Boston Puerto Rican Health Study, it was found that increasing categories of allostatic load scores were significantly associated with an increased odds of abdominal obesity, hypertension,"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 107,
+      "chunk_id": "7ec97220-2e32-456b-925f-d9fa9700e92f",
+      "cited_text": "chronic stress and health in children [3]. It has been shown that age at menarche among young women occurs earlier for women who have higher allostatic load scores [47], which may be a sign of increased personal stress among those women. For boys, having high allostatic load was associated with an increased likelihood of prevalent and new-onset asthma [48]. As shown, there is a widespread list of negative health outcomes that are associated with high levels of allostatic load. Even when examining the components of allostatic load, so the"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 108,
+      "chunk_id": "75a8af36-e42f-4f40-ab49-2927d9ab0e96",
+      "cited_text": "11. Sabbah, W., et al., Effects of allostatic load on the social gradient in ischaemic heart disease and periodontal disease: evidence from the Third National Health and Nutrition Examination Survey. J Epidemiol Community Health, 2008. 62(5): p. 415-20. 12. Juster, R.P., B.S. McEwen, and S.J. Lupien, Allostatic load biomarkers of chronic stress and impact on health and cognition. Neurosci Biobehav Rev, 2010. 35(1): p. 2-16. 13. Kubzansky, L.D., I. Kawachi, and D. Sparrow, Socioeconomic status, hostility, and risk factor clustering in the Normative Aging Study: any help from the concept of allostatic load? Ann Behav Med, 1999. 21(4): p. 330-8."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 109,
+      "chunk_id": "871fd828-4df9-4c1c-adf9-312a16a1a782",
+      "cited_text": "42. Lindfors, P., O. Lundberg, and U. Lundberg, Allostatic load and clinical risk as related to sense of coherence in middle-aged women. Psychosom Med, 2006. 68(5): p. 801-7. 43. Chen, X., et al., Associations of allostatic load with sleep apnea, insomnia, short sleep duration, and other sleep disturbances: findings from the National Health and Nutrition Examination Survey 2005 to 2008. Ann Epidemiol, 2014. 24(8): p. 612-9. 44. Goertzel, B.N., et al., Allostatic load is associated with symptoms in chronic fatigue syndrome patients. Pharmacogenomics, 2006. 7(3): p. 485-94."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 110,
+      "chunk_id": "40af53de-c281-472b-8ee9-def6f59a2e93",
+      "cited_text": "diabetes and self-reported cardiovascular disease and arthritis [45]. Comparing white women to black women, it was found that having a history of breast cancer was associated with elevated allostatic load among black women, suggesting that the biological toll of breast cancer may be greater in black women compared to white women [46]. There have also been comparable findings among young adults. Catharine Johnston-Brooks and colleagues have identified allostasis, and subsequently allostatic load, as a underlying mechanism in the link between"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 111,
+      "chunk_id": "e49ee4bb-a5a8-4ae7-811d-a4fa67331254",
+      "cited_text": "In his review, Dr. McEwen also highlighted four proposed conditions that can lead to this experience of allostatic load (see Figure 3.2) [40]. The first condition is comprised of individuals FIGURE 3.2: Four Conditions Leading to Allostatic Load who are exposed to frequent novel stressors. These individuals experience a normal stress response but they experience it more often than they should (‘repeated hits’) and can, therefore, wear out their physiological systems faster than someone who experiences less frequent novel"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 112,
+      "chunk_id": "3c1c052b-6191-43a8-a73f-c58d2c6309de",
+      "cited_text": "is not novel. Nonetheless, rather than slowing any adaptation (e.g. , through learning to cope with the stressor), the individual repeatedly displays a strong stress response when he or she is exposed repeatedly to the same stressor. The fourth condition is an inadequate stress response by an allostatic system. Since the human body is one large system, comprised of multiple subsystems that maintain the larger system, those individuals who exhibit an inadequate stress response may experience allostatic load as the failure to mount an adequate initial “stress"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 113,
+      "chunk_id": "7316390c-c293-42ef-b5f2-5cc1a1560845",
+      "cited_text": "response” leading to a cascade of inadequate responses of other linked regulatory systems. In all four conditions, once the individual experiences allostatic load it can then lead to “the gradual wear and tear of the body and brain due to the chronic over-activity or inactivity of the physiological systems that are normally involved in the adaptation to the environmental challenge”. It is this experience that can weaken the immune system, the cardiovascular system, the metabolic system, the brain and the central nervous system leading individuals to experience"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 114,
+      "chunk_id": "35188884-73bd-4868-b862-3d9e5f5cd52b",
+      "cited_text": "List of Figures and Graphs CHAPTER III. Background and Significance 3.2 Allostasis and Allostatic Load Figure 3.1: The Stress Response and Development of Allostatic Load ...................................... p. 13 Figure 3.2: Four Conditions Leading to Allostatic Load ............................................................ p. 14 CHAPTER V. Results 5.3 Aim 3 Individual Moderation Models (Summary Index Measure of Overall Stress) Graph 5.1: Age (quartiles) (compliment to Table 5) ................................................................... p. 187"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 115,
+      "chunk_id": "24268fe1-18a5-4769-90c0-e76be7594905",
+      "cited_text": "of overall stress with allostatic load, such that at low levels of overall psychosocial stress these individuals had the lowest allostatic load scores but at high levels of overall psychosocial stress these individuals had the highest allostatic load scores. Thus, indicating that at higher levels of overall psychosocial stress, both using food to cope and focus on and venting of emotions may be damaging among men. Educational Attainment Stratified Analyses Across educational attainment categories, select psychosocial resource characteristics"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 116,
+      "chunk_id": "106ec24f-3b2d-435f-bf9e-f58cff55f352",
+      "cited_text": "poverty threshold value. If a participant was missing any of the information needed to calculate the family-adjusted poverty to income ratio, his/her final value for income was set to missing. Educational Attainment The participant’s highest level of educational attainment was classified according to the participant’s responses to a question asked on both the MIDUS I main study telephone interview and the MIDUS II resurvey telephone interview or, for the Milwaukee supplemental sample, the MIDUS II in-person interview. This question asked “What is the highest grade of school or year"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 117,
+      "chunk_id": "f0aef30d-155c-46e7-8543-c1bac0611b5a",
+      "cited_text": "having n=4 followed by n=23, n=6, n=186, n=155, n=37, n=96, n=226, n=46, n=148, n=60 for the subsequent educational categories. Marital Status The participant’s current marital status, at the time of the MIDUS II biomarker study, was assessed according to the participant’s responses to questions asked within the MIDUS II resurvey telephone or, for the Milwaukee supplemental sample, the MIDUS II in-person interview, as well as, the MIDUS II biomarker study medical history questionnaire. During the"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 118,
+      "chunk_id": "61cf0959-8062-4479-89c2-e40eb51df364",
+      "cited_text": "identify the bio-psychosocial pathways that contribute to diverse health outcomes’ [87]. The fifth study, known as the neuroscience study, collected in-depth EEG and MRI data on 331 individuals who participated in the MIDUS II biomarker study to collect information assessing the individual differences in ‘central brain circuitry and brain morphology to predict the comprehensive array of health, cognitive, psychological, social, and life challenge factors assessed in the other MIDUS II studies’ [88]. In addition, to augment the African-American"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 119,
+      "chunk_id": "05c95a80-aa72-4e10-aa34-c012f176bd3d",
+      "cited_text": "could be calculated. Any additional data that was necessary for our analyses were drawn from the MIDUS II resurvey study. No additional data collected from the other MIDUS studies were utilized and will, therefore, not be further addressed. 4.2 Study Participants and Sampling MIDUS I Main Study All of the individuals who completed the MIDUS II biomarker study were initially members of the MIDUS I main study, with the exception of the African-American supplemental sample that was obtained at MIDUS II. Therefore, our study participants were the same as those"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 120,
+      "chunk_id": "b4e543ef-d811-4fb6-ad53-33f3543f51bd",
+      "cited_text": "family make too many demands on you?”, “How often do they criticize you?”, “How often do they let you down when you are counting on them?” and “How often do they get on your nerves?”. The friend strain composite scale had the same four questions that included “How often do your friends make too many demands on you?”, “How often do they criticize you?”, “How often do they let you down when you are counting on them?” and “How often do they get on your nerves?”. The marital risk composite scale had five questions that included “During the"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 121,
+      "chunk_id": "8156ec8c-c706-463b-90a5-9d3493f08945",
+      "cited_text": "scales examining stress as it relates to the experience of major life events, traumatic events and overall chronic stress [111-115]. These composite scales included past year problems for spouse/partner, past year problems for parents and past year problems for children. The past year problems for spouse/partner composite scale had ten questions that included “Please indicate whether the following problems have happened to your spouse/partner in the past 12 months: (1) Chronic disease or disability? (2) Frequent minor illness? (3) Emotional problems (such as"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 122,
+      "chunk_id": "f5dcfc72-52d8-41a6-86e2-6b94ac13c13f",
+      "cited_text": "sadness, anxiety)? (4) Alcohol or substance problems? (5) Financial problems, such as low income or heavy debts? (6) Problems at school or at work (such as failing grades, poor job performance)? (7) Difficulty finding or keeping a job? (8) Marital or partner relationship problems? (9) Legal problems (such as involved in lawsuits, police charges, traffic violations)? and/or (10) Difficulty getting along with people?”. The past year problems for parent’s composite scale asked the same ten questions, but instead of asking about the spouse/partner,"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 123,
+      "chunk_id": "233c0186-4932-4c56-8610-b447818435a9",
+      "cited_text": "domain increased. These marital status patterns were found both when marital status was assessed individually and also when marital status was assessed in combination with the age and race/ethnicity moderators, with the exception of neighborhood stress, which only found marital status to be a statistically significant moderator when assessed in combination with the age and race/ethnicity moderators. These four summary index component measures of psychosocial stress: relationship stress, neighborhood stress, past year problems in the immediate family and stressful life"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 124,
+      "chunk_id": "a5da4dbb-bc57-4105-9264-c9e2b46e9478",
+      "cited_text": "assumptions of our chosen analytic approach. 7.1 Lack of Generalizability The initial MIDUS study population was recruited in 1995, when landline based telephone recruitment strategies were common. Although this form of participant selection should reduce the bias from this sampling method, some potential participants were likely excluded based on their not owning a landline telephone. Thus, our population was defined as those individuals who own and use a landline telephone. A number of studies have shown that"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 125,
+      "chunk_id": "596cf6cf-798b-4509-8fab-6bcc6a94956a",
+      "cited_text": "estimates of the entire recruited population for the MIDUS study are unlikely to be substantially biased by the omission of those households that do not have a landline telephone [141]. It has also been shown that refusal rates are higher in telephone-based surveys than in face-to-face interviews [141]. The overall response rate was 60.8% for the MIDUS I main study. The follow-up MIDUS II resurvey study had a response rate of 56.7% out of those who completed the MIDUS I main study. Of those participants completing the MIDUS II resurvey"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 126,
+      "chunk_id": "61d2dc70-63f7-40bd-abc4-40229adc3e4b",
+      "cited_text": "study, 39.3% agreed to participate in the MIDUS II biomarker study. Thus, a very small percentage of the original respondents from the MIDUS I main study made it all the way until the MIDUS II biomarker study. Of the 3,191 eligible participants for the MIDUS II biomarker study, 45.1% refused to participate, 6.9% never made a decision as to whether or not they wanted to participate, 6.2% were unable to be located and 2.5% were never able to be contacted [29]. Among those who refused to participate, the majority indicated that travel was one of their main"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 127,
+      "chunk_id": "931e583c-4b96-4e44-8416-a5d9104f6b17",
+      "cited_text": "barriers for participation (32%), followed by having family obligations that did not allow them to participate (22.5%), being too busy to participate (22.4%) and simply not interested (22.1%) [29]. Nonetheless, the MIDUS II biomarker study sample was not significantly different from the MIDUS II resurvey study sample with regards to age, gender, race/ethnicity, marital status, or income, although respondents in the MIDUS II biomarker study were significantly more likely to have a college degree and significantly less likely to have only high school or some college"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 128,
+      "chunk_id": "13a870f3-592f-41dc-8897-4ab248c6d23d",
+      "cited_text": "refusal rates, (c) not fully implementing a national equal probability random sample of participants (oversampling of African-Americans from Milwaukee and a subsample of twins) and (d) not including a very racially/ethnically diverse population (76.04% of the MIDUS II biomarker study sample participants were non-Hispanic white). The second notable limitation is that the data for this study come from one time-point and are not assessed longitudinally. The final limitation, as with all analytical modeling, is that our models are subject to the modeling"
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 129,
+      "chunk_id": "19aa5d9a-69cb-4f5d-b959-dfe608fd1a98",
+      "cited_text": "The initial MIDUS I main study was also not a truly nationally representative sample, as there was a number of oversamples from specific population subgroups (cities: Boston, Atlanta, Chicago, Phoenix and San Francisco, siblings of selected MIDUS I participants, twins and African Americans from Milwaukee). The final sample of participants, thus, for the MIDUS I main study, the MIDUS II resurvey study and/or the MIDUS II biomarker study may not be an actual representative sample of any particular population."
+    },
+    {
+      "source_id": "34c1d011-d7f6-4b2f-8ae7-09fbb22a0c2b",
+      "citation_number": 130,
+      "chunk_id": "46b68ab0-6e51-4e27-8532-c0bf76cdaa52",
+      "cited_text": "component measures of psychosocial stress over-time and determine how these changes may affect allostatic load. Nor are we able to assess whether changes in health behavior characteristics and select sociodemographic characteristics that can change over time, which have the potential to be significant contributors to allostatic load, may also change the participant’s allostatic load over time. Thus, further research is warranted to address this issue. CHAPTER VIII: Conclusions There are three major conclusions that can be drawn from the present analyses.  First, we"
+    }
+  ]
+}

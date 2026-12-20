@@ -1,0 +1,741 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Chalmers JA, Quintana DS, Abbott MJ-A, Kemp AH [1-3].\n- **Exact Full Title:** Anxiety Disorders are Associated with Reduced Heart Rate Variability: A Meta-Analysis [1-3].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Frontiers in Psychiatry*, 2014, 5(`Volume 5 - 2014`, Issue: `[Not reported in source]`):80 (Pages: `[Not reported in source]`), doi: `10.3389/fpsyt.2014.00080`, URL: `https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2014.00080/full` [1-4].\n- **Study Design:** Systematic review and random-effects meta-analysis (conducted in accordance with PRISMA guidelines) of human resting-state case-control studies [5-7].\n- **Population / Sample:** 36 peer-reviewed articles (selected from 4,149 initial records and 194 abstract-screened articles) comprising 2,086 human patients with a primary anxiety disorder diagnosis (DSM-III, DSM-III-R, DSM-IV, DSM-IV-TR, or ICD-10) and 2,294 psychiatrically healthy control participants [5, 6, 8]. Disorder-specific patient sample sizes in the high-frequency (HF) HRV analyses were: panic disorder (PD, *n* = 437 in Table 2; *n* = 447 reported in Abstract), post-traumatic stress disorder (PTSD, *n* = 192), generalized anxiety disorder (GAD, *n* = 68), social anxiety disorder (SAD, *n* = 90), specific phobia (*n* = 61), obsessive-compulsive disorder (OCD, *n* = 40), and mixed anxiety (*n* = 27) [5, 9]. Age and sex distributions across the pooled sample were `[Not reported in source]`.\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Physiological Parameters Measured:** Resting-state heart rate variability (HRV) recorded under short-term (2 min to 1 h) or long-term (24 h) conditions across three extracted metrics [10]:\n  1. **High-Frequency (HF) HRV** (frequency domain; indexing parasympathetic/vagal cardiac output) [10].\n  2. **Low-Frequency (LF) HRV** (frequency domain; the LF/HF ratio was explicitly excluded due to ongoing debate over LF interpretation and arguments against LF/HF utility) [10].\n  3. **Time-Domain (TD) HRV**, extracted with a hierarchy of preference: RMSSD first (closely representing parasympathetic activity and correlating with HF HRV), followed by SDNN, pNN50, and SDANN [10]. Non-linear HRV methods were excluded because too few anxiety studies had accumulated for meta-analysis [10].\n- **Statistical & Bias Metrics:** Standardized mean differences were computed as Hedges' *g* under a random-effects model, with heterogeneity assessed via *Q* and *I*² statistics and publication bias assessed via Begg's adjusted rank correlation test, Egger's regression test, and Duval and Tweedie's Trim and Fill procedure [7].\n- **Primary Empirical Findings (All Anxiety Disorders vs. Healthy Controls):**\n  - **HF HRV (34 datasets; 915 patients, 1,659 controls):** Significantly reduced in anxiety disorders with a small effect size, Hedges' *g* = −0.29 (95% CI: −0.41 to −0.17, SE = 0.06, *p* < 0.001), with significant heterogeneity (*Q* = 51.39, *p* = 0.002; *I*² = 35.8%) and no evidence of publication bias (Egger's *p* = 0.43) [8, 9].\n  - **TD HRV (20 datasets; 1,615 patients, 1,402 controls):** Trend-level reduction prior to outlier exclusion, Hedges' *g* = −0.70 (95% CI: −1.45 to −0.05 [0.05 in text], SE = 0.38, *p* = 0.07), accompanied by extreme heterogeneity (*Q* = 1027.39, *p* < 0.001; *I*² = 98.2%) and publication bias (Egger's *p* < 0.001) [9, 11]. After excluding a large outlier (Licht et al., 2009), TD HRV was significantly reduced with a small-to-moderate effect size, Hedges' *g* = −0.45 (95% CI: −0.57 to −0.33, SE = 0.06, *p* < 0.001), with no remaining heterogeneity (*Q* = 18.46, *p* = 0.43; *I*² = 2.5%), though Egger's test remained significant (*p* = 0.01) [5, 11, 12].\n  - **LF HRV (22 datasets; 715 patients, 1,115 controls):** No significant difference between anxiety disorders and controls, Hedges' *g* = −0.08 (95% CI: −0.31 to 0.15, SE = 0.09, *p* = 0.49), with high heterogeneity (*Q* = 85.02, *p* < 0.001; *I*² = 75.3%) and significant publication bias (Egger's *p* = 0.001) [9, 13].\n- **Disorder-Specific Findings (Table 2):**\n  - **PD:** Significant reductions in TD HRV (8 datasets; 264 patients, 243 controls; *g* = −0.41, 95% CI: −0.68 to −0.15, *p* = 0.002) and HF HRV (16 datasets; 437 patients, 520 controls; *g* = −0.22, 95% CI: −0.42 to −0.02, *p* = 0.030 [Abstract states *ps* < 0.001]); LF HRV was non-significant (12 datasets; *g* = −0.11, *p* = 0.544) [5, 9].\n  - **PTSD:** Significant reductions in TD HRV (4 datasets; 86 patients, 76 controls; *g* = −0.69, 95% CI: −1.00 to −0.38, *p* < 0.001) and HF HRV (7 datasets; 192 patients, 525 controls; *g* = −0.29, 95% CI: −0.58 to −0.001, *p* = 0.049); LF HRV was non-significant (6 datasets; *g* = −0.04, *p* = 0.854) [9].\n  - **GAD:** Significant reductions in TD HRV (3 datasets; 65 patients, 66 controls; *g* = −0.55, 95% CI: −0.89 to −0.21, *p* = 0.002) and HF HRV (3 datasets; 68 patients, 90 controls; *g* = −0.56, 95% CI: −0.87 to −0.25, *p* < 0.001); LF HRV was non-significant (1 dataset; *g* = 0.50, *p* = 0.140) [9].\n  - **SAD:** Significant reductions in TD HRV (1 dataset; 53 patients, 53 controls; *g* = −0.40, 95% CI: −0.79 to −0.02, *p* = 0.038) and HF HRV (3 datasets; 90 patients, 113 controls; *g* = −0.47, 95% CI: −0.74 to −0.20, *p* = 0.001); LF HRV was non-significant (1 dataset; *g* = −0.25, *p* = 0.205) [9].\n  - **Specific Phobia:** Significant reduction in TD HRV (1 dataset; 61 patients, 58 controls; *g* = −0.38, 95% CI: −0.74 to −0.02, *p* = 0.037), whereas HF HRV (*g* = −0.05, *p* = 0.784) and LF HRV (*g* = −0.05, *p* = 0.782) were non-significant [9, 11].\n  - **OCD & Mixed Anxiety:** Non-significant differences across all tested metrics: OCD HF HRV (2 datasets; 40 patients, 63 controls; *g* = −0.28, *p* = 0.328) and LF HRV (1 dataset; *g* = −0.08, *p* = 0.773); mixed anxiety TD HRV (3 datasets; 1,086 patients, 906 controls; *g* = −1.52, *p* = 0.251) and HF HRV (2 datasets; 27 patients, 290 controls; *g* = −0.24, *p* = 0.442) [9].\n- **Moderator Analyses (Null Findings):** No significant differences in effect sizes were found across anxiety disorder diagnoses for HF HRV (*Q* = 6.83, *p* = 0.34), LF HRV (*Q* = 3.73, *p* = 0.59), or TD HRV (*Q* = 2.8, *p* = 0.73) [11-13]. Furthermore, diagnostic criteria (DSM-III, DSM-IV, ICD-10; *Q* = 0.85, *p* = 0.65), medication use (*Q* = 0.1, *p* = 0.75), comorbid psychiatric diagnoses (*Q* = 0.29, *p* = 0.59), comorbid medical disorders (*Q* = 0.004, *p* = 0.95), and recording duration (short-term vs. long-term; *Q* = 2.92, *p* = 0.09) did not introduce significant heterogeneity [11-13].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Epidemiology & Cardiovascular Morbidity:** Cited epidemiological studies indicate that anxiety disorders are the most prevalent and costly psychiatric conditions (Kessler et al., 2005; Kessler & Greenberg, 2002) and increase cardiovascular disease (CVD) risk three- to fourfold independent of sex, substance use, and depression (Härter et al., 2003; Vogelzangs et al., 2010), while doubling cardiac mortality risk (Roest et al., 2010; Janszky et al., 2010; Shibeshi et al., 2007) [14, 15]. High levels of worry alone increase future myocardial infarction risk two- to threefold (Kubzansky et al., 1997), and patients may experience anxiety for 5–10 years prior to diagnosis and treatment (Ballenger et al., 2001) [16, 17]. Comorbid depression occurs in up to 60% of anxiety cases (Kessler et al., 2005), produces greater HRV reductions than depression alone (Kemp et al., 2012), and increases all-cause and CVD mortality two- to threefold (Phillips et al., 2009) [18, 19].\n- **Vagal Function, Inflammation & Mortality:** Prior literature establishes that reduced resting-state HRV reflects decreased vagal output and strongly predicts CVD, sudden cardiac death, and all-cause mortality (Dekker et al., 2000; Thayer et al., 2010; Kemp & Quintana, 2013; La Rovere et al., 2003; Tsuji et al., 1996) [10, 15, 20-22]. Impaired vagal regulation disrupts the cholinergic anti-inflammatory reflex (Huston & Tracey, 2011; Pavlov & Tracey, 2012; Tracey, 2002), promoting low-grade systemic inflammation implicated in type-II diabetes (Duncan et al., 2003), major depression (Miller et al., 2009), coronary heart disease (Danesh et al., 2000), obesity, and neurodegenerative diseases (Gao & Hong, 2008) [15-17, 20, 21, 23].\n- **Neurovisceral Integration & Polyvagal Models:** According to the neurovisceral integration model (Thayer & Lane, 2000; Friedman, 2007), prefrontal cortex efferents moderate parasympathetic cardiac inhibition via the central autonomic network (CAN), and healthy autonomic systems display adaptive variability, or rheostasis (Friedman, 2007; Mrosovsky, 1990) [21, 23]. In anxiety, CAN integrity is compromised, impairing inhibition of sympathoexcitatory responses [23]. Threat-related attentional biases (Bar-Haim et al., 2007) and chronic worry (Lyonfields et al., 1995; Thayer et al., 1996; Brosschot et al., 2006, 2007; Tully et al., 2013) maintain elevated corticotropin-releasing factor (CRF) and basal cortisol (Barlow, 2000), chronically withdrawing vagal tone and impairing HPA-axis regulation (Thayer & Sternberg, 2006) [16, 17, 21, 23]. Polyvagal theory (Porges, 2011) further posits that the myelinated vagus supports social engagement and inhibits sympathetic cardiac tone and HPA-axis activity when environments are perceived as safe [24, 25].\n- **Treatment Effects on HRV in Prior Studies:** Pharmacologically, paroxetine (SSRI) increased normalized HF HRV in PD (Tucker et al., 1997), though SSRIs showed negligible HRV effects in depression (Kemp et al., 2010), whereas clonazepam (benzodiazepine) reduced all TD and frequency HRV measures in PD relative to placebo (Baker et al., 2003; consistent with Agelink et al., 2002; Vogel et al., 1996; Michaloudis et al., 1998) [15, 17, 19, 26]. Non-pharmacologically, CBT and exposure yielded mixed outcomes: no HRV change in PD (Diveky et al., 2013), decreased resting RSA in SAD possibly from speech-task anticipation (Mathewson et al., 2013), reduced HF HRV after VR/computer-assisted flight exposure (Bornas et al., 2012), large RSA increases after *in vivo* flight exposure (Busscher et al., 2013), and RSA increases at 6-month follow-up after EMDR in PTSD (Sack et al., 2007) [19, 27]. Combined CBT plus SSRI increased HRV in PD in one study (Prasko et al., 2010), whereas another found HRV increases only in CBT-alone responders and not in CBT plus sertraline (Garakani et al., 2009) [25, 28, 29]. Exercise is cited as improving HRV and reducing hypervigilance and worry (Petruzzello et al., 1991; McEntee & Halgin, 1999; Rennie et al., 2003) [23, 25].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Healthy autonomic functioning is characterized by high adaptive variability, termed *rheostasis*, which enables flexible adaptation to environmental, physiological, behavioral, cognitive, and emotional demands [23]. When environments are perceived as safe, vagal outflow increases to promote regeneration and *homeostatic functions* [24]. Conversely, chronic inability to disengage from threat detection produces sustained parasympathetic withdrawal, heightened sympathetic activation, impaired vagal regulation of *allostatic systems* and the HPA axis, and disruption of the cholinergic anti-inflammatory reflex, driving long-term cardiopathogenesis, CVD, diabetes, obesity, and mortality [16, 23].\n- **1. Operational Definition:** Anxiety in all its forms is framed as a failure of inhibition involving reduced capacity to inhibit cognitive (apprehension, vigilance, worry), affective (panic), behavioral (avoidance), and physiological (increased heart rate) responses, resulting in reduced vagal outflow and lowered HRV [24]. The source distinguishes chronic/perseverative manifestations (e.g., pathological worry, hypervigilance) from phasic forms (e.g., panic symptomatology) [23].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** All anxiety disorders exhibit greater *threat-related attentional biases* relative to healthy controls [16]. Hypervigilance, apprehension, and perseverative pathological worry are highlighted as core cognitive features across anxiety disorders that drive chronic resting-state HRV reductions [16, 23, 24].\n- **7. Compensatory Behavioral Patterns:** The source identifies *avoidance* as a behavioral response that fails to be inhibited in anxiety [24]. Compromised CAN integrity also leads to *behavioral inflexibility* and, per polyvagal theory, *reduced social engagement* [23, 24].\n- **10. Main Triggers:** Cited triggers and laboratory paradigms include perceived lack of environmental safety or untrustworthy people [24], aversive imagery and worrisome thinking [21], recollection of trauma or panic attacks [25], hyperventilation [21], affective scenes [30], psychosocial stress tasks or anxiety-provoking speech anticipation [27, 29, 30], emotional face processing [30], and even *non-threatening cues* in chronic worriers [16].\n- **12. Neurobiology (Circuits & Brain Regions):** Efferent nerve fibers from the *prefrontal cortex* moderate parasympathetic activity and vagal inhibition of cardiac activity [23, 24]. These pathways operate within the *central autonomic network (CAN)*, which coordinates autonomic, endocrine, and behavioral responses; compromised CAN integrity in anxiety prevents effective inhibition of sympathoexcitatory responses [23]. Polyvagal theory additionally implicates the *myelinated vagus* in social communication and autonomic regulation, and cited literature notes a *basal forebrain cholinergic link* in anxiety-related cardiovascular reactivity [16, 17, 24].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Perseverative threat-related attentional biases result in chronically elevated *corticotropin-releasing factor (CRF)* and high basal *cortisol* levels [16]. Reduced vagal outflow impairs *cholinergic* signaling within the cholinergic anti-inflammatory reflex [16, 20]. Table 1 also notes a cited PD study examining *noradrenaline* spillover and reuptake [25, 31].\n- **14. Systemic Physiological Responses:** Anxiety disorders are characterized by reduced resting-state *HF HRV* and *TD HRV* (RMSSD, SDNN, pNN50, SDANN), reflecting diminished parasympathetic/vagal cardiac control and loss of complex cardiorespiratory oscillation patterns, while LF HRV remains unaltered [8, 10, 23, 32]. Downstream systemic consequences include elevated heart rate [24], impaired nocturnal HRV during worry [21], dysregulation of inflammatory processes [16, 20, 23], and increased risk of CVD, coronary heart disease, myocardial infarction, sudden cardiac death, type-II diabetes, and obesity [14, 16, 23].\n- **15. Stress Axes Activation (HPA & SAM):** Compromised CAN inhibition and chronic inability to disengage from threat detection produce heightened *sympathetic nervous system (SNS)* activation underpinned by chronic parasympathetic withdrawal [16, 23]. Simultaneously, impaired vagal function and reduced myelinated vagal tone fail to regulate or dampen the *HPA axis*, resulting in chronically high CRF and basal cortisol levels [16, 24].\n- **17. Typical Relational Consequences:** According to polyvagal theory, impairment of myelinated vagal processes leads to difficulty detecting whether people are trustworthy and contributes to *reduced social engagement and communication* [24].\n- **18. Subtle or Latent Signs:** Reduced resting-state HRV serves as an early, subclinical psychophysiological marker of cardiovascular risk [20, 33]. Additionally, chronic worriers display poor cardiac autonomic regulation even in response to *non-threatening cues* [16].\n- **19. Protective & Regulation Strategies:** The authors note that *exercise* improves HRV and helps ameliorate hypervigilance and worry, and recommend *exercise, smoking cessation, dietary change, and meditation* alongside standard care for cardiovascular risk reduction [23, 28]. Cited psychological interventions (CBT, *in vivo* exposure, EMDR) show heterogeneous effects on HRV [27, 28].\n- **20. Integrative Psychophysiological Loop:** Reciprocal brain-body connections link cognitive, neural, endocrine, and autonomic layers [23]. Threat-related attentional biases, hypervigilance, and worry sustain elevated CRF and basal cortisol while compromising prefrontal/CAN inhibition, driving chronic parasympathetic withdrawal (low HRV) and sympathetic disinhibition [16, 23, 24]. Impaired vagal tone further dysregulates the HPA axis and cholinergic anti-inflammatory reflex, reinforcing stress reactivity and cardiopathogenesis, whereas interventions that increase HRV (e.g., exercise) can feed back to reduce hypervigilance and worry [16, 23].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers are resting-state *HRV indices* (HF HRV, LF HRV, TD HRV [RMSSD, SDNN, pNN50, SDANN], and RSA) [10]. In this meta-analysis, reduced HF and/or TD HRV was associated with *PD, PTSD, GAD, SAD, and specific phobia* (TD only), but not *OCD* or *mixed anxiety* [8, 9]. Literature cited in the article further links reduced HRV to *major depression* (comorbid in up to 60% of anxiety cases), *alcohol dependence*, *CVD, coronary heart disease, myocardial infarction, sudden cardiac death, type-II diabetes, obesity, neurodegenerative diseases, and all-cause/cardiac mortality* [14, 16, 18, 20, 23].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Paucity of Studies for Several Disorders:** Very few studies examined GAD, OCD, SAD, and specific phobia, limiting the strength of conclusions for these diagnoses [18]. Conclusions for OCD are particularly tentative because only two studies were available—one reporting no difference and one reporting reduced HF HRV potentially confounded by psychotropic medication in 11 of 17 patients [18].\n- **Disproportionate Focus on Panic Disorder:** A disproportionate number of included studies investigated PD, highlighting the need for more HRV research across other anxiety disorders [18].\n- **Between-Study Heterogeneity & Publication Bias:** Significant study heterogeneity was present (addressed in part by disorder-specific subgroup analyses) [8, 11, 13, 18], and Egger's regression test indicated publication bias in LF HRV and TD HRV analyses [11, 13].\n- **Comorbid Depression Nuance:** Although psychiatric comorbidity did not moderate HRV effects in this meta-analysis, up to 60% of anxiety patients have comorbid depression, and prior work indicates that depression with comorbid anxiety confers greater HRV reductions and higher mortality/CVD risk than depression alone [18].\n- **Unclear Impact of Anxiety Treatments on HRV:** Further research is needed to determine whether evidence-based anxiety treatments reliably increase HRV and improve downstream physical health [18].\n- **Lack of Prospective Three-Way Mediation Studies:** Although anxiety–disease and HRV–disease associations are well established, no prospective studies have measured all three variables together to directly test whether HRV mediates the link between anxiety and physical disease [18].\n\n---\n\n### E. Items Not Covered in This Source\n`2, 3, 4, 6, 8, 9, 11, 16`\n\n---\n\n🔍 Would you like me to run the same structured extraction on one of the other anxiety or fear-conditioning sources in your notebook next?",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Fear\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "02b4a5e0-3d0b-4b07-a763-64dece999a34",
+  "sources_used": [
+    "af1060e6-53be-484c-86dc-e359e0a105ae"
+  ],
+  "citations": {
+    "1": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "2": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "3": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "4": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "5": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "6": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "7": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "8": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "9": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "10": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "11": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "12": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "13": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "14": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "15": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "16": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "17": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "18": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "19": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "20": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "21": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "22": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "23": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "24": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "25": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "26": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "27": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "28": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "29": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "30": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "31": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "32": "af1060e6-53be-484c-86dc-e359e0a105ae",
+    "33": "af1060e6-53be-484c-86dc-e359e0a105ae"
+  },
+  "references": [
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 1,
+      "chunk_id": "44fbd41b-d94d-459f-88b3-ba939fc096fe",
+      "cited_text": "ORIGINAL RESEARCH article Front. Psychiatry, 10 July 2014 Sec. Mood Disorders Volume 5 - 2014 | https://doi.org/10.3389/fpsyt.2014.00080 Anxiety Disorders are Associated with Reduced Heart Rate Variability: A Meta-Analysis J A John A. Chalmers 1 D S Daniel S. Quintana 2,3,4 M J Maree J.-Anne Abbott 1 A H Andrew H. Kemp 1,5,6 * School of Psychology, University of Sydney, Sydney, NSW, Australia Brain and Mind Research Institute, University of Sydney, Sydney, NSW, Australia NORMENT, KG Jebsen Centre for Psychosis Research, Institute of Clinical Medicine, University of Oslo, Oslo, Norway Division of Mental Health and Addiction, Oslo University Hospital, Oslo, Norway University Hospital and Faculty of Medicine, University of São Paulo, São Paulo, Brazil Discipline of Psychiatry, University of Sydney, Sydney, NSW, Australia See more"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 2,
+      "chunk_id": "69758357-5488-4b69-b4d0-5720ad2b00ea",
+      "cited_text": "Summary Keywords heart rate variability, anxiety, anxiety disorders, meta-analysis, treatment, cardiovascular disease Citation Chalmers JA, Quintana DS, Abbott MJ-A and Kemp AH (2014) Anxiety Disorders are Associated with Reduced Heart Rate Variability: A Meta-Analysis. Front. Psychiatry 5:80. doi: 10.3389/fpsyt.2014.00080 Received 13 May 2014 Accepted 26 June 2014 Published 11 July 2014 Volume 5 - 2014 Edited by Silvia Raquel Soares Ouakinin, University of Lisbon, Portugal Reviewed by Nathalie Michels, Ghent University, Belgium; Angela Marie Lachowski, Ryerson University, Canada"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 3,
+      "chunk_id": "2b9ca09e-1af2-48c3-ae2d-ee5208df04fb",
+      "cited_text": "Figures and Tables Figure 1 View in article Table 1 Summary of studies reporting comparisons in HRV between patients with anxiety disorders and controls . View in article Table 2 Meta-analysis results of HRV in specific anxiety disorders . View in article Copy to clipboard Citation Chalmers JA, Quintana DS, Abbott MJ-A and Kemp AH (2014) Anxiety Disorders are Associated with Reduced Heart Rate Variability: A Meta-Analysis. Front. Psychiatry 5:80. doi: 10.3389/fpsyt.2014.00080 Copy citation Export citation file"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 4,
+      "chunk_id": "d97d2e84-0329-4dad-bb01-7620737551c0",
+      "cited_text": "Articles Research Topics Editorial board About journal About journal Scope Field chief editors Mission & scope Facts Journal sections Open access statement Copyright statement Quality For authors Why submit? Article types Author guidelines Editor guidelines Publishing fees Submission checklist Contact editorial office Submit your research Search Login ORIGINAL RESEARCH article Front. Psychiatry, 10 July 2014 Sec. Mood Disorders Volume 5 - 2014 | https://doi.org/10.3389/fpsyt.2014.00080"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 5,
+      "chunk_id": "5e8e3607-8a87-43d4-8a1e-e3efbcc64ba6",
+      "cited_text": "Method: Studies comparing resting-state HRV recordings in patients with an anxiety disorder as a primary diagnosis and healthy controls were considered for meta-analysis. Results: Meta-analyses were based on 36 articles, including 2086 patients with an anxiety disorder and 2294 controls. Overall, anxiety disorders were characterized by lower HRV [high frequency (HF): Hedges' g = −0.29. 95% CI: −0.41 to −0.17, p < 0.001; time domain: Hedges' g = −0.45, 95% CI: −0.57 to −0.33, p < 0.001] than controls. Panic disorder ( n = 447), post-traumatic stress disorder ( n = 192), generalized anxiety disorder ( n = 68), and social anxiety disorder ( n = 90), but not obsessive–compulsive disorder ( n = 40), displayed reductions in HF HRV relative to controls (all ps < 0.001)."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 6,
+      "chunk_id": "8dfa0bfe-eddd-44f6-a305-ae7de668fc0c",
+      "cited_text": "Materials and Methods Search criteria The search strategy followed guidelines outlined in the preferred reporting items for systematic reviews and meta-analyses (PRISMA) ( 76 ) statement. Peer-reviewed studies were located in Embase, MEDLINE, and PsychINFO, with all relevant combinations of the following words and phrases: “heart rate variability,” “HRV,” “vagal,” “parasympathetic,” “autonomic nervous system,” “generalized anxiety disorder,” “generalized anxiety disorder,” “GAD,” “obsessive-compulsive disorder,” “obsessi*,” “compulsi*,” “OCD,” “panic disorder” “panic disorder with* agoraphobia,” “PD,” “post-traumatic stress disorder,” “PTSD,” “acute stress disorder,” “social anxiety disorder,” “SAD,” “social phobi*,” “specific phobia,” and “anxi*.” In addition to these electronic searches, each report's citation list was examined for additional studies. The search was performed during October 2013, with no limitation on time-period. The inclusion criteria were: (1) the comparison of HRV in patients with a diagnosis of an anxiety disorder as defined by DSM-III ( 77 ), DSM-III-R ( 78 ), DSM-IV ( 79 ), DSM-IV-TR ( 80 ), or ICD-10 ( 81 ), and a control group free from psychiatric diagnosis; (2) satisfactory reporting of statistics (i.e., mean, SD, p, t, r , or F value); and (3) the study was written in English. No limitations were made concerning medication status, physical illness including CVD, or disorder co-morbidity; however these factors were included in follow-up moderator analyses. All potentially relevant manuscripts were independently reviewed by two investigators (JAC and DSQ) and areas of disagreement or uncertainty were adjudicated by a third investigator (AHK)."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 7,
+      "chunk_id": "3ed1d3a6-c21f-4121-8a86-2f47d81e3405",
+      "cited_text": "Meta-analysis statistics Meta-analyses were based on a single effect size of a standardized mean. Values were transformed from available statistics (e.g., means and SDs) to determine a standardized effect size, Hedges' g , using the computer software package comprehensive meta-analysis ( 92 ). Hedges' g is related to Cohen's d and can be interpreted using the same conventions: small (0.2), medium (0.5), and large (0.8) ( 93 ). An added benefit of Hedges' g is correction for biases found in small sample sizes. The random-effects model was applied in the present meta-analysis, thereby adopting a conservative approach that assumes true effect size may vary from study to study, allowing results to be generalized to populations beyond the study samples ( 94 ). To measure homogeneity of effect sizes across studies, the Q statistic was examined. A significant Q statistic is indicative of dissimilar effect sizes across studies; suggesting that methodological or population sample differences might be introducing variance in findings across studies ( 95 ). To complement the Q test, we also calculated the I 2 statistic, which provides an index of the degree of heterogeneity across studies, where I 2 signifies the percentage of the total variability in effect sizes due to between-studies variability, and not due to sampling error within studies. Percentages of around 25% ( I 2 = 25), 50% ( I 2 = 50), and 75% ( I 2 = 75) may be interpreted as low, medium, and high heterogeneity, respectively ( 96 ). Begg's adjusted rank correlation test ( 97 ) and Egger's regression test ( 98 ) were used to assess publication bias. The Duval and Tweedie “Trim and Fill” procedure ( 99 ) was used to adjust for any suspected publication bias using a random-effects model. This procedure imputes the “missing” studies and recalculates the overall effect size with the inclusion of hypothetical studies."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 8,
+      "chunk_id": "132b7901-873b-4528-b0cb-e2b7082d7300",
+      "cited_text": "Results Included studies The search of electronic databases for HRV research in anxiety revealed 4149 studies as at October 2013; these were reduced to 194 after examining study abstracts and then to 36 after reviewing the study methods (Figure 1 ). Figure 1 Selection of articles for inclusion . Note: diagnostic grouping of studies do not add to 36 due to some studies reporting on multiple diagnoses. Impact of anxiety disorders on HRV High frequency HRV was reduced in participants with any anxiety disorder, regardless of specific diagnosis, relative to healthy controls [Hedges' g = −0.29 (−0.41 to −0.17); SE = 0.06; p < 0.001], a finding associated with a small effect size. Egger's regression test ( p = 0.43) indicated no evidence of publication bias. The Q statistic was significant ( Q = 51.39, p = 0.002) indicating study heterogeneity ( I 2 statistic = 35.8%). To examine findings in further detail, we examined effect sizes in specific anxiety disorders (see Table 2 , which displays the summary effect sizes for each disorder; and Supplementary Material, which displays the relevant forest plots for each analysis.). HF HRV was significantly reduced in patients with GAD and SAD, findings associated with a moderate effect size, as well as in those with PD and PTSD, findings associated with a small effect size. Findings for OCD, specific phobia, and those studies in which anxiety disorders were grouped were all non-significant."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 9,
+      "chunk_id": "2e195911-b9d6-4370-83f0-0a7d76cd8f6d",
+      "cited_text": "Table 2 <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Meta-analysis performed",
+            "No. of data sets",
+            "Number of anxious participants",
+            "Number of control participants",
+            "Comparison of anxious and control participants",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "Effect size (95% CI)",
+            "SE of summary effect size",
+            "p"
+          ],
+          [
+            "All disorders",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Time domain HRV",
+            "20",
+            "1615",
+            "1402",
+            "−0.70 (−1.45 to −0.05)",
+            "0.38",
+            "0.07"
+          ],
+          [
+            "HF HRV",
+            "34",
+            "915",
+            "1659",
+            "−0.29 (−0.41 to −0.17)",
+            "0.06",
+            "<0.001"
+          ],
+          [
+            "LF HRV",
+            "22",
+            "715",
+            "1115",
+            "−0.08 (−0.31 to 0.15)",
+            "0.09",
+            "0.49"
+          ],
+          [
+            "Panic disorder",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Time domain HRV",
+            "8",
+            "264",
+            "243",
+            "−0.41 (−0.68 to −0.15)",
+            "0.13",
+            "0.002"
+          ],
+          [
+            "HF HRV",
+            "16",
+            "437",
+            "520",
+            "−0.22 (−0.42 to −0.02)",
+            "0.10",
+            "0.030"
+          ],
+          [
+            "LF HRV",
+            "12",
+            "360",
+            "426",
+            "−0.11 (−0.47 to 0.25)",
+            "0.18",
+            "0.544"
+          ],
+          [
+            "Post-traumatic stress disorder",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Time domain HRV",
+            "4",
+            "86",
+            "76",
+            "−0.69 (−1.00 to −0.38)",
+            "0.16",
+            "<0.001"
+          ],
+          [
+            "HF HRV",
+            "7",
+            "192",
+            "525",
+            "−0.29 (−0.58 to −0.001)",
+            "0.15",
+            "0.049"
+          ],
+          [
+            "LF HRV",
+            "6",
+            "183",
+            "516",
+            "−0.04 (−0.51 to 0.42)",
+            "0.24",
+            "0.854"
+          ],
+          [
+            "Generalized anxiety disorder",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Time domain HRV",
+            "3",
+            "65",
+            "66",
+            "−0.55 (−0.89 to −0.21)",
+            "0.18",
+            "0.002"
+          ],
+          [
+            "HF HRV",
+            "3",
+            "68",
+            "90",
+            "−0.56 (−0.87 to −0.25)",
+            "0.16",
+            "<0.001"
+          ],
+          [
+            "LF",
+            "1",
+            "16",
+            "19",
+            "0.50 (−0.16 to 1.16)",
+            "0.34",
+            "0.140"
+          ],
+          [
+            "Obsessive–compulsive disorder",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HF HRV",
+            "2",
+            "40",
+            "63",
+            "−0.28 (−0.84 to 0.28)",
+            "0.29",
+            "0.328"
+          ],
+          [
+            "LF HRV",
+            "1",
+            "26",
+            "24",
+            "−0.08 (−0.63 to 0.47)",
+            "0.28",
+            "0.773"
+          ],
+          [
+            "Social anxiety disorder",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Time domain HRV",
+            "1",
+            "53",
+            "53",
+            "−0.40 (−0.79 to −0.02)",
+            "0.20",
+            "0.038"
+          ],
+          [
+            "HF HRV",
+            "3",
+            "90",
+            "113",
+            "−0.47 (−0.74 to −0.20)",
+            "0.14",
+            "0.001"
+          ],
+          [
+            "LF HRV",
+            "1",
+            "53",
+            "53",
+            "−0.25 (−0.63 to 0.13)",
+            "0.19",
+            "0.205"
+          ],
+          [
+            "Specific phobia",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Time domain HRV",
+            "1",
+            "61",
+            "58",
+            "−0.38 (−0.74 to −0.02)",
+            "0.18",
+            "0.037"
+          ],
+          [
+            "HF HRV",
+            "1",
+            "61",
+            "58",
+            "−0.05 (−0.41 to 0.31)",
+            "0.18",
+            "0.784"
+          ],
+          [
+            "LF HRV",
+            "1",
+            "61",
+            "58",
+            "−0.05 (−0.41 to 0.31)",
+            "0.18",
+            "0.782"
+          ],
+          [
+            "Mixed anxiety",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Time domain HRV",
+            "3",
+            "1086",
+            "906",
+            "−1.52 (−4.13 to 1.08)",
+            "1.33",
+            "0.251"
+          ],
+          [
+            "HF HRV",
+            "2",
+            "27",
+            "290",
+            "−0.24 (−0.85 to 0.37)",
+            "0.31",
+            "0.442"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 10,
+      "chunk_id": "4e577daa-0661-4198-b56e-f8a7948dc50d",
+      "cited_text": "Procedure Meta-analyses were conducted to answer the primary research question of whether patients with anxiety disorders exhibit reductions in resting-state HRV relative to controls, and to determine the size of this effect across specific anxiety disorders. HRV is recorded under short-term (2 min to 1 h) or long term (24 h) conditions, both of which provide reliable indicators of autonomic functioning and are robust predictors of mortality ( 8 ) and future cardiac events ( 82 ). A variety of HRV measures are reported in the literature, which generally fall under time domain (TD) and frequency domain ( 83 – 85 ). A third domain of HRV is respiratory sinus arrhythmia (RSA), which reflects parasympathetic nervous system activity by indexing the coupling of heart period and respiration. The TD measures extracted for analysis included RMSSD, SDNN, pNN50, and SDANN. If more than one TD measure was reported RMSSD was given preference, followed by SDNN, pNN50 then SDANN. RMSSD was given preference as it closely represents parasympathetic activity and is highly correlated with the high frequency (HF) HRV component. Of the frequency domain HRV measures, HF HRV reflects parasympathetic (vagal) nervous system output ( 86 ) and is the most commonly reported measure of HRV in the anxiety literature. The frequency domain measures extracted were high and low frequency (LF) HRV. There is an ongoing debate as to the interpretation of LF HRV ( 85 , 87 ), and consequently there are sound arguments against the utility and meaningfulness of the oft reported measure LF/HF ratio ( 88 , 89 ). As such, this measure was not extracted. There are also a number of non-linear methods used to evaluate HRV ( 85 ); however, anxiety studies using non-linear methods [e.g., Ref. ( 71 , 90 )] have not accumulated to the point that meta-analysis is feasible. Using moderator analyses, we examined possible impacts of known confounds, including medical and psychiatric co-morbidity as well as medication status. Moderator analyses also examined the potential impact of study characteristics (i.e., diagnostic criteria) on HRV parameters. Finally, while short and long-term assessments of HRV have been found to be significantly related to one another, the reported correlation coefficients are rather weak ( 91 ). Thus, moderator analyses also compared studies reporting short-term versus long-term recordings to examine if recording method impacted the results."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 11,
+      "chunk_id": "f1b92479-f06c-463e-b0a7-e61f1dcc294f",
+      "cited_text": "Time domain HRV was reduced in participants with any anxiety disorder relative to controls [Hedges' g = −0.7 (−1.45– 0.05); SE = 0.38; p = 0.07], a finding associated with a moderate effect size. While this finding was at trend levels, the overall Q statistic was significant ( Q = 1027.39, p < 0.001) and the I 2 statistic was 98.2% indicating high variance between studies, highlighting a need to further inspect these data. Egger's regression test ( p < 0.001) also indicated evidence of publication bias. After the exclusion of a clear outlier ( 74 ) (see Supplementary Material ), HRV was significantly reduced in those with anxiety disorders relative to healthy controls [Hedges' g = −0.45 (−0.57 to −0.33); SE = 0.06; p < 0.001], and there was no longer evidence of heterogeneity between studies ( Q = 18.46, p = 0.43, I 2 statistic = 2.5%). Egger's regression test still revealed evidence of publication bias ( p = 0.01). TD HRV was significantly reduced in patients with PTSD and GAD, findings associated with a moderate effect size, as well as in PD, SAD, and Specific Phobias, findings associated with a small effect size (see Table 2 ). Follow-up moderator analyses revealed no difference in summary effect sizes between disorders ( Q = 2.8, p = 0.73). No evidence of heterogeneity from other factors was observed."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 12,
+      "chunk_id": "1507b612-eb74-4a87-887a-ecfa37b73e84",
+      "cited_text": "Meta-analysis results of HRV in specific anxiety disorders . a Licht et al. ( 74 ) included, however, this study was not included in the final analysis. Without the inclusion of this large outlier, overall TD effect becomes significant [Hedges' g = −0.45 (−0.57 to −0.33); SE = 0.06; p < 0.001]*. b Licht et al. ( 74 ) included*. Moderator analysis revealed no significant differences across anxiety disorder diagnoses ( Q = 6.83; p = 0.34). There was no evidence of heterogeneity between studies using different diagnostic criteria including DSM-III, DSM-IV, or ICD-10 ( Q = 0.85, p = 0.65), nor was there heterogeneity for use of medication ( Q = 0.1, p = 0.75), co-morbid psychiatric diagnoses ( Q = 0.29, p = 0.59), or co-morbid medical disorders ( Q = 0.004, p = 0.95). No evidence of heterogeneity between studies using short-term versus long-term recordings was obtained either ( Q = 2.92, p = 0.09)."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 13,
+      "chunk_id": "5c7dcf4c-44fe-4db2-b2e4-9b4fe0fec142",
+      "cited_text": "Low frequency HRV did not differ between participants with any anxiety disorder and controls [Hedges' g = −0.08 (−0.31–0.15); SE = 0.09; p = 0.49]. Egger's regression test ( p = 0.001) indicated evidence of publication bias and the Q statistic was significant ( Q = 85.02, p < 0.001) ( I 2 statistic = 75.3%). However, LF HRV did not differ for any anxiety disorder relative to healthy controls (Table 2 ). Moderator analyses revealed that LF HRV did not differ across anxiety disorders ( Q = 3.73, p = 0.59); nor was there any evidence of heterogeneity from other factors."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 14,
+      "chunk_id": "7fc6066c-2696-48d3-9615-3d91c385c365",
+      "cited_text": "Conclusion: Anxiety disorders are associated with reduced HRV, findings associated with a small-to-moderate effect size. Findings have important implications for future physical health and well-being of patients, highlighting a need for comprehensive cardiovascular risk reduction. Introduction Anxiety disorders are the most prevalent psychiatric disorders ( 1 ), and one of the most costly ( 2 ). Anxiety disorders also increase risk of cardiovascular disease (CVD) three- to fourfold, after accounting for sex, substance use, and depression ( 3 , 4 ) while risk of cardiac mortality is increased twofold ( 5 – 7 ). Here, we examine the impact of the anxiety disorders on a psychophysiological marker of health and well-being, heart rate variability (HRV). Previous studies are characterized by contradictory reports, highlighting the need for a meta-analysis of previously published findings."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 15,
+      "chunk_id": "f4073c9b-0c4f-4249-8689-1e5d664ee2a0",
+      "cited_text": "Conflict of interest The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. References 1 Kessler RC Berglund P Demler O Jin R Merikangas KR Walters EE. Lifetime prevalence and age-of-onset distributions of DSM-IV disorders in the National Comorbidity Survey Replication. Arch Gen Psychiatry ( 2005) 62( 6): 593– 602. 10.1001/archpsyc.62.6.593 Pubmed Abstract CrossRef Google Scholar 2 Kessler RC Greenberg PE. The economic burden of anxiety and stress disorders. In Davis KL Charney D Coyle JT Nemeroff C, editors. Neuropsychopharmacology: The Fifth Generation of Progress . Philadelphia: Lippincott Williams & Wilkins ( 2002). p. 981– 92. Google Scholar 3 Härter MC Conway KP Merikangas KR. Associations between anxiety disorders and physical illness. Eur Arch Psychiatry Clin Neurosci ( 2003) 253( 6): 313– 20. 10.1007/s00406-003-0449-y Pubmed Abstract CrossRef Google Scholar 4 Vogelzangs N Seldenrijk A Beekman AT van Hout HP de Jonge P Penninx BW. Cardiovascular disease in persons with depressive and anxiety disorders. J Affect Disord ( 2010) 125( 1–3): 241– 8. 10.1016/j.jad.2010.02.112 Pubmed Abstract CrossRef Google Scholar 5 Roest AM Martens EJ de Jonge P Denollet J. Anxiety and risk of incident coronary heart disease: a meta-analysis. J Am Coll Cardiol ( 2010) 56( 1): 38– 46. 10.1016/j.jacc.2010.03.034 Pubmed Abstract CrossRef Google Scholar 6 Janszky I Ahnve S Lundberg I Hemmingsson T. Early-onset depression, anxiety, and risk of subsequent coronary heart disease: 37-year follow-up of 49,321 young Swedish men. J Am Coll Cardiol ( 2010) 56( 1): 31– 7. 10.1016/j.jacc.2010.03.033 Pubmed Abstract CrossRef Google Scholar 7 Shibeshi WA Young-Xu Y Blatt CM. Anxiety worsens prognosis in patients with coronary artery disease. J Am Coll Cardiol ( 2007) 49( 20): 2021– 7. 10.1016/j.jacc.2007.03.007 Pubmed Abstract CrossRef Google Scholar 8 Dekker JM Crow RS Folsom AR Hannan PJ Liao D Swenne CA et al Low heart rate variability in a 2-minute rhythm strip predicts risk of coronary heart disease and mortality from several causes – the ARIC study. Circulation ( 2000) 102( 11): 1239– 44. 10.1161/01.CIR.102.11.1239 Pubmed Abstract CrossRef Google Scholar 9 Thayer JF Yamamoto SS Brosschot JF. The relationship of autonomic imbalance, heart rate variability and cardiovascular disease risk factors. Int J Cardiol ( 2010) 141( 2): 122– 31. 10.1016/j.ijcard.2009.09.543 CrossRef Google Scholar 10 Kemp AH Quintana DS. The relationship between mental and physical health: insights from the study of heart rate variability. Int J Psychophysiol ( 2013) 89( 3): 288– 96. 10.1016/j.ijpsycho.2013.06.018 Pubmed Abstract CrossRef Google Scholar 11 Huston JM Tracey KJ. The pulse of inflammation: heart rate variability, the cholinergic anti-inflammatory pathway and implications for therapy. J Intern Med ( 2011) 269( 1): 45– 53. 10.1111/j.1365-2796.2010.02321.x CrossRef Google Scholar 12 Pavlov VA Tracey KJ. The vagus nerve and the inflammatory reflex – linking immunity and metabolism. Nat Rev Endocrinol ( 2012) 8( 12): 743– 54. 10.1038/nrendo.2012.189 Pubmed Abstract CrossRef Google Scholar 13 Kemp AH Quintana DS Gray MA Felmingham KL Brown K Gatt JM. Impact of depression and antidepressant treatment on heart rate variability: a review and meta-analysis. Biol Psychiatry ( 2010) 67( 11): 1067– 74. 10.1016/j.biopsych.2009.12.012 Pubmed Abstract CrossRef Google Scholar 14 Quintana DS McGregor IS Guastella AJ Malhi GS Kemp AH. A meta-analysis on the impact of alcohol dependence on short-term resting-state heart rate variability: implications for cardiovascular risk. Alcohol Clin Exp Res ( 2013) 37( Suppl 1): E23– 9. 10.1111/j.1530-0277.2012.01913.x Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 16,
+      "chunk_id": "f7d64bf8-d005-4e69-8072-ac9913e00e39",
+      "cited_text": "Our current findings have important implications for the established link between reduced HRV, anxiety, and health. All anxiety disorders exhibit greater threat-related attentional biases relative to controls ( 23 ). This perseverance results in chronically high levels of corticotropin releasing factor (a hormone and neurotransmitter released in response to stress) and high basal levels of cortisol, leading to chronically withdrawn parasympathetic activity (i.e., low vagal tone) ( 104 ). Additionally, chronic worriers may also display poor cardiac autonomic regulation in response to non-threatening cues ( 105 ). It is also possible that impaired vagal function, which usually plays an important role in regulating the hypothalamic–pituitary–adrenal axis ( 106 ), leads to heightened activation of stress responses. The inability to disengage from threat detection heightens activation of the sympathetic nervous system underpinned by a chronic withdrawal of parasympathetic activity (and long-term reductions in HRV). This chronicity may in turn contribute to chronic withdrawal of the parasympathetic nervous system, and subsequent impairment in the cholinergic anti-inflammatory reflex ( 107 ), leading to an increase in a host of conditions including diabetes, obesity, and CVD ( 9 , 10 ). A prospective study on worry and future cardiac health has reported that high levels of worry alone increase the risk of future myocardial infarction two to threefold ( 108 ). Given the clear impact of chronic worry on future cardiac health, it is especially concerning given that anxiety patients may suffer for as long as 5–10 years before diagnosis and treatment ( 109 ). Given the potential health implications of suffering from an anxiety disorder, there are clear implications concerning the importance of discovering whether successful treatments have been shown to increase HRV in anxiety disordered patients."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 17,
+      "chunk_id": "aa1b484d-6dab-4d5e-bd2e-62c3364bd694",
+      "cited_text": "92 Borenstein M Hedges LV Higgins JP Rothstein HR. Introduction to Meta-Analysis . Cornwall: John Wiley & Sons ( 2011). Google Scholar 93 Cohen J. Statistical Power Analysis for the Behavioral Sciences . 2nd ed. Hillsdale, NJ: Psychology Press ( 1988). Google Scholar 94 Hedges LV Olkin I. Statistical Methods for Meta-Analysis . San Diego, CA: Academic ( 1985). Google Scholar 95 Shadish WR Haddock CK. Combining estimates of effect size. In: Cooper H Hedges G, editors. The Handbook of Research Synthesis and Meta-Analysis . New York: Sage ( 2009). p. 257– 77. Google Scholar 96 Higgins JP Thompson SG. Quantifying heterogeneity in a meta-analysis. Stat Med ( 2002) 21( 11): 1539– 58. 10.1002/sim.1186 Pubmed Abstract CrossRef Google Scholar 97 Begg CB Mazumdar M. Operating characteristics of a rank correlation test for publication bias. Biometrics ( 1994) 50( 4): 1088– 101. 10.2307/2533446 Pubmed Abstract CrossRef Google Scholar 98 Egger M Davey Smith G Schneider M Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ ( 1997) 315( 7109): 629– 34. 10.1136/bmj.315.7109.629 Pubmed Abstract CrossRef Google Scholar 99 Duval S Tweedie R. Trim and fill: a simple funnel-plot-based method of testing and adjusting for publication bias in meta-analysis. Biometrics ( 2000) 56( 2): 455– 63. 10.1111/j.0006-341X.2000.00455.x Pubmed Abstract CrossRef Google Scholar 100 Benkelfat C Mefford IN Masters CF Nordahl TE King AC Cohen RM et al Plasma catecholamines and their metabolites in obsessive-compulsive disorder. Psychiatry Res ( 1991) 37( 3): 321– 31. 10.1016/0165-1781(91)90067-Y Pubmed Abstract CrossRef Google Scholar 101 Hoehn-Saric R McLeod DR Hipsley P. Is hyperarousal essential to obsessive-compulsive disorder? Diminished physiologic flexibility, but not hyperarousal, characterizes patients with obsessive-compulsive disorder. Arch Gen Psychiatry ( 1995) 52( 8): 688. 10.1001/archpsyc.1995.03950200078017 Pubmed Abstract CrossRef Google Scholar 102 McCarthy PR Ray WJ Foa EB. Cognitive influences on electrocortical and heart rate activity in obsessive-compulsive disorder. Int J Psychophysiol ( 1995) 19( 3): 215– 22. 10.1016/0167-8760(95)00009-H Pubmed Abstract CrossRef Google Scholar 103 Zahn TP Leonard HL Swedo SE Rapoport JL. Autonomic activity in children and adolescents with obsessive-compulsive disorder. Psychiatry Res ( 1996) 60( 1): 67– 76. 10.1016/0165-1781(95)02846-3 Pubmed Abstract CrossRef Google Scholar 104 Barlow DH. Unraveling the mysteries of anxiety and its disorders from the perspective of emotion theory. Am Psychol ( 2000) 55( 11): 1247. 10.1037/0003-066X.55.11.1247 Pubmed Abstract CrossRef Google Scholar 105 Berntson GG Sarter M Cacioppo JT. Anxiety and cardiovascular reactivity: the basal forebrain cholinergic link. Behav Brain Res ( 1998) 94( 2): 225– 48. 10.1016/S0166-4328(98)00041-2 Pubmed Abstract CrossRef Google Scholar 106 Thayer JF Sternberg E. Beyond heart rate variability: vagal regulation of allostatic systems. Ann N Y Acad Sci ( 2006) 1088( 1): 361– 72. 10.1196/annals.1366.014 Pubmed Abstract CrossRef Google Scholar 107 Tracey KJ. The inflammatory reflex. Nature ( 2002) 420( 6917): 853– 9. 10.1038/nature01321 CrossRef Google Scholar 108 Kubzansky LD Kawachi I Spiro A Weiss ST Vokonas PS Sparrow D. Is worrying bad for your heart? A prospective study of worry and coronary heart disease in the Normative Aging Study. Circulation ( 1997) 95( 4): 818– 24. 10.1161/01.CIR.95.4.818 Pubmed Abstract CrossRef Google Scholar 109 Ballenger JC Davidson JR Lecrubier Y Nutt DJ Borkovec TD Rickels K et al Consensus statement on generalized anxiety disorder from the International Consensus Group on Depression and Anxiety. J Clin Psychiatry ( 2001) 62: 53– 8. Pubmed Abstract Google Scholar 110 Tucker P Adamson P Miranda R Jr Scarborough A Williams D Groff J et al Paroxetine increases heart rate variability in panic disorder. J Clin Psychopharmacol ( 1997) 17( 5): 370– 6. 10.1097/00004714-199710000-00006 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 18,
+      "chunk_id": "64ac6104-1066-4377-a20d-d53d2d52ea3c",
+      "cited_text": "This study has a number of advantages, including the application of a standardized meta-analytic methodology to assess the impact of anxiety disorders on HRV, examination of a range of HRV measures, the inclusion of moderator analyses examining the effect of frequently overlooked confounds including psychiatric and medical co-morbidity, and medication status, assessment of publication bias, and the application of strict inclusion/exclusion criteria for the selection of studies. However, some limitations of the present study are worth noting. There is a paucity of studies reporting on the effects of GAD, OCD, SAD, and SP, placing limits on the conclusions that can be drawn about the effect of these disorders on HRV. This is particularly true for conclusions about HRV and OCD. Only two studies reported on HRV and OCD, with one study report no significant reductions ( 47 ), and one study reporting significant reductions with the caveat that the result may have been related to the use of psychotropic medications ( 29 ). We also found evidence for study heterogeneity, although this issue was addressed in part, by conducting follow-up analyses to observe the effect of specific anxiety disorders on HRV. Further, patients with an anxiety disorder suffer from co-morbid depression in up to 60% of cases ( 120 ), and although the present results indicate that HRV of patients with psychiatric co-morbidity does not differ from those without such co-morbidity, it should be noted that depression and co-morbid anxiety has been associated with greater HRV reductions than depression alone ( 121 ), and depression and co-morbid anxiety increases risk of all-cause mortality and CVD two- to threefold ( 122 ). We observed a disproportionate number of studies on PD, highlighting the need for future studies on other anxiety disorders. There is also a need for future studies to consider the impact of evidence-based treatments for anxiety disorders on HRV, allowing for the impact of symptom reduction on HRV to be determined and downstream effects on health and well-being to be elucidated. Finally, there is a clear link both between anxiety-disease and HRV-disease, and these have been documented extensively by other authors. However, there are no prospective studies reporting on all three factors, and how HRV mediates the link between anxiety and disease. Future prospective studies examining the link between anxiety and disease while reporting on HRV will be valuable in this regard."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 19,
+      "chunk_id": "90e2b95d-b439-4af2-8f5e-6d9415f836d1",
+      "cited_text": "111 Baker B Khaykin Y Devins G Dorian P Shapiro C Newman D. Correlates of therapeutic response in panic disorder presenting with palpitations: heart rate variability, sleep, and placebo effect. Can J Psychiatry ( 2003) 48( 6): 381– 7. Pubmed Abstract Google Scholar 112 Agelink MW Majewski TB Andrich J Mueck-Weymann M. Short-term effects of intravenous benzodiazepines on autonomic neurocardiac regulation in humans: a comparison between midazolam, diazepam, and lorazepam. Crit Care Med ( 2002) 30( 5): 997– 1006. 10.1097/00003246-200205000-00008 Pubmed Abstract CrossRef Google Scholar 113 Vogel LR Muskin PR Collins ED Sloan RP. Lorazepam reduces cardiac vagal modulation in normal subjects. J Clin Psychopharmacol ( 1996) 16( 6): 449– 53. 10.1097/00004714-199612000-00008 Pubmed Abstract CrossRef Google Scholar 114 Michaloudis D Kochiadakis G Georgopoulou G Fraidakis O Chlouverakis G Petrou A et al The influence of premedication on heart rate variability. Anaesthesia ( 1998) 53( 5): 446– 53. 10.1046/j.1365-2044.1998.00323.x Pubmed Abstract CrossRef Google Scholar 115 Diveky T Prasko J Kamaradova D Grambal A Latalova K Silhan P et al Comparison of heart rate variability in patients with panic disorder during cognitive behavioral therapy program. Psychiatr Danub ( 2013) 25( 1): 62– 7. Pubmed Abstract Google Scholar 116 Mathewson KJ Schmidt LA Miskovic V Santesso DL Duku E McCabe RE et al Does respiratory sinus arrhythmia (RSA) predict anxiety reduction during cognitive behavioral therapy (CBT) for social anxiety disorder (SAD)? Int J Psychophysiol ( 2013) 88( 2): 171– 81. 10.1016/j.ijpsycho.2013.03.016 Pubmed Abstract CrossRef Google Scholar 117 Bornas X del Amo AR Tortella-Feliu M Llabrés J. Heart rate variability profiles and exposure therapy treatment outcome in flight phobia. Appl Psychophysiol Biofeedback ( 2012) 37( 1): 53– 62. 10.1007/s10484-011-9179-5 Pubmed Abstract CrossRef Google Scholar 118 Busscher B Spinhoven P van Gerwen LJ de Geus EJ. Anxiety sensitivity moderates the relationship of changes in physiological arousal with flight anxiety during in vivo exposure therapy. Behav Res Ther ( 2013) 51( 2): 98– 105. 10.1016/j.brat.2012.10.009 Pubmed Abstract CrossRef Google Scholar 119 Sack M Lempa W Lamprecht F. Assessment of psychophysiological stress reactions during a traumatic reminder in patients treated with EMDR. J EMDR Pract Res ( 2007) 1( 1): 15– 23. 10.1891/1933-3196.1.1.15 CrossRef Google Scholar 120 Kessler RC Chiu WT Demler O Merikangas KR Walters EE. Prevalence, severity, and comorbidity of 12-month DSM-IV disorders in the National Comorbidity Survey Replication. Arch Gen Psychiatry ( 2005) 62( 6): 617– 27. 10.1001/archpsyc.62.6.617 Pubmed Abstract CrossRef Google Scholar 121 Kemp AH Quintana DS Felmingham KL Matthews S Jelinek HF. Depression, comorbid anxiety disorders, and heart rate variability in physically healthy, unmedicated patients: implications for cardiovascular risk. PLoS One ( 2012) 7( 2): e30777. 10.1371/journal.pone.0030777 Pubmed Abstract CrossRef Google Scholar 122 Phillips AC Batty GD Gale CR Deary IJ Osborn D MacIntyre K et al Generalized anxiety disorder, major depressive disorder, and their comorbidity as predictors of all-cause and cardiovascular mortality: the Vietnam experience study. Psychosom Med ( 2009) 71( 4): 395– 403. 10.1097/Psy.0b013e31819e6706 Pubmed Abstract CrossRef Google Scholar 123 National-Institute-for-Clinical-Excellence. Anxiety: Management of Anxiety (Panic Disorder, With or Without Agoraphobia, and Generalised Anxiety Disorder) in Adults in Primary, Secondary and Community Care . London: NICE ( 2004). Google Scholar"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 20,
+      "chunk_id": "f79212b1-b52c-401d-b086-1b2ca865783d",
+      "cited_text": "Heart rate variability is the fluctuation of heart period over time, commonly measured by electrocardiogram (ECG), and is an important marker of psychological well-being, general cardiovascular health, and is a major predictor of mortality ( 8 – 10 ). The mechanism underpinning the relationship between mental and physical health may, in part, relate to impairment in vagal nerve activity leading to a dysregulation of inflammatory processes ( 11 , 12 ). Reductions in resting-state HRV reflect decreases in vagal output. We have now published several meta-analyses reporting HRV reductions in depression ( 13 ) and alcohol dependence ( 14 ). To date, no meta-analysis has been published on HRV and the anxiety disorders; this is a surprising observation considering that anxiety is an early marker of cardiovascular risk and a robust predictor of CVD and sudden cardiac death, independent of demographic risk factors, biological risk factors, and health behaviors ( 5 , 6 , 15 )."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 21,
+      "chunk_id": "881c0b81-a860-42f7-a32d-2c5d0e0cceec",
+      "cited_text": "15 La Rovere MT Pinna GD Maestri R Mortara A Capomolla S Febo O et al Short-term heart rate variability strongly predicts sudden cardiac death in chronic heart failure patients. Circulation ( 2003) 107( 4): 565– 70. 10.1161/01.CIR.0000047275.25795.17 Pubmed Abstract CrossRef Google Scholar 16 Thayer JF Lane RD. A model of neurovisceral integration in emotion regulation and dysregulation. J Affect Disord ( 2000) 61( 3): 201– 16. 10.1016/S0165-0327(00)00338-4 Pubmed Abstract CrossRef Google Scholar 17 Duncan BB Schmidt MI Pankow JS Ballantyne CM Couper D Vigo A et al Low-grade systemic inflammation and the development of type 2 diabetes: the atherosclerosis risk in communities study. Diabetes ( 2003) 52( 7): 1799– 805. 10.2337/diabetes.52.7.1799 Pubmed Abstract CrossRef Google Scholar 18 Miller AH Maletic V Raison CL. Inflammation and its discontents: the role of cytokines in the pathophysiology of major depression. Biol Psychiatry ( 2009) 65( 9): 732– 41. 10.1016/j.biopsych.2008.11.029 Pubmed Abstract CrossRef Google Scholar 19 Danesh J Whincup P Walker M Lennon L Thomson A Appleby P et al Low grade inflammation and coronary heart disease: prospective study and updated meta-analyses. BMJ ( 2000) 321( 7255): 199– 204. 10.1136/bmj.321.7255.199 Pubmed Abstract CrossRef Google Scholar 20 Gao HM Hong JS. Why neurodegenerative diseases are progressive: uncontrolled inflammation drives disease progression. Trends Immunol ( 2008) 29( 8): 357– 65. 10.1016/j.it.2008.05.002 Pubmed Abstract CrossRef Google Scholar 21 Friedman BH. An autonomic flexibility-neurovisceral integration model of anxiety and cardiac vagal tone. Biol Psychol ( 2007) 74( 2): 185– 99. 10.1016/j.biopsycho.2005.08.009 Pubmed Abstract CrossRef Google Scholar 22 Mrosovsky N. Rheostasis: The Physiology of Change . New York: Oxford University Press ( 1990). Google Scholar 23 Bar-Haim Y Lamy D Pergamin L Bakermans-Kranenburg MJ van IJzendoorn MH. Threat-related attentional bias in anxious and nonanxious individuals: a meta-analytic study. Psychol Bull ( 2007) 133( 1): 1. 10.1037/0033-2909.133.1.1 Pubmed Abstract CrossRef Google Scholar 24 Lyonfields JD Borkovec TD Thayer JF. Vagal tone in generalized anxiety disorder and the effects of aversive imagery and worrisome thinking. Behav Ther ( 1995) 26( 3): 457– 66. 10.1016/S0005-7894(05)80094-2 CrossRef Google Scholar 25 Thayer JF Friedman BH Borkovec TD. Autonomic characteristics of generalized anxiety disorder and worry. Biol Psychiatry ( 1996) 39( 4): 255– 66. 10.1016/0006-3223(95)00136-0 Pubmed Abstract CrossRef Google Scholar 26 Brosschot JF Van Dijk E Thayer JF. Daily worry is related to low heart rate variability during waking and the subsequent nocturnal sleep period. Int J Psychophysiol ( 2007) 63( 1): 39– 47. 10.1016/j.ijpsycho.2006.07.016 Pubmed Abstract CrossRef Google Scholar 27 Brosschot JF Gerin W Thayer JF. The perseverative cognition hypothesis: a review of worry, prolonged stress-related physiological activation, and health. J Psychosom Res ( 2006) 60( 2): 113– 24. 10.1016/j.jpsychores.2005.06.074 Pubmed Abstract CrossRef Google Scholar 28 Tully PJ Cosh SM Baune BT. A review of the affects of worry and generalized anxiety disorder upon cardiovascular health and coronary heart disease. Psychol Health Med ( 2013) 18( 6): 627– 44. 10.1080/13548506.2012.749355 Pubmed Abstract CrossRef Google Scholar 29 Pittig A Arch JJ Lam CW Craske MG. Heart rate and heart rate variability in panic, social anxiety, obsessive-compulsive, and generalized anxiety disorders at baseline and in response to relaxation and hyperventilation. Int J Psychophysiol ( 2013) 87( 1): 19– 27. 10.1016/j.ijpsycho.2012.10.012 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 22,
+      "chunk_id": "73dc1454-9c89-4142-b185-919468f486e0",
+      "cited_text": "74 Licht CM de Geus EJ van Dyck R Penninx BW. Association between anxiety disorders and heart rate variability in The Netherlands Study of Depression and Anxiety (NESDA). Psychosom Med ( 2009) 71( 5): 508– 18. 10.1097/PSY.0b013e3181a292a6 Pubmed Abstract CrossRef Google Scholar 75 Martens EJ Nyklicek I Szabo BM Kupper N. Depression and anxiety as predictors of heart rate variability after myocardial infarction. Psychol Med ( 2008) 38( 3): 375– 83. 10.1017/S0033291707002097 Pubmed Abstract CrossRef Google Scholar 76 Moher D. Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement. Ann Intern Med ( 2009) 151( 4): 264. 10.7326/0003-4819-151-4-200908180-00135 CrossRef Google Scholar 77 American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders: DSM-III . Washington, DC: American Psychiatric Association ( 1980). Google Scholar 78 American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders: DSM-III-R . Washington, DC: American Psychiatric Association ( 1987). Google Scholar 79 American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders: DSM-IV . 4th ed. Washington, DC: American Psychiatric Association ( 1994). Google Scholar 80 American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders: DSM-IV-TR . Washington, DC: American Psychiatric Association ( 2000). Google Scholar 81 World Health Organization. The ICD-10 Classification of Mental and Behavioural Disorders: Clinical Descriptions and Diagnostic Guidelines . Geneva: World Health Organization ( 1992). Google Scholar 82 Tsuji H Larson MG Venditti FJ Jr Manders ES Evans JC Feldman CL et al Impact of reduced heart rate variability on risk for cardiac events. The Framingham Heart Study. Circulation ( 1996) 94( 11): 2850– 5. 10.1161/01.CIR.94.11.2850 Pubmed Abstract CrossRef Google Scholar 83 Cardiology TFotESo. the North American Society of Pacing and Electrophysiology. Heart rate variability: standards of measurement, physiological interpretation and clinical use. Circulation ( 1996) 93( 5): 1043– 65. 10.1161/01.CIR.93.5.1043 CrossRef Google Scholar 84 Malik M Bigger JT Camm AJ Kleiger RE Malliani A Moss AJ et al Heart rate variability standards of measurement, physiological interpretation, and clinical use. Eur Heart J ( 1996) 17( 3): 354– 81. 10.1093/oxfordjournals.eurheartj.a014868 CrossRef Google Scholar 85 Billman GE. Heart rate variability – a historical perspective. Front Physiol ( 2011) 2: 86. 10.3389/fphys.2011.00086 Pubmed Abstract CrossRef Google Scholar 86 Berntson GG Bigger JT Jr Eckberg DL Grossman P Kaufmann PG Malik M et al Heart rate variability: origins, methods, and interpretive caveats. Psychophysiology ( 1997) 34( 6): 623– 48. 10.1111/j.1469-8986.1997.tb02140.x Pubmed Abstract CrossRef Google Scholar 87 Reyes del Paso GA Langewitz W Mulder LJ van Roon A Duschek S. The utility of low frequency heart rate variability as an index of sympathetic cardiac tone: a review with emphasis on a reanalysis of previous studies. Psychophysiology ( 2013) 50( 5): 477– 87. 10.1111/psyp.12027 Pubmed Abstract CrossRef Google Scholar 88 Heathers JA. Everything Hertz: methodological issues in short-term frequency-domain HRV. Card Electrophysiol ( 2014) 5: 177. 10.3389/fphys.2014.00177 Pubmed Abstract CrossRef Google Scholar 89 Billman GE. The LF/HF ratio does not accurately measure cardiac sympatho-vagal balance. Front Physiol ( 2013) 4: 26. 10.3389/fphys.2013.00026 CrossRef Google Scholar 90 Thayer JF Friedman BH. Assessment of anxiety using heart rate nonlinear dynamics. In: Ditto W, editor. Chaos in Biology and Medicine: SPIE Proceedings ( 1993) 2036: 42– 8. Google Scholar 91 Fei L Copie X Malik M Camm AJ. Short- and long-term assessment of heart rate variability for risk stratification after acute myocardial infarction. Am J Cardiol ( 1996) 77( 9): 681– 4. 10.1016/S0002-9149(97)89199-0 CrossRef Google Scholar"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 23,
+      "chunk_id": "8e1f2fe7-1221-428f-bcdb-50fe75f7f523",
+      "cited_text": "There are a variety of reasons to expect that HRV will be reduced in the anxiety disorders. According to the neurovisceral integration model ( 16 ), efferent nerve fibers from the pre-frontal cortex moderate parasympathetic activity and vagal nerve inhibition of cardiac activity, where proper vagus nerve regulation mediates inflammatory processes that lead to a variety of pathologies, including type-II diabetes ( 17 ), clinical depression ( 18 ), coronary heart disease ( 19 ), and neurodegenerative diseases ( 20 ). The neurovisceral integration model also characterizes a detailed network of specific neural structures that enable humans to adaptively respond to environmental, physiological, behavioral, cognitive, and emotional influences. In this model, a healthy autonomic nervous system is characterized by high levels of adaptive variability, or rheostasis ( 21 , 22 ). An illustration of this point can be seen in the observation that a healthy cardiorespiratory system is characterized by complex oscillation patterns in heart period (or high HRV) whereas a diseased system displays little to no variability ( 9 ). A key feature of the neurovisceral integration model is the central autonomic network (CAN), a network of brain regions that coordinates autonomic, endocrine, and behavioral responses in goal directed action and in adaptation to environmental challenges. The integrity of this network is compromised in anxiety; sympathoexcitatory responses are unable to be effectively inhibited, leading to behavioral inflexibility. The neurovisceral integration model also links hypervigilance and worry – features observed in all the anxiety disorders ( 23 ) – to reductions in HRV. Chronic reductions in resting-state HRV appear to be associated with worry ( 24 – 27 ) and pathological worry has been implicated in the development of CVD and CVD risk factors, where HRV is one mechanism of cardiopathogenesis ( 28 ). Further, HRV reductions may also be observed during phasic forms of anxiety, such as panic symptomatology ( 29 – 31 ). Given that many treatments aim to address these features of anxiety, it may be that successful treatments may positively impact on autonomic functioning. Interventions that improve HRV (e.g., exercise) may also help to ameliorate hypervigilance and worry ( 32 – 34 ). These bidirectional associations are supported by reciprocal connections between brain and body ( 16 , 35 )."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 24,
+      "chunk_id": "cf5191c9-ce68-4151-95cf-560d295dae4d",
+      "cited_text": "Anxiety, in all its forms, can be seen as a failure of inhibition involving reduced capacity to inhibit cognitive (e.g., apprehension, vigilance, and worry), affective (e.g., panic), behavioral (e.g., avoidance), and physiological (e.g., increased HR) responses, leading to reduced vagal outflow and lowered HRV. The prominent reductions in HRV observed here (with the exception of OCD) are in line with previous theoretical models. The neurovisceral integration model ( 16 , 21 ) highlights a role for the prefrontal cortex in inhibitory function via a vagally mediated pathway, which can be indexed by HRV. In addition, the polyvagal theory ( 35 ) highlights a role for the myelinated vagus in promoting social engagement and communication, and cultivating relaxed behavioral states by inhibiting sympathetic tone on the heart and dampening the hypo-pituitary–adrenal axis. When the environment is perceived as safe, vagal outflow increases, promoting regeneration, homeostatic functions, and social behavior. Critically, impairment of these neural processes leads to a difficulty in detecting whether environments are safe or whether people are trustworthy, which in turn may play a role in the development of the anxiety disorders. Polyvagal theory may therefore help explain the link between anxiety and reduced capacity for inhibition as well as reduced social engagement characteristic of individuals with anxiety."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 25,
+      "chunk_id": "3f2f2ec8-61cd-41f4-8057-3c5161435867",
+      "cited_text": "30 Cohen H Benjamin J Geva AB Matar MA Kaplan Z Kotler M. Autonomic dysregulation in panic disorder and in post-traumatic stress disorder: application of power spectrum analysis of heart rate variability at rest and in response to recollection of trauma or panic attacks. Psychiatry Res ( 2000) 96( 1): 1– 13. 10.1016/S0165-1781(00)00195-5 Pubmed Abstract CrossRef Google Scholar 31 Garakani A Martinez JM Aaronson CJ Voustianiouk A Kaufmann H Gorman JM. Effect of medication and psychotherapy on heart rate variability in panic disorder. Depress Anxiety ( 2009) 26( 3): 251– 8. 10.1002/da.20533 Pubmed Abstract CrossRef Google Scholar 32 Petruzzello SJ Landers DM Hatfield BD Kubitz KA Salazar W. A meta-analysis on the anxiety-reducing effects of acute and chronic exercise. Outcomes and mechanisms. Sports Med ( 1991) 11( 3): 143– 82. 10.2165/00007256-199111030-00002 Pubmed Abstract CrossRef Google Scholar 33 McEntee DJ Halgin RP. Cognitive group therapy and aerobic exercise in the treatment of anxiety. J College Stud Psychother ( 1999) 13( 3): 37– 55. 10.1300/J035v13n03_04 CrossRef Google Scholar 34 Rennie KL Hemingway H Kumari M Brunner E Malik M Marmot M. Effects of moderate and vigorous physical activity on heart rate variability in a British study of civil servants. Am J Epidemiol ( 2003) 158( 2): 135– 43. 10.1093/aje/kwg120 Pubmed Abstract CrossRef Google Scholar 35 Porges SW. The Polyvagal Theory: Neurophysiological Foundations of Emotions, Attachment, Communication, and Self-Regulation . NewYork, NY: W.W. Norton & Company ( 2011). Google Scholar 36 Alvarenga ME Richards JC Lambert G Esler MD. Psychophysiological mechanisms in panic disorder: a correlative analysis of noradrenaline spillover, neuronal noradrenaline reuptake, power spectral analysis of heart rate variability, and psychological variables. Psychosom Med ( 2006) 68( 1): 8– 16. 10.1097/01.psy.0000195872.00987.db Pubmed Abstract CrossRef Google Scholar 37 Chang HA Chang CC Tzeng NS Kuo TB Lu RB Huang SY. Decreased cardiac vagal control in drug-naive patients with panic disorder: a case-control study in Taiwan. Asia Pac Psychiatry ( 2013) 5( 2): 80– 9. 10.1111/appy.12032 Pubmed Abstract CrossRef Google Scholar 38 Ito T Inoue Y Sugihara T Yamada H Katayama S Kawahara R. Autonomic function in the early stage of panic disorder: power spectral analysis of heart rate variability. Psychiatry Clin Neurosci ( 1999) 53( 6): 667– 72. 10.1046/j.1440-1819.1999.00623.x Pubmed Abstract CrossRef Google Scholar 39 Kang EH Lee IS Park JE Kim KJ Yu BH. Platelet serotonin transporter function and heart rate variability in patients with panic disorder. J Korean Med Sci ( 2010) 25( 4): 613– 8. 10.3346/jkms.2010.25.4.613 Pubmed Abstract CrossRef Google Scholar 40 Kikuchi M Hanaoka A Kidani T Remijn GB Minabe Y Munesue T et al Heart rate variability in drug-naive patients with panic disorder and major depressive disorder. Prog Neuropsychopharmacol Biol Psychiatry ( 2009) 33( 8): 1474– 8. 10.1016/j.pnpbp.2009.08.002 Pubmed Abstract CrossRef Google Scholar 41 Lavoie KL Fleet RP Laurin C Arsenault A Miller SB Bacon SL. Heart rate variability in coronary artery disease patients with and without panic disorder. Psychiatry Res ( 2004) 128( 3): 289– 99. 10.1016/j.psychres.2004.06.005 Pubmed Abstract CrossRef Google Scholar 42 Martinez JM Garakani A Kaufmann H Aaronson CJ Gorman JM. Heart rate and blood pressure changes during autonomic nervous system challenge in panic disorder patients. Psychosom Med ( 2010) 72( 5): 442– 9. 10.1097/PSY.0b013e3181d972c2 Pubmed Abstract CrossRef Google Scholar 43 McCraty R Atkinson M Tomasino D Stuppy WP. Analysis of twenty-four hour heart rate variability in patients with panic disorder. Biol Psychol ( 2001) 56( 2): 131– 50. 10.1016/S0301-0511(01)00074-6 Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 26,
+      "chunk_id": "d44003a0-fc07-479a-8d44-86b206bb2582",
+      "cited_text": "Previous research concerning the question of the impact of treatment for anxiety on HRV can broadly be grouped into studies that investigated the impact of psychotropic and non-psychotropic therapies. Concerning psychotropic treatments, two studies have investigated the impact of pharmacological intervention in isolation on HRV in anxiety patients. First, Tucker et al. ( 110 ) examined the effect of paroxetine (an SSRI) administration on HRV in 17 PD patients. After 4 weeks of 20 mg of paroxetine daily, parasympathetic activity was significantly increased in patients. This finding stands in contrast to reports that SSRI treatments for major depression, including paroxetine, have no impact on HRV ( 13 ). Further, the study reports only normalized units of HF HRV, a measure difficult to interpret when not reported alongside raw HF values ( 88 ). Thus, the effect of SSRIs in isolation on HRV in anxiety patients has yet to be properly studied, however, we can predict the effect will be similar to the effect of SSRIs in treating major depression, that is, negligible ( 13 ). Second, Baker et al. ( 111 ) examined the effect of clonazepam (a benzodiazepine) administration on HRV relative to placebo in 27 PD patients. Ten patients received clonazepam while 17 received a placebo. Compared with placebo, patients receiving clonazepam showed a significant decrease in HRV for all time (SDANN, SDNN) and frequency (LF, HF) measures from baseline to 4 weeks (all ps < 0.05). Treatment response was not correlated with HRV. This result is consistent with previous studies observing reductions in HF HRV following benzodiazepine administration ( 112 – 114 )."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 27,
+      "chunk_id": "86252117-1117-4d89-875f-88b110e77f44",
+      "cited_text": "The non-psychotropic treatments for anxiety disorders with an evidence base are psychological and behavioral. The impact of treating anxiety with cognitive behavioral therapy (CBT) on HRV has been reported in a number of studies, with varying results. Diveky, Prasko ( 115 ) reported that a 6-week CBT program on a sample of 31 panic patients had no significant impact on HRV. Mathewson, Schmidt ( 116 ) investigated the impact of 12 weeks of 2 h group CBT sessions in 23 patients with SAD, reporting a decrease in resting RSA levels over the course of the study. The authors note this reduction in RSA may have been due to the anticipation of a stressful task (i.e., anxiety provoking speech) during testing sessions. Two studies have investigated the impact of exposure based treatments on HRV in samples of flight phobics. Bornas et al. ( 117 ) investigated the impact of an exposure treatment on HRV in 20 patients, reporting that they exhibited a significant reduction ( p < 0.01) in HF HRV after six sessions of computer-assisted or virtual reality exposure over 3 weeks, and curiously that patients with lower pre-treatment HRV responded better to treatment. In contrast to these findings, Busscher et al. ( 118 ) reported on the impact of exposure (two 1-h flights) on HRV in 50 flight phobics patients, observing a significant increase in RSA a finding associated with a large effect size, even after a relatively brief treatment. A possible explanation for this discrepancy could be the differential impact between virtual versus in vivo exposure on psychophysiological outcomes. Sack et al. ( 119 ) examined the effect of eye movement desensitization and reprocessing (EMDR) treatment on RSA in 11 patients with PTSD. Following an average of 4.7 (ranging from one to eight) EMDR sessions, there was no difference in pre-treatment and post-treatment RSA; however, there was a significant increase in RSA at 6 month follow-up. This reduction at follow-up was preceded by symptom reduction at post-treatment assessment."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 28,
+      "chunk_id": "69992184-c2d9-427f-971b-be1429bed8fc",
+      "cited_text": "Finally, concerning studies that have investigated the effect of concurrent psychotropic and non-psychotropic treatment on HRV, Prasko e al. ( 46 ) examined the effect of both CBT and SSRIs on HRV in 19 patients with PD. Following 18 group CBT sessions and pharmacotherapy, all HRV power spectra increased, with HF HRV increasing significantly. Garakani et al. ( 31 ) administered either 12 weeks of CBT alone or CBT with sertraline (an SSRI), and in treatment responders, CBT alone was associated with increases in HRV, but not the combined treatment. Clearly, there is considerable heterogeneity in treatment studies with respect to treatment type and the specific disorder being treated. Thus, it is unsurprising that there is considerable variation in reports on HRV outcomes in response to treatment, and it remains to be seen whether successful treatment of anxiety disorders will be paired with increases in HRV. However, given that both anxiety and low HRV predict adverse cardiovascular outcomes, we recommend that anxiety patients consider cardiovascular risk reduction strategies, such as exercise, smoking cessation, dietary change, and meditation, in conjunction with normal treatment."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 29,
+      "chunk_id": "43f25dfb-4abc-4f94-8e74-2296554218a4",
+      "cited_text": "44 Melzig CA Weike AI Hamm AO Thayer JF. Individual differences in fear-potentiated startle as a function of resting heart rate variability: implications for panic disorder. Int J Psychophysiol ( 2009) 71( 2): 109– 17. 10.1016/j.ijpsycho.2008.07.013 Pubmed Abstract CrossRef Google Scholar 45 Middleton HC Ashby M. Clinical recovery from panic disorder is associated with evidence of changes in cardiovascular regulation. Acta Psychiatr Scand ( 1995) 91( 2): 108– 13. 10.1111/j.1600-0447.1995.tb09749.x Pubmed Abstract CrossRef Google Scholar 46 Prasko J Latalova K Diveky T Grambal A Kamaradova D Velartova H et al Panic disorder, autonomic nervous system and dissociation-changes during therapy. Neuro Endocrinol Lett ( 2010) 32( 5): 641– 51. Pubmed Abstract Google Scholar 47 Slaap BR Nielen MM Boshuisen ML van Roon AM den Boer JA. Five-minute recordings of heart rate variability in obsessive-compulsive disorder, panic disorder and healthy volunteers. J Affect Disord ( 2004) 78( 2): 141– 8. 10.1016/S0165-0327(02)00240-9 Pubmed Abstract CrossRef Google Scholar 48 Wang SM Yeon B Hwang S Lee HK Kweon YS Lee CT et al Threat-induced autonomic dysregulation in panic disorder evidenced by heart rate variability measures. Gen Hosp Psychiatry ( 2013) 35( 5): 497– 501. 10.1016/j.genhosppsych.2013.06.001 Pubmed Abstract CrossRef Google Scholar 49 Wise V McFarlane AC Clark CR Battersby M. An integrative assessment of brain and body function 'at rest' in panic disorder: a combined quantitative EEG/autonomic function study. Int J Psychophysiol ( 2011) 79( 2): 155– 65. 10.1016/j.ijpsycho.2010.10.002 Pubmed Abstract CrossRef Google Scholar 50 Yeragani VK Balon R Pohl R Ramesh C Glitz D Weinberg P et al Decreased R-R variance in panic disorder patients. Acta Psychiatr Scand ( 1990) 81( 6): 554– 9. 10.1111/j.1600-0447.1990.tb05498.x Pubmed Abstract CrossRef Google Scholar 51 Yeragani VK Pohl R Berger R Balon R Ramesh C Glitz D et al Decreased heart rate variability in panic disorder patients: a study of power-spectral analysis of heart rate. Psychiatry Res ( 1993) 46( 1): 89– 103. 10.1016/0165-1781(93)90011-5 Pubmed Abstract CrossRef Google Scholar 52 Asmundson GJ Stein MB. Vagal attenuation in panic disorder: an assessment of parasympathetic nervous system function and subjective reactivity to respiratory manipulations. Psychosom Med ( 1994) 56( 3): 187– 93. 10.1097/00006842-199405000-00002 Pubmed Abstract CrossRef Google Scholar 53 Blechert J Michael T Grossman P Lajtman M Wilhelm FH. Autonomic and respiratory characteristics of posttraumatic stress disorder and panic disorder. Psychosom Med ( 2007) 69( 9): 935– 43. 10.1097/PSY.0b013e31815a8f6b Pubmed Abstract CrossRef Google Scholar 54 Klein E Cnaani E Harel T Braun S Ben-Haim SA. Altered heart rate variability in panic disorder patients. Biol Psychiatry ( 1995) 37( 1): 18– 24. 10.1016/0006-3223(94)00130-U Pubmed Abstract CrossRef Google Scholar 55 Petrowski K Herold U Joraschky P Mück-Weymann M Siepmann M. The effects of psychosocial stress on heart rate variability in panic disorder. German J Psychiatry ( 2010) 13: 66– 73. Google Scholar 56 Yeragani VK Pohl R Srinivasan K Balon R Ramesh C Berchou R. Effects of isoproterenol infusions on heart rate variability in patients with panic disorder. Psychiatry Res ( 1995) 56( 3): 289– 93. 10.1016/0165-1781(95)02608-Y Pubmed Abstract CrossRef Google Scholar 57 Agorastos A Boel JA Heppner PS Hager T Moeller-Bertram T Haji U et al Diminished vagal activity and blunted diurnal variation of heart rate dynamics in posttraumatic stress disorder. Stress ( 2013) 16( 3): 300– 10. 10.3109/10253890.2012.751369 Pubmed Abstract CrossRef Google Scholar 58 Cohen H Kotler M Matar MA Kaplan Z Miodownik H Cassuto Y. Power spectral analysis of heart rate variability in posttraumatic stress disorder patients. Biol Psychiatry ( 1997) 41( 5): 627– 9. 10.1016/S0006-3223(96)00525-2 CrossRef Google Scholar"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 30,
+      "chunk_id": "ac92818a-51c1-4121-b899-2a6b11b27cf7",
+      "cited_text": "59 Hauschildt M Peters MJ Moritz S Jelinek L. Heart rate variability in response to affective scenes in posttraumatic stress disorder. Biol Psychol ( 2011) 88( 2–3): 215– 22. 10.1016/j.biopsycho.2011.08.004 Pubmed Abstract CrossRef Google Scholar 60 Keary TA Hughes JW Palmieri PA. Women with posttraumatic stress disorder have larger decreases in heart rate variability during stress tasks. Int J Psychophysiol ( 2009) 73( 3): 257– 64. 10.1016/j.ijpsycho.2009.04.003 Pubmed Abstract CrossRef Google Scholar 61 Lakusic N Fuckar K Mahovic D Cerovec D Majsec M Stancin N. Characteristics of heart rate variability in war veterans with post-traumatic stress disorder after myocardial infarction. Mil Med ( 2007) 172( 11): 1190– 3. Pubmed Abstract Google Scholar 62 Norte CE Souza GGL Vilete L Marques-Portella C Coutinho ESF Figueira I et al They know their trauma by heart: an assessment of psychophysiological failure to recover in PTSD. J Affect Disord ( 2013) 150( 1): 136– 41. 10.1016/j.jad.2012.11.039 Pubmed Abstract CrossRef Google Scholar 63 Shah AJ Lampert R Goldberg J Veledar E Bremner JD Vaccarino V. Posttraumatic stress disorder and impaired autonomic modulation in male twins. Biol Psychiatry ( 2013) 73( 11): 1103– 10. 10.1016/j.biopsych.2013.01.019 Pubmed Abstract CrossRef Google Scholar 64 Tucker P Pfefferbaum B Jeon-Slaughter H Khan Q Garton T. Emotional stress and heart rate variability measures associated with cardiovascular risk in relocated Katrina survivors. Psychosom Med ( 2012) 74( 2): 160– 8. 10.1097/PSY.0b013e318240a801 Pubmed Abstract CrossRef Google Scholar 65 Wahbeh H Oken BS. Peak high-frequency HRV and peak alpha frequency higher in PTSD. Appl Psychophysiol Biofeedback ( 2013) 38( 1): 57– 69. 10.1007/s10484-012-9208-z Pubmed Abstract CrossRef Google Scholar 66 Cohen H Kotler M Matar M Kaplan Z. Normalization of heart rate variability in post-traumatic stress disorder patients following fluoxetine treatment: preliminary results. Isr Med Assoc J ( 2000) 2( 4): 296– 301. Pubmed Abstract Google Scholar 67 Shaikh al arab A Guedon-Moreau L Ducrocq F Molenda S Duhem S Salleron J et al Temporal analysis of heart rate variability as a predictor of post traumatic stress disorder in road traffic accidents survivors. J Psychiatr Res ( 2012) 46( 6): 790– 6. 10.1016/j.jpsychires.2012.02.006 Pubmed Abstract CrossRef Google Scholar 68 Hammel JC Smitherman TA McGlynn FD Mulfinger AM Lazarte AA Gothard KD. Vagal influence during worry and cognitive challenge. Anxiety Stress Coping ( 2011) 24( 2): 121– 36. 10.1080/10615806.2010.490912 Pubmed Abstract CrossRef Google Scholar 69 Kollai M Kollai B. Cardiac vagal tone in generalised anxiety disorder. Br J Psychiatry ( 1992) 161( 6): 831– 5. 10.1192/bjp.161.6.831 Pubmed Abstract CrossRef Google Scholar 70 Bornas X Llabrés J Noguera M López AM Gelabert JM Vila I. Fear induced complexity loss in the electrocardiogram of flight phobics: a multiscale entropy analysis. Biol Psychol ( 2006) 73( 3): 272– 9. 10.1016/j.biopsycho.2006.05.004 Pubmed Abstract CrossRef Google Scholar 71 Alvares GA Quintana DS Kemp AH Van Zwieten A Balleine BW Hickie IB et al Reduced heart rate variability in social anxiety disorder: associations with gender and symptom severity. PLoS One ( 2013) 8( 7): e70468. 10.1371/journal.pone.0070468 Pubmed Abstract CrossRef Google Scholar 72 Gaebler M Daniels JK Lamke JP Fydrich T Walter H. Heart rate variability and its neural correlates during emotional face processing in social anxiety disorder. Biol Psychol ( 2013) 94( 2): 319– 30. 10.1016/j.biopsycho.2013.06.009 Pubmed Abstract CrossRef Google Scholar 73 Einvik G Hrubos-Strom H Randby A Nordhus IH Somers VK Omland T et al Major depressive disorder, anxiety disorders, and cardiac biomarkers in subjects at high risk of obstructive sleep apnea. Psychosom Med ( 2011) 73( 5): 378– 84. 10.1097/Psy.0b013e318219e64e Pubmed Abstract CrossRef Google Scholar"
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 31,
+      "chunk_id": "db0f1620-62ed-4c3f-a4cd-4bda2b3880e3",
+      "cited_text": "Table 1 Study HRV measures Participants with anxiety disorder Healthy control subjects Sig. diff between groups Major finding <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "PANIC DISORDER (PD)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Alvargenga et al. (",
+            "HF, LF",
+            "25",
+            "20",
+            "+",
+            "Lower HF power in PD compared with controls"
+          ],
+          [
+            "Chang et al. (",
+            "HF, LF, TD",
+            "48",
+            "202",
+            "+",
+            "Lower HRV in PD patients compared with controls in all measures"
+          ],
+          [
+            "Cohen et al. (",
+            "HF, LF",
+            "11",
+            "25",
+            "+",
+            "Lower HF power and higher LF power in PD relative to controls"
+          ],
+          [
+            "Garakani et al. (",
+            "HF, LF, TD",
+            "43",
+            "11",
+            "+",
+            "Lower PNN 50% in PD relative to controls. HF and LF power non-significant between groups"
+          ],
+          [
+            "Ito et al. (",
+            "HF, LF",
+            "8",
+            "13",
+            "−",
+            "No differences in HF and LF power between PD and controls"
+          ],
+          [
+            "Kang et al. (",
+            "HF, LF, TD",
+            "45",
+            "30",
+            "+",
+            "Lower HF power and higher LF power in PD relative to controls. All TD measures non-significant"
+          ],
+          [
+            "Kikuchi et al. (",
+            "HF, LF, TD",
+            "17",
+            "15",
+            "−",
+            "No differences between PD and controls on all measures"
+          ],
+          [
+            "Lavoie et al. (",
+            "HF, LF",
+            "20",
+            "22",
+            "−",
+            "LF and HF power non-significant (but lower LF/HF ratio in PD relative to controls)"
+          ],
+          [
+            "Martinez et al. (",
+            "HF, LF, TD",
+            "30",
+            "10",
+            "+",
+            "Higher LF power and LF/HF ratio in PD relative to controls; lower PNN50 in PD"
+          ],
+          [
+            "McCraty et al. (",
+            "HF, LF",
+            "38",
+            "38",
+            "+",
+            "LF/HF ratio and LF power lower in PD relative to controls; higher HF power in PD"
+          ],
+          [
+            "Melzig et al. (",
+            "TD",
+            "9",
+            "15",
+            "+",
+            "Lower RMSSD in PD relative to controls"
+          ],
+          [
+            "Middleton and Ashby (",
+            "TD",
+            "12",
+            "12",
+            "−",
+            "No differences in HF power between groups. Reduced HR standard deviation in PD"
+          ],
+          [
+            "Pittig et al. (",
+            "HF",
+            "39",
+            "39",
+            "+",
+            "Lower HF HRV in PD patients"
+          ],
+          [
+            "Prasko et al. (",
+            "HF, LF",
+            "52",
+            "104",
+            "+",
+            "Lower LF/HF ratio and SDNN in PD relative to controls"
+          ],
+          [
+            "Slaap et al. (",
+            "HF",
+            "24",
+            "24",
+            "−",
+            "No differences on any HRV measure between PD and controls"
+          ],
+          [
+            "Wang et al. (",
+            "HF, LF",
+            "27",
+            "20",
+            "−",
+            "No difference between PD patients and controls"
+          ],
+          [
+            "Wise et al. (",
+            "TD",
+            "30",
+            "20",
+            "+",
+            "Lower R–R variance in PD compared to controls"
+          ],
+          [
+            "Yeragani et al. (",
+            "TD",
+            "21",
+            "21",
+            "+",
+            "Lower HR standard deviation in PD relative to controls"
+          ],
+          [
+            "Yergani et al. (",
+            "HF, LF",
+            "6",
+            "11",
+            "−",
+            "No differences between PD and controls on all measures at baseline"
+          ],
+          [
+            "Asmundson and Stein (",
+            "RSA",
+            "15",
+            "15",
+            "−",
+            "No differences in parasympathetic nervous system function between PD and controls"
+          ],
+          [
+            "Blelchert et al. (",
+            "RSA",
+            "26",
+            "32",
+            "−",
+            "No differences in parasympathetic nervous system function between PD and controls"
+          ],
+          [
+            "Klein et al. (",
+            "HF",
+            "10",
+            "14",
+            "+",
+            "Lower HF power in PD relative to controls"
+          ],
+          [
+            "Petrowski et al. (",
+            "TD",
+            "14",
+            "14",
+            "−",
+            "No differences in TD measures between PD and controls"
+          ],
+          [
+            "Yergani et al. (",
+            "TD",
+            "29",
+            "23",
+            "−",
+            "Lower absolute ULF in PD relative to controls"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 32,
+      "chunk_id": "598214ca-c613-44bf-9c4c-2f56165ae96b",
+      "cited_text": "Discussion Meta-analysis revealed that anxiety disorders are associated with significant reductions in HRV, effects associated with a small-to-moderate effect size. Importantly, medication use and medical and psychiatric co-morbidity did not impact these findings. The present study revealed that PD, PTSD, GAD, and SAD displayed significant reductions in TD and HF HRV, findings associated with a moderate effect size. Specific phobias also displayed reductions in TD HRV, although these findings were associated with a small effect size. Effects relating to OCD and studies that grouped anxiety disorders were not associated with significant reductions. Further, our results suggest that anxiety disorders do not adversely impact on LF, perhaps highlighting the specificity of effects on the PNS, which is better reflected in HRV measures including RMSSD and HF. Considering that reductions in HRV predicts adverse future outcomes including CVD and sudden cardiac death ( 9 , 10 , 15 ), our findings have important implications for future physical health of patients with a diagnosis of anxiety, and PD, PTSD, GAD, and SAD in particular."
+    },
+    {
+      "source_id": "af1060e6-53be-484c-86dc-e359e0a105ae",
+      "citation_number": 33,
+      "chunk_id": "f94ce308-87df-4d31-8f6c-6d2603986c10",
+      "cited_text": "In the present study, we sought to determine the impact of anxiety on resting-state HRV, a psychophysiological marker of health and well-being, minimizing variation across studies. To our knowledge, the present report is the first to address this question using meta-analytic methodology. Specifically, we examine whether patients with any anxiety disorder exhibit reductions in HRV relative to healthy controls, and determine the size of this effect across specific anxiety disorders. We hypothesized that anxiety patients overall would display reductions in HRV relative to healthy participants."
+    }
+  ]
+}

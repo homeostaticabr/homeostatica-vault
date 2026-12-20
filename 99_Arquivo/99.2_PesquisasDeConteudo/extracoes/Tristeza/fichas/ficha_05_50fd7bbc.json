@@ -1,0 +1,518 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** McClain AC, Xiao RS, Tucker KL, Falcón LM, Mattei J [1-3].\n- **Exact Full Title:** Depressive symptoms and allostatic load have a bidirectional association among Puerto Rican older adults [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychological Medicine* (*Psychol Med*), 2021 Jan 14 (issue date 2022 Oct; available in PMC 2023 Oct 1); 52(14):3073–3085 [1, 4]. DOI: 10.1017/S0033291720005139; PMCID: PMC8277900; PMID: 33443008; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC8277900/ [1, 4, 5].\n- **Study Design:** Longitudinal cohort study (Boston Puerto Rican Health Study, BPRHS) with data from baseline, 2-year, and 5-year follow-up visits, analyzed using multivariable, multilevel random intercept and slope (time) linear regression models [6-8].\n- **Population / Sample:** From the full BPRHS cohort (*n* = 1,500 at baseline; *n* = 1,258 at 2-year follow-up; *n* = 961 at 5-year follow-up), the analytical sample comprised *n* = 620 self-identified Puerto Rican adults aged 45–75 years living in the Boston, MA metropolitan area with complete depressive symptom and allostatic load (AL) data at baseline and 5-year follow-up (604 had complete depressive symptom data at all three visits; 543 had complete AL data at all three visits) [6-8]. The sample was predominantly female across baseline depressive symptom categories (59.9% low, 65.2% subthreshold, 77.9% depression-likely) and baseline AL categories (78.6% low, 70.4% moderate, 70.4% high) [9, 10]. At baseline, 18.1% had subthreshold depressive symptoms and 60.6% had depression-likely symptoms, while 53.4% had moderate AL and 30.0% had high AL [10, 11].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Tools:**\n  - **Depressive Symptoms:** Measured via the 20-item Center for Epidemiology Studies Depression (CES-D) scale (score range 0–60; internal consistency *α* = 0.91 in this sample), capturing past-week frequency of feelings and behaviors such as poor appetite, feeling sad and lonely, and restless sleep [12]. Categorized at baseline as low (<8), subthreshold (8–15), or depression-likely (≥16), with sensitivity analyses using a ≥20 cutoff (subthreshold 8–19; depression-likely ≥20) [12]. Additional exposure variables counted the number of visits (0–3) with any depressive symptoms (subthreshold or depression-likely) and with depression-likely symptoms [12]. Continuous CES-D score was used as the outcome [12].\n  - **Allostatic Load (AL) & Subsystems:** Composite score (0–11) calculated from 11 biological parameters across five physiological systems, with 1 point assigned per dysregulated parameter and an additional point for relevant medication use (hypertension, diabetes, hyperlipidemia, or testosterone) [13]:\n    1. **HPA-axis (0–2):** Serum DHEA-S (men: ≥589.5 ng/ml; women: ≥368.5 ng/ml) and 12-h urinary cortisol (men: ≥41.5 μg/g creatine; women: ≥49.5 μg/g creatine) [7, 13].\n    2. **Sympathetic Nervous System (SNS, 0–2):** 12-h urinary epinephrine (men: ≥2.8 μg/g creatine; women: ≥3.6 μg/g creatine) and 12-h urinary norepinephrine (men: ≥30.5 μg/g creatine; women: ≥46.9 μg/g creatine) [7, 13].\n    3. **Inflammation (0–1):** C-reactive protein (CRP >3 mg/l) [13].\n    4. **Metabolic (0–2):** Waist circumference (men: >102 cm; women: >88 cm) and HbA1c (>7%) [13].\n    5. **Cardiovascular (0–4):** Systolic blood pressure (SBP >140 mmHg), diastolic blood pressure (DBP >90 mmHg), HDL-C (<40 mg/dl), and total cholesterol (TC ≥240 mg/dl) [13].\n    Baseline AL was categorized as low (0–2), moderate (3–5), or high (≥6), and an additional variable counted the number of visits (0–3) with high AL [13].\n  - **Covariates / Confounders:** Age, sex, income-to-poverty ratio (IPR: ≤120% vs. >120%), educational attainment, physical activity (modified Paffenbarger questionnaire), diet quality (Alternate Healthy Eating Index-2010 [AHEI-2010] from a population-adapted food frequency questionnaire), smoking status, alcohol use, Perceived Stress Scale (PSS, 0–40), and language-based acculturation (adapted Bi-Dimensional Acculturation Scale for Hispanics, 0–100) [8, 14].\n\n- **Significant vs. Non-Significant Empirical Findings:**\n  - **Baseline Depressive Symptoms → 5-Year AL:** In fully adjusted models (controlling for baseline and 2-year AL, age, sex, IPR, education, physical activity, AHEI-2010, smoking, alcohol, acculturation, and PSS), baseline **subthreshold** depressive symptoms predicted significantly higher 5-year AL [mean (95% CI): 4.8 (4.5–5.2)] compared to low depressive symptoms [4.3 (3.9–4.7); *p* < 0.05] [15, 16]. Conversely, baseline **depression-likely** symptoms (≥16) were **not** significantly associated with 5-year AL [4.5 (4.2–4.9)] [15]. Results were unchanged in sensitivity analyses using the ≥20 cutoff (subthreshold 4.8 [4.5–5.1], *p* < 0.05 vs. low 4.3 [3.9–4.7]; depression-likely 4.5 [4.1–4.8], non-significant) [15].\n  - **AL Subsystem Associations:** Baseline subthreshold depressive symptoms were significantly associated with higher 5-year **SNS** scores [mean (95% CI): 1.0 (0.8–1.1) vs. low 0.8 (0.7–0.9); *p* < 0.05] and **metabolic** scores [1.2 (1.0–1.3) vs. low 1.0 (0.8–1.1); *p* < 0.05] [15]. No other baseline depressive symptom categories were associated with AL subsystem scores (HPA-axis, inflammation, or cardiovascular) [15].\n  - **Cumulative Depressive Symptoms → 5-Year AL:** Each additional visit with any depressive symptoms (subthreshold or depression-likely) was significantly associated with a 0.2 (SE = 0.1) increase in AL from baseline to 5-year follow-up (*p* = 0.047) [17]. The number of visits with depression-likely symptoms alone was **not** significantly associated with 5-year AL [*β* (SE) = 0.1 (0.1), *p* = 0.39] [17].\n  - **Baseline AL → 5-Year Depressive Symptoms:** In fully adjusted models, baseline **high** AL was significantly associated with higher 5-year CES-D scores [mean (95% CI): 19.4 (17.6–21.2)] compared to baseline **moderate** AL [16.9 (15.3–18.5); *p* < 0.01] [18, 19]. Baseline **low** AL was **not** significantly associated with 5-year depressive symptoms [18.5 (16.5–20.6)] compared to moderate AL [18].\n  - **Cumulative High AL → 5-Year Depressive Symptoms:** Each additional visit categorized with high AL (vs. low or moderate AL) was significantly associated with a 0.5-point higher 5-year depressive symptom score (*p* = 0.04) [20].\n  - **Continuous Exposure Null Findings:** Continuous baseline CES-D and continuous baseline AL scores yielded non-significant results when tested as exposure variables [12, 13].\n  - **Longitudinal AL Trajectory:** Mean AL increased from baseline (4.4 ± 1.9) to 2-year (4.7 ± 1.8) and 5-year follow-up (5.1 ± 1.8; *p* < 0.0001), with the proportion of high AL rising from 30.0% to 44.2% [21]. Over 5 years, dysregulated urinary cortisol (16.6% to 26.6%), epinephrine (42.6% to 66.8%), norepinephrine (33.4% to 42.3%), DHEA-S (22.7% to 31.3%), waist circumference (71.8% to 77.4%), and HbA1c (36.0% to 41.9%) increased [22-24].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Allostasis, Allostatic Load, and Chronic Disease:** Allostasis is cited as the process of attaining homeostasis after responding to stressors (Barrett et al., 2016; McEwen, 2003a), whereas AL reflects cumulative multi-system physiological \"wear and tear\" mediating chronic disease and mortality (McEwen, 1998a, 1998b, 2003a; McEwen & Stellar, 1993; Seeman et al., 1997; Crews, 2007; Mattei et al., 2010) [25].\n- **Neuroendocrine, Immune, and Brain Circuitry Pathways:** Depression is cited as up-regulating proinflammatory cytokines and cortisol (Ogłodek et al., 2014), which in turn elicit further depressive symptoms (Dedovic & Ngiam, 2015; Slavich & Irwin, 2014) [25]. Depression initially induces amygdala hyperactivity (Juster et al., 2011; McEwen, 2003a); repeated stress up-regulates hormones and hormone receptors in the basolateral amygdala (Choi et al., 2015) and glucocorticoid concentrations (McEwen, 2003a), facilitating adverse event memory and further amygdala reactivity (McEwen, 2012) [26]. Eventually, structural changes occur in the amygdala, hippocampus, and prefrontal cortex, producing cognitive impairment and heightened aggression, anxiety, and fear (McEwen, 2003a) [26].\n- **Glucocorticoid Resistance & Blood-Brain Barrier (BBB) Mechanisms:** Chronic perceived or actual threats induce glucocorticoid resistance (Slavich & Irwin, 2014), dysregulating the HPA-axis (Juster et al., 2011; McEwen, 2003a) and up-regulating proinflammatory immune responses (Leonard & Myint, 2009) [26]. Proinflammatory cytokines (e.g., IL-6, TNF) are hypothesized to cross the BBB and degrade BBB integrity (Finnell & Wood, 2018), communicating with the brain to alter mood, cognition, and behavior (Leonard & Myint, 2009) and increasing risk for inflammation-related diseases (McEwen, 2003b; Slavich & Irwin, 2014) [26, 27].\n- **Cardiometabolic & Inflammatory Comorbidity Literature:** Long-term neuroendocrine dysregulation is linked to heightened blood platelet reactivity and cardiovascular disease (CVD) risk (McEwen, 2003a), while recurrent (but not single) major depression episodes increase 5-year CVD and diabetes risk (Windle & Windle, 2013) [26]. Subthreshold depression is prevalent in cardiac illness and may increase CVD mortality (Iqbal & Iqbal, 2019) [26]. Baseline depressive symptoms longitudinally predict BMI and waist circumference increases unidirectionally (Needham et al., 2010; van Reedt Dortland et al., 2013), whereas glucose metabolism (Roy & Lloyd, 2012; Demakakos et al., 2014; Stuart & Baune, 2012), CRP, IL-1, IL-6 (Howren et al., 2009), and nocturnal cortisol—but not DHEA—(Hartaigh et al., 2012) show evidence of bidirectional relationships with depression [26].\n- **Social Stressors & Health Disparities:** Social stressors—interpersonal loss, social rejection (Slavich & Irwin, 2014), negative family interactions (Priest et al., 2015), and stressful social ties in Puerto Ricans (Falcon et al., 2009)—are linked to depression onset, inflammation, and AL, particularly under low socioeconomic status (Slavich & Irwin, 2014; APA Working Group on Stress and Health Disparities, 2017) [20, 27].\n- **Prior Mixed AL–Depression Evidence:** Cross-sectional studies found AL–depression associations (Kobrosly et al., 2013, 2014; Seplaki et al., 2005), whereas Juster et al. (2011) found cross-sectional but not longitudinal associations (using fewer AL markers, no inflammatory markers, and a small, healthy white sample, *n* = 58), and Rodriquez et al. (2018) found null associations in NHANES without neuroendocrine markers [25, 28].\n- **Healthcare Utilization & Behavioral Factors:** Individuals with subthreshold depression are less likely to be prescribed medication or receive mental health support than those with major depression (Tuithof et al., 2018; Xiang et al., 2018), whereas major depression is associated with higher healthcare utilization (Luppa et al., 2012), poorer lifestyle behaviors (Kendzor et al., 2014; Walsh et al., 2013), poorer quality of life (Sivertsen et al., 2015), cognitive impairment (Clarke et al., 2016), and lower medication adherence for chronic conditions (Dirmaier et al., 2010) [29].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:**\n  - *Cited framework:* Allostasis is the adaptive process of regaining homeostasis following stressor exposure (Barrett et al., 2016; McEwen, 2003a) [25]. When stress responses are sustained or repeated, persistent neuroendocrine and inflammatory mediators disrupt downstream physiological systems, producing AL—cumulative multisystem \"wear and tear\" that predicts chronic disease and mortality (McEwen, 1998a, 1998b, 2003a; McEwen & Stellar, 1993) [25]. Chronic threats induce glucocorticoid resistance and HPA-axis dysregulation, failing to terminate inflammatory signaling (Slavich & Irwin, 2014; Leonard & Myint, 2009) [26].\n  - *Primary empirical evidence:* In this 5-year longitudinal cohort, baseline subthreshold depressive symptoms predicted higher 5-year AL (4.8 vs. 4.3), and baseline high AL predicted higher 5-year depressive symptoms (19.4 vs. 16.9 for moderate AL), with cumulative exposure across visits driving further increases in both outcomes [15, 17, 18, 20, 30].\n- **1. Operational Definition:**\n  - The source does not isolate sadness as a standalone construct; rather, it operationalizes depressive symptoms via the 20-item CES-D scale (0–60), which includes \"feeling sad and lonely\" alongside somatic and affective items over the past week [12]. Symptoms are stratified into low (<8), subthreshold (8–15; or 8–19 in sensitivity analysis), and depression-likely (≥16; or ≥20 in sensitivity analysis) [12].\n- **2. Associated or Derived Emotions:**\n  - *Primary measurement:* The CES-D includes feeling sad and lonely [12].\n  - *Cited mechanisms:* Structural brain alterations induced by repeated stress and depression are linked to increased aggression, anxiety, and fear (McEwen, 2003a) [26], and negative family interactions are linked to combined anxiety/depression reactivity (Priest et al., 2015) [27].\n- **4. Phases / Temporal Progression:**\n  - *Primary empirical evidence:* Over 5 years, cohort AL progressed upward (mean 4.4 → 4.7 → 5.1; high AL prevalence 30.0% → 35.0% → 44.2%) [21]. Cumulative persistence of any depressive symptoms across visits (0–3) produced a 0.2-point AL increase per visit (*p* = 0.047), and cumulative high AL visits produced a 0.5-point CES-D increase per visit (*p* = 0.04) [17, 20].\n  - *Cited temporal cascade:* Depression initially triggers amygdala hyperactivity; repeated stress up-regulates basolateral amygdala hormone/receptor systems and glucocorticoids, consolidating adverse memories and reactivity, and eventually causes structural remodeling in the amygdala, hippocampus, and prefrontal cortex (McEwen, 2003a, 2012; Choi et al., 2015) [26]. Neuroendocrine markers often dysregulate prior to downstream cardiometabolic markers [28], and recurrent—rather than single—depressive episodes elevate 5-year CVD and diabetes risk (Windle & Windle, 2013) [26].\n- **10. Main Triggers:**\n  - No laboratory stress paradigms were used [7].\n  - *Cited real-world triggers:* Financial, emotional, and physical strain of managing chronic medical illness [31]; chronic perceived or actual threats [26]; and social stressors including interpersonal loss, social rejection (Slavich & Irwin, 2014), negative family interactions (Priest et al., 2015), and stressful social ties (Falcon et al., 2009), amplified by low socioeconomic or social status [27].\n- **11. Possible Systemic Origins:**\n  - *Primary & cited context:* Marginalized minority status (mainland US Puerto Ricans), poverty (≤120% IPR), unemployment, lower educational attainment, lower language-based acculturation, and marital disruption (divorced/separated/widowed/never married) were prevalent and patterned baseline depressive symptoms [9, 11, 32]. Social inequities \"get under the skin\" via chronic social stress exposure (APA Working Group on Stress and Health Disparities, 2017) [20], compounded by poor mental health care access and diagnostic stigma in Hispanic/Latino communities (Kim, 2014; Lopez et al., 2018; Vega et al., 2010) [33, 34].\n- **12. Neurobiology (Circuits & Brain Regions):**\n  - *Cited mechanisms only (no neuroimaging performed):* Amygdala hyperactivity (Juster et al., 2011; McEwen, 2003a); up-regulation of hormones and receptors in the basolateral amygdala (Choi et al., 2015); eventual structural changes in the amygdala, hippocampus, and prefrontal cortex (McEwen, 2003a) [26]; and blood-brain barrier degradation and traversal by peripheral inflammatory cytokines (Finnell & Wood, 2018) [27].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:**\n  - *Primary measurements:* 12-h urinary cortisol, epinephrine, and norepinephrine; serum DHEA-S; and plasma/serum CRP [7, 13].\n  - *Cited mechanisms:* Glucocorticoid resistance and HPA-axis dysregulation (Slavich & Irwin, 2014; McEwen, 2003a); up-regulation of proinflammatory cytokines (IL-1, IL-6, TNF, CRP) that signal the brain to alter mood and behavior (Ogłodek et al., 2014; Leonard & Myint, 2009; Howren et al., 2009; Finnell & Wood, 2018) [25-27]; and bidirectional links with nocturnal cortisol but not DHEA (Hartaigh et al., 2012) [26].\n- **14. Systemic Physiological Responses:**\n  - *Primary empirical evidence:* Baseline subthreshold depressive symptoms predicted higher 5-year SNS (1.0 vs. 0.8, *p* < 0.05) and metabolic (1.2 vs. 1.0, *p* < 0.05) AL subsystem scores, whereas HPA-axis, inflammation, and cardiovascular subsystem scores were not significantly different [15]. Across 5 years, dysregulated urinary cortisol, epinephrine, norepinephrine, DHEA-S, waist circumference, and HbA1c increased [22-24].\n  - *Cited mechanisms:* Heightened blood platelet reactivity, cardiovascular dysregulation, abdominal obesity, dyslipidemia, and altered glucose metabolism [26].\n- **15. Stress Axes Activation (HPA & SAM):**\n  - *Primary empirical evidence:* Both HPA-axis (cortisol, DHEA-S) and SNS/SAM (epinephrine, norepinephrine) were quantified [13]. Subthreshold depressive symptoms predicted elevated 5-year SNS/SAM activation (*p* < 0.05) but not HPA-axis subsystem scores [15].\n  - *Cited mechanisms:* Chronic threat exposure leads to glucocorticoid resistance and HPA-axis dysregulation (Slavich & Irwin, 2014; Juster et al., 2011; McEwen, 2003a) [26].\n- **16. Associated Functional Complaints:**\n  - *Primary measurement:* The CES-D includes items for poor appetite and restless sleep [12].\n  - *Cited associations:* Somatic depressive symptoms (Kobrosly et al., 2013, 2014) [28] and cognitive impairment (Clarke et al., 2016) [29].\n- **18. Subtle or Latent Signs:**\n  - *Primary & cited evidence:* Subthreshold depressive symptoms (CES-D 8–15) represent a latent/undertreated clinical state—individuals are less likely to receive antidepressant medication or mental health support (Tuithof et al., 2018; Xiang et al., 2018) and less likely to be screened/treated for comorbid conditions—yet subthreshold symptoms (not depression-likely symptoms) significantly predicted 5-year AL, SNS, and metabolic dysregulation [15, 29, 35]. Additionally, neuroendocrine biomarkers act as upstream mediators that often dysregulate prior to overt cardiometabolic markers [28, 36].\n- **20. Integrative Psychophysiological Loop:**\n  - *Primary empirical evidence:* A confirmed longitudinal bidirectional loop in which subthreshold depressive symptoms drive 5-year AL (via SNS and metabolic systems) and high AL drives 5-year depressive symptoms, with repeated exposure across visits compounding both trajectories [15, 17, 18, 20, 30].\n  - *Cited loop:* Social stressors and depression induce amygdala hyperactivity, HPA-axis dysregulation, and glucocorticoid resistance, which up-regulate proinflammatory cytokines (IL-6, TNF, CRP); these cytokines cross/degrade the BBB to alter brain mood, cognition, and behavior, perpetuating depressive symptoms and downstream cardiometabolic pathology [25-27].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - *Investigated biomarkers:* Cortisol, DHEA-S, epinephrine, norepinephrine, CRP, waist circumference, HbA1c, SBP, DBP, HDL-C, and TC [13].\n  - *Cited associations (non-deterministic):* Cardiovascular disease, coronary heart disease, type 2 diabetes, gestational diabetes, metabolic syndrome, obesity, cancer, rheumatoid arthritis, viral infection, and mortality [25, 26, 31].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Symptom Scale vs. Clinical Diagnosis:** The CES-D captures temporary self-reported symptoms rather than clinically diagnosed depression (though it helps ascertain perceived feelings in populations where depression is underdiagnosed and stigmatized) [34].\n2. **Non-Standardized AL Definition:** No universal standardized AL definition exists, so the 11-parameter composite may not capture all ideal AL biomarkers [34].\n3. **Single-Point Primary Biomarker Assessment:** Neuroendocrine primary AL biomarkers respond acutely to external stimuli and circadian rhythms, limiting the precision of single-timepoint collections [34].\n4. **Limited Inflammatory Measurement:** Only one inflammatory marker (CRP) was measured; IL-6 may correlate more strongly with depression [34].\n5. **Generalizability:** Findings represent middle-aged and older mainland US Puerto Rican adults and require confirmation in other populations [34].\n6. **Low Male Representation:** The small proportion of male participants limited the ability to test sex-specific differences in the AL–depressive symptom relationship [34].\n\n---\n\n### E. Items Not Covered in This Source\n`3, 5, 6, 7, 8, 9, 17, 19`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Sadness\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "e0458d08-f600-49e4-bcdf-dce20707416b",
+  "sources_used": [
+    "50fd7bbc-271b-481c-8833-64ebe9bd5348"
+  ],
+  "citations": {
+    "1": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "2": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "3": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "4": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "5": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "6": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "7": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "8": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "9": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "10": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "11": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "12": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "13": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "14": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "15": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "16": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "17": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "18": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "19": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "20": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "21": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "22": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "23": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "24": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "25": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "26": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "27": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "28": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "29": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "30": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "31": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "32": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "33": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "34": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "35": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+    "36": "50fd7bbc-271b-481c-8833-64ebe9bd5348"
+  },
+  "references": [
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 1,
+      "chunk_id": "0fc03a00-f4e6-4df3-9d80-ed2f3a66e42b",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Psychol Med . Author manuscript; available in PMC: 2023 Oct 1. Published in final edited form as: Psychol Med. 2021 Jan 14;52(14):3073–3085. doi: 10.1017/S0033291720005139 Search in PMC Search in PubMed View in NLM Catalog Add to search Depressive symptoms and allostatic load have a bidirectional association among Puerto Rican older adults Amanda C McClain Amanda C McClain 1 School of Exercise and Nutritional Sciences, San Diego State University, San Diego, CA, USA"
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 2,
+      "chunk_id": "5e7daa0c-c335-4f1f-90f4-9a87a68ee644",
+      "cited_text": "Find articles by Amanda C McClain 1 , Rui S Xiao Rui S Xiao 2 IQVIA, Real-World Evidence, Cambridge, MA, USA Find articles by Rui S Xiao 2 , Katherine L Tucker Katherine L Tucker 3 Department of Biomedical and Nutritional Sciences, University of Massachusetts, Lowell, MA, USA Find articles by Katherine L Tucker 3 , Luis M Falcón Luis M Falcón 4 College of Fine Arts, Humanities and Social Sciences, University of Massachusetts, Lowell, MA, USA Find articles by Luis M Falcón 4 , Josiemer Mattei Josiemer Mattei 5 Department of Nutrition, Harvard T.H. Chan School of Public Health, Boston, MA, USA"
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 3,
+      "chunk_id": "1bca803a-27f3-4c07-9066-2659592fc455",
+      "cited_text": "Find articles by Josiemer Mattei 5 Author information Article notes Copyright and License information 1 School of Exercise and Nutritional Sciences, San Diego State University, San Diego, CA, USA 2 IQVIA, Real-World Evidence, Cambridge, MA, USA 3 Department of Biomedical and Nutritional Sciences, University of Massachusetts, Lowell, MA, USA 4 College of Fine Arts, Humanities and Social Sciences, University of Massachusetts, Lowell, MA, USA 5 Department of Nutrition, Harvard T.H. Chan School of Public Health, Boston, MA, USA ✉"
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 4,
+      "chunk_id": "1e9bd8b6-6a6f-4378-98f0-99f604a126e5",
+      "cited_text": "Author for correspondence: Josiemer Mattei, jmattei@hsph.harvard.edu Author contributions. ACM, RSX, and JM conceptualized the study questions. ACM and RSX conducted the analysis. ACM wrote the manuscript. KLT acquired the funding for the cohort. All authors reviewed and edited the manuscript, and all authors approved the final version. Issue date 2022 Oct. PMC Copyright notice PMCID: PMC8277900 NIHMSID: NIHMS1667863 PMID: 33443008 The publisher's version of this article is available at Psychol Med Abstract"
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 5,
+      "chunk_id": "3d172e32-3c05-4c26-8cc0-f59e08968003",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC8277900/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 6,
+      "chunk_id": "ac0865a8-5df7-4507-808c-2397f4b80e07",
+      "cited_text": "Background. Depression is strongly associated with chronic disease; yet, the direction of this relationship is poorly understood. Allostatic load (AL) provides a framework for elucidating depression-disease pathways. We aimed to investigate bidirectional, longitudinal associations of baseline depressive symptoms or AL with 5-year AL or depressive symptoms, respectively. Methods. Data were from baseline, 2-year, and 5-year visits of 620 adults (45–75 years) enrolled in the Boston Puerto Rican Health Study. The Center for Epidemiology Studies Depression (CES-D) scale (0–60) captured depressive symptoms, which were categorized at baseline as low (<8), subthreshold (8–15), or depression-likely (⩾16) symptoms. AL was calculated from 11 parameters of biological functioning, representing five physiological systems. Baseline AL scores were categorized by the number of dysregulated parameters: low (0–2), moderate (3–5), or high (⩾6) AL. Multivariable, multilevel random intercept and slope linear regression models were used to examine associations between 3-category baseline CES-D score and 5-year continuous AL score, and between baseline 3-category AL and 5-year continuous CES-D score."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 7,
+      "chunk_id": "e26787dc-61fc-4ec7-a1e1-096557017e2d",
+      "cited_text": "Methods Study population We analyzed data from the BPRHS ( n = 1500), a longitudinal cohort study examining psychosocial stress, AL, and health outcomes. Recruitment and data collection methods have been published in detail elsewhere ( Tucker et al., 2010 ). Eligible participants were adults (45–75 years), who self-identified as Puerto Rican, were able to respond to questions in English or Spanish, and were living in the Boston, MA metropolitan area at the time of initial recruitment (2004–2007). Census tracks with at least 25 Puerto Rican adults ages 45–75 years were identified using the 2000 Census and, within these tracks, census blocks with ⩾10 Hispanic/Latino adults ages 45–75 years were randomly selected. Participants were recruited using door-to-door enumeration and community outreach strategies. Among those invited to participate ( n = 2093), 86.5% agreed and 72.0% ( n = 1500) completed the baseline interview. Compared to those who agreed to participate, those who declined tended to be older or to have lived longer in the USA, but did not differ by sex, birthplace, or language spoken ( Tucker et al., 2010 ). Study visits occurred at baseline, 2-years, and 5-years. Of those participants completing the baseline interview, 83.9% ( n = 1258) completed the 2-year and 64.1% ( n = 961) completed the 5-year follow-up assessments. Upon obtaining written informed consent from participants, trained bilingual interviewers administered questionnaires and performed anthropometric measures in duplicate and blood pressure measurements in triplicate in the participant's home; the average readings were used as the final values. Questionnaires included demographics, acculturation, depressive symptoms, perceived stress, self-reported medically-diagnosed conditions, medication use, physical activity, dietary intake, smoking status, and alcohol use. Participants provided a 12-h fasting blood sample (for analysis of high-density lipoprotein-cholesterol (HDL-C), and total cholesterol (TC)), C-reactive protein (CRP), glycated hemoglobin (HbA1c), dehydroepiandrosterone sulfate (DHEA-S)), and a 12-h urine collection for analysis of epinephrine, norepinephrine, and cortisol. The Institutional Review Boards at Tufts Medical Center and Northeastern University approved the study."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 8,
+      "chunk_id": "1582b34d-0938-41d1-9ac3-10e5a44095b7",
+      "cited_text": "Statistical analyses Our analytical sample included 620 participants with complete data on CES-D and AL at baseline and 5-year follow-up. Of these, 604 participants had complete CES-D scores at all three visits and 543 participants had complete AL data at all three visits. Participant characteristics were compared by baseline CES-D symptoms category (low v. subthreshold v. depression-likely) and by baseline AL category (low v. moderate v. high), using ANOVA or Student's t tests for continuous variables and chi-square tests for categorical variables. Multilevel random intercept and slope (time) linear regression models were used to examine associations between 3-category baseline CES-D score and 5-year continuous AL score, and between baseline 3-category AL and 5-year continuous CES-D score. Model 1 was adjusted for age (time) and sex. Model 2 was adjusted for Model 1 covariates plus baseline IPR category and educational attainment. Model 3 was adjusted for Model 2 covariates plus baseline physical activity level, AHEI-2010, smoking status, and alcohol use. Model 4 was adjusted for Model 3 covariates plus baseline language-based acculturation and PSS. All models accounted for the outcome variable at baseline and 2-year follow-up. We used Tukey's test to determine the significance of pairwise comparisons. We used multilevel random intercept regression models to test relationships of 3-category baseline CES-D score with each of the five AL subsystem scores (HPA-axis, SNS, inflammation, metabolic, and cardiovascular). Multilevel random intercept and slope (time) linear regression models ( n = 604) were also separately examined for the association between the number of times with any depressive symptoms (subthreshold or depression-likely) or with depression-likely symptoms across the three visits and 5-year continuous AL score. Similarly, we tested the association between the number of times categorized with high AL and 5-year depressive symptoms ( n = 543). Analyses were conducted in SAS v9.4 (SAS Institute Inc., Cary, NC, USA) with a significance level set at α = 0.05."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 9,
+      "chunk_id": "e0ce5bda-bbe1-43da-9acd-4abfe2de50a3",
+      "cited_text": "Table 1. Sample characteristics by baseline depressive symptoms among participants in the Boston Puerto Rican Health Study ( n =620) a | Characteristic | Depressive symptoms b ||| p value | | ^^ | Low (<8) n = 132 | Subthreshold (8–15) n = 112 | Depression-likely (≥16) n = 376 | ^^ | | --- | --- | --- | --- | --- | | Age, years | 57.4 (7.3) | 57.4 (7.2) | 55.6 (7.3) | 0.01 | | Female | 59.9 | 65.2 | 77.9 | <0.0001 | | Income-to-poverty ratio c | | | | <0.0001 | | ⩾120% | 50.0 | 60.7 | 72.9 | | | >120% | 46.2 | 36.6 | 20.7 | | | Missing | 3.8 | 2.7 | 6.4 | | | Currently working | 36.4 | 24.1 | 13.1 | <0.0001 | | Educational attainment | | | | 0.09 | | <5 th grade | 16.7 | 24.3 | 20.5 | | | 5 th –8 th grade | 22.7 | 20.7 | 28.5 | | | 9 th –12 th grade/GED | 43.2 | 36.0 | 40.2 | | | ≥Some college | 17.4 | 18.9 | 10.9 | | | Marital status | | | | 0.01 | | Married/living together | 47.0 | 33.9 | 29.9 | | | Divorced/separated | 31.1 | 45.5 | 40.3 | | | Widowed | 11.4 | 8.9 | 12.3 | | | Never married | 10.6 | 11.6 | 17.6 | | | Smoking status | | | | 0.48 | | Never | 50.0 | 45.5 | 44.8 | | | Past | 29.6 | 32.1 | 27.7 | | | Current | 20.5 | 22.3 | 27.5 | | | Alcohol use | | | | 0.38 | | Never | 25.0 | 25.0 | 31.0 | | | Past | 26.5 | 30.4 | 29.4 | | | Current | 48.5 | 44.6 | 39.6 | | | Physical activity d | | | | 0.04 | | Light/sedentary | 40.2 | 36.6 | 48.9 | | | Moderate | 54.6 | 55.4 | 47.9 | | | High/vigorous | 5.3 | 8.0 | 3.2 | | | Alternate Healthy Eating Index-2010 e | 55.8 (9.1) | 54.6 (9.8) | 53.7 (9.0) | 0.07 | | Perceived stress score f | 13.5 (7.4) | 19.6 (6.3) | 28.3 (7.0) | <0.0001 | | Language-based acculturation score g | 28.3 (24.1) | 23.9 (20.4) | 21.9 (21.3) | 0.02 | | Depressive symptom score b | | | | | | 2 year follow-up | 8.3 (7.6) | 12.4 (8.5) | 22.9 (12.2) | <0.0001 | | 5 year follow-up | 14.2 (6.1) | 16.5 (7.4) | 22.0 (10.1) | <0.0001 | | Taking depression medication | | | | <0.0001 | | Yes | 10.6 | 21.4 | 58.2 | | | No | 74.2 | 60.7 | 35.9 | | | Missing | 15.2 | 17.9 | 5.9 | |"
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 10,
+      "chunk_id": "947e62c0-a37e-4af4-bdae-3162556950db",
+      "cited_text": "At baseline, 53.4% and 30.0% of participants had moderate and high AL, respectively ( Table 2 ). Compared with low AL, participants with moderate or high AL were older and more likely to be a past drinker. Participants with moderate AL had a lower PSS score and CES-D score at baseline, 2-year, and 5-year follow-up. Table 2. Sample characteristics by baseline allostatic load category among participants in the Boston Puerto Rican Health Study ( n = 620) a | Characteristic | Allostatic load category ||| p value | | ^^ | Low (<3) n = 103 | Moderate (3–5) n = 112 | High (≥16) n = 186 | ^^ | | --- | --- | --- | --- | --- | | Age, years | 53.0 (6.4) | 56.5 (7.1) | 57.8 (7.6) | <0.0001 | | Female | 78.6 | 70.4 | 70.4 | 0.24 | | Income-to-poverty ratio b | | | | 0.74 | | ⩾120% | 65.1 | 65.3 | 67.2 | | | >120% | 31.1 | 28.4 | 29.0 | | | Missing | 3.9 | 6.3 | 3.8 | | | Currently working | 21.4 | 23.0 | 14.1 | 0.05 | | Educational attainment | | | | 0.05 | | <5 th grade | 12.6 | 21.5 | 22.6 | | | 5 th –8 th grade | 20.4 | 28.8 | 23.7 | | | 9 th –12 th grade/GED | 53.4 | 35.8 | 40.3 | | | ⩾Some college | 13.6 | 13.9 | 13.4 | | | Marital status | | | | 0.94 | | Married/living together | 37.9 | 32.7 | 35.0 | | | Divorced/separated | 38.8 | 40.3 | 37.6 | | | Widowed | 8.7 | 11.8 | 12.4 | | | Never married | 14.6 | 15.2 | 15.1 | | | Smoking status | | | | 0.13 | | Never | 48.5 | 48.9 | 39.5 | | | Past | 22.3 | 28.4 | 33.5 | | | Current | 29.1 | 22.7 | 27.0 | | | Alcohol use | | | | 0.04 | | Never | 38.2 | 27.2 | 26.0 | | | Past | 18.6 | 29.0 | 34.6 | | | Current | 43.1 | 43.8 | 39.5 | | | Physical activity c | | | | <0.05 | | Light/sedentary | 38.8 | 46.8 | 44.6 | | | Moderate | 52.4 | 48.3 | 53.8 | | | High/vigorous | 8.7 | 4.8 | 1.6 | | | Alternate Healthy Eating Index-2010 d | 53.5 (9.8) | 54.3 (9.3) | 54.8 (8.6) | 0.49 | | Perceived stress score e | 25.5 (9.8) | 22.6 (9.2) | 24.2 (9.0) | 0.01 | | Language-based acculturation score f | 26.6 (22.7) | 23.0 (21.2) | 23.0 (22.6) | 0.31 | | Depressive symptom score g | | | | | | Baseline | 23.1 (14.6) | 19.2 (12.9) | 21.5 (13.2) | 0.02 | | 2 year follow-up | 21.1 (13.9) | 16.4 (11.6) | 18.8 (12.8) | 0.002 | | 5 year follow-up | 20.7 (10.3) | 18.2 (8.8) | 20.7 (10.3) | <0.01 | | Allostatic load score h | | | | | | 2 year follow-up | 3.0 (1.5) | 4.5 (1.5) | 6.1 (1.4) | <0.0001 | | 5 year follow-up | 3.5 (1.6) | 5.0 (1.6) | 6.2 (1.5) | <0.0001 |"
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 11,
+      "chunk_id": "ff672b90-69fa-4ce3-9546-5f3be9cafdc1",
+      "cited_text": "Results Participant characteristics At baseline, 18.1% and 60.6% of participants were classified with subthreshold and depression-likely symptoms, respectively ( Table 1 ). Compared to low or subthreshold depressive symptoms, participants classified with depression-likely symptoms at baseline were younger, less likely to be currently working, married/living with a partner, physically active, and more likely to be female, living ⩽120% of the IPR, or taking depression medication. These participants also tended to have a higher PSS score and lower language-based acculturation score. Compared with low depressive symptoms, participants with subthreshold depressive symptoms at baseline were more likely to be female, living ⩽120% of the IPR, or physically active, and less likely to be currently working or married/living as married. These participants also tended to have a higher PSS score, lower language-based acculturation score, and higher AL score at 2-year follow-up."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 12,
+      "chunk_id": "9e2f25d9-c10b-47c7-b8ba-1b20fdabd942",
+      "cited_text": "Measures Depressive symptoms The Center for Epidemiology Studies Depression (CES-D) scale assessed depressive symptoms and has demonstrated consistency and validity in older adults ( Radloff, 1986 ), and reliability among Hispanics/Latinos ( Moscicki, Locke, Rae, & Boyd, 1989 ), including Puerto Ricans ( Tucker, Falcon, Bianchi, Cacho, & Bermudez, 2000b ). The 20-item CES-D scale captured the frequency over the past week that participants experienced feelings and behaviors associated with depression, including poor appetite, feeling sad and lonely, and restless sleep. Response options were assigned a value of 0 (rarely or none of the time), 1 (some or little of the time), 2 (moderately or much of the time), or 3 (most or almost all the time). Total scores ranged from 0 to 60, with higher scores indicating greater depressive symptoms ( Radloff, 1977 ). Internal consistency of the CES-D in our sample was highly reliable ( α = 0.91). Based on previously-defined cutoffs for older black and white adults ( Cohen, Magai, Yaffee, & Walcott-Brown, 2005 ; Vahia et al., 2010 ), we defined baseline depressive symptoms as low (<8), subthreshold (8–15), or depression-likely (⩾16). When CES-D was the outcome, we used the continuous score. Two additional variables captured the total number of times across the three visits (0–3) that participants had (1) any depressive symptoms (subthreshold or depression-likely) and (2) depression-likely symptoms. In the sensitivity analysis, we also tested a higher cutoff (⩾20) for depression-likely symptoms, as recommended for the general population ( Villagut, Forero, Barbaglia, & Alonso, 2016 ) and tested among a different US mainland Puerto Rican population ( Robison, Gruman, Gaztambide, & Blank, 2002 ). This 3-category depressive symptom variable was: low (<8), subthreshold (8–19), or depression-likely (⩾20). We tested CES-D as a continuous exposure variable, but results were non-significant and did not portray the distinctions of the depressive symptom–AL relationship in our cohort."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 13,
+      "chunk_id": "928cafdf-4e9b-4586-a14f-a5f80aa20c82",
+      "cited_text": "Allostatic load AL was calculated from 11 parameters of biological functioning, representing five physiological systems: hypothalamus-pituitary-adrenal (HPA) axis (DHEA-S, cortisol), sympathetic nervous system (SNS; epinephrine, norepinephrine), inflammation (CRP), metabolic (waist circumference, HbA1c), and cardiovascular (systolic (SBP) and diastolic (DBP) blood pressure, HDL-C, and TC). The following biological parameters had clinically-defined high-risk cutoffs: waist circumference (men: >102 cm; women: >88 cm), HbA1c (>7%), SBP (>140 mmHg), DBP (>90 mmHg), HDL-C (<40 mg/dl), and TC (⩾240 mg/dl). Previously-defined quartile and high-risk cutoffs were used for the remaining parameters: DHEA-S (men: ⩾589.5 ng/ml; women: ⩾368.5 ng/ml), cortisol (men: ⩾41.5 μg/g creatine; women: ⩾49.5 μg/g creatine), epinephrine (men: ⩾2.8 μg/g creatine; women: ⩾3.6 μg/g creatine), norepinephrine (men: ⩾30.5 μg/g creatine; women: ⩾46.9 μg/g creatine), and CRP (>3 mg/l). The cut-offs for these latter parameters have been previously employed in defining AL in this cohort ( Mattei et al., 2010 , 2013 ). The sex-specific cut-offs for neuroendocrine parameters represent previously documented sex differentials ( Goldman et al., 2004 ), and the CRP cut-off is based on a cumulation across population studies ( Pearson et al., 2003 ). A point was assigned to each parameter if the value exceeded the cutoff. An additional point was assigned to respective parameters when participants used medications for hypertension, diabetes, hyperlipidemia, or testosterone. Points were summed across all parameters to calculate the composite AL score (0–11). The AL score was further categorized according to previous analysis in this cohort ( Mattei et al., 2010 ): low (0–2), moderate (3–5), or high (⩾6) AL. One additional variable captured the number of times participants were categorized with high AL across the three visits (0–3). Points were also summed across each AL subsystem to produce subsystem scores: HPA-axis (0–2), SNS (0–2), inflammation (0–1), metabolic (0–2), and cardiovascular (0–4). We tested AL as a continuous exposure variable, but results were non-significant and did not capture the nuances of the relationship between AL and CES-D in our cohort."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 14,
+      "chunk_id": "a8fa636e-2db1-47df-91a5-ef1f5858b8d4",
+      "cited_text": "Potential confounders Potential confounders included sociodemographic characteristics, health behaviors, perceived stress, and language-based acculturation, based on previous analyses examining AL as an exposure or an outcome ( Forrester, Leoutsakos, Gallo, Thorpe, & Seeman, 2019 ; Kobrosly et al., 2014 ; Mattei, Bhupathiraju, & Tucker, 2013 ; Salazar et al., 2016 ). Sociodemographic data included age, sex, income-to-poverty ratio (IPR), and educational attainment. IPR was calculated as the ratio of total household income to a year-specific federal poverty threshold, a measure of need that considers basic food costs, household size and composition, and age of the household head ( U.S. Census Bureau, 2016 ). We categorized participants as either ⩽120% or >120% of the IPR. Health behaviors included physical activity, diet quality, alcohol use, and smoking status. Physical activity was assessed using a modified Paffenbarger questionnaire. Total hours spent on typical activities in a 24-h period were multiplied by respective weighting, associated with the activity intensity and oxygen consumption, to define a physical activity score ( Tucker, Bermudez, & Castaneda, 2000a ). Dietary intake was assessed using a valid semiquantitative food frequency questionnaire (FFQ), based off of the National Cancer Institute Block-FFQ and adapted to incorporate appropriate foods and portion sizes for this population ( Tucker, Bianchi, Maras, & Bermudez, 1998 ). The Alternate Healthy Eating Index-2010 (AHEI-2010) captured overall diet quality, consisting of 11 dietary components related to chronic disease risk. AHEI-2010 scores ranged from 0 (lowest diet quality) to 110 (highest diet quality) ( Chiuve et al., 2012 ). We imputed missing baseline AHEI-2010 scores for 60 participants in our analytical sample with multiple imputations for chained equations using predictive mean matching. The Perceived Stress Scale (PSS) measured the extent to which participants regarded their lives as stressful. Higher scores (range: 0–40) indicated greater perceived stress ( Cohen, Kamarck, & Mermelstein, 1983 ). Language-based acculturation was assessed with a questionnaire adapted from the Bi-Dimensional Acculturation Scale for Hispanics ( Marin & Gamba, 1996 ), which captured the use of either Spanish or English language in seven different daily activities (e.g. watching TV, speaking with friends). A summary score (0–100) was calculated. Higher scores indicated greater language-based acculturation (more use of English)."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 15,
+      "chunk_id": "8d71d659-818f-4b15-bf74-375cf2f009e3",
+      "cited_text": "Multilevel mixed models Baseline depressive symptoms and 5-year AL Having baseline subthreshold, compared to low, depressive symptoms were significantly associated with higher 5-year AL score, in minimally-adjusted models ( online Supplementary Table S1 ). In fully-adjusted models, baseline subthreshold depressive symptoms remained associated with higher 5-year AL score [mean (95% CI): 4.8 (4.5–5.2)], compared with low depressive symptoms [4.3 (3.9–4.7)] ( Fig. 1 ). Depression-likely symptoms were not significantly associated with higher 5-year AL score, [4.5 (4.2–4.9)]. Having baseline subthreshold, depressive symptoms were associated with higher SNS [mean (95% CI): 1.0 (0.8–1.1); p < 0.05] and metabolic scores [1.2 (1.0–1.3); p < 0.05] compared to low depressive symptoms [SNS: 0.8 (0.7–0.9)]; metabolic: 1.0 (0.8–1.1) ( online Supplementary Table S2 ). No other baseline depressive symptom categories were associated with AL subsystem scores. In sensitivity analyses using the cutoff of ⩾20, subthreshold depressive symptoms remained associated with 5-year AL score [mean (95% CI): 4.8 (4.5–5.1); p < 0.05] compared to low depressive symptoms [4.3 (3.9–4.7)], but depression-likely symptoms were not associated with 5-year AL score [mean (95% CI): 4.5 (4.1–4.8)] ( online Supplementary Table S3 )."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 16,
+      "chunk_id": "81278718-e1a6-44c2-a7e8-6d4851a6e712",
+      "cited_text": "Fig. 1. Open in a new tab Adjusted mean (95%CI) (Adjusted for baseline and Year 2 allostatic load, age, sex, and baseline 120% of income-to-poverty ratio, education, physical activity, Alternate Healthy Eating Index-2010, smoking, alcohol use, acculturation, and perceived stress. Tukey's test adjusted for multiple comparisons.) allostatic load score at 5-year follow-up by baseline depressive symptom (Assessed using the Center for Epidemiology Studies Depression (CES-D) scale (range: 0–60). Scores categorized as low (<8), subthreshold (8–15), and depression-likely (⩾16) symptoms.) category in the Boston Puerto Rican Health Study ( n = 620). *Significantly different than low category at p < 0.05."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 17,
+      "chunk_id": "adb8bf7e-cf91-466e-8144-f48271f0bac9",
+      "cited_text": "Number of times with depressive symptoms and 5-year AL Each additional timepoint with any type of depressive symptoms (subthreshold or depression-likely), compared to low depressive symptoms, was associated with a 0.2 (0.1) increase in AL from baseline to 5-year follow-up ( p = 0.047). The number of times classified with depression-likely symptoms, compared to low or subthreshold depressive symptoms, from baseline to year 5-year follow-up was not associated with 5-year AL score [ β (S.E.): 0.1 (0.1), p = 0.39]."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 18,
+      "chunk_id": "077f73ed-6a11-44e5-a64e-e99a2f3500e7",
+      "cited_text": "Baseline AL and 5-year depressive symptoms Baseline high, compared with moderate, AL was significantly associated with higher 5-year depressive symptom score in minimally-adjusted models ( online Supplementary Table S4 ). In fully-adjusted models, baseline high AL remained associated with higher 5-year depressive symptoms [mean (95% CI): 19.4 (17.6–21.2)], compared to baseline moderate AL [mean (95% CI): 16.9 (15.3–18.5)], but low AL at baselined was not associated with 5-year depressive symptoms [mean (95% CI):18.5 (16.5–20.6)] ( Fig. 2 )."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 19,
+      "chunk_id": "61720d2f-9dca-4a8e-8a4f-0b9453d632d8",
+      "cited_text": "Fig. 2. Open in a new tab Adjusted mean (95% CI) (Adjusted for baseline and Year 2 depressive symptoms, age, sex, and baseline 120% of income-to-poverty ratio, education, physical activity, Alternate Healthy Eating Index-2010, smoking, alcohol use, acculturation, and perceived stress. Tukey's test adjusted for multiple comparisons.) Center for Epidemiology Studies Depression (CES-D) depressive symptoms at 5-year follow-up by baseline allostatic load category (Calculated from 11 parameters of biological functioning (range: 0–11). Scores categorized as low (<3), moderate (3–5), or high (⩾6).) in the Boston Puerto Rican Health Study ( n = 620). **Significantly different than Moderate category at p < 0.01."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 20,
+      "chunk_id": "2c02ea86-1312-4c7d-83ac-4d03ca1f9a63",
+      "cited_text": "Number of times with high AL and 5-year depressive symptoms Each additional timepoint with high, compared to low or moderate, AL was associated with a 0.5 point higher depressive symptom score ( p = 0.04). Discussion In this sample of older mainland US Puerto Rican adults, we found a bidirectional relationship between AL and depressive symptoms. Subthreshold depressive, compared to low, symptoms at baseline were associated with higher mean AL over 5-year, which may be functioning through the SNS and metabolic system. High, compared to moderate, AL at baseline was associated with higher mean depressive symptoms over 5-year. Furthermore, an increasing number of times with subthreshold or depression-likely symptoms (or high AL) over 5-year was associated with increases in AL (or CES-D) score over 5-year. The bidirectional relationship suggests that low-income and minority populations may be particularly sensitive, as experiences of social inequity can get 'under the skin' ( APA Working Group on Stress and Health Disparities, 2017 )."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 21,
+      "chunk_id": "e00bf6d9-2787-4ca9-a541-c6b11a46702f",
+      "cited_text": "Table 3. Allostatic load and individual parameters at three time points among participants in the Boston Puerto Rican Health Study ( n = 620) a <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "Baseline",
+            "2-year follow-up",
+            "p",
+            "5-year follow-up",
+            "p",
+            "p"
+          ],
+          [
+            "Allostatic load score",
+            "4.4 ± 1.9",
+            "4.7 ± 1.8",
+            "0.0001",
+            "5.1 ± 1.8",
+            "<0.0001",
+            "<0.0001"
+          ],
+          [
+            "Allostatic load categories",
+            "",
+            "",
+            "<0.0001",
+            "",
+            "<0.0001",
+            "<0.0001"
+          ],
+          [
+            "Low (<3)",
+            "16.6",
+            "12.2",
+            "",
+            "7.6",
+            "",
+            ""
+          ],
+          [
+            "Moderate (3-5)",
+            "53.4",
+            "52.9",
+            "",
+            "48.2",
+            "",
+            ""
+          ],
+          [
+            "High (⩾6)",
+            "30.0",
+            "35.0",
+            "",
+            "44.2",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 22,
+      "chunk_id": "ca676c2c-273a-4784-b308-83d8c5b180ef",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Waist circumference, cm",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Male",
+            "102 ± 12.3",
+            "103 ± 11.9",
+            "0.01",
+            "104 ± 15.0",
+            "0.07",
+            "0.002"
+          ],
+          [
+            "Female",
+            "101 ± 14.7",
+            "103 ± 14.1",
+            "<0.0001",
+            "103 ± 17.5",
+            "0.36",
+            "0.01"
+          ],
+          [
+            "Dysregulated",
+            "71.8",
+            "91.1",
+            "<0.0001",
+            "77.4",
+            "<0.0001",
+            "<0.0001"
+          ],
+          [
+            "Total cholesterol, mg/dL",
+            "185 ± 39.6",
+            "188 ± 42.2",
+            "0.04",
+            "182 ± 41.2",
+            "0.0002",
+            "0.08"
+          ],
+          [
+            "Dysregulated",
+            "7.4",
+            "10.0",
+            "<0.0001",
+            "9.8",
+            "<0.0001",
+            "<0.0001"
+          ],
+          [
+            "High density lipoprotein, mg/dL",
+            "44.4 ± 11.5",
+            "46.3 ± 12.0",
+            "<0.0001",
+            "46.2 ± 12.0",
+            "0.96",
+            "<0.0001"
+          ],
+          [
+            "Dysregulated",
+            "34.8",
+            "29.7",
+            "<0.0001",
+            "31.1",
+            "<0.0001",
+            "<0.0001"
+          ],
+          [
+            "Glycated hemoglobin, %",
+            "6.9 ± 1.7",
+            "6.8 ± 1.5",
+            "0.01",
+            "6.6 ± 1.4",
+            "0.002",
+            "<0.0001"
+          ],
+          [
+            "Dysregulated",
+            "36.0",
+            "38.3",
+            "<0.0001",
+            "41.9",
+            "<0.0001",
+            "<0.0001"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 23,
+      "chunk_id": "cb7f5132-1b1c-40e0-8dab-aaa8ad0e3421",
+      "cited_text": "<cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Urinary cortisol, μg/g",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Male",
+            "35.5 ± 29.6",
+            "42.2 ± 35.8",
+            "0.07",
+            "38.6 ± 24.0",
+            "0.21",
+            "0.21"
+          ],
+          [
+            "Female",
+            "30.6 ± 27.4",
+            "34.5 ± 23.6",
+            "0.02",
+            "44.1 ± 101",
+            "0.06",
+            "0.01"
+          ],
+          [
+            "Dysregulated",
+            "16.6",
+            "24.7",
+            "<0.0001",
+            "26.6",
+            "0.0002",
+            "<0.01"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 24,
+      "chunk_id": "e8254843-c04e-41d9-9e54-6c239d7cca57",
+      "cited_text": "<cited_table> <cited_table> Open in a new tab a Values shown as mean ( s.d.) for continuous variables or percentages for categorical variables. b",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "Serum DHEAS, ng/mL",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Male",
+            "1,215 ± 801",
+            "1,237 ± 861",
+            "0.35",
+            "1,132 ± 888",
+            "0.003",
+            "0.06"
+          ],
+          [
+            "Female",
+            "737 ± 493",
+            "718 ± 504",
+            "0.11",
+            "640 ± 480",
+            "<0.0001",
+            "<0.0001"
+          ],
+          [
+            "Dysregulated",
+            "22.7",
+            "25.1",
+            "<0.0001",
+            "31.3",
+            "<0.0001",
+            "<0.0001"
+          ],
+          [
+            "C-reactive protein, mg/L",
+            "6.0 ± 8.7",
+            "5.7 ± 10.1",
+            "0.41",
+            "6.3 ± 8.6",
+            "0.04",
+            "0.40"
+          ],
+          [
+            "Dysregulated",
+            "55.5",
+            "50.4",
+            "<0.0001",
+            "54.5",
+            "<0.0001",
+            "<0.0001"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 25,
+      "chunk_id": "61be7336-576c-4297-8370-e343d604588f",
+      "cited_text": "One understudied pathway in the depression-chronic disease connection is the role of depression in disturbing the body's allostasis, or process of attaining homeostasis after responding to stressors ( Barrett, Quigley, & Hamilton, 2016 ; McEwen, 2003a ). Depression can up-regulate proinflammatory cytokines and cortisol ( Ogłodek, Szota, Just, Moś, & Araszkiewicz, 2014 ) but these, in turn, elicit further depressive symptoms ( Dedovic & Ngiam, 2015 ; Slavich & Irwin, 2014 ). Inflammatory and cortisol pathways activated independently from depression may also trigger depressive symptoms ( Barrett et al., 2016 ; McEwen, 2003a ). Moreover, the sustained presence of neuroendocrine and inflammation biomarkers may disrupt multiple downstream physiological systems (e.g. cardiovascular), leading to allostatic load (AL), a cumulative measure of physiological 'wear and tear' that is directly associated with mortality ( McEwen, 1998b ; McEwen & Stellar, 1993 ) and chronic disease ( Crews, 2007 ; Mattei, Demissie, Falcon, Ordovas, & Tucker, 2010 ; Seeman, Singer, Rowe, Horwitz, & McEwen, 1997 ). AL provides an integrated framework to examine the role of chronic or repeated stress on multiple physiological systems, rather than a single system, and incorporates the physiological responses mediating (e.g. neuroendocrine) eventual disease development ( McEwen, 1998a , 2003a ). High AL has been associated with depressive symptoms in a cross-sectional community sample of US older adults ( Kobrosly, van Wijngaarden, Seplaki, Cory-Slechta, & Moynihan, 2014 ) and in a cross-sectional, nationally-representative sample of older Taiwanese adults ( Seplaki, Goldman, Glei, & Weinstein, 2005 ), but most study designs prevent establishing relationship directionality. One analysis among older adults found cross-sectional, but not longitudinal, associations between AL and depressive symptoms ( Juster et al., 2011 ); associations between depressive symptoms and eventual AL were not tested. The dearth of studies testing the depressive symptom–AL relationship and its directionality warrants robust, longitudinal investigations, especially in at-risk populations."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 26,
+      "chunk_id": "0249c01b-60a1-4c9d-bf9e-b69c7d81a953",
+      "cited_text": "Our findings for baseline depressive symptoms and 5-year AL are noteworthy. Most hypothesized pathways suggest that AL leads to depression, but potential pathways also exist in reverse. Depression initially leads to amygdala hyperactivity ( Juster et al., 2011 ; McEwen, 2003a ). Repeated stress may up-regulate hormone and hormone receptors in the basolateral amygdala ( Choi et al., 2015 ), including glucocorticoid concentration ( McEwen, 2003a ), which facilitates memory of adverse events, further triggering amygdala reactivity ( McEwen, 2012 ). Eventually, the amygdala, hippocampus, and prefrontal cortex undergo structural changes, resulting in cognitive impairment and increased aggression, anxiety, and fear ( McEwen, 2003a ). Additionally, chronic perceived or actual threats cause the body to develop resistance to glucocorticoid hormones ( Slavich & Irwin, 2014 ), dysregulating the HPA-axis ( Juster et al., 2011 ; McEwen, 2003a ), and subsequently up-regulating the proinflammatory immune response ( Leonard & Myint, 2009 ). Proinflammatory cytokines communicate with the brain to influence mood, cognition, and behavior, aspects foundational to depression ( Leonard & Myint, 2009 ), and increase the risk of inflammation-related disease and viral infection ( McEwen, 2003b ). These same stress responses are observed during the depression ( McEwen, 2003a ; Ogłodek et al., 2014 ), which may help explain why diseases with an inflammatory basis (e.g. metabolic syndrome, coronary heart disease, rheumatoid arthritis) often co-occur with depression ( Slavich & Irwin, 2014 ), and provide evidence to support our findings. Long-term dysregulation of these hormones is associated with heightened blood platelet reactivity and cardiovascular disease risk among those with major depression ( McEwen, 2003a ). Similarly, recurrent, but not single, episodes of major depression have been associated with greater 5-year risk of cardiovascular disease and diabetes ( Windle & Windle, 2013 ). Subthreshold depression is prevalent among those with cardiac illness and may increase the risk of cardiovascular disease mortality ( Iqbal & Iqbal, 2019 ). Subthreshold depressive symptoms may have exacerbated cardiovascular markers in our older adult population, although we observed more 5-year dysregulation in metabolic markers. Higher baseline depressive symptoms have been associated with longitudinal increases in BMI and waist circumference, and these relationships were not bidirectional ( Needham, Epel, Adler, & Kiefe, 2010 ; van Reedt Dortland, Giltay, van Veen, Zitman, & Penninx, 2013 ). However, research has shown bidirectional relationships between depressive symptoms and glucose metabolism ( Roy & Lloyd, 2012 ), which are posited to function through the HPA-axis, immune, and inflammatory mediators ( Demakakos, Zaninotto, & Nouwen, 2014 ; Stuart & Baune, 2012 ). CRP, interleukin (IL)-1, IL-6 ( Howren, Lamkin, & Suls, 2009 ), and nocturnal cortisol, but not DHEA ( Hartaigh et al., 2012 ) may also have bi-directional relationships with depression. We found differences in 5-year SNS, but not inflammation, marker changes by baseline depressive symptoms, which may have led to differences in metabolic marker changes. Co-morbid depression and diabetes are common ( Ducat, Philipson, & Anderson, 2014 ). Longitudinal evidence suggests that depression may be associated with type 2 ( Deleskog et al., 2019 ) and gestational ( Hinkle et al., 2016 ) diabetes development, although the direction of the association is not fully established ( Roy & Lloyd, 2012 )."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 27,
+      "chunk_id": "8949d900-3d58-4bea-bece-ab0ef37672e7",
+      "cited_text": "Depressive symptomatology in our sample was high and persistent, fitting the model of 'repeated stressors' ( Slavich & Irwin, 2014 ). Previous research in this cohort demonstrated that Puerto Ricans may have stressful social ties ( Falcon, Todorova, & Tucker, 2009 ). Social stressors, like interpersonal loss, social rejection ( Slavich & Irwin, 2014 ), and negative family interactions ( Priest et al., 2015 ) are strongly related to depression initiation, to inflammation ( Slavich & Irwin, 2014 ), and to greater subjective and objective biobehavioral reactivity (anxiety/depression and AL) ( Priest et al., 2015 ). Furthermore, stressful relationships are often exacerbated by environmental conditions like low socioeconomic or social status ( Slavich & Irwin, 2014 ), of which affected the majority of our sample. Inflammation may be the link connecting existing cardiometabolic conditions, like metabolic syndrome ( Chan, Cathomas, & Russo, 2019 ), and social stress exposure ( Finnell & Wood, 2018 ) to major depressive disorder. Hypothesized ways this occurs through certain inflammatory factors (e.g. IL-6, TNF) crossing the blood-brain barrier and pro-inflammatory cytokines degrading the integrity of the blood-brain barrier ( Finnell & Wood, 2018 )."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 28,
+      "chunk_id": "48f803f6-fa1f-474a-a291-2bde33bfacf4",
+      "cited_text": "Existing evidence for the AL–depression relationship is mixed. Juster et al. (2011) found a cross-sectional, but not longitudinal, association between AL and depression, suggesting an acute response. Age was a stronger predictor of depressive symptoms over time than AL in their sample ( Juster et al., 2011 ). However, compared to our analyses, Juster et al. (2011) had fewer AL markers, with only one marker for the SNS (cortisol) and none for inflammation, perhaps limiting their scope for assessing multi-system dysregulation. Their sample was also small ( n = 58), older (median: 67.6 years), predominantly non-Hispanic white, with low baseline depression levels (none taking medication), and mean AL (2.2) ( Juster et al., 2011 ), which is in stark comparison to our sample of minority adults (60.6% with depression-likely symptoms and mean AL of 4.5 at baseline). Similar to our findings, Kobrosly et al. (2014) demonstrated in a cross-sectional, predominately non-Hispanic white, well-educated older adult sample that AL was independently associated with overall, affective, and somatic depressive symptom scores ( Kobrosly et al., 2014 ). Their sample had low AL (mean: 1.7) and depressive symptoms (mean: 7.9) but, like our study, their AL score included markers of the HPA-axis, SNS, inflammation, metabolic, and cardiovascular systems and they assessed depressive symptoms using the 20-item CES-D. Other comparable studies have employed scores of multi-system physiological dysregulation, instead of AL, using data from the National Health and Nutrition Examination Survey (NHANES). Multi-system physiological dysregulation was not independently associated with depressive disorder among middle-aged to older adults in any racial/ethnic group ( Rodriquez et al., 2018 ). Although Hispanics/Latinos and non-Hispanic blacks reported higher levels of depression than non-Hispanic whites, physiological dysregulation did not appear to explain these differences, perhaps due to the cross-sectional design or the lack of neuroendocrine biomarkers, important mediators in the stress response which are often dysregulated prior to cardiometabolic markers. However, another NHANES study found that multi-system physiological dysregulation was associated with overall, affective, and somatic depressive symptoms when the sample was restricted to adults aged ⩾60 years ( Kobrosly, Seplaki, Cory-Slechta, Moynihan, & van Wijngaarden, 2013 ). The contrasting findings from Rodriquez et al. (2018) and Kobrosly et al. (2013) may be attributed to the age differences between the two samples, as depressive symptoms are more common among older adults ( World Health Organization, 2017 ), or to the way that depressive symptoms were conceptualized; Rodriquez et al. (2018) used a cutoff for being at risk for depressive disorder, whereas Kobrosly et al. (2013) used a continuous score for depressive symptoms and scores for affective v. somatic symptoms. The culmination of evidence across these studies and ours suggests that older age and minority group membership may concurrently exacerbate the AL-depression link, especially when considering dysregulation of a wider range of physiological systems and various ways to conceptualize depression. Older adults and minority populations have a high prevalence of cardiometabolic conditions ( World Health Organization, 2017 ), and minorities like Hispanics/Latinos are exposed to a greater number of social stressors ( APA Working Group on Stress and Health Disparities, 2017 )."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 29,
+      "chunk_id": "042ad3ce-3355-40dd-b46d-e03ac7220bb0",
+      "cited_text": "Our findings of increased AL are with subthreshold depressive, but not depression-likely, symptoms may have occurred for several reasons. Persons with subthreshold depression may be less likely to be prescribed medication and/or given appropriate mental health support ( Tuithof et al., 2018 ), compared to persons with major depression ( Xiang et al., 2018 ). At baseline, our participants with depression-likely symptoms were more likely to report taking depression medication. Higher health care utilization by persons with major depression ( Luppa et al., 2012 ) may also indicate that they, compared to those with subthreshold depression, may be more likely to be screened and treated for co-morbid health conditions. Additionally, people with depression may have poorer lifestyle behaviors ( Kendzor et al., 2014 ; Walsh, Senn, & Carey, 2013 ), poorer quality of life ( Sivertsen, Bjørkløf, Engedal, Selbæk, & Helvik, 2015 ), greater cognitive impairment ( Clarke, Skoufalos, Medalia, & Fendrick, 2016 ), or be less likely to adhere to medications to manage their other chronic conditions ( Dirmaier et al., 2010 ), underscoring the complexity of the depression–AL relationship."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 30,
+      "chunk_id": "df8f41f0-7753-49c9-a742-8e7baa3b9416",
+      "cited_text": "Results. Baseline subthreshold depressive symptoms [(mean (95% CI)): 4.8 (4.5–5.2)], but not depression-likely symptoms [4.5 (4.2–4.9)], was significantly associated with higher 5-year AL scores, compared to low depressive symptoms [4.3 (3.9–4.7)]. Baseline high AL [19.4 (17.6–21.2)], but not low AL [18.5 (16.5–20.6)], was significantly associated with higher 5-year CES-D score, compared to baseline moderate AL [16.9 (15.3–18.5)]. Conclusions. Depressive symptoms and AL had a bi-directional relationship over time, indicating a nuanced pathway linking depression with chronic diseases among a minority population."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 31,
+      "chunk_id": "060ea683-e683-47ae-8913-3763ec0f2b23",
+      "cited_text": "Depression has been viewed both as an independent determinant ( Poole & Steptoe, 2018 ) as well as a comorbidity of chronic diseases ( O'Connor et al., 2015 ), as persons with chronic medical conditions also have a high prevalence of depressive disorders ( Benton, Staab, & Evans, 2007 ). Individuals with chronic diseases are at an increased risk of depression or depressive symptoms ( Chang-Quan, Bi-Rong, Zhen-Chan, Ji-Rong, & Qing-Xiu, 2010a ; Chang-Quan et al., 2010b ), likely triggered by the financial, emotional, and physical strain of managing chronic disease, although physiological mechanisms have also been proposed ( Aziz & Steffens, 2013 ; Katon, 2011 ). Alternatively, depression and depressive disorders have been considered as contributors to chronic disease etiology, including cardiovascular disease, diabetes, and obesity ( Chapman et al., 2005 ; Mezuk, Eaton, Albrecht, & Golden, 2008 ). However, limited evidence exists for pathways in which depression, or depressive symptoms, may facilitate disease development. Studies assessing relationships of depression and disease status have shown associations in both directions for some conditions (i.e. cancer, metabolic syndrome, obesity, cardiovascular disease) ( Gothe et al., 2012 ; Luppino et al., 2010 ; Nemeroff & Goldschmidt-Clermont, 2012 ; Pan et al., 2012 ; Spiegel & Giese-Davis, 2003 ), while others are less clearly defined (e.g. type 2 diabetes) ( Renn, Feliciano, & Segal, 2011 ; Tabák, Akbaraly, Batty, & Kivimäki, 2014 )."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 32,
+      "chunk_id": "f7abd7ff-62e9-4727-bd8a-2c1456a804b8",
+      "cited_text": "US mainland Puerto Ricans are a marginalized population experiencing high prevalence of depression (38%) and depressive symptoms (60%), especially compared to other Hispanic/Latino heritages ( Tucker et al., 2010 ; Wassertheil-Smoller et al., 2014 ). Simultaneously, mainland Puerto Ricans have high prevalence of cardiometabolic risk factors and disease ( Daviglus et al., 2012 ; Mattei et al., 2016 ; Schneiderman et al., 2014 ; Tucker et al., 2010 ) and high AL ( Mattei et al., 2010 ; Salazar et al., 2016 ). The Boston Puerto Rican Health Study (BPRHS) longitudinal cohort of Puerto Rican adults (45–75 years) provides a unique opportunity to address these gaps in an at-risk population, as 60% had depressive symptomology ( Tucker et al., 2010 ), and 61.8% had three to five dysregulated AL parameters (15.4% had ⩾6 dysregulated AL parameters) ( Mattei et al., 2010 ) at baseline. The objective of this study was to investigate bidirectional, longitudinal associations of baseline depressive symptoms or AL with 5-year AL or depressive symptoms, respectively."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 33,
+      "chunk_id": "998aa24c-d321-4f14-8071-11b15f337133",
+      "cited_text": "Keywords: Allostatic load, depression, depressive symptoms, Hispanics, Latinos, Puerto Ricans Introduction Depression affects 322 million people (4.4%) worldwide, although the prevalence is highest among middle-aged to older adults (55–74 years), particularly women ( World Health Organization, 2017 ). Between 2009 and 2012, 7.6% of US individuals ƒ12 years were categorized with depression, and women, middle-aged to older adults (40–59 years), and persons living below the poverty line experienced higher prevalence ( Pratt & Brody, 2014 ). Consequently, depression is the leading contributor to disability globally ( World Health Organization, 2017 ), and a significant factor affecting chronic disease management ( Chapman, Perry, & Strine, 2005 ). Non-Hispanic black and Hispanic older adults have higher prevalence of subthreshold and major depression compared to non-Hispanic white older adults ( Xiang, Leggett, Himle, & Kales, 2018 ). Furthermore, racial and ethnic minorities have poor access to mental health care, leading to undiagnosed depression and inadequate treatment ( Kim, 2014 ) that can exacerbate chronic disease and its management."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 34,
+      "chunk_id": "35bbb8d9-10cc-41ac-a294-bc1d678a8396",
+      "cited_text": "This study has several limitations. First, the CES-D may reflect temporary symptoms rather than clinically-diagnosed depression. However, symptoms can capture perceived feelings which may not otherwise be ascertained in a population, like Puerto Ricans, where depression is often undiagnosed and diagnosis is stigmatized ( Lopez, Sanchez, Killian, & Eghaneyan, 2018 ; Vega, Rodriguez, & Ang, 2010 ). Our analyses may not capture all ideal AL parameters, as a standardized AL definition does not exist; however, we used biomarkers representing multiple systems, including primary biomarkers (i.e. neuroendocrine) which is strongly recommended ( Gallo, Fortmann, & Mattei, 2014 ). Likewise, primary AL biomarkers have acute responses to external stimuli and changes in circadian rhythms, thus, our single-point assessment may limit their accuracy ( Gallo et al., 2014 ). Additionally, we only had one inflammation marker, CRP, and IL-6 may be more correlated with depression ( Bremmer et al., 2008 ). While our study findings provide a good representation of middle-aged and older Puerto Rican adults in the USA, which may be applicable to similar Hispanic/Latino groups, our bidirectional findings should be confirmed in other populations. Likewise, our small proportion of males in the cohort limited our ability to test sex-specific differences in the AL-depressive symptom relationship, which could provide additional insight for screening and treatment."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 35,
+      "chunk_id": "7329ccb7-aff1-4f55-9698-5e1c6984a48c",
+      "cited_text": "Through the AL framework, this study provides new insights into bidirectional pathways connecting the commonly comorbid conditions of depression and chronic disease, while underscoring the underestimated consequence of subthreshold depressive symptoms on allostasis. Improved and expanded depressive symptom screenings in clinical and public health settings would cast a wider net to better capture marginalized individuals that need treatment, regardless of existing chronic diseases. Simultaneously, promoting greater access to subthreshold and major depression diagnosis and treatment may provide primordial or primary prevention of chronic diseases, and may connect individuals with existing chronic disease to necessary resources and support to help them reduce their risk of depression. Future research should explore practical ways for clinicians and practitioners to expand depressive symptom screenings and should test the effects of depression treatments on AL and the effects of behavioral interventions for chronic disease on depressive symptoms. Likewise, future investigations into potential moderating factors, such as socioeconomic status, acculturation, and health behaviors, may help identify individuals at highest risk of depression or AL."
+    },
+    {
+      "source_id": "50fd7bbc-271b-481c-8833-64ebe9bd5348",
+      "citation_number": 36,
+      "chunk_id": "c8e7568d-8dcf-4c4d-af58-6ebb2c10790d",
+      "cited_text": "Our study has several notable strengths. First, we modeled the bidirectional relationships of depressive symptoms and AL using longitudinal data, which allowed us to investigate the effect of the exposure at baseline with the outcome over 5 years. Most previous studies have used cross-sectional data, limiting causal inference. Longitudinal data also permitted the use of multi-level, random intercept and slope models, accounting for both interindividual and intraindividual variation in outcomes. Depressive symptoms were assessed using the CES-D, a valid and reliable tool among Hispanics/Latinos ( Moscicki et al., 1989 ; Radloff, 1977 ; Tucker et al., 2000b ). Our AL score included neuroendocrine and inflammation biomarkers, capturing upstream, in addition to downstream, dysregulation. We also adjusted for most health behaviors in our models, important confounders ( Duivis et al., 2011 ; Forrester et al., 2019 ; Mattei et al., 2013 )."
+    }
+  ]
+}

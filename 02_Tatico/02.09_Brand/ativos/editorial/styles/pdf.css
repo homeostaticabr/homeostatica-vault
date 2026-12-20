@@ -1,0 +1,961 @@
+/* ==========================================================================
+   homeostatica · PDF editorial
+   Base: design-tokens.css (fonte única de verdade)
+   Formato: A5 (148 x 210 mm), margens 20/16/18 mm
+   ========================================================================== */
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("__FONT_DIR__/CormorantGaramond-Variable.ttf") format("truetype-variations");
+  font-weight: 300 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("__FONT_DIR__/CormorantGaramond-Italic-Variable.ttf") format("truetype-variations");
+  font-weight: 300 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Public Sans";
+  src: url("__FONT_DIR__/PublicSans-Variable.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("__FONT_DIR__/PublicSans-Italic-Variable.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("__FONT_DIR__/Montserrat-Variable.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("__FONT_DIR__/Montserrat-Italic-Variable.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: italic;
+}
+
+:root {
+  /* Aliases locais sobre os tokens oficiais (design-tokens.css) */
+  --azul: var(--color-brand-blue);
+  --azul2: var(--color-brand-blue-secondary);
+  --verde: var(--color-brand-green);
+  --marrom: var(--color-brand-brown);
+  --ouro: var(--color-golden-light);
+  --creme: var(--color-cream-light);
+  --bege: var(--color-extra-soft-beige);
+  --areia: var(--color-warm-sand);
+  --serif: var(--font-serif);
+  --sans: var(--font-sans);
+  --geo: var(--font-geom);
+}
+
+/* 1. Páginas -------------------------------------------------------------- */
+
+@page {
+  size: 148mm 210mm;
+  margin: 20mm 16mm 18mm;
+
+  @top-left {
+    content: "__TITULO__";
+    font-family: var(--geo);
+    font-size: 6.5pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #121C4F;
+    opacity: 0.55;
+    vertical-align: bottom;
+    padding-bottom: 3mm;
+  }
+  @top-right {
+    content: "__COLECAO__";
+    font-family: var(--geo);
+    font-size: 6.5pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #392E22;
+    opacity: 0.45;
+    vertical-align: bottom;
+    padding-bottom: 3mm;
+  }
+  @bottom-left {
+    content: "__RODAPE__";
+    font-family: var(--sans);
+    font-size: 6.5pt;
+    color: #392E22;
+    opacity: 0.55;
+    vertical-align: top;
+    padding-top: 3mm;
+  }
+  @bottom-right {
+    content: counter(page);
+    font-family: var(--geo);
+    font-size: 8pt;
+    font-weight: 500;
+    color: #121C4F;
+    vertical-align: top;
+    padding-top: 2.6mm;
+  }
+}
+
+@page capa {
+  margin: 0;
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+
+@page abertura {
+  @top-left { content: none; }
+  @top-right { content: none; }
+}
+
+html {
+  background: var(--bege);
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 10pt;
+  font-weight: 380;
+  line-height: 1.62;
+  color: var(--marrom);
+  background: var(--bege);
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+p {
+  margin: 0 0 3.2mm;
+  text-align: justify;
+  orphans: 3;
+  widows: 3;
+}
+
+em { font-style: italic; }
+strong { font-weight: 620; color: var(--azul); }
+
+a {
+  color: var(--azul2);
+  text-decoration: none;
+}
+
+/* 2. Capa ---------------------------------------------------------------- */
+
+.capa {
+  page: capa;
+  position: relative;
+  width: 148mm;
+  height: 210mm;
+  background: var(--azul);
+  color: var(--bege);
+  overflow: hidden;
+  break-after: page;
+}
+
+/* Seletores alinhados as classes capa-cheia / capa-split emitidas por build.mjs */
+.capa.capa-cheia .capa-titulo { font-size: 40pt; }
+.capa.capa-cheia .capa-veu {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(18, 28, 79, 0.95) 0%, rgba(18, 28, 79, 0.62) 42%, rgba(18, 28, 79, 0.28) 100%);
+}
+
+.capa.capa-split .capa-conteudo { right: 62mm; }
+.capa.capa-split .capa-titulo { font-size: 36pt; }
+.capa.capa-split .capa-subtitulo { max-width: 68mm; }
+.capa.capa-split .capa-fundo {
+  left: auto;
+  right: 0;
+  width: 42%;
+  border-left: 0.4mm solid rgba(237, 201, 103, 0.45);
+}
+.capa.capa-split .capa-veu {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(18, 28, 79, 1) 0 58%, rgba(18, 28, 79, 0) 58%);
+}
+
+.capa-fundo {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.capa-conteudo {
+  position: absolute;
+  left: 18mm;
+  right: 18mm;
+  top: 24mm;
+  bottom: 20mm;
+  display: flex;
+  flex-direction: column;
+}
+
+.capa-simbolo {
+  width: 22mm;
+  height: 22mm;
+  margin-bottom: 10mm;
+}
+.capa-simbolo svg { width: 100%; height: 100%; }
+
+.capa-selo {
+  font-family: var(--geo);
+  font-size: 7pt;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ouro);
+  margin-bottom: 6mm;
+}
+
+.capa-titulo {
+  font-family: var(--serif);
+  font-size: 46pt;
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  margin: 0 0 7mm;
+  color: var(--bege);
+}
+
+.capa-regua {
+  width: 26mm;
+  height: 0.6mm;
+  background: var(--ouro);
+  margin-bottom: 7mm;
+}
+
+.capa-subtitulo {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 15pt;
+  font-weight: 400;
+  line-height: 1.3;
+  color: rgba(250, 247, 242, 0.82);
+  margin: 0;
+  max-width: 88mm;
+}
+
+.capa-rodape {
+  margin-top: auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  border-top: 0.3mm solid rgba(250, 247, 242, 0.25);
+  padding-top: 5mm;
+}
+
+.capa-rodape .marca {
+  font-family: var(--sans);
+  font-size: 9pt;
+  letter-spacing: 0.06em;
+  color: var(--bege);
+}
+.capa-rodape .meta {
+  font-family: var(--geo);
+  font-size: 6.5pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(250, 247, 242, 0.7);
+  text-align: right;
+  line-height: 1.7;
+}
+
+/* 3. Sumário ------------------------------------------------------------- */
+
+.sumario {
+  page: abertura;
+  break-after: page;
+}
+
+.sumario-titulo {
+  font-family: var(--serif);
+  font-size: 30pt;
+  font-weight: 500;
+  color: var(--azul);
+  margin: 0 0 2mm;
+  line-height: 1;
+}
+
+.sumario-selo {
+  font-family: var(--geo);
+  font-size: 7pt;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ouro);
+  margin-bottom: 9mm;
+}
+
+.toc {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc li {
+  margin: 0;
+}
+
+.toc-entrada {
+  display: flex;
+  align-items: baseline;
+  gap: 2mm;
+  padding: 0.9mm 0;
+  border-bottom: 0.2mm dotted rgba(57, 46, 34, 0.22);
+  font-size: 9.5pt;
+  color: var(--marrom);
+}
+
+.toc-entrada .toc-numero {
+  font-family: var(--geo);
+  font-size: 7.5pt;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--azul);
+  min-width: 7mm;
+}
+
+.toc-entrada .toc-texto { flex: 1; }
+
+.toc-entrada .toc-pagina {
+  font-family: var(--geo);
+  font-size: 8pt;
+  font-weight: 500;
+  color: var(--azul);
+  white-space: nowrap;
+  min-width: 6mm;
+  text-align: right;
+}
+
+/* Seletor alinhado a classe toc-sub-item emitida por build.mjs */
+.toc-sub-item .toc-entrada {
+  padding-left: 9mm;
+  font-size: 9pt;
+  color: rgba(57, 46, 34, 0.82);
+  border-bottom: 0.2mm dotted rgba(57, 46, 34, 0.12);
+}
+.toc-sub-item .toc-entrada .toc-numero { color: rgba(18, 28, 79, 0.7); min-width: 9mm; }
+
+/* 4. Corpo do texto ------------------------------------------------------ */
+
+h2 {
+  font-family: var(--serif);
+  font-size: 24pt;
+  font-weight: 500;
+  line-height: 1.08;
+  color: var(--azul);
+  margin: 11mm 0 5mm;
+  padding-top: 1mm;
+  break-after: avoid;
+  letter-spacing: -0.01em;
+}
+
+/* Seções em página nova: ative com `quebra_secao: true` no frontmatter.
+ * A classe vai no grupo título e primeiro bloco, porque o Paged.js só resolve
+ * quebras em elementos do conteúdo, não em regras presas ao `body`. */
+.quebra-antes { break-before: page; }
+.quebra-antes > h2 { margin-top: 0; }
+
+h2::before {
+  content: "";
+  display: block;
+  width: 14mm;
+  height: 0.7mm;
+  background: var(--ouro);
+  margin-bottom: 5mm;
+}
+
+h3 {
+  font-family: var(--sans);
+  font-size: 9.6pt;
+  font-weight: 680;
+  letter-spacing: 0.01em;
+  color: var(--azul2);
+  margin: 7mm 0 2.4mm;
+  break-after: avoid;
+}
+
+h2 + h3 { margin-top: 0; }
+
+h3::before {
+  content: "";
+  display: inline-block;
+  width: 1.8mm;
+  height: 1.8mm;
+  background: var(--ouro);
+  margin-right: 2.2mm;
+  vertical-align: 0.3mm;
+}
+
+.conteudo > p:first-of-type {
+  font-family: var(--serif);
+  font-size: 13.5pt;
+  line-height: 1.45;
+  color: var(--marrom);
+  text-align: left;
+  hyphens: manual;
+  margin-bottom: 4mm;
+}
+
+/* 5. Componentes --------------------------------------------------------- */
+
+blockquote {
+  margin: 4mm 0 6mm;
+  padding: 4.5mm 5mm 4.5mm 5.5mm;
+  background: var(--creme);
+  border-left: 0.9mm solid var(--ouro);
+  font-size: 8.4pt;
+  line-height: 1.55;
+  color: rgba(57, 46, 34, 0.9);
+  break-inside: avoid;
+}
+blockquote p { margin: 0 0 2mm; text-align: left; }
+blockquote p:last-child { margin-bottom: 0; }
+blockquote strong {
+  display: block;
+  font-family: var(--geo);
+  font-size: 6.8pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--azul);
+  margin-bottom: 2mm;
+}
+
+ul, ol {
+  margin: 0 0 3.6mm;
+  padding-left: 5mm;
+}
+li {
+  margin: 0 0 1.6mm;
+  text-align: left;
+}
+li::marker { color: var(--ouro); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8pt;
+  line-height: 1.45;
+  margin: 4mm 0 5mm;
+  break-inside: avoid;
+}
+
+thead th {
+  font-family: var(--geo);
+  font-size: 6.8pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: left;
+  color: var(--azul);
+  padding: 2mm 2.4mm;
+  border-bottom: 0.6mm solid var(--ouro);
+}
+
+tbody td {
+  padding: 2.2mm 2.4mm;
+  border-bottom: 0.2mm solid rgba(57, 46, 34, 0.14);
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) { background: var(--creme); }
+
+/* 6. Colunas ------------------------------------------------------------- */
+
+.cols-2, .cols-3 {
+  display: grid;
+  gap: 6mm;
+  margin: 3mm 0 4mm;
+  break-inside: avoid;
+}
+.cols-2 { grid-template-columns: 1fr 1fr; }
+.cols-3 { grid-template-columns: 1fr 1fr 1fr; }
+.cols-2 p, .cols-3 p { text-align: left; hyphens: manual; }
+
+/* 7. Figuras e destaque -------------------------------------------------- */
+
+/* Título e primeiro bloco andam juntos */
+.keep { break-inside: avoid; }
+
+figure {
+  margin: 4mm 0 5mm;
+  break-inside: avoid;
+}
+figure img {
+  max-width: 100%;
+  max-height: 118mm;
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 1.5mm;
+}
+
+.figura { margin: 4mm 0 5mm; break-inside: avoid; }
+.figura figure { margin: 0; }
+.figura p:empty { display: none; }
+
+/* Lado: imagem e texto dividem a coluna útil */
+.figura-lado {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5mm;
+  align-items: center;
+}
+.figura-lado > figure { margin: 0; }
+.figura-lado > figure img { max-height: 74mm; }
+.figura-lado > p { margin: 0; text-align: left; hyphens: manual; }
+
+/* Larga: aproveita a margem lateral, com respiro menor */
+.figura-larga {
+  margin-left: -8mm;
+  margin-right: -8mm;
+}
+.figura-larga figure img { max-width: 100%; max-height: 132mm; }
+
+/* Galeria: imagens lado a lado em caixa de altura fixa, legendas alinhadas */
+.figura-galeria {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm 5mm;
+  align-items: start;
+}
+.figura-galeria figure { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.figura-galeria figure img {
+  height: 52mm;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 1.2mm;
+}
+.figura-galeria figcaption { font-size: 7pt; margin-top: 2mm; align-self: stretch; }
+
+/* Fundo: imagem cheia com texto por cima e véu azul */
+.figura-fundo {
+  position: relative;
+  min-height: 96mm;
+  margin: 5mm 0 6mm;
+  border-radius: 1.5mm;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 7mm;
+  break-inside: avoid;
+}
+.figura-fundo > figure {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  z-index: 0;
+}
+.figura-fundo > figure img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+.figura-fundo > figure figcaption { display: none; }
+.figura-fundo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(18, 28, 79, 0.96) 0%, rgba(18, 28, 79, 0.62) 42%, rgba(18, 28, 79, 0.34) 100%);
+  z-index: 1;
+}
+.figura-fundo > p,
+.figura-fundo > h3 {
+  position: relative;
+  z-index: 2;
+  color: var(--bege);
+  font-family: var(--serif);
+  font-size: 15pt;
+  margin: 0;
+  max-width: 96mm;
+}
+.figura-fundo > h3 {
+  font-family: var(--sans);
+  font-size: 8pt;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.8;
+  margin-bottom: 2mm;
+}
+
+figcaption {
+  font-family: var(--sans);
+  font-size: 7.5pt;
+  color: rgba(57, 46, 34, 0.7);
+  margin-top: 2mm;
+  padding-left: 2.5mm;
+  border-left: 0.5mm solid var(--ouro);
+}
+
+/* Legenda numerada no build (diagramas têm legenda própria, sem número) */
+body.numerar-figuras figure > figcaption[data-figura]::before {
+  content: "Figura " attr(data-figura) " · ";
+  font-weight: 650;
+  color: var(--azul2);
+  letter-spacing: 0.02em;
+}
+
+/* Diagramas Mermaid entram como figura vetorial */
+.diagrama {
+  margin: 5mm 0 6mm;
+  padding: 5mm 4mm;
+  background: var(--creme);
+  border-radius: 2mm;
+  border-left: 0.6mm solid var(--ouro);
+  break-inside: avoid;
+  text-align: center;
+}
+.diagrama svg {
+  max-width: 100%;
+  max-height: 112mm;
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.diagrama figcaption {
+  margin-top: 4mm;
+  border-left: 0;
+  padding-left: 0;
+  text-align: left;
+}
+.diagrama-falhou {
+  text-align: left;
+  background: var(--color-alert-danger-bg);
+  border-left-color: var(--color-alert-danger-text);
+}
+.diagrama-falhou pre {
+  margin: 0;
+  font-size: 7pt;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  color: #392E22;
+}
+
+.destaque {
+  margin: 4mm 0 5mm;
+  padding: 5mm 5.5mm;
+  background: var(--creme);
+  border-radius: 2mm;
+  font-family: var(--serif);
+  font-size: 12pt;
+  line-height: 1.42;
+  color: var(--azul);
+  break-inside: avoid;
+}
+.destaque p { margin: 0; text-align: left; }
+
+/* 7.1 Componentes de leitura -------------------------------------------- */
+
+/* Número de impacto: dado, rótulo e fonte */
+.numero {
+  margin: 4mm 0 6mm;
+  padding: 5mm 6mm;
+  background: var(--azul);
+  border-radius: 2mm;
+  break-inside: avoid;
+}
+.numero-valor {
+  /* Numeros e estatisticas usam Montserrat tabular conforme 02.03_DesignSystem.md */
+  font-family: var(--geo);
+  font-variant-numeric: tabular-nums;
+  font-size: 32pt;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--ouro);
+  margin-bottom: 2mm;
+}
+.numero-rotulo p {
+  margin: 0;
+  font-size: 9pt;
+  line-height: 1.45;
+  color: var(--bege);
+  text-align: left;
+}
+.numero-fonte {
+  margin-top: 3mm;
+  padding-top: 2mm;
+  border-top: 0.3mm solid rgba(237, 201, 103, 0.35);
+  font-family: var(--geo);
+  font-size: 6.5pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(250, 247, 242, 0.72);
+}
+.numero-fonte p { margin: 0; }
+
+/* Citação de destaque, com atribuição */
+.citacao {
+  margin: 6mm 0;
+  padding: 5mm 0 0;
+  background: none;
+  border-left: 0;
+  border-top: 0.6mm solid var(--ouro);
+  border-bottom: 0.2mm solid rgba(57, 46, 34, 0.18);
+  break-inside: avoid;
+}
+.citacao-texto p {
+  margin: 0 0 4mm;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17pt;
+  line-height: 1.32;
+  color: var(--azul);
+  text-align: left;
+  hyphens: manual;
+}
+.citacao-autor {
+  padding-bottom: 4mm;
+  font-family: var(--geo);
+  font-size: 6.8pt;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(57, 46, 34, 0.72);
+}
+
+/* Checklist: caixa vazada com marca de verificação desenhada no CSS */
+.checklist {
+  margin: 4mm 0 5mm;
+  break-inside: avoid;
+}
+.checklist ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.checklist li {
+  position: relative;
+  margin: 0 0 2.4mm;
+  padding-left: 7mm;
+  font-size: 9.5pt;
+  line-height: 1.5;
+}
+.checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0.4mm;
+  top: 1mm;
+  width: 3.2mm;
+  height: 3.2mm;
+  border: 0.45mm solid var(--ouro);
+  border-radius: 0.8mm;
+}
+.checklist li::after {
+  content: "";
+  position: absolute;
+  left: 1.3mm;
+  top: 1.7mm;
+  width: 1.7mm;
+  height: 0.9mm;
+  border-left: 0.45mm solid var(--azul);
+  border-bottom: 0.45mm solid var(--azul);
+  transform: rotate(-45deg);
+}
+
+/* Passos: sequência numerada com fio condutor */
+.passos {
+  list-style: none;
+  margin: 4mm 0 5mm;
+  padding: 0;
+  break-inside: avoid;
+}
+.passos li {
+  position: relative;
+  margin: 0;
+  padding: 0 0 5mm 11mm;
+  font-size: 9.5pt;
+  line-height: 1.5;
+}
+.passo-numero {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 7mm;
+  height: 7mm;
+  border: 0.4mm solid var(--ouro);
+  border-radius: 50%;
+  font-family: var(--geo);
+  font-size: 6.8pt;
+  font-weight: 600;
+  color: var(--azul);
+}
+.passos li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 3.4mm;
+  top: 7mm;
+  bottom: 0;
+  width: 0.2mm;
+  background: rgba(57, 46, 34, 0.18);
+}
+.passos li p { margin: 0; text-align: left; }
+
+/* Comparação: duas colunas rotuladas, sem cara de tabela */
+.comparacao {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 4mm 0 5mm;
+  border: 0.3mm solid rgba(57, 46, 34, 0.16);
+  border-radius: 2mm;
+  overflow: hidden;
+  break-inside: avoid;
+}
+.comparacao-coluna { padding: 4mm 4.5mm; }
+.comparacao-coluna:first-child { background: var(--creme); }
+.comparacao-coluna + .comparacao-coluna {
+  border-left: 0.3mm solid rgba(57, 46, 34, 0.16);
+}
+.comparacao-rotulo {
+  margin-bottom: 2mm;
+  font-family: var(--geo);
+  font-size: 6.8pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--azul);
+}
+.comparacao-coluna:last-child .comparacao-rotulo { color: var(--color-alert-warning-text); }
+.comparacao-texto p {
+  margin: 0 0 2mm;
+  font-size: 9pt;
+  line-height: 1.5;
+  text-align: left;
+}
+.comparacao-texto p:last-child { margin-bottom: 0; }
+
+/* Definição: verbete com fio dourado */
+.definicao {
+  margin: 4mm 0 5mm;
+  padding: 3mm 0 3mm 5mm;
+  border-left: 1mm solid var(--ouro);
+  break-inside: avoid;
+}
+.definicao-termo {
+  margin-bottom: 1.6mm;
+  font-family: var(--serif);
+  font-size: 16pt;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--azul);
+}
+.definicao-texto p {
+  margin: 0;
+  font-size: 9.5pt;
+  line-height: 1.55;
+  text-align: left;
+}
+
+/* Nota lateral: corpo menor e fio dourado */
+.nota {
+  margin: 4mm 0 5mm;
+  padding: 3.5mm 4mm 3.5mm 5mm;
+  background: rgba(237, 201, 103, 0.12);
+  border-left: 0.5mm solid var(--ouro);
+  font-size: 8.2pt;
+  line-height: 1.55;
+  break-inside: avoid;
+}
+.nota-titulo {
+  margin-bottom: 1.8mm;
+  font-family: var(--geo);
+  font-size: 6.6pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--azul);
+}
+.nota p { margin: 0 0 2mm; text-align: left; }
+.nota p:last-child { margin-bottom: 0; }
+
+/* Abertura de capítulo: numeral, título e sinopse em página nova */
+.abertura {
+  break-before: page;
+  break-inside: avoid;
+  padding-top: 6mm;
+  margin-bottom: 8mm;
+}
+.abertura > p:first-child {
+  margin: 0 0 1mm;
+  font-family: var(--serif);
+  font-size: 44pt;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--ouro);
+}
+.abertura h2 {
+  margin: 0 0 3mm;
+  font-size: 27pt;
+}
+.abertura h2::before { display: none; }
+.abertura > p:last-child {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 12pt;
+  line-height: 1.4;
+  color: rgba(57, 46, 34, 0.8);
+  text-align: left;
+  hyphens: manual;
+}
+
+/* Tabela larga: fonte e respiro reduzidos para caber na coluna útil */
+.compacta table {
+  font-size: 7.2pt;
+}
+.compacta thead th { padding: 1.6mm 1.8mm; }
+.compacta tbody td { padding: 1.6mm 1.8mm; }
+.compacta caption,
+.compacta figcaption { font-size: 7pt; }
+
+.pagina { break-before: page; }
+
+/* 8. Fechamento ---------------------------------------------------------- */
+
+.fim {
+  margin-top: 8mm;
+  padding-top: 4mm;
+  border-top: 0.3mm solid rgba(57, 46, 34, 0.2);
+  font-family: var(--sans);
+  font-size: 7.5pt;
+  color: rgba(57, 46, 34, 0.65);
+  text-align: center;
+}
+
+/* 9. Ajustes do Paged.js ------------------------------------------------- */
+
+.pagedjs_page {
+  background: var(--bege);
+}
+.pagedjs_margin-top-left, .pagedjs_margin-top-right,
+.pagedjs_margin-bottom-left, .pagedjs_margin-bottom-right {
+  font-feature-settings: "kern";
+}
+.pagedjs_pages { background: var(--color-soft-beige); }

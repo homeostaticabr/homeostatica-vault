@@ -1,0 +1,407 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Palitsky R, Wilson DT, Friedman SE, Ruiz JM, Sullivan D, O'Connor MF [1-5].\n- **Exact Full Title:** The Relationship of Prolonged Grief Disorder Symptoms With Hemodynamic Response to Grief Recall Among Bereaved Adults [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychosom Med*, 2023, 85(6):545–550, doi: 10.1097/PSY.0000000000001223, PMCID: PMC10332648 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10332648/) [1, 6].\n- **Study Design:** Human two-session laboratory-based emotion-elicitation study using the Grief Recall (GR) semistructured interview paradigm with pre-post blood pressure (BP) reactivity and 10-minute post-task recovery assessment [7-9].\n- **Population / Sample:** *N* = 78 community-dwelling adults (18+ years old, fluent in English, within 1 year of bereavement of a close relative—spouse, sibling, parent, grandparent, child, or friend \"like a relative\") were recruited [10]. Of these, 75 consented, 73 completed session 1, 64 returned for session 2, and *N* = 59 had complete BP data for final analyses [11]. In the Figure 1 reference description, sample averages were 65.80 years of age and 151.37 days since death [12]; the sample was predominantly non-Hispanic White, including 5 Hispanic/Latino/a participants [13]. (Full demographic breakdowns by gender are referenced in Supplemental Digital Content 2 and not printed in the main text [11, 14].)\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Psychometric Tools, and Covariates Measured:**\n  - **Grief severity:** Prolonged Grief-13 (PG-13) Scale, summing the 11 Likert-type items (1–5 scale; Cronbach \\\\(\\alpha\\\\) = .89) [15]. Two dichotomous yes/no items assessing functional impairment and daily frequency were excluded from the continuous sum score [15].\n  - **Anxious distress (manipulation check):** State Anxiety Inventory (SAI; 20-item state subscale of the State-Trait Anxiety Inventory), administered pre-GR (\\\\(\\alpha\\\\) = .68) and post-GR (\\\\(\\alpha\\\\) = .55) [16].\n  - **Covariates:** Age, gender (male vs. female; nonbinary and missing gender data were excluded from analyses for statistical power), days since death (between date of death and first study visit), and antihypertensive medication use (coded dichotomously 0/1; an additive class-count alternative across ACE inhibitors, \\\\(\\beta\\\\)-blockers, and statins yielded the same results) [13, 14, 16].\n- **Physiological Parameters and Experimental Protocol:**\n  - **Cardiovascular parameters:** Systolic blood pressure (SBP) and diastolic blood pressure (DBP) measured on the left arm using GE Dinamap Pro 100 BP Monitors [8, 17].\n  - **Protocol:** After 20 minutes of cuff acclimation while completing questionnaires, participants completed a 10-minute \"vanilla baseline\" (selecting preferred nature photographs from 10 pairs, one per minute; BP measured every 2 minutes, with baseline calculated as the mean of minutes 8 and 10) [8, 17, 18]. Participants then completed the pre-GR SAI, the 10-minute GR interview (recalling a time since the death when they felt alone and abandoned and wished the loved one had been there), immediate post-GR BP (or the 2-minute post reading if still speaking), the post-GR SAI, and a 10-minute quiet recovery period (eyes open, legs uncrossed, BP measured at minutes 2, 4, 6, 8, and 10) [8, 17-19].\n  - **Reactivity and recovery indices:** Raw change scores (post-GR minus baseline), residualized change scores (\\\\(\\Delta\\\\)SBP resid and \\\\(\\Delta\\\\)DBP resid from regressing post-GR onto baseline BP), and recovery differences (baseline vs. recovery BP at 2, 4, 6, 8, and 10 minutes post-GR) [18].\n- **Direction of Significant vs. Non-Significant Effects:**\n  - **Selective attrition (null):** Included (*n* = 59) and excluded participants did not differ significantly in gender (\\\\(\\chi^2\\\\) = 0.03, *p* = .864), age (*t*(71) = 1.18, *p* = .255), days since loss (*t*(71) = 0.25, *p* = .805), or grief severity (*t*(71) = −0.61, *p* = .546) [11].\n  - **Manipulation check (significant increase):** SAI scores increased significantly from baseline (M = 30.95) to post-GR (M = 40.00; *t*(58) = 6.53, *p* < .001, 95% CI = 6.34–11.80, *d* = 0.85) [20].\n  - **BP reactivity to GR (significant elevation):** Huynh-Feldt corrected repeated-measures ANOVAs showed significant within-subject effects for SBP (*F*(4.50, 238.32) = 37.63, *p* < .001, \\\\(\\eta^2_p\\\\) = 0.42) and DBP (*F*(4.46, 236.23) = 17.20, *p* < .001, \\\\(\\eta^2_p\\\\) = 0.25) [21]. SBP rose significantly from baseline (M [SE] = 124.32 [15.01] mm Hg) to immediately post-GR (M [SD] = 145.43 [25.17] mm Hg; mean increase +21.10 mm Hg, *p* < .001, 95% CI = 16.68–25.52) [21, 22]. DBP rose significantly from baseline (M [SD] = 69.05 [8.47] mm Hg) to immediately post-GR (M [SD] = 77.15 [10.67] mm Hg; mean increase +8.10 mm Hg, *p* < .001, 95% CI = 5.87–10.34) [21, 22].\n  - **Post-GR recovery vs. baseline and post-GR (significant):** Both SBP and DBP remained significantly elevated above baseline at minutes 2, 4, 6, 8, and 10 of recovery (*p* values < .001), while all recovery values were significantly lower than immediately post-GR (*p* values < .01) [21].\n  - **Grief severity predicting BP reactivity (significant for SBP; null for DBP):** In bootstrapped linear regressions (5000 iterations) adjusting for age, gender, antihypertensive medication, and days since death, baseline grief severity positively predicted \\\\(\\Delta\\\\)SBP resid (*B* = 0.447, SE = 0.215, *p* = .042, 95% CI = 0.024 to 0.871; Model \\\\(R^2\\\\) = 0.18), with age also significant (*B* = 0.277, SE = 0.123, *p* = .025, 95% CI = 0.040 to 0.525) and gender (*p* = .87), BP medication (*p* = .31), and days since death (*p* = .74) non-significant [13, 20, 23]. Grief severity did not significantly predict \\\\(\\Delta\\\\)DBP resid (*B* = 0.074, SE = 0.127, *p* = .55, 95% CI = −0.180 to 0.319; Model \\\\(R^2\\\\) = 0.12), nor did any covariate (age *p* = .17, gender *p* = .085, BP medication *p* = .36, days since death *p* = .63) [20, 23]. Raw change score analyses yielded the same pattern [20].\n  - **Post-hoc BP recovery by grief severity (null):** Repeated-measures ANCOVAs (adjusting for baseline BP, raw BP reactivity, time since death, gender, and antihypertensive medication) showed no significant within-subject effect of time on recovery for SBP (*F*(4, 176) = 1.345, *p* = .255, \\\\(\\eta^2_p\\\\) = 0.03) or DBP (*F*(4, 176) = 0.87, *p* = .47, \\\\(\\eta^2_p\\\\) = 0.02), and no significant time-by-grief severity interaction for SBP (*F*(4, 176) = 1.65, *p* = 1.63 [as printed in source], \\\\(\\eta^2_p\\\\) = 0.04) or DBP (*F*(4, 176) = 0.37, *p* = .810, \\\\(\\eta^2_p\\\\) = 0.01) [24, 25].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Bereavement, mortality, and cardiovascular morbidity:** Epidemiological studies and meta-analyses link bereavement to elevated all-cause mortality (Shor et al.) and increased cardiovascular risk and acute cardiovascular events, including acute myocardial infarction (Buckley et al., 2010; Carey et al.; Mostofsky et al.) [26-28]. Elevated BP and mental/physical morbidity are also documented in bereaved cohorts (Buckley et al., 2011; Prigerson et al., 1997) [26, 28].\n- **Emotional stressors and acute grief physiology:** Emotional stressors can trigger cardiovascular events (Schwartz et al.), and heightened BP reactivity to laboratory mental stress predicts poor subsequent cardiovascular risk status (Chida & Steptoe) [26, 28]. Acute grief emotions (sadness, anger, anxiety, yearning) induce neurological, hormonal, and sympathetic activation, as seen in autonomic findings in Takotsubo cardiomyopathy (Norcliffe-Kaufmann et al.) [26, 28].\n- **Emotion elicitation paradigms:** The GR protocol adapts Anger Recall, which recreates anger and alters left ventricular ejection fraction in coronary artery disease (Ironson et al.), and Separation Recall, which elicits attachment-related separation memories and psychophysiological responses (Ehrenthal et al.) [28, 29]. Prior preliminary GR research in 10 bereaved individuals documented elevations in BP, heart rate, and cortisol (Karl et al.) [28, 29].\n- **Hemodynamic specificity (SBP vs. DBP):** A 24-hour ambulatory BP study found elevated SBP—but not DBP—in bereaved versus nonbereaved individuals (Buckley et al., 2011) [28, 30]. SBP may be more sensitive to acute sympathetic activation than DBP because SBP depends more on stroke volume, whereas DBP depends more on peripheral resistance (Rüddel et al.) [30, 31].\n- **Context-dependent interpretation of SBP reactivity:** Greater BP reactivity to psychological stress predicts future hypertension in healthy populations (Matthews et al., CARDIA study) [31, 32]. Conversely, in heart failure patients, *lower* BP reactivity is associated with adverse cardiovascular events and mortality (Kupper et al.; Sherwood et al.), and in a standardized acute stressor study, *higher* SBP reactivity was associated with greater subjective well-being (Wright et al.) [31, 32]. The authors propose that unlike standardized laboratory stressors, bereavement involves a stressor that is constantly present and difficult to resolve, which may explain why higher grief severity corresponds with greater SBP reactivity [32].\n- **Cardiovascular recovery:** Delayed post-stress cardiovascular recovery predicts adverse cardiovascular outcomes and all-cause mortality (Panaite et al.), ambulatory BP (Trivedi et al.), emotional response styles such as hostility or angry rumination versus distraction (Fredrickson et al.; Gerin et al.), and hemostatic/inflammatory markers (Steptoe & Marmot) [28, 31, 33].\n- **Preventative interventions and cultural factors:** Antihypertensive/cardiovascular medications (e.g., metoprolol and low-dose aspirin) are under investigation for cardiovascular risk prevention in bereavement (Karl et al.; Tofler et al.) [28, 31, 34]. Cultural factors influence the experience and expression of grief (Stelzer et al., 2019; Wilson & O'Connor, 2022) [31, 35]. Diagnostic criteria for PGD require >1 year post-loss in DSM-5-TR and 6 months in ICD-11 (Prigerson et al., 2021) [28, 36, 37].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** The source distinguishes acute bereavement within the first year (prior to the >1-year DSM-5-TR threshold for PGD, though ICD-11 uses 6 months) from prolonged grief disorder (PGD) symptom severity, measured continuously via the PG-13 Scale assessing symptom frequency, duration, extent, and functional impairment [15, 36, 37]. Acute bereavement-related distress episodes are referred to as \"grief pangs\" [7, 26, 29].\n- **2. Associated or Derived Emotions:** Cited literature notes that acute grief emotions can encompass sadness, anger, anxiety, and yearning [26]. Empirically, the GR task significantly increased anxious distress (state anxiety on the SAI) [16, 20].\n- **3. Phenomenology & Subjective Pain:** Subjective experiences targeted in the study include feeling \"alone and abandoned\" and wishing the loved one had been there (GR prompt) [19, 29], feeling \"stunned, shocked, or dazed by your loss\" (PG-13 item) [15], and experiencing acute \"pangs of grief\" [7, 29].\n- **4. Phases / Temporal Progression:** Participants were assessed within the first year post-loss (average ~151.37 days in Figure 1) [10, 12]. Because PGD cannot be formally diagnosed until >1 year post-loss in DSM-5-TR (or 6 months in ICD-11), continuous symptom severity was analyzed [36, 37]. Days since death did not significantly predict BP reactivity [23]. Acutely, BP peaked immediately after GR and partially recovered over 2–10 minutes while remaining above baseline [21].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Focusing on memories of feeling alone and abandoned and wishing the deceased had been present (elicited by GR), with the authors noting that the daily-life frequency of such thoughts may contribute to cardiovascular risk [19, 38]. Cited literature also notes angry rumination versus distraction as determinants of BP recovery (Gerin et al.) [31, 33].\n- **10. Main Triggers:** Laboratory trigger: the 10-minute GR semistructured interview recalling a post-loss moment of feeling alone and abandoned [19, 29]. Real-world triggers: death of a close relative or friend \"like a relative\" [10] and daily-life thoughts of the deceased evoking abandonment [38], framed as a constantly present, difficult-to-resolve stressor [32].\n- **11. Possible Systemic Origins:** Cultural differences are cited as shaping the experience and expression of grief (Stelzer et al., 2019; Wilson & O'Connor, 2022) [31, 35], and attachment-related separation memories are noted as the basis of the predecessor Separation Recall paradigm (Ehrenthal et al.) [28, 29].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Cited literature states that acute grief emotions induce hormonal activation [26], and prior preliminary GR work (Karl et al.) observed cortisol elevation during GR in 10 bereaved individuals [28, 29]. No hormones or neurotransmitters were measured in the present study.\n- **14. Systemic Physiological Responses:** Empirically, GR produced significant increases in SBP (+21.10 mm Hg) and DBP (+8.10 mm Hg), with values remaining above baseline across 10 minutes of recovery; grief severity predicted larger SBP (but not DBP) reactivity [20-22]. Cited literature attributes greater SBP sensitivity to its dependence on stroke volume rather than peripheral resistance (Rüddel et al.) [30], notes prior GR-induced heart rate elevation (Karl et al.) [29], and documents elevated 24-hour ambulatory SBP in bereaved adults (Buckley et al., 2011) [30].\n- **15. Stress Axes Activation (HPA & SAM):** Cited literature links acute grief emotions to sympathetic and hormonal activation [26] (including prior GR cortisol elevation [29]), and the authors interpret the SBP reactivity finding as reflecting greater sensitivity of SBP to acute sympathetic activation [30]. Direct HPA/SAM markers were not assayed in this study.\n- **19. Protective & Regulation Strategies:** In the Discussion, the authors note that psychological interventions such as grief therapy warrant investigation as nonpharmacological approaches to address emotional antecedents of cardiovascular risk in bereavement, alongside ongoing trials of preventative antihypertensive/cardiovascular medications (e.g., metoprolol, low-dose aspirin) [28, 31, 34].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Investigated biomarkers: SBP and DBP reactivity and recovery [7, 39]. Cited literature links bereavement and stress-induced hemodynamic reactivity to elevated all-cause mortality, cardiovascular events, acute myocardial infarction, Takotsubo cardiomyopathy, and subsequent hypertension [26, 32].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Small and racially/ethnically homogeneous sample:** The final sample (*N* = 59, below the *n* > 67 target for detecting a medium effect with four covariates) and predominance of non-Hispanic White participants (only 5 Hispanic/Latino/a participants) limit generalizability, particularly given cultural variation in grief expression [10, 11, 13, 35].\n2. **Heterogeneous loss types:** Participants experienced diverse types of bereavement (spouse, parent, child, sibling, grandparent, or friend), and sample size precluded subgroup comparisons across specific loss types such as widowhood [10, 35].\n3. **Exclusion of nonbinary/missing gender data:** Nonbinary and missing gender categories were excluded from analyses due to statistical power constraints [14].\n4. **No BP measurement during the GR task:** BP was not recorded during the 10-minute interview to avoid distracting participants, making the immediate post-GR reading (or 2-minute post reading for participants still speaking) the earliest reactivity measure [17, 18].\n5. **Limited recovery characterization:** The paradigm did not assess key recovery parameters such as time to return to baseline [33].\n6. **Non-prospective design:** Because cardiovascular outcomes were not tracked prospectively, it remains unknown whether heightened SBP reactivity to GR predicts worse long-term cardiovascular risk (as in healthy cohorts) or better outcomes (as observed in some heart failure cohorts) [38].\n\n---\n\n### E. Items Not Covered in This Source\n- `0, 6, 7, 8, 9, 12, 16, 17, 18, 20` [15, 19, 26].",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Grief\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "a8b35991-3b15-4d5f-ae56-414009fd3287",
+  "sources_used": [
+    "17ce2960-4a28-4170-bf2c-bcbc3a9ae022"
+  ],
+  "citations": {
+    "1": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "2": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "3": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "4": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "5": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "6": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "7": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "8": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "9": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "10": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "11": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "12": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "13": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "14": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "15": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "16": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "17": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "18": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "19": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "20": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "21": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "22": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "23": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "24": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "25": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "26": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "27": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "28": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "29": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "30": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "31": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "32": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "33": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "34": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "35": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "36": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "37": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "38": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+    "39": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022"
+  },
+  "references": [
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 1,
+      "chunk_id": "72214cd6-afaf-4199-a63d-4c3a70eedf8b",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC10332648/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Psychosom Med . 2023 Jun 1;85(6):545–550. doi: 10.1097/PSY.0000000000001223 Search in PMC Search in PubMed View in NLM Catalog Add to search The Relationship of Prolonged Grief Disorder Symptoms With Hemodynamic Response to Grief Recall Among Bereaved Adults Roman Palitsky"
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 2,
+      "chunk_id": "2831fedb-42ee-433e-ac3c-a903c7d5c788",
+      "cited_text": "Roman Palitsky, PhD 1 From the Department of Psychiatry and Human Behavior and Spiritual Health (Palitsky), Warren Alpert Medical School of Brown University, Providence, Rhode Island; Department of Spiritual Health, Woodruff Health Sciences Center (Palitsky), Emory University, Atlanta, Georgia; and Department of Psychology (Wilson, Friedman, Ruiz, Sullivan, O'Connor), University of Arizona, Tucson, Arizona. Find articles by Roman Palitsky 1 , Da'Mere T Wilson Da'Mere T Wilson, MA 1 From the Department of Psychiatry and Human Behavior and Spiritual Health (Palitsky), Warren Alpert Medical School of Brown University, Providence, Rhode Island; Department of Spiritual Health, Woodruff Health Sciences Center (Palitsky), Emory University, Atlanta, Georgia; and Department of Psychology (Wilson, Friedman, Ruiz, Sullivan, O'Connor), University of Arizona, Tucson, Arizona."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 3,
+      "chunk_id": "484afaf6-7721-40e4-8659-9722f3812b6e",
+      "cited_text": "Find articles by Da'Mere T Wilson 1 , Sydney E Friedman Sydney E Friedman, BA 1 From the Department of Psychiatry and Human Behavior and Spiritual Health (Palitsky), Warren Alpert Medical School of Brown University, Providence, Rhode Island; Department of Spiritual Health, Woodruff Health Sciences Center (Palitsky), Emory University, Atlanta, Georgia; and Department of Psychology (Wilson, Friedman, Ruiz, Sullivan, O'Connor), University of Arizona, Tucson, Arizona. Find articles by Sydney E Friedman 1"
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 4,
+      "chunk_id": "014fe1b5-2a83-43d5-ab6e-6a51899c4c31",
+      "cited_text": ", John M Ruiz John M Ruiz, PhD 1 From the Department of Psychiatry and Human Behavior and Spiritual Health (Palitsky), Warren Alpert Medical School of Brown University, Providence, Rhode Island; Department of Spiritual Health, Woodruff Health Sciences Center (Palitsky), Emory University, Atlanta, Georgia; and Department of Psychology (Wilson, Friedman, Ruiz, Sullivan, O'Connor), University of Arizona, Tucson, Arizona. Find articles by John M Ruiz 1 , Daniel Sullivan Daniel Sullivan, PhD 1 From the Department of Psychiatry and Human Behavior and Spiritual Health (Palitsky), Warren Alpert Medical School of Brown University, Providence, Rhode Island; Department of Spiritual Health, Woodruff Health Sciences Center (Palitsky), Emory University, Atlanta, Georgia; and Department of Psychology (Wilson, Friedman, Ruiz, Sullivan, O'Connor), University of Arizona, Tucson, Arizona."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 5,
+      "chunk_id": "db8efc81-1a39-48e9-91f9-13e66f1f0f5c",
+      "cited_text": "Find articles by Daniel Sullivan 1 , Mary-Frances O'Connor Mary-Frances O'Connor, PhD 1 From the Department of Psychiatry and Human Behavior and Spiritual Health (Palitsky), Warren Alpert Medical School of Brown University, Providence, Rhode Island; Department of Spiritual Health, Woodruff Health Sciences Center (Palitsky), Emory University, Atlanta, Georgia; and Department of Psychology (Wilson, Friedman, Ruiz, Sullivan, O'Connor), University of Arizona, Tucson, Arizona. Find articles by Mary-Frances O'Connor 1"
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 6,
+      "chunk_id": "56eb7d59-2017-4a1a-922d-1610cdea0211",
+      "cited_text": "PMC Copyright notice PMCID: PMC10332648 PMID: 37260255 ABSTRACT Objective Bereavement is among the most impactful psychosocial stressors for cardiovascular health, and hypertensive episodes accompanying bereavement-related distress are one putative mechanism for this effect. The present study examined hemodynamic responses to the Grief Recall (GR), a promising method for studying the effects of acute grief on cardiovascular function, and the relationship of grief severity to blood pressure (BP) response."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 7,
+      "chunk_id": "336d2021-0da1-49bd-8935-0869828e2eb0",
+      "cited_text": "Methods N = 59 participants within 1 year of the loss of a close loved one completed the GR, a semistructured interview protocol for eliciting bereavement-related distress (a “grief pang”) and cardiovascular response. Systolic (SBP) and diastolic BP (DBP) were measured at two time points: a) an attention-control baseline and (2) after a 10-minute GR interview. Baseline versus post-GR SBP and DBP differences (i.e., BP response) were measured. Grief severity was examined as a predictor of SBP and DBP response, as well as BP recovery"
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 8,
+      "chunk_id": "52e0cc30-e107-49ee-a728-cbf99bae4deb",
+      "cited_text": "Procedures Participants were initially screened for participation in the study over the telephone. Those who met the inclusion criteria completed a laboratory-based study consisting of two sessions spaced 14 to 21 days apart, in which participants were in one room and experimenters were in another room, observable by cameras. During the first session, participants provided informed consent for the study and completed survey questionnaires. In the second session, participants completed the GR and cardiovascular assessment as follows: at the start of this visit, a BP cuff was placed on the left arm. Then, participants completed questionnaires for approximately 20 minutes, allowing acclimation to the cuff. Participants then completed a 10-minute vanilla baseline assessment ( 16 ). During the vanilla baseline, participants were presented with 10 pairs of nature photographs on a computer screen, one pair for every minute of the baseline, and asked to select the photograph that they preferred in each pair. This task was intended to ensure that participants were alert, oriented, and exposed to consistent stimuli, without provoking strong emotional responses. After the end of the vanilla baseline, they completed the State Anxiety Inventory (SAI) ( 17 ), followed by the 10-minute GR task, followed by the SAI once more, followed by a 10-minute recovery period. BP was collected at 2-minute intervals during the vanilla baseline and after the GR (see BP Measurement for details). After the recovery period, participants completed a final set of questionnaires, followed by a debriefing. Participants were compensated for participating in the study, and all were offered local resources for bereavement support in the community, with an offer of follow-up discussion available for those who experienced any concerns. All procedures were approved by the University of Arizona institutional review board."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 9,
+      "chunk_id": "bd4398f3-3089-412e-a371-a7bec66a598f",
+      "cited_text": "Analyses Analyses were conducted in SPSS 27 (IBM). To examine BP response to the GR, repeated-measures analyses of variance compared BP scores at baseline and at 0, 2, 4, 6, 8, and 10 minutes post-GR. As a manipulation check, scores on the SAI were also compared using paired t tests. To assess for selective attrition, participants whose data were not available for analyses were compared with those included in the study on age, days since loss, and grief severity via independent-samples t tests, and compared on gender via a χ 2 test."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 10,
+      "chunk_id": "90f28b53-32ba-4b5f-80c6-da97d6cdc7c5",
+      "cited_text": "METHODS Participants Seventy-eight community participants were recruited for this study, between July 2018 and November 2019. Inclusion criteria were as follows: 18+ years old, recent bereavement (<1 year) of a close relative (spouse, sibling, parent, grandparent, child, or friend who was “like a relative”), and sufficient English fluency to provide informed consent for the study. Participants were recruited through advertisement in a local newspaper, direct contact with those who posted an obituary, outreach to community organizations, paper fliers, and a laboratory repository of recently bereaved persons, according to procedures established in this laboratory ( 15 ). Exclusion criteria were medical conditions that could interfere with the assessment of stress-related heart function, and either mental health or situational factors that would interfere with completion of the study. This sample was dictated by constraints on the study timeline but was deemed adequate ( n > 67) to detect a medium effect ( r p > 0.33) in linear regression with four covariates."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 11,
+      "chunk_id": "efcd16f4-250a-4f2d-89cf-64078056c9ac",
+      "cited_text": "RESULTS Seventy-eight participants were recruited for this study. Seventy-five participants consented to participate in the study. After enrollment, one participant withdrew and one participant was excluded after enrollment because he or she reported a loss type that did not meet the study criteria. Among the remaining participants, 73 participated in session 1 of the study and 64 returned for session 2, which included the GR interview. Among session 2 participants, two found the BP cuff to be painful and completed GR without it, 2 deviated from the GR procedure (e.g., taking a telephone call in the middle), and for one participant, the BP measurement device reported an error and did not provide data. Ultimately, complete BP data from 59 participants were available for the present analyses. Comparison between participants whose data were versus were not available for analyses did not reveal differences in gender ( χ 2 = 0.03, p = .864), age ( t (71) = 1.18, p = .255), days since loss ( t (71) = 0.25, p = .805), or grief severity ( t (71) = −0.61, p = .546). See Supplemental Digital Content 2, http://links.lww.com/PSYMED/A943 , for participant demographics."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 12,
+      "chunk_id": "2fbe017e-778c-4d72-91e5-a3d757f50dfe",
+      "cited_text": "FIGURE 1. Open in a new tab Association of grief severity with change in BP after Grief Recall. This figure represents predicted values of change in raw SBP and DBP from pre- to post-GR across observed grief severity scores. Grief severity = Prolonged Grief-13 sum scores; observed values are represented on the x axis. For ∆SBP and ∆DBP, positive values indicate an increase in blood pressure. Reference group for this figure include male participants who are not taking antihypertensive medication at observed sample averages of days since death (151.37) and age (65.80). BP = blood pressure; GR = Grief Recall task. ∆SBP = pre-post GR raw change in systolic blood pressure. ∆DBP = pre-post GR change in diastolic blood pressure."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 13,
+      "chunk_id": "77df9ddd-5842-47a9-8a93-623b9ef66f17",
+      "cited_text": "To examine the associations between grief severity and pre-post GR BP change, the associations between grief severity and change in SBP and DBP were examined in separate linear regression analyses with percentile bootstrapping (5000 iterations), using residualized change scores (∆SBP resid and ∆DBP resid ) to adjust for baseline BP values (analyses with raw change scores were also conducted and are available in Supplemental Digital Content 2, http://links.lww.com/PSYMED/A943 ). Both analyses adjusted for age, gender, time since death, and antihypertensive medication use as covariates. Because the sample only included five Hispanic/Latino/a participants (all others identified as non-Hispanic White), race/ethnicity was not included as a covariate."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 14,
+      "chunk_id": "6f641664-efd6-4cb3-9d29-acabd195e3d9",
+      "cited_text": "Measures Participants reported their age, gender, and ethnicity (Asian American, African American, Latino/Hispanic, Native American, White [non-Hispanic], or other [free response]). Gender categories included male, female, nonbinary, and a free response option. Supplemental Digital Content 2, http://links.lww.com/PSYMED/A943 , includes the description of the sample for all gender categories, but the nonbinary and missing data were excluded for analyses, for statistical power considerations. Participants reported the deceased's relationship to the participant (e.g., parent, spouse, child, friend who was “like family”), and the date of the death. Time since the death was calculated as the number of days between the death of the loved one and the date of the first study visit."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 15,
+      "chunk_id": "d9c862db-6a0d-420c-bbc8-062e188474f8",
+      "cited_text": "Grief severity was assessed with the Prolonged Grief-13 Scale ( 18 ). This scale is composed of 13 items that assess the frequency, duration, and extent of symptoms associated with prolonged grief, as well as impairment due to these symptoms. The present study summed the 11 Likert-type responses, with higher scores indicating greater grief severity (1 = not at all to 5 = several times a day, or 1 = not at all to 5 = overwhelmingly), Cronbach α = .89. The remaining two items are dichotomous yes/no questions assessing impairment (reduction in functioning) and frequency (at least daily), and are not used when obtaining a continuous score. A sample item from this scale is as follows: “In the past month, how often have you felt stunned, shocked, or dazed by your loss?”"
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 16,
+      "chunk_id": "29ea534b-2049-4021-8ee7-044c9b290d23",
+      "cited_text": "The SAI was used as a manipulation-check affect measure. This 20-item scale consists of the state portion of the State-Trait Anxiety Inventory and was used as an index of anxious distress. It was given to participants before and after the GR (pre-GR, α = .68; post-GR, α = .55). Use of medications with antihypertensive effects was assessed by asking participants to indicate (yes/no) whether they take medication: a) “for a heart condition”; b) “for BP, or blood thinners (anticoagulants)”; and c) “to regulate anxiety.” If they responded affirmatively, they were asked what medications they take for each purpose (e.g., “what is the medication you are taking for a heart condition?”). These medications were examined for antihypertensive effects. Antihypertensive medication use was coded dichotomously, with use coded as “1” and nonuse coded as “0.” (Medication use was also computed additively as an alternative, with different classes (angiotensin-converting-enzyme inhibitors, β-blockers, and statins) each obtaining a score of 1. These were then summed to create a total score to account for additive effects. However, dichotomous values were used in analyses because alternate analyses with sum scores for medication instead of a dichotomous covariate did not meaningfully change the reported results."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 17,
+      "chunk_id": "112fc98b-2e85-4838-9605-3b9cba75a1ed",
+      "cited_text": "BP Measurement BP was assessed with GE Dinamap Pro 100 BP Monitors, which provided measures of SBP and DBP used in these analyses. After acclimating to the BP cuff for 20 minutes while answering study questionnaires, participants completed a 10-minute vanilla baseline ( 16 ) during which BP was measured every 2 minutes. Once the vanilla baseline ended, they completed the SAI, followed directly by the 10-minute GR task. BP was not measured during GR to not distract participants. BP was measured again directly after the end of GR, whereas participants completed the SAI a second time. For 10 minutes after the end of GR, BP was measured once every 2 minutes. During this time, participants were asked to sit still with their eyes open and legs not crossed."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 18,
+      "chunk_id": "b538fcb9-a070-4dfe-9102-24cbfad6f3e6",
+      "cited_text": "Baseline values for SBP and DPB were calculated by averaging the final two baseline measurements (taken at minutes 8 and 10 for all participants except for two, for whom, because of error readings in the BP monitor, the last two baseline readings that were available for each of these two participants were used, which included BP measurements taken before minute 8 of the baseline) per field recommendations ( 19 , 20 ). The BP measure taken directly after GR was used in the calculation of change scores between baseline versus post-GR BP. This was the first available task-dependent BP measure, because BP was not assessed during GR to avoid distracting participants. As this was the most proximate measure to the task, this was the only measure used to calculate post-GR BP reactivity. Some participants continued speaking in response to the GR task after the end of 10 minutes. For these participants, the first BP reading after they finished speaking was used as the first post-GR BP measure (i.e., the reading 2 minutes after the end of GR instead of directly at the end of GR). Raw change scores were computed by subtracting baseline values from post-GR values; residualized change scores were taken by regressing post-GR BP measures onto baseline BP measures and saving the unstandardized residuals. BP recovery was operationalized as the difference between baseline and recovery measures of BP at 2, 4, 6, 8, and 10 minutes post-GR."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 19,
+      "chunk_id": "2d93bb50-db38-426f-97df-3cba20d80bdf",
+      "cited_text": "GR Procedure The GR procedure is a one-on-one interview in which the interviewer asks the bereaved person to recall a time since the loss when he or she felt “alone and abandoned, and wished that your loved one had been there for you” (see Supplemental Digital Content 1, http://links.lww.com/PSYMED/A942 for GR script). Once the participants think of a relevant time, they are asked to describe that event, with a standardized set of semistructured interview questions intended to maintain the participants' focus on the specific moment that they named (e.g., “While you were going through that painful situation, do you remember what you were focused on?”). The GR interview lasts 10 minutes; after the GR interview, the participants were asked to sit quietly with their eyes open and their legs not crossed (to reduce influence on recovery BP measures), with as little movement as was comfortable, for the recovery period that followed. Interviewers (R.P. & D.T.W.) were clinical psychology graduate students supervised by a licensed clinical psychologist."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 20,
+      "chunk_id": "7597e560-6973-45e0-b3bc-6a67d2b244d1",
+      "cited_text": "Paired t tests also revealed increases in SAI scores from baseline (M = 30.95) to post-GR (M = 40.00, t (58) = 6.53, p < .001, 95% CI = 6.34–11.80, d = 0.85), indicating that the GR task contributed to an increase in anxious distress. Regression analyses revealed significant associations between baseline grief severity and ∆SBP resid ( B = 0.447, SE = 0.215, p = .042, 95% CI = 0.024 to 0.871). No significant association was observed between grief severity and ∆DBP resid ( B = 0.074, SE = 0.127, p = .55, 95% CI = −0.180 to 0.319; Table 1 ), lending support for H2 for SBP but not DBP. Analyses with raw (nonresidualized) change scores revealed the same pattern of results, available in Supplemental Digital Content 2, http://links.lww.com/PSYMED/A943 . Figure 1 represents results of regression analyses using raw change scores for ease of interpretation."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 21,
+      "chunk_id": "fd052a46-b862-4b71-b494-b04df8328614",
+      "cited_text": "To examine differences between BP measurements at baseline, immediately after GR, and at minutes 2, 4, 6, 8, and 10 of recovery, repeated-measures analyses of variance were used. Mauchly tests of sphericity were significant for SBP and DBP ( p values < .001), and Huynh-Feldt corrections were applied. Within-subject tests were significant for SBP ( F (4.50,238.32) = 37.63, p < .001, η 2 p = 0.42) and DBP ( F (4.46,236.23) = 17.20, p < .001, η 2 p = 0.25). Lending support for H1, significant increases were observed in SBP from baseline (mean [standard error], or M [SE] = 124.32 [15.01] mm Hg) to immediately post-GR (mean [standard deviation], M [SD] = 145.43 [25.17], p < .001, 95% confidence [CI] = 16.68–25.52). DBP also increased from baseline (M [SD] = 69.05 [8.47]) to immediately post-GR (M [SD] = 77.15 [10.67], p < .001, 95% CI = 5.87–10.34). This corresponded with a mean increases in SBP of 21.10 mm Hg and DBP of 8.10 mm Hg. Pairwise comparisons also revealed that compared with baseline, elevated SBP and DBP were sustained at minutes 2, 4, 6, 8, and 10 of recovery ( p values < .001). Nevertheless recovery did take place, such that all SBP and DBP recovery values were lower than the measure taken immediately after GR ( p values < .01; see Supplemental Digital Content 2, http://links.lww.com/PSYMED/A943 for details)."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 22,
+      "chunk_id": "20daef47-1f0a-4a01-80d5-a7aa02b5bee3",
+      "cited_text": "Results SBP and DBP increased significantly after GR (SBP, +21.10 mm Hg; DBP, +8.10 mm Hg). Adjusting for variables relevant to cardiovascular function and bereavement (antihypertensive medication use, days since death, gender, age), grief severity predicted the magnitude of increase after GR in SBP but not DBP. No relationship of grief severity and recovery was observed. Conclusions The observed association between hemodynamic response and grief severity suggests a mechanistic contribution from hemodynamic effects of acute grief episodes to the cardiovascular impact of grief. This is the first study to show that increased symptoms of prolonged grief disorder are associated with an elevated SBP response. The GR may have further utility for research examining physiological responses to bereavement-related emotions."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 23,
+      "chunk_id": "549dba07-8693-4a68-ad4a-8527d8027565",
+      "cited_text": "TABLE 1. Regression Analyses for Predictors of ∆SBP resid and ∆DBP resid | Variable Name | B | SE | p | 95% CI || Model R 2 | <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "^^",
+            "^^",
+            "^^",
+            "^^",
+            "LL",
+            "UL",
+            "^^"
+          ],
+          [
+            "Predictors of ∆SBP",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.18"
+          ],
+          [
+            "Grief severity",
+            "0.447",
+            "0.215",
+            "0.042",
+            "0.024",
+            "0.871",
+            ""
+          ],
+          [
+            "Age",
+            "0.277",
+            "0.123",
+            "0.025",
+            "0.040",
+            "0.525",
+            ""
+          ],
+          [
+            "Gender",
+            "0.863",
+            "4.904",
+            "0.87",
+            "−9.050",
+            "9.901",
+            ""
+          ],
+          [
+            "BP medication",
+            "5.095",
+            "4.963",
+            "0.31",
+            "−5.230",
+            "14.431",
+            ""
+          ],
+          [
+            "Days since death",
+            "0.008",
+            "0.025",
+            "0.74",
+            "−0.044",
+            "0.057",
+            ""
+          ],
+          [
+            "Predictors of ∆DBP",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "0.12"
+          ],
+          [
+            "Grief severity",
+            "0.074",
+            "0.127",
+            "0.55",
+            "−0.180",
+            "0.319",
+            ""
+          ],
+          [
+            "Age",
+            "0.083",
+            "0.061",
+            "0.17",
+            "−0.042",
+            "0.196",
+            ""
+          ],
+          [
+            "Gender",
+            "4.436",
+            "2.524",
+            "0.085",
+            "−0.400",
+            "9.532",
+            ""
+          ],
+          [
+            "BP medication",
+            "2.537",
+            "2.744",
+            "0.36",
+            "−3.065",
+            "7.716",
+            ""
+          ],
+          [
+            "Days since death",
+            "0.006",
+            "0.013",
+            "0.63",
+            "−0.022",
+            "0.030",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 24,
+      "chunk_id": "b09dab1c-d0e3-4b4a-a101-d8637104c7b5",
+      "cited_text": "Post-hoc exploratory analyses evaluated BP recovery after GR, as well as its association with grief severity, using repeated-measures analyses of covariance for SBP and DBP values at minutes 2, 4, 6, 8, and 10 of the recovery period. Because task-related increase in BP is often an independent predictor of recovery, consistent with common practices in the BP recovery measurement ( 21 , 22 ), analyses adjusted for baseline BP and raw BP reactivity, in addition to the covariates used in primary reactivity analyses. Grief severity was included as a covariate to evaluate its effect on recovery over time. Study data are available from corresponding author on request."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 25,
+      "chunk_id": "557203a6-f7d2-4b40-b707-79f927ad9449",
+      "cited_text": "Recovery Post-hoc repeated-measures analyses of covariance were used to examine the association of grief severity with BP recovery at minutes 2, 4, 6, 8, and 10, with baseline and reactivity BP, time since death, gender, antihypertensive medication, and grief severity included as covariates. Mauchly test revealed that sphericity had been violated for SBP and DBP ( p values < .05) and Huynh-Feldt corrections were applied. No significant within-subject effects of time on recovery of SBP ( F (4,176) = 1.345, p = .255, η 2 p = 0.03) or DBP were observed ( F (4,176) = 0.87, p = .47, η 2 p = 0.02), suggesting that time was not a significant predictor of recovery values when adjusting for other covariates. No effect of time by grief severity was observed for SBP ( F (4,176) = 1.65, p = 1.63, = 0.04) or DBP ( F (4,176) = 0.37, p = .810, η 2 p = 0.01), failing to provide evidence that grief severity was not associated with recovery over time."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 26,
+      "chunk_id": "5c2cf0ab-e12a-41bd-bb5d-2888fd2be118",
+      "cited_text": "Key words/Abbreviations: bereavement, grief, blood pressure, prolonged grief disorder, BP = blood pressure, DBP = diastolic blood pressure, GR = Grief Recall, SAI = State Anxiety Inventory, SBP = systolic blood pressure INTRODUCTION Epidemiological research and meta-analyses have repeatedly shown that the psychophysiological toll of bereavement includes elevated risk of all-cause mortality ( 1 ), including an increase in cardiovascular risk ( 2 , 3 ). In addition to higher rates of cardiovascular events among bereaved individuals ( 4 ), biomarkers of cardiovascular risk such as elevated blood pressure (BP) are documented ( 5 , 6 ). What mechanisms might account for the link between bereavement and the cardiovascular risk of the surviving loved one? Bereavement-related emotions have been identified as a likely contributing factor ( 7 ). Elevated BP in response to emotional stressors has been well documented ( 8 ). Acute grief emotions, which can comprise sadness, anger, anxiety, and yearning, have been shown to induce neurological, hormonal, and sympathetic activation ( 9 ), as well as elevated BP. Hemodynamic response to acute grief emotions, or “grief pangs,” may be an important contributor to the cardiac risk profile of bereaved persons."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 27,
+      "chunk_id": "7a65eaaa-df5c-4e41-8f6a-120a5a5b5118",
+      "cited_text": "Supplemental Digital Content ORCID IDs: 0000-0002-0415-6411 (R.P.); 0000-0001-5961-6350 (M.-F.O.). Article Editor: Julian F. Thayer Contributor Information Da'Mere T. Wilson, Email: damerewilson@email.arizona.edu. Sydney E. Friedman, Email: sefriedman@email.arizona.edu. John M. Ruiz, Email: johnruiz@arizona.edu. Daniel Sullivan, Email: swolf22@arizona.edu. Mary-Frances O'Connor, Email: mfoconnor@arizona.edu. REFERENCES Shor E, Roelfs DJ, Curreli M, Clemow L, Burg MM, Schwartz JE. Widowhood and mortality: a meta-analysis and meta-regression. Demography 2012;49:575–606. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 28,
+      "chunk_id": "9ff6e3d1-cc5f-4e26-9f2b-8376f82162fa",
+      "cited_text": "Buckley T, McKinley S, Tofler G, Bartrop R. Cardiovascular risk in early bereavement: a literature review and proposed mechanisms. Int J Nurs Stud 2010;47:229–38. [ DOI ] [ PubMed ] [ Google Scholar ] Carey IM, Shah SM, DeWilde S, Harris T, Victor CR, Cook DG. Increased risk of acute cardiovascular events after partner bereavement: a matched cohort study. JAMA Intern Med 2014;174:598–605. [ DOI ] [ PubMed ] [ Google Scholar ] Mostofsky E, Maclure M, Sherwood JB, Tofler GH, Muller JE, Mittleman MA. Risk of acute myocardial infarction after the death of a significant person in one's life: the Determinants of Myocardial Infarction Onset Study. Circulation 2012;125:491–6. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Buckley T Mihailidou AS Bartrop R McKinley S Ward C Morel-Kopp MC, et al. Haemodynamic changes during early bereavement: potential contribution to increased cardiovascular risk. Heart Lung Circ 2011;20:91–8. [ DOI ] [ PubMed ] [ Google Scholar ] Prigerson HG Bierhals AJ Kasl SV Reynolds CF 3rd Shear MK Day N, et al. Traumatic grief as a risk factor for mental and physical morbidity. Am J Psychiatry 1997;154:616–23. [ DOI ] [ PubMed ] [ Google Scholar ] Schwartz BG French WJ Mayeda GS Burstein S Economides C Bhandari AK, et al. Emotional stressors trigger cardiovascular events. Int J Clin Pract 2012;66:631–9. [ DOI ] [ PubMed ] [ Google Scholar ] Chida Y, Steptoe A. Greater cardiovascular responses to laboratory mental stress are associated with poor subsequent cardiovascular risk status: a meta-analysis of prospective evidence. Hypertension 2010;55:1026–32. [ DOI ] [ PubMed ] [ Google Scholar ] Norcliffe-Kaufmann L, Kaufmann H, Martinez J, Katz SD, Tully L, Reynolds HR. Autonomic findings in Takotsubo cardiomyopathy. Am J Cardiol 2016;117:206–13. [ DOI ] [ PubMed ] [ Google Scholar ] Prigerson HG, Kakarala S, Gang J, Maciejewski PK. History and status of prolonged grief disorder as a psychiatric diagnosis. Annu Rev Clin Psychol 2021;17:109–26. [ DOI ] [ PubMed ] [ Google Scholar ] Panaite V, Salomon K, Jin A, Rottenberg J. Cardiovascular recovery from psychological and physiological challenge and risk for adverse cardiovascular outcomes and all-cause mortality. Psychosom Med 2015;77:215–26. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Ironson G Taylor CB Boltwood M Bartzokis T Dennis C Chesney M, et al. Effects of anger on left ventricular ejection fraction in coronary artery disease. Am J Cardiol 1992;70:281–5. [ DOI ] [ PubMed ] [ Google Scholar ] Ehrenthal JC, Friederich HC, Schauenburg H. Separation recall: psychophysiological response-patterns in an attachment-related short-term stressor. Stress Health 2011;27:251–5. [ Google Scholar ] Karl S, Fallon M, Palitsky R, Martinez JA, Gündel H, O'Connor MF. Low-dose aspirin for prevention of cardiovascular risk in bereavement: results from a feasibility study. Psychother Psychosom 2018;87:112–3. [ DOI ] [ PubMed ] [ Google Scholar ] Stelzer EM, Knowles LM, Wilson DT, O'Connor MF. Recruitment and retention in clinical and experimental bereavement research: lessons learned from creating a research registry. Death Stud 2020;44:771–7. [ DOI ] [ PubMed ] [ Google Scholar ] Jennings JR, Kamarck T, Stewart C, Eddy M, Johnson P. Alternate cardiovascular baseline assessment techniques: vanilla or resting baseline. Psychophysiology 1992;29:742–50. [ DOI ] [ PubMed ] [ Google Scholar ] Spielberger CD, Gorsuch RL, Lushene R, Vagg PR, Jacobs GA. Manual for the State-Trait Anxiety Inventory. Palo Alto, CA: Consulting Psychologists Press. 1983. [ Google Scholar ] Prigerson HG Horowitz MJ Jacobs SC Parkes CM Aslan M Goodkin K, et al. Prolonged grief disorder: psychometric validation of criteria proposed for DSM-V and ICD-11. PLoS Med 2009;6:e1000121. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Shapiro D Jamner LD Lane JD Light KC Myrtek M Sawada Y, et al. Blood pressure publication guidelines. Psychophysiology 1996;33:1–12. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 29,
+      "chunk_id": "4c6ea35d-6ff7-4671-bb66-f704b274728e",
+      "cited_text": "The GR is an adaptation of the Anger Recall and Separation Recall emotion elicitation paradigms for grief elicitation in bereavement. The Anger Recall is a widely used and effective way to recreate a moment of anger through a laboratory interview ( 12 ). Separation Recall, a further innovation on this paradigm, elicits emotion related to a participant's attachment-related memories of separation ( 13 ). The GR protocol is similar in structure to the Anger Recall and Separation Recall, but focuses on bereavement-related emotion and is designed to stimulate “pangs of grief.” Participants are asked to recall a time since the death of their loved one when they felt alone or abandoned. A standard set of follow-up questions further elicit grief-related feelings and memories (see Supplementary Document I, http://links.lww.com/PSYMED/A942 for GR script). Previous research using the GR found preliminary evidence that the paradigm elicited an elevation in BP, heart rate, and cortisol in a sample of 10 bereaved individuals ( 14 ). The current study examined the association between grief severity and BP response to the GR."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 30,
+      "chunk_id": "d2f0e295-4e76-4d55-a31b-6ff17179ecd4",
+      "cited_text": "Previous work has shown an association between bereavement (without assessing grief severity) and elevated SBP as assessed by 24-hour ambulatory BP monitoring ( 5 ). The ambulatory monitoring study did not observe bereaved/nonbereaved differences in DBP, and although the present study observed post-GR differences in SBP and DBP, it also did not observe an association between grief severity and DBP. SBP response may be more sensitive to emotions that elicit acute sympathetic activation than DBP response, possibly because of greater dependence of SBP on stroke volume, and of DBP on peripheral resistance ( 23 )."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 31,
+      "chunk_id": "658ca0be-ab03-49ce-8430-aceeb440161d",
+      "cited_text": "TRUE Consortium . Recommended standards for assessing blood pressure in human research where blood pressure or hypertension is a major focus. Kidney Int Rep 2017;2:733–8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Linden W, Earle TL, Gerin W, Christenfeld N. Physiological stress reactivity and recovery: conceptual siblings separated at birth? J Psychosom Res 1997;42:117–35. [ DOI ] [ PubMed ] [ Google Scholar ] Trivedi R, Sherwood A, Strauman TJ, Blumenthal JA. Laboratory-based blood pressure recovery is a predictor of ambulatory blood pressure. Biol Psychol 2008;77:317–23. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Rüddel H, Langewitz W, Schächinger H, Schmieder R, Schulte W. Hemodynamic response patterns to mental stress: diagnostic and therapeutic implications. Am Heart J 1988;116(2 Pt 2):617–27. [ DOI ] [ PubMed ] [ Google Scholar ] Matthews KA Katholi CR McCreath H Whooley MA Williams DR Zhu S, et al. Blood pressure reactivity to psychological stress predicts hypertension in the CARDIA study. Circulation 2004;110:74–8. [ DOI ] [ PubMed ] [ Google Scholar ] Kupper N, Denollet J, Widdershoven J, Kop WJ. Cardiovascular reactivity to mental stress and mortality in patients with heart failure. JACC Heart Fail 2015;3:373–82. [ DOI ] [ PubMed ] [ Google Scholar ] Sherwood A Hill LK Blumenthal JA Adams KF Jr. Paine NJ Koch GG, et al. Blood pressure reactivity to psychological stress is associated with clinical outcomes in patients with heart failure. Am Heart J 2017;191:82–90. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wright BJ, O'Brien S, Hazi A, Kent S. Increased systolic blood pressure reactivity to acute stress is related with better self-reported health. Sci Rep 2014;4:6882. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Fredrickson BL, Maynard KE, Helms MJ, Haney TL, Siegler IC, Barefoot JC. Hostility predicts magnitude and duration of blood pressure response to anger. J Behav Med 2000;23:229–43. [ DOI ] [ PubMed ] [ Google Scholar ] Gerin W, Davidson KW, Christenfeld NJ, Goyal T, Schwartz JE. The role of angry rumination and distraction in blood pressure recovery from emotional arousal. Psychosom Med 2006;68:64–72. [ DOI ] [ PubMed ] [ Google Scholar ] Steptoe A, Marmot M. Psychosocial, hemostatic, and inflammatory correlates of delayed poststress blood pressure recovery. Psychosom Med 2006;68:531–7. [ DOI ] [ PubMed ] [ Google Scholar ] Tofler GH Morel-Kopp MC Spinaze M Dent J Ward C McKinley S, et al. The effect of metoprolol and aspirin on cardiovascular risk in bereavement: a randomized controlled trial. Am Heart J 2020;220:264–72. [ DOI ] [ PubMed ] [ Google Scholar ] Stelzer EM, Zhou N, Maercker A, O'Connor MF, Killikelly C. Prolonged grief disorder and the cultural crisis. Front Psychol 2019;10:2982. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wilson DT, O'Connor MF. From grief to grievance: combined axes of personal and collective grief among Black Americans. Front Psychiatry 2022;13:850994. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 32,
+      "chunk_id": "7f93d585-5a70-4b4a-8a5d-4f443686d044",
+      "cited_text": "Prior literature examining SBP response to psychological stressors suggests, on one hand, that magnitude of response may predict subsequent problems such as hypertension ( 24 ), but on the other hand, a case may be made that a robust SBP response can be adaptive. In patients with heart failure, lower BP reactivity was associated with a greater risk of adverse CVD events and mortality ( 25 , 26 ). Wright et al. ( 27 ) found that increased systolic reactivity in response to an acute stressor was associated with greater subjective well-being. Our findings suggest the opposite in the case of bereavement, with grief severity associated with greater SBP response. The nature of the context and stress of bereavement are likely relevant for understanding the pattern of SBP response. Namely, Kupper et al. ( 25 ), Sherwood et al. ( 26 ), and Wright et al. ( 27 ) used standardized stressors, to which a robust response may indicate health and flexibility. In bereavement, the difference in the nature of the stressor (i.e., loss is constantly present and difficult to resolve) may explain the association of greater physiological response with greater grief severity."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 33,
+      "chunk_id": "dcdb1727-1b82-42a8-bdbd-dadbe4c8c825",
+      "cited_text": "In addition to reactivity, it may be important to investigate BP recovery after GR further ( 11 ). Our study observed that SBP and DBP recovery occurred (i.e., SBP and DBP values taken at 2 or more minutes after GR were diminished, compared with values immediately after GR), but that recovery over time was not associated with grief severity. However, this study was not able to examine features of recovery that may be important in bereavement, such as time to recovery from baseline. Because duration of heightened BP may be associated with the a) ambulatory BP ( 22 ), b) style of emotional response ( 28 , 29 ), and c) psychological and health outcomes ( 11 , 30 ), BP recovery after GR would benefit from further study in paradigms further tailored for evaluating this outcome."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 34,
+      "chunk_id": "671fc66a-88ec-4698-8d19-8356df691446",
+      "cited_text": "Antihypertensive medications are currently being explored as preventative interventions for cardiovascular risk in bereavement ( 14 , 31 ). Our results suggest that cardiovascular response in bereavement is varied and that variability in BP response to acute emotional stressors may be assessed by means of the GR. Such procedures may be used to better understand which patients might most benefit from preventative pharmacological interventions. Furthermore, because grief severity is implicated in the magnitude of SBP response, potential psychological treatments such as grief therapy should be investigated as ways to address the emotional antecedents of cardiovascular risk in bereavement by nonpharmacological means."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 35,
+      "chunk_id": "886ef03a-3ca0-48a6-acf5-f3c2b92e7813",
+      "cited_text": "Several limitations constrain the interpretation of this study. The racial and ethnic makeup, as well as the size, of the sample limit the generalization of these findings. Research suggests that cultural differences correspond with variation in the experience and expression of grief ( 32 , 33 ); cultural differences in response to the GR should be investigated in subsequent research. In addition, this study recruited participants who experienced the loss of a close loved one, constituting different types of loss. Subsequent research focusing on specific types of loss (e.g., widowhood) or recruiting a large enough sample to enable comparisons across loss types would be valuable for understanding unique effects of the GR for different loss types."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 36,
+      "chunk_id": "86f36261-8173-41e9-b39e-9a19dc949dcc",
+      "cited_text": "Nevertheless, grief researchers have not yet produced compelling evidence for a relationship between a continuous measure of grief severity (as opposed to the categorical variable of bereavement or a duration-based indicator like days since death) and cardiac risk mechanisms in bereavement. The inclusion of prolonged grief disorder in the International Classification of Diseases, Eleventh Revision ( ICD-11 ) and Diagnostic and Statistical Manual of Mental Disorders (Fifth Edition, Text Revision) ( DSM-5-TR ) ( 10 ) has been accompanied by reliable and valid measures of symptoms of grief severity"
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 37,
+      "chunk_id": "0a371f5f-6028-4bad-beb8-840fc8bfa3c0",
+      "cited_text": "Supplementary Material psymed-85-545-s001.docx (87.2KB,docx) Open in a new tab psymed-85-545-s002.docx (22.2KB,docx) Open in a new tab psymed-85-545-s003.docx (44KB,docx) Open in a new tab Acknowledgments Source of Funding and Conflicts of Interest: This work was supported by the Association for Assessment and Research in Counseling and the Society for the Scientific Study of Religion. The authors declare no conflicts of interest. i Prolonged grief disorder can only be diagnosed greater than a year after the death event in the DSM-5-TR and 6 months in the ICD-11 . Thus, symptom severity was used in the present study, reflecting the graded response of grief severity."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 38,
+      "chunk_id": "1428193f-902c-4163-9b8e-bdd6d6bfd5c3",
+      "cited_text": "It remains to be seen whether greater SBP response to GR predicts worse cardiovascular outcomes. Prospective research on cardiovascular risk that uses the GR with bereaved participants would help to establish whether, as with heart failure patients, reactivity may predict better outcomes or, as with healthy populations, magnitude of response would predict greater risk. These findings also suggest that the frequency with which bereaved individuals think of the deceased such that they feel alone and abandoned may be associated with cardiovascular impacts of bereavement. The effect of this daily-life variable should be explored in further studies of cardiovascular risk in bereavement. The GR is a feasible laboratory-based protocol for conducting such research, and because elevations in SBP are associated with grief severity, it may be especially appropriate for assessing bereavement-related distress."
+    },
+    {
+      "source_id": "17ce2960-4a28-4170-bf2c-bcbc3a9ae022",
+      "citation_number": 39,
+      "chunk_id": "f7d1e49a-5c25-4d5b-93ee-84f3d614073f",
+      "cited_text": "i . The present study examined changes in systolic and diastolic BP (SBP and DBP) in response to the Grief Recall (GR), an emotion elicitation paradigm, among individuals in the first year of bereavement, as well as the association of grief severity with changes in BP. We hypothesized that (H1) SBP and DBP would be elevated after the GR, demonstrating the BP effects of this grief-relevant emotion elicitation. We also hypothesized that (H2) grief severity would be positively associated with the magnitude of increase in SBP and DBP, demonstrating that grief severity in bereavement may be related to cardiovascular risk, and that the GR is a useful procedure for evaluating grief-related physiological response. To disambiguate the influence of biological determinants such as age, gender, and antihypertensive medication, as well as time since death, these variables were included as covariates in analyses. Physiological activity after a task may also constitute risk ( 11 ), although we did not have specific hypotheses about the association of recovery after GR with grief severity. To better understand cardiovascular recovery after GR, post-hoc exploratory analyses were conducted to examine BP recovery over time and its association with grief severity."
+    }
+  ]
+}

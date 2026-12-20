@@ -1,0 +1,669 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Wang W, Zhu Y, Yu H, Wu C, Li T, Ji C, Jiang Y, Ding D [1-3].\n- **Exact Full Title:** The impact of sleep quality on emotion regulation difficulties in adolescents: a chained mediation model involving daytime dysfunction, social exclusion, and self-control [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *BMC Public Health*, 2024 Jul 11; 24(`[Not reported in source]`):1862. doi: 10.1186/s12889-024-19400-1; PMCID: PMC11241850; PMID: 38992632; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11241850/ [1, 4].\n- **Study Design:** Cross-sectional observational questionnaire study in humans utilizing a chained mediation model (PROCESS macro Model 6 with 5,000 bootstrap samples) [5-8].\n- **Population / Sample:** Adolescents recruited via random school sampling from four local schools (two junior high schools and two senior high schools) in China (ethics approved by Bengbu Medical University) [2, 6, 9]. Initially, 1,067 students participated (October–November 2023); after removing extreme values exceeding 3 standard deviations, \\\\(N = 806\\\\) students were retained for analysis [5, 6]. Mean age was 14.35 years (\\\\(SD = 1.66\\\\)), 51.5% were male, 52.6% held urban household registrations, and 55% reported bedtimes later than 23:00 [6]. Grade distribution was 27% in 7th grade, 23.3% in 8th grade, 26.2% in 10th grade, and 23.5% in 11th grade [6]. Clinical status was not reported (`[Not reported in source]`) [6].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Psychometric Tools, and Covariates Measured:**\n  - **Sleep Quality & Daytime Dysfunction:** Selected components of the Pittsburgh Sleep Quality Index (PSQI) consisting of 1 item for subjective sleep quality and 2 items for daytime dysfunction on a 4-point Likert scale (higher scores indicate poorer sleep quality and more severe daytime functional impairment; 3-item Cronbach's \\\\(\\alpha = 0.79\\\\)) [10].\n  - **Social Exclusion:** Chinese version of the Adolescent Social Exclusion Scale (11 items across two dimensions: *ignore* and *reject*; 5-point Likert scale from 1 = never to 5 = always; higher scores indicate greater social exclusion; Cronbach's \\\\(\\alpha = 0.87\\\\)) [11].\n  - **Self-Control:** Brief Self-Control Scale for Middle School Students (10 items, 5-point Likert scale; higher scores indicate *lower* self-control capabilities; Cronbach's \\\\(\\alpha = 0.81\\\\)) [12].\n  - **Emotion Regulation Difficulties:** Difficulties in Emotion Regulation Scale-Short Form (DERS-16; 16 items, 5-point Likert scale from 1 = almost never to 5 = almost always; higher scores indicate greater difficulty regulating emotions; Cronbach's \\\\(\\alpha = 0.94\\\\)) [13].\n  - **Covariates:** Gender, grade level, late sleeping habits (bedtime \\\\(> 23:00\\\\) classified as staying up late vs. \\\\(\\le 23:00\\\\)), relationship with father (\\\\(M = 5.03\\\\), \\\\(SD = 1.62\\\\)), and relationship with mother (\\\\(M = 5.94\\\\), \\\\(SD = 1.33\\\\)) [14-16].\n  - **Biomarkers, Brain ROIs, Physiological Parameters, and Experimental Tasks:** None measured; all data were collected via self-report questionnaires in school computer labs [8, 10-13, 17].\n\n- **Own Empirical Findings (Exact Directions & Statistical Effects):**\n  - **Total and Direct Effects (Sleep Quality \\\\(\\rightarrow\\\\) Emotion Regulation Difficulties):** Poorer sleep quality showed a significant positive total effect on emotion regulation difficulties (\\\\(\\beta = 3.10\\\\), \\\\(SE = 0.61\\\\), \\\\(p < .001\\\\), \\\\(R^2 = 0.19\\\\); Table 3 Total Effect \\\\(= 3.10\\\\), \\\\(SE = 0.62\\\\), \\\\(Z = 5.04\\\\), 95% CI \\\\([1.89, 4.32]\\\\)) [16, 18]. When mediators were included, the direct effect was **non-significant** (Estimate \\\\(= 0.59\\\\), \\\\(SE = 0.59\\\\), \\\\(Z = 1.00\\\\), 95% CI \\\\([-0.53, 1.81]\\\\)), indicating that the association operates predominantly through indirect pathways [18-20].\n  - **Regression Paths in the Chained Mediation Model (Table 2 & Results Text):**\n    - *Predicting Daytime Dysfunction (\\\\(R^2 = 0.45\\\\)):* Poorer sleep quality (\\\\(\\beta = 0.81\\\\), \\\\(SE = 0.07\\\\), \\\\(p < .001\\\\)), late sleeping habits (\\\\(\\beta = 0.46\\\\), \\\\(SE = 0.07\\\\), \\\\(p < .001\\\\)), grade (\\\\(\\beta = 0.31\\\\), \\\\(SE = 0.05\\\\), \\\\(p < .001\\\\)), and gender (\\\\(\\beta = 0.31\\\\), \\\\(SE = 0.10\\\\), \\\\(p < .01\\\\)) positively predicted daytime dysfunction, whereas relationship with father (\\\\(\\beta = -0.10\\\\), \\\\(SE = 0.03\\\\), \\\\(p < .01\\\\)) and relationship with mother (\\\\(\\beta = -0.09\\\\), \\\\(SE = 0.04\\\\), \\\\(p < .05\\\\)) were negatively associated [19, 21].\n    - *Predicting Social Exclusion (\\\\(R^2 = 0.14\\\\)):* Daytime dysfunction (\\\\(\\beta = 0.41\\\\), \\\\(SE = 0.15\\\\), \\\\(p < .01\\\\)) and late sleeping habits (\\\\(\\beta = 0.65\\\\), \\\\(SE = 0.33\\\\), \\\\(p < .05\\\\)) positively predicted social exclusion [19, 21]. Sleep quality did **not** directly predict social exclusion (\\\\(\\beta = 0.55\\\\), \\\\(SE = 0.32\\\\), \\\\(p > .05\\\\)) [19, 22]. Grade (\\\\(\\beta = -1.08\\\\), \\\\(SE = 0.22\\\\), \\\\(p < .001\\\\)), gender (\\\\(\\beta = -0.92\\\\), \\\\(SE = 0.44\\\\), \\\\(p < .05\\\\)), relationship with father (\\\\(\\beta = -0.66\\\\), \\\\(SE = 0.15\\\\), \\\\(p < .001\\\\)), and relationship with mother (\\\\(\\beta = -0.61\\\\), \\\\(SE = 0.18\\\\), \\\\(p < .001\\\\)) negatively predicted social exclusion [19, 21].\n    - *Predicting Self-Control Scores (higher score = lower self-control; \\\\(R^2 = 0.29\\\\)):* Daytime dysfunction (\\\\(\\beta = 1.14\\\\), \\\\(SE = 0.16\\\\), \\\\(p < .001\\\\)), social exclusion (\\\\(\\beta = 0.24\\\\), \\\\(SE = 0.04\\\\), \\\\(p < .001\\\\)), and gender (\\\\(\\beta = 1.70\\\\), \\\\(SE = 0.45\\\\), \\\\(p < .001\\\\)) positively predicted higher scores (lower self-control), while relationship with father (\\\\(\\beta = -0.62\\\\), \\\\(SE = 0.16\\\\), \\\\(p < .001\\\\)) negatively predicted it [12, 19, 21]. Sleep quality (\\\\(\\beta = 0.37\\\\), \\\\(SE = 0.33\\\\)), grade (\\\\(\\beta = 0.38\\\\), \\\\(SE = 0.23\\\\)), late sleeping habits (\\\\(\\beta = -0.17\\\\), \\\\(SE = 0.34\\\\)), and relationship with mother (\\\\(\\beta = -0.37\\\\), \\\\(SE = 0.19\\\\)) were non-significant [19].\n    - *Predicting Emotion Regulation Difficulties (\\\\(R^2 = 0.38\\\\)):* Daytime dysfunction (\\\\(\\beta = 1.48\\\\), \\\\(SE = 0.30\\\\), \\\\(p < .001\\\\)), social exclusion (\\\\(\\beta = 0.28\\\\), \\\\(SE = 0.07\\\\), \\\\(p < .001\\\\)), self-control score (\\\\(\\beta = 0.70\\\\), \\\\(SE = 0.06\\\\), \\\\(p < .001\\\\)), and gender (\\\\(\\beta = 1.85\\\\), \\\\(SE = 0.81\\\\), \\\\(p < .05\\\\)) positively predicted emotion regulation difficulties, whereas grade negatively predicted them (\\\\(\\beta = -1.21\\\\), \\\\(SE = 0.42\\\\), \\\\(p < .01\\\\)) [19, 21].\n  - **Indirect (Mediation) Pathways (Table 3):**\n    - *Significant indirect paths:* (1) `Sleep Quality → Daytime Dysfunction → Emotion Regulation Difficulties` (Estimate \\\\(= 1.20\\\\), \\\\(SE = 0.27\\\\), \\\\(Z = 4.45\\\\), 95% CI \\\\([0.70, 1.76]\\\\)); (2) `Sleep Quality → Daytime Dysfunction → Social Exclusion → Emotion Regulation Difficulties` (Estimate \\\\(= 0.09\\\\), \\\\(SE = 0.05\\\\), \\\\(Z = 1.94\\\\), 95% CI \\\\([0.01, 0.20]\\\\)); (3) `Sleep Quality → Daytime Dysfunction → Self-Control → Emotion Regulation Difficulties` (Estimate \\\\(= 0.65\\\\), \\\\(SE = 0.13\\\\), \\\\(Z = 5.05\\\\), 95% CI \\\\([0.42, 0.91]\\\\)); and (4) the full chained path `Sleep Quality → Daytime Dysfunction → Social Exclusion → Self-Control → Emotion Regulation Difficulties` (Estimate \\\\(= 0.06\\\\), \\\\(SE = 0.03\\\\), \\\\(Z = 2.13\\\\), 95% CI \\\\([0.01, 0.11]\\\\)) [18, 20, 23, 24].\n    - *Non-significant indirect paths in Results/Table 3:* (1) `Sleep Quality → Social Exclusion → Emotion Regulation Difficulties` (Estimate \\\\(= 0.15\\\\), \\\\(SE = 0.10\\\\), \\\\(Z = 1.47\\\\), 95% CI \\\\([-0.03, 0.37]\\\\)); (2) `Sleep Quality → Self-Control → Emotion Regulation Difficulties` (Estimate \\\\(= 0.26\\\\), \\\\(SE = 0.24\\\\), \\\\(Z = 1.08\\\\), 95% CI \\\\([-0.21, 0.70]\\\\)); and (3) `Sleep Quality → Social Exclusion → Self-Control → Emotion Regulation Difficulties` (Estimate \\\\(= 0.09\\\\), \\\\(SE = 0.06\\\\), \\\\(Z = 1.56\\\\), 95% CI \\\\([-0.01, 0.21]\\\\)) [18, 23, 24]. *(Audit note: The Abstract reports slightly different preliminary/unadjusted coefficients [\\\\(\\beta = 0.86, 0.60, 1.27, 1.56\\\\)] and states that social exclusion alone mediated sleep quality and emotion regulation difficulties [Estimate \\\\(= 0.11\\\\), \\\\(SE = 0.04\\\\), 95% CI \\\\((0.04, 0.20)\\\\)], which conflicts with the Results text and Tables 2–3 [5, 18, 19, 21, 23].)*\n    - *Multiple-testing adjustment:* Benjamini-Hochberg FDR adjustment did not significantly alter the findings [8, 25].\n  - **Demographic Comparisons (ANOVA & t-tests):** Junior high students (7th–8th grades) exhibited significantly better sleep quality and self-control and lower daytime dysfunction and emotional dysregulation than senior high students (10th–11th grades), with no significant grade-level differences in social exclusion in ANOVA [26]. No significant gender differences emerged for sleep quality or social exclusion in t-tests, whereas males showed higher daytime functioning, better self-control, and fewer emotion regulation difficulties than females [26].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Emotion Regulation & Adolescent Psychopathology:** Adolescence involves rapid physiological and psychological changes that intensify emotion regulation challenges (Silk et al., 2003), and deficits in emotion regulation are linked to anxiety, depression, and behavioral problems (Compas et al., 2017; McLaughlin et al., 2011) [27-29].\n- **Sleep Deprivation, Brain Circuits & HPA Stress Reactivity:** Sleep deprivation impairs the **amygdala** and **prefrontal cortex (PFC)**, reducing emotional recognition accuracy (Yoo et al., 2007) [30, 31]. Poor sleep heightens negative emotional responses, emotional volatility, and impulsivity (Walker, 2009; Baglioni et al., 2010; Baum et al., 2014) [30-32]. Sleep deprivation also potentiates **HPA axis stress reactivity**, leading to exaggerated stress responses and elevated **cortisol** levels (Minkel et al., 2012), while chronic sleep insufficiency can produce a state of chronic stress that worsens emotion regulation (Kahn et al., 2013) [30, 33].\n- **Cognitive Resource Theory & Social Exclusion:** Because individuals rely on limited cognitive resources (Vecchio, 1990), insufficient sleep depletes resources needed for attention, memory, decision-making, social perception, and interpreting others' emotions, leading to social awkwardness, inappropriate behaviors, and social exclusion (Gupta & Sharma, 2021; Kayaba et al., 2020; Hawkley & Cacioppo, 2010) [22, 34-39].\n- **Prefrontal Cortex & Self-Control:** Sleep deprivation impairs PFC functionality and activation during self-regulation tasks, manifesting as impulsivity and planning difficulties (Muzur et al., 2002; Harrison & Horne, 2000; Dahl, 1996; Fava et al., 2022; Lau et al., 2021) [35, 38, 40].\n- **Social Pain Overlap Theory (SPOT) & Rejection:** Brain regions processing physical pain overlap substantially with those processing social pain such as rejection or exclusion (Eisenberger & Lieberman, 2013) [40, 41]. Social exclusion evokes loneliness, depression, and anxiety, depletes cognitive resources for self-control, and increases impulsive coping behaviors such as overeating, risky activities, or aggression (Baumeister et al., 2005; Twenge et al., 2001) [40, 41].\n- **Gender, Maturation & Attachment:** Females report higher emotional sensitivity and reactivity (Nolen-Hoeksema, 2012) alongside stronger social connectivity and communication skills (Rose & Rudolph, 2006) [39, 42]. Coping and social skills mature across grades (Zimmer-Gembeck & Collins, 2003), while rising academic demands increase daytime dysfunction (Shochat et al., 2014) [39, 42]. Secure parent-child attachment and father involvement support self-regulation and socioemotional development (Lamb & Lewis, 2013; Bowlby, 1982) [39, 42].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis & Allostatic Load Context:** Although allostasis and allostatic load are not explicitly named, cited literature frames sleep-related emotion dysregulation through **stress response and recovery**: acute sleep deprivation triggers exaggerated stress responses and elevated cortisol, whereas chronic sleep insufficiency may induce a state of chronic stress that progressively exacerbates emotion regulation difficulties [30].\n- **1. Operational Definition:** In this study's empirical measurement, social exclusion is operationalized via the Adolescent Social Exclusion Scale across two core dimensions: being **ignored** and being **rejected** [11].\n- **2. Associated or Derived Emotions:** Cited literature indicates that social exclusion evokes negative emotions including **loneliness, depression, and anxiety** [41], and sleep-related problems heighten **anxiety and discomfort** in social settings [22, 35]. Empirically, social exclusion positively correlated with and predicted **emotion regulation difficulties** [15, 19, 21].\n- **3. Phenomenology & Subjective Pain:** Cited literature (Social Pain Overlap Theory) conceptualizes rejection and social exclusion as **social pain** that triggers neural responses similar to **physical pain** and produces subjective feelings of **alienation** and **isolation** [22, 35, 41].\n- **4. Phases / Temporal Progression:** Empirically modeled as a cross-sectional sequential chain in which poor sleep quality increases daytime dysfunction, which elevates social exclusion, which in turn impairs self-control and worsens emotion regulation difficulties [5, 18, 21, 43]. Cited literature also describes progression from acute sleep deprivation to chronic stress under chronic sleep insufficiency [30].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Cited literature (Cognitive Resource Theory) describes **impaired social perception and cognition**, wherein cognitive resource depletion impairs the ability to accurately interpret social cues and understand others' emotions [34, 35].\n- **7. Compensatory Behavioral Patterns:** Cited literature notes that individuals experiencing social exclusion are more inclined to engage in **impulsive behaviors**—specifically **overeating, risky activities, or aggressive actions**—as coping mechanisms to counteract feelings of rejection, reflecting self-control lapses [41]. Social awkwardness and inappropriate social behaviors are also cited in relation to impaired social perception [35]. Empirically, higher social exclusion predicted lower self-control [19, 21].\n- **10. Main Triggers:** Real-world triggers examined empirically include **poor sleep quality** acting through **daytime dysfunction** and **late sleeping habits** (\\\\(> 23:00\\\\)) [19, 21, 22]. Cited literature identifies **social awkwardness**, **inappropriate social behaviors**, and **poor academic performance** as triggers that strain peer relationships and lead to social exclusion [35].\n- **11. Possible Systemic Origins:** Empirically, weaker **relationship with father** and **relationship with mother** were associated with higher social exclusion, and **grade level** and **gender** significantly predicted social exclusion in the regression model [15, 19, 21]. Cited literature grounds these findings in **attachment theory** (Bowlby), **parental involvement** (Lamb & Lewis), **academic demands**, and **peer relationship processes** [35, 39, 42].\n- **12. Neurobiology (Circuits & Brain Regions):** Addressed exclusively in cited literature (not measured empirically):\n  - **Physical–Social Pain Overlap:** Brain regions involved in processing physical pain overlap significantly with those processing social pain (rejection/exclusion) under Social Pain Overlap Theory [41].\n  - **Amygdala and Prefrontal Cortex (PFC):** Sleep deprivation impairs emotional information processing in the amygdala and PFC, reducing emotional recognition accuracy [30], and reduces PFC activation and functionality during tasks requiring self-regulation and self-control [35].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Addressed exclusively in cited literature: sleep deprivation is cited as elevating **cortisol** levels [30].\n- **14. Systemic Physiological Responses:** Empirically assessed via self-reported **sleep quality**, **daytime dysfunction**, and **late sleeping habits** (\\\\(> 23:00\\\\)) [10, 14].\n- **15. Stress Axes Activation (HPA & SAM):** Addressed exclusively in cited literature: sleep deprivation potentiates **HPA axis stress reactivity** and produces exaggerated stress responses with elevated cortisol [30, 33].\n- **16. Associated Functional Complaints:** Empirically measured **daytime dysfunction** (daytime functional impairment) [10, 19, 21]; cited literature additionally notes tiredness, diminished attention, delayed response times, impaired memory, compromised decision-making, and reduced learning/academic efficiency [34-36].\n- **17. Typical Relational Consequences:** Empirically, **social exclusion** (being ignored and rejected) [11, 19, 21]; cited literature describes strained peer relationships, diminished social standing, feelings of alienation/isolation, and heightened social anxiety and discomfort [22, 35].\n- **19. Protective & Regulation Strategies:** Empirically, stronger **relationships with father and mother** were inversely associated with daytime dysfunction, social exclusion, and emotion regulation difficulties, and a closer relationship with one's father was linked to stronger self-control [15, 19, 42]. Higher **grade level** (maturation) was associated with lower social exclusion and fewer emotion regulation difficulties [21, 42]. The authors propose that interventions targeting **sleep quality**, **self-control**, and **alleviating social exclusion** may ameliorate emotion regulation difficulties [25, 44, 45].\n- **20. Integrative Psychophysiological Loop:** Empirically supported (cross-sectional) chained mediation loop: `Poor Sleep Quality → Daytime Dysfunction → Social Exclusion → Impaired Self-Control → Emotion Regulation Difficulties` [5, 18, 21, 24, 43]. Cited literature and the Limitations section also note a potential **bidirectional/reciprocal loop** in which emotion regulation difficulties further impair sleep quality [8].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biomarkers were empirically measured; only **cortisol** is cited in background literature [30]. Cited literature links emotion regulation difficulties and poor sleep to **anxiety, depression, and behavioral problems** [27, 30].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Limited Geographical Generalizability:** Although participants were randomly sampled from four schools, all schools were within the same local region, limiting applicability to broader adolescent populations [8].\n2. **Cross-Sectional Design:** Causality cannot be established; causal directions remain unclear, and reciprocal/bidirectional relationships (e.g., emotion regulation difficulties worsening sleep quality) require longitudinal designs [8].\n3. **Reliance on Self-Report Measures:** Self-reported questionnaires are subject to biases such as social desirability; objective measures (e.g., wearable sleep devices) and multi-informant ratings (parents, peers, teachers) were not included [8].\n4. **Type I Error Risk from Multiple Mediators:** Testing multiple mediation pathways increases Type I error risk, although Benjamini-Hochberg FDR adjustment did not substantially alter the results [7, 8, 25].\n5. **Incomplete Scale Coverage:** To reduce participant burden, only two dimensions (three items) from the Pittsburgh Sleep Quality Index were used to assess sleep quality and daytime dysfunction [8, 10].\n\n---\n\n### E. Items Not Covered in This Source\n- `6, 8, 9, 18` [1–55].",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Rejection\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single provided source. Never extrapolate, guess, or import knowledge from outside this document.\n2. Write the entire fact sheet in clear, precise scientific English.\n3. DO NOT impose artificial brevity on topics actually covered by this paper: extract every relevant physiological mechanism, brain region, neurotransmitter/hormone, biomarker, sample size, statistical direction, and protocol detail present in the text.\n4. Conversely, DO NOT pad or repeat empty sections: for any numbered item (0–21) NOT addressed by this paper, omit it from Section C and simply list its number at the end under Section E (`NOT COVERED IN THIS SOURCE`).\n5. EPISTEMIC SEPARATION (CRITICAL): Clearly distinguish what the authors THEMSELVES measured/tested empirically in this paper (Section A) from secondary literature cited in the Introduction, Literature Review, or Discussion (Section B). Never present a cited hypothesis or background claim as an empirical finding of this paper.\n6. SPECIES / DESIGN CLARITY: Explicitly specify human studies (meta-analyses, RCTs, longitudinal cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. EDUCATIONAL & WELLNESS BOUNDARY: Report scientific mechanisms objectively without prescribing medical treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis & Allostatic Load Context:** adaptive biological role, transition from acute allostasis to chronic allostatic load/overload.\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "810dd101-75c5-43f4-90f8-9f04142cf330",
+  "sources_used": [
+    "f6ed7884-072a-46f5-81a4-c489fa90407f"
+  ],
+  "citations": {
+    "1": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "2": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "3": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "4": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "5": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "6": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "7": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "8": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "9": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "10": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "11": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "12": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "13": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "14": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "15": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "16": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "17": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "18": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "19": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "20": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "21": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "22": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "23": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "24": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "25": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "26": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "27": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "28": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "29": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "30": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "31": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "32": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "33": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "34": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "35": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "36": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "37": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "38": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "39": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "40": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "41": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "42": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "43": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "44": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+    "45": "f6ed7884-072a-46f5-81a4-c489fa90407f"
+  },
+  "references": [
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 1,
+      "chunk_id": "4965956d-4eee-4013-a315-2b71ff440ed6",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC11241850/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice BMC Public Health . 2024 Jul 11;24:1862. doi: 10.1186/s12889-024-19400-1 Search in PMC Search in PubMed View in NLM Catalog Add to search The impact of sleep quality on emotion regulation difficulties in adolescents: a chained mediation model involving daytime dysfunction, social exclusion, and self-control Wenjuan Wang"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 2,
+      "chunk_id": "381b7b68-30f4-4254-a104-4c0436ded206",
+      "cited_text": "Wenjuan Wang 1 Bengbu Medical University, Bengbu, Anhui 233030 China Find articles by Wenjuan Wang 1, ✉, # , Yuqiong Zhu Yuqiong Zhu 1 Bengbu Medical University, Bengbu, Anhui 233030 China Find articles by Yuqiong Zhu 1, # , Hang Yu Hang Yu 1 Bengbu Medical University, Bengbu, Anhui 233030 China Find articles by Hang Yu 1, # , Chengcong Wu Chengcong Wu 1 Bengbu Medical University, Bengbu, Anhui 233030 China Find articles by Chengcong Wu 1 , Tiancheng Li Tiancheng Li 1 Bengbu Medical University, Bengbu, Anhui 233030 China"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 3,
+      "chunk_id": "953a0575-a342-464b-b2bb-55f29e0a1935",
+      "cited_text": "Find articles by Tiancheng Li 1 , Chenguang Ji Chenguang Ji 1 Bengbu Medical University, Bengbu, Anhui 233030 China Find articles by Chenguang Ji 1 , Yulian Jiang Yulian Jiang 1 Bengbu Medical University, Bengbu, Anhui 233030 China Find articles by Yulian Jiang 1 , Dongyan Ding Dongyan Ding 2 Anhui Normal University, Wuhu, Anhui 241000 China Find articles by Dongyan Ding 2 Author information Article notes Copyright and License information 1 Bengbu Medical University, Bengbu, Anhui 233030 China 2 Anhui Normal University, Wuhu, Anhui 241000 China ✉"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 4,
+      "chunk_id": "1fae5d37-320a-4a7b-9a7f-b5818b728c98",
+      "cited_text": "PMC Copyright notice PMCID: PMC11241850 PMID: 38992632 Abstract Objective Previous studies have revealed associations between sleep quality and mental health, yet the comprehensive role of sleep quality, daytime dysfunction, social exclusion, and self-control in difficulties with emotion regulation remains unclear. This study aimed to elucidate how sleep quality affects emotion regulation difficulties among middle school students through pathways involving daytime dysfunction, social exclusion, and self-control, thereby providing a more comprehensive theoretical basis for mental health interventions."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 5,
+      "chunk_id": "15c91f22-30db-433d-bc73-69e3b88eb549",
+      "cited_text": "Methods Utilizing the pittsburgh sleep quality index, the adolescent social exclusion scale, the brief self-control scale, and emotion regulation scale-short form, we assessed 1067 students randomly selected from four middle schools from October to November 2023. After the removal of extreme values (those exceeding 3 standard deviations), 806 students were retained for data analysis. Results Our findings indicate that poor sleep quality significantly contributes to increased daytime dysfunction( β = 0.86, SE = 0.07, p < .001), which in turn affects social exclusion( β = 0.60, SE = 0.16, p < 0 0.001), self-control abilities( β = 1.27, SE = 0.16, p < .001) and emotion regulation difficulties( β = 1.56, SE = 0.30, p < .001). Social exclusion mediates the relationship between sleep quality and emotion regulation difficulties(Estimate = 0.11, SE = 0.04, 95% CI [0.04, 0.20] )."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 6,
+      "chunk_id": "b8ea3f0d-bef0-449b-8bab-ba7035287b38",
+      "cited_text": "Methods Participants This study recruited students from four schools, including two junior high schools and two senior high schools, located in the local area. The schools were selected through a random sampling method to ensure representativeness of the sample. A total of 1067 students participated in the study. After the removal of extreme values (those exceeding 3 standard deviations), 806 questionnaires were retained for subsequent data analysis. The sample comprised 51.5% male students, with 27% in the 7th grade, 23.3% in the 8th grade, 26.2% in the 10th grade, and 23.5% in the 11th grade. The average age of the students was 14.35 years, with a standard deviation of 1.66. Additionally, 52.6% of the students had urban household registrations, and 55% reported bedtime later than 23:00. There was no significant difference in school start times across the four schools we surveyed, with grades 7 and 8 end time earlier than grades 10 and 11."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 7,
+      "chunk_id": "8313fdec-6de2-4ceb-a249-71926663665a",
+      "cited_text": "Data analysis All analyses in this study were conducted using SPSS software, version 20. The chained mediation model was analyzed using Model 6 of the PROCESS macro with 5,000 bootstrap samples [ 35 , 36 ]. Chained mediation involves a sequence of mediation steps where one mediator variable affects another in a chain-like process, ultimately linking the independent variable to the dependent variable through multiple mediators. The procedure involves the following steps: (a) Specify the independent variable (sleep quality), dependent variable (emotion regulating difficulties), and the mediator variables (daytime dysfunction, social exclusion, and self-control); (b) Use the PROCESS macro to define the model number (Model 6) that supports chained mediation; (c) Set the number of bootstrap samples (e.g., 5,000) to estimate the indirect effects with confidence intervals. (d) Run the analysis to obtain the path coefficients and significance levels for each mediation step. A 95% confidence interval (CI) for the mediation coefficients that does not include zero indicates a significant mediation effect [ 35 ]. Due to significant differences in demographic variables such as age and gender across variables, we have included them as covariates in the analysis to control for their potential confounding effects. To control the false discovery rate in multiple testing, we applied the Benjamini-Hochberg procedure to adjust all p -values, using an FDR level of 0.05 [ 37 ]."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 8,
+      "chunk_id": "0c8df222-80f9-421d-93a9-737f87aacce9",
+      "cited_text": "Limitations This study also has limitations. Firstly, although participants were randomly sampled from four schools, all located within the same region, this may not fully represent the broader adolescent population. Future research should be conducted across a wider geographical area to improve the universal applicability of the findings. Secondly, the use of a cross-sectional design means that causality cannot be established. While the chained mediation model provides meaningful insights, the causal directions remain unclear, and some variables may have bidirectional causality. For instance, poor sleep quality may contribute to emotion regulation difficulties, but emotion regulation difficulties could also negatively impact sleep quality. Future research could employ longitudinal designs to more accurately trace and analyze changes and influences over time. Additionally, examining the bidirectional nature of these relationships is essential. Previous literature supports the idea that sleep quality and emotion regulation difficulties can influence each other reciprocally [ 13 ]. Longitudinal studies would help clarify the directionality and the complex interplay between these variables. Thirdly, the study relied on self-report measures, which might be subject to biases such as social desirability. Future studies could incorporate objective data (e.g., sleep quality monitored by wearable devices) and other-rated data (e.g., evaluations from parents, peers, and teachers) for a more comprehensive and objective analysis. Fourth, in conducting the mediation analysis with multiple mediator variables, this study is confronted with the risk of inflated Type I error rates, a consequence of multiple statistical tests. However, p -values adjusted using the Benjamini-Hochberg procedure did not significantly alter our findings, supporting the robustness of our results. Lastly, despite the use of validated measurement tools, the assessment of certain variables could be more comprehensive. For instance, to reduce the burden on students, only two dimensions from the Pittsburgh Sleep Quality Index were selected to assess sleep quality and daytime dysfunction."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 9,
+      "chunk_id": "aeb1707d-b978-4144-a610-53ab142c05f5",
+      "cited_text": "Data availability Data available on request from the authors. Declarations Ethics approval and consent to participate This study involving human participants has been reviewed and approved by the Ethics Committee of Bengbu Medical University. The legal guardian/close relative of the minor provided written informed consent to participate in this study. Consent for publication Not Applicable. Competing interests The authors declare no competing interests. Footnotes Publisher's Note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 10,
+      "chunk_id": "eb0da3ad-960f-4403-ba8c-d560ae7cbd79",
+      "cited_text": "Pittsburgh sleep quality index This study used the Pittsburgh Sleep Quality Index (PSQI) to evaluate sleep quality and daytime dysfunction. PSQI is a widely used tool that consists of seven components, covering various aspects of subjective sleep quality and daytime dysfunction [ 29 ]. In this research, only the components pertaining to sleep quality and daytime dysfunction were selected. Sleep quality is evaluated through a project, with higher scores indicating poorer self-reported sleep quality. Two items were evaluated for daytime functional impairment, and the higher the score, the more severe the functional impairment. Both components utilized a Likert 4-point scoring system. In our study, the internal consistency reliability was computed based on the three specific items selected from the PSQI and the Cronbach's alpha coefficient in this study was 0.79, indicating good reliability."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 11,
+      "chunk_id": "d41dbf6d-ca67-486e-bc35-fc1daa646f97",
+      "cited_text": "Adolescent social exclusion scale Using the Adolescent Social Exclusion Scale to assess the degree of social exclusion. This Chinese version of this scale consists of 11 items, divided into two dimensions: ignore and reject. Use the Likert 5-point scoring system to evaluate based on a score range from 1 (never) to 5 (always) [ 30 ]. The total score is calculated by adding up the scores of all items, and the higher the score, the higher the degree of social exclusion. In our study, the scale demonstrated good reliability with a Cronbach's alpha coefficient of 0.87."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 12,
+      "chunk_id": "b93beaa5-1ff1-438c-8f61-5b495ab8bdb6",
+      "cited_text": "Brief self-control scale for middle school students Self-control capability was assessed using the Brief Self-Control Scale for Middle School Students [ 31 ]. The scale's reliability and validity have been confirmed in previous research, making it suitable for evaluating self-control among middle school students [ 32 ]. This scale consists of 10 items rated on a Likert 5-point scale, where higher scores indicate lower self-control capabilities. The Cronbach's alpha coefficient for the scale in this study was 0.81."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 13,
+      "chunk_id": "1106795e-46e6-412c-9b60-7a2a4f2a0230",
+      "cited_text": "Difficulties in emotion regulation scale-short form Emotion regulation difficulties were measured using the Difficulties in Emotion Regulation Scale-Short Form (DERS-16) [ 33 ]. This scale consists of 16 items and is rated using the Likert 5-point scale (1 = almost never, 5 = almost always). The higher the score, the greater the difficulty in regulating emotions. Previous research has demonstrated the suitability and good reliability and validity of this scale for the middle school student population [ 34 ]. The Cronbach's alpha coefficient for the scale in this study was 0.94."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 14,
+      "chunk_id": "7cc6ec6e-1aab-47d6-bca6-c9def6290f9e",
+      "cited_text": "Prior to the commencement of the study, we provided detailed information to all participants and their guardians regarding the research objectives, procedures, and privacy protection measures, obtaining their written informed consent. Throughout the study, we strictly adhered to relevant ethical standards to ensure the confidentiality of participants' personal information and responses. The flowchart is shown in Fig. 1 . Fig. 1. Open in a new tab The flowchart of the study Measures Students are required to report their demographic information, including gender, grade level, and their late sleeping habits. Regarding late sleeping habits, a cutoff time of 23:00 is adopted, where going to bed later than 23:00 is classified as staying up late, whereas retiring at or before 23:00 is considered as not engaging in late-night activities [ 28 ]."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 15,
+      "chunk_id": "f9e969c9-f6a2-4cf0-bb50-a71e0cd5a090",
+      "cited_text": "Table 1. Descriptive statistics, correlation, and reliabilities for all variables <cited_table>",
+      "cited_table": {
+        "num_columns": 11,
+        "rows": [
+          [
+            "",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "1. Gender",
+            "1.00",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2. Grade Level",
+            "0.06",
+            "1.00",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3. Relationship with Father",
+            "− 0.17",
+            "− 0.07",
+            "1.00",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4. Relationship with Mother",
+            "0.03",
+            "− 0.07",
+            "0.46",
+            "1.00",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5. Late Sleeping Habits",
+            "0.11",
+            "0.51",
+            "− 0.17",
+            "− 0.15",
+            "1.00",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "6. Sleep Quality",
+            "0.02",
+            "0.27",
+            "− 0.19",
+            "− 0.19",
+            "0.51",
+            "1.00",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "7. Daytime Dysfunction",
+            "0.14",
+            "0.42",
+            "− 0.25",
+            "− 0.22",
+            "0.53",
+            "0.57",
+            "1.00",
+            "",
+            "",
+            ""
+          ],
+          [
+            "8. Social Exclusion",
+            "− 0.03",
+            "− 0.06",
+            "− 0.26",
+            "− 0.25",
+            "0.13",
+            "0.19",
+            "0.19",
+            "1.00",
+            "",
+            ""
+          ],
+          [
+            "9. Self-Control",
+            "0.17",
+            "0.19",
+            "− 0.32",
+            "− 0.25",
+            "0.26",
+            "0.29",
+            "0.43",
+            "0.31",
+            "1.00",
+            ""
+          ],
+          [
+            "10. Difficulty in Emotion Regulation",
+            "0.16",
+            "0.09",
+            "− 0.30",
+            "− 0.26",
+            "0.27",
+            "0.30",
+            "0.42",
+            "0.33",
+            "0.54",
+            "1.00"
+          ],
+          [
+            "M",
+            "-",
+            "-",
+            "5.03",
+            "5.94",
+            "2.35",
+            "2.44",
+            "5.34",
+            "30.31",
+            "29.67",
+            "35.62"
+          ],
+          [
+            "SD",
+            "-",
+            "-",
+            "1.62",
+            "1.33",
+            "0.85",
+            "0.85",
+            "1.83",
+            "6.37",
+            "7.27",
+            "13.91"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 16,
+      "chunk_id": "212d46cf-9e95-48ba-bc55-3c8cd87e532c",
+      "cited_text": "Open in a new tab Note. * p < .05, ** p < .01, *** p < .001 A simple regression analysis was conducted with emotion regulation difficulties as the dependent variable and gender, grade, late bedtime, relationship with father, and relationship with mother as covariates. Sleep quality was included as the independent variable. The results revealed a significant effect of sleep quality on emotion regulation difficulties ( β = 3.10, SE = 0.61, p < .001, R 2 = 0.19), indicating that poorer sleep quality is associated with greater difficulties in emotion regulation."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 17,
+      "chunk_id": "b5566074-5df2-4edc-8e0f-d583a95770b1",
+      "cited_text": "Procedure Prior to the initiation of the study, informed consent forms were required to be signed by all participants and their guardians. The students completed the aforementioned suite of psychological assessment tools in a quiet and minimally disruptive computer lab setting. The questionnaires were distributed via an online survey platform, Questionnaire Star ( www.wjx.cn ), with students responding to the items on computers. To ensure the accuracy and reliability of the data collected, at least two researchers were present in each computer lab to provide necessary guidance to the students before they began answering the questionnaires and to clarify any questions or concerns during the process."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 18,
+      "chunk_id": "ff3f1fcb-36cc-4bec-92a8-b71527d5bd47",
+      "cited_text": "Open in a new tab Note. * p < .05, ** p < 0 0.01, *** p < .001 Fig. 2. Open in a new tab Model diagram of chain mediation effect The mediating effects of various pathways through which sleep quality impacts difficulties in emotional regulation Table 3 summarizes the mediating effects of various pathways through which sleep quality impacts difficulties in emotional regulation. Table 3. Results of mediation effect test in the chain mediation model <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "",
+            "Estimate",
+            "S.E.",
+            "Z",
+            "Boot_95_CI"
+          ],
+          [
+            "Sleep Quality → Daytime Dysfunction → Difficulty in Emotional Regulation",
+            "1.20",
+            "0.27",
+            "4.45",
+            "[0.70, 1.76]"
+          ],
+          [
+            "Sleep Quality → Social Exclusion → Difficulty in Emotional Regulation",
+            "0.15",
+            "0.10",
+            "1.47",
+            "[-0.03, 0.37]"
+          ],
+          [
+            "Sleep Quality → Self-Control → Difficulty in Emotional Regulation",
+            "0.26",
+            "0.24",
+            "1.08",
+            "[-0.21, 0.70]"
+          ],
+          [
+            "Sleep Quality → Daytime Dysfunction → Social Exclusion → Difficulty in Emotional Regulation",
+            "0.09",
+            "0.05",
+            "1.94",
+            "[0.01, 0.20]"
+          ],
+          [
+            "Sleep Quality → Daytime Dysfunction → Self-Control → Difficulty in Emotional Regulation",
+            "0.65",
+            "0.13",
+            "5.05",
+            "[0.42, 0.91]"
+          ],
+          [
+            "Sleep Quality → Social Exclusion → Self-Control → Difficulty in Emotional Regulation",
+            "0.09",
+            "0.06",
+            "1.56",
+            "[-0.01, 0.21]"
+          ],
+          [
+            "Sleep Quality → Daytime Dysfunction → Social Exclusion → Self-Control → Difficulty in Emotional Regulation",
+            "0.06",
+            "0.03",
+            "2.13",
+            "[0.01, 0.11]"
+          ],
+          [
+            "Direct Effect",
+            "0.59",
+            "0.59",
+            "1.00",
+            "[-0.53, 1.81]"
+          ],
+          [
+            "Total Effect",
+            "3.10",
+            "0.62",
+            "5.04",
+            "[1.89, 4.32]"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 19,
+      "chunk_id": "c040a702-4ffb-43dd-b3c9-4585f3f02517",
+      "cited_text": "Table 2. Summary of the chain-mediated model of sleep quality and emotional regulation difficulties | | Emotion Regulation Difficulties | Daytime Dysfunction | Social Exclusion | Self control | Emotion Regulation Difficulties | <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "^^",
+            "β (SE)",
+            "β (SE)",
+            "β (SE)",
+            "β (SE)",
+            "β (SE)"
+          ],
+          [
+            "Gender",
+            "3.39",
+            "0.31",
+            "-0.92",
+            "1.70",
+            "1.85"
+          ],
+          [
+            "Grade",
+            "-0.66 (0.46)",
+            "0.31",
+            "-1.08",
+            "0.38 (0.23)",
+            "-1.21"
+          ],
+          [
+            "Late Sleeping Habits",
+            "2.22",
+            "0.46",
+            "0.65",
+            "-0.17 (0.34)",
+            "0.92 (0.60)"
+          ],
+          [
+            "Relationship with Father",
+            "-1.44",
+            "-0.10",
+            "-0.66",
+            "-0.62",
+            "-0.47 (0.28)"
+          ],
+          [
+            "Relationship with Mother",
+            "-1.38",
+            "-0.09",
+            "-0.61",
+            "-0.37 (0.19)",
+            "-0.61 (0.34)"
+          ],
+          [
+            "Sleep Quality",
+            "3.10",
+            "0.81",
+            "0.55 (0.32)",
+            "0.37 (0.33)",
+            "0.59 (0.59)"
+          ],
+          [
+            "Daytime Dysfunction",
+            "",
+            "",
+            "0.41",
+            "1.14",
+            "1.48"
+          ],
+          [
+            "Social Exclusion",
+            "",
+            "",
+            "",
+            "0.24",
+            "0.28"
+          ],
+          [
+            "Self-control",
+            "",
+            "",
+            "",
+            "",
+            "0.70"
+          ],
+          [
+            "R",
+            "0.19",
+            "0.45",
+            "0.14",
+            "0.29",
+            "0.38"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 20,
+      "chunk_id": "f7e29c87-573f-43b0-a8ce-017ed0811e91",
+      "cited_text": "Open in a new tab Testing the direct effect between sleep quality and emotional regulation difficulties. The direct pathway from sleep quality to emotional regulation difficulties was not significant, with an estimate of 0.59 ( SE = 0.59, Z = 1.00, 95% CI [-0.53, 1.81]). This suggests that sleep quality's influence on emotional regulation is predominantly indirect. Significant indirect effects were found through several mediating paths. Mediation between sleep quality, daytime dysfunction and emotional regulation difficulties. The pathway through daytime dysfunction was substantial, with an estimate of 1.20 ( SE = 0.27, Z = 4.45, 95% CI [0.70, 1.76]), underscoring daytime dysfunction's pivotal role in the sleep quality-emotional regulation nexus."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 21,
+      "chunk_id": "d57cca24-82bc-49f3-92ed-5086df9cafb6",
+      "cited_text": "The effect of sleep quality on emotion regulation difficulties: the chain mediating role of daytime dysfunction, social exclusion and self-control The analysis of the chained mediation effects, delineated the pathway from independent variables to Emotion Regulation Difficulties. The analysis demonstrated that Gender ( β = 0.31, SE = 0.10, p < .01), Grade ( β = 0.31, SE = 0.05, p < .001), Late Sleeping Habits ( β = 0.46, SE = 0.07, p < .001), and Sleep Quality ( β = 0.81, SE = 0.07, p < .001) significantly and positively influenced Daytime Dysfunction. Poorer sleep quality is associated with higher Daytime Dysfunction. Late Sleeping Habits were further associated with a significant and positive impact on Social Exclusion ( β = 0.65, SE = 0.33, p < .05), as was Daytime Dysfunction ( β = 0.41, SE = 0.15, p < .01). Conversely, Grade showed a significant and negative impact on Social Exclusion ( β = -1.08, SE = 0.22, p < .001). In terms of Self-Control, Gender ( β = 1.70, SE = 0.45, p < .001) significantly positively influenced this variable, and both Daytime Dysfunction ( β = 1.14, SE = 0.16, p < .001) and Social Exclusion ( β = 0.24, SE = 0.04, p < .001) emerged as significant predictors. The culmination of these pathways indicated that Daytime Dysfunction ( β = 1.48, SE = 0.30, p < .001), Social Exclusion ( β = 0.28, SE = 0.07, p < .001), and Self-Control ( β = 0.70, SE = 0.06, p < .001) significantly and positively impacted Emotion Regulation Difficulties. Additionally, Grade had a significant and negative effect on Emotion Regulation Difficulties ( β = -1.21, SE = 0.42, p < .01). Each of these pathways and their respective coefficients are detailed in Table 2 ; Fig. 2 ."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 22,
+      "chunk_id": "3f5a86f3-ead2-4481-b94f-f9d705a35e2a",
+      "cited_text": "Our research further revealed that poor sleep quality does not directly influence social exclusion. Instead, poor sleep quality can contribute to social exclusion through daytime dysfunction. Both daytime dysfunction and social exclusion act as chained mediators in the link between sleep quality and difficulties in emotional regulation. These findings align with the research by Hawkley et al., which explored the extensive effects of loneliness on psychological and physiological health, and found that social exclusion may lead to feelings of isolation, thereby intensifying emotional regulation issues [ 41 ]. In our study, poor sleep quality was shown to exacerbate social exclusion by increasing daytime dysfunction, in turn affecting emotional regulation. This may occur because individuals with poor sleep quality often experience increased anxiety and discomfort during social interactions, leading to social exclusion [ 18 ], and consequently, difficulties in emotional regulation."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 23,
+      "chunk_id": "d8144bbd-ec3e-4a24-958c-af8334ba7a4e",
+      "cited_text": "Mediation between sleep quality, social exclusion and emotional regulation difficulties. The mediating role of social exclusion was marginal and not statistically significant, with an estimate of 0.15 ( SE = 0.10, Z = 1.47, 95% CI [-0.03, 0.37]). Testing the mediation role of self-control between sleep quality and emotional regulation difficulties. The influence of self-control as a mediator also did not reach significance, with an estimate of 0.26 ( SE = 0.24, Z = 1.08, 95% CI [-0.21, 0.70]). The chained mediation role of daytime dysfunction and social exclusion between sleep quality and emotional regulation difficulties. Among more complex mediating pathways, the combined effect of daytime dysfunction and social exclusion was significant, with an estimate of 0.09 ( SE = 0.05, Z = 1.94, 95% CI [0.01, 0.20])."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 24,
+      "chunk_id": "05e996ad-f72d-4f75-b6dc-b4aeb13b2f32",
+      "cited_text": "The chained mediation role of daytime dysfunction and self-control between sleep quality and emotional regulation difficulties. The pathway through daytime dysfunction and self-control was notably significant, yielding an estimate of 0.65 ( SE = 0.13, Z = 5.05, 95% CI [0.42, 0.91]), indicating a strong mediating effect. The chained mediation role of social exclusion and self-control between sleep quality and emotional regulation difficulties. The mediating effect through social exclusion and self-control as mediators was not significant. However, the comprehensive pathway encompassing daytime dysfunction, social exclusion, and self-control presented a significant mediating effect, with an estimate of 0.06 ( SE = 0.03, Z = 2.13, 95% CI [0.01, 0.11])."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 25,
+      "chunk_id": "e58aae67-23de-4934-9cd4-ca12d5aa723f",
+      "cited_text": "P -values adjusted using the Benjamini-Hochberg procedure did not significantly alter our findings, supporting the robustness of our results. The comprehensive analysis elucidates the nuanced and interconnected pathways through which sleep quality can influence emotional regulation, highlighting the importance of targeting multiple mediatory mechanisms in interventions designed to improve emotional regulation by enhancing sleep quality. Discussion This study delved into how sleep quality impacts difficulties in emotional regulation through mediators such as daytime dysfunction, social exclusion, and self-control. The findings indicate that the direct effect of sleep quality on emotional regulation difficulties is not significant. However, its influence through several mediating pathways is significant. Specifically, there is a significant mediating effect of sleep quality through daytime dysfunction on emotional regulation difficulties, highlighting the pivotal role of daytime dysfunction in the connection between sleep and emotions. Additionally, sleep quality impacts emotional regulation through social exclusion, suggesting a bridging role of social interactions between sleep and emotions. Although the effect of sleep quality through self-control on emotional regulation difficulties is not significant, significance emerges in more complex mediating pathways. The combined impact of sleep quality through daytime dysfunction and social exclusion on emotional regulation difficulties, as well as through the comprehensive pathway involving daytime dysfunction, social exclusion, and self-control, is significant, revealing the integrated role of these factors in emotional regulation. These findings underscore the importance of improving sleep quality for enhancing emotional health and hint at the critical roles of daytime dysfunction, social interactions, and individual self-control in this process."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 26,
+      "chunk_id": "a7cdfaf3-ae4f-419b-a8b7-1dd01d368576",
+      "cited_text": "Univariate analysis of variance (ANOVA) has revealed marked age-related disparities between junior high school grades (7th and 8th grades) and senior high school grades (10th and 11th grades) across a range of variables. Students in the junior high grades exhibit significantly superior sleep quality and self-control compared to their senior high counterparts, accompanied by reduced daytime dysfunction and emotional dysregulation. Notably, no significant variation exists among the grades concerning social exclusion. Specifically, both 7th and 8th graders demonstrate significantly higher sleep quality than 10th and 11th graders, while also encountering fewer issues related to daytime functional impairment and emotional dysregulation, and exhibiting enhanced self-regulatory capabilities. Intriguingly, no statistically significant differences are observed between the 7th and 8th grades across these measured parameters. Similarly, the 10th and 11th grades do not differ significantly from each other across the examined variables, pointing to a similar trend of consistency within the senior high context. Independent samples t-tests revealed no statistically significant differences between genders concerning sleep quality or experiences of social exclusion. However, significant differences emerged in terms of daytime dysfunction, self-control, and emotion regulation difficulties, where males exhibited higher functioning, better self-control, and less difficulty in emotion regulation compared to females. Given the significant differences observed across demographic variables such as age and class, we will incorporate these variables as covariates in our analysis."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 27,
+      "chunk_id": "8b8221d2-2ab7-4e04-bac3-42744a03f67d",
+      "cited_text": "Conclusion The aim of this study is to provide new insights into the development of effective intervention measures to improve sleep and mental health in adolescents. Keywords: Adolescents, Sleep quality, Daytime dysfunction, Social exclusion, Self-control, Emotion regulation, Chained mediation effects Introduction Emotion regulation, the process through which individuals influence their own emotional experiences and expressions, is particularly critical for the psychological health and social development of middle school students [ 1 ]. Adolescence represents a pivotal period marked by rapid physiological and psychological transformations that intensify challenges associated with emotion regulation [ 2 ]. Evidence suggests that deficiencies in emotion regulation capabilities are linked to a spectrum of mental health issues, including anxiety, depression, and behavioral problems [ 3 ]. Furthermore, recent studies indicate that over 40% of middle school students report difficulties in emotion regulation, which significantly correlates with future mental health problems [ 4 ]. However, schools often prioritize academic achievement, overlooking the importance of developing emotion regulation skills [ 5 ]."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 28,
+      "chunk_id": "53378baf-17c4-49bc-abb9-35c77b5785f1",
+      "cited_text": "Wenjuan Wang, Yuqiong Zhu and Hang Yu contributed equally to this work. References Gross JJ. Emotion regulation: current status and future prospects. Psychol Inq. 2015;26(1):1–26. doi: 10.1080/1047840X.2014.940781. [ DOI ] [ Google Scholar ] Silk JS, Steinberg L, Morris AS. Adolescents' emotion regulation in daily life: links to depressive symptoms and problem behavior. Child Dev. 2003;74(6):1869–80. doi: 10.1046/j.1467-8624.2003.00643.x. [ DOI ] [ PubMed ] [ Google Scholar ] Compas BE, Jaser SS, Bettis AH, Watson KH, Gruhn MA, Dunbar JP, et al. Coping, emotion regulation, and psychopathology in childhood and adolescence: a meta-analysis and narrative review. Psychol Bull. 2017;143(9):939–91. doi: 10.1037/bul0000110. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 29,
+      "chunk_id": "0d6623d7-d77d-45ee-954a-a235b687962f",
+      "cited_text": "McLaughlin KA, Hatzenbuehler ML, Hilt LM. Emotion dysregulation as a mechanism linking stress exposure to adolescent internalizing disorders. J Abnorm Child Psychol. 2011;39(7):1111–22. doi: 10.1007/s10802-012-9629-4. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Roeser RW, Eccles JS, Sameroff AJ. School as a context of early adolescents' academic and social-emotional development: a summary of research findings. Elementary School J. 2000;100(5):443–71. doi: 10.1086/499650. [ DOI ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 30,
+      "chunk_id": "79d159b6-e1f5-482f-8bdf-1c3b7b153964",
+      "cited_text": "The quality of sleep significantly impacts emotion regulation. Insufficient sleep has been firmly established as both a risk factor and a maintaining element for mental health issues, with emotion regulation serving as a crucial intermediary [ 6 ]. Research has illuminated a profound interconnection between sleep and emotion regulation, highlighting that high-quality sleep is fundamental to emotional stability and overall psychological well-being [ 7 , 8 ]. Close associations have been documented between sleep quality and difficulties in emotion regulation [ 7 ]. Adequate sleep is considered crucial for emotional stability and mental well-being [ 8 ]. The influence of sleep on emotion regulation manifests primarily in two aspects: emotional recognition and emotional response. For instance, sleep deprivation can impair the functioning of brain regions responsible for processing emotional information, such as the amygdala and prefrontal cortex, thus reducing the accuracy of emotional recognition [ 9 ]. Moreover, poor sleep quality can heighten negative emotional responses, potentially leading to an increase in symptoms of anxiety and depression [ 8 , 10 ]. Research has found that adolescents with insufficient sleep are more prone to emotional volatility and impulsive behaviors [ 11 ]. Additionally, the impact of sleep on emotion regulation can also be understood from the perspectives of stress response and recovery; sleep deprivation can lead to an exaggerated response to stress and elevated cortisol levels, thereby affecting emotional stability [ 12 ]. Chronic sleep insufficiency may result in a state of chronic stress, further exacerbating difficulties in emotion regulation [ 13 ]."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 31,
+      "chunk_id": "e88cc655-2069-416e-ba7f-e66bd9e00e34",
+      "cited_text": "Yoo SS, Gujar N, Hu P, Jolesz FA, Walker MP. The human emotional brain without sleep — a prefrontal amygdala disconnect. Curr Biol. 2007;17(20):R877–8. doi: 10.1016/j.cub.2007.08.007. [ DOI ] [ PubMed ] [ Google Scholar ] Baglioni C, Spiegelhalder K, Lombardo C, Riemann D. Sleep and emotions: a focus on insomnia. Sleep Med Rev. 2010;14(4):227–38. doi: 10.1016/j.smrv.2009.10.007. [ DOI ] [ PubMed ] [ Google Scholar ] Baum KT, Desai A, Field J, Miller LE, Rausch J, Beebe DW. Sleep restriction worsens mood and emotion regulation in adolescents. J Child Psychol Psychiatry. 2014;55(2):180–90. doi: 10.1111/jcpp.12125. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 32,
+      "chunk_id": "f528d90d-e918-4e49-8350-d05f58389b00",
+      "cited_text": "Palmer CA, Alfano CA. Sleep and emotion regulation: an organizing, integrative review. Sleep Med Rev. 2017;31:6–16. doi: 10.1016/j.smrv.2015.12.006. [ DOI ] [ PubMed ] [ Google Scholar ] Dahl RE, Lewin DS. Pathways to adolescent health sleep regulation and behavior. J Adolesc Health. 2002;31(6):175–84. doi: 10.1016/S1054-139X(02)00506-2. [ DOI ] [ PubMed ] [ Google Scholar ] Walker MP. The role of sleep in cognition and emotion. Ann N Y Acad Sci. 2009;1156:168–97. doi: 10.1111/j.1749-6632.2009.04416.x. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 33,
+      "chunk_id": "13d962f1-6063-4751-8ecc-9f014773610f",
+      "cited_text": "Minkel JD, Moreta MC, Muto J, Htaik O, Jones C, Basner M, et al. Sleep deprivation potentiates HPA axis stress reactivity in healthy adults. Health Psychol. 2012;31(6):897. doi: 10.1037/a0034219. [ DOI ] [ PubMed ] [ Google Scholar ] Kahn M, Sheppes G, Sadeh A. Sleep and emotions: bidirectional links and underlying mechanisms. Int J Psychophysiol. 2013;89(2):218–28. doi: 10.1016/j.ijpsycho.2013.05.010. [ DOI ] [ PubMed ] [ Google Scholar ] Carskadon MA. Sleep in adolescents: the Perfect Storm. Pediatr Clin. 2011;58(3):637–47. doi: 10.1016/j.pcl.2011.03.003. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 34,
+      "chunk_id": "7b4b1a7a-4df4-456b-a380-47bde656f42b",
+      "cited_text": "Poor sleep quality has a profound and multifaceted impact on adolescents, extending far beyond mere tiredness to encompass a range of cognitive, emotional, and social dysfunctions. Daytime dysfunction significantly compromises adolescents' physical health and has far-reaching implications for their psychological well-being and social life [ 14 ], while poor sleep quality has a direct impact on daytime dysfunction, leading to cognitive decline manifesting as diminished attention, impaired memory, and compromised decision-making abilities [ 15 ]. The Cognitive Resource Theory posits that individuals rely on limited cognitive resources when engaging in cognitive tasks [ 16 ], thus insufficient sleep can reduce the cognitive resources available for effectively social interactions, self-control, and regulating emotions."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 35,
+      "chunk_id": "67be5e9b-5754-4a7c-a83a-cf7500ce178c",
+      "cited_text": "According to cognitive resource theory, poor social perception and cognition resulting from sleep deprivation make it difficult for individuals to accurately interpret social cues and understand others' emotions [ 17 ]. This can result in social awkwardness or inappropriate social behaviors, leading to social exclusion [ 17 ]. Adolescents facing sleep-related issues are particularly susceptible to experiencing heightened levels of anxiety and discomfort in social settings, potentially leading to feelings of alienation and social exclusion [ 18 ]. This sense of isolation can be further exacerbated by the negative impact of sleep deprivation on academic performance, which in turn can diminish social standing and strain peer relationships [ 19 ]. Moreover, the detrimental effects of sleep deprivation extend to self-regulatory processes, particularly impairing the functionality of the prefrontal cortex, a brain region integral to self-control [ 20 , 21 ]. The compromised self-control can manifest in increased impulsivity, difficulty in planning, and challenges in executing complex tasks, further complicating adolescents' emotion regulation. Adolescence is a critical period of brain development maturation, and insufficient sleep may have a negative impact on the prefrontal cortex, which in turn affects an individual's self-control ability [ 22 ]. Existing studies have explored the association between sleep and self-control using various methodologies. For instance, Fava et al. employed a longitudinal design to examine the impact of sleep patterns on self-regulatory behaviors in adolescents, highlighting the persistent effects of sleep deprivation on prefrontal cortex development and subsequent self-control difficulties [ 23 ]. Similarly, Lau et al. utilized a combination of self-reported sleep measures and neuroimaging techniques to investigate the neural mechanisms underlying the sleep-self-control relationship, finding that poor sleep quality is associated with decreased activation in prefrontal cortical regions during tasks requiring self-regulation [ 24 ]."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 36,
+      "chunk_id": "490ab2aa-66d0-4e42-b369-abef8b063cee",
+      "cited_text": "This study demonstrated that poor sleep quality significantly and positively affects daytime dysfunction. Previous research has highlighted that poor sleep quality can lead to mental disorders and physical health issues [ 18 ]. Insufficient or poor-quality sleep may result in decreased attention, delayed response times, and emotional fluctuations, thereby impacting daytime work and learning efficiency [ 40 ]. Furthermore, the connection between daytime dysfunction and difficulties in emotional regulation was emphasized in this study. Poor sleep quality affects daytime dysfunction not only directly but also indirectly by influencing individuals' daytime dysfunction to affect their emotional regulation. This finding extends the research by Kayaba et al. (2020), who observed that sleep problems affect students' daytime dysfunction, including emotional fluctuations and social interactions. Our study further unveils the links between daytime dysfunction, social exclusion, and self-control. Daytime dysfunction may lead to an increased sense of social exclusion among adolescents in social settings, which in turn impacts their self-control capabilities. This intricate interplay underscores that daytime dysfunction is not merely a mental health issue but also a key factor affecting adolescents' social interactions and emotional regulation."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 37,
+      "chunk_id": "33b65fb9-d25d-470d-8585-12b95801279f",
+      "cited_text": "Walker MP, Stickgold R. Sleep, memory, and plasticity. Ann Rev Psychol. 2006;57:139–66. doi: 10.1146/annurev.psych.56.091103.070307. [ DOI ] [ PubMed ] [ Google Scholar ] Vecchio RP. Theoretical and empirical examination of cognitive resource theory. J Appl Psychol. 1990;75(2):141–7. doi: 10.1037/0021-9010.75.2.141. [ DOI ] [ Google Scholar ] Walker MP, van der Helm E. Overnight therapy? The role of sleep in emotional brain processing. Psychol Bull. 2009;135(5):731–48. doi: 10.1037/a0016570. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 38,
+      "chunk_id": "7aaae94f-3b87-4cd8-855d-dc97d9180eb2",
+      "cited_text": "Gupta M, Sharma A. Sleep deprivation and its impact on social interaction and anxiety in adolescents. J Adolesc Health. 2021;68(4):731–6. [ Google Scholar ] Ding Q, Dong S, Zhang Y. Does parental phubbing aggravates adolescent sleep quality problems? Front Psychol. 2023;14:1094488. doi: 10.3389/fpsyg.2023.1094488. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Muzur A, Pace-Schott EF, Hobson JA. The prefrontal cortex in sleep. Trends Cogn Sci. 2002;6(11):475–81. doi: 10.1016/S1364-6613(02)01992-7. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 39,
+      "chunk_id": "0e151d75-55e8-4964-b67d-20b8ea241c69",
+      "cited_text": "Malhotra NK, Kim SS, Patil A. Common method variance in IS Research: a comparison of alternative approaches and a reanalysis of Past Research. Manage Sci. 2006;52(12):1865–83. doi: 10.1287/mnsc.1060.0597. [ DOI ] [ Google Scholar ] Kayaba M, Matsushita T, Enomoto M, Kanai C, Katayama N, Inoue Y, et al. Impact of sleep problems on daytime function in school life: a cross-sectional study involving Japanese university students. BMC Public Health. 2020;20:371. doi: 10.1186/s12889-020-08483-1. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hawkley LC, Cacioppo JT. Loneliness matters: a theoretical and empirical review of consequences and mechanisms. Ann Behav Med. 2010;40(2):218–27. doi: 10.1007/s12160-010-9210-8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Nolen-Hoeksema S. Emotion regulation and psychopathology: the role of gender. Ann Rev Clin Psychol. 2012;8:161–87. doi: 10.1146/annurev-clinpsy-032511-143109. [ DOI ] [ PubMed ] [ Google Scholar ] Rose AJ, Rudolph KD. A review of sex differences in peer relationship processes: potential trade-offs for the emotional and behavioral development of girls and boys. Psychol Bull. 2006;132(1):98–131. doi: 10.1037/0033-2909.132.1.98. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Zimmer-Gembeck MJ, Collins WA. Autonomy development during adolescence. In: Adams GR, Berzonsky MD, editors. Blackwell handbook of adolescence. Blackwell Publishing; 2003. pp. 175–204. Shochat T, Cohen-Zion M, Tzischinsky O. Functional consequences of inadequate sleep in adolescents: a systematic review. Sleep Med Rev. 2014;18(1):75–87. doi: 10.1016/j.smrv.2013.03.005. [ DOI ] [ PubMed ] [ Google Scholar ] Lamb ME, Lewis C. Father-child relationships. In: Cabrera N, Tamis-LeMonda CS, editors. Handbook of father involvement: multidisciplinary perspectives. 2nd ed. Routledge; 2013. pp. 119–34. Bowlby J. Attachment and loss: Vol. 1. Attachment. 2nd ed. Basic Books; 1982."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 40,
+      "chunk_id": "54c76f19-db23-47ea-9d6a-b5ca95ae58fa",
+      "cited_text": "Harrison Y, Horne JA. The impact of sleep deprivation on decision making: a review. J Experimental Psychology: Appl. 2000;6(3):236–49. doi: 10.1037//1076-898x.6.3.236. [ DOI ] [ PubMed ] [ Google Scholar ] Dahl RE. The impact of inadequate sleep on children's daytime cognitive function. Semin Pediatr Neurol. 1996;3(1):44–50. doi: 10.1016/S1071-9091(96)80028-3. [ DOI ] [ PubMed ] [ Google Scholar ] Fava NM, Meldrum RC, Villar MG, Zucker RA, Trucco EM. Adverse childhood experiences, sleep problems, low self-control, and adolescent delinquency: a longitudinal serial mediation analysis. Dev Psychopathol. 2022;35(4):1868–77. doi: 10.1017/S0954579422000530. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lau EYY, Wong ML, Lam YC, Lau KNT, Chung KF, Rusak B. Sleep and Inhibitory Control over Mood-Congruent Information in emerging adults with depressive disorder. Psychosom Med. 2021;83(9):1004–12. doi: 10.1097/PSY.0000000000000996. [ DOI ] [ PubMed ] [ Google Scholar ] Eisenberger NI, Lieberman MD. Why it hurts to be left out: the neurocognitive overlap between physical and social pain. The social outcast: Psychology; 2013. pp. 109–27. [ Google Scholar ] Baumeister RF, DeWall CN, Ciarocco NJ, Twenge JM. Social exclusion impairs self-regulation. J Personal Soc Psychol. 2005;88(4):589–604. doi: 10.1037/0022-3514.88.4.589. [ DOI ] [ PubMed ] [ Google Scholar ] Twenge JM, Catanese KR, Baumeister RF. Social exclusion and the deconstructed state: time perception, meaninglessness, lethargy, lack of emotion, and self-awareness. J Personal Soc Psychol. 2001;81(3):409–23. doi: 10.1037/0022-3514.85.3.409. [ DOI ] [ PubMed ] [ Google Scholar ] Crowley SJ, Velez SL, Killen LG, Cvengros JA, Fogg LF, Eastman CI. Extending weeknight sleep of delayed adolescents using weekend morning bright light and evening time management. Sleep. 2022;46(1). [ DOI ] [ PMC free article ] [ PubMed ] Liu X, Tang M, Hu L. Reliability and validity of the Pittsburgh Sleep Quality Index. Chin J Psychiatry. 1996;29(2):103–7. [ Google Scholar ] Zhang D, Huang L, Dong Y. Reliability and validity of the Ostracism Experience Scale for adolescents in Chinese Adolescence. Chin J Clin Psychol. 2018;26(06):1123–6. [ Google Scholar ] Liu Y. A study on the relationship between self-control, understanding of social support and mobile phone dependence in middle school students [Master ]. Minnan Normal University; 2018. Yin l. Study on the relationship and intervention of academic self-efficacy, self-control and academic procrastination in junior middle school students [硕士]. Central China Normal University; 2023. Wang G, Guo W, Shen J. Validity and reliability of the brief version of the difficulties in emotion regulation scale in Chinese College Students. Chin J Clin Psychol. 2021;29(05):956–61. [ Google Scholar ] Demirpence Secinti D, Sen E. Reliability and validity of the brief version of the difficulties in emotion regulation scale in a sample of Turkish adolescents. BMC Psychol. 2023;11(1):165. doi: 10.1186/s40359-023-01199-y. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hayes AF, Rockwood NJ. Conditional process analysis: concepts, computation, and advances in the modeling of the contingencies of mechanisms. Am Behav Sci. 2019;64(1):19–54. doi: 10.1177/0002764219859633. [ DOI ] [ Google Scholar ] Preacher KJ, Hayes AF. Asymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models. Behav Res Methods. 2008;40(3):879–91. doi: 10.3758/BRM.40.3.879. [ DOI ] [ PubMed ] [ Google Scholar ] Benjamini Y, Hochberg Y. Controlling the false Discovery rate: a practical and powerful Approach to multiple testing. J Roy Stat Soc: Ser B (Methodol) 1995;57(1):289–300. doi: 10.1111/j.2517-6161.1995.tb02031.x. [ DOI ] [ Google Scholar ] Tang D, Zhonglin W. Statistical approaches for Testing Common Method Bias: problems and suggestions. J Psychol Sci. 2020;43(1):215–23. [ Google Scholar ]"
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 41,
+      "chunk_id": "f44ee8a5-65cf-4d9f-b91c-7a2ec7ca3138",
+      "cited_text": "The Social Pain Overlap Theory (SPOT) posits that the brain regions involved in processing physical pain overlap significantly with those involved in processing social pain, such as feelings of rejection or exclusion. According to Eisenberger and Lieberman [ 25 ], this theory suggests that social exclusion triggers a response in the brain similar to that of physical pain, which can have profound effects on emotional and cognitive functioning. Some empirical findings suggested that social exclusion invokes negative emotions such as loneliness, depression, and anxiety, which can undermine self-control and emotion regulation capacities [ 26 ]. Grappling with feelings of rejection may deplete the cognitive resources necessary for effective self-control, leaving individuals less equipped to manage their emotional responses adaptively. Some research found that individuals who experience social exclusion may be more inclined to engage in impulsive behaviors, such as overeating, risky activities, or aggressive actions, as a coping mechanism to counteract feelings of rejection [ 26 , 27 ]. These impulsive behaviors signify a lapse in self-control. The depletion of cognitive resources, coupled with an increase in behavioral impulsivity, further exacerbates the challenges faced by adolescents in maintaining self-control and regulating emotions effectively [ 27 ]."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 42,
+      "chunk_id": "a1d77804-e6f2-4e0d-a9d6-a3306bad99df",
+      "cited_text": "Some of the covariates included in this study are noteworthy. The current study delineates significant gender disparities across various constructs. Specifically, females are more likely to experience difficulties in emotion regulation, daytime dysfunction, and self-control challenges compared to males. However, females may be less susceptible to feelings of social exclusion. These findings are consistent with gender-based differences documented in psychological literature, where females often report higher emotional sensitivity and reactivity, potentially leading to greater challenges in emotion regulation [ 42 ]. On the contrary, the lower incidence of social exclusion among females could be related to higher levels of social connectivity and communication skills that are, on average, more developed in females than males [ 43 ]. The effect of grade level was also significant in this study, with an increase in grade corresponding with a decrease in social exclusion and emotion regulation difficulties, but an increase in daytime dysfunction. The reduction in social exclusion and emotional difficulties with ascending grades could be attributed to the development of coping strategies and social skills as students mature [ 44 ]. Conversely, the escalation in daytime dysfunction might be due to the increasing academic demands and the associated stress that could adversely affect sleep quality and daytime alertness [ 45 ]. Furthermore, relationships with parents, particularly fathers, were inversely associated with daytime dysfunction, social exclusion, and self-control. A close relationship with one's father was linked to stronger self-control abilities. Positive parental involvement is known to be associated with better psychological outcomes in children, including greater self-regulation and lower levels of behavioral problems [ 46 ]. This is supported by attachment theory, which posits that secure parent-child relationships provide a foundation for children's emotional and social development [ 47 ]."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 43,
+      "chunk_id": "41c0662b-5a69-491c-a3d1-bf76e3864077",
+      "cited_text": "In summary, the intricate interplay among sleep quality, daytime dysfunction, social exclusion, and self-control collectively impacts adolescents' emotion regulation capabilities. Accordingly, this study proposes that the relationship between sleep quality and emotion regulation difficulties is mediated by three variables: daytime dysfunction, social exclusion, and self-control. These five variables together form a chained mediation effect model that illustrates the influence of sleep quality on emotion regulation difficulties."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 44,
+      "chunk_id": "34b30b95-496f-4047-b991-18a6dc908f53",
+      "cited_text": "This study selected participants through a random sampling of students from four different schools, including both junior and senior high schools, ensuring sample diversity and representativeness and thereby enhancing the generalizability of the findings. Moreover, the study innovatively applied a chained mediation model to explore how sleep quality, daytime dysfunction, social exclusion, and self-control jointly influence difficulties in emotion regulation. This method offers a more nuanced understanding and explanation than traditional correlational studies. Through the application of the chained mediation model, we revealed how multiple factors, such as daytime dysfunction, social exclusion, and self-control, collectively affect emotion regulation difficulties, offering new perspectives and strategies for interventions. Future research could further explore other potential mediators, such as psychological stress, cognitive functions, or family environment, to provide a more comprehensive understanding of these psychological phenomena. Based on the findings of this study, future interventions could be developed to improve sleep quality, enhance self-control, and alleviate social exclusion, with an assessment of their effectiveness in ameliorating emotional regulation difficulties."
+    },
+    {
+      "source_id": "f6ed7884-072a-46f5-81a4-c489fa90407f",
+      "citation_number": 45,
+      "chunk_id": "1f268f3e-bbc6-475e-af98-01d0050f3e83",
+      "cited_text": "Conclusion In summary, our findings indicate that poor sleep quality significantly contributes to increased daytime dysfunction in adolescents, which in turn affects social exclusion, self-control abilities and emotion regulation difficulties. Social exclusion mediates the relationship between sleep quality and emotion regulation difficulties. This study offers insights for the development of effective interventions aimed at improving sleep and psychological well-being in adolescents. Acknowledgements We are very grateful for the support of the researchers who conducted these surveys, the Bengbu Institute of Educational Sciences, and the participants who collaborated with us."
+    }
+  ]
+}

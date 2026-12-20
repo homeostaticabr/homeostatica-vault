@@ -1,0 +1,378 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Oh H, Lee D, Cho H [1-3].\n- **Exact Full Title:** The differential roles of shame and guilt in the relationship between self-discrepancy and psychological maladjustment [1-3].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Frontiers in Psychology* (*Front. Psychol.*), 2023, Volume 14 (Issue: `[Not reported in source]`; Pages: `[Not reported in source]`, Article 1215177), DOI: `10.3389/fpsyg.2023.1215177`, URL: `https://doi.org/10.3389/fpsyg.2023.1215177` [1-4].\n- **Study Design:** Cross-sectional online survey study employing correlational analysis, confirmatory factor analysis (CFA), and structural equation modeling (SEM) with bootstrapped mediation analysis [5-10].\n- **Population / Sample:** *N* = 403 Korean college students (190 men, 213 women), aged 19 years or older (*M* = 21.93, *SD* = 1.82), recruited as a non-clinical sample via the online survey platform dataSpring [6].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs and Psychometric Instruments Measured:**\n  - **Self-Discrepancy (Actual/Ideal and Actual/Ought):** Assessed using Seo's (1996) Korean adaptation of the Selves-Questionnaire (originally Higgins et al., 1985), comprising 22 opposite adjectival pairs across actual, ideal, and ought self-domains rated on 9-point Likert-type scales centered at 0 (0 = not at all; 4 = strongly agree) [11]. Internal consistency (Cronbach's \\\\(\\alpha\\\\)) in this study was 0.88 (actual), 0.95 (ideal), and 0.95 (ought) [11].\n  - **Shame and Guilt:** Assessed using the shame and guilt subscales of the Korean version (Song, 2008) of the Test of Self-Conscious Affect (TOSCA-3; Tangney et al., 1989), a 16-item scenario-based measure rated on a 5-point Likert scale (1 = not likely; 5 = very likely) [12]. Internal consistency in this study was 0.85 for shame and 0.79 for guilt [12].\n  - **Depression:** Assessed using the 20-item Korean version (Chon et al., 2001) of the Center for Epidemiological Studies Depression Scale (CES-D; Radloff, 1977) on a 4-point Likert scale (0 = almost never; 3 = almost all of the time); Cronbach's \\\\(\\alpha\\\\) = 0.92 [13].\n  - **State Anxiety:** Assessed using the 20-item state anxiety subscale of the Korean State–Trait Anxiety Inventory (K-STAI; Hahn et al., 1996; original STAI-Y by Spielberger, 1983) on a 4-point Likert scale (1 = strongly disagree; 4 = strongly agree); Cronbach's \\\\(\\alpha\\\\) = 0.94 [14].\n  - No biological biomarkers, neuroimaging ROIs, physiological parameters, or experimental tasks were measured [6, 11-14].\n- **Direction of Significant vs. Non-Significant Effects:**\n  - **Descriptive Statistics and Bivariate Correlations (*N* = 403):** Mean scores were 1.95 (*SD* = 1.00) for actual/ideal self-discrepancy, 1.81 (*SD* = 0.93) for actual/ought self-discrepancy, 2.89 (*SD* = 0.69) for shame, 3.78 (*SD* = 0.52) for guilt, 1.08 (*SD* = 0.58) for depression, and 2.39 (*SD* = 0.62) for anxiety [8]. All variables were significantly positively correlated (*p* < 0.001, except guilt and anxiety at *r* = 0.11, *p* < 0.05), **with the sole exception of guilt and depression, which showed no significant correlation (*r* = 0.08, *p* > 0.05)** [8, 15]. Specifically, guilt correlated positively with actual/ideal self-discrepancy (*r* = 0.32, *p* < 0.001), actual/ought self-discrepancy (*r* = 0.25, *p* < 0.001), shame (*r* = 0.32, *p* < 0.001), and anxiety (*r* = 0.11, *p* < 0.05) [8].\n  - **Measurement Model and SEM Comparison:** CFA using three item parcels per latent variable demonstrated good fit (CFI = 0.956, TLI = 0.944, RMSEA = 0.065, 90% CI: 0.057–0.074; factor loadings \\\\(\\beta\\\\) = 0.75–0.90) [7, 8]. The partial mediation model (\\\\(\\chi^2\\\\) = 401.843, AIC = 525.840) fit significantly better than the full mediation model (\\\\(\\chi^2\\\\) = 414.008, AIC = 534.008; \\\\(\\Delta\\chi^2(2)\\\\) = 12.165, *p* < 0.01) [16].\n  - **Structural Path Coefficients (Final Partial Mediation Model):**\n    - Actual/ideal self-discrepancy → Shame: *B* = 0.27, SE = 0.04, \\\\(\\beta\\\\) = 0.43, *t* = 7.60, *p* < 0.001 (\\\\(R^2\\\\) = 0.184) [17, 18].\n    - Actual/ought self-discrepancy → Guilt: *B* = 0.17, SE = 0.03, \\\\(\\beta\\\\) = 0.31, *t* = 5.40, *p* < 0.001 (\\\\(R^2\\\\) = 0.096) [17, 18].\n    - Actual/ideal self-discrepancy → Depression (direct path): *B* = 0.09, SE = 0.03, \\\\(\\beta\\\\) = 0.20, *t* = 3.50, *p* < 0.001 (\\\\(R^2\\\\) = 0.175) [17, 18].\n    - Shame → Depression: *B* = 0.21, SE = 0.04, \\\\(\\beta\\\\) = 0.29, *t* = 5.18, *p* < 0.001 [17, 18].\n    - Actual/ought self-discrepancy → Anxiety (direct path): *B* = 0.03, SE = 0.02, \\\\(\\beta\\\\) = 0.06, *t* = 1.11 (non-significant) [17, 18].\n    - Guilt → Anxiety: *B* = 0.10, SE = 0.05, \\\\(\\beta\\\\) = 0.12, *t* = 2.12, *p* < 0.05 (\\\\(R^2\\\\) = 0.023) [17, 18].\n    - Residual covariances were significant between actual/ideal and actual/ought self-discrepancies (\\\\(\\beta\\\\) = 0.83, *t* = 11.38, *p* < 0.001) and between depression and anxiety (\\\\(\\beta\\\\) = 0.51, *t* = 7.71, *p* < 0.001) [17, 18].\n  - **Bootstrapped Mediation Effects (5,000 resamples):**\n    - Actual/ideal self-discrepancy → Shame → Depression: significant indirect effect (*B* = 0.058, *SE* = 0.013, 95% bias-corrected CI: 0.036–0.086), indicating **partial mediation** [5, 9].\n    - Actual/ought self-discrepancy → Guilt → Anxiety: significant indirect effect (*B* = 0.016, *SE* = 0.008, 95% bias-corrected CI: 0.001–0.033), indicating **full mediation** as the direct path was non-significant [5, 9, 19].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Self-Discrepancy Theory and Affective Specificity:** In Higgins's (1987) self-discrepancy theory, actual/ideal discrepancies reflect the absence of positive outcomes (e.g., love, approval) and trigger dejection-related emotions (sadness, frustration, disappointment) and shame, whereas actual/ought discrepancies reflect the presence of negative outcomes and trigger agitation-related emotions (tension, guilt, fear) (Higgins, 1987; Higgins et al., 1986) [20, 21]. Prior empirical findings on specificity have been mixed (Strauman, 1989; Scott & O'Hara, 1993; Mason et al., 2019; Dickson et al., 2019; Tangney et al., 1998; Bruch et al., 2000), prompting recommendations to examine mediating and moderating variables (Boldero et al., 2005; Higgins, 1999) [19, 20, 22].\n- **Cognitive-Evaluative Distinction Between Shame and Guilt:** Both shame and guilt are self-conscious, secondary emotions requiring sophisticated self-reflection and self-evaluative cognitive capacities (Lewis et al., 1992; Tracy & Robins, 2004, 2007) [21, 23]. Drawing on Lewis (1971, 1987) and Tangney et al. (2007), shame directs negative evaluation inward onto the entire self (\"bad self\"; feeling small, defective, worthless, and exposed), motivating behavioral withdrawal (Sabini & Silver, 1997; Tangney, 1993) [23]. In contrast, guilt localizes negative evaluation to specific behaviors or omissions (\"object of reproach\"; Schmader & Lickel, 2006), leaves global identity intact and integrated (Lindsay-Hartz, 1984; Niedenthal et al., 1994), and motivates \"approaching\" reparative actions such as apology, reparation, and confession (Frijda et al., 1989) [23].\n- **Moderators and Pandemic Context:** Cited literature notes that self-discrepancy does not universally elicit shame or guilt (Petrocelli & Smith, 2005; Chung & Cho, 2018) [24]. Fear of negative social evaluation (Liss et al., 2013) and emotional clarity (Won & Kim, 2019) moderate the self-discrepancy–shame link, while emotion regulation and resilience (Gürcan-Yıldırım & Gençöz, 2020) and self-acceptance (Park & Chang, 2017) moderate the actual/ought self-discrepancy–anxiety link [19, 24]. Additionally, COVID-19 studies linked infection and pandemic stressors to shame, guilt over potentially infecting others, fear, worry, and traumatic symptom severity (Haller et al., 2020; Li et al., 2020; Mayer & Vanderheiden, 2021; Hamama & Levin-Dagan, 2022; Cavalera et al., 2023) [25].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items (Guilt)\n\n- **1. Operational Definition:**\n  Guilt is conceptualized in the cited literature as a self-conscious, secondary emotion that relies on advanced cognitive self-reflection and self-assessment (Lewis et al., 1992; Tracy & Robins, 2007) [23]. Unlike shame, which targets the global self, guilt localizes negative valuation in specific behaviors or the lack thereof, leaving the individual's global sense of identity retained, unimpaired, and integrated (Lewis, 1971; Lindsay-Hartz, 1984; Niedenthal et al., 1994; Schmader & Lickel, 2006) [23]. Within Higgins's (1987) self-discrepancy framework, guilt is classified as an agitation-related emotion resulting from perceived mismatches between actual and ought self-state representations [20, 21]. In the authors' study, guilt was operationalized via scenario-based responses on the TOSCA-3 [12].\n\n- **2. Associated or Derived Emotions:**\n  In the authors' empirical sample, guilt was positively correlated with shame (*r* = 0.32, *p* < 0.001) and state anxiety (*r* = 0.11, *p* < 0.05), but showed no significant correlation with depression (*r* = 0.08) [8, 15]. In Higgins's (1987) theoretical framework, guilt co-occurs with other agitation-related emotions such as tension and fear [20]. In cited COVID-19 literature, guilt over potentially infecting others was accompanied by intense fear, worry, and shame [25].\n\n- **3. Phenomenology & Subjective Pain:**\n  Cited literature indicates that awareness of a widening gap between actual and ought or ideal self-states generates tension and feelings of being flawed, inadequate, and sinful (Piers & Singer, 1971; Wurmser, 1981; Morrison, 1989; Barnett et al., 2017) [21]. Although individuals in a guilt state feel bad about themselves for engaging in offensive behavior, guilt is described as less painful than shame because the target of negative evaluation is specific behavior rather than the core of one's identity (Lindsay-Hartz, 1984; Tangney, 1993; Niedenthal et al., 1994) [23].\n\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:**\n  Guilt stems from cognitive incongruity in self-representation—specifically perceived actual/ought self-discrepancy (Festinger, 1957; Higgins, 1987; Tracy & Robins, 2004) [20, 21, 26]. Its evaluative focus centers on specific behaviors or omissions as objects of reproach rather than global self-devaluation (Lewis, 1971; Schmader & Lickel, 2006) [23]. Cited literature also notes that self-discrepancy does not invariably produce guilt, pointing to the role of causal attributions and individual cognitive moderators (Petrocelli & Smith, 2005; Higgins, 1999) [24].\n\n- **7. Compensatory Behavioral Patterns:**\n  Cited literature specifies that because guilt localizes negative evaluation to specific behaviors, it elicits \"approaching\" behavioral tendencies—specifically apology, reparation, and confession—aimed at rectifying the devalued behavior (Frijda et al., 1989; Schmader & Lickel, 2006) [23].\n\n- **10. Main Triggers:**\n  In the authors' model and cited theory, guilt is triggered by perceived actual/ought self-discrepancy (failing to meet duties or obligations; Higgins, 1987) [5, 17, 20], engaging in offensive behavior or failing to perform expected actions [23], everyday interpersonal scenarios (as measured by the TOSCA-3) [12], and real-world events such as the perceived risk of infecting others during the COVID-19 pandemic [25].\n\n- **17. Typical Relational Consequences:**\n  Cited literature indicates that guilt motivates prosocial, \"approaching\" interpersonal responses—apology, reparation, and confession—directed toward repairing the consequences of offensive behavior [23], and in pandemic contexts, reflects interpersonal concern over potentially harming or infecting others [25].\n\n- **19. Protective & Regulation Strategies:**\n  For the actual/ought self-discrepancy–anxiety pathway (which guilt fully mediated in this study), cited literature identifies emotion regulation and resilience (Gürcan-Yıldırım & Gençöz, 2020) as well as self-acceptance (Park & Chang, 2017) as moderators that buffer against anxiety and interpersonal anxiety [19].\n\n- **20. Integrative Psychophysiological Loop:**\n  At the intra-psychological (cognitive–affective–symptom) level, the authors' SEM findings demonstrate a sequential pathway in which perceived cognitive incongruity between actual and ought self-states increases guilt (\\\\(\\beta\\\\) = 0.31, *p* < 0.001), which in turn increases state anxiety (\\\\(\\beta\\\\) = 0.12, *p* < 0.05), fully mediating the actual/ought self-discrepancy–anxiety relationship [5, 9, 17, 18]. No neural or systemic physiological layers were assessed in this study [6, 11-14].\n\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  No biological biomarkers were investigated [6, 11-14]. Empirically, guilt was significantly associated with state anxiety (*r* = 0.11, *p* < 0.05; SEM \\\\(\\beta\\\\) = 0.12, *p* < 0.05) and fully mediated the link between actual/ought self-discrepancy and anxiety, whereas it was not significantly associated with depression (*r* = 0.08) [5, 8, 15, 17, 18]. In cited literature, guilt is associated with psychological distress and traumatic symptom severity related to COVID-19 events (Haller et al., 2020; Hamama & Levin-Dagan, 2022; Cavalera et al., 2023) [25].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Sample Homogeneity and Generalizability:** The sample consisted exclusively of college students in South Korea, limiting generalizability to other cultural regions, age groups, and occupations [27].\n2. **Self-Report Bias:** All constructs were assessed via self-report questionnaires, which are susceptible to social desirability bias; future studies should employ multiple measurement methods [27].\n3. **Unexamined Moderators:** The direct path from actual/ought self-discrepancy to anxiety became non-significant after including guilt as a mediator, indicating that potential moderators (e.g., emotion regulation, resilience, self-acceptance) likely influence this relationship and require further investigation [19].\n4. **Cross-Sectional Design:** Because mediation models were tested using cross-sectional data, causal inferences cannot be drawn; longitudinal and experimental studies are needed [10].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 4, 6, 8, 9, 11, 12, 13, 14, 15, 16, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Guilt\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "532ce5ee-22c9-4778-8bc0-2844d1f29981",
+  "sources_used": [
+    "35dd0f6b-1667-4ddc-91c6-87be7a807625"
+  ],
+  "citations": {
+    "1": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "2": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "3": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "4": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "5": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "6": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "7": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "8": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "9": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "10": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "11": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "12": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "13": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "14": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "15": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "16": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "17": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "18": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "19": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "20": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "21": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "22": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "23": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "24": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "25": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "26": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+    "27": "35dd0f6b-1667-4ddc-91c6-87be7a807625"
+  },
+  "references": [
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 1,
+      "chunk_id": "186e932d-5103-4b88-93e9-3870eac14035",
+      "cited_text": "BRIEF RESEARCH REPORT article Front. Psychol., 27 September 2023 Sec. Health Psychology Volume 14 - 2023 | https://doi.org/10.3389/fpsyg.2023.1215177 The differential roles of shame and guilt in the relationship between self-discrepancy and psychological maladjustment H O Hyunjoo Oh 1 D L Dong-gwi Lee 1 * H C Hunggu Cho 2 Department of Psychology, Yonsei University, Seoul, Republic of Korea Counseling and Psychological Services, College of Education and Human Development, Atlanta, GA, United States"
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 2,
+      "chunk_id": "f1a8ac90-1e28-4f16-a4a0-324e0eeed07c",
+      "cited_text": "Summary Keywords self-discrepancy, shame, guilt, depression, anxiety Citation Oh H, Lee D and Cho H (2023) The differential roles of shame and guilt in the relationship between self-discrepancy and psychological maladjustment. Front. Psychol. 14:1215177. doi: 10.3389/fpsyg.2023.1215177 Received 02 May 2023 Accepted 07 September 2023 Published 28 September 2023 Volume 14 - 2023 Edited by Cesare Massimo Cavalera, Catholic University of the Sacred Heart, Italy Reviewed by Peter Taylor, The University of Manchester, United Kingdom; Md. Shahin Parvez, First Capital University of Bangladesh, Bangladesh"
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 3,
+      "chunk_id": "135ded42-a8b4-44a2-a092-4fd35284fe3f",
+      "cited_text": "Copy to clipboard Citation Oh H, Lee D and Cho H (2023) The differential roles of shame and guilt in the relationship between self-discrepancy and psychological maladjustment. Front. Psychol. 14:1215177. doi: 10.3389/fpsyg.2023.1215177 Copy citation Export citation file BibTex EndNote Reference Manager Simple Text file Facebook X LinkedIn [](mailto:?subject=Interesting science article: The differential roles of shame and guilt in the relationship between self-discrepancy and psychological maladjustment&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"The differential roles of shame and guilt in the relationship between self-discrepancy and psychological maladjustment\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1215177/full)[Email](mailto:?subject=Interesting science article: The differential roles of shame and guilt in the relationship between self-discrepancy and psychological maladjustment&body=Hi!!%0D%0A%0D%0AI think you might find interesting the article \"The differential roles of shame and guilt in the relationship between self-discrepancy and psychological maladjustment\".%0D%0A%0D%0AYou can read more about it here: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1215177/full) WeChat Data Sheet 1.PDF Guidelines Author guidelines Services for authors Policies and publication ethics Editor guidelines Fee policy Explore Articles Research Topics Journals How we publish Outreach Frontiers Forum Frontiers Policy Labs Frontiers for Young Minds Frontiers Planet Prize Connect Help center Emails and alerts Contact us Submit Career opportunities"
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 4,
+      "chunk_id": "5f0ed75d-43ef-4fc0-a317-ff1720d00d86",
+      "cited_text": "Articles Research Topics Editorial board About journal About journal Scope Field chief editors Mission & scope Facts Journal sections Open access statement Copyright statement Quality For authors Why submit? Article types Author guidelines Editor guidelines Publishing fees Submission checklist Contact editorial office Submit your research Search Login BRIEF RESEARCH REPORT article Front. Psychol., 27 September 2023 Sec. Health Psychology Volume 14 - 2023 | https://doi.org/10.3389/fpsyg.2023.1215177"
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 5,
+      "chunk_id": "f0dd42a4-c231-4ce2-afee-f176653ffde0",
+      "cited_text": "Article metrics View details Abstract The self-discrepancy theory proposes that having inconsistent self-representations can trigger feelings of shame and guilt, leading to experiences of depression and anxiety. The aim of this study was to determine the distinct characteristics of each shame and guilt in relation to the connection between actual/ideal self-discrepancy and depression, as well as actual/ought self-discrepancy and anxiety. A total of 403 participants completed an online questionnaire assessing their self-discrepancy, shame, guilt, depression, and anxiety. Correlational analysis and structural equation modeling (SEM) analysis were used to assess the goodness of fit of the proposed model and the structural relationships between the variables. The key findings were as follows: (1) There were positive correlations among actual/ideal self-discrepancy, actual/ought self-discrepancy, shame, guilt, depression, and anxiety; (2) Shame partially mediated the association between actual/ideal self-discrepancy and depression; and (3) Guilt fully mediated the association between actual/ought self-discrepancy and anxiety. These outcomes uphold the self-discrepancy theory by confirming a distinct intra-psychological process involving shame and guilt. Each type of self-discrepancy was related to experiences of depression and anxiety. Our data suggest that researchers and practitioners should prioritize shame and guilt when examining individuals' self-discrepancy and related mental health challenges."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 6,
+      "chunk_id": "53cc5c05-aa40-4b16-b0d4-711c94e86021",
+      "cited_text": "A total of 403 Korean college students ( 190 men, 213 women) aged 19 or over participated in this study ( M = 21.93, SD = 1.82). Data were collected via an online survey platform, dataSpring. The participants provided informed consent online before starting the survey. Those who completed the survey were rewarded with points that were converted into cash. All research methods and procedures were approved by the university's institutional review board (IRB approval number: 7001988-202102-HR-990-06)."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 7,
+      "chunk_id": "e9577944-43f6-4d48-94c4-5ec23cea3e54",
+      "cited_text": "Data analysis Statistical analyses were conducted to examine the structural relationships among self-discrepancies (actual/ideal and actual/ought), shame, guilt, depression, and anxiety using structural equation modeling (SEM) in the AMOS program. As the “unidimensionality” of all variable structures is established, the item parceling approach was adopted to test the proposed model ( Russell et al., 1998 ; Bandalos, 2002 ). Following the suggestion that subgroups are formed through item parceling by calculating the mean scores of each item ( Little et al., 2013 ), we parceled each latent variable into three subgroups with the factor loading of each item. We aimed to balance the factor loading of each item parcel by pairing higher factor loaded items with lower factor loaded items ( Seo, 2010 ). The goodness of fit of the proposed model was assessed using the Root Mean Squared Error Approximation (RMSEA) index, Comparative Fit Index (CFI), and Tucker-Lewis Index (TLI). Bootstrapping was used to examine the total and indirect effects ( Shrout and Bolger, 2002 ). The parameters reported in the path analyses are obtained using maximum likelihood estimation method. Bootstrapping was used only to confirm the indirect and overall effects of the models tested."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 8,
+      "chunk_id": "56ecf64d-a536-4dc2-aedc-e3c2ec4bbab0",
+      "cited_text": "Table 1 <cited_table> Descriptive statistics and scale intercorrelations. * p < 0.05, *** p < 0.001. N = 403. Next, confirmatory factor analysis of the measurement models and an assessment of the proposed model's fit were performed using the observed variables created through item parceling, following the two-step approach ( Anderson and Gerbing, 1988 ). The results indicated a good model fit (CFI = 0.956, TLI = 0.944, RMSEA = 0.065, 90% CI: 0.057–0.074; Hu and Bentler, 1999 ). The factor loadings (β) of the observed variables ranged from 0.75 to 0.90, indicating a good factor loading state of over 0.50 ( Hair et al., 2010 ). Having confirmed the fit of the measurement model in the initial stage, the theoretical relationship structure was further tested.",
+      "cited_table": {
+        "num_columns": 9,
+        "rows": [
+          [
+            "",
+            "M",
+            "SD",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          [
+            "1. Actual/ideal self-discrepancy",
+            "1.95",
+            "1.00",
+            "-",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2. Actual/ought self-discrepancy",
+            "1.81",
+            "0.93",
+            "0.75",
+            "-",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3. Shame",
+            "2.89",
+            "0.69",
+            "0.37",
+            "0.33",
+            "-",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4. Guilt",
+            "3.78",
+            "0.52",
+            "0.32",
+            "0.25",
+            "0.32",
+            "-",
+            "",
+            ""
+          ],
+          [
+            "5. Depression",
+            "1.08",
+            "0.58",
+            "0.39",
+            "0.41",
+            "0.48",
+            "0.08",
+            "-",
+            ""
+          ],
+          [
+            "6. Anxiety",
+            "2.39",
+            "0.62",
+            "0.38",
+            "0.41",
+            "0.47",
+            "0.11",
+            "0.77",
+            "-"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 9,
+      "chunk_id": "14fa3f0f-44af-4d90-864a-a5026292fa74",
+      "cited_text": "Finally, for the estimation of indirect effects and the calculation of 95% confidence intervals (CIs) for each effect, a bootstrapping procedure with 5,000 samples was conducted ( Shrout and Bolger, 2002 ). This nonparametric resampling technique was utilized for the mediation analysis to determine indirect effects ( Preacher and Hayes, 2008 ). The results of the bootstrapped mediation analyses are presented in Table 3 . Notably, the indirect effect of actual/ideal self-discrepancy on depression through shame was statistically significant (B = 0.058, 95% Bias-corrected CI = 0.036~0.086), as was the indirect effect of actual/ought self-discrepancy on anxiety through guilt (B = 0.016, 95% Bias-corrected CI = 0.001~0.033). Therefore, the mediating effects of shame and guilt were unequivocally confirmed."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 10,
+      "chunk_id": "6b606d3d-bfe9-4980-82d2-a790ba1e7729",
+      "cited_text": "Lastly, as our mediation models were tested using cross-sectional data, we could not determine causal relationships between the predictive variables and psychological outcomes. Longitudinal and experimental studies are needed to advance our understanding of self-discrepancy in relation to depression and anxiety. Statements Data availability statement The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation. Author contributions The research reported in the paper is derived from the first author's master thesis submitted to Yonsei University under the supervision of the corresponding author. HO and D-gL contributed to the conception and design of the study. D-gL supervised and reviewed the manuscript. HC organized the database, performed the statistical analysis, and wrote the first draft of the manuscript. All authors contributed to the article and approved the submitted version."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 11,
+      "chunk_id": "35f1f331-6c1a-482f-8a1d-9d20339f0a4f",
+      "cited_text": "Measures Self-discrepancy was measured using Seo's (1996) adaption of the Selves-Questionnaire, originally developed by Higgins et al. (1985) . It consists of 22 opposite adjectival pairs that consider three domains of the self (actual, ideal, and ought) from two perspectives (own and other). Here, we consider the three domains in relation to the self and self-view. The questions were rated using 9-point Likert-type scales with a center point of 0 (0 = not at all; 4 = strongly agree). The internal consistency reliability estimates (Cronbach's alpha) for the actual, ideal, and ought selves were 0.87, 0.90, and 0.93, respectively ( Seo, 1996 ), and those for this study were 0.88, 0.95, and 0.95, respectively. Among the 22 total items, 15 items in the “evaluative factor,” 2 items in the “potency factor,” and 2 items in the “active factor” exhibited distinctly high factor loadings and the other 3 items showed similar levels of factor loadings in both the evaluative and potency factors, establishing convergent validity ( Osgood et al., 1957 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 12,
+      "chunk_id": "2750db41-362c-4110-94c9-1b19c8bed5c3",
+      "cited_text": "The Test of Self-Conscious Affect (TOSCA-3; Song, 2008 ), originally developed by Tangney et al. (1989) , was used to measure shame and guilt. Using a scenario-based approach, the TOSCA-3 consists of 16 questions to which participants respond with what they would do in a series of everyday situations, followed by responses including shame, guilt, detachment/unconcern, externalization, and alpha and beta pride. Responses to each scenario were rated using a 5-point Likert scale (1 = not likely; 5 = very likely). In this study, items related to shame and guilt were used. The internal consistency of the TOSCA-3 was 0.81, and shame and guilt were 0.78 and 0.70, respectively ( Song, 2008 ). In this study, the internal consistency was 0.85 for shame and 0.79 for guilt. The scenarios related to each shame and guilt showed convergent validity and construct validity. Also, both emotions were related but, distinct from each other, supporting the discriminant validity ( Lacerenza et al., 2020 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 13,
+      "chunk_id": "68721cef-844b-4bb6-9225-44e5f17942dc",
+      "cited_text": "The Center for Epidemiological Studies Depression Scale (CES-D; Radloff, 1977 ) is widely used to measure depression. The Korean version of the CES-D, compiled by Chon et al. (2001) , was used to measure depression. It consists of 20 items rated on a 4-point Likert scale (0 = almost never; 3 = almost all of the time). The internal consistency of the Korean version of the scale was 0.91 for Chon et al. (2001) and 0.92 for this study. Also, the results of factor analysis showed that a four-factor solution had an acceptable fit with 58.7% of the variability ( Chon et al., 2001 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 14,
+      "chunk_id": "62126c16-32f4-47eb-a3a7-166c0971896b",
+      "cited_text": "Anxiety was assessed using the Korean version of the State–Trait Anxiety Inventory (K-STAI; Hahn et al., 1996 ), developed from the original version of the STAI-Y ( Spielberger, 1983 ). The K-STAI includes 40 items, 20 of which assess traits and the state of anxiety. Only 20 items assessing the state of anxiety were included in this study. Participants indicated whether they felt anxious using a 4-point Likert scale (1 = strongly disagree; 4 = strongly agree). The internal consistency reliability estimate of the K-STAI was 0.92 in Hahn et al.'s (1996) study, and 0.94 in this study. Furthermore, the concurrent validity of the K-STAI with the Manifest Anxiety Scale (MAS; Taylor, 1953 ), which measures anxiety as a personality trait and the Maudsley Medical Questionnaire (MMQ, Eysenck, 1952 ) was found to be 0.50 and 0.45, respectively ( Hahn et al., 1996 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 15,
+      "chunk_id": "e1fb8a66-3087-465f-9580-c67518128653",
+      "cited_text": "Results Descriptive statistics and correlations between actual/ideal self-discrepancy, actual/ought self-discrepancy, shame, guilt, depression, and anxiety are shown in Table 1 . All variables exhibited significant positive correlations, except for guilt and depression. Given that all variables were constructed with a single-factor structure, three observation variables were generated as sub-factors for each variable using the item parceling approach in preparation for testing the proposed model ( Russell et al., 1998 ). To ensure the fulfillment of normality assumptions, skewness and kurtosis were assessed, and all variables met the relevant criteria (skewness ≤ ± ≤ ± 2, kurtosis ≤ ± ≤ ± 7; West et al., 1995 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 16,
+      "chunk_id": "b7121941-1588-4d6b-8256-6f5c37d42efe",
+      "cited_text": "The findings showed that both the partial and full mediation models showed a good fit (TLI > 0.90, CFI > 0.90, RMSEA < 0.08). The respective overall chi-squared values for the partial mediation model and the full mediation model were 401.843 and 414.008. When comparing the model fit between the nested models, a chi-square difference test revealed a significant difference between the two models. Consequently, the partial mediation model with additional direct pathways from the two self-discrepancies to depression and anxiety was selected as the final model ( Δ χ 2 p a r t i a l m e d i a t i o n m o d e l− f u l l m e d i a t i o n m o d e l( 2)= 12.165, p< 0.01 Δ χ 2 p a r t i a l m e d i a t i o n m o d e l - f u l l m e d i a t i o n m o d e l ( 2 ) = 12.165 , p < 0.01 ). The path coefficients of the final model are presented in Table 2 , and the standardized path coefficients and their significance are shown in Figure 1 . Additionally, the AIC values for the partial and full mediation models were 525.840 and 534.008, respectively, indicating a better model fit for the partial mediation model."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 17,
+      "chunk_id": "33d05963-08da-4091-acf4-0e5b5a57fe86",
+      "cited_text": "Table 2 <cited_table> Regression coefficients of final model (partial mediation model). *",
+      "cited_table": {
+        "num_columns": 8,
+        "rows": [
+          [
+            "Predictors",
+            "",
+            "",
+            "B",
+            "SE",
+            "β",
+            "t",
+            "R 2 R 2"
+          ],
+          [
+            "Actual/ideal self-discrepancy",
+            "→",
+            "Shame",
+            "0.27",
+            "0.04",
+            "0.43",
+            "7.60",
+            "0.184"
+          ],
+          [
+            "Actual/ought self-discrepancy",
+            "→",
+            "Guilt",
+            "0.17",
+            "0.03",
+            "0.31",
+            "5.40",
+            "0.096"
+          ],
+          [
+            "Actual/ideal self-discrepancy",
+            "→",
+            "Depression",
+            "0.09",
+            "0.03",
+            "0.20",
+            "3.50",
+            "0.175"
+          ],
+          [
+            "Shame",
+            "→",
+            "^^",
+            "0.21",
+            "0.04",
+            "0.29",
+            "5.18",
+            ""
+          ],
+          [
+            "Actual/ought self-discrepancy",
+            "→",
+            "Anxiety",
+            "0.03",
+            "0.02",
+            "0.06",
+            "1.11",
+            "0.023"
+          ],
+          [
+            "Guilt",
+            "→",
+            "^^",
+            "0.10",
+            "0.05",
+            "0.12",
+            "2.12",
+            ""
+          ],
+          [
+            "Actual/ideal self-discrepancy",
+            "↔",
+            "Actual/ought self-discrepancy",
+            "0.69",
+            "0.06",
+            "0.83",
+            "11.38",
+            "-"
+          ],
+          [
+            "Depression",
+            "↔",
+            "Anxiety",
+            "0.08",
+            "0.01",
+            "0.51",
+            "7.71",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 18,
+      "chunk_id": "31f7b82b-439e-4797-9283-2ad2d670a4b2",
+      "cited_text": "p < 0.05, *** p < 0.001. Figure 1 Standardized path coefficients of the final model (partial mediation model). p < 0.05, ** p < 0.001. Only the pathways between the latent and non-observed variables are presented. Statistically significant pathways are marked by solid lines and an insignificant pathway from actual/ought self-discrepancy to anxiety is marked by a dotted line. Regarding the mediating variables, shame was significantly positively associated with actual/ideal self-discrepancy ( β= 0.43, t= 7.60, p< 0.001 β = 0.43 , t = 7.60 , p < 0.001 ) and guilt was significantly positively associated with actual/ought self-discrepancy ( β= 0.31, t= 5.40, p< 0.001 β = 0.31 , t = 5.40 , p < 0.001 ). In relation to the criterion variables, depression was significantly positively associated with both actual/ideal self-discrepancy ( β= 0.20, t= 3.50, p< 0.001 β = 0.20 , t = 3.50 , p < 0.001 ) and shame ( β= 0.29, t= 5.18, p< 0.001 β = 0.29 , t = 5.18 , p < 0.001 ). However, anxiety was only significantly positively associated with guilt ( β= 0.12, t= 2.12, p< 0.05 β = 0.12 , t = 2.12 , p < 0.05 ) and not to actual/ought self-discrepancy. Next, residuals of actual/ideal- and actual/ought self-discrepancy ( β= 0.83, t= 11.38, p< 0.001 β = 0.83 , t = 11.38 , p < 0.001 ), and residuals of depression and anxiety ( β= 0.51, t= 7.71, p< 0.001 β = 0.51 , t = 7.71 , p < 0.001 ) were significantly positively correlated."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 19,
+      "chunk_id": "1e591fcc-4b96-41f8-9e73-aa3403b8fb52",
+      "cited_text": "Third, the direct pathway between actual and ought self-discrepancy and anxiety was not statistically significant after guilt was included as a mediator. This suggests that potential moderator(s) affect the relationship between actual/ought self-discrepancy and anxiety. Indeed, Higgins (1999) argues that possible moderators are important when considering how different self-discrepancies relate to emotional vulnerabilities. For example, in one study, both emotion regulation and resilience moderated the relationship between ought self-discrepancy and anxiety ( Gürcan-Yıldırım and Gençöz, 2020 ). In another study, self-acceptance was found to moderate the relationship between actual/ought self-discrepancy and interpersonal anxiety, suggesting that self-acceptance may play a protective role in shielding oneself from the negative ramifications of one's perceived discrepancy regarding anxiety ( Park and Chang, 2017 ). Future studies should focus on the proposed relationship between ought self-discrepancy and anxiety to further identify contributing factors."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 20,
+      "chunk_id": "7d26ffc2-57b2-4bce-9bd8-154c7fcc8a89",
+      "cited_text": "In the self-discrepancy theory, Higgins (1987) posits that different self-discrepancies are related to different types of psychological vulnerability. Specifically, discrepancies between actual and ideal self-images are associated with dejection-related emotion (e.g., sadness, frustration, and disappointment), which corresponds to the absence of positive outcomes, such as love and approval. In contrast, conflicts between actual and ought self-state representations are associated with emotional discomfort in the presence of negative results, triggering agitation-related emotion (e.g., tension, guilt, and fear). In accordance with Higgins's proposition, a sizable body of research has supported distinct associations between different self-discrepancies and psychological problems ( Higgins et al., 1986 ; Strauman, 1989 ; Scott and O'Hara, 1993 ); however, other researchers have returned contrasting results. For example, a recent meta-analysis revealed that actual/ideal and actual/ought self-discrepancies were related to both depression and anxiety ( Mason et al., 2019 ). Other researchers have found that actual/ideal self-discrepancy is associated with both depressive and anxiety symptoms, whereas actual/ought self-discrepancy is only associated with anxiety symptoms ( Dickson et al., 2019 ). Given the large gap in understanding the relationship between specific self-discrepancies and depression and anxiety, it is necessary to explore the underlying intra-psychological processes in which mismatches in self-concept may lead to specific psychological distress ( Boldero et al., 2005 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 21,
+      "chunk_id": "c880e1dc-063d-49d3-adbf-98e88287a824",
+      "cited_text": "According to Higgins's self-discrepancy theory, shame is associated with a mismatch between perceived actual/ideal selves, whereas guilt can result from actual/ought self-discrepancy. Prior studies have revealed that shame and guilt are related differently to specific psychological problems ( Orth et al., 2006 ; Jeong and Shin, 2014 ); however, the association between guilt and anxiety remains poorly understood ( Song, 2008 ; Gürcan-Yıldırım and Gençöz, 2020 ). Supporting the self-discrepancy theory (1987), the process model of self-conscious emotions illustrates that shame and guilt emerge when a widening gap between one's actual and ideal or ought self-states is perceived ( Tracy and Robins, 2004 ). Being aware of this gap can lead to tension and feelings of being flawed, inadequate, and sinful ( Piers and Singer, 1971 ; Wurmser, 1981 ; Morrison, 1989 ; Barnett et al., 2017 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 22,
+      "chunk_id": "1ebf4b5a-8682-4191-a910-dff4ef866730",
+      "cited_text": "Furthermore, the mediating roles of shame and guilt in the relationship between the two self-discrepancies and psychological distress were substantiated. While previous studies have employed the self-discrepancy theory to explicate the distinct impacts of varying self-discrepancies on psychological maladjustment, some findings have exhibited variability ( Tangney et al., 1998 ; Bruch et al., 2000 ). Boldero et al. (2005) suggested that an exploration of mediating or moderating variables in the self-discrepancy and psychological maladjustment relationship might be crucial. In line with this, the present study posited two distinct pathways through which actual/ideal self-discrepancy predicts depression, with shame as a mediator. Moreover, actual/ought self-discrepancy predicts anxiety with guilt as a mediator between the two variables."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 23,
+      "chunk_id": "e097d8ab-186f-402c-8865-01884f600e8f",
+      "cited_text": "Shame and guilt are self-conscious and secondary emotions associated with more complicated cognitive processes, such as self-reflection and self-assessment, than primary emotions, including basic and immediate responses (e.g., fear of threatening situations and sadness after a loss; Lewis et al., 1992 ; Tracy and Robins, 2007 ). These emotions rely on a sophisticated cognitive apparatus demanding advanced self-evaluative skills ( Lewis et al., 1992 ). While the terms shame and guilt have often been used interchangeably ( Dearing et al., 2005 ), extensive theoretical work has established precise conceptual and functional distinctions between these emotions ( Tangney et al., 2007 ; Zhu et al., 2019 ). Lewis (1971) highlighted “the self” in differentiating between shame and guilt. Specifically, different foci of devaluation are critical in delineating shame and guilt and the existence of the self vs. the behavior of the self. People who experience shame are likely to direct their focus inward, and “the entire self” becomes a target for devaluation (the “bad self”). They perceive themselves as “small,” “defective,” and “worthless,” especially when they fail to achieve their ideal self-presentation. Experiencing shame also comes with the feeling of being exposed, leading to behavioral withdrawal ( Sabini and Silver, 1997 ). For the experience of guilt vis-à-vis shame, the localization of negative valuation originates in specific behaviors or a lack thereof. Thus, in a guilt state, certain activities of the self become an object of reproach ( Schmader and Lickel, 2006 ), resulting in more “approaching” phenomena (e.g., apology, reparation, confession) to rectify devalued behaviors ( Frijda et al., 1989 ). Although people may feel bad for themselves when they engage in offensive behavior, their sense of global identity is retained, unimpaired, and integrated ( Lindsay-Hartz, 1984 ; Niedenthal et al., 1994 ). Because the target of negative evaluation is specific behavior, one's sense of global identity is retained, unimpaired, and integrated ( Lindsay-Hartz, 1984 ; Niedenthal et al., 1994 ). Thus, shame is more likely to be painful than guilt, as it strikes at the heart of one's identity ( Tangney, 1993 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 24,
+      "chunk_id": "59eca5b9-9e4b-4058-9adb-e1ac9bf51e78",
+      "cited_text": "However, it is important to note that negative emotions like shame and guilt are not always accompanied by self-discrepancy ( Petrocelli and Smith, 2005 ; Chung and Cho, 2018 ). Not everyone experiencing self-discrepancy will necessarily feel shame or guilt. This raises questions about potential moderating variables that may explain when and for whom self-discrepancy triggers these negative emotions ( Higgins, 1999 ; Boldero et al., 2005 ). For example, individuals with a high fear of social evaluation exhibit a strong positive link between self-discrepancy and shame, whereas those with low fear of negative evaluation from others do not exhibit the same pattern. This suggests that the fear of being judged in social situations could moderate the relationship between self-discrepancy and negative emotion of shame ( Liss et al., 2013 ). Additionally, emotional clarity acts as a possible protective factor, moderating the relationship between actual/ideal self-discrepancy and shame ( Won and Kim, 2019 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 25,
+      "chunk_id": "39ae29c1-1da7-4f5c-ac5c-a37ce614e4b5",
+      "cited_text": "A national mental health survey reveals that, due to the prolonged impact of the COVID-19 pandemic, young adults have reported the highest levels of severe anxiety and depression, resulting in a significant decline in their mental well-being in comparison to middle-aged adults in South Korea ( Lee and Kim, 2022 ). Gender differences also emerge, with women reporting higher levels of depression and anxiety symptoms than men. Notably, the most prominent prevalence of mental health risk groups has been identified among young adults in their 20s and 30s. For those in their 20s, the rates of depression and anxiety stand at 20.22 and 8.89% respectively, while those in their 30s show rates of 26.99% for depression and 13.11% for anxiety. Similarly, a comprehensive review of epidemiological studies conducted in the United States underscores that individuals aged 18 and 29 exhibit a prevalence of over 40% for any psychiatric disorder, surpassing rates seen in other age groups ( Korean Ministry of Health and Welfare, 2022 ). This discrepancy is particularly pronounced for conditions like anxiety disorders, mood disorders, and substance abuse problems. Furthermore, recent studies have reported that the spread of the COVID-19 virus affects the psychological well-being of individuals with emotional experiences of shame and guilt ( Haller et al., 2020 ; Mayer and Vanderheiden, 2021 ), which exacerbate the severity of traumatic symptoms of COVID-19-related events ( Cavalera et al., 2023 ). In terms of the link between these self-conscious emotions and psychological distress during the pandemic, people are likely to engage in negative self-evaluation following infection, with a greater likelihood of feeling stigmatized, denied, ashamed, and depressed. In addition to shame, individuals experience intense feelings of fear, worry, and guilt for potentially infecting others ( Li et al., 2020 ; Hamama and Levin-Dagan, 2022 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 26,
+      "chunk_id": "280fd5f3-a30e-4f1e-8ba5-1a04e17a21e0",
+      "cited_text": "Researchers have mainly focused on intrapersonal characteristics such as cognitive-content variables (e.g., irrational beliefs, self-discrepancy, and maladaptive perfectionism) that contribute to depressive and anxiety symptoms ( Rice and Ashby, 2007 ; Chan and Sun, 2021 ). According to the cognitive model perspective, the self-concept encompasses cognitive constructs about oneself ( Sedikides and Skowonski, 1997 ) that can impact cognitive, affective, and behavioral outcomes ( Bong and Skaalvik, 2003 ). In this context, the perceived self-discrepancy used in this study pertains to the cognitive aspect ( Festinger, 1957 ). Such incongruity in self-state representation amplifies the activation of negative self-perception, giving rise to various psychological maladjustments ( Lewis, 1971 ; Higgins et al., 1986 )."
+    },
+    {
+      "source_id": "35dd0f6b-1667-4ddc-91c6-87be7a807625",
+      "citation_number": 27,
+      "chunk_id": "b435b245-73c3-47c7-ade3-842bb09b0eb5",
+      "cited_text": "Limitations and directions for future research The current study has several limitations. First, the sample included only college students in South Korea, so our findings may not be generalizable to different cultural regions, ages, or occupations. Therefore, future studies should collect data from different populations. Second, we used self-report measures to assess self-discrepancy and subsequent emotions. A self-reported questionnaire can potentially provide socially desirable responses, resulting in bias. Future studies should implement multiple measurement methods to avoid possible biases in the results."
+    }
+  ]
+}

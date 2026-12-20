@@ -1,0 +1,536 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Szeifert NM, Oláh B, Gonda X [1-3].\n- **Exact Full Title:** The mediating role of adult attachment styles between early traumas and suicidal behaviour [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Sci Rep*, 2025 May 6;15:15855, doi: 10.1038/s41598-025-00831-8, PMCID: PMC12056111, PMID: 40328875, URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12056111/ [1, 4].\n- **Study Design:** Human cross-sectional observational study with mediation analysis [5-7].\n- **Population / Sample:** Total *N* = 357 Hungarian adults aged 18–85 years (mean = 37.02, SD = 12.86; median = 35.0, IQR = 26–46), comprising 120 males (33.6% / 33.61%) and 237 females (66.4% / 66.39%) [5, 8, 9]. The sample included 300 clinical inpatients recruited from the Péterfy Sándor Hospital, Crisis Intervention and Psychiatric Ward (Budapest, Hungary)—comprising 146 individuals with a history of suicide attempt (40.89%) and 154 clinical participants without a history of suicide—and 57 healthy non-clinical control participants recruited from the Hungarian University of Sports Science (15.97% of total sample) [5, 8]. Exclusion criteria were acute psychotic episodes, current alcohol or substance abuse, schizophrenia, history of traumatic brain injury or neurological disorder, and serious medical conditions [8].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Instruments Measured:**\n  - **Adult Attachment Styles:** Assessed via the Hungarian adaptation of the Adult Attachment Scale (AAS), a self-report measure evaluating three dimensions: closeness, dependency (comfort with intimacy and reliance on others), and anxiety (fear of rejection or abandonment), categorized into secure, avoidant, and anxious-ambivalent attachment styles (Hungarian adaptation Cronbach's α = 0.306 and 0.705) [10-12].\n  - **Early Traumatic Experiences:** Assessed via the Hungarian adaptation of the 28-item Childhood Trauma Questionnaire (CTQ; Likert scale 1–5), yielding a total traumatization score and five subscale scores: emotional abuse, physical abuse, sexual abuse, emotional neglect, and physical neglect (current sample Cronbach's α = 0.0630–0.914) [13].\n  - **Suicidal Behaviour:** History of suicide attempts assessed via self-report questionnaires combined with structured clinical interviews conducted by psychiatrists and trained clinical psychologists; parasuicidal behaviour (non-suicidal self-injury or gestures without intent to die) was excluded [8].\n  - **Psychiatric Diagnoses & Demographics:** Psychiatric diagnoses established via the Structured Clinical Interview for DSM-IV and ICD-10; demographics (gender, age, residence, education, marital status, subjective financial status) collected via self-report and hospital electronic records [8, 14].\n  - **Biomarkers / Brain ROIs / Physiological Parameters / Experimental Tasks:** None measured [8, 10, 13, 14].\n\n- **Empirical Findings (Significant vs. Non-Significant Effects):**\n  - **Unadjusted Group Comparisons (Suicide Attempters [*n* = 146] vs. Non-Suicidal Group [*n* = 211]):**\n    - *Demographics:* Suicide attempters had a significantly higher proportion of females (73.5% vs. 62%, χ²(1) = 5.023, *p* = 0.025), lower rates of higher education (26.5% vs. 50.7%, χ²(3) = 20.403, *p* < 0.001), higher rates of being single (45.6% vs. 31.2%, χ²(4) = 14.823, *p* = 0.005), and higher rates of poor subjective financial status (20.6% vs. 9.5%, χ²(4) = 11.671, *p* = 0.020) [6, 9, 15]. Age (*U* = 14,922, *p* = 0.705) and place of residence (χ²(3) = 1.834, *p* = 0.607) did not differ significantly [6, 9].\n    - *Childhood Trauma (CTQ):* Attempters scored significantly higher on total CTQ (*U* = 9782.0, *p* < 0.001), emotional abuse (*U* = 10814.5, *p* < 0.001), emotional neglect (*U* = 11001.0, *p* < 0.001), physical abuse (*U* = 11417.5, *p* = 0.018), and physical neglect (*U* = 11574.5, *p* = 0.008), while sexual abuse did not reach significance (*U* = 11799.0, *p* = 0.089) [16].\n    - *Attachment Styles:* Attempters had significantly higher avoidant attachment (*U* = 11443.0, *p* = 0.013) and anxious-ambivalent attachment (*U* = 11232.5, *p* = 0.032), while the unadjusted difference in secure attachment was non-significant (*U* = 12011.5, *p* = 0.248) [11].\n  - **Early Trauma Predicting Adult Attachment Styles (Generalized Linear Models adjusted for gender, age, location, education, marital status, and financial status):**\n    - *Secure Attachment:* Negatively associated with CTQ total score (B = −0.039, *p* = 0.004), emotional abuse (B = −0.101, *p* = 0.011), emotional neglect (B = −0.119, *p* = 0.003), and sexual abuse (B = −0.163, *p* = 0.017) [12, 17]. Non-significant for physical abuse (B = −0.068, *p* = 0.898) and physical neglect (B = −0.099, *p* = 0.149) [12].\n    - *Avoidant Attachment:* Positively associated with CTQ total score (B = 0.086, *p* < 0.001 in Abstract and Table 3; printed as 0.866 in Results text), emotional abuse (B = 0.244, *p* < 0.001), emotional neglect (B = 0.319, *p* < 0.001), and physical neglect (B = 0.294, *p* < 0.001) [5, 12, 17]. Marginally non-significant for physical abuse (B = 0.165, *p* = 0.055) and non-significant for sexual abuse (B = 0.103, *p* = 0.265) [12, 17].\n    - *Anxious-Ambivalent Attachment:* Positively associated with CTQ total score (B = 0.088, *p* < 0.001), emotional abuse (B = 0.298, *p* < 0.001), emotional neglect (B = 0.254, *p* < 0.001), physical abuse (B = 0.248, *p* = 0.008), and physical neglect (B = 0.261, *p* = 0.010) [12, 17]. Non-significant for sexual abuse (B = 0.074, *p* = 0.465) [12].\n  - **Predictors of Suicidal Behaviour (Adjusted Logistic Regression Models):**\n    - *Early Trauma:* Significant positive predictors were CTQ total score (adjusted OR = 1.021, *p* = 0.006), emotional abuse (adjusted OR = 1.064, *p* = 0.004), and emotional neglect (adjusted OR = 1.064, *p* = 0.007) [18, 19]. Non-significant predictors were physical abuse (OR = 1.104, *p* = 0.159), physical neglect (OR = 1.063, *p* = 0.103), and sexual abuse (OR = 1.060, *p* = 0.112) [19].\n    - *Attachment Styles:* Secure attachment was a significant negative predictor of suicidal behaviour (reported as adjusted OR = −0.091, *p* = 0.004; interpreted by authors as a 91% reduction in odds per one-point increase) [20, 21]. Avoidant attachment (OR = 0.028, *p* = 0.233) and anxious-ambivalent attachment (OR = 0.040, *p* = 0.059) were statistically non-significant [20, 21].\n  - **Mediation Analysis (Hayes Process Macro v.4.0):**\n    - Secure attachment partially mediated the relationship between total early traumatization (CTQ) and suicidal behaviour: total effect βc = 0.0194 (*p* < 0.05), direct effect βc′ = 0.016 (*p* < 0.05), and significant indirect effect βa × βb = 0.0032 (*p* < 0.05), with a proportion of mediation (Pm) of 16.5% (model pseudo-R² = 0.157, χ²(8) = 40.266, *p* < 0.05) [21, 22].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Attachment Continuity & Internal Working Models:** Early attachment styles serve as templates for adult relationships, shaping internal working models that govern self-concept, relational expectations, and self-other perceptions across the lifespan (Bowlby; Thompson; Mikulincer & Shaver; Bartholomew & Horowitz) [23-26]. Meta-analytic and longitudinal evidence indicates moderate attachment stability (~30–40% similarity) from childhood to adulthood, modifiable by subsequent life events and relationships (Fraley; Chopik et al.) [23, 25, 27].\n- **Adverse Childhood Experiences (ACEs) & Complex Trauma:** Large-scale ACE literature demonstrates a graded relationship between cumulative childhood adversity and lifetime suicide attempt risk, with 2- to 5-fold increased risk per ACE category and an adjusted OR of 31.1 (95% CI: 20.6–47.1) for ≥7 ACEs compared to 0 ACEs (Dube et al.; Felitti et al.) [23, 24, 28]. Unplanned/unintended pregnancies also increase risk of insecure attachment and emotional neglect (Gipson et al.) [24, 26]. Complex trauma disrupts attachment, self-concept, and emotional stability, contributing to depression, anxiety, PTSD, and Complex PTSD (Courtois & Ford; van der Kolk) [24, 26].\n- **Neurobiological & Stress-Axis Mechanisms:** Early trauma and attachment insecurity can induce lasting alterations in the hypothalamic-pituitary-adrenal (HPA) axis and stress-regulation systems, producing heightened stress vulnerability and emotional dysregulation (cited via Venta & Sharp) [26, 29]. Neuroimaging literature shows altered brain connectivity and functioning in regions subserving attachment, emotion processing, and emotion regulation following early trauma (Teicher & Samson) [26, 29].\n- **Attachment-Specific Pathways to Suicidality:**\n  - *Anxious Attachment:* Intensifies fear of abandonment, dependency, and hypersensitivity to rejection, driving emotional instability and suicidal ideation [5, 22].\n  - *Avoidant Attachment:* Promotes emotional suppression and reluctance to seek support or express vulnerability, causing an internalized accumulation of unmanageable distress that may lead individuals to view suicide as an escape (Brenning et al.; Farina et al.; Sosnowski et al.) [5, 26, 30].\n  - *Disorganized Attachment:* Arises when caregivers are simultaneously a source of fear and comfort (Main & Hesse; Lyons-Ruth et al.), producing contradictory closeness-seeking and fear/ambivalence, lack of coherent coping strategies, chaotic relational patterns, and the highest suicide risk [26, 30].\n  - *Secure Attachment:* Buffers against psychopathology and suicidality via stronger coping mechanisms, resilience, mindfulness, and social support (Sroufe; Yang & Oka; Taylor et al. [cited in Discussion]) [22, 30-32].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Within the Adult Attachment Scale (AAS) framework used by the authors, fear of rejection or abandonment is operationally captured by the **anxiety** attachment dimension, alongside closeness and dependency [10]. Insecure anxious attachment is characterized by heightened fear of abandonment and hypersensitivity to rejection, whereas early relational trauma more broadly can generate pervasive feelings of abandonment and low self-worth [5, 22].\n- **2. Associated or Derived Emotions:** Fear (of abandonment and rejection), feelings of isolation, despair, hopelessness, ambivalence, sadness/loss (contextualized via Bowlby's loss framework), anxiety, and depression [5, 22, 24, 26, 30].\n- **3. Phenomenology & Subjective Pain:** Subjective experience includes pervasive feelings of abandonment, low self-worth, emotional fragility, feeling isolated or unable to manage distressing thoughts alone, and an internalized accumulation of intense, unmanageable emotional distress from which suicide may be viewed as an escape [5, 22, 30].\n- **4. Phases / Temporal Progression:** Early childhood trauma (abuse and neglect) disrupts caregiver bonding during formative years, impairing the development of secure attachment and establishing insecure or disorganized internal working models [5, 24, 31]. Although attachment shows moderate stability (~30–40%) into adulthood, unresolved trauma and attachment insecurity persist as heightened sensitivity to attachment-related stressors and chronic emotional vulnerability, progressing to psychopathological symptoms (depression, anxiety, PTSD/CPTSD) and elevated risk of suicidal ideation and behaviour [22-24, 29, 31].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Early attachment patterns form internal working models that shape self-other perceptions and relational expectations [24]. Insecure attachment following early trauma is characterized by heightened mistrust, impaired self-esteem/self-concept, low self-worth, hypersensitivity to rejection, and feelings of hopelessness [5, 22, 24, 30].\n- **7. Compensatory Behavioral Patterns:** Distinct attachment-linked behavioural patterns are described: avoidant individuals suppress or avoid expressing emotions, resist expressing vulnerability, and avoid seeking support [5, 22, 30]; anxious individuals exhibit dependency [22]; disorganized individuals display contradictory proximity-seeking mixed with fear/ambivalence and lack coherent coping strategies [30]. Broader maladaptive coping behaviours noted in the sample and cited literature include self-harm/non-suicidal self-injury, alcohol, drug (e.g., benzodiazepine), substance, and nicotine dependency, harmful life management, and suicidal behaviour [8, 22, 30].\n- **10. Main Triggers:** Real-world triggers cited include attachment-related stressors, interpersonal challenges, interpersonal conflicts, and traumatic life events [26, 30, 31]. No laboratory stress or social-exclusion paradigms were used or described [8, 10, 13, 14].\n- **11. Possible Systemic Origins:** Childhood emotional abuse, emotional neglect, physical abuse, physical neglect, and sexual abuse [5, 13, 17]; Adverse Childhood Experiences (ACEs) and household dysfunction [23, 24]; adverse parental attitudes and frightened or frightening parental behaviour [24, 26, 30]; and unplanned/unintended pregnancies [24]. Empirically in this sample, lower educational attainment, being single, and poor subjective financial status were also associated with suicidal behaviour [6, 9, 15].\n- **12. Neurobiology (Circuits & Brain Regions):** Secondary neuroimaging literature cited by the authors indicates that early trauma is associated with altered brain connectivity and functioning in areas related to attachment, emotion processing, and emotion regulation, which may contribute to suicide risk [26, 29]. Specific brain regions or circuits were not named in the source text [29].\n- **15. Stress Axes Activation (HPA & SAM):** Secondary literature cited in the Introduction states that early trauma and attachment insecurity can produce lasting alterations in the brain's stress regulation systems—specifically the hypothalamic-pituitary-adrenal (HPA) axis—resulting in heightened vulnerability to stress and emotional dysregulation later in life [29]. SAM axis dynamics and acute vs. chronic cortisol patterns were not detailed [29].\n- **17. Typical Relational Consequences:** Difficulty forming stable emotional bonds, heightened mistrust, interpersonal challenges, chaotic relational patterns (in disorganized attachment), emotional withdrawal/reluctance to seek support (in avoidant attachment), dependency and fear of rejection (in anxious attachment), and impeded therapeutic engagement [5, 22, 30]. Empirically, suicide attempters were significantly more likely to be single than non-attempters [6, 15].\n- **19. Protective & Regulation Strategies:** Secure attachment acts as a psychological buffer and protective factor (empirically associated with reduced odds of suicidal behaviour and mediating 16.5% of the trauma-to-suicidal-behaviour path), supported by better coping mechanisms, resilience, mindfulness (cited via Yang & Oka), and social support [5, 20-22, 30, 32]. Therapeutic and preventive strategies cited include attachment-focused interventions, trauma-informed care, parent-child therapy, and relationship-based support [5, 22, 33].\n- **20. Integrative Psychophysiological Loop:** Early childhood trauma disrupts caregiver attachment and alters neurobiological stress-regulation systems (HPA axis and emotion-regulation brain connectivity) [5, 24, 29]. These disruptions embed insecure internal working models, yielding hypersensitivity to rejection/abandonment or emotional suppression, impaired affect regulation, and interpersonal instability [5, 22, 24]. Resulting psychopathological symptoms (depression, anxiety, PTSD/CPTSD) interact with attachment insecurity to form a self-reinforcing cycle of psychological distress, isolation, and hopelessness that elevates suicidal ideation and behaviour [5, 22, 24, 30].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biological biomarkers were measured or reported [8, 10, 13, 14]. Descriptive psychiatric associations in the clinical sample (*n* = 300) included anxiety disorders (44.54%), major depressive disorder (39.22%), borderline personality disorder (24.93%), personality disorder not specified (22.13%), bipolar disorder (14.01%), and comorbid addictions: nicotine dependency (40.46%), alcohol dependence (25.49%), drug dependency (primarily benzodiazepines; 20.17%), and substance dependence (12.61%) [8]. Literature cited also links insecure attachment and early trauma to PTSD, Complex PTSD, personality disorders, and suicidal behaviour [24, 30].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Cross-sectional design:** Prevents causal inference regarding the relationships among early trauma, attachment, and suicidal behaviour [7].\n- **Self-report and recall bias:** Reliance on self-report questionnaires for sensitive topics (childhood trauma and attachment) introduces potential recall bias [7].\n- **Sample characteristics and generalizability:** Specific demographic characteristics of the sample and lack of representativeness limit generalizability, compounded by the lack of a general population comparison/control group to contextualize findings [7] (and unequal gender distribution prevented detailed gender-difference analyses [8]).\n- **Measurement scope:** Although the CTQ is established, it may not capture the full complexity of traumatic experiences [7].\n- **Unmeasured trauma-related psychopathology:** Absence of assessments for PTSD or Complex PTSD (CPTSD), which may have influenced the observed associations [7].\n- **Lack of trauma-subtype mediation analysis:** The study did not test whether mediational pathways vary according to the specific type of childhood trauma experienced [7].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 6, 8, 9, 13, 14, 16, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Abandonment\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "68e26fd6-f17c-44c2-ad4e-dc61717050a7",
+  "sources_used": [
+    "2a09fa6e-4401-45af-a6c4-22a8e5a6a793"
+  ],
+  "citations": {
+    "1": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "2": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "3": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "4": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "5": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "6": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "7": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "8": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "9": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "10": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "11": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "12": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "13": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "14": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "15": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "16": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "17": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "18": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "19": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "20": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "21": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "22": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "23": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "24": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "25": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "26": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "27": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "28": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "29": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "30": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "31": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "32": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+    "33": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793"
+  },
+  "references": [
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 1,
+      "chunk_id": "e36df314-39da-4522-9a0d-1d07046cd0f8",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC12056111/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Sci Rep . 2025 May 6;15:15855. doi: 10.1038/s41598-025-00831-8 Search in PMC Search in PubMed View in NLM Catalog Add to search The mediating role of adult attachment styles between early traumas and suicidal behaviour Noemi Monika Szeifert"
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 2,
+      "chunk_id": "4fa89a82-8592-49be-812a-22fbddea5a3d",
+      "cited_text": "Noemi Monika Szeifert 1 Doctoral School of Psychology, ELTE Eötvös Lóránd University, Budapest, Hungary 2 Department of Sports Medicine, Semmelweis University, Budapest, Hungary Find articles by Noemi Monika Szeifert 1, 2, ✉ , Barnabás Oláh Barnabás Oláh 3 Department of Behavioural Sciences, Faculty of Medicine, University of Debrecen, Debrecen, Hungary 4 Clinical Psychology Center of CC, Health Care Service Units, University of Debrecen Clinical Centre, Debrecen, Hungary Find articles by Barnabás Oláh 3, 4"
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 3,
+      "chunk_id": "8d813447-2504-44d0-89c6-039b485c5b87",
+      "cited_text": ", Xenia Gonda Xenia Gonda 5 Department of Clinical Psychology, Semmelweis University, Budapest, Hungary 6 Department of Psychiatry and Psychotherapy, Semmelweis University, Budapest, Hungary 7 NAP3.0-SE Neuropsychopharmacology Research Group, Hungarian Brain Research Program, Semmelweis University, Budapest, Hungary Find articles by Xenia Gonda 5, 6, 7 Author information Article notes Copyright and License information 1 Doctoral School of Psychology, ELTE Eötvös Lóránd University, Budapest, Hungary 2 Department of Sports Medicine, Semmelweis University, Budapest, Hungary 3"
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 4,
+      "chunk_id": "f1f442dd-4fd5-4aa8-86ac-ac91aa77b231",
+      "cited_text": "Corresponding author. Received 2025 Feb 2; Accepted 2025 Apr 30; Collection date 2025. © The Author(s) 2025 Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/ . PMC Copyright notice PMCID: PMC12056111 PMID: 40328875 Abstract"
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 5,
+      "chunk_id": "f81e64e3-8510-4acb-86a0-fbed0bfddc83",
+      "cited_text": "Our Hungarian cross-sectional study highlights the crucial mediating role that adult attachment styles play in the relationship between early traumas and suicidal behaviour, shaping how individuals process and respond to traumatic experiences. Early traumas, such as abuse or neglect, often disrupt the development of secure attachment, leading to insecure styles in adulthood—such as anxious or avoidant attachment. These insecure attachment styles influence emotional regulation, interpersonal relationships, and coping mechanisms, thereby exacerbating feelings of isolation and despair. For instance, anxious attachment can intensify fear of abandonment and hypersensitivity to rejection, increasing emotional instability and suicidal ideation. Conversely, avoidant attachment may lead to emotional suppression and reluctance to seek support, amplifying feelings of hopelessness. Psychopathological symptoms resulting from early trauma—such as depression and PTSD—are often filtered through these attachment patterns, shaping how distress is experienced and managed. In our research, we analysed the role of adult attachment styles and early traumas in suicidal behaviour. We also examined the mediating effect of attachment style in the relationship between early traumas and suicidal behaviour. A total of 357 subjects between the ages of 18 and 85 (mean = 37.02, SD = 12.86) were included in the analysis; 33.6% were male and 66.4% female. The sample consisted of 146 individuals with a history of suicide, 154 clinical participants without a history of suicide, and 57 from a non-clinical population. The adult attachment scale (AAS) and the childhood trauma questionnaire (CTQ) were used as assessment tools. To model the relationships between variables, logistic regression, generalized linear models, and mediation analyses were conducted. All models were adjusted for basic demographic variables. Our results showed that the severity of emotional abuse (adjusted OR 1.064, p = 0.004), emotional neglect (adjusted OR 1.064, p = 0.007), and overall traumatization measured by the CTQ (adjusted OR 1.021, p = 0.006) significantly predicted a higher risk of suicidal behaviour. In contrast, higher levels of secure attachment style predicted a lower risk of suicide attempt (adjusted OR −0.091, p = 0.004). Additionally, secure attachment style significantly mediated part of the total effect of early traumatization severity on suicidal behaviour (indirect effect = 0.0032, p < 0.05; Pm = 16.5%). We also examined the relationship between early traumas and attachment style and found multiple significant associations. For avoidant attachment, significant associations were observed with the total traumatization score (B = 0.086, p < 0.001) and specific adversities, including emotional abuse, emotional neglect, and physical neglect (B = 0.244–0.319, all p < 0.001). Anxious-ambivalent attachment was associated with the total CTQ score (B = 0.088, p < 0.001), as well as emotional abuse (B = 0.298, p < 0.001), emotional neglect (B = 0.254, p < 0.001), physical abuse (B = 0.248, p < 0.001), and physical neglect (B = 0.261, p = 0.010). A lower level of secure attachment was linked to the overall traumatization score (B = −0.039, p = 0.004), as well as emotional abuse, emotional neglect, and sexual abuse (B = −0.101 to −0.163, all p < 0.05). By mediating the relationship between trauma and suicidal behaviour, adult attachment styles can either perpetuate maladaptive coping strategies or hinder recovery. Understanding this mediating role is crucial for developing interventions that address attachment insecurities while promoting resilience and emotional healing. Therapeutic approaches aimed at fostering secure attachment patterns can help mitigate the effects of early trauma and reduce the risk of suicidal behaviour. These findings underscore the importance of incorporating attachment-focused strategies into trauma-informed care."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 6,
+      "chunk_id": "93811540-00bc-4d80-8d5b-6e189793df13",
+      "cited_text": "Mediation analysis, performed with Hayes Process Macro v.4.0 (Hayes, 2013), tested whether attachment style mediated the link between early trauma and suicidal behavior. Results The study samples The demographic characteristics of the samples overall and by history of suicidal behaviour are shown in (Table 1 ). Significant demographic differences were found in gender, education, marital status and financial status, whereas age and place of residence did not differ significantly between groups. Regarding gender, a significantly higher proportion of females (73.5%) reported suicidal behaviour compared to males (26.5%) (χ²(1) = 5.023, p = 0.025). Educational level also varied, with those with a history of suicidal behaviour being about half as likely to have a university education (26.5%) compared to those without a history of suicidal behaviour (50.7%) (χ²(3) = 20.403, p < 0.001). In terms of marital status, single people were more common in the suicide attempters (45.6%) than in the non-suicidal group (31.2%) (χ²(4) = 14.823, p = 0.005). Subjective financial status showed further differences, with a higher proportion of those with suicidal behaviour reporting poor financial status (20.6%) compared with the no-attempt group (9.5%), while good financial status was more common among those without suicidal behaviour (27.6%) (χ²(4) = 11.671, p = 0.020). Non-significant differences were found in age (with a mean age of around 37 years in both groups) and place of residence, with similar distributions across capital city, regional city, rural town and village."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 7,
+      "chunk_id": "2c0633c1-6a6e-4717-8268-16b7e7085957",
+      "cited_text": "Strengths and limitations Limitations of this study include its cross-sectional design, which limits causal interpretations, and its reliance on self-reported data of sensitive topics such as childhood trauma and attachment, which may introduce biases such as recall bias. In addition, the specific demographic characteristics of the sample and the lack of representativeness limit the generalisability of the findings. Although the study uses established measure (CTQ), it may not capture the full complexity of traumatic experiences. On the other hand, the study has several strengths. The use of validated instrument enhances measurement reliability, while the Hayes Process macro supports a rigorous examination of mediation effects. The adjustment for demographic variables strengthens the internal validity of the study by reducing the likelihood that the results are confounded by these factors. Additional limitations of this study include the absence of assessments for trauma-related symptoms such as Post-Traumatic Stress Disorder (PTSD) or complex PTSD (CPTSD), which may have influenced the observed associations. Furthermore, the lack of a general population comparison or control group limits the ability to contextualize the findings within a broader population. Finally, the study did not explore whether the mediational pathways linking adverse childhood experiences to mental health outcomes vary according to the specific type of trauma experienced, which could provide important insights for targeted interventions."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 8,
+      "chunk_id": "1dbcb297-0d77-4e9a-a1bc-b266a9c4f192",
+      "cited_text": "Suicide attempts were assessed using a combination of self-report questionnaires—where participants (inpatients) were asked If they had a history of suicide attempts—and structured clinical interviews conducted by psychiatrists and trained clinical psychologists. Cases classified as parasuicidal behaviour (non-suicidal self-injury or gestures without intent to die) were excluded from the sample. Participants Participants in the patient group were recruited from the Péterfy Sándor Hospital, Crisis Intervention and Psychiatric Ward, Budapest, Hungary. Psychiatric diagnoses were based on the Structured Clinical Interview for DSM-IV and ICD-10 administered by psychiatrists and trained clinical psychologists. Subjects were excluded with acute psychotic episodes, current alcohol or substance abuse, or schizophrenia, history of traumatic brain injury or neurological disorder, or serious medical condition. Healthy control participants were recruited from the Hungarian University of Sports Science, subjects who neither have ever been under psychiatric treatment nor have suicide history. All subjects were involved in the study on a voluntary basis and all of them signed a written informed consent. This study was approved by both Institutional Review Boards, IRB of Péterfy Sándor Hospital and Outpatient Center (approval number 25/2016) and IRB of Hungarian University of Sports Science (approval number MTSE-OKE-KEB/04/2023). The authors assert that all procedures contributing to this work comply with the ethical standards of the relevant national and institutional committees on human experimentation and with the Helsinki Declaration of 1975, as revised in 2013. After signing a written informed consent form, the AAS and CTQ were administered to the involved subjects as paper-pencil tests. 357 subjects were administered to fill out the inventories, 300 clinical and 57 non-clinical subjects, between the ages of 18–85 (mean 37.02; SD 12.86), 33.61% male, 66.39% female. The sample distribution is in line with the literature and clinical experience that women are more represented in psychiatric settings. The demographic characteristics of the sample are listed in (Table 1 ). The frequency of the diagnoses in the clinical group are follows: Anxiety disorders (44.54%), Major depressive disorder (39.22%), Bipolar disorder (14.01%), Borderline Personality Disorder (24.93%), Personality disorder not specified (22.13%), non-clinical sample (15.97%). As a comorbidity in the clinical group, the following addictions occurred: alcohol dependence (25.49%), substance dependence (12.61%), drug dependency (benzodiazepine most frequently) (20.17%), and nicotine dependency (40.46%). 40.89% of the patients have at least one suicide attempt in their history (27,4% male, 72,6% female). This study does not provide a detailed analysis of gender differences for the research questions due to the unequal distribution of genders. The role of diagnosis in suicide attempts was not examined in this study either, since it has already been published in a previous paper."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 9,
+      "chunk_id": "d6816f45-8f46-4633-86f9-62e4e0e6284d",
+      "cited_text": "Table 1. Demographic characteristics of the samples overall and by the history of suicidal behaviour. Total sample ( n =357) Suicidal behaviour ( n =146) No suicidal behaviour ( n =211) Test statistics i <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Gender",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Male",
+            "120 (33.6%)",
+            "36 (26.5%)",
+            "84 (38%)",
+            "χ²(1) = 5.023,"
+          ],
+          [
+            "Female",
+            "237 (66.4%)",
+            "100 (73.5%)",
+            "137 (62%)",
+            "^^"
+          ],
+          [
+            "Age mean (SD)/mdn (IQR)",
+            "37.02 (12.86)/35.0 (26–46)",
+            "36.85 (12.56)/35.5 (26–45.75)",
+            "37.13 (13.08)/35.0 (26–48)",
+            "U = 14,922,"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 10,
+      "chunk_id": "c65ea4ba-ee16-471b-8413-40a19e2f065d",
+      "cited_text": "The adult attachment scale (AAS) is a self-report measure developed to assess attachment patterns in adults, specifically focusing on three dimensions: closeness, dependency, and anxiety. Each dimension reflects core aspects of attachment, with closeness and dependency measuring comfort with intimacy and reliance on others, while anxiety assesses fear of rejection or abandonment. The AAS has demonstrated good internal consistency, with Cronbach's alpha values generally ranging between 0.70 and 0.80 35 . It also has strong construct validity, correlating well with related attachment and interpersonal measures, making it a widely used tool in research on adult attachment. The Hungarian adaptation shows Cronbach α = 0.306 and 0.705 36 ."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 11,
+      "chunk_id": "532d89a5-6075-4e7c-b0a0-1af8ffa4e112",
+      "cited_text": "<cited_table> Open in a new tab i Indicates the application of Pearson's chi-squared test or Mann-Whitney U test. Childhood trauma questionnaire (CTQ) scores illustrate differences in adversity, with a median CTQ score of 45.00 (IQR 33.00–56.00) across the sample. The group of those who attempted suicide scored higher, with a median of 49.00 (IQR 36.00–63.00), while non-attempters had a median of 42.00 (IQR 31.00–52.00). They also scored higher on specific early traumatic experiences measured by the CTQ, with medians of 14.00 for emotional abuse compared to 11.00 for non-attempters, 13.00 for emotional neglect compared to 10.00, 8.00 for physical abuse compared to 6.00, and 6.00 for physical neglect compared to 5.00 for non-attempters. Sexual abuse scores had similar medians (5.00), but with a wider range for attempters. Medians for attachment style show different patterns between suicide attempters and non-attempters. Secure attachment had a median score of 10.00 (IQR 7.00–12.00) for those with a history of suicidal behaviour, slightly lower than the median of 11.00 (IQR 9.00–14.00) for non-attempters. Avoidant attachment had a median of 11.00 (IQR 7.00–16.00) for attempters, slightly higher than the median of 10.00 (IQR 6.00–14.00) for non-attempters. For anxious/ambivalent attachment, the median score for attempters was 12.00 (IQR 8.00–17.00), compared with a median of 10.00 (IQR 5.00–16.00) for non-attempters. This suggests a trend towards greater avoidant and anxious-ambivalent attachment tendencies in those with a history of suicidal behaviour. However, the statistical associations shown in Table 2 are not adjusted for confounding factors. Adjustments were made in subsequent analyses.",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Attachment style",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Secure Mdn (IQR)",
+            "11.00 (8.00–13.00)",
+            "10.00 (7.00–12.00)",
+            "11.00 (9.00–14.00)",
+            "U = 12011.5,"
+          ],
+          [
+            "Avoidant Mdn (IQR)",
+            "11.00 (7.00–15.00)",
+            "11.00 (7.00–16.00)",
+            "10.00 (6.00–14.00)",
+            "U = 11443.0,"
+          ],
+          [
+            "Anxious-ambivalent Mdn (IQR)",
+            "11.00 (6.00–17.00)",
+            "12.00 (8.00–17.00)",
+            "10.00 (5.00–16.00)",
+            "U = 11232.5,"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 12,
+      "chunk_id": "afd32b36-8f5f-47ce-a2b4-7e793df863a4",
+      "cited_text": "Table 3. Associations of early traumatic experiences with attachment styles. | | Attachment style |||||| | ^^ | Secure || Avoidant || Anxious-ambivalent || <cited_table> Open in a new tab i",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "^^",
+            "B",
+            "p",
+            "B",
+            "p",
+            "B",
+            "p"
+          ],
+          [
+            "CTQ total",
+            "−0.039",
+            "0.004*",
+            "0.086",
+            "<0.001*",
+            "0.088",
+            "<0.001*"
+          ],
+          [
+            "Emotional abuse",
+            "−0.101",
+            "0.011*",
+            "0.244",
+            "<0.001*",
+            "0.298",
+            "<0.001*"
+          ],
+          [
+            "Emotional neglect",
+            "−0.119",
+            "0.003*",
+            "0.319",
+            "<0.001*",
+            "0.254",
+            "<0.001*"
+          ],
+          [
+            "Physical abuse",
+            "−0.068",
+            "0.898",
+            "0.165",
+            "0.055",
+            "0.248",
+            "0.008*"
+          ],
+          [
+            "Physical neglect",
+            "−0.099",
+            "0.149",
+            "0.294",
+            "<0.001*",
+            "0.261",
+            "0.010*"
+          ],
+          [
+            "Sexual abuse",
+            "−0.163",
+            "0.017*",
+            "0.103",
+            "<0.265",
+            "0.074",
+            "0.465"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 13,
+      "chunk_id": "a2504556-e563-4ff0-aef2-0cd012de88da",
+      "cited_text": "The childhood trauma questionnaire (CTQ) is a widely used self-report instrument designed to assess the severity and frequency of childhood abuse and neglect across five domains: emotional abuse, physical abuse, sexual abuse, emotional neglect, and physical neglect. It consists of 28 items rated on a Likert scale, ranging from 1 (never true) to 5 (very often true) providing both a total trauma score and individual scores for each trauma type. The CTQ demonstrates high internal consistency, with Cronbach's alpha values typically ranging from 0.70 to 0.95 across subscales, indicating strong reliability 37 . The internal reliability for CTQ in the current sample varies Cronbach α = 0.0630–0.914. The Hungarian adaptation was processed by Csernela et al., 2021 38 ."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 14,
+      "chunk_id": "99c76c5b-bcc2-4375-9d61-c45ebbdb3d88",
+      "cited_text": "Our research examines how adult attachment styles mediate the relationship between early traumatic experiences and suicidal behaviour. The study may reveal that certain combinations of attachment style and trauma increase suicide risk, informing targeted interventions. A sample that includes individuals with varying attachment styles and trauma histories could offer insights into different moderating effects. Research methodology Measures Demographic data were collected through self-report questionnaires and supplemented with information from the hospital's electronic system, following the patients' informed consent. The response categories of some demographic variables were combined, resulting in the following categorisation: education: primary, secondary, tertiary; marital status: living alone, living in any type of relationship; financial status: below average, average, above average."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 15,
+      "chunk_id": "6ac610eb-264f-41cf-b0df-69bbb071cf9e",
+      "cited_text": "<cited_table> <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Educational level n (%)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Primary",
+            "26 (7.3%)",
+            "13 (9.6%)",
+            "13 (5.9%)",
+            "χ²(3) = 20.403,"
+          ],
+          [
+            "Vocational",
+            "56 (15.7%)",
+            "27 (19.9%)",
+            "29 (13.1%)",
+            "^^"
+          ],
+          [
+            "High school",
+            "127 (35.6%)",
+            "60 (44.1%)",
+            "67 (30.3%)",
+            "^^"
+          ],
+          [
+            "Higher education",
+            "148 (41.5%)",
+            "36 (26.5%)",
+            "112 (50.7%)",
+            "^^"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 16,
+      "chunk_id": "b6126075-ac5c-45d2-927e-95b42f7b7996",
+      "cited_text": "Early traumatic experiences and attachment styles in the samples Table 2 provides a descriptive overview of early traumatic experiences and attachment styles within the sample, with unadjusted analyses of differences between groups. Table 2. Descriptive statistics of early traumatic experiences and attachment styles in the samples and their unadjusted associations with suicidal behaviour. Total sample ( n =357) Attempted suicide ( n =146) No suicidal behaviour ( n =211) Test statistics i <cited_table>",
+      "cited_table": {
+        "num_columns": 5,
+        "rows": [
+          [
+            "Childhood trauma questionnaire (CTQ)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "CTQ total Mdn (IQR)",
+            "45.00 (33.00–56.00)",
+            "49.00 (36.00–63.00)",
+            "42.00 (31.00–52.00)",
+            "U = 9782.0,"
+          ],
+          [
+            "Emotional abuse Mdn (IQR)",
+            "12.00 (8.00–17.00)",
+            "14.00 (9.00–18.00)",
+            "11.00 (7.00–16.00)",
+            "U = 10814.5,"
+          ],
+          [
+            "Emotional neglect Mdn (IQR)",
+            "11.00 (6.00–16.00)",
+            "13.00 (7.00–18.00)",
+            "10.00 (5.00–14.00)",
+            "U = 11001.0,"
+          ],
+          [
+            "Physical abuse Mdn (IQR)",
+            "7.00 (5.00–9.00)",
+            "8.00 (6.00–10.00)",
+            "6.00 (5.00–9.00)",
+            "U = 11417.5,"
+          ],
+          [
+            "Physical neglect Mdn (IQR)",
+            "6.00 (5.00–8.00)",
+            "6.00 (5.00–10.00)",
+            "5.00 (5.00–7.00)",
+            "U = 11574.5,"
+          ],
+          [
+            "Sexual abuse Mdn (IQR)",
+            "5.00 (5.00–8.00)",
+            "5.00 (5.00–8.00)",
+            "5.00 (5.00–7.00)",
+            "U = 11799.0,"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 17,
+      "chunk_id": "d8489452-1d0c-4786-ad21-3be1e48ee260",
+      "cited_text": "Attachment styles were predicted by a wide range of early traumatic experiences in the sample after controlling for basic demographics. In Table 3 the B-values from the generalized linear models represent the strength and direction of the association between the trauma variables and each attachment style. A positive B-value indicates that a greater severity of early trauma is associated with higher levels of that attachment style, while a negative B-value indicates the opposite. For avoidant attachment, significant associations were observed with total trauma score (B = 0.866, p < 0. 001) and specific adversities including emotional abuse (B = 0.244, p < 0.001), emotional neglect (B = 0.319, p < 0.001), physical neglect (B = 0.294, p < 0.001) and with physical abuse showing marginal significance (B = 0.165, p = 0.055). Anxious-ambivalent attachment showed significant associations with CTQ total score (B = 0.088, p < 0.001), emotional abuse (B = 0.298, p < 0.001), emotional neglect (B = 0.254, p < 0.001), physical abuse (B = 0.248, p = 0.008) and physical neglect (B = 0.261, p = 0.010). The level of secure attachment was negatively associated with total CTQ score (B=−0.039, p = 0.004), emotional abuse (B=-0.101, p = 0.011), emotional neglect (−0.119, p = 0.003) and sexual abuse (B=−0.163, p = 0.017)."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 18,
+      "chunk_id": "120dfa13-9053-4200-a49f-1c5a2e0bc3b2",
+      "cited_text": "Generalized linear models, adjusted for gender, age, location, education, marital status and subjective financial status. *The model including the coefficient is significant at a level of p <0.05. The relationship of early traumatic experiences and attachment styles with suicidal behaviour We modelled the relationship between early traumatic experiences and the likelihood of suicidal behaviour by using logistic regression models adjusted for basic demographics (Table 4 ). The overall severity of traumatisation score on the CTQ showed a significant association with the risk of suicidal behaviour, meaning that for every one-point increase in the cumulative CTQ score, the odds of suicidal behaviour increased by 2.1% (OR = 1.021, p = 0.006). Within the CTQ subscales, both emotional abuse (OR 1.064, p = 0.004) and emotional neglect (adjusted OR 1.064, p = 0.007) emerged as significant predictors of suicidal behaviour. Each additional point in the emotional abuse or neglect score was associated with a 6.4% increase in the odds of suicidal behaviour."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 19,
+      "chunk_id": "bc347b38-9f4c-4c64-a23e-b7f9ac8c9499",
+      "cited_text": "Table 4. Modelling the associations of early traumatic experiences and suicidal behaviour. | | Suicidal behaviour || <cited_table> Open in a new tab i Logistic regression models with entry method, adjusted for gender, age, location, education, marital status and subjective financial status. *The model including the coefficient is significant at a level of p <0.05.",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "^^",
+            "OR",
+            "p"
+          ],
+          [
+            "Total CTQ",
+            "1.021",
+            "0.006*"
+          ],
+          [
+            "Emotional abuse",
+            "1.064",
+            "0.004*"
+          ],
+          [
+            "Emotional neglect",
+            "1.064",
+            "0.007*"
+          ],
+          [
+            "Physical abuse",
+            "1.104",
+            "0.159"
+          ],
+          [
+            "Physical neglect",
+            "1.063",
+            "0.103"
+          ],
+          [
+            "Sexual abuse",
+            "1.060",
+            "0.112"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 20,
+      "chunk_id": "7b530c3f-7525-48d7-a6bf-cfbf1e22e9e3",
+      "cited_text": "When we modelled the associations between attachment styles and suicidal behaviour by calculating adjusted odds ratios (Table 5 ), secure attachment showed a significant negative association with suicidal behaviour (OR −0.091, p = 0.004), meaning that a one-point increase in secure attachment was associated with a 91% reduction in the odds of suicidal behaviour (Table 5 ). In contrast, avoidant attachment (OR 0.028, p = 0.233) and anxious-ambivalent attachment (OR 0.040, p = 0.059) did not reach statistical significance in predicting suicidal behaviours."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 21,
+      "chunk_id": "6cb37332-27e6-409c-8c83-c068233461f9",
+      "cited_text": "Table 5. Modelling the associations of attachment styles and suicidal behaviour. | Attachment style | Suicidal behaviour || <cited_table> Open in a new tab i Logistic regression models with entry method, adjusted for gender, age, location, education, marital status and subjective financial status. *The model including the coefficient is significant at a level of p <0.05. Analysing the mediating effect of attachment styles between early traumatic experiences and suicidal behaviour We conducted a mediation analysis that highlighted the mediating role of secure attachment style between the severity of early traumatic experiences (as measured by the CTQ) and risk of suicidal behaviour (Fig. 1 ). Our results indicated significant pathways. The overall effect of CTQ total score on suicidal behaviour was positive (βc = 0.0194, p < 0.05), suggesting that more severe exposure to early traumatic experiences was associated with an increased likelihood of suicidal behaviour. When secure attachment was entered as a mediator, the direct effect of early traumatic experiences (βc′ = 0.016, p < 0.05) was reduced from the unmediated path (path c) and its indirect effect (βa × βb = 0.0032, p < 0.05) was significant. The result indicated that part of the effect of early traumatic experiences on suicide risk was mediated by secure attachment levels. The regression model achieved a pseudo-R² of 0.157 (χ²(8) = 40.266, p < 0.05), reflecting a modest but statistically significant fit. The proportion of mediation (Pm) was 16.5%, meaning that reduced secure attachment accounted for 16.5% of the total effect of early traumatic experiences on suicide risk.",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "^^",
+            "OR",
+            "p"
+          ],
+          [
+            "Secure",
+            "−0.091",
+            "0.004*"
+          ],
+          [
+            "Avoidant",
+            "0.028",
+            "0.233"
+          ],
+          [
+            "Anxious-ambivalent",
+            "0.040",
+            "0.059"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 22,
+      "chunk_id": "70ee058f-2dee-4d57-a00b-bdca12228c9a",
+      "cited_text": "Fig. 1. Open in a new tab Mediating role of secure attachment in the relationship between early traumatic experiences and suicidal behaviour. Percentage of mediation (Pm) = 0.165. ** p < 0.01, * p < 0.05. Discussion Our findings demonstrate that elevated levels of early childhood trauma and insecure attachment styles are significantly associated with an increased risk of suicidal behaviour. Insecure attachment styles not only intensify the detrimental psychological effects of childhood maltreatment but also contribute to persistent emotional vulnerability, characterized by difficulty forming stable emotional bonds, heightened mistrust, and impaired affect regulation 10 , 39 . This emotional fragility, often rooted in early relational trauma, may result in pervasive feelings of abandonment and low self-worth, ultimately fostering maladaptive coping mechanisms such as self-harm or suicidal ideation. Avoidant attachment tendencies may drive individuals to suppress emotional needs and resist seeking support, while anxious attachment may exacerbate dependency and fear of rejection—both dynamics increasing suicide risk 40 . Furthermore, insecure attachment undermines resilience, impedes therapeutic engagement, and is frequently accompanied by psychopathological symptoms such as depression, anxiety, and emotional dysregulation, all of which amplify vulnerability to self-destructive behaviours 21 , 41 . Consistent with these theoretical models, our results revealed that the severity of emotional abuse (adjusted OR = 1.064, p = 0.004), emotional neglect (adjusted OR 1.064, p = 0.007), and cumulative childhood trauma (CTQ total score; adjusted OR 1.021, p = 0.006) significantly predicted increased suicidal behaviour. In contrast, secure attachment served as a protective factor (adjusted OR −0.091, p = 0.004) and partially mediated the relationship between trauma severity and suicidal risk (indirect effect = 0.0032, p < 0.05; Pm = 16.5%), suggesting its role as a psychological buffer in the face of adversity (Taylor et al., 2015). Additional analyses revealed that avoidant attachment was significantly associated with emotional abuse, emotional neglect, and physical neglect (B = 0.244–0.319, all p < 0.001), while anxious-ambivalent attachment correlated with a broader range of adverse experiences, including emotional and physical abuse, neglect, and overall CTQ scores (B = 0.088–0.298, all p < 0.001). Conversely, lower levels of secure attachment were significantly linked with greater exposure to emotional abuse, emotional neglect, and sexual abuse (B = −0.101 to −0.163, all p < 0.05). These findings align with existing literature underscoring the long-term impact of early interpersonal trauma on attachment systems and psychological functioning 42 , 43 , reinforcing the importance of incorporating attachment-based approaches in interventions aimed at mitigating suicide risk among individuals with histories of childhood maltreatment."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 23,
+      "chunk_id": "6dcac4f4-72ff-47f0-84c4-f69ace2dce8d",
+      "cited_text": "Conceptual background Adult attachment styles include secure, anxious, avoidant, and disorganized attachment patterns, which influence how individuals perceive and interact with others in relationships 10 . Childhood and adult attachment styles are similar in that early attachment patterns often serve as templates for adult relationships, affecting emotional bonds and interpersonal dynamics throughout life . Research suggests that the stability of attachment styles from childhood to adulthood is moderate, with about 30–40% similarity over time 11 . This percentage reflects that while early attachment experiences influence later patterns, life events and relationships can also lead to changes in attachment styles 12 . Childhood abuse , including emotional and physical neglect 13 , 14 , is strongly associated with an increased risk of suicidal behaviour 8 , 15 , 16 . According to studies on Adverse Childhood Experiences (ACEs), the lifetime prevalence of having at least one suicide attempt is 3.8%."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 24,
+      "chunk_id": "d66a28a6-83d2-4f7e-89ef-a8fbdb2f23fa",
+      "cited_text": "Experiencing adversity in any ACE category was associated with a 2- to 5-fold increased risk of attempting suicide. There was a strong, graded relationship between the total ACE score and the likelihood of suicide attempts during both childhood/adolescence and adulthood ( P < 0.001). Compared to individuals with no ACEs—who had a 1.1% prevalence of attempted suicide—those with seven or more adverse experiences had a prevalence of 35.2% and an adjusted odds ratio of 31.1 (95% confidence interval: 20.6–47.1) for having ever attempted suicide 15 . Research has shown that adverse parental attitudes and neglect can significantly impair a child's self-esteem and mental health, increasing vulnerability to depression and suicidal ideation 17 , 18 . Secure attachment to caregivers during early development plays a crucial role in shaping emotional regulation, stress response systems, and social functioning later in life 1 . In contrast, disruptions in these early bonds—particularly the formation of insecure or disorganized attachment styles—are associated with elevated risks for anxiety, depression, and suicidal ideation in both adolescence and adulthood 19 , 20 . These early attachment patterns contribute to the development of internal working models that influence how individuals perceive themselves and others in relationships throughout life 21 . Additionally, it is important to consider the various theoretical models used to conceptualize adult attachment, such as Bartholomew and Horowitz's (1991) four-category model 22 , which distinguishes between secure, fearful, preoccupied, and dismissing attachment styles. These models offer more nuanced insights into the ways attachment functions in adulthood and highlight differences in relational expectations and self-other perceptions. However, the lack of consensus around which model to apply can impact how research findings are interpreted and compared across studies. This variability underscores the importance of clearly defining the attachment framework used in empirical investigations, especially when examining outcomes like suicidal behaviour. Furthermore, children born from unplanned pregnancies are at higher risk of developing insecure attachments and experiencing emotional neglect and behavioural challenges—factors that further elevate the likelihood of suicidal behaviour later in life 15 , 23 . The Adverse Childhood Experiences (ACE) Study reinforces these findings, demonstrating a strong, graded relationship between exposure to childhood trauma—including neglect and household dysfunction—and the lifetime risk of suicide attempts 17 . Individuals who have endured complex trauma (chronic, multiple traumatic experiences often beginning in early childhood) are at higher risk for suicidal thoughts and attempts due to the profound impacts on attachment, self-concept, and emotional stability 24 . These traumatic experiences often lead to the development of psychopathological symptoms like depression, anxiety, posttraumatic disorder (PTSD) or Complex PTSD (CPTSD), which further exacerbate suicidal ideation. The interplay between unresolved trauma, insecure attachment styles and psychopathological symptoms creates a cycle of psychological distress and increasing the risk of suicide."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 25,
+      "chunk_id": "cee96560-172d-4662-9ff8-782cb7783fd2",
+      "cited_text": "Silverman, M. M., Berman, A. L., Sanddal, N. D., O'Carroll, P. W. & Joiner, T. E. Rebuilding the tower of babel: A revised nomenclature for the study of suicide and suicidal behaviors. Part 1: background, rationale, and methodology. Suicide Life-Threatening Behav. 37 (3), 248–263 (2007). [ DOI ] [ PubMed ] [ Google Scholar ] Mikulincer, M. & Shaver, P. R. Attachment in Adulthood: Structure, Dynamics, and Change (Guilford Press, 2007). Fraley, R. C. Attachment stability from infancy to adulthood: Meta-analysis and dynamic modeling of developmental mechanisms. Personality Social Psychol. Rev. 6 (2), 123–151 (2002). [ Google Scholar ]"
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 26,
+      "chunk_id": "025def22-d741-4205-806c-dd6c0fb66dc3",
+      "cited_text": "Mikulincer, M. & Shaver, P. R. An attachment perspective on psychopathology. World Psychiatr. 11 (1), 11–15 (2012). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Thompson, R. A. Early attachment and later development: Familiar questions, new answers. In Handbook of Attachment: Theory, Research, and Clinical Applications (eds Cassidy, J & Shaver, P. R.) 348–365 (Guilford Press, 2008). Bowlby, J. Attachment and Loss: Vol. 3. Loss, Sadness and Depression (Basic Books, 1980). Bartholomew, K. & Horowitz, L. M. Attachment styles among young adults: A test of a four-category model. J. Personal. Soc. Psychol. 61 (2), 226–244 (1991). [ DOI ] [ PubMed ] [ Google Scholar ] Gipson, J. D., Koenig, M. A. & Hindin, M. J. The effects of unintended pregnancy on infant, child, and parental health: A review of the literature. Stud. Fam. Plann. 39 (1), 18–38 (2008). [ DOI ] [ PubMed ] [ Google Scholar ] Courtois, C. A. & Ford, J. D. Treating Complex Traumatic Stress Disorders in Adults: Scientific Foundations and Therapeutic Models (Guilford Press, 2016). Musetti, A. et al. Insecure adult attachment and reflective functioning as mechanisms of the relationship between traumatic life events and suicidal ideation: A path analysis. Front. Psychol. 13 , 985148 (2022). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Brenning, K., Soenens, B., Braet, C. & Beyers, W. Attachment and depressive symptoms in middle adolescence: the role of parental support, interparental conflict, and emotional coping. J. Youth Adolesc. 44 (5), 964–977 (2015).24682959 [ Google Scholar ] Farina, B., Liotti, M. & Imperatori, C. The role of attachment trauma and disintegrative pathogenic processes in the traumatic-dissociative dimension. Front. Psychol. 10 , 933 (2019). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sosnowski, T., Trzebińska, J. & Brycz, H. Early maladaptive schemas, personality traits, and attachment style as predictors of suicidal behavior. J. Personal. Disord. 35 (4), 555–569 (2021). [ Google Scholar ] Drapeau, C. W. & Perry, J. C. Interpersonal conflicts and suicide: A retrospective study of 25 suicide cases. J. Am. Acad. Psychoanal. Dynamic Psychiatry . 32 (1), 117–129 (2004). [ Google Scholar ] Main, M. & Hesse, E. Parents' unresolved traumatic experiences are related to infant disorganized attachment status: is frightened and/or frightening parental behavior the linking mechanism? In Attachment in the Preschool Years: Theory, Research, and Intervention (eds Greenberg, M., Cicchetti, D. & Cummings, E.) 161–182 ( University of Chicago Press, 1990). Lyons-Ruth, K., Jacobvitz, D. & Hazen, N. The relationships between parental childhood experiences and parenting, child mental health, and child aggression. In Handbook of Attachment: Theory, Research, and Clinical Applications 666–697 (Guilford Press, 1999). Venta, A. & Sharp, C. Attachment organization in suicide prevention research. Crisis (2014). [ DOI ] [ PubMed ] Teicher, M. H. & Samson, J. A. Annual research review: enduring Neurobiological effects of childhood abuse and neglect. J. Child Psychol. Psychiatr. 57 (3), 241–266 (2016). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] n der Kolk, B. A. & va Developmental trauma disorder: toward a rational diagnosis for children with complex trauma histories. Psychiatr. Ann. 35 (5), 401–408 (2005). [ Google Scholar ] Collins, N. L. & Read, S. J. Adult attachment, working models, and relationship quality in dating couples. J. Personal. Soc. Psychol. 58 (4), 644–663 (1990). [ DOI ] [ PubMed ] [ Google Scholar ] Herpay, K. F., Schmelowszky, Á. & Szeifert, N. M. Risk factors of suicide attempt in adults: childhood trauma, adult attachment, temperament, and character. Psychiatria Hungarica: Magyar Pszichiatriai Tarsasag Tudomanyos Folyoirata . 39 (2), 128–141 (2024). [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 27,
+      "chunk_id": "ee8f2741-43fa-449c-b465-440b6674bde4",
+      "cited_text": "Chopik, W. J., Edelstein, R. S. & Grimm, K. J. Longitudinal changes in attachment orientation over a 59-year period. J. Personal. Soc. Psychol. 116 (4), 598 (2019). [ DOI ] [ PubMed ] [ Google Scholar ] Berens, A. E. & Nelson, C. A. The science of early adversity: is there a role for large institutions in the care of vulnerable children? Lancet389 (10068), 388–398 (2019). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Liu, R. T., Scopelliti, K. M., Pittman, S. K. & Zamora, A. S. Childhood maltreatment and non-suicidal self-injury: A systematic review and meta-analysis. Lancet Psychiatry . 7 (1), 16–27 (2020). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 28,
+      "chunk_id": "44257ebe-5544-4050-9c5e-7982c06b3928",
+      "cited_text": "Dube, S. R. et al. Childhood abuse, household dysfunction, and the risk of attempted suicide throughout the life span: findings from the adverse childhood experiences study. JAMA26 (24), 3089–3096 (2001). [ DOI ] [ PubMed ] [ Google Scholar ] Joiner, T. E. et al. Childhood physical and sexual abuse and lifetime number of suicide attempts: A persistent and theoretically important relationship. Behav. Res. Ther. 45 (3), 539–547 (2007). [ DOI ] [ PubMed ] [ Google Scholar ] Felitti, V. J. et al. Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults. Am. J. Prev. Med. 14 (4), 245–258 (1998). [ DOI ] [ PubMed ] [ Google Scholar ] Kovács-Tóth, B. & Kuritárné Szabó, I. Az Ártalmas Gyermekkori Élmények Hatása a mentális És szomatikus Egészségre gyermek- És Serdülőkorban. The impact of adverse childhood experiences on mental and somatic health in childhood and adolescence. Orv. Hetil. 164 (37), 1447–1455 (2023b). [ DOI ] [ PubMed ]"
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 29,
+      "chunk_id": "4a642cbf-19b3-48a3-bf76-1f15801b50a2",
+      "cited_text": "Early trauma and attachment insecurity can result in lasting changes in the brain's stress regulation systems, such as the hypothalamic-pituitary-adrenal (HPA) axis, leading to heightened vulnerability to stress and emotional dysregulation later in life. This dysregulation is a key factor in the pathogenesis of suicidal behaviour 33 . Studies on brain imaging also show altered brain connectivity and functioning in areas related to attachment, emotion processing, and regulation in individuals who have experienced early trauma, which may contribute to their increased risk for suicide 34 ."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 30,
+      "chunk_id": "07eac4ff-fb84-40c6-860e-68315a2c7b1d",
+      "cited_text": "Research has demonstrated that adult attachment styles, particularly insecure attachments, and early traumas are significantly associated with suicidal behaviour 8 , 25 . These studies highlight the significant impact of both attachment insecurity and early trauma on the risk for suicidal behaviour 26 , with attachment styles often mediating this relationship. For instance, insecure attachment styles developed due to early trauma can lead to poor emotional regulation, interpersonal challenges, and feelings of hopelessness, all of which increase the risk of suicidality 27 . Avoidant individuals tend to suppress or avoid expressing their emotions, which can lead to accumulated emotional distress. This avoidance of seeking support or expressing vulnerability has been linked to an increased risk of suicidal behaviour as they may feel isolated or unable to manage distressing thoughts alone 28 . This emotional suppression can create an internalized build-up of distress that, without release or external help, may drive them to view suicide as an escape from these intense, unmanageable emotions 19 , 29 . Disorganized attachment is marked by a contradictory mix of seeking closeness and feeling fearful or ambivalent toward relationships. This attachment style reflects the confusion and lack of coherent coping strategies that result when caregivers are both a source of fear and comfort 30 , 31 . It is often associated with the highest risk of suicide due to chaotic relational patterns and internalized trauma 32 . Those with secure attachments typically have better coping mechanisms, resilience, and social support, which can act as protective factors against suicidality even in the presence of trauma, whereas those with insecure attachments may lack these protective factors 19 . Attachment styles may influence how individuals cope with early trauma, psychopathological symptoms (e.g. personality disorders, alcohol dependency, substance abuse), harmful life management and, consequently, their risk of engaging in suicidal behaviour."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 31,
+      "chunk_id": "969c3922-a52a-47a1-bce4-394fd3652fcb",
+      "cited_text": "Keywords: Early traumas, Attachment styles, Mental disorders, Suicide attempt, Public health Subject terms: Psychology, Health care Introduction This complex area of research lies at the intersection of developmental psychology, mental health, and trauma studies. Attachment styles, which develop in early childhood, have a lasting influence on an individual's mental health throughout the lifespan 1 . Secure attachment is often associated with greater resilience, whereas insecure or disorganized attachment styles can increase vulnerability to mental health disorders 2 . Traumatic experiences during formative years can disrupt typical emotional and psychological development, heightening the risk of later mental health challenges, including suicidal ideation and behaviour 3 – 5 . Early trauma can also shape how adult attachment styles affect suicidal behaviour. For example, individuals with high levels of early trauma may exhibit increased sensitivity to attachment-related stressors, which in turn elevates the risk of suicide 6 – 8 . Suicide attempt is considered a self-initiated, potentially harmful act carried out with the intent to end one's life, which does not result in death. Such behaviour is influenced by a complex interplay of psychological, environmental, and biological factors 9 ."
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 32,
+      "chunk_id": "0b49979c-cc1b-42a0-a975-66976fab30a1",
+      "cited_text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations. References Sroufe, L. A. Attachment and development: A prospective, longitudinal study from birth to adulthood. Attach. Hum. Dev. 7 (4), 349–367 (2005). [ DOI ] [ PubMed ] [ Google Scholar ] Yang, F. & Oka, T. The role of mindfulness and attachment security in facilitating resilience. BMC Psychol. 10 (1), 69 (2022). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Angelakis, I., Austin, J. L. & Gooding, P. Association of childhood maltreatment with suicide behaviors among young people: A systematic review and meta-analysis. JAMA Netw. Open3 (8), e2012563. 10.1001/jamanetworkopen.2020.12563 (2020). [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "2a09fa6e-4401-45af-a6c4-22a8e5a6a793",
+      "citation_number": 33,
+      "chunk_id": "8d14d9db-9e81-4f0e-95fc-ca6f10357d07",
+      "cited_text": "Conclusions Understanding the link between insecure attachment and the effects of childhood maltreatment is crucial for developing targeted, trauma-informed treatments. Interventions that address attachment insecurities may reduce the likelihood of suicide attempts and promote emotional healing. Addressing these interconnected factors through trauma-informed care and attachment-focused interventions is essential to break this cycle and reduce the risk of suicide attempts. This study could significantly contribute to understanding how attachment styles and early traumas interact to influence suicidal behaviour. Addressing these factors in treatment can lead to personalized and effective interventions, potentially reducing suicide risk in vulnerable individuals. Mental health professionals might focus on fostering secure attachments in therapy or directly addressing trauma-related issues to mitigate suicidal tendencies. Insights could aid in developing prevention strategies for at-risk populations, particularly those with insecure attachment patterns and high levels of early trauma. Promoting attachment security is crucial in preventing mental health issues, as early secure attachments provide a foundation for emotional regulation, resilience, and healthy interpersonal relationships. Insecure or disrupted attachments are linked to a higher risk of depression, anxiety, and suicidal behaviours later in life. Integrating attachment-focused interventions—such as parent-child therapy, trauma-informed care, and relationship-based support—into mental health promotion efforts can help strengthen emotional bonds, enhance coping skills, and reduce the long-term psychological impact of early adversity. These interventions can be especially effective when implemented early in life or during key developmental transitions."
+    }
+  ]
+}

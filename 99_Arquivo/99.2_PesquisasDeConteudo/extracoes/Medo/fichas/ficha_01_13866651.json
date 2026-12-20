@@ -1,0 +1,748 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Cooper SE, van Dis EAM, Hagenaars MA, Krypotos AM, Nemeroff CB, Lissek S, Engelhard IM, Dunsmoor JE [1-4].\n- **Exact Full Title:** A meta-analysis of conditioned fear generalization in anxiety-related disorders [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Neuropsychopharmacology*, 2022, 47(9):1652–1661, doi: 10.1038/s41386-022-01332-2, PMCID: PMC9283469, PMID: 35501429, https://pmc.ncbi.nlm.nih.gov/articles/PMC9283469/ (Epub 2022 Apr 30; Issue date 2022 Aug) [1, 5-7].\n- **Study Design:** Systematic review and three-level random-effects meta-analysis and meta-regression of human behavioral fear generalization studies (including behavioral data from fMRI experiments), accompanied by a qualitative synthesis of fMRI findings from a subset of included studies [7-10].\n- **Population / Sample:** 16 human studies (14 published, 2 unpublished datasets) totaling *N* = 867 participants: clinical or subclinical/sub-threshold anxiety-related disorder groups (*n* = 439) vs. comparison groups without (subclinical/sub-threshold levels of) anxiety-related disorders (*n* = 428), with mean age *M* = 30.1 years and 54% women [7, 8, 11]. Represented diagnoses: posttraumatic stress disorder (PTSD, *n* = 152), generalized anxiety disorder (GAD, *n* = 82), social anxiety disorder (SAD, *n* = 73), panic disorder (PD, *n* = 58), specific phobia (SP, *n* = 46), and obsessive-compulsive disorder (OCD, *n* = 28) [11].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Measured Constructs, Tasks, & Indices:**\n  - **Behavioral and Psychophysiological Outcomes:** Group × Stimulus interactions and quadratic contrast interactions (curvilinear gradients from CS+ to CS−) across subjective ratings (e.g., threat expectancy ratings, self-reported fear; *n* = 16 studies, *k* = 22 effect sizes) and physiological indices of conditioned fear (e.g., fear-potentiated startle, skin conductance response; *n* = 11 studies, *k* = 13 effect sizes) [8, 12-14].\n  - **Experimental Paradigms:** Differential fear conditioning followed by fear generalization tests using generalization stimuli (GSs: shapes [*n* = 11], categories [*n* = 2], context [*n* = 1], affective faces [*n* = 1], identity faces [*n* = 1]) and unconditioned stimuli (US: shock [*n* = 14], other [*n* = 2]; aspecific [*n* = 12], disorder-specific [*n* = 2]), with a separate acquisition phase in 14 studies and MRI scanning in 5 studies [15, 16].\n  - **Quality Assessment (QA):** Custom standardized rubric adapted from prior work and the Cochrane Collaboration's risk of bias tool applied to the 14 published studies (unpublished datasets were not evaluated) [17-19].\n- **Primary Meta-Analytic Findings:**\n  - **Full-Data Model (*n* = 16, *k* = 35):** Anxiety-related disorder groups exhibited significantly heightened fear generalization relative to comparison groups with a small positive effect size (Hedge's *g* = 0.24, 95% CI c-r [0.1, 0.37], *t*(15) = 3.84, *p* c-r = 0.001) and non-significant heterogeneity (*I*² = 25.45%, *Q*(34) = 47.39, *p* = 0.063) [19].\n  - **Quadratic Model (*n* = 9, *k* = 15):** Anxiety-related disorder groups showed significantly less curvilinear (shallower) generalization gradients than comparison groups, yielding a larger effect size (*g* = 0.30, 95% CI c-r [0.02, 0.58], *t*(14) = 2.31, *p* c-r = 0.036) with significant heterogeneity (*I*² = 58.45%, *Q*(14) = 28.15, *p* = 0.013) [19, 20].\n  - **Sensitivity & Publication Bias:** Excluding the 2 unpublished studies increased effect sizes in both models without altering direction or significance [19]. Most publication bias indices were acceptable, though funnel plots showed significant asymmetry driven by positive outliers; removing outliers yielded smaller but still significant effects (full-data: *g* = 0.21; quadratic: *g* = 0.26) [21].\n- **Moderation & Meta-Regression Findings:**\n  - **Omnibus Moderation & Meta-Regressions:** All tested categorical moderators (diagnosis, PTSD vs. non-PTSD, clinical status, medication allowance, comorbid diagnoses, sample population, GS type, US modality, US disorder specificity, separate acquisition, MRI environment, interaction type, dependent variable type, statistic type) and all continuous meta-regressions (clinical, QA/methodological, demographic) were **non-significant** (all *p* fdr > 0.24) [14, 16, 22, 23].\n  - **Subgroup Tests Against Zero (Full-Data Model, FDR-Corrected):** Significant positive effects emerged for GAD (*g* = 0.375, *p* fdr = 0.046), PTSD (*g* = 0.361, *p* fdr = 0.046), SAD (*g* = 0.213, *p* fdr = 0.048), non-PTSD pooled (*g* = 0.361, *p* fdr = 0.014), threshold clinical status (*g* = 0.276, *p* fdr < 0.001), physiological measures (*g* = 0.168, *p* fdr = 0.035), and self-report ratings (*g* = 0.305, *p* fdr = 0.004) [14, 23]. Effects tested against zero were **non-significant** for PD (*g* = 0.317, *p* fdr = 0.076), OCD (*g* = −0.29, *p* fdr = 0.179), SP (*g* = 0.03, *p* fdr = 0.845), and sub-threshold samples (*g* = 0.057, *p* fdr = 0.765) [23].\n  - **Qualitative fMRI Synthesis (*n* = 5 studies):** Quantitative fMRI meta-analysis was not performed due to limited data and power concerns [10]. Qualitatively, the most consistent cross-study neural abnormalities in anxiety-related disorders were hypoactive ventromedial prefrontal cortex (vmPFC), hyperactive striatal regions (e.g., caudate, putamen), and primarily hyperactivation in the insula, whereas amygdala and hippocampus findings were notably inconsistent [24].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Preclinical & Healthy Human Neural Models:**\n  - **Hippocampal Pattern Separation:** Intense stress compromises hippocampal pattern separation of similar discrete experiences, impairing threat-safety discrimination and driving excessive fear generalization (Besnard & Sahay) [25, 26].\n  - **Subcortical \"Low Road\" & Pattern Completion:** Inspired by LeDoux's \"low road\" hypothesis, rapid subcortical responses (thalamus, amygdala, locus coeruleus) to threat-resembling stimuli trigger hippocampal pattern completion; combined with impaired prefrontal inhibitory regulation, this produces heightened generalization in anxiety-related disorders (Webler et al.; LeDoux) [25, 26].\n  - **Excitatory vs. Inhibitory Gradients:** In healthy humans, cingulo-opercular and frontoparietal regions are implicated in fear generalization, with fMRI meta-analysis distinguishing regions mediating increased (excitatory) vs. decreased (inhibitory) generalization gradients (Webler et al.) [24, 27]. Overlapping neural systems, including the insula and striatum, mediate extinction, reversal, regulation of fear, and behavioral conditioned responding (Schiller & Delgado) [27, 28].\n  - **Translational Gap:** Existing neural models of pathological generalization rely almost entirely on preclinical animal models and clinical symptomatology rather than direct empirical tests in clinical anxiety samples (Lissek) [26, 29].\n- **Prior Conditioning Meta-Analyses & Conceptual Frameworks:**\n  - Prior differential fear conditioning meta-analyses in anxiety disorders found smaller CS+ vs. CS− discrimination effects (|*d*| = 0.15), elevated CS− responding during acquisition (|*d*| = 0.29), and elevated CS+ responding during extinction (|*d*| = 0.35) (Duits et al.; Lissek et al.) [30-32].\n  - A prior meta-analysis excluding clinical/sub-threshold samples found a small positive correlation (*r* = 0.19) between continuous anxious personality traits and fear generalization in healthy individuals (Sep et al.) [30, 32, 33].\n  - Less curvilinear (quadratic) generalization gradients are proposed as a sensitive pathogenic marker of clinical anxiety (Lissek) [12, 26, 34]. Childhood maltreatment (Lange et al.; Teicher et al.) and non-affective perceptual discrimination difficulties (Struyf et al.) are cited as potential contributors to heightened generalization [28, 35-37].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Adaptive fear generalization enables survival because organisms rarely reencounter the exact same threat, allowing increased readiness and threat-detection sensitivity to similar cues (e.g., a soldier in a military convoy after an explosion) [38]. Maladaptive or heightened generalization (overgeneralization) occurs when fear excessively transfers to innocuous stimuli with incidental resemblance to a genuine threat cue, promoting fear in largely safe situations (e.g., a veteran experiencing severe anxiety in civilian traffic) [7, 38]. Behaviorally, it is distinguished from monotonic responding (a failure to discriminate between stimuli, represented by a flat/topmost slope) by a shallower, less curvilinear (quadratic) decline from CS+ to CS− across generalization stimuli [20, 39].\n- **3. Phenomenology & Subjective Pain:** Living with pathological anxiety is described as uncertain and complex because individuals rarely encounter the exact same threatening stimulus or one that guarantees safety [15]. Subjectively, this manifests as vigilance, severe anxiety in safe contexts (such as civilian traffic), and elevated self-reported fear and threat expectancy ratings to safe generalization cues [13, 14, 38].\n- **4. Phases / Temporal Progression:** In laboratory paradigms, differential acquisition (CS+ paired with an aversive US; CS− never paired) is followed by a generalization test introducing unpaired GSs varying in perceptual or conceptual similarity to the CS+, allowing rapid assessment of acquisition effects without requiring between-session delays (unlike extinction-recall deficits) [15]. Because all analyzed clinical studies were cross-sectional, the temporal role of heightened generalization as a predisposing risk factor, pathogenic mechanism, or manifest symptom remains unresolved [36].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Cognitive anticipation of threat is indexed via threat expectancy ratings toward safe stimuli resembling the CS+, alongside conceptual-level and categorical generalization processes [13, 16]. Pathological anxiety is characterized by heightened uncertainty and anticipation in complex, ambiguous environments where safety is not guaranteed [15, 32].\n- **10. Main Triggers:** Laboratory triggers consist of differential fear conditioning paradigms using aversive USs—predominantly electric shock (14 studies) or other modalities (2 studies), either aspecific (12 studies) or disorder-specific (2 studies)—paired with GSs varying across shapes (11 studies), categories (2 studies), contexts (1 study), affective faces (1 study), or identity faces (1 study) [15, 16]. Real-world triggers are illustrated by trauma-resembling cues, such as civilian traffic triggering distress in a veteran exposed to a roadside bomb in a military convoy [38].\n- **11. Possible Systemic Origins:** Childhood maltreatment is noted as a potentially impactful developmental and systemic moderator of threat generalization and psychopathology that was not assessed in the analyzed clinical studies [28, 35].\n- **12. Neurobiology (Circuits & Brain Regions):** Preclinical and healthy-human models implicate subcortical rapid threat-detection structures (thalamus, amygdala, locus coeruleus), hippocampal pattern separation and pattern completion, prefrontal inhibitory regulation, and cingulo-opercular and frontoparietal networks [24, 25]. Qualitative synthesis of 5 clinical fMRI studies identifies hypoactive vmPFC, hyperactive striatal regions (caudate, putamen), and predominantly hyperactive insula in anxiety-related disorders, while amygdala and hippocampus findings remain inconsistent—potentially requiring higher-resolution imaging (e.g., 7T fMRI) to resolve functional subregions such as the lateral central amygdala and hippocampal subfields [24, 28].\n- **14. Systemic Physiological Responses:** Across 11 studies (*k* = 13 effect sizes), anxiety-related disorder groups demonstrated significantly heightened physiological fear generalization (*g* = 0.168, *p* fdr = 0.035), measured via psychophysiological indices including fear-potentiated startle and skin conductance response (SCR) [13, 14].\n- **19. Protective & Regulation Strategies:** The authors note that fear generalization paradigms and behavioral generalization may serve as viable translational targets for exposure-based therapies (analogous to fear extinction as a model for corrective information retention), and suggest addressing hippocampal dysfunction to limit excessive generalization [15, 25, 29].\n- **20. Integrative Psychophysiological Loop:** Intense stress impairs hippocampal pattern separation, hindering threat-safety discrimination [25]. When threat-resembling GSs trigger rapid subcortical activation (thalamus, amygdala, locus coeruleus) and hippocampal pattern completion alongside impaired prefrontal (vmPFC) inhibitory regulation, the resulting neural imbalance (including insula and striatal hyperactivation) drives heightened subjective threat expectancy and physiological conditioned responding (fear-potentiated startle, SCR) to innocuous cues [13, 24, 25, 27].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Heightened behavioral fear generalization (*g* = 0.24 full-data; *g* = 0.30 quadratic) is quantitatively supported as a transdiagnostic behavioral marker distinguishing anxiety-related disorders from comparison groups [7, 19]. Isolated effects were statistically strongest in threshold clinical samples and in PTSD and GAD (followed by SAD), though diagnosis did not significantly moderate overall effects, suggesting fear generalization may represent a dimensional phenotype tracking anxiety severity rather than a disorder-specific marker [22, 23, 33, 40].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Small Sample of Studies & Limited Disorder Coverage:** Only 16 studies met inclusion criteria, limiting statistical power for moderation analyses and precluding firm conclusions for understudied disorders such as OCD (*n* = 1) and SP (*n* = 1) [23, 35].\n- **Coarseness of Standard Interaction Metrics:** Standard Group × Stimulus interactions reflect overall group differences rather than gradient shape, cannot statistically separate GSs from CS+/CS−, and may conflate generalization with non-generalization processes such as sensitization [34].\n- **Gradient Quantification Constraints:** The quadratic model was not optimized to detect subtle individual differences across specific GSs, and optimal mathematical quantification of generalization gradients remains unresolved [34].\n- **Inability to Disentangle Excitation vs. Inhibition:** Behavioral and psychophysiological measures cannot separate excitatory from inhibitory generalization mechanisms, unlike fMRI [27, 36].\n- **Unassessed Moderators & Confounds:** Potentially important moderators (e.g., childhood maltreatment) were absent from primary studies, and specific comorbidities (e.g., depressive disorders) and psychoactive medication effects could not be fully tested in meta-regressions due to small samples and protocol imbalances [35].\n- **Open Science & Risk of Bias:** None of the published studies preregistered fear generalization hypotheses or reported an a priori power analysis (raising small-study effect concerns), and exclusion/missing-data criteria varied or were unreported [41].\n- **Cross-Sectional Designs:** All included studies were cross-sectional, preventing causal inference regarding whether heightened generalization is a predisposing risk factor, pathogenic mechanism, or manifest symptom, or whether non-affective deficits (e.g., perceptual discrimination difficulties) contribute [36].\n- **Limited Neuroimaging Data & Outlier Asymmetry:** Only 5 studies collected fMRI data across a subset of disorders, preventing quantitative fMRI meta-analysis [10, 24]. Funnel plots also showed asymmetry driven by positive outliers (though outlier removal preserved significance) [20, 21].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 2, 6, 7, 8, 9, 13, 15, 16, 17, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Fear\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "9366a3d5-30e1-45aa-82b7-67e0b5264a61",
+  "sources_used": [
+    "13866651-f58a-40c3-a73f-d629cb0a37e6"
+  ],
+  "citations": {
+    "1": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "2": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "3": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "4": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "5": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "6": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "7": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "8": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "9": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "10": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "11": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "12": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "13": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "14": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "15": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "16": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "17": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "18": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "19": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "20": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "21": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "22": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "23": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "24": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "25": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "26": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "27": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "28": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "29": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "30": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "31": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "32": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "33": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "34": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "35": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "36": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "37": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "38": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "39": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "40": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+    "41": "13866651-f58a-40c3-a73f-d629cb0a37e6"
+  },
+  "references": [
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 1,
+      "chunk_id": "ed2cfc61-cdbd-4737-ae05-e5124ba82713",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Neuropsychopharmacology . 2022 Apr 30;47(9):1652–1661. doi: 10.1038/s41386-022-01332-2 Search in PMC Search in PubMed View in NLM Catalog Add to search A meta-analysis of conditioned fear generalization in anxiety-related disorders Samuel E Cooper Samuel E Cooper 1 Department of Psychiatry and Behavioral Sciences, University of Texas at Austin, Austin, TX USA Find articles by Samuel E Cooper 1, ✉ , Eva A M van Dis Eva A M van Dis 2 Department of Clinical Psychology, Utrecht University, Utrecht, The Netherlands"
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 2,
+      "chunk_id": "06178ca6-96f0-45f3-bd33-17579a8be212",
+      "cited_text": "Find articles by Eva A M van Dis 2 , Muriel A Hagenaars Muriel A Hagenaars 2 Department of Clinical Psychology, Utrecht University, Utrecht, The Netherlands Find articles by Muriel A Hagenaars 2 , Angelos-Miltiadis Krypotos Angelos-Miltiadis Krypotos 2 Department of Clinical Psychology, Utrecht University, Utrecht, The Netherlands Find articles by Angelos-Miltiadis Krypotos 2 , Charles B Nemeroff Charles B Nemeroff 1 Department of Psychiatry and Behavioral Sciences, University of Texas at Austin, Austin, TX USA 3"
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 3,
+      "chunk_id": "4cfb0c40-5994-4966-b6c3-73283e62013b",
+      "cited_text": "Institute of Early Life Adversity Research, University of Texas at Austin, Austin, TX USA 4 Mulva Clinic for the Neurosciences, University of Texas at Austin, Austin, TX USA Find articles by Charles B Nemeroff 1, 3, 4 , Shmuel Lissek Shmuel Lissek 5 Department of Psychology, University of Minnesota—Twin Cities, Minneapolis, MN USA Find articles by Shmuel Lissek 5 , Iris M Engelhard Iris M Engelhard 2 Department of Clinical Psychology, Utrecht University, Utrecht, The Netherlands Find articles by Iris M Engelhard 2"
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 4,
+      "chunk_id": "81721c60-6197-4302-8d7e-031994a472bb",
+      "cited_text": ", Joseph E Dunsmoor Joseph E Dunsmoor 1 Department of Psychiatry and Behavioral Sciences, University of Texas at Austin, Austin, TX USA 6 Institute for Neuroscience, University of Texas at Austin, Austin, TX USA Find articles by Joseph E Dunsmoor 1, 6, ✉ Author information Article notes Copyright and License information 1 Department of Psychiatry and Behavioral Sciences, University of Texas at Austin, Austin, TX USA 2 Department of Clinical Psychology, Utrecht University, Utrecht, The Netherlands 3"
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 5,
+      "chunk_id": "5271ed07-ee0b-44fb-83dd-ab84fdd1ede5",
+      "cited_text": "Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC9283469/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 6,
+      "chunk_id": "4917bc0e-bbf7-4e04-b917-13f7c839fe9a",
+      "cited_text": "Institute of Early Life Adversity Research, University of Texas at Austin, Austin, TX USA 4 Mulva Clinic for the Neurosciences, University of Texas at Austin, Austin, TX USA 5 Department of Psychology, University of Minnesota—Twin Cities, Minneapolis, MN USA 6 Institute for Neuroscience, University of Texas at Austin, Austin, TX USA ✉ Corresponding author. Received 2022 Feb 25; Revised 2022 Apr 11; Accepted 2022 Apr 15; Issue date 2022 Aug. © The Author(s), under exclusive licence to American College of Neuropsychopharmacology 2022"
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 7,
+      "chunk_id": "8733971e-29e8-4eba-8133-8e4ad534d3bc",
+      "cited_text": "PMC Copyright notice PMCID: PMC9283469 PMID: 35501429 Abstract Generalization of conditioned fear is adaptive in some situations but maladaptive when fear excessively generalizes to innocuous stimuli with incidental resemblance to a genuine threat cue. Recently, empirical interest in fear generalization as a transdiagnostic explanatory mechanism underlying anxiety-related disorders has accelerated. As there are now several studies of fear generalization across multiple types of anxiety-related disorders, the authors conducted a meta-analysis of studies reporting behavioral measures (subjective ratings and psychophysiological indices) of fear generalization in anxiety-related disorder vs. comparison groups. We conducted systematic searches of electronic databases (conducted from January–October 2020) for fear generalization studies involving anxiety-related disorder groups or subclinical analog groups. A total of 300 records were full-text screened and two unpublished datasets were obtained, yielding 16 studies reporting behavioral fear generalization measures. Random-effects meta-analytic models and meta-regressions were applied to the identified data. Fear generalization was significantly heightened in anxiety-related disorder participants ( N = 439) relative to comparison participants ( N = 428). We did not identify any significant clinical, sample, or methodological moderators. Heightened fear generalization is quantitatively supported as distinguishing anxiety-related disorder groups from comparison groups. Evidence suggests this effect is transdiagnostic, relatively robust to experimental or sample parameters, and that generalization paradigms are a well-supported framework for neurobehavioral investigations of learning and emotion in anxiety-related disorders. We discuss these findings in the context of prior fear conditioning meta-analyses, past neuroimaging investigations of fear generalization in anxiety-related disorders, and future directions and challenges for the field."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 8,
+      "chunk_id": "d2b0debc-be09-4f90-b416-f0b91e198c9d",
+      "cited_text": "Methods and materials The current effort's methodology aligns with prior meta-analyses of fear conditioning and anxiety [ 26 , 27 , 29 ]. We preregistered (PROPSERO: CRD42021234718) and materials and data are accessible at osf.io/89gjr. Search and selection strategy English-language records were selected through a systematic search of PubMed, PsycINFO, Embase, and OpenGrey (conducted January–October 2020) with a combination of terms related to conditioning (e.g., conditioning), fear (e.g., fear/Pavlovian/classical), and anxiety-related disorders (e.g., panic/phobi*). Table ST1 provides the complete search strategies. In addition, SEC contacted several fear generalization experts to request data from potentially unpublished studies. Studies were included when they tested conditioned generalization among individuals with clinical or subclinical/sub-threshold anxiety-related disorders (i.e., PTSD, generalized anxiety disorder (GAD), panic disorder (PD), social anxiety disorder (SAD), specific phobia (SP), or obsessive-compulsive disorder (OCD)) relative to comparison groups without (subclinical/sub-threshold levels of) anxiety-related disorders. Of note is that both PTSD and OCD have been removed from the Anxiety Disorder category for DSM-5 [ 31 ]. Because conditioned fear generalization is clearly a clinical component of PTSD and OCD [ 18 , 20 ], they were included in our analysis and collectively referred to as anxiety-related disorders [ 32 ]. We did not include studies that only reported analyses of continuous anxiety traits in relation to fear generalization. We only extracted data for behavioral measures (e.g., psychophysiology, self-report ratings); this included behavioral data reported in experiments that also collected functional magnetic resonance imaging (fMRI) data. See for full selection and screening details."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 9,
+      "chunk_id": "7391a411-f5f8-4898-9d37-79a2a82b9651",
+      "cited_text": "See Supplementary Materials for full meta-analytic modeling details. Briefly, primary hypotheses were tested using three-level random-effects models (participant-level observations nested within effect size for each dependent variable, nested within study). One model included Group × Stimulus interaction effect sizes from all identified studies (For the n = 3 studies that did not report standard Group × Stimulus interactions for all dependent variables but did report quadratic analyses, we included these quadratic effects in the full-data model and later test if their effects significantly influenced results) to provide; another included quadratic interaction effect sizes from the subset of studies that reported this test. Multiple effect sizes from the same study, corresponding to each dependent variable used to measure generalization, were nested within each study as a random effect. We tested standard heterogeneity statistics in both models. We then conducted moderation analyses using these models to statistically explain potential heterogeneity due to cross-study differences in clinical and experimental parameters (see Table ST3 ). We tested for both omnibus moderation and for the significance of each level of the moderator (i.e., coefficient tested against zero). We also conducted meta-regressions that included a priori-defined continuous measures of clinical, methodological (including QA), and demographic fixed effects. False discovery rate correction was applied to all moderation and meta-regression tests per recommendations [ 38 ]. We tested for risk of publication bias using standard methods (see Supplementary Materials)."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 10,
+      "chunk_id": "8bb851bf-7800-461d-a0c2-d9bbaa939151",
+      "cited_text": "Fear generalization in the clinically anxious brain Improved understanding of the neural circuits that underlie fear generalization in clinical populations is crucial to inform precise models of neuropathophysiology that can then guide innovative therapies. The current meta-analysis was limited to behavioral and psychophysiological data; however, fMRI data were collected in five of the identified studies testing a limited number of anxiety-related disorders [ 42 , 43 , 45 , 50 , 51 ] (see Table ST5 ). Due to limited fMRI data, an expected small-to-moderate effect, and imaging meta-analysis power concerns [ 58 ], we did not perform a quantitative analysis of fMRI data. Instead, we provide a brief qualitative discussion of the available data."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 11,
+      "chunk_id": "74138994-6d58-49f6-9ae7-e7776d41fa20",
+      "cited_text": "Results Study identification and characteristics Figure 2A depicts the flow of the selection and inclusion of studies. A total of 5549 titles and abstracts were screened; 300 records were selected for full-text screening. An additional two unpublished studies were also obtained from fear generalization researchers [ 39 , 40 ]. In total, 16 studies [ 41 – 54 ] reporting unique data met our inclusion criteria (total N = 867, anxiety n = 439, comparison n = 428, M age = 30.1, % women = 54%, see Supplementary Table 1 for full details). The following disorders were represented in these studies: GAD ( n = 82), OCD ( n = 28), PD ( n = 58), PTSD ( n = 152), SAD ( n = 73), and SP ( n = 46)."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 12,
+      "chunk_id": "f4181280-d06c-45b3-ac93-b2d6b9c1acf0",
+      "cited_text": "Our primary aim is to test group differences between anxiety-related disorder and comparison groups on behavioral measures of fear generalization. We test standard group differences as a broad assessment of the overall effect size, which includes all identified studies. In a separate analysis, we test group differences in quadratic effects (i.e., quadratic contrast interactions testing curvilinear gradients of generalization that decrease from the CS+ to the CS−, with less curved gradients implicated as related to anxiety-related disorders), which are proposed as a more sensitive measure of heightened generalization [ 9 ] but are not analyzed in all studies. We predict that anxiety-related disorder groups will demonstrate heightened fear generalization relative to comparison groups and that this effect will not be contingent on a particular disorder or experimental design parameter [ 30 ]. We also evaluate differences in design and study quality and test their influence on generalization differences."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 13,
+      "chunk_id": "70b8a57c-7655-4e5d-af2b-7885f96e0adc",
+      "cited_text": "Statistical analyses All analyses were conducted in R [ 35 ]. Hedge's g was chosen as the group difference effect size due to its robust properties across sample sizes and interpretability within meta-analytic frameworks [ 36 ]. Cluster-robust p values and 95% CIs are reported [ 37 ]. Primary outcome measures were subjective (e.g., threat expectancy ratings, self-reported fear) and physiological measures of conditioned fear (e.g., fear-potentiated startle and skin conductance response). Effect sizes were coded as positive in the case of increased generalization (determined through GS means relative to CS+ and CS− or, when not available, visual inspection using a standardized rubric that assesses the linearity of a gradient from CS+ to CS−, see Supplementary Materials for full description) in the anxiety-related disorder group relative to comparisons. Other outcomes were coded as negative, yielding a conservative metric of anxiety vs. comparison group differences that proportionally penalized any generalization result not clearly indicative of heightened generalization in anxiety groups relative to comparison participants."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 14,
+      "chunk_id": "dcbac4e8-3f9c-425d-9c53-d4743818df4f",
+      "cited_text": "<cited_table> Open in a new tab Full-data model refers to the meta-analytic model that included all available effect sizes, of which all were standard Group × Stimulus interactions, except if only quadratic trend interaction effect sizes were the only ones available for a particular measure. Quadratic model refers to the separate meta-analytic model that only included all of the quadratic trend effect sizes from the identified studies. Statistics reported on the same level as a predictor variable (bolded) reflect results of the omnibus moderator test ( Q test); statistics reported on the same level as indented moderator levels (italics) reflect results of that coefficient tested against zero ( t -test). All p values adjusted with Benjamini–Hochberg correction to decrease false discovery rate (calculated within predictor family, indicated by underline). Significant p values are bolded. The number of studies ( n ) and effect sizes ( k ) for each moderator and each moderator level are reported separately for each model. All estimates are unstandardized. “Within Study” moderators are moderators that apply to the within-study (effect size) level, as opposed to the between-study level. Some moderators/moderator levels were not represented in the quadratic only data.",
+      "cited_table": {
+        "num_columns": 12,
+        "rows": [
+          [
+            "Within study moderators",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "DV",
+            "",
+            "16",
+            "35",
+            "",
+            "1.88",
+            "0.522",
+            "9",
+            "15",
+            "",
+            "0.173",
+            "0.683"
+          ],
+          [
+            "Physiological",
+            "",
+            "11",
+            "13",
+            "0.168 (0.07)",
+            "2.2",
+            "0.035",
+            "9",
+            "6",
+            "0.263 (0.15)",
+            "1.66",
+            "0.12"
+          ],
+          [
+            "Rating",
+            "",
+            "16",
+            "22",
+            "0.305 (0.09)",
+            "3.3",
+            "0.004",
+            "9",
+            "9",
+            "0.354 (0.15)",
+            "2.33",
+            "0.072"
+          ],
+          [
+            "Stat",
+            "",
+            "16",
+            "34",
+            "",
+            "0.08",
+            "0.775",
+            "7",
+            "11",
+            "",
+            "1.86",
+            "0.391"
+          ],
+          [
+            "F",
+            "",
+            "12",
+            "28",
+            "0.249 (0.05)",
+            "4.52",
+            "<0.001",
+            "8",
+            "14",
+            "0.348 (0.13)",
+            "2.51",
+            "0.052"
+          ],
+          [
+            "p",
+            "",
+            "4",
+            "6",
+            "0.336 (0.29)",
+            "1.13",
+            "0.267",
+            "1",
+            "1",
+            "−0.1 (0.29)",
+            "−0.33",
+            "0.742"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 15,
+      "chunk_id": "9dff5098-3cc9-4753-84cc-7deead12a911",
+      "cited_text": "Central to efforts to map the etiology and pathophysiology of anxiety-related disorders are laboratory tasks that probe pathogenic mechanisms of fear and anxiety behavior and biology [ 16 ]. Differential fear conditioning remains the most common laboratory protocol to measure fear-based processes in humans. In the acquisition phase, one neutral stimulus (CS+), such as a simple shape or sound, is paired with an aversive unconditioned stimulus (US), such as an uncomfortable electric shock, while another neutral stimulus is never paired with the US (CS−). Whereas extinction training presents the CS+ in the absence of the US, fear generalization tests introduce generalization stimuli (GS), which typically include several stimuli that vary in perceptual or conceptual similarity to the CS+ and are never paired with the US (see Fig. 1 for example illustrations). A practical benefit to generalization tests includes the ability to rapidly assess the effects of acquisition on subsequent learning and behavior. In contrast, deficits in extinction training between clinical and healthy populations are frequently identified only after a delay (between-session) during an extinction-recall test [ 17 ], although this can depend on the specific disorder [ 18 – 20 ]. Generalization tests are also likely better approximations of the clinical reality of anxiety pathology than simple differential paradigms [ 21 , 22 ]. Those with anxiety-related disorders rarely, if ever, encounter the exact same threatening stimulus that previously frightened or traumatized them, nor one that always guarantees safety—the experience of living with pathological anxiety is much more uncertain and complex [ 23 ]. Fear generalization offers a compelling framework for going beyond basic differential conditioning to understand pathological maladaptation in anxiety-related disorders. Given there are a growing number of studies of fear generalization in anxiety populations and conditioning work remains relevant to advances in exposure therapies for clinical anxiety [ 10 , 24 , 25 ], a meta-analysis of this work is warranted."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 16,
+      "chunk_id": "5bfe970c-0c53-44fc-9613-2344b7b610d2",
+      "cited_text": "<cited_table>",
+      "cited_table": {
+        "num_columns": 12,
+        "rows": [
+          [
+            "Method moderators",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "GS type",
+            "",
+            "16",
+            "35",
+            "",
+            "0.352",
+            "0.84",
+            "9",
+            "15",
+            "",
+            "0.986",
+            "0.451"
+          ],
+          [
+            "Categories",
+            "",
+            "2",
+            "4",
+            "0.132 (0.13)",
+            "0.95",
+            "0.433",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Context",
+            "",
+            "1",
+            "5",
+            "0.359 (0.15)",
+            "2.26",
+            "0.08",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Faces (Affect)",
+            "",
+            "1",
+            "1",
+            "0.17 (0.25)",
+            "0.65",
+            "0.518",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Faces (Identity)",
+            "",
+            "1",
+            "5",
+            "0.3 (0.14)",
+            "2.1",
+            "0.08",
+            "1",
+            "2",
+            "0.545 (0.23)",
+            "2.33",
+            "0.073"
+          ],
+          [
+            "Shapes",
+            "",
+            "11",
+            "20",
+            "0.267 (0.1)",
+            "2.6",
+            "0.07",
+            "8",
+            "13",
+            "0.271 (0.14)",
+            "1.87",
+            "0.084"
+          ],
+          [
+            "US type (modality)",
+            "",
+            "16",
+            "35",
+            "",
+            "0.064",
+            "0.84",
+            "9",
+            "15",
+            "",
+            "0.274",
+            "0.451"
+          ],
+          [
+            "Shock",
+            "",
+            "14",
+            "28",
+            "0.25 (0.07)",
+            "3.36",
+            "0.003",
+            "8",
+            "13",
+            "0.545 (0.22)",
+            "2.47",
+            "0.035"
+          ],
+          [
+            "Other",
+            "",
+            "2",
+            "7",
+            "0.22 (0.11)",
+            "1.92",
+            "0.063",
+            "1",
+            "2",
+            "0.271 (0.16)",
+            "2.47",
+            "0.035"
+          ],
+          [
+            "US type (disorder specific)",
+            "",
+            "14",
+            "31",
+            "",
+            "0.064",
+            "0.84",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Specific",
+            "",
+            "2",
+            "7",
+            "0.22 (0.11)",
+            "1.92",
+            "0.063",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Aspecific",
+            "",
+            "12",
+            "24",
+            "0.22 (0.07)",
+            "3.36",
+            "0.003",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Separate ACQ?",
+            "",
+            "16",
+            "35",
+            "",
+            "0.492",
+            "0.84",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Yes",
+            "",
+            "14",
+            "32",
+            "0.26 (0.07)",
+            "3.6",
+            "0.002",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "No",
+            "",
+            "2",
+            "3",
+            "0.139 (0.15)",
+            "0.89",
+            "0.37",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "In MRI?",
+            "",
+            "16",
+            "35",
+            "",
+            "0.541",
+            "0.84",
+            "9",
+            "15",
+            "",
+            "0.033",
+            "0.857"
+          ],
+          [
+            "Yes",
+            "",
+            "5",
+            "8",
+            "0.172 (0.08)",
+            "1.95",
+            "0.06",
+            "2",
+            "3",
+            "0.376 (0.4)",
+            "0.934",
+            "0.367"
+          ],
+          [
+            "No",
+            "",
+            "11",
+            "27",
+            "0.264 (0.08)",
+            "2.98",
+            "0.01",
+            "7",
+            "12",
+            "0.297 (0.15)",
+            "1.97",
+            "0.141"
+          ],
+          [
+            "Interaction type",
+            "",
+            "16",
+            "35",
+            "",
+            "0.693",
+            "0.84",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Standard",
+            "",
+            "14",
+            "32",
+            "0.215 (0.04)",
+            "4.32",
+            "<0.001",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "Quadratic",
+            "",
+            "3",
+            "3",
+            "0.482 (0.31)",
+            "1.52",
+            "0.138",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 17,
+      "chunk_id": "4457c822-d332-4d9a-b6ab-2976856a7967",
+      "cited_text": "Data extraction and quality assessment (QA) Test statistics and p values were extracted for each Group x Stimulus analysis for each dependent variable and for quadratic contrast interactions when available (56% of identified studies). Clinical, demographic, and experimental details were extracted for all studies (see Supplementary Materials for a list of extracted variables and coding information). Statistical data extraction was done by SEC and independently verified by AMK. Study quality was measured using a custom standardized rubric (see Table ST2 for details) adapted from prior work [ 29 ] and Cochrane Collaboration's risk of bias tool [ 33 , 34 ]."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 18,
+      "chunk_id": "ba293c89-4f32-4a0c-a9b2-e8f23589da17",
+      "cited_text": "Fig. 2. PRISMA flow diagram and overall quality of included studies. Open in a new tab PRISMA flow diagram ( A ) shows the process of identification, screening, eligibility determination, and inclusion that lead to the final N = 16 studies that were meta-analyzed. B shows results from QA of included studies, which were evaluated by independent reviewers and assigned a rating of “low risk of bias”, “some concerns”, “high risk of bias”, or “no information” for each criterion. Bars represent proportion of studies that obtained each rating on each criterion, with a greater proportion of “low risk of bias” (pale yellow) indicative of higher overall study quality. Unpublished studies were not included in QA. Abbreviations: PRISMA Preferred Reporting Items for Systematic Reviews and Meta-Analyses, QA quality assessment."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 19,
+      "chunk_id": "69b8b13e-2cb0-4171-ad78-54d8673ea0a9",
+      "cited_text": "QA results Figure 2B provides a summary graph of the overall risk of bias across published studies; Figure SF1 displays risk of bias for each study. Unpublished studies were not evaluated, see Supplementary Materials for further description. Meta-analyses of full-data and quadratic interaction effects Primary models Meta-analysis of the full-data ( n = 16 studies, k = 35 effect sizes) yielded a small effect size in favor of anxiety-related disorder groups demonstrating heightened fear generalization compared with comparison participants, g = 0.24, 95% CI c-r [0.1, 0.37], t (15) = 3.84, p c-r = 0.001 (see Fig. 3 ). Heterogeneity was non-significant, I 2 = 25.45%, Q (34) = 47.39, p = 0.063. The quadratic model ( n = 9, k = 15) yielded a larger effect size in the same direction as the full-data model, g = 0.3, 95% CI c-r [0.02, 0.58], t (14) = 2.31, p c-r = 0.036 (see Fig. 3 ). Heterogeneity for this model was significant, I 2 = 58.45%, Q (14) = 28.15, p = 0.013. Exclusion of the n = 2 unpublished studies resulted in larger meta-analytic effect sizes in both models but did not change direction or significance."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 20,
+      "chunk_id": "c17dec82-6df9-4648-aa3b-f5f55c16b6a0",
+      "cited_text": "Discussion Improved understanding of the relationship between heightened fear generalization and anxiety-related disorders is an important step in the process of translating laboratory findings to clinical practice. Our primary hypothesis was supported: when meta-analyzing data from all 16 available studies, a small positive effect size was found in favor of heightened generalization in the anxiety-related disorder groups relative to comparison participants. This effect size increased in the meta-analysis that only tested quadratic effects, indicating that less curvilinear generalization gradients (i.e., shallower declines from CS+ to CS−, consistent with increased responding to GSs) differentiate anxiety-related disorder groups from comparison participants. Heterogeneity ranged from negligible to moderate. Cross-study variations in conditioning parameters did not significantly moderate meta-analytic effect sizes. Similarly, within-study variation in dependent variables (physiological vs. self-report ratings) was not a significant moderator. Both results align with prior fear conditioning meta-analyses that did not find study design parameters significantly affected results [ 26 , 27 , 29 ]. Significant heterogeneity was, however, found in the quadratic model, which is possibly due to the smaller number of effect sizes analyzed relative to the full-data analysis. Publication bias was largely acceptable across multiple indices. An exception was in our funnel plots, as extreme positive effect sizes were identified. That said, outlier removal did not significantly change results."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 21,
+      "chunk_id": "ed2f5fac-0af0-4b8b-90bc-490662748993",
+      "cited_text": "For the quadratic only analyses, type of US modality and US disorder specificity completely overlapped; we therefore only report the relevant statistics for the “US Type (modality)” moderator. Publication bias and QA For both models, most analyses indicated no risk of publication bias (see Figs. SF4 – SF9 ). However, funnel plots indicated significant asymmetry in both models driven by positive outliers (see Figs. SF6 and SF7 ). Removal of outliers in each analysis yielded smaller but still significant effect sizes (full-model: g = 0.21; quadratic model: g = 0.26)."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 22,
+      "chunk_id": "9c9d5d64-6767-4e40-ad3c-6f83658fc901",
+      "cited_text": "Moderation and meta-regressions All tested categorical moderators were non-significant (see Table 1 for all moderation results, Figs. SF2 and SF3 for visualization of differences in effect sizes by dependent variable). This included a lack of moderation by anxiety diagnosis or by PTSD compared with all other disorders, although some diagnoses had significant effect sizes when tested against zero (with the largest found for PTSD, then GAD, and then SAD; all p fdr ≤ 0.048) in the full-data model. Similarly, clinical status (threshold vs. sub-threshold) was not a significant moderator, but only studies with threshold samples were significant when the effect size was tested against zero (threshold: p fdr < 0.001; sub-threshold: p fdr = 0.765) . In terms of differences due to dependent variable, both physiological ( p fdr = 0.035) and self-report rating measures ( p fdr = 0.004) yielded significant effect sizes when tested against zero, but again the overall moderation was not significant. All meta-regressions were also non-significant (all p fdr > 0.24; see Table ST4 )."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 23,
+      "chunk_id": "00d3606c-864a-4527-8af4-d3a02a406140",
+      "cited_text": "Table 1. Moderator model estimates for full-data and quadratic effects models. <cited_table> <cited_table>",
+      "cited_table": {
+        "num_columns": 12,
+        "rows": [
+          [
+            "",
+            "Full",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Quadratic",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "n",
+            "k",
+            "Estimate (SE)",
+            "Stat",
+            "p",
+            "n",
+            "k",
+            "Estimate (SE)",
+            "Statistic",
+            "p"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 24,
+      "chunk_id": "7727f4df-15cc-4b79-84d2-f6dd6767ee5e",
+      "cited_text": "Several cingulo-opercular and frontoparietal regions are implicated in studies of fear generalization in psychiatrically healthy people [ 15 ]. Only some of these regions were significantly related to an anxiety-related disorder in the identified studies (see Fig. SF11 for summary illustration). The most consistent cross-study findings were hypoactive ventromedial prefrontal cortex, hyperactive striatal regions (e.g., caudate, putamen), and primarily hyperactivation in the insula to be related to anxiety-related disorders. Due to their prominence in animal work and theoretical accounts of generalization, the lack of consistent amygdala and hippocampus findings in the reviewed studies is notable. Higher-resolution fMRI studies that can reliably detect activity in functional subregions with more specific relations to generalization processes (e.g., lateral central amygdala, hippocampal subfields) [ 59 ] are needed. However, broad conclusions regarding all fMRI findings are preliminary, especially considering the small number of identified studies that cover only some disorders."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 25,
+      "chunk_id": "b33004a7-a0a4-459f-ae39-05ebc12815de",
+      "cited_text": "Neuroscience investigations into fear generalization in healthy populations serve as a foundation for understanding the emergence of increased generalization in clinical populations and provide avenues for potential treatment targets [ 5 , 8 , 12 ]. One mechanistic account of fear generalization, for example, centers on the role of the hippocampus in pattern separation of similar but discrete experiences. Specifically, intense stress can compromise the hippocampus' ability to pattern separate, which in turn hinders discrimination of threat from safety and thus contributes to excessive generalization [ 13 ]. This indicates a possible target for intervention: addressing hippocampal dysfunction to limit fear generalization. A recent comprehensive model, inspired in part by LeDoux's “low road” hypothesis of threat processing [ 14 ], centers on the role of subcortical (e.g., thalamic, amygdala, locus coeruleus) responses to stimuli that resemble a learned threat triggering pattern completion processes in the hippocampus [ 15 ]. When coupled with impaired prefrontal inhibitory regulation, rapid threat detection along with pattern completion are proposed to lead to heightened generalization in anxiety-related disorders."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 26,
+      "chunk_id": "98649940-18be-464d-829e-63958d9c01df",
+      "cited_text": "Footnotes Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations. Contributor Information Samuel E. Cooper, Email: samuel.cooper@austin.utexas.edu Joseph E. Dunsmoor, Email: joseph.dunsmoor@austin.utexas.edu Supplementary information The online version contains supplementary material available at 10.1038/s41386-022-01332-2. References Bandelow B, Michaelis S. Epidemiology of anxiety disorders in the 21st century. Dialogues Clin Neurosci. 2015;17:327–35. doi: 10.31887/DCNS.2015.17.3/bbandelow. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Baxter AJ, Scott KM, Vos T, Whiteford HA. Global prevalence of anxiety disorders: a systematic review and meta-regression. Psychological Med. 2013;43:897–910. doi: 10.1017/S003329171200147X. [ DOI ] [ PubMed ] [ Google Scholar ] Pavlov IP. Conditioned reflexes: an investigation of the physiological activity of the cerebral cortex. Oxford University Press; Oxford, UK, 1927. [ DOI ] [ PMC free article ] [ PubMed ] Watson JB, Rayner R. Conditioned emotional reactions. J Exp Psychol. 1920;3:1–14. doi: 10.1037/h0069608. [ DOI ] [ PubMed ] [ Google Scholar ] Pittig A, Treanor M, LeBeau RT, Craske MG. The role of associative fear and avoidance learning in anxiety disorders: gaps and directions for future research. Neurosci Biobehav Rev. 2018;88:117–40. doi: 10.1016/j.neubiorev.2018.03.015. [ DOI ] [ PubMed ] [ Google Scholar ] Vervliet B, Boddez Y. Memories of 100 years of human fear conditioning research and expectations for its future. Behav Res Ther. 2020;135:103732. doi: 10.1016/j.brat.2020.103732. [ DOI ] [ PubMed ] [ Google Scholar ] Zinbarg RE, Williams AL, Mineka S. A current learning theory approach to the etiology and course of anxiety and related disorders. Annu Rev Clin Psychol. 2022. 10.1146/annurev-clinpsy-072220-021010. [ DOI ] [ PubMed ] Dymond S, Dunsmoor JE, Vervliet B, Roche B, Hermans D. Fear generalization in humans: systematic review and implications for anxiety disorder research. Behav Ther. 2015;46:561–82. doi: 10.1016/j.beth.2014.10.001. [ DOI ] [ PubMed ] [ Google Scholar ] Lissek S. Toward an account of clinical anxiety predicated on basic, neurally mapped mechanisms of pavlovian fear-learning: the case for conditioned overgeneralization. Depress Anxiety. 2012;29:257–63. doi: 10.1002/da.21922. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Craske MG, Hermans D, Vervliet B. State-of-the-art and future directions for extinction as a translational model for fear and anxiety. Philos Trans R Soc B. 2018;373:20170025. doi: 10.1098/rstb.2017.0025. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Dunsmoor JE, Niv Y, Daw N, Phelps EA. Rethinking extinction. Neuron. 2015;88:47–63. doi: 10.1016/j.neuron.2015.09.028. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lopresto D, Schipper P, Homberg JR. Neural circuits and mechanisms involved in fear generalization: Implications for the pathophysiology and treatment of posttraumatic stress disorder. Neurosci Biobehav Rev. 2016;60:31–42. doi: 10.1016/j.neubiorev.2015.10.009. [ DOI ] [ PubMed ] [ Google Scholar ] Besnard A, Sahay A. Adult hippocampal neurogenesis, fear generalization, and stress. Neuropsychopharmacology. 2016;41:24–44. doi: 10.1038/npp.2015.167. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] LeDoux JE. Emotion, memory and the brain. Sci Am. 1994;270:50–7. doi: 10.1038/scientificamerican0694-50. [ DOI ] [ PubMed ] [ Google Scholar ] Webler RD, Berg H, Fhong K, Tuominen L, Holt DJ, Morey RA, et al. The neurobiology of human fear generalization: meta-analysis and working neural model. Neurosci Biobehav Rev. 2021;128:421–36. doi: 10.1016/j.neubiorev.2021.06.035. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 27,
+      "chunk_id": "1afbca78-e3a5-4e72-9baf-9c2ec1b410eb",
+      "cited_text": "In terms of the current behavioral meta-analysis, the fMRI findings are generally in line with the finding of heightened fear generalization in anxiety-related disorders, as neural regions that were related to fear generalization, such as the insula and striatum, are associated with behavioral measures of conditioned responding [ 60 ]. The fMRI findings also highlight a notable weakness of the analyzed behavioral data: psychophysiological and rating measures cannot disentangle excitatory and inhibitory contributions to fear generalization, whereas fMRI is well-suited to this goal. A recent meta-analysis (15) identified regions associated with increased (excitatory) and decreased (inhibitory) generalization gradients. An fMRI meta-analysis might reveal changes in effect size magnitude or significant moderators if these two types of generalization gradients were examined separately. Once sufficient studies are available, this is a key next step for the field."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 28,
+      "chunk_id": "98fc9188-b7cd-42cb-9621-e9e282fe17fd",
+      "cited_text": "Morey RA, Dunsmoor JE, Haswell CC, Brown VM, Vora A, Weiner J, et al. Fear learning circuitry is biased toward generalization of fear associations in posttraumatic stress disorder. Transl Psychiatry. 2015;5:e700. doi: 10.1038/tp.2015.196. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Morey RA, Haswell CC, Stjepanović D, Dunsmoor JE, LaBar KS. Mid-Atlantic MIRECC Workgroup,. Neural correlates of conceptual-level fear generalization in posttraumatic stress disorder. Neuropsychopharmacology. 2020;45:1380–9. doi: 10.1038/s41386-020-0661-8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Neueder D, Andreatta M, Pauli P. Contextual fear conditioning and fear generalization in individuals with panic attacks. Front Behav Neurosci. 2019;13:152. [ DOI ] [ PMC free article ] [ PubMed ] Reichenberger J, Pfaller M, Forster D, Gerczuk J, Shiban Y, Mühlberger A. Men scare me more: gender differences in social fear conditioning in virtual reality. Front Psychol. 2019;10:1617. [ DOI ] [ PMC free article ] [ PubMed ] Tinoco-González D, Fullana MA, Torrents-Rodas D, Bonillo A, Vervliet B, Blasco MJ, et al. Conditioned fear acquisition and generalization in generalized anxiety disorder. Behav Ther. 2015;46:627–39. doi: 10.1016/j.beth.2014.12.004. [ DOI ] [ PubMed ] [ Google Scholar ] Dunsmoor JE, Cisler JM, Fonzo GA, Creech SK, Nemeroff CB. Laboratory models of post-traumatic stress disorder: the elusive bridge to translation. Neuron. 2022;S0896-6273(22)00202-1:24. [ DOI ] [ PMC free article ] [ PubMed ] Watson D, O'Hara MW, Naragon-Gainey K, Koffel E, Chmielewski M, Kotov R, et al. Development and validation of new anxiety and bipolar symptom scales for an expanded version of the IDAS (the IDAS-II) Assessment. 2012;19:399–420. doi: 10.1177/1073191112449857. [ DOI ] [ PubMed ] [ Google Scholar ] Watson D, Levin-Aspenson HF, Waszczuk MA, Conway CC, Dalgleish T, Dretsch MN, et al. Validity and utility of hierarchical taxonomy of psychopathology (HiTOP): III. Emotional dysfunction superspectrum. World Psychiatry. 2022;21:26–54. doi: 10.1002/wps.20943. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Müller VI, Cieslik EC, Laird AR, Fox PT, Radua J, Mataix-Cols D, et al. Ten simple rules for neuroimaging meta-analysis. Neurosci Biobehav Rev. 2018;84:151–61. doi: 10.1016/j.neubiorev.2017.11.012. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Huggins AA, Weis CN, Parisi EA, Bennett KP, Miskovic V, Larson CL. Neural substrates of human fear generalization: a 7T-fMRI investigation. NeuroImage. 2021;239:118308. [ DOI ] [ PubMed ] Schiller D, Delgado MR. Overlapping neural systems mediating extinction, reversal and regulation of fear. Trends Cogn Sci. 2010;14:268–76. doi: 10.1016/j.tics.2010.04.002. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lee JC, Mills L, Hayes BK, Livesey EJ. Modelling generalisation gradients as augmented Gaussian functions. Q J Exp Psychol. 2020;74:1747021820949470. [ DOI ] [ PubMed ] Vanbrabant K, Boddez Y, Verduyn P, Mestdagh M, Hermans D, Raes F. A new approach for modeling generalization gradients: a case for hierarchical models. Front Psychol. 2015;6:652. [ DOI ] [ PMC free article ] [ PubMed ] Borenstein M, Higgins JPT. Meta-analysis and subgroups. Prev Sci. 2013;14:134–43. doi: 10.1007/s11121-013-0377-7. [ DOI ] [ PubMed ] [ Google Scholar ] Lange I, Goossens L, Bakker J, Michielse S, van Winkel R, Lissek S, et al. Neurobehavioural mechanisms of threat generalization moderate the link between childhood maltreatment and psychopathology in emerging adulthood. J Psychiatry Neurosci. 2019;44:185–94. doi: 10.1503/jpn.180053. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Teicher MH, Gordon JB, Nemeroff CB. Recognizing the importance of childhood maltreatment as a critical factor in psychiatric diagnoses, treatment, research, prevention, and education. Mol Psychiatry. 2021:1–8. [ DOI ] [ PMC free article ] [ PubMed ]"
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 29,
+      "chunk_id": "484dbd91-f60a-4884-b6f7-b88004351c38",
+      "cited_text": "Importantly, neural models of pathological generalization are built almost entirely on pre-clinical animal models and knowledge of the symptomatology of various anxiety-related disorders—not on direct tests in anxiety-related disorder samples [ 9 ]. Put another way, current mechanistic models of fear generalization in anxiety-related disorders put the theoretical cart in front of the empirical horse. Fundamental assumptions that heightened fear generalization is a marker of anxiety-related disorders will benefit from systematic meta-analyses and reviews of empirical work linking fear generalization to neuropathophysiology. Such evidence could further propel the use of the fear generalization paradigm, as well as behavioral generalization as a viable treatment target, in a manner similar to the widespread use of fear extinction as both an experimental paradigm and explanatory construct for poor retention of corrective information in exposure-based therapy [ 10 , 11 ]."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 30,
+      "chunk_id": "a6d7132a-4156-47cc-8cf7-360053808911",
+      "cited_text": "The current meta-analysis For fear generalization to transition from a specialty technique within the conditioning field to a widely recognized experimental paradigm for clinical research requires quantitative confirmation that heightened fear generalization is a consistent marker of anxiety psychopathology. Here, we present a meta-analysis of fear generalization in anxiety-related disorders. Prior meta-analytic reports of differential fear conditioning in anxiety-related disorders identified increased CS- responding during acquisition [ 26 , 27 ], consistent, but not synonymous, with generalization to an unpaired cue. Prior reviews of fear generalization have not been quantitative [ 8 , 28 ] or are of continuous anxiety-related traits and excluded clinical samples [ 29 ]. Overall, the relation between heightened fear generalization and pathological anxiety remains unclear."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 31,
+      "chunk_id": "6644f4b3-592a-413c-a6fe-8d40936630d2",
+      "cited_text": "The current effort highlights the value of behavioral fear generalization paradigms for identifying abnormalities in threat reactivity associated with anxiety-related disorders. Our findings suggest these paradigms reliably provide a clinically-relevant behavioral marker that distinguishes between anxiety-related disorder patients and comparison participants. Further, researchers can expect a group difference effect size that is similar to or larger than those generated by differential conditioning paradigms (see Fig. SF10 for visualized comparison of meta-analytic effect sizes). For example, the small effect size of g = 0.24 found for the full-data analysis is larger than prior meta-analytic effect sizes of differential fear conditioning (CS+ vs. CS−, | d | = 0.15) and slightly smaller than the CS− acquisition effect size (| d | = 0.29) [ 26 ]. Promisingly, the quadratic effect model yielded one of the largest anxiety-related disorder meta-analytic effect sizes for a conditioning index in the literature to date, and the largest for an index that accounts for multiple stimuli. The overall largest is the effect size for CS+ extinction (| d | = 0.35), but this is a single cue index that does not consider other stimuli (e.g., CS−). Taken together, current results and the clinical relevance of fear generalization paradigms lend themselves well to psychiatric investigations, such as those measuring neuropathophysiological markers to use as predictors of symptoms development and of treatment effects."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 32,
+      "chunk_id": "721df9ed-fab8-450d-9ffb-9e11b2382fc7",
+      "cited_text": "Holmes EA, Ghaderi A, Harmer CJ, Ramchandani PG, Cuijpers P, Morrison AP, et al. The Lancet Psychiatry Commission on psychological treatments research in tomorrow's science. Lancet Psychiatry. 2018;5:237–86. doi: 10.1016/S2215-0366(17)30513-8. [ DOI ] [ PubMed ] [ Google Scholar ] Milad MR, Quirk GJ. Fear extinction as a model for translational neuroscience: ten years of progress. Annu Rev Psychol. 2012;63:129–51. doi: 10.1146/annurev.psych.121208.131631. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cooper SE, Dunsmoor JE. Fear conditioning and extinction in obsessive-compulsive disorder: a systematic review. Neurosci Biobehav Rev. 2021;129:75–94. doi: 10.1016/j.neubiorev.2021.07.026. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Lissek S, van Meurs B. Learning models of PTSD: theoretical accounts and psychobiological evidence. Int J Psychophysiol. 2014. 10.1016/j.ijpsycho.2014.11.006. [ DOI ] [ PMC free article ] [ PubMed ] Zuj DV, Palmer MA, Lommen MJJ, Felmingham KL. The centrality of fear extinction in linking risk factors to PTSD: a narrative review. Neurosci Biobehav Rev. 2016;69:15–35. doi: 10.1016/j.neubiorev.2016.07.014. [ DOI ] [ PubMed ] [ Google Scholar ] Beckers T, Krypotos A-M, Boddez Y, Effting M, Kindt M. What's wrong with fear conditioning? Biol Psychol. 2013;92:90–6. doi: 10.1016/j.biopsycho.2011.12.015. [ DOI ] [ PubMed ] [ Google Scholar ] Lissek S, Pine DS, Grillon C. The strong situation: a potential impediment to studying the psychobiology and pharmacology of anxiety disorders. Biol Psychol. 2006;72:265–70. doi: 10.1016/j.biopsycho.2005.11.004. [ DOI ] [ PubMed ] [ Google Scholar ] Grupe DW, Nitschke JB. Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective. Nat Rev Neurosci. 2013;14:488–501. doi: 10.1038/nrn3524. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Arch JJ, Abramowitz JS. Exposure therapy for obsessive–compulsive disorder: an optimizing inhibitory learning approach. J Obsessive-Compuls Relat Disord. 2015;6:174–82. doi: 10.1016/j.jocrd.2014.12.002. [ DOI ] [ Google Scholar ] Foa EB, McLean CP. The efficacy of exposure therapy for anxiety-related disorders and its underlying mechanisms: the case of OCD and PTSD. Annu Rev Clin Psychol. 2016;12:1–28. doi: 10.1146/annurev-clinpsy-021815-093533. [ DOI ] [ PubMed ] [ Google Scholar ] Duits P, Cath DC, Lissek S, Hox JJ, Hamm AO, Engelhard IM, et al. Updated meta-analysis of classical fear conditioning in the anxiety disorders. Depress Anxiety. 2015;32:239–53. doi: 10.1002/da.22353. [ DOI ] [ PubMed ] [ Google Scholar ] Lissek S, Powers AS, McClure EB, Phelps EA, Woldehawariat G, Grillon C, et al. Classical fear conditioning in the anxiety disorders: a meta-analysis. Behav Res Ther. 2005;43:1391–424. doi: 10.1016/j.brat.2004.10.007. [ DOI ] [ PubMed ] [ Google Scholar ] Dunsmoor JE, Paz R. Fear generalization and anxiety: behavioral and neural mechanisms. Biol Psychiatry. 2015;78:336–43. doi: 10.1016/j.biopsych.2015.04.010. [ DOI ] [ PubMed ] [ Google Scholar ] Sep MSC, Steenmeijer A, Kennis M. The relation between anxious personality traits and fear generalization in healthy subjects: a systematic review and meta-analysis. Neurosci Biobehav Rev. 2019;107:320–8. doi: 10.1016/j.neubiorev.2019.09.029. [ DOI ] [ PubMed ] [ Google Scholar ] Marin M-F, Hammoud MZ, Klumpp H, Simon NM, Milad MR. Multimodal categorical and dimensional approaches to understanding threat conditioning and its extinction in individuals with anxiety disorders. JAMA Psychiatry. 2020. 10.1001/jamapsychiatry.2019.4833. [ DOI ] [ PMC free article ] [ PubMed ] American Psychiatric Association. Diagnostic and statistical manual of mental disorders. 5th ed. Arlington, VA: American Psychiatric Association; 2013."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 33,
+      "chunk_id": "4d2cc8a3-e1a6-451a-a075-2e195bc4e45a",
+      "cited_text": "The clinical status of the anxiety-related disorder group was also not a significant moderator. However, effect sizes tested in isolation against zero revealed stronger overall effect sizes for studies of threshold clinical groups compared to those that tested subclinical groups (which, again, must be interpreted with caution). A recent meta-analysis of dimensional anxiety traits and fear generalization that explicitly excluded threshold or sub-threshold anxiety-related disorder data found a significant small and positive correlational effect size ( r = 0.19) [ 29 ]. Taken together, meta-analytic evidence suggests that fear generalization varies as a function of anxiety symptom or trait severity and is not circumscribed to specific disorders. Although requiring further empirical work to verify, including more data from each disorder and more studies analyzing continuous anxiety symptom and trait assessments, this pattern implies that heightened fear generalization is a dimensional phenotype that more closely relates to degree, as opposed to type, of anxiety pathology [ 30 ]. Future studies might consider using assessments that measure multiple internalizing symptom dimensions [ 56 ] located within empirical psychopathology structures (e.g., the Hierarchical Taxonomy of Psychopathology) [ 57 ] to more precisely investigate the relation between fear generalization and dimensional anxiety."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 34,
+      "chunk_id": "e32846a5-4101-4ee3-b65c-dc8dc1e33e1b",
+      "cited_text": "Current and future challenges Fear generalization research in clinical populations is a growing field, and the limitations of the present effort reflect this. First, the available number of studies complicates fine-grained examination of subtle mechanisms and variations of fear generalization in anxiety-related disorders. Our primary analysis of standard interaction effects can only speak to the overall magnitude of generalization differences between anxiety and comparison groups, not to differences in the shape of generalization gradients. Crucially, this is a coarse metric that does not statistically differentiate between GSs and CS+/CS−, and therefore, non-generalization processes (e.g., sensitization) might be present to an extent. More linear or less curvilinear (i.e., GSs more similar to CS+ elicit responses closer in magnitude to the CS+) generalization gradients are proposed as a pathogenic marker of those with anxiety-related disorders [ 9 ]. Our analysis of quadratic effects in the subset of studies with relevant data supports this assertion, but was not optimized to detect subtle individual differences in gradient shape related to one or more GSs. Further, the meaning and quantification of generalization gradients is an ongoing topic of empirical discussion [ 61 , 62 ]. Thus, we cannot state that anxiety-related disorders are clearly defined by a particular gradient shape."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 35,
+      "chunk_id": "a95a7783-e1ad-4348-9671-0192a3e83688",
+      "cited_text": "Second, for some disorders (e.g., OCD, SP), there were not enough studies to make sound conclusions regarding their relation to fear generalization at this time; thus, caution is needed in interpreting effect sizes from specific disorders. We also note that caution is generally needed when interpreting moderation effects in the meta-analytic framework, particularly with the relatively small number of studies in the current effort [ 63 ]. There is also the issue of potentially impactful moderators that were not assessed in the original studies and therefore were not tested (e.g., childhood maltreatment) [ 64 , 65 ]. Finally, we were not able to fully test the impact of specific comorbid disorders (e.g., depressive disorders) and psychoactive medications in our meta-regressions due to small sample size or imbalances in study protocols."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 36,
+      "chunk_id": "6eba6015-487a-45c7-bca8-f3968485469c",
+      "cited_text": "Future directions In addition to the challenges outlined above, it is important to emphasize key opportunities for future work. The current meta-analysis does not explain the how of heightened fear generalization across anxiety-related disorders, and this remains a critical next step. All analyzed studies were cross-sectional, and behavioral measures do not allow us to disentangle specific mechanisms of the fear generalization process (as done in the reviewed fMRI studies). This also means we cannot yet determine if heightened fear generalization is one of, or a combination of, the following: a predisposing risk factor for anxiety-related pathology, a pathogenic mechanism, or a manifest symptom of the pathology. Further, we do not know if generalization deficits are isolated to threat processes or if there are non-affective dysfunctions that serve to predispose people toward heightened generalization (e.g., perceptual discrimination difficulties) [ 69 ]. Additional studies using prospective longitudinal designs, testing other forms of generalization and related processes, and linking fear generalization task data to clinical data are needed to comprehensively address this important issue. In line with previously addressed limitations, we also recommend that these future studies, when feasible, use dimensional assessments and neuroimaging to facilitate precise measurement of the underlying components of fear generalization and their relations to fine-grained markers of anxiety psychopathology."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 37,
+      "chunk_id": "8e87c73a-95b2-4ac7-922d-bf16facca7f9",
+      "cited_text": "Nosek BA, Alter G, Banks GC, Borsboom D, Bowman SD, Breckler SJ, et al. Promoting an open research culture. Science. 2015;348:1422–5. doi: 10.1126/science.aab2374. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Bell V. Open science in mental health research. Lancet Psychiatry. 2017;4:525–6. doi: 10.1016/S2215-0366(17)30244-4. [ DOI ] [ PubMed ] [ Google Scholar ] Nuijten MB, van Assen MALM, Augusteijn HEM, Crompvoets EAV, Wicherts JM. Effect sizes, power, and biases in intelligence research: a meta-meta-analysis. J Intell. 2020;8:36. doi: 10.3390/jintelligence8040036. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Struyf D, Zaman J, Hermans D, Vervliet B. Gradients of fear: How perception influences fear generalization. Behav Res Ther. 2017;93:116–22. doi: 10.1016/j.brat.2017.04.001. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 38,
+      "chunk_id": "1313562c-de3f-4cc5-903a-2c16dd52ceac",
+      "cited_text": "Subject terms: Anxiety, Post-traumatic stress disorder, Fear conditioning, Human behaviour Introduction Animals, including humans, rarely reencounter the exact same threat, and therefore generalizing from prior threatening encounters is crucial for survival. For example, a soldier who encountered an explosion while in a military convoy might display increased readiness and high sensitivity for threat detection when in similar convoys in the future. However, overly broad threat generalization can hinder adaptive functioning when it promotes fear to stimuli or situations that are largely safe. For example, a veteran who witnessed a roadside bomb in a warzone might feel vigilant and severely anxious while stuck in traffic back home, symptoms characteristic of posttraumatic stress disorder (PTSD). Maladaptive generalization of learned fear is a core clinical feature in anxiety-related disorders, which are among the most common and debilitating of psychopathologies [ 1 , 2 ]. Although empirical demonstration of this clinically-relevant process dates back to the beginning of the previous century [ 3 , 4 ], later research efforts on stimulus generalization shifted almost entirely toward appetitive instrumental conditioning paradigms. A recent reemergence of empirical fear generalization research in laboratory animals and humans is due in large part to the continued relevance of conditioning-based models for the understanding and treatment of anxiety-related disorders [ 5 – 7 ], and recent research in clinical populations provides preliminary evidence that overly broad behavioral (e.g., self-report ratings, psychophysiology) and neural generalization to an array of harmless stimuli is related to these psychopathologies [ 8 , 9 ]. Yet, to date, the amount of empirical focus on fear generalization pales in comparison to research using other fear conditioning paradigms, such as extinction [ 6 , 10 , 11 ]."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 39,
+      "chunk_id": "feaaebb6-2441-4070-83c8-e157b0ee08a1",
+      "cited_text": "Fig. 1. Example illustrations of differential fear acquisition, extinction, and generalization tests and response patterns related to anxiety-related disorders. Open in a new tab A Successful discrimination between CS+ and CS− vs. poorer discrimination, meta-analytically observed in anxiety-related disorders (Duits et al. [ 26 ]). B Successful extinction, in which conditioned responses diminish, vs. poorer extinction, in which CS+ remains elevated, meta-analytically observed in anxiety-related disorders. C Generalization test, in which generalization stimuli (GSs, white points) that parametrically differ in similarity from the CS+ (red points) are presented with hypothetical response slopes. Conditioned responses typically diminish as a function of similarity to the CS+ in a curvilinear (i.e., quadratic) fashion—proposed to be characteristic of psychiatrically normative/non-anxiety groups (bottommost slope). Heightened generalization (also referred to as overgeneralization, middle slope) involves relatively increased responding to GSs—proposed to be linked to anxiety-related disorders. Monotonic responding (topmost slope) represents a failure to discriminate between stimuli—not considered a form of stimulus generalization. Abbreviations: CS+ conditioned threat cue, CS− conditioned safety cue, GS generalization stimuli, US unconditioned stimulus."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 40,
+      "chunk_id": "43767e50-4dde-4967-9e62-b9c610a17acf",
+      "cited_text": "A key strength of this effort is the breadth of designs and disorders we analyzed. In line with hypotheses and theory regarding the transdiagnostic import of fear generalization, anxiety-related disorder diagnosis did not moderate the observed meta-analytic effects. However, this does not mean that all diagnoses exhibited the same effect size, as can be seen in Table 1 . When comparing each diagnosis effect size to zero (i.e., a null effect) in isolation from other disorders, GAD and PTSD emerged as the two statistically strongest effect sizes (although caution in interpretation is needed due to the non-significant overall moderation test). This is not unexpected, as etiological accounts of both disorders highlight fear generalization to a wide range of stimuli and contexts as central pathological factors [ 7 ]. We also note that PTSD studies yielded the overall largest effect size, and although not significantly different when compared to other disorders, this is an encouraging datapoint for further testing of generalization-focused models of the disorder [ 7 , 19 , 55 ]. Smaller effect sizes in other disorders are undoubtedly a function of smaller sample sizes (particularly for OCD and SP), but also potentially reflects that fear generalization functions more peripherally or is limited to fewer stimuli in these disorders, therefore limiting the capacity for laboratory tests to detect stronger effects."
+    },
+    {
+      "source_id": "13866651-f58a-40c3-a73f-d629cb0a37e6",
+      "citation_number": 41,
+      "chunk_id": "364a323a-fe74-4392-a6ff-7e007156f6ec",
+      "cited_text": "Open science practices and study quality Our QA found some trends that merit discussion, particularly in the context of increasing open science practices [ 66 ]. On the one hand, most articles reported having matched their comparison groups, having counterbalanced their stimuli, and having used validated assessment instruments—all of which contribute to study quality and reliability. On the other hand, some risks of bias should be noted. First, no studies preregistered their hypotheses regarding fear generalization. Although a recent development, this open science practice is crucial for improving the trustworthiness of published findings [ 67 ]. Second, no studies reported an a priori power analysis, and, given their relatively small sample sizes, they might be statistically underpowered. Compounding this issue is that the reliability of meta-analyses might be reduced when including many studies with small sample sizes, as they often have stronger heterogeneity or chance findings (i.e., small-study effect) [ 68 ]. Third, reasons for exclusions and for missing data differed across each study or were not reported. More transparency on treating excluded or missing data might increase the integrity of findings and across-study comparability."
+    }
+  ]
+}

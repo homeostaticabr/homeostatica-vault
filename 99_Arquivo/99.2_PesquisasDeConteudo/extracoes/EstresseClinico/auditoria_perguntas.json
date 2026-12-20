@@ -1,0 +1,34 @@
+[
+  {
+    "ref": "5",
+    "autor": "Konlan et al. (2022)",
+    "uuid": "dd222204-c8a8-4b2e-a513-16dc690a3e89",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 7.2 que há forte evidência ligando estresse laboral crônico e burnout à carga alostática, citando 'AOR = 17.59 in N = 1,264 health workers (5)'.",
+    "pergunta": "O relatório afirma que o estudo encontrou AOR = 17.59 em N = 1,264 profissionais de saúde ligando burnout à carga alostática. Esse número (AOR = 17.59) e o N = 1,264 constam exatamente como achado empírico próprio do artigo? Qual é a variável exata de exposição e desfecho associada a esse AOR = 17.59 (ex.: burnout alto vs. baixo, subescala específica ou outro preditor)? O delineamento é estritamente transversal?"
+  },
+  {
+    "ref": "6",
+    "autor": "Chmiel & Kurpas (2025)",
+    "uuid": "fca76e68-334a-40c2-91e3-1f67e609f84d",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 4.1 que 'hippocampal volume was unaffected across every burnout MRI study (6)', que o aumento da amígdala foi 'observed exclusively in women, persisting even after 1.5 years of rehabilitation (6)', e na Seção 7.1 que glicocorticoides/glutamato/citocinas induzem 'amygdala hypertrophy/hyperactivity and prefrontal/ACC dendritic shrinkage and gray matter loss (6)'.",
+    "pergunta": "O relatório afirma que (1) o volume do hipocampo não foi afetado em NENHUM estudo de MRI de burnout revisado, (2) o aumento da amígdala foi observado exclusivamente em mulheres e persistiu após 1,5 ano de reabilitação, e (3) há encolhimento dendrítico no PFC/ACC e hipertrofia da amígdala. Todas essas três afirmações constam no artigo? No caso de encolhimento dendrítico e mecanismos celulares (glicocorticoides/glutamato/citocinas), isso é achado empírico dos estudos de MRI em humanos com burnout ou citação secundária/hipótese mecanicista baseada em modelos pré-clínicos?"
+  },
+  {
+    "ref": "10",
+    "autor": "Coelho et al. (2023)",
+    "uuid": "38b234a9-6ad4-4fa8-92a1-5aaef58e8739",
+    "categoria_risco": "causalidade_simples",
+    "afirmacao_relatorio": "O relatório afirma na Seção 5.1 que 'Poor sleep health (RU-SATED) is strongly associated with emotional exhaustion even in healthcare workers without anxiety or depression (adjusted OR = 2.50 for good sleep health protecting against EE) (10)' e na Seção 7.2 classifica como 'Strong evidence' o 'protective effect of good sleep health against emotional exhaustion (10)'.",
+    "pergunta": "O relatório afirma 'adjusted OR = 2.50 for good sleep health protecting against EE' e fala em 'protective effect' com 'Strong evidence'. No artigo, o adjusted OR = 2.50 refere-se a boa saúde do sono protegendo contra exaustão emocional ou a má saúde do sono aumentando a chance de exaustão emocional (ou vice-versa)? Além disso, o estudo é estritamente transversal (sem teste longitudinal ou de intervenção que sustente efeito protetor causal)?"
+  },
+  {
+    "ref": "21",
+    "autor": "Khammissa et al. (2022)",
+    "uuid": "f70178a4-dde4-4121-881e-b3d96b614bed",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório cita (21) na Seção 4.1 para redução de arborização dendrítica, densidade de espinhos e densidade sináptica no PFC/ACC no burnout clínico, na Seção 4.2 para redução de ligação ao receptor 5-HT1A em estruturas límbicas/hipocampo/ACC, e na nota da Seção 4.2 para mindfulness e compaixão associados a mudanças estruturais/funcionais positivas no PFC, amígdala e hipocampo.",
+    "pergunta": "O relatório atribui à fonte (21) achados de redução de arborização dendrítica/espinhos/sinapses no PFC/ACC no burnout clínico, redução de ligação 5-HT1A no hipocampo/ACC e mudanças estruturais/funcionais por mindfulness/compaixão. Na revisão (21), esses dados vêm de estudos empíricos em humanos com burnout (quais métodos, ex. PET/MRI) ou são citações secundárias de modelos animais/roedores de estresse crônico extrapolados para burnout?"
+  }
+]

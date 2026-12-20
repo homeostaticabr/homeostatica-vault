@@ -1,0 +1,593 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Gardner AA, Zimmer-Gembeck MJ, Modecki KL [1, 2].\n- **Exact Full Title:** A Longitudinal Model of Rejection Sensitivity and Internalizing Symptoms: Testing Emotion Regulation Deficits as a Mechanism and Outcome of Symptoms [2].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** Journal title, Year, Volume(Issue), and Pages: `[Not reported in source]` (accepted, peer-reviewed original manuscript prior to copyediting and pagination; DOI: `10.1111/JOPY.12549`) [1].\n- **Study Design:** Two-wave longitudinal human cohort study (1-year interval between Time 1 [T1] and Time 2 [T2]) utilizing self-report questionnaires, path analysis with bootstrapping (200 samples) and full-information maximum likelihood (FIML) estimation, multi-group gender invariance testing, and cross-lagged panel modeling [3-9].\n- **Population / Sample:** \\\\(N = 402\\\\) human adolescents and young adults aged 17 to 27 years (\\\\(M = 19.9\\\\), \\\\(SD = 2.8\\\\)), 66.2% female (\\\\(n = 266\\\\) young women, \\\\(n = 136\\\\) young men) [3, 5, 10]. Participants were primarily domestic Australian university students (69.1%), identifying as white Australians of European descent (79%), Asian (10.0%), Australian First Peoples or Pacific Islander (2.5%), and other backgrounds (8.5%) [5, 11]. From an initial T1 sample of \\\\(N = 661\\\\), retention at T2 was 61%, with no systematic attrition differences on study or demographic variables (\\\\(p = .08\\text{–}.99\\\\)) [12]. This was a non-clinical community/university sample reporting average internalizing symptoms in the low-to-mild range [13].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Instruments (All Self-Report; No Biomarkers, Brain ROIs, Physiological Measures, or Experimental Tasks):**\n  - **Rejection Sensitivity (RS; T1 only):** Measured via the 8-item Rejection Sensitivity Questionnaire for University Students (RS-US; Downey & Feldman, 1996), assessing concern/anxiety about rejection (1–6 scale) multiplied by reverse-scored acceptance likelihood (1–6 scale) across hypothetical interpersonal scenarios (total score range 1–36; Cronbach's \\\\(\\alpha = .73\\\\)) [14-16].\n  - **Depressive Symptoms (T1 & T2):** Measured via the 10-item Centre for Epidemiologic Studies Depression Scale – Short Form (CES-D; Radloff, 1977) on a 1–4 scale (\\\\(\\alpha = .83\\\\) at T1, \\\\(.83\\\\) at T2) [17].\n  - **Anxiety Symptoms (T1 & T2):** Measured via the 20-item trait composite of the State-Trait Anxiety Inventory (STAI; Spielberger, Gorsuch, & Lushene, 1970) on a 1–4 scale (\\\\(\\alpha = .92\\\\) at T1, \\\\(.93\\\\) at T2) [14, 17].\n  - **Emotion Dysregulation (T1 & T2):** Measured via a 6-item composite of the Emotion Regulation Inventory (Roth et al., 2009) on a 1–5 scale (\\\\(\\alpha = .87\\\\) at T1, \\\\(.85\\\\) at T2) [16, 18].\n  - **Expressive Suppression (T1 & T2):** Measured via the 4-item composite of the Emotion Regulation Questionnaire (Gross & John, 2003) on a 1–5 scale (\\\\(\\alpha = .75\\\\) at T1, \\\\(.78\\\\) at T2) [18].\n  - **Social Avoidance (T1 & T2):** Measured via 9 items across three implied-rejection vignettes from the Reactions to Implied Rejection Scale: University Student Version (Zimmer-Gembeck & Nesdale, 2013) on a 1–5 scale (\\\\(\\alpha = .88\\\\) at T1, \\\\(.89\\\\) at T2) [19, 20].\n  - **Covariates:** Age and gender (sex) [21, 22].\n\n- **Empirical Findings (Significant vs. Non-Significant Effects and Directionality):**\n  - **Demographic Differences & Zero-Order Correlations:** Young women reported significantly higher emotion dysregulation (\\\\(t = -3.31, p < .05\\\\) at T1; \\\\(t = -2.40, p < .05\\\\) at T2) and social avoidance (\\\\(t = -2.48, p < .05\\\\) at T1; \\\\(t = -3.50, p < .05\\\\) at T2), whereas young men reported significantly higher expressive suppression (\\\\(t = 4.06, p < .01\\\\) at T1; \\\\(t = 3.70, p < .01\\\\) at T2); no gender differences emerged for RS, depression, or anxiety [10, 23, 24]. Age correlated negatively with T1/T2 anxiety (\\\\(r = -.10, p < .05\\\\); \\\\(r = -.14, p < .01\\\\)), T1/T2 expressive suppression (\\\\(r = -.23, p < .01\\\\); \\\\(r = -.20, p < .01\\\\)), and T2 emotion dysregulation (\\\\(r = -.10, p < .05\\\\)) [25, 26]. T1 RS correlated positively with T1/T2 depression (\\\\(r = .35^{**}, .25^{**}\\\\)), T1/T2 anxiety (\\\\(r = .43^{**}, .31^{**}\\\\)), T1/T2 dysregulation (\\\\(r = .30^{**}, .19^{**}\\\\)), T1/T2 social avoidance (\\\\(r = .34^{**}, .23^{**}\\\\)), and T1 suppression (\\\\(r = .22^{**}\\\\)), but showed a **non-significant** correlation with T2 suppression (\\\\(r = .06\\\\)) [23, 25-27].\n  - **Model 1 — Longitudinal RS Path Model (ER-Deficits as Mediators):** Demonstrated acceptable fit (\\\\(\\chi^2(15) = 24.63, p = .06, \\chi^2/df = 1.64, \\text{GFI} = .99, \\text{CFI} = .99, \\text{RMSEA} = .04\\\\) [90% CI: \\\\(.000\\text{–}.067\\\\)]), accounting for 21% of variance in T2 depressive symptoms and 26% in T2 anxious symptoms [28].\n    - *Direct Effects:* T1 RS significantly predicted higher T1 emotion dysregulation (\\\\(\\beta = .30, p < .01\\\\)), T1 expressive suppression (\\\\(\\beta = .21, p < .01\\\\)), T1 social avoidance (\\\\(\\beta = .33, p < .01\\\\)), and increased T2 anxious symptoms (\\\\(\\beta = .10, p < .05\\\\)), whereas the direct path from T1 RS to T2 depressive symptoms was **non-significant** (\\\\(\\beta = .07\\\\)) [29-31]. T1 emotion dysregulation significantly predicted increased T2 depressive (\\\\(\\beta = .16, p < .05\\\\)) and T2 anxious symptoms (\\\\(\\beta = .16, p < .05\\\\)) [29, 31]. Direct paths from T1 suppression and T1 social avoidance to T2 depressive (\\\\(\\beta = .08, .06\\\\)) and T2 anxious symptoms (\\\\(\\beta = .05, .07\\\\)) were **non-significant** [31, 32].\n    - *Indirect Effects:* T1 RS exerted significant positive indirect effects on both T2 depressive symptoms (\\\\(\\beta = .08, p < .05\\\\), 95% CI \\\\([.05, .13]\\\\)) and T2 anxious symptoms (\\\\(\\beta = .08, p < .05\\\\), 95% CI \\\\([.04, .13]\\\\)) via the **summative effect** of the three T1 ER-deficits [29, 32-34].\n    - *Gender Moderation:* Model paths differed significantly by gender (\\\\(\\chi^2_{\\text{diff}}(23) = 42.83, p < .05\\\\)), driven by a single concurrent path from T1 RS to T1 emotion dysregulation that was significantly stronger for young men (\\\\(\\beta = .45, p < .01\\\\)) than for young women (\\\\(\\beta = .23, p < .01\\\\)) [33, 35].\n  - **Model 2 — Bidirectional Cross-Lagged Panel Model (ER-Deficits \\\\(\\leftrightarrow\\\\) Symptoms):** Demonstrated good fit (\\\\(\\chi^2(10) = 19.86, p < .05, \\chi^2/df = 1.99, \\text{GFI} = .99, \\text{CFI} = .99, \\text{RMSEA} = .05\\\\) [90% CI: \\\\(.015\\text{–}.081\\\\)]), explaining 19% (suppression) to 31% (dysregulation) of T2 outcome variance [36-38].\n    - *ER-Deficit Direction (Significant):* T1 emotion dysregulation predicted increased T2 depressive (\\\\(\\beta = .15, p < .05\\\\)) and T2 anxious symptoms (\\\\(\\beta = .15, p < .05\\\\)); T1 expressive suppression predicted increased T2 depressive (\\\\(\\beta = .09, p < .05\\\\)) and T2 anxious symptoms (\\\\(\\beta = .11, p < .05\\\\)) [37, 39].\n    - *Vulnerability Direction (Significant):* T1 anxious symptoms predicted increased T2 social avoidance (\\\\(\\beta = .22, p < .05\\\\)) [37, 39].\n    - *Null Longitudinal Paths:* T1 social avoidance did **not** predict T2 depressive or anxious symptoms; T1 depressive symptoms did **not** predict any T2 ER-deficits; and T1 anxious symptoms did **not** predict T2 dysregulation or suppression [37, 40, 41]. The cross-lagged model was invariant across gender (\\\\(\\chi^2_{\\text{diff}}(35) = 34.58, p > .05\\\\)) [39, 42].\n  - **Model 3 — Alternate Longitudinal RS Model (Symptoms as Mediators, ER-Deficits as Outcomes):** Fit adequately (\\\\(\\chi^2(15) = 25.49, p < .05, \\chi^2/df = 1.70, \\text{GFI} = .99, \\text{CFI} = .99, \\text{RMSEA} = .04\\\\) [90% CI: \\\\(.007\\text{–}.069\\\\)]), but yielded only one significant prospective path: a small effect of T1 anxious symptoms on T2 social avoidance (\\\\(\\beta = .02, p = .01\\\\)) [42-44].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **RS Theory & Self-Fulfilling Prophecy (Downey & Feldman, 1996; Levy, Ayduk, & Downey, 2001; Zimmer-Gembeck, 2016):** RS originates from prior interpersonal rejection experiences and operates as a transactional process in which heightened negative emotional and behavioral reactions increase the likelihood of future rejection by others, thereby perpetuating RS [45-48].\n- **Longitudinal & Meta-Analytic Symptom Links (Marston, Hare, & Allen, 2010; Gao, Assink, Cipriani, & Lin, 2017; Hankin et al., 2015):** Prior human studies show RS is more consistently associated with anxiety (\\\\(\\beta = .10\\text{–}.22\\\\); meta-analytic \\\\(r = .30\\\\)) than with depression (\\\\(\\beta = .10\\text{–}.16\\\\); meta-analytic \\\\(r = .21\\\\)), with internalizing symptoms typically rising during the transition to young adulthood [49-51].\n- **Maladaptive Cognitive & ER Mechanisms (Pearson et al., 2011; Watson & Nesdale, 2012; Gardner & Zimmer-Gembeck, 2018; Peters, Smart, & Baer, 2015; Zimmer-Gembeck, 2015; Zimmer-Gembeck & Skinner, 2015; Zimmer-Gembeck et al., 2016):** Prior cross-sectional and longitudinal human studies link RS to rumination, anger rumination, self- and other-blame, impulse control difficulties, difficulties in goal-directed behavior, affective instability (a Borderline Personality Disorder component), heightened sadness and anger, emotion dysregulation, expressive suppression, and social withdrawal [52-58].\n- **Neurodevelopmental Maturation of ER (Thompson, 1994; Compas et al., 2017; Nolen-Hoeksema & Aldao, 2011; Zimmer-Gembeck & Skinner, 2016):** Complex neurological systems responsible for coordinating emotional and cognitive ER processes do not reach full maturity until the late 20s, creating vulnerability as youth navigate new autonomous social environments [59-61].\n- **Mixed Bidirectional Findings in Youth (Larsen et al., 2013; De France et al., 2019; McLaughlin et al., 2011; Coyne, Stockdale, & Summers, 2019):** Early adolescent studies found depressive symptoms predicted increased expressive suppression (Larsen et al., 2013; De France et al., 2019), whereas other adolescent and emerging-adult studies found emotion dysregulation and self-regulation deficits predicted later anxiety, depression, aggression, and eating pathology without reverse symptom-to-regulation effects (McLaughlin et al., 2011; Coyne et al., 2019) [62-64].\n- **Reinforcement of Avoidance (Wong & Rapee, 2016; O’Rourke et al., 2018):** Avoidance is reinforced in interpersonal contexts because it provides short-term relief from threat, worry, and distress, while simultaneously restricting opportunities to learn adaptive coping and social skills [40, 41, 65, 66].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Rejection sensitivity (RS) is defined as a cognitive-affective bias—originally conceptualized as a personality disposition—whereby an individual readily perceives, anxiously expects, and negatively overreacts to both ambiguous and overt cues of rejection [45, 46]. Emotion regulation (ER) is defined as the processes involved in monitoring, evaluating, and modulating emotional reactions (including their temporal and intensive features) to accomplish personal goals, whereas ER-deficits represent negative emotional and behavioral strategies (specifically emotion dysregulation, expressive suppression, and social avoidance) that elevate risk for psychopathology [52, 59, 60].\n- **2. Associated or Derived Emotions:** The source examines trait anxiety, worry, and rejection-related concern, alongside sadness/depressive affect [14, 15, 17, 18]. Cited literature also links perceived rejection and RS to heightened anger and anger rumination [54, 56].\n- **3. Phenomenology & Subjective Pain:** Subjective experience is characterized by heightened emotionality when stressed, feeling \"paralysed\" by sadness or worry, and prolonged internal distress when attempting to suppress or minimize emotional experience [18, 57, 58, 67]. (Physical or somatosensory pain overlap is not addressed in this source.)\n- **4. Phases / Temporal Progression:**\n  - *Sensitization:* RS develops as an outcome of prior interpersonal rejection experiences [47].\n  - *Acute Activation:* Perceiving ambiguous or overt rejection cues activates the RS bias, eliciting immediate ER-deficits (dysregulation, suppression, avoidance) [45, 67-69].\n  - *1-Year Consolidation:* RS directly increases anxious symptoms and indirectly increases both depressive and anxious symptoms via ER-deficits; concurrently, emotion dysregulation and expressive suppression prospectively increase depressive and anxious symptoms, while anxiety prospectively increases social avoidance [4, 29, 33, 39].\n  - *Long-Term Chronicity:* Over longer developmental spans, social avoidance is proposed to impede social skill acquisition and perpetuate RS through a self-fulfilling prophecy [41, 48, 66].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** RS functions as an anxious social-information processing bias involving negative perceptions of the self and others, negatively biased expectations that significant others will respond unacceptingly, and (in cited work) rumination about negative events as well as self- and other-blame for rejection [15, 45, 46, 52, 53, 70].\n- **7. Compensatory Behavioral Patterns:** Three core maladaptive patterns are empirically tested: (1) *emotion dysregulation* (high-intensity negative emotion and difficulty down-regulating sadness/worry), (2) *expressive suppression* (inhibiting overt emotional expression to control feelings), and (3) *social avoidance* (disengagement coping by withdrawing from social situations where rejection is implied to gain short-term relief from threat and distress) [16, 18, 19, 40, 57, 58]. Cited literature additionally notes impulse control difficulties, impaired goal-directed behavior, and retribution [54, 71].\n- **10. Main Triggers:** Real-world triggers include ambiguous or overt interpersonal rejection cues and developmental social transitions in late adolescence and young adulthood (forming new relationships, deepening intimacy in friendships and romantic partnerships) [45, 49]. Standardized study triggers consist of hypothetical scenarios involving significant others (parents, friends, romantic partners; e.g., asking a friend for a big favor) and implied-rejection vignettes (e.g., not receiving a party invitation when friends have) [15, 19].\n- **11. Possible Systemic Origins:** Prior interpersonal rejection experiences are identified as the developmental origin of RS [47]. Cited studies further implicate parenting practices and peer rejection/relational victimization in the development of RS and maladaptive emotional responses [10, 72-74].\n- **12. Neurobiology (Circuits & Brain Regions):** The source notes at a macro-developmental level that complex neurological systems responsible for organizing and coordinating the emotional and cognitive processes involved in ER do not fully develop until the late 20s [60]. No specific brain regions, neural circuits, or neuroimaging findings are reported in this source.\n- **17. Typical Relational Consequences:** Heightened negative emotional and behavioral reactions in high-RS individuals increase the probability of actual future rejection by others (a self-fulfilling prophecy) [48]. Reliance on social avoidance and suppression causes young people to miss opportunities for supportive relationships that foster acceptance and belonging, while reducing opportunities to develop social skills and competencies [41, 66, 67].\n- **19. Protective & Regulation Strategies:** In the Discussion, the authors propose (without empirically testing in this cohort) that adaptive coping strategies—such as cognitive reappraisal and flexibility in interpreting rejection cues, experiencing and appropriately expressing sadness and worry, acceptance or behavioral distraction during intense emotional experiences, replacing avoidance with approach-based behaviors, and accessing social support from accepting others—may buffer against the negative effects of RS and trait anxiety [75-77].\n- **20. Integrative Psychophysiological Loop:** This source models a cognitive-affective-behavioral-symptom loop (without physiological measurements): prior rejection fosters RS \\\\(\\rightarrow\\\\) perceived rejection cues trigger ER-deficits (dysregulation, suppression, social avoidance) \\\\(\\rightarrow\\\\) dysregulation and suppression prospectively increase depressive and anxious symptoms over time \\\\(\\rightarrow\\\\) anxious symptoms prospectively increase social avoidance \\\\(\\rightarrow\\\\) avoidance yields short-term relief from threat/worry but blocks supportive relationships and coping skill development, confirming rejection fears and reinforcing RS [39-41, 48, 66, 67, 78].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** No biological biomarkers or physical health conditions are investigated. Mental health associations empirically tested in this non-clinical sample link RS and ER-deficits to depressive symptoms and trait anxiety [29]. Cited literature additionally associates RS and ER-deficits with Borderline Personality Disorder features (affective instability), social anxiety disorder, aggression, and eating pathology [54, 63, 79].\n\n---\n\n### D. Author-Stated Methodological Limitations\n- **Exclusive Reliance on Self-Report:** All constructs were assessed via self-report questionnaires, introducing shared method variance [80, 81].\n- **Measurement Timeframe Constraints:** The CES-D assessed depressive symptoms over only the preceding one-week period, which may have missed emotional experiences occurring across the broader one-year follow-up (though the trait-based STAI provided a more stable anxiety measure) [81].\n- **Two-Wave Design:** Using only two measurement waves (T1 and T2) precluded testing a \"true\" longitudinal mediation model with three or more time points and limited developmental tracking [81, 82].\n- **Unmeasured Relational & Cognitive Variables:** The study did not include causal attributions (e.g., self- and other-blame) or perceived rejection in specific salient contexts such as romantic rejection [83].\n- **Sample Generalizability & Symptom Severity:** The university student sample, though somewhat diverse, may not generalize to non-university youth or other cultural backgrounds [83]. Additionally, participants reported low-to-mild average symptom levels, leaving it unclear whether associations would be stronger or weaker in clinical samples with severe symptomatology [13, 75, 83].\n\n---\n\n### E. Items Not Covered in This Source\n- `0, 6, 8, 9, 13, 14, 15, 16, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Rejection\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single provided source. Never extrapolate, guess, or import knowledge from outside this document.\n2. Write the entire fact sheet in clear, precise scientific English.\n3. DO NOT impose artificial brevity on topics actually covered by this paper: extract every relevant physiological mechanism, brain region, neurotransmitter/hormone, biomarker, sample size, statistical direction, and protocol detail present in the text.\n4. Conversely, DO NOT pad or repeat empty sections: for any numbered item (0–21) NOT addressed by this paper, omit it from Section C and simply list its number at the end under Section E (`NOT COVERED IN THIS SOURCE`).\n5. EPISTEMIC SEPARATION (CRITICAL): Clearly distinguish what the authors THEMSELVES measured/tested empirically in this paper (Section A) from secondary literature cited in the Introduction, Literature Review, or Discussion (Section B). Never present a cited hypothesis or background claim as an empirical finding of this paper.\n6. SPECIES / DESIGN CLARITY: Explicitly specify human studies (meta-analyses, RCTs, longitudinal cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. EDUCATIONAL & WELLNESS BOUNDARY: Report scientific mechanisms objectively without prescribing medical treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis & Allostatic Load Context:** adaptive biological role, transition from acute allostasis to chronic allostatic load/overload.\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "9f29e603-7c64-4167-82a4-f7799ca4a940",
+  "sources_used": [
+    "2c1752e5-7aa5-416f-91de-5653cc614c5e"
+  ],
+  "citations": {
+    "1": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "2": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "3": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "4": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "5": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "6": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "7": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "8": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "9": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "10": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "11": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "12": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "13": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "14": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "15": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "16": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "17": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "18": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "19": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "20": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "21": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "22": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "23": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "24": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "25": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "26": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "27": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "28": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "29": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "30": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "31": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "32": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "33": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "34": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "35": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "36": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "37": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "38": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "39": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "40": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "41": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "42": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "43": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "44": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "45": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "46": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "47": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "48": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "49": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "50": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "51": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "52": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "53": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "54": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "55": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "56": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "57": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "58": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "59": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "60": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "61": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "62": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "63": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "64": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "65": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "66": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "67": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "68": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "69": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "70": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "71": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "72": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "73": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "74": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "75": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "76": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "77": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "78": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "79": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "80": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "81": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "82": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+    "83": "2c1752e5-7aa5-416f-91de-5653cc614c5e"
+  },
+  "references": [
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 1,
+      "chunk_id": "2ace6e74-89e8-4a33-8f07-7e7f60227c61",
+      "cited_text": "This article has been accepted for publication and undergone full peer review but has not been through the copyediting, typesetting, pagination and proofreading process, which may lead to differences between this version and the Version of Record. Please cite this article as doi: 10.1111/JOPY.12549 MR. ALEX ANDRE GARDNER (Orcid ID : 0000-0002-4750-6565) DR. KATHRYN L MODECKI (Orcid ID : 0000-0002-9937-9748) Article type      : Original Manuscript Running Head: REJECTION SENSITIVITY AND SYMPTOMS"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 2,
+      "chunk_id": "450c99de-2e09-4983-a750-b074ec8bbf7d",
+      "cited_text": "A Longitudinal Model of Rejection Sensitivity and Internalizing Symptoms: Testing Emotion Regulation Deficits as a Mechanism and Outcome of Symptoms Alex A. Gardner1, Melanie J. Zimmer-Gembeck1, and Kathyrn, L. Modecki1,2,3 1School of Applied Psychology, Griffith University, Gold Coast Campus 2Menzies Health Institute of Queensland 3School of Psychology & Exercise Science, Murdoch University Acknowledgements Thank you to the research assistants who provided great support during the data collection phase"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 3,
+      "chunk_id": "364f8ca8-bdf0-4707-b6bb-c0c72e284d29",
+      "cited_text": "little longitudinal research has explored specific mechanisms that may help explain how RS lends itself to increased symptomology during adolescence and young adulthood. In this study, we tested the summative effect of emotion dysregulation, expressive suppression, and social avoidance (i.e., ER-deficits) as mechanisms. Moreover, we estimated bi-directional temporal associations between ER-deficits and symptoms. Method: Participants included 402 adolescents and young adults aged 17 to 27 years (M = 19.9"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 4,
+      "chunk_id": "4c71aacb-6289-424b-8423-2f2c3bad168c",
+      "cited_text": "years, 66% female) who completed two assessments over a one-year period. Results: In a path model, participants who reported more RS increased in anxious symptoms, and RS was indirectly associated with increased anxious and depressive symptoms via the three ER-A cc ep te d A rt ic le deficits. Additionally, cross-lagged panel analyses showed that dysregulation and suppression predicted increased symptoms over time, while anxious symptoms predicted increased social avoidance over time. Conclusion: These findings expand understanding of the role of RS in young people’s increasing"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 5,
+      "chunk_id": "c0374821-118d-4e04-9196-7144ed82ab45",
+      "cited_text": "outcome and internalizing symptoms as the mediator to determine if this direction of effects appeared as viable as the longitudinal RS model with ER-deficits as mediators. Method Participants and Procedure The participants were 402 adolescents and young adults aged 17 to 27 years (M = 19.9, SD = 2.8, 66.2% female) who completed two assessments over a one-year period. Seventy-nine percent identified as white Australians with European descent, while 10.0% identified as Asian, 2.5% as A cc ep te d A"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 6,
+      "chunk_id": "b47a9471-006a-4d58-8075-7d348bd6d811",
+      "cited_text": "female) and age (“how old are you?”) were used. Path analyses using full-information maximum likelihood estimation (FIML) within AMOS software (IBM Corporation) were used for the primary analyses. To further test Hypotheses 1 and 2, we examined direct and indirect effects in a longitudinal RS model, freeing pathways from T1 RS (i.e., predictor) to T2 depressive and anxious symptoms (i.e., outcomes) via T1 emotion dysregulation, expressive suppression, and social avoidance (i.e., mediators) in a single path model, controlling for gender and age effects based on"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 7,
+      "chunk_id": "d6d2c49b-9e8f-499a-950f-87de8edc8a43",
+      "cited_text": "their significant effects from the preliminary analyses (i.e., t-tests and correlations). In this single model, all paths were freed as hypothesized in Figure 1. To test hypotheses regarding indirect pathways from T1 RS to T2 depressive and T2 anxious symptoms separately within the single path model, bootstrapping, using 200 samples, was used to estimate standard errors and 95% bias- corrected confidence intervals for all effects. A second path model was then tested to examine Hypothesis 3. Here, bi-directional effects"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 8,
+      "chunk_id": "a733e958-46ca-4f17-804a-da83efcbac8b",
+      "cited_text": "between the three measured ER-deficits and the two measured depressive and anxious symptoms at T1 and T2 were tested by specifying a single cross-lagged panel model. To evaluate model fit for both the longitudinal and bi-directional models, goodness-of-fit indices (χ2, χ2 relative to sample size, goodness of fit index-GFI, comparative fit index-CFI, and root mean square error of approximation-RMSEA) and parameter estimates for model paths were considered. Acceptable model fitness was determined by the following parameters: χ2/df ≤ 3, GFI and CFI values ≥ .95"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 9,
+      "chunk_id": "668401b4-bd29-48b4-b8d5-52fe60df8378",
+      "cited_text": "and a RMSEA value ≤ .05 as suggested by recommendations in Byrne (2016). Following on from A cc ep te d A rt ic le the above analyses, multi-group analyses were conducted for both the longitudinal and bi- directional models to test whether model paths in each were invariant by gender. Finally, we fit an alternative path model with internalizing symptoms as the mediator. In this model, the longitudinal associations of T1 RS with T2 emotion dysregulation, expressive suppression, and social avoidance as the outcomes were estimated when T1 depressive and anxious symptoms was"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 10,
+      "chunk_id": "5dc7b1e6-d816-4190-9aef-a786a69e9fff",
+      "cited_text": "reports of rejection sensitivity. Journal of Youth and Adolescence, 43, 568-582. doi:10.1007/s10964-013-9993-6. A cc ep te d A rt ic le Table 1 Means (M) and Standard Deviations (SD) for All Participants, for Males and Females, and Tests of Gender Differences (N = 402) Measure Overall, M (SD) Young Men, M (SD) n = 136 Young Women, M (SD) n = 266 t(1,400) T1 Depressive symptoms 1.99 (0.60) 1.96 (0.61) 2.02 (0.59) -0.98 T1 Anxiety symptoms 2.13 (0.60) 2.07 (0.57) 2.16 (0.61) -0.46 T1 Expressive suppression 2.85 (0.80) 3.08 (0.77) 2.74 (0.80) 4.06**"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 11,
+      "chunk_id": "48691cb1-5872-4743-91ec-0443b1470770",
+      "cited_text": "rt ic le Australian First Peoples or Pacific Islander, and 8.5% as other (inclusive of African, Egyptian, Bosnian etc.). Most participants were domestic university students (69.1%), with 53.5% currently living with their parents. A further 6.0% of participants reported living alone and 26.9% reported living in a shared accommodation. About one-third of participants reported that university level education was the highest level of education for their mother (41.4%) as well as their father (32.1%). Finally, 50.3% of the participants reported their parents were married or living together,"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 12,
+      "chunk_id": "1ecc1b9c-03c1-4744-97be-097c13810599",
+      "cited_text": "with 37.9% identifying their parents as either divorced or separated. The original sample was 661 young people at the time 1 (T1) assessment (retention rate of 61%). We ran sensitivity checks (i.e., independent samples t-tests) and found no systematic difference in any of the measures of interest or the demographic measures in those who were lost to follow-up and those who were not (p’s ranged from .08 to .99). Approval for a longitudinal study was received from the university Human Research Ethics"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 13,
+      "chunk_id": "779749d2-63c2-4399-b458-7c23c1de5993",
+      "cited_text": "young adult in this study reported symptoms in the low/mild range, and while there was a good distribution of scores with some low and some high in symptoms, it is difficult to know how this might impact on the results. For example, we know that many young adults in community samples (even university students) report suffering from mental health disorders and many report they have had contact with mental health services for their symptoms (Orygen, 2017). However, it is possible that the effects (associations between variables) might be weaker or stronger if more"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 14,
+      "chunk_id": "f14a951d-c184-4c4a-887b-72905b7d19e6",
+      "cited_text": "Inventory (Spielberger, Gorsuch, & Lushene, 1970) was used to measure anxiety symptoms. Participants rated each statement from 1 (rarely or none of the time – less than one day) to 4 (most or all of the time – 5 to 7 days). Averaging responses created composite scores, with higher scores indicating more symptoms. Cronbach’s α was.92 at T1 and .93 at T2. Rejection sensitivity. At T1, rejection sensitivity (RS) was measured using the Rejection Sensitivity Questionnaire for University Students (Downey & Feldman, 1996). The RS-US"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 15,
+      "chunk_id": "2d1b95ab-bc54-44fd-8707-a74cffbed7e2",
+      "cited_text": "consisted of eight items that assessed participants' rejection expectations and anxiety about rejection. Each item begins with a hypothetical situation in which rejection by a significant other (i.e., parents, friends, romantic partner) is possible (e.g., “You ask a friend to do you a big favor”). For each situation, participants first indicated the degree of concern or anxiety about the outcome of the situation on a 6-point scale from 1 (very unconcerned) to 6 (very concerned), and then indicated the likelihood that the person would respond in an accepting manner on a 6-point scale"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 16,
+      "chunk_id": "c499be9e-2fb4-41e8-8014-7fc6735442a1",
+      "cited_text": "from 1 (very unlikely) to 6 (very likely). After multiplying the level of rejection concern by the reverse-scored likelihood levels to produce a RS score for each question, RS scores were averaged to obtain the total RS score, where higher responses indicated greater sensitivity to rejection. Possible scores ranged from a minimum of 1 to a maximum of 36. Cronbach's α was .73. Deficits in emotion regulation. Three emotion regulation deficits were measured at T1 and T2. First, emotion dysregulation was measured using the 6-item composite (e.g., “usually, if I get"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 17,
+      "chunk_id": "f6e659c9-ba1c-4a1e-b434-68353dcbfeba",
+      "cited_text": "voucher. Measures Depressive symptoms. At T1 and T2, the 10-item Centre for Epidemiologic Studies for Depression Scale – Short form (Radloff, 1977) was used to assess depressive symptoms. Participants rated each statement from 1 (rarely or none of the time – less than one day) to 4 (most or all of the time – 5 to 7 days). Averaging responses created composite scores, with higher scores indicating more symptoms. Cronbach’s α was .83 at T1 and .83 at T2. A cc ep te d A rt ic le Anxiety symptoms. At T1 and T2, the 20-item trait composite of the State-Trait Anxiety"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 18,
+      "chunk_id": "b079dbca-13e6-46fa-9109-9f917846dfb5",
+      "cited_text": "a feeling of sadness/worry, it paralyses me”) of the Emotion Regulation Inventory (Roth et al., 2009). Second, expressive suppression was measured by the 4-item composite (e.g., “I control my emotions by not expressing them”) of the Emotion Regulation Questionnaire (Gross & John, 2003). Participants responded on a range from 1 (strongly disagree) to 5 (strongly agree), where items were averaged to form composites, and higher scores on each represented greater use of the relevant strategy. Cronbach's α for dysregulation was .87 at T1 and .85 at T2; for suppression was"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 19,
+      "chunk_id": "bede0584-560d-46d3-997d-9be8f744448d",
+      "cited_text": ".75 at T1 and .78 at T2. Third, social avoidance was measured using the Reactions to Implied Rejection Scale: University Student Version (Zimmer-Gembeck & Nesdale, 2013) to assess withdrawal in response to potential rejection experiences. Participants were presented with three scenarios (e.g., “You hear that someone you know is throwing a big birthday party on the beach. Most of your group of friends expect to go. You hear that some of your friends have received their invitations and are excited about the event. You still have not received your invitation and the party is not far off. A cc"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 20,
+      "chunk_id": "3401aa0c-f28f-496c-809c-a414c216bdbc",
+      "cited_text": "ep te d A rt ic le How would you feel?”), followed by nine items across the three vignettes assessing social avoidance (e.g., “try to avoid situations where you have to mix with others”). Response options ranged from 1 (strongly disagree) to 5 (strongly agree). Averaging items across the three scenarios formed the total score, so that a higher score represented more social avoidance. Cronbach’s α was .88 at T1 and .89 at T2. Overview of the Statistical Analyses Of the final 402 participants, there was less than 2% missing data on all the constructs, and no"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 21,
+      "chunk_id": "2ce957a3-4d2f-4a16-8ba2-8364148961d1",
+      "cited_text": "individual was missing more than two items on any measure. Thus, composite scores were formed based on the completed items. Means (Ms), standard deviations (SDs), and Pearson’s correlations between all variables were calculated at T1 and T2, along with identifying differences between young men and women in all the study variables using independent samples t-tests. In addition to examining preliminary associations among our variables of interest, we examined the effects of age and gender using these analyses. Here, participants’ gender (“what is your sex?”, 0: male, 1:"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 22,
+      "chunk_id": "45532c47-094c-4365-ba13-60196ad1f00e",
+      "cited_text": "T2 emotion dysregulation. Given the significant associations of gender and age with the main variables under investigation, we included gender and age as covariates in our longitudinal RS model of ER-deficits and internalizing symptoms below. A Longitudinal Rejection Sensitivity (RS) Model of ER-Deficits and Internalizing Symptoms Structural Model. In the first model, all paths were freed from T1 RS to T2 depressive and anxious symptoms; from T1 RS to T1 emotion dysregulation, suppression, and social avoidance;"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 23,
+      "chunk_id": "a343be36-b51d-467a-ada2-94bc41cdd9f3",
+      "cited_text": "specified as the mediator. Results Means, Standard Deviations, Gender differences, and Zero-order Correlations Table 1 presents the Ms, SDs, and gender differences of all the measures. Young women, compared to young men, reported higher emotion dysregulation and anticipated using more social avoidance in response to rejection vignettes. Young women also reported less expressive suppression at both T1 and T2, relative to young men. As shown in Table 2, T1 RS was associated with endorsing more symptoms and greater"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 24,
+      "chunk_id": "69d85800-d1a9-4ba9-8cbb-36b491392044",
+      "cited_text": "T1 Emotion dysregulation 3.00 (0.96) 2.78 (0.99) 3.11 (0.92) -3.31* T1 Social avoidance 2.98 (0.89) 2.82 (0.83) 3.06 (0.91) -2.48* T1 Rejection sensitivity 9.14 (4.08) 8.89 (3.54) 9.27 (4.33) -0.87 T2 Depressive symptoms 2.00 (0.58) 1.98 (0.51) 2.01 (0.61) -0.48 T2 Anxiety symptoms 2.18 (0.60) 2.14 (0.54) 2.21 (0.63) -1.05 T2 Expressive suppression 2.73 (0.85) 2.95 (0.87) 2.62 (0.82) 3.70** T2 Emotion dysregulation 2.99 (0.86) 2.84 (0.90) 3.07 (0.84) -2.40* T2 Social avoidance 3.20 (0.91) 2.98 (0.86) 3.31 (0.92) -3.50*"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 25,
+      "chunk_id": "2c85bec6-e3f5-4cfa-a14b-ada39718dc5a",
+      "cited_text": "dysregulation, suppression, and social avoidance at both T1 and T2, except for T2 expressive suppression. T1 expressive suppression was associated with greater T1 and T2 symptoms, along with greater dysregulation at T2. Both T1 and T2 emotion dysregulation and social avoidance were positively interrelated and associated with more symptoms within and across waves. There was also moderate stability evidenced between all variables across waves. Finally, age was negatively associated with T1 and T2 anxious symptoms, T1 and T2 expressive suppression, and"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 26,
+      "chunk_id": "5c5f1ae0-4e1d-4ab5-b689-73d4b3217401",
+      "cited_text": "7. T2 Depressive symptoms .45** .43** .16** .34** .22** .25** --- 8. T2 Anxiety symptoms .45** .51** .14** .37** .28** .31** .86** --- 9. T2 Expressive suppression .08 .09 .44** -.00 .06 .06 .19** .22** --- . 10. T2 Emotion dysregulation .36** .38** -.01* .57** .27** .19** .49** .54** .07 --- 11. T2 Social avoidance .20** .28** .03 .27** .46** .23** .41** .46** .18** .39** --- 12. Age -.09 -.10* -.23** -.10 .00 -.10 -.11 -.14** -.20** -.10* -.07 *p < .05. **p < .01. Note. T1 = time 1. T2 = time 2."
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 27,
+      "chunk_id": "a4f3b421-9bb4-4975-93ed-314b981e6dab",
+      "cited_text": "*p < .05. **p < .01. Note. T1 = time 1. T2 = time 2. A cc ep te d A rt ic le This article is protected by copyright. All rights reserved Table 2 Zero-order Correlations between All Measures at T1 and T2 (N = 402) Measure 1 2 3 4 5 6 7 8 9 10 11 1. T1 Depressive symptoms --- 2. T1 Anxiety symptoms .84** --- 3. T1 Expressive suppression .20** .22** --- 4. T1 Emotion dysregulation .50** .53** .03 --- 5. T1 Social avoidance .31** .38** .06 .35** --- 6. T1 Rejection sensitivity .35** .43** .22** .30** .34** ---"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 28,
+      "chunk_id": "db196935-8ef7-4f67-a07f-b027022429ef",
+      "cited_text": "and from T1 emotion dysregulation, suppression, and social avoidance to T2 depressive and anxious symptoms (as shown in Figure 1). Gender, age, and T1 depressive and anxious symptoms were also considered as controls. After freeing some error variances that were theoretically viable, the model demonstrated an acceptable fit to the data [χ2 (15) = 24.63, p = .06, χ2/df = 1.64, GFI = .99, CFI = .99, RMSEA = .04 (.000 - .067), p = .69]. The overall model accounted for 21% of the variance in T2 depressive symptoms, and 26% of the variance in T2 anxious symptoms. Table 3"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 29,
+      "chunk_id": "c451e257-6eab-4d9e-a20c-d013dcb7ef41",
+      "cited_text": "presents the path estimates, standard errors, and 95% CIs. As can be seen, there were several direct A cc ep te d A rt ic le effects in the model, with small to moderate effect sizes ranging from .10 to .33. T1 RS was associated with higher T1 dysregulation, suppression, social avoidance, and increased anxious symptoms at T2 relative to T1. T1 dysregulation also predicted increased depressive and anxious symptoms at T2 relative to T1. There were also indirect effects to note. T1 RS had positive"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 30,
+      "chunk_id": "a74bc2fe-3038-4342-9146-13edb22d2c73",
+      "cited_text": "A This article is protected by copyright. All rights reserved Table 3 Direct and Indirect Associations of Rejection Sensitivity with Internalizing Symptoms via ER-Deficits (N = 402). Standardized Estimates Unstandardized Estimates B (SE B) Lower 95% CI Upper 95% CI B (SE B) Lower 95% CIs Upper 95% CIs Direct Effects …T1 RS  T2 Depressive symptoms  .07 (.05) .01 .16 .01 (.01) .00 .02 …T1 RS  T2 Anxious symptoms .10* (.05) .03 .17 .01* (.01) .00 .03 T1 RS  T1 Dysregulation .30** (.05) .21 .37 .07** (.01) .05 .09"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 31,
+      "chunk_id": "da3896b8-0e0c-42f9-a1e1-2e6951abbe91",
+      "cited_text": "T1 RS  T1 Suppression .21** (.05) .13 .30 .04** (.01) .03 .06 T1 RS  T1 Social avoidance .33** (.05) .25 .41 .07**(.01) .05 .09 …T1 Dysregulation  T2 Depressive symptoms .16* (.05) .08 .24 .09* (.03) .05 .14 …T1 Dysregulation  T2 Anxious symptoms .16* (.05) .07 .25 .10* (.03) .05 .16 T1 Suppression  T2 Depressive symptoms .08 (.05) .01 .16 .06 (.03) .00 .11 T1 Suppression  T2 Anxious symptoms  .05 (.04) -.03 .12 .03 (.03) -.02 .09 T1 Social avoidance  T2 Depressive symptoms .06 (.06) -.03 .15 .04 (.03) -.02 .10"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 32,
+      "chunk_id": "316cf71d-7b3e-456e-9b66-595301251532",
+      "cited_text": "T1 Social avoidance  T2 Anxious symptoms .07 (.05) -.02 .16 .05 (.03) -.01 .10 T1 Depressive symptoms  T2 Depressive symptoms .28** (.04) .22 .35 .26** (.04) .20 .33 T1 Anxious symptoms T2 Anxious symptoms .31** (.05) .24 .40 .31** (.04) .23 .38 Indirect Effects T1 RS  T2 Depressive symptoms .08* (.03) .05 .13 .01* (.00) .01 .02 A This article is protected by copyright. All rights reserved T1 RS  T2 Anxious symptoms .08* (.03) .04 .13 .01* (.00) .01 .02 *p < .05. **p < .01. RS = Rejection sensitivity. T1 = time 1. T2 = time 2. The indirect effects from T1 RS to T2 depressive and anxious"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 33,
+      "chunk_id": "7cd7aa15-d2c6-4130-8eb5-84a55d85d807",
+      "cited_text": "indirect associations with increased depressive and anxious symptoms at T2 relative to T1 via the summed effect of the three T1 ER-deficits. When all the paths in the model were freed to differ for young men and women, the fit of the two-group model was good [χ2 (20) = 42.441, p < .05, CFI = .99, RMSEA = .05 (.031 - .075), p = .38]. When all model paths were fixed to equality for both men and women, the resulting χ2 value of 85.6267 with 43 degrees of freedom significantly differed from that of the two-group model fit:"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 34,
+      "chunk_id": "f28af955-41d0-4083-8e51-8c56b01b17e8",
+      "cited_text": "symptoms occurs via the summative effect of the three ER-deficits. Rejection sensitivity and symptoms 34 Figure 1. Hypothesized longitudinal model of RS and internalizing symptoms via emotion regulation deficits. T1 = Time 1; T2 = Time 2. Note. For results of testing this path model, see Table 3. T2 Depressive symptoms T2 Anxious symptoms T1 Emotion Dysregulation T1 Expressive Suppression T1 Social Avoidance T1 RS A cc ep te d A rt ic le Rejection sensitivity and symptoms 35"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 35,
+      "chunk_id": "19b0c470-f6f1-4557-8c3a-9cd75cb556c4",
+      "cited_text": "χ2 diff (23) = 42.83, p < .05. Upon further examination, one path significantly differed between men and women, from T1 RS to T1 emotion dysregulation. The association was significant for both young men and women, but significantly stronger for men (β = .45, p < .01) than women (β = .23, p < .01). Bidirectional Associations between ER-Deficits and Internalizing Symptoms The results of the cross-lagged path model are shown in Figure 2, with standardized estimates shown. Not displayed on the figure, all covariances among the measures assessed at the same time"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 36,
+      "chunk_id": "aa0d59f2-5ae4-420c-b839-79095e3e79d5",
+      "cited_text": "were freed, and all were significant, except one (between expressive suppression and social avoidance at T1; p = .31). All paths from T1 to T2 measures were also freed. The model demonstrated good fit to the data [χ2 (10) = 19.86, p < .05, χ2/df = 1.99, GFI = .99, CFI = .99, RMSEA = .05 (.015 - .081), p = .46]. Furthermore, as seen in Figure 2, the model accounted for between 19% (suppression) to 31% (dysregulation) of the variance in the T2 outcomes. As seen in Figure 2, five of the prospective paths were significant, with small effect sizes"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 37,
+      "chunk_id": "527f62d0-379c-4b40-ba4b-962c841d2aa1",
+      "cited_text": "Time 1       Time 2 Figure 2. Results of the bi-directional associations over time. Note. All cross-lag paths were freed in the model, but only the significant standardized associations are shown here (N = 402). *p < .05. **p < .01. .11* .09* .15* .15* .22* .35** .30** .40** .44** .50** Emotion Dysregulation Emotion Dysregulation R 2  = .31 Depressive Symptoms Social Avoidance Expressive Suppression Expressive Suppression R 2  = .19 Anxious Symptoms Social Avoidance"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 38,
+      "chunk_id": "9f2282db-42c8-4826-aab4-9b8f59b2e297",
+      "cited_text": "R 2  = .21 Depressive Symptoms R 2  = .20 Anxious Symptoms R 2  = .24 A cc ep te d A rt ic le"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 39,
+      "chunk_id": "7d655deb-3206-4916-bd9e-8b36a647fff0",
+      "cited_text": "ranging from .09 to .22. In support of an ER-deficit hypothesis, T1 emotion dysregulation and suppression predicted increased depressive and anxious symptoms at T2 relative to T1. Additionally, there was support for adjustment as a precursor to increasing ER deficits, where T1 anxious symptoms was associated with increased social avoidance at T2 relative to T1. When all the paths in the model were freed to differ for young men and women, the fit of the two-group model was excellent [χ2 (20) = 35.106, p < .05, CFI = .99, RMSEA = .04 (.017 - .067), p = .65]."
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 40,
+      "chunk_id": "5f573ef9-bd3a-47f5-ae8f-6a021a9e0040",
+      "cited_text": "increasing avoidance of potentially anxiety-provoking situations. This may occur because avoidance is an effective strategy when one wants to flee from stimuli and avoid the future possibility of more threat and associated distress (Wong & Rapee, 2016). As a result, in the context of interpersonal relationships, avoidance seems to be reinforced over time, by providing, short-term relief from fears, worry, and distress. Although anxiety was a precursor to avoidance, there was no evidence of a reciprocal effect."
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 41,
+      "chunk_id": "c01314f2-7803-4e2a-9d8f-c3f2e672dd0f",
+      "cited_text": "That is, social avoidance did not predict increased depression or anxiety in the present study. It may be the case that social avoidance precipitates internalizing symptoms over a longer period than was measured here. Indeed, relying on this response when distressed may eventually place individuals at greater risk of further social and emotional problems because avoidance reduces the likelihood of learning appropriate coping strategies (e.g., seeking support from others). When A cc ep te d A rt ic"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 42,
+      "chunk_id": "c3f0ec8c-60fe-4f44-b016-2ae3926122a9",
+      "cited_text": "When all model paths were then fixed to equality for both men and women, the resulting χ2 value of 69.690 with 55 degrees of freedom did not significantly differ from that of the two-group model fit: χ2 diff (35) = 34.58, p > .05; indicating that the model was invariant by gender.  A cc ep te d A rt ic le An Alternate Longitudinal RS Model An alternate model was fit to test if RS was prospectively associated with increases in ER- deficits at T2 via T1 symptoms as mediators. Paths were freed from T1 RS to T1 depressive and"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 43,
+      "chunk_id": "e0ab2dd9-a18c-4a94-9919-2b57be015dd0",
+      "cited_text": "anxious symptoms, from T1 RS to T2 emotion dysregulation, suppression, and social avoidance, and from T1 depressive and anxious symptoms to T2 emotion dysregulation, suppression, and social avoidance. Further, the model controlled for the effects of gender, age, and T1 emotion dysregulation, suppression, and social withdrawal. The model demonstrated adequate fit to the data [χ2 (15) = 25.49, p < .05, χ2/df = 1.70, GFI = .99, CFI = .99, RMSEA = .04 (.007 - .069), p = .66]. However, in the model, there were fewer associations over time relative to our hypothesized"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 44,
+      "chunk_id": "637eb5b8-8da3-4307-8feb-2659a9d9b917",
+      "cited_text": "model with ER-deficits as mediators; the only significant effect across time was a small effect of T1 anxious symptoms on T2 social avoidance (β = .02, p = .01). Discussion The transition to adulthood offers unique opportunities for exploring new social settings and affirming one’s identity, yet can also present challenges based on manifold possibilities for entering and developing new close relationships, or renegotiating and deepening intimacy in pre- existing relationships (Coyne et al., 2019; O’Rourke et al., 2018; Zimmer-Gembeck, 2002). For"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 45,
+      "chunk_id": "1c896611-919e-4bca-9ba8-9f0dfbd04bd6",
+      "cited_text": "internalizing symptoms, implicating ER-deficits in these processes. Keywords: Rejection sensitivity, emotion regulation, social avoidance, depression, anxiety. A cc ep te d A rt ic le A Longitudinal Model of Rejection Sensitivity and Internalizing Symptoms: Testing Emotion Regulation Deficits as a Mechanism and Outcome of Symptoms Rejection sensitivity (RS) is a cognitive-affective bias where one readily perceives, anxiously expects, and negatively overreacts to both ambiguous and overt cues of rejection (Downey &"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 46,
+      "chunk_id": "86040267-4bd2-439c-845a-8956484c7f13",
+      "cited_text": "Feldman, 1996). It was originally conceptualized as a personality disposition that would explain why some individuals appear to be more likely to perceive rejection by others and to experience greater emotional and interpersonal difficulties when rejection is perceived. In developing RS theory to simultaneously account for the negative perceptions of others and the self, as well as the negatively biased expectations and detrimental reactions that follow from RS, Downey and colleagues (Downey & Feldman, 1996; Levy, Ayduk, & Downey, 2001) developed a"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 47,
+      "chunk_id": "b21b8fb3-92bc-45d7-85a9-36cd24cefa4d",
+      "cited_text": "comprehensive RS model. In this model, RS is proposed as an outcome of interpersonal rejection experiences, and, once developed, RS is expected to impel increasingly negative emotional and behavioral reactions to events that can induce further rejection. Experimental and correlational research has empirically supported these negative effects from RS during childhood and adulthood. Individuals higher in RS report more maladaptive expectations of, and reactions to, interpersonal rejection (and other similar stressors such as victimization) (Marston, Hare, & Allen,"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 48,
+      "chunk_id": "923c2e93-7aee-4150-849c-91d70cedd17a",
+      "cited_text": "individuals high in RS experience negative emotional and behavioral reactions in what has been termed a self-fulfilling prophecy (Levy et al., 2001; Zimmer-Gembeck, 2016). That is, as a result of heightened negative emotional and behavioral reactions among individuals high in RS, rejection by others appears more likely to occur into the future, which in turn, then perpetuates RS. Given that these emotional and behavioral reactions are key mechanisms that appear to heighten the risk of psychopathology and future rejection experiences (Levy et al., 2001; Zimmer-Gembeck, 2016),"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 49,
+      "chunk_id": "b28540f0-d370-4570-9e9a-3b06a8016e21",
+      "cited_text": "are forming new social relationships, and deepening intimacy in pre-existing friendships and romantic partnerships (Marston et al., 2010; O’Rourke, Halpern, & Vaysman, 2018; Zimmer- Gembeck, 2002). Each of these experiences carry with them the potential for rejection. In addition, emerging evidence indicates that young adults may show increases in symptoms of anxiety and depression, beyond what is reported when they were adolescents (e.g., Hankin et al., 2015). As such, RS and symptom development during this period are especially salient."
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 50,
+      "chunk_id": "744a74aa-3c70-4161-a00a-973b4740c075",
+      "cited_text": "associations of late adolescents’ and young adults’ RS with symptoms across one year, exploring how these three responses might mediate these links. Here, we tested symptoms of depression and anxiety as separate measured variables, guided by past research in young adult populations that have done so and found significant but slightly differing effects between the two outcomes (e.g., A cc ep te d A rt ic le Gao et al., 2017; Marston et al., 2010). More specifically, one longitudinal study found RS to be"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 51,
+      "chunk_id": "11a4490d-62e6-4771-843c-d793914f9180",
+      "cited_text": "more consistently associated with anxiety symptoms across three consecutive years of follow-up assessment (with β’s ranging between .10 to .22) than depressive symptoms (with β’s ranging between .10 to .16) (Marston et al., 2010), while a meta-analytic study found that after adjusting for the possibility of bias, there were slightly different effect sizes for the longitudinal associations of RS with anxiety (r = .30) than with depression (r = .21). We hypothesized then that RS would be positively linked to emotion dysregulation, expressive suppression, social avoidance, and"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 52,
+      "chunk_id": "7eaac268-e854-4112-8d13-5187a54973db",
+      "cited_text": "example, studies testing the RS model in adolescents and young adults support poor coping and emotion-regulation (ER) deficits, considered here to be negative emotional and behavioral reactions or strategies that increase risk for psychopathology, that appear elevated in individuals who report more RS. In cross-sectional and longitudinal studies, individuals who report higher RS have been found to report greater rumination about negative events (Pearson et al., 2011), show greater social avoidance (Watson & Nesdale, 2012), more emotional dysregulation and"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 53,
+      "chunk_id": "26623f50-ac15-4b77-a255-1dc9c6a170de",
+      "cited_text": "suppression (Gardner & Zimmer-Gembeck, 2018), and more self- and other-blame for rejection (Zimmer-Gembeck, Nesdale, Webb, Khatibi, & Downey, 2016). Further, several of these vulnerabilities contribute to the direct links between RS and internalizing symptoms in late adolescence and young adulthood. For example, findings from two cross-sectional studies (Gardner & Zimmer-Gembeck, 2018; Peters et al., 2015) have supported the notion that young adults’ greater emotionality, measured as emotional dysregulation, is a vulnerability helping to A cc"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 54,
+      "chunk_id": "abc8f217-0de2-4c66-bcc8-f6b0edd8d38d",
+      "cited_text": "ep te d A rt ic le account for why heightened RS is related to elevated internalizing symptoms. In the first study, RS had an indirect impact on affective instability (a component of Borderline Personality Disorder) via multiple measures of ER-deficits, when deficits were measured as emotion dysregulation, impulse control difficulties, anger rumination, and difficulties engaging in goal-oriented behavior (Peters et al., 2015). In the second cross-sectional study, RS had an indirect association with"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 55,
+      "chunk_id": "118c5495-952f-4fcc-8cfb-fc990601de83",
+      "cited_text": "psychopathology symptoms via emotion dysregulation, suppression, and social avoidance (Gardner & Zimmer-Gembeck, 2018). While these findings implicate maladaptive emotional and behavioral reactions as important mechanisms, they are limited by their cross-sectional design. Thus, there is a need to better identify the roles of these ER-deficits in RS processes over time. Despite some attention to coping and ER in the RS model, some responses that have been emerging as quite relevant for understanding interpersonal problems have been overlooked in"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 56,
+      "chunk_id": "6c23c4c0-4943-4d1c-b51d-2a7af807c361",
+      "cited_text": "longitudinal research. For instance in cross-sectional and longitudinal studies with young adolescents (about age 10 to 14 years), heightened sadness and anger and greater social withdrawal in response to scenarios that imply peer rejection (along with other maladaptive responses such as rumination and self-blame) have been articulated as key mediators that help to better explain the reciprocal associations between RS (or rejection experiences), emotional and behavioral coping, and symptoms (Zimmer-Gembeck, 2015; Zimmer-Gembeck & Skinner, 2015;"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 57,
+      "chunk_id": "6a685b07-40a6-49d5-81ac-0113726b415d",
+      "cited_text": "Zimmer-Gembeck et al., 2016). As a result, it may be the case that high intensity negative emotions and difficulties down-regulating negative emotions, often described as emotion dysregulation (e.g., Perry-Parrish & Zeman, 2011; Peters et al., 2015), is uniquely related to increased symptoms. Although high intensity negative emotion and difficulties down-regulating emotion is likely implicated in the association between RS and symptoms, there may be two other ER-deficits that can play a role. First, evidence suggests that attempts to suppress or minimize emotional"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 58,
+      "chunk_id": "81106d8b-f100-4f96-a075-6b92f10995c2",
+      "cited_text": "experience may prolong the feeling of distress when rejection experiences (or other relational schemas) are perceived or activated (Gardner & Zimmer-Gembeck, 2018; Levy et al., 2001). Thus, emotional suppression may also be an ER-deficit accounting for when RS leads to increased internalizing symptoms. Second, in both cross-sectional (e.g., Watson & Nesdale, 2012; Zimmer- Gembeck & Skinner, 2015) and longitudinal (e.g., Zimmer-Gembeck, 2015; Zimmer-Gembeck et al., 2016) studies of adolescents and young adults, social avoidance (i.e., a disengagement coping"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 59,
+      "chunk_id": "9a55ee95-c69e-4367-bd5c-760c6cd57064",
+      "cited_text": "symptoms likely reciprocally influence each other over time, and so a full exploration of a longitudinal RS model includes testing these reciprocal effects. This examination is also relevant as constantly changing affective and interpersonal experiences during adolescence and young adulthood can give rise to heightened risk for emotional symptoms (De France et al., 2019; Larsen et al., 2013; McLaughlin, Hatzenbuehler, Mennin, & Nolen-Hoeksema, 2011; Perry-Parrish & Zeman, 2011). These symptoms are typically shown as outgrowths of deficits in ER, defined as"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 60,
+      "chunk_id": "490b5d02-ae83-4958-b612-f664eae11c1c",
+      "cited_text": "the processes involved in monitoring, evaluating, and modulating one’s emotional reactions, including their temporal and intensive features, to accomplish one’s goal (Thompson, 1994). At the same time, complex neurological systems responsible for organizing and coordinating the emotional and cognitive processes involved in ER do not fully develop until the late 20s (Compas et al., 2017; Nolen-Hoeksema & Aldao, 2011; Zimmer-Gembeck & Skinner, 2016). Yet, these systems are relied upon to assist youth to respond adaptively to internal and environmental"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 61,
+      "chunk_id": "7be0d307-e174-4c09-acdf-e9467df3ad02",
+      "cited_text": "changes as they move into new social settings and become more autonomous and self-reliant (O’Rourke et al., 2018; Zimmer-Gembeck & Skinner, 2016). Thus, ER deficits are likely mechanisms that acts as risk for increased symptomology during this period. A cc ep te d A rt ic le Beyond a role of ER-deficits in exacerbating risk for internalizing symptoms, ER envelopes an ongoing sequence of reacting to events, so that internalizing symptoms could potentially impact subsequent ER. However, much of the literature focused on child, adolescent and young adult ER"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 62,
+      "chunk_id": "f962556e-25ac-4747-9118-34650fc1a8f3",
+      "cited_text": "and adjustment specifies this relationship as unidirectional (i.e., an ER-deficit direction of effects), indicating deficits in the habitual use of adaptive ER strategies, and overuse of maladaptive strategies, as risk factors for emotional maladjustment (Compas et al., 2017; Nolen-Hoeksema & Aldao, 2011; Perry-Parrish & Zeman, 2011; Thompson, 1994). That said, more recent longitudinal models underscore that the links between ER strategies and emotional maladjustment are likely to be bidirectional (De France et al., 2019; Larsen et al., 2013; McLaughlin et al., 2011), though a"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 63,
+      "chunk_id": "70c67763-abf4-4ab4-ab47-29e4d40c814a",
+      "cited_text": "clear direction of effect remains unclear. For example, among one study assessing early adolescents over the course of one year (Larsen et al., 2013), and another over two years (De France et al., 2019), both found that depressive symptoms significantly predicted increases in expressive suppression over time, but not vice versa. In another study examining early to mid- adolescents, emotion dysregulation predicted increases in symptoms of anxiety, aggression and eating pathology over the course of seven months, with no support found for converse associations"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 64,
+      "chunk_id": "f103b8b9-234b-4d2e-ae45-6dbb8a1d000b",
+      "cited_text": "(McLaughlin et al., 2011). Finally, in a later adolescent to young adulthood sample, assessed over three years, symptoms of depression and anxiety at T1 did not predict self-regulation at T2, whereas self-regulation at T2 predicted increases in depression and anxiety at T3 (Coyne, Stockdale, & Summers, 2019). This suggests that at least as individuals mature, ER deficits contribute to internalizing symptoms, but potentially not vice-versa. The Current Study In summary, heightened RS appears to serve as a critical risk factor for increased symptoms"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 65,
+      "chunk_id": "21395973-bd45-47ba-a3c7-f51aae2cbcb0",
+      "cited_text": "this study. This pathway was supported in our bidirectional and alternative models (which also considered the effects of RS, age, and gender). This finding accords with previous research whereby individuals who report greater anxious symptoms (or greater anxious temperament) were more likely to also endorse greater avoidance in response to threatening experiences (O’Rourke et al., 2018; Wong & Rapee, 2016; Zimmer-Gembeck & Skinner, 2015). As such, one of the behavioral manifestations of individuals who experience increased anxiety seems to be an"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 66,
+      "chunk_id": "d1e63422-2a96-4297-9b7c-1a4ff36465a4",
+      "cited_text": "le young people are unable to manage their distress over the long term, avoidance may further reduce opportunities for developing social skills and competencies, thereby reinforcing the RS bias as well (Levy et al., 2001; Wong & Rapee, 2016; Zimmer-Gembeck, 2016). Thus, social avoidance may still have longer term negative effects on internalizing symptoms as individuals progress further into adulthood. Gender Differentiated Patterns in ER-Deficits and RS Finally, as expected, women reported higher levels of emotion dysregulation and social"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 67,
+      "chunk_id": "ac8efbd7-96cf-469c-a1ca-fcc8e541ffc2",
+      "cited_text": "more difficulties with ER. That is, they reported feeling heightened emotionality when stressed, are more likely to engage in attempts to suppress emotions, and are more likely to rely on social withdrawal in response to potentially rejecting circumstances. In other words, young people high in RS may miss out on opportunities to find support within relationships, which themselves could provide a better sense of acceptance and belonging, thereby confirming their fears of rejection (Levy et al., 2001; Watson & Nesdale, 2012; Zimmer-Gembeck, 2015; 2016). Thus, in an attempt"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 68,
+      "chunk_id": "0ecfd3d2-4cd0-4c38-9e85-1702a74e9d56",
+      "cited_text": "tend to report heightened emotional responses to stress as well as heightened emotional maladjustment over the course of adolescence and young adulthood (De France et al., 2019; Marston et al., 2010; Nolen-Hoeksema & Aldao, 2011; Zimmer-Gembeck & Skinner, 2015). Finally, we estimated an alternate longitudinal RS model, consistent with our assertions that high- RS individuals may experience heightened symptoms whenever this bias is activated, making it more difficult to regulate the emotional effects of RS. Here, ER-deficits were examined as the"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 69,
+      "chunk_id": "81ae225f-7ea3-4b2f-9760-81eae11047d0",
+      "cited_text": "people at heightened risk of more elevated internalizing symptoms. Notably, these three ER-deficits tapped two aspects of emotion-specific ER (emotion dysregulation and expressive suppression of sad and worry emotions), as well as a specific reaction to implied rejection vignettes (social avoidance) known to be related to internalizing symptoms and RS. With this in mind, the findings suggest that, both in and outside of situations where expectations of rejection may occur, adolescents and young adults high in RS also have"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 70,
+      "chunk_id": "8e975515-19cd-4ef6-b7af-d8042c660cdc",
+      "cited_text": "supporting Hypothesis 2, this finding suggests that elevated RS is directly related to increasing anxious symptoms over time, but that RS has a role in increasing depressive symptoms only when RS leads to the ER-deficits. This pattern of findings may be attributable to RS being conceptualized as an anxious social-information bias, thus appearing to be targeted, and possibly more directly relevant to symptoms of anxiety than to depressive symptoms. As such, whether directly or indirectly through ER-deficits, high-RS has consistently been found to place young"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 71,
+      "chunk_id": "e0719850-f3f7-4520-9465-7ba1297bbce0",
+      "cited_text": "81, 1-10. doi:10.1111/j.1467-6494.2012.00792.x.A cc ep te d A rt ic le Zimmer-Gembeck, M. J., Nesdale, D., Webb, H. J., Khatibi, M., & Downey, G. (2016). A longitudinal rejection sensitivity model of depression and aggression: Unique rules of anxiety, anger, blame, withdrawal, and retribution. Journal of Abnormal Child Psychology, 44, 1291-1307. doi:10.1007/s10802-016-0127-y. Zimmer-Gembeck, M. J., & Skinner, E.A. (2015). Adolescent vulnerability and the distress of rejection: Associations of adjustment problems and gender with control, emotions, and"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 72,
+      "chunk_id": "315a364a-5358-425d-98a8-3525e5158d52",
+      "cited_text": "doi:10.1016/j.cpr.2017.08.007. Gardner, A. A., & Zimmer-Gembeck, M. J. (2018). Rejection sensitivity and responses to rejection: Serial mediators linking parenting to adolescents and young adults’ depression and trait-anxiety. Journal of Relationships Research, 9, 1-14. doi:10.1017/jrr.2018.8. Hankin, B. L., Young, J. F., Abela, J. R. Z., Smolen, A., Jenness, J. L., Gulley, L. D…Oppenheimer, C. W. (2015). Depression from childhood into late adolescence: Influence of gender, development, genetic susceptibility, and peer stress. Journal of"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 73,
+      "chunk_id": "316f1cc6-8a26-4b3d-8cf0-413564bd9af6",
+      "cited_text": "social functioning in early adolescence: The role of gender. Social Development, 20, 135- 153. doi:10.1111/j.1467-9507.2009.00568.x. Peters, J. R., Smart, L. M., & Baer, R. A. (2015). Dysfunctional responses to emotion mediate the cross-sectional relationship between rejection sensitivity and borderline personality features. Journal of Personality Disorders, 29, 231-240. doi:10.1521/pedi_2014_28_151. Roth, G., Assor, A., Niemiec, C. P., Ryan, R. M., & Deci, E. L. (2009). The emotional and academic consequences of parental conditional regard: Comparing conditional positive"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 74,
+      "chunk_id": "7217e7cf-83cd-4a6e-8e54-b425cb96a2c1",
+      "cited_text": "longitudinal study. Journal of Applied Developmental Psychology, 41, 28-37. doi:10.1016/j.appdev.2015.05.001. Zimmer-Gembeck, M. J. (2016). Peer rejection, victimization, and relational self-system processes in adolescence: Towards a transactional model of stress, coping, and developing sensitivities. Child Development Perspectives, 10, 122-127. doi:10.1111/cdep.12174. Zimmer-Gembeck, M. J., & Nesdale, D. (2013). Anxious and angry rejection sensitivity, social withdrawal, and retribution in high and low ambiguous situations. Journal of Personality,"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 75,
+      "chunk_id": "1fce5dd3-8cfe-4e36-b238-b4fcb87705e9",
+      "cited_text": "participants had a very high level of symptoms than reported here. Nonetheless, our findings build on understanding of RS as a risk for internalizing symptoms in young people, and highlight promising targets for prevention (Levy et al., 2001; Watson & Nesdale, 2012; Zimmer-Gembeck; 2015). Here, findings indicate that one plausible way to buffer against the toxic effects of RS is to directly target the mechanisms or components that increase risk of psychopathology over time. Thus, high-RS individuals may greatly benefit from learning"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 76,
+      "chunk_id": "0fde8875-391a-4065-959f-7b8b5098ebd0",
+      "cited_text": "adaptive coping strategies related to reappraising or being more flexible in interpreting rejection cues, experiencing and appropriately expressing sad and worry emotions, and decreasing avoidance-based coping strategies, while subsequently enhancing approach or behavioral distraction-based techniques (Downey & Feldman, 1996; Levy et al., 2001; Watson & Nesdale, 2012; Zimmer-Gembeck; 2015, 2016). Additionally, as our findings indicate, that those individuals who may be higher in trait-anxiety may particularly benefit from learning more"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 77,
+      "chunk_id": "f5842b27-98d6-4489-92b2-2f7c20c6c0fa",
+      "cited_text": "approach-based strategies that reduce emotional distress and increase well-being in the future (Wong & Rapee, 2016). Future research should build towards identifying which specific coping strategies buffer against specific components of the RS model (such as reappraising biased A cc ep te d A rt ic le interpretations, acceptance or distraction during intense emotional experiences, and accessing social support from significant and accepting others). Such inquiry can be helpful in reducing the risk of RS for overall wellbeing."
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 78,
+      "chunk_id": "74922b65-1fed-4439-9331-f7a317ddb60d",
+      "cited_text": "to avoid the potential of rejection, and the negative emotions and attributions that may follow, high-RS young people may unintentionally and indirectly experience more symptoms through their overuse of these maladaptive emotional and behavioral responses to events. Bidirectional Associations: ER-Deficits and Internalizing SymptomsA cc ep te d A rt ic le Beyond a mediating role of ER-deficits, focusing on the last model, our findings point to ER- deficits and internalizing symptoms largely supported a deficit model, such that ER-deficits led to"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 79,
+      "chunk_id": "7c06bd21-7960-4a28-aff6-8c202c96e896",
+      "cited_text": "1816.2012.00927.x. Wong, Q. J. J., & Rapee, R. M. (2016). The aetiology and maintenance of social anxiety disorder: A synthesis of complimentary theoretical models and formulation of a new integrated model. Journal of Affective Disorders, 203, 84-100. doi:10.1016/j.jad.2016.05.069. Zimmer-Gembeck, M. J. (2002). The development of romantic relationships and adaptations in the system of peer relationships. Journal of Adolescent Health, 31, 216-225. doi:10.1016/S1054-139X(02)00504-9. Zimmer-Gembeck, M. J. (2015). Emotional sensitivity before and after coping with rejection: A"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 80,
+      "chunk_id": "b229b7f5-a7b9-499e-a60c-636b14b6e389",
+      "cited_text": "social status and acceptance when perceiving the possibility of rejection. Thus, although young women are known to be at greater risk for maladaptive coping responses in general, young men may be more sensitive to potential cues of rejection and the emotional fallout if rejection does occur. Limitations, Future Research Directions, and Implications Though our study revealed several noteworthy findings, it is not without limitations. First, despite the strength of using a longitudinal design, all data was self-report, and were limited by"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 81,
+      "chunk_id": "c400ec90-825c-4f27-8fad-39aa7d90a931",
+      "cited_text": "shared method variance. Furthermore, because we utilized the standard period of one-week on the CES-D measure for reporting of symptoms, relying on this self-report data for the outcome measures may have missed a portion of emotional experiences recalled over the duration of the follow-up period. However, because we used the STAI, a trait-based measure which is less sensitive to change over time, we believe this inclusion helps to further strengthen our findings of the predictive ability of RS in what can be considered a highly stable construct. Second, our use of A cc"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 82,
+      "chunk_id": "79a98fc0-8019-4bce-bf91-49a705a82ec8",
+      "cited_text": "ep te d A rt ic le two measurement waves, allowed us to offer unique insight into the reciprocal relations between ER-deficits and symptoms over time. However, a design including more measurement points will allow for the testing of a ‘true’ mediation model, and will facilitate developmental tracking of experiences as young people develop into adulthood. Third, though our models found significant effects across all models tested that were similar in effect size to those found in previous literature"
+    },
+    {
+      "source_id": "2c1752e5-7aa5-416f-91de-5653cc614c5e",
+      "citation_number": 83,
+      "chunk_id": "8a4f2c95-0739-4478-901a-a48bbf5d7a03",
+      "cited_text": "(see Marston et al., 2010; Zimmer-Gembeck et al., 2016), future research should consider including attributions (such as self-and other blame) and perceived rejection in other salient relationships (e.g., romantic rejection), which may be correlates of the negative emotions and behaviors that increase risk for maladjustment over time. Finally, our sample of university students, though diverse, may not be particularly representative of young people who have not attended university or are from other cultural backgrounds. Further to this limitation, the average"
+    }
+  ]
+}

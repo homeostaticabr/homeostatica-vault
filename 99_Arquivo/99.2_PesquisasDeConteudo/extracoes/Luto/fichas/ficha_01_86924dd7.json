@@ -1,0 +1,1471 @@
+{
+  "answer": "*Note: This source does not investigate or mention **grief**; all extracted empirical data and mechanisms below pertain to **allostatic load (AL)** and **chronic pain (CP)**.*\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** Liang Y, Booker C [1, 2].\n- **Exact Full Title:** Allostatic load and chronic pain: a prospective finding from the national survey of midlife development in the United States, 2004–2014 [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *BMC Public Health*, 2024 Feb 9; 24(`Issue: [Not reported in source]`):416 [1]. DOI: `10.1186/s12889-024-17888-1` [1]. URL: `https://pmc.ncbi.nlm.nih.gov/articles/PMC10854121/` [3]. (A published correction is noted: *BMC Public Health*, 2024 Nov 19; 24:3211, DOI: `10.1186/s12889-024-20669-5` [4, 5].)\n- **Study Design:** Prospective longitudinal cohort study using secondary data from the Midlife in the United States (MIDUS) survey (MIDUS 2 main survey, MIDUS 2 Biomarker Project [2004–2009], and MIDUS 3 follow-up [2004–2014]; mean follow-up gap = 6.7 years, SD = 1.249, median = 6.833 years) [6-8], employing Latent Class Analysis (LCA) and binary/multinomial logistic regression [4, 9].\n- **Population / Sample:** Community-dwelling, non-institutionalized U.S. adults; analytic sample *N* = 781 (selected from 1,255 participants in the MIDUS 2 Biomarker Project) [6, 7, 10]. Mean age = 54 years (SD = 10.907, median = 54); sex = 55.10% female (*n* = 430) and 44.90% male (*n* = 351); race/ethnicity = 92.70% White (*n* = 723) and 7.30% Non-white (*n* = 57) [8].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Biomarkers Measured (MIDUS 2 Biomarker Project):**\n  - **Allostatic Load (AL):** Constructed from 27 biomarkers across 7 physiological systems using 12-hour urine samples, fasting blood samples, and nervous system function assessments during a one-day stay at a General Clinical Research Center (GCRC) [11]. Biomarkers were binarized (1 = high-risk quartile, 0 = otherwise) [11, 12]:\n    - *HPA Axis (upper or lower 25th quartile):* DHEA-S (≤ 51 or ≥ 141 µg/dL), urine cortisol (≤ 6.7 or ≥ 19 µg/g) [11, 12].\n    - *Sympathetic Nervous System (upper 25th quartile):* urine epinephrine (≥ 2.464 µg/g), urine norepinephrine (≥ 32.964 µg/g), urine dopamine (≥ 182.964 µg/g) [11, 12].\n    - *Parasympathetic Nervous System (lower 25th quartile):* HFHRV (≤ 55.9), LFHRV (≤ 103.4), RMSSD (≤ 12.02), SDRR (≤ 23.27 ms) [11, 12].\n    - *Cardiovascular (upper 25th quartile):* resting heart rate (≥ 79.8 bpm), resting systolic blood pressure (≥ 144 mmHg), resting diastolic blood pressure (≥ 82 mmHg) [11, 12].\n    - *Metabolic-glucose (upper 25th quartile):* fasting glucose (≥ 105), HbA1c (≥ 6.242%), HOMA-IR (≥ 4.36) [11, 12].\n    - *Metabolic-lipids:* triglycerides (≥ 156 mg/dL), waist-to-hip ratio (WHR ≥ 0.965), BMI (≥ 33.028 kg/m²), LDL cholesterol (≥ 127 mg/dL) in the upper 25th quartile; HDL cholesterol (≤ 43 mg/dL) in the lower 25th quartile [11, 12].\n    - *Inflammation (upper 25th quartile):* C-reactive protein (CRP ≥ 3.655 mg/L), IL-6 (≥ 1.23 pg/mL), TNF-α (≥ 2.51 pg/mL), fibrinogen (≥ 399 mg/dL), sE-Selectin (≥ 51.88 ng/mL), ICAM-1 (≥ 335.185 ng/mL), fasting IGF-1 (≥ 157 ng/mL) [11, 12].\n  - **LCA-Derived AL Phenotypes:** A 3-cluster solution was selected: *Baseline / low biological dysregulation* (51.60%, *n* = 403), *Parasympathetic dysregulation* (24.20%, *n* = 189; characterized by significantly lower HFHRV, LFHRV, RMSSD, and SDRR), and *Metabolic dysregulation* (24.20%, *n* = 189; characterized by elevated fasting glucose, HbA1c, HOMA-IR, triglycerides, WHR, BMI, and decreased HDL) [8, 13, 14].\n  - **Chronic Pain Outcomes (MIDUS 3):** Binary CP presence (37.3% yes, 62.7% no); CP interference index (0–10 mean across activity, mood, relations, sleep, and enjoyment, categorized as no pain [62.74%], low interference ≤ 4 [24.58%], high interference > 4 [12.68%]); and number of CP sites (head, neck, back, arms, legs, shoulders, hips, knees, other, categorized as no pain [62.74%], 0–2 sites [23.81%], 3+ sites [13.44%]) [8, 10, 15].\n  - **Covariates:** Age, gender, race/ethnicity, education, marital status, income-to-needs ratio (INR), alcohol intake, smoking, MET minutes/week, collection time gap, retrospective childhood emotional and physical abuse from parents (MIDUS 1), multimorbidity (≥ 2 chronic conditions, including mental health conditions), and medication intake [16, 17].\n- **Direction of Significant vs. Non-Significant Effects (MIDUS 2 → MIDUS 3):**\n  - *Non-significant associations:* In fully adjusted binary logistic regression, neither parasympathetic dysregulation (OR = 0.97, 95% CI: 0.64, 1.48) nor metabolic dysregulation (OR = 1.18, 95% CI: 0.76, 1.81) was significantly associated with overall CP status compared to baseline [18]. In multinomial logistic regression, parasympathetic dysregulation showed no significant association with low-interference CP (RRR = 0.87, 95% CI: 0.54, 1.39), high-interference CP (RRR = 1.24, 95% CI: 0.65, 2.39), 0–2 pain sites (RRR = 0.84, 95% CI: 0.51, 1.36), or 3+ pain sites (RRR = 1.30, 95% CI: 0.69, 2.44) [19, 20]. Metabolic dysregulation was not significantly associated with low-interference CP (RRR = 0.92, 95% CI: 0.56, 1.52) or 0–2 pain sites (RRR = 0.89, 95% CI: 0.54, 1.47) [19, 20].\n  - *Significant prospective associations:* Compared to the baseline phenotype, **metabolic dysregulation** at MIDUS 2 prospectively predicted a higher risk of **high-interference CP** (RRR = 2.00, 95% CI: 1.06, 3.79, *p* < 0.05; adjusted probability 4.88% vs. 2.48% baseline) and **3 or more CP sites** (RRR = 2.03, 95% CI: 1.08, 3.83, *p* < 0.05; adjusted probability 4.58% vs. 2.29% baseline) at MIDUS 3 [19-23]. These effects remained statistically significant across all sensitivity analyses (multiple imputation, 5000-iteration bootstrapping, and adjustment for MIDUS 2 CP status and individual medications) [19, 20].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Allostasis and Allostatic Load Framework:** AL is defined as the physiological \"wear and tear\" resulting from repeated adaptations to chronic stressors (McEwen & Stellar, 1993) [24]. Prolonged chronic stress activates the HPA axis and sympathetic nervous system, elevating glucocorticoids and catecholamines, which over time produce downstream subclinical dysfunction across cardiovascular, metabolic, and immune systems (Juster et al., 2010; McEwen, 1998) [24].\n- **Maladaptive Stress Responses in Chronic Pain:** Patients with CP commonly exhibit dysregulations in the HPA axis, autonomic nervous system, and immune system (Woda et al., 2016; Abdallah & Geha, 2017) [25], as well as an inability to habituate to repeated stressors, failure to turn off stress responses, and inefficient stress responses—leading some researchers to conceptualize CP as an AL disease (Borsook et al., 2012; Juster et al., 2010) [25].\n- **Prior Clinical & Population Studies on AL and Pain:** Pediatric pain patients show elevated AL and pain-related functional impairment (Nelson et al., 2021) [26]. A 1-year longitudinal study found norepinephrine, IL-6, triglycerides, WHR, and resting pulse rate predicted chronic low back pain severity (Wippert et al., 2022), whereas a 6-year study found no link between biological stress systems and chronic widespread pain improvement (Generaal et al., 2017) [26]. Cross-sectional population studies in the U.S. (Slade et al., 2012) and England (Sibille et al., 2017) linked higher AL—and specifically BMI, triglycerides, HDL, HbA1c, and WHR—with widespread or severe CP [27, 28].\n- **Metabolic-Inflammatory Pain Pathways:** Prolonged secretion of stress hormones and inflammatory cytokines disrupts metabolic regulation (Juster et al., 2010) [29]. Dyslipidemia and high BMI may upregulate cytokines, driving low-grade inflammation observed in fibromyalgia (Ghafouri et al., 2022) [29]. High WHR is associated with structural changes in intervertebral discs and sustained biomechanical loads in low back pain (Hussain et al., 2017) [29]. Elevated blood glucose is linked to peripheral neuropathy and interacts synergistically with high BMI and inflammation (Mäntyselkä et al., 2008) [29]. Metabolic dysregulation may also lower pain activation thresholds via inflammatory mechanisms that increase synaptic strength and reduce inhibition, allowing low-threshold stimuli to activate pain pathways (Veldhuijzen et al., 2018; Woolf, 2011) [29].\n- **Parasympathetic Activity & Pain:** A meta-analysis of 26 studies found decreased HRV parameters (LFHRV, HFHRV, RMSSD, R-R interval, SDRR) in CP, predominantly driven by fibromyalgia (Tracy et al., 2016; Woda et al., 2016) [30].\n- **Psychosocial & Developmental Factors:** Adverse childhood experiences and low socioeconomic status are linked to adult AL (Graves & Nowakowski, 2017; Misiak et al., 2022) [16]. Pain beliefs, catastrophizing, and pain coping strategies influence the relationship between pain severity and pain interference (Jensen et al., 2017) [31].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n*(Note: None of the items below are addressed in relation to **grief**; the extractions reflect mechanisms of **allostatic load and chronic pain** supported by this source.)*\n\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Repeated physiological adaptations to chronic stressors generate cumulative \"wear and tear\" (AL) [24]. Maladaptive stress patterns include an inability to habituate to repeated similar stressors, failure to terminate stress responses, and altered or inefficient stress reactivity [25]. Over-accumulation of primary stress mediators (glucocorticoids and catecholamines) produces downstream subclinical dysregulation across cardiovascular, metabolic, and immune systems [24].\n- **11. Possible Systemic Origins:** Childhood adversity (retrospective parental emotional and physical abuse) and socioeconomic status (income-to-needs ratio, educational attainment) are cited as confounders linked to adult AL and CP and are controlled for in the longitudinal models [8, 16].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** The AL construct incorporates HPA-axis hormones (cortisol, DHEA-S), sympathetic catecholamines (epinephrine, norepinephrine, dopamine), inflammatory cytokines and acute-phase proteins (IL-6, TNF-α, CRP, fibrinogen, sE-Selectin, ICAM-1, IGF-1), glucose/insulin markers (fasting glucose, HbA1c, HOMA-IR), and lipid markers (triglycerides, LDL, HDL) [11, 12]. Prolonged stress hormone and cytokine secretion is described as disrupting downstream metabolic regulation [29].\n- **14. Systemic Physiological Responses:** Measured and cited responses span parasympathetic HRV indices (HFHRV, LFHRV, RMSSD, SDRR), cardiovascular parameters (resting heart rate, SBP, DBP), metabolic-glucose and metabolic-lipid profiles (BMI, WHR, insulin resistance, dyslipidemia), low-grade systemic inflammation, peripheral neuropathy, and biomechanical loading on intervertebral discs [12, 14, 29].\n- **15. Stress Axes Activation (HPA & SAM):** Long-term chronic stress drives prolonged activation of the HPA axis and sympathetic nervous system (SAM/SNS), elevating glucocorticoids and catecholamines [24]. In operationalizing AL, both upper and lower 25th quartiles of cortisol and DHEA-S are treated as high-risk dysregulation, alongside upper-quartile sympathetic catecholamines and lower-quartile parasympathetic HRV [11, 12].\n- **16. Associated Functional Complaints:** Chronic pain (pain persisting beyond normal healing for > 3 months) is characterized by multisite distribution (0–2 vs. 3+ sites) and functional interference across daily activity, mood, interpersonal relations, sleep, and enjoyment [15, 24].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Across 27 AL biomarkers, the LCA-derived metabolic dysregulation phenotype prospectively predicts high-interference CP and 3+ CP sites over ~6.7 years [8, 12, 19]. Secondary literature links AL and metabolic/inflammatory/HRV biomarkers to fibromyalgia, chronic low back pain, impaired glucose tolerance/diabetes, and multimorbidity [17, 26, 29, 30].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Self-reported pain measures:** Pain outcomes rely on self-report, leaving room for reporting biases from unobserved factors despite sociodemographic adjustments [31].\n2. **Inconsistency in CP measurement:** MIDUS measures pain interference rather than pain severity; because pain interference is shaped by pain beliefs, catastrophizing, and coping strategies, comparability with severity-based studies is limited [31].\n3. **Single time-point AL assessment:** AL biomarkers were only available from MIDUS 2, preventing examination of longitudinal AL trajectories [32].\n4. **Limited ethnic diversity:** The sample is predominantly White (92.70%), limiting generalizability to ethnic minority populations [8, 32].\n5. **Limited cross-national generalizability:** Findings from U.S. adults may not generalize to other countries due to differences in healthcare systems, lifestyles, and sociocultural influences on pain perception and reporting [32].\n6. **Unidirectional prospective design:** Only the prospective path from AL to CP was tested; the reverse causal direction (CP predicting AL) was not examined [32].\n\n---\n\n### E. Items Not Covered in This Source\n`1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 17, 18, 19, 20` (and **grief** as a target construct is not covered in any item).\n\n---\n\n🔍 Since this source focuses on allostatic load and chronic pain rather than grief, we could bring in one of the grief-specific sources in your notebook—such as the studies on Prolonged Grief Disorder and neurobiology or cardiovascular/HPA-axis correlates—to run this same extraction directly on grief.",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Grief\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "46c1abd4-e4d0-4473-9ffc-c1c62456ea3f",
+  "sources_used": [
+    "86924dd7-3f4d-4790-ba37-06008c048c8c"
+  ],
+  "citations": {
+    "1": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "2": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "3": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "4": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "5": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "6": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "7": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "8": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "9": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "10": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "11": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "12": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "13": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "14": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "15": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "16": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "17": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "18": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "19": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "20": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "21": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "22": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "23": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "24": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "25": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "26": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "27": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "28": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "29": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "30": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "31": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+    "32": "86924dd7-3f4d-4790-ba37-06008c048c8c"
+  },
+  "references": [
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 1,
+      "chunk_id": "54e19b5f-7128-4355-97ac-f5961480a76f",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice BMC Public Health . 2024 Feb 9;24:416. doi: 10.1186/s12889-024-17888-1 Search in PMC Search in PubMed View in NLM Catalog Add to search Allostatic load and chronic pain: a prospective finding from the national survey of midlife development in the United States, 2004–2014 Yunlong Liang Yunlong Liang 1 Institute for Social and Economic Research, University of Essex, Wivenhoe Park, Colchester, Essex CO4 3SQ UK Find articles by Yunlong Liang 1, ✉"
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 2,
+      "chunk_id": "8632a54b-f41f-4ebb-a7d2-1ef911d8de40",
+      "cited_text": ", Cara Booker Cara Booker 1 Institute for Social and Economic Research, University of Essex, Wivenhoe Park, Colchester, Essex CO4 3SQ UK Find articles by Cara Booker 1 Author information Article notes Copyright and License information 1 Institute for Social and Economic Research, University of Essex, Wivenhoe Park, Colchester, Essex CO4 3SQ UK ✉ Corresponding author. Received 2023 Jul 22; Accepted 2024 Jan 25; Collection date 2024. © The Author(s) 2024, corrected publication 2024 Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/ . The Creative Commons Public Domain Dedication waiver ( http://creativecommons.org/publicdomain/zero/1.0/ ) applies to the data made available in this article, unless otherwise stated in a credit line to the data."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 3,
+      "chunk_id": "50e10b4a-d598-4d8a-933d-49b3f76e5b21",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC10854121/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 4,
+      "chunk_id": "2f957a5f-f118-4e71-b69b-b6349c5ba53c",
+      "cited_text": "PMC Copyright notice PMCID: PMC10854121 PMID: 38336697 This article has been corrected. See BMC Public Health. 2024 Nov 19;24:3211 . Abstract Background Previous research has demonstrated a correlation between chronic stress and chronic pain (CP). However, there have been few studies examining the prospective association of allostatic load (AL)—the biological processes related to stress—with CP. Methods We firstly conducted latent class analysis to identify phenotypes of AL using a community-dwelling sample, the Midlife in the United States. Multinomial logistic regression models were used to examine the prospective association between phenotypes of AL at MIDUS 2 biomarker project and the presence of CP, CP interference and the number of CP sites at MIDUS 3."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 5,
+      "chunk_id": "251bddf8-28ba-4761-bccb-d221cdfb1067",
+      "cited_text": "Change history 11/19/2024 A Correction to this paper has been published: 10.1186/s12889-024-20669-5 References Treede RD, Rief W, Barke A, Aziz Q, Bennett MI, Benoliel R, et al. Chronic pain as a symptom or a disease: the IASP classification of Chronic Pain for the International classification of diseases (ICD-11). Pain. 2019;160(1):19–27. [ DOI ] [ PubMed ] [ Google Scholar ] Yong RJ, Mullins PM, Bhattacharyya N. Prevalence of chronic pain among adults in the United States. Pain. 2022;163(2):e328-332. [ DOI ] [ PubMed ] [ Google Scholar ] Borsook D, Maleki N, Becerra L, McEwen B. Understanding migraine through the Lens of maladaptive stress responses: a model disease of allostatic load. Neuron. 2012;73(2):219–34. [ DOI ] [ PubMed ] [ Google Scholar ] Rabey M, Moloney N. I don't know why I've got this Pain! Allostasis as a possible explanatory model. Phys Ther. 2022;102(5):pzac017. [ DOI ] [ PubMed ] [ Google Scholar ] Woda A, Picard P, Dutheil F. Dysfunctional stress responses in chronic pain. Psychoneuroendocrinology. 2016;71:127–35. [ DOI ] [ PubMed ] [ Google Scholar ] McEwen BS, Stellar E. Stress and the Individual: mechanisms leading to Disease. Arch Intern Med. 1993;153(18):2093–101. [ PubMed ] [ Google Scholar ] Juster RP, McEwen BS, Lupien SJ. Allostatic load biomarkers of chronic stress and impact on health and cognition. Neurosci Biobehav Rev. 2010;35(1):2–16. [ DOI ] [ PubMed ] [ Google Scholar ] McEwen BS. Stress, adaptation, and Disease: Allostasis and allostatic load. Ann N Y Acad Sci. 1998;840(1):33–44. [ DOI ] [ PubMed ] [ Google Scholar ] Guidi J, Lucente M, Sonino N, Fava GA. Allostatic load and its impact on Health: a systematic review. Psychother Psychosom. 2021;90(1):11–27. [ DOI ] [ PubMed ] [ Google Scholar ] Abdallah CG, Geha P. Chronic Pain and chronic stress: two sides of the same Coin? Chronic Stress. 2017;1:247054701770476. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Nelson S, Bento S, Enlow MB. Biomarkers of allostatic load as correlates of Impairment in Youth with Chronic Pain: an initial investigation. Children. 2021;8(8): 709. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wippert PM, Puerto Valencia L, Drießlein D. Stress and Pain. Predictive (Neuro)Pattern Identification for Chronic Back Pain: a longitudinal observational study. Front Med. 2022;9: 828954. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Generaal E, Vogelzangs N, Macfarlane GJ, Geenen R, Smit JH, de Geus EJCN, et al. Biological Stress Systems, adverse life events, and the improvement of chronic Multisite Musculoskeletal Pain across a 6-Year Follow-Up. J Pain. 2017;18(2):155–65. [ DOI ] [ PubMed ] [ Google Scholar ] Slade GD, Sanders AE, By K. Role of allostatic load in sociodemographic patterns of Pain Prevalence in the U.S. Population. J Pain. 2012;13(7):666–75. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Sibille KT, McBeth J, Smith D, Wilkie R. Allostatic load and pain severity in older adults: results from the English Longitudinal Study of Ageing. Exp Gerontol. 2017;88:51–8. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Carbone JT, Clift J, Alexander N. Measuring allostatic load: approaches and limitations to algorithm creation. J Psychosom Res. 2022;163: 111050. [ DOI ] [ PubMed ] [ Google Scholar ] Carbone JT. Allostatic load and mental health: a latent class analysis of physiological dysregulation. Stress. 2021;24(4):394–403. [ DOI ] [ PubMed ] [ Google Scholar ] Forrester SN, Leoutsakos JM, Gallo JJ, Thorpe RJ, Seeman TE. Association between allostatic load and health behaviours: a latent class approach. J Epidemiol Community Health. 2019;73(4):340–5. [ DOI ] [ PubMed ] [ Google Scholar ] Bonica JJ, Hoffman JF. The Management of Pain with special emphasis on the Use of Analgesic blocks in diagnosis, prognosis, and Therapy. Anesth Analgesia. 1954;34(5):57–8. [ Google Scholar ]"
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 6,
+      "chunk_id": "a04ea3c1-4504-4a48-81eb-e33460decf9c",
+      "cited_text": "Methods Data This study used the Midlife in the United States (MIDUS) from 2004 to 2014, including two main survey waves (MIDUS 2 and MIDUS 3) and a Biomarker Project of MIDUS 2. MIDUS is a national longitudinal study focusing on individual social status, psychological profiles, and biological processes of aging, initiated between 1995 and 1996 and followed 7,108 non-institutionalized Americans aged 25 to 74 in the contiguous United States. The main survey collected data by phone interviews and self-administered questionnaires."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 7,
+      "chunk_id": "e76db31c-20be-4d85-814d-f2ae34d21ad7",
+      "cited_text": "Of the participants, 1,255 were involved in the Biomarker Project of MIDUS 2, conducted from 2004 to 2009. Samples meeting the following criteria were incorporated into the analyses (see Fig. 1 ): (1) samples that participated in the biomarker program and the MIDUS 3 follow-up survey, (2) samples that provided complete information on the major variables (AL and CP). The MIDUS is publicly accessible secondary data. More details of the study are available on the MIDUS website (Available at: http://midus.wisc.edu/ )."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 8,
+      "chunk_id": "091c1288-f317-47ac-bda5-707b5625e700",
+      "cited_text": "Table 2. Sample description <cited_table>",
+      "cited_table": {
+        "num_columns": 9,
+        "rows": [
+          [
+            "",
+            "Observed dataset",
+            "",
+            "",
+            "",
+            "Imputed dataset",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Variable",
+            "Mean / N",
+            "SD / Proportion",
+            "Median",
+            "Proportion of available value",
+            "Mean / N",
+            "SD / Proportion",
+            "Median",
+            "Test"
+          ],
+          [
+            "Pain interference at MIDUS 3",
+            "781",
+            "",
+            "",
+            "1.000",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "No pain",
+            "490",
+            "62.74%",
+            "",
+            "",
+            "",
+            "62.74%",
+            "",
+            ""
+          ],
+          [
+            "Low interference pain",
+            "192",
+            "24.58%",
+            "",
+            "",
+            "",
+            "24.58%",
+            "",
+            ""
+          ],
+          [
+            "High interference pain",
+            "99",
+            "12.68%",
+            "",
+            "",
+            "",
+            "12.68%",
+            "",
+            ""
+          ],
+          [
+            "Number of pain sites at MIDUS 3",
+            "781",
+            "",
+            "",
+            "1.000",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "No pain",
+            "490",
+            "62.74%",
+            "",
+            "",
+            "",
+            "62.74%",
+            "",
+            ""
+          ],
+          [
+            "0–2",
+            "186",
+            "23.81%",
+            "",
+            "",
+            "",
+            "23.81%",
+            "",
+            ""
+          ],
+          [
+            "3+",
+            "105",
+            "13.44%",
+            "",
+            "",
+            "",
+            "13.44%",
+            "",
+            ""
+          ],
+          [
+            "Allostatic load phenotypes",
+            "781",
+            "",
+            "",
+            "1.000",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "Baseline",
+            "403",
+            "51.60%",
+            "",
+            "",
+            "",
+            "51.60%",
+            "",
+            ""
+          ],
+          [
+            "Parasympathetic dysregulation",
+            "189",
+            "24.20%",
+            "",
+            "",
+            "",
+            "24.20%",
+            "",
+            ""
+          ],
+          [
+            "Metabolic dysregulation",
+            "189",
+            "24.20%",
+            "",
+            "",
+            "",
+            "24.20%",
+            "",
+            ""
+          ],
+          [
+            "Sociodemographic",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Education",
+            "780",
+            "",
+            "",
+            "0.999",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "High school or less",
+            "397",
+            "50.90%",
+            "",
+            "",
+            "",
+            "50.90%",
+            "",
+            ""
+          ],
+          [
+            "Bachelor's degree",
+            "233",
+            "29.90%",
+            "",
+            "",
+            "",
+            "29.90%",
+            "",
+            ""
+          ],
+          [
+            "Master's degree and above",
+            "150",
+            "19.20%",
+            "",
+            "",
+            "",
+            "19.20%",
+            "",
+            ""
+          ],
+          [
+            "Gender",
+            "781",
+            "",
+            "",
+            "1.000",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "Male",
+            "351",
+            "44.90%",
+            "",
+            "",
+            "",
+            "44.90%",
+            "",
+            ""
+          ],
+          [
+            "Female",
+            "430",
+            "55.10%",
+            "",
+            "",
+            "",
+            "55.10%",
+            "",
+            ""
+          ],
+          [
+            "Age",
+            "54",
+            "10.907",
+            "54",
+            "1.000",
+            "54",
+            "10.9",
+            "54",
+            "F = 0"
+          ],
+          [
+            "Race/ethnicity",
+            "780",
+            "",
+            "",
+            "0.999",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "White",
+            "723",
+            "92.70%",
+            "",
+            "",
+            "",
+            "92.70%",
+            "",
+            ""
+          ],
+          [
+            "Non-white",
+            "57",
+            "7.30%",
+            "",
+            "",
+            "",
+            "7.30%",
+            "",
+            ""
+          ],
+          [
+            "Marital Status",
+            "780",
+            "",
+            "",
+            "0.999",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "Married",
+            "570",
+            "73.10%",
+            "",
+            "",
+            "",
+            "73.10%",
+            "",
+            ""
+          ],
+          [
+            "Divorced & Separated",
+            "113",
+            "14.50%",
+            "",
+            "",
+            "",
+            "14.50%",
+            "",
+            ""
+          ],
+          [
+            "Never married & Widowed",
+            "97",
+            "12.40%",
+            "",
+            "",
+            "",
+            "12.40%",
+            "",
+            ""
+          ],
+          [
+            "Income-to-needs ratio",
+            "767",
+            "",
+            "",
+            "0.982",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "Affluent",
+            "437",
+            "57%",
+            "",
+            "",
+            "",
+            "57%",
+            "",
+            ""
+          ],
+          [
+            "Adequate-income",
+            "211",
+            "27.50%",
+            "",
+            "",
+            "",
+            "27.50%",
+            "",
+            ""
+          ],
+          [
+            "Low-income or below",
+            "119",
+            "15.50%",
+            "",
+            "",
+            "",
+            "15.50%",
+            "",
+            ""
+          ],
+          [
+            "Year gap between data collections",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "MIDUS 2 Biomarker Project to MIDUS 3",
+            "6.7",
+            "1.249",
+            "6.833",
+            "1.000",
+            "6.7",
+            "1.249",
+            "6.833",
+            "F = 0"
+          ],
+          [
+            "Childhood adversity",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Childhood parent emotional abuse",
+            "724",
+            "",
+            "",
+            "0.927",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "1 (Never)",
+            "225",
+            "31.10%",
+            "",
+            "",
+            "",
+            "30.70%",
+            "",
+            ""
+          ],
+          [
+            "1.5",
+            "111",
+            "15.30%",
+            "",
+            "",
+            "",
+            "15.40%",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "200",
+            "27.60%",
+            "",
+            "",
+            "",
+            "27.40%",
+            "",
+            ""
+          ],
+          [
+            "2.5",
+            "101",
+            "14%",
+            "",
+            "",
+            "",
+            "14.20%",
+            "",
+            ""
+          ],
+          [
+            "3 (Most frequent)",
+            "87",
+            "12%",
+            "",
+            "",
+            "",
+            "12.20%",
+            "",
+            ""
+          ],
+          [
+            "Childhood parent physical abuse",
+            "732",
+            "",
+            "",
+            "0.937",
+            "",
+            "",
+            "",
+            "X2 = 0.147"
+          ],
+          [
+            "1 (Never)",
+            "309",
+            "42.20%",
+            "",
+            "",
+            "",
+            "41.90%",
+            "",
+            ""
+          ],
+          [
+            "1.5",
+            "116",
+            "15.80%",
+            "",
+            "",
+            "",
+            "16.20%",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "184",
+            "25.10%",
+            "",
+            "",
+            "",
+            "24.90%",
+            "",
+            ""
+          ],
+          [
+            "2.5",
+            "71",
+            "9.70%",
+            "",
+            "",
+            "",
+            "10%",
+            "",
+            ""
+          ],
+          [
+            "3 (Most frequent)",
+            "52",
+            "7.10%",
+            "",
+            "",
+            "",
+            "7.10%",
+            "",
+            ""
+          ],
+          [
+            "Health behavior",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Total number of Metabolic Equivalent of Task (MET) minutes per week",
+            "776",
+            "",
+            "",
+            "0.994",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "500–1000",
+            "151",
+            "19.50%",
+            "",
+            "",
+            "",
+            "19.50%",
+            "",
+            ""
+          ],
+          [
+            "Greater than 1000",
+            "319",
+            "41.10%",
+            "",
+            "",
+            "",
+            "41.10%",
+            "",
+            ""
+          ],
+          [
+            "Less than 500",
+            "306",
+            "39.40%",
+            "",
+            "",
+            "",
+            "39.40%",
+            "",
+            ""
+          ],
+          [
+            "Smoking behavior",
+            "780",
+            "",
+            "",
+            "0.999",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "Current Smoker",
+            "87",
+            "11.20%",
+            "",
+            "",
+            "",
+            "11.10%",
+            "",
+            ""
+          ],
+          [
+            "Ex-Smoker",
+            "247",
+            "31.70%",
+            "",
+            "",
+            "",
+            "31.70%",
+            "",
+            ""
+          ],
+          [
+            "Non-Smoker",
+            "446",
+            "57.20%",
+            "",
+            "",
+            "",
+            "57.20%",
+            "",
+            ""
+          ],
+          [
+            "Drinking behavior",
+            "781",
+            "",
+            "",
+            "1.000",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "Moderate + drinker",
+            "308",
+            "39.40%",
+            "",
+            "",
+            "",
+            "39.40%",
+            "",
+            ""
+          ],
+          [
+            "Light drinker",
+            "228",
+            "29.20%",
+            "",
+            "",
+            "",
+            "29.20%",
+            "",
+            ""
+          ],
+          [
+            "Non-drinker or rarely drink",
+            "245",
+            "31.40%",
+            "",
+            "",
+            "",
+            "31.40%",
+            "",
+            ""
+          ],
+          [
+            "Health conditions",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Multimorbidity",
+            "781",
+            "",
+            "",
+            "1.000",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "<2",
+            "168",
+            "21.50%",
+            "",
+            "",
+            "",
+            "21.50%",
+            "",
+            ""
+          ],
+          [
+            "2+",
+            "613",
+            "78.50%",
+            "",
+            "",
+            "",
+            "78.50%",
+            "",
+            ""
+          ],
+          [
+            "Medication",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Medication intake",
+            "781",
+            "",
+            "",
+            "1.000",
+            "",
+            "",
+            "",
+            "X"
+          ],
+          [
+            "Yes",
+            "204",
+            "26.10%",
+            "",
+            "",
+            "",
+            "26.10%",
+            "",
+            ""
+          ],
+          [
+            "No",
+            "577",
+            "73.90%",
+            "",
+            "",
+            "",
+            "73.90%",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 9,
+      "chunk_id": "9b878f28-4a87-4bac-80a9-4f608af279d0",
+      "cited_text": "Analysis Statistical methods Regression models were chosen according to types of CP variables. For a binary CP variable, logistic regressions were used. The number of pain location and pain interference were categorical variables, therefore, multinomial logistic regressions were utilized. All main analyses presented were fully adjusted for relevant confounders to reduce spurious associations and were generated from the complete cases. Three sensitivity analyses were applied. Firstly, data missingness can lead to biased estimation [ 35 , 36 ]. Multiple imputation (MI) using the R package “MICE” [ 37 ] was employed to address item nonresponse, based on the assumption of missing at random (MAR). Missing covariates were imputed in accordance with the specific distribution of each item, as recommended [ 36 ]. Twenty imputed datasets were generated, and the coefficients from all statistical models were combined using Rubin's rules. ANOVA tests and chi-squared tests were performed respectively for continuous variables and categorical variables to check the similarity of imputed datasets and the observed dataset. Secondly, bootstrapping method was used to estimate the variability and robustness of coefficients [ 38 ]. A total of 5000 bootstrap samples were generated with replacement, each with the same sample size as the original dataset. The bootstrapping process was conducted by R. Finally, CP status at MIDUS 2 was incorporated into the model and the binary measure of medication intake at MIDUS 2 was substituted with specific individual medications."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 10,
+      "chunk_id": "b61d742c-4a22-4bd6-80c9-3ee89e1ac281",
+      "cited_text": "Results Descriptive statistics Table 2 displays the descriptive statistics of the analytic sample ( N = 781). 62.7% of participants reported no CP and 37.3% of participants reported the presence of CP. 24.6% of participants had low-interference pain, and 12.7% of participants had high-interference pain. In terms of the number of pain locations, 23.8% of participants reported 0–2 pain sites and 13.4% of participants reported 3 or more pain sites. The majority of respondents were females, non-Hispanic whites, affluent, and married, with over 48% of respondents being highly educated (above high school degree). Additionally, there were no significant differences between observed dataset and imputed datasets, supporting the validity of the imputation process."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 11,
+      "chunk_id": "7e9167b1-8f95-4fe9-8ee5-08a1cbf5be98",
+      "cited_text": "Fig. 1. Open in a new tab Flow diagram for the study cohort Measures Allostatic load AL biomarkers were collected from the Biomarker Project of MIDUS 2. The project collected 12-hour urine samples, fasting blood samples, as well as nervous system function data from respondents during a one-day stay at a General Clinical Research Center (GCRC) of either UCLA, University of Wisconsin, or Georgetown University, depending on the residence of respondents [ 20 ]. Following previous studies [ 7 , 16 , 21 ], AL was constructed into seven physiological systems from 27 biomarkers (shown in Table 1 ). A high-risk quartile of biomarkers were used [ 22 ]. Dehydroepiandrosterone sulfate (DHEA-S) and cortisol in the upper or lower 25th quartile were regarded as at high risk. When high-frequency heart rate variability (HFHRV), low-frequency heart rate variability (LFHRV), root mean square of successive differences (RMSSD), standard deviation of heart beat to heart beat intervals (SDRR), and high-density lipoprotein (HDL) cholesterol strength fell within their lower 25th quartile ranges, individuals were classified as high risk. Other biomarkers falling into their upper 25th quartile were assigned to the high-risk range. Then, biomarkers in their high-risk quartile were coded as 1; otherwise, 0. The high-risk thresholds are detailed in Table 1 ."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 12,
+      "chunk_id": "47b7c6ae-53c2-41a6-97f8-ab0289533db4",
+      "cited_text": "Table 1. Values for high-risk quartiles <cited_table>",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "Biomarkers",
+            "Simple High Risk Quartile"
+          ],
+          [
+            "Hypothalamic Pituitary Adrenal Axis",
+            ""
+          ],
+          [
+            "DHEA-s (ug/dL)",
+            "≤ 51 or ≥ 141"
+          ],
+          [
+            "Urine cortisol (µg/g)",
+            "≤ 6.7 or ≥ 19"
+          ],
+          [
+            "Sympathetic Nervous System",
+            ""
+          ],
+          [
+            "Urine epinephrine (µg/g)",
+            "≥ 2.464"
+          ],
+          [
+            "Urine norepinephrine (µg/g)",
+            "≥ 32.964"
+          ],
+          [
+            "Urine Dopamine (µg/g)",
+            "≥ 182.964"
+          ],
+          [
+            "Parasympathetic Nervous System",
+            ""
+          ],
+          [
+            "HFHRV",
+            "≤ 55.9"
+          ],
+          [
+            "LFHRV",
+            "≤ 103.4"
+          ],
+          [
+            "RMSSD",
+            "≤ 12.02"
+          ],
+          [
+            "SDRR (ms)",
+            "≤ 23.27"
+          ],
+          [
+            "Cardiovascular",
+            ""
+          ],
+          [
+            "Resting heart rate (bpm)",
+            "≥ 79.8"
+          ],
+          [
+            "Resting systolic blood pressure (SBP) (mmHg)",
+            "≥ 144"
+          ],
+          [
+            "Resting diastolic blood pressure (mmHg)",
+            "≥ 82"
+          ],
+          [
+            "Metabolic-glucose",
+            ""
+          ],
+          [
+            "Fasting glucose",
+            "≥ 105"
+          ],
+          [
+            "Hemoglobin A1c (HbA1c) (%)",
+            "≥ 6.242"
+          ],
+          [
+            "Homeostasis model of insulin resistance (HOMA-IR)",
+            "≥ 4.36"
+          ],
+          [
+            "Metabolic-lipids",
+            ""
+          ],
+          [
+            "Triglycerides (mg/dL)",
+            "≥ 156"
+          ],
+          [
+            "Waist-to-hip ratio (WHR)",
+            "≥ 0.965"
+          ],
+          [
+            "Body mass index (BMI) (kg/m",
+            "≥ 33.028"
+          ],
+          [
+            "Low-density lipoprotein (LDL) cholesterol (mg/dL)",
+            "≥ 127"
+          ],
+          [
+            "High-density lipoprotein (HDL) cholesterol (mg/dL)",
+            "≤ 43"
+          ],
+          [
+            "Inflammation",
+            ""
+          ],
+          [
+            "C-reactive protein (CRP) (mg/L)",
+            "≥ 3.655"
+          ],
+          [
+            "Interleukin-6 (IL6) (pg/mL)",
+            "≥ 1.23"
+          ],
+          [
+            "Tumor necrosis factor-α (TNF-α) (pg/mL)",
+            "≥ 2.51"
+          ],
+          [
+            "Fibrinogen (mg/dL)",
+            "≥ 399"
+          ],
+          [
+            "Soluble endothelial leukocyte adhesion molecule-1 (sE-Selectin) (ng/mL)",
+            "≥ 51.88"
+          ],
+          [
+            "Soluble intercellular adhesion molecule-1 (ICAM-1) (ng/mL)",
+            "≥ 335.185"
+          ],
+          [
+            "Blood fasting insulin-like growth factor 1 (IGF1) (ng/mL)",
+            "≥ 157"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 13,
+      "chunk_id": "2be36c88-df26-4d25-ab7b-4efaa7e39263",
+      "cited_text": "Open in a new tab Statistical significance markers: * p < 0.1; ** p < 0.05; *** p < 0.01 Supplement Table 1 presents the fit statistics for latent class model with 1–7 clusters, the 3-cluster model was considered the optimal clustering. Despite the continuous reduction in AIC and BIC, along with the progressive improvement in log-likelihood, the enhancement in the fitness of the model with 4 and 5 clusters was rather moderate. On the other hand, the 3-cluster model exhibited the best entropy, suggesting a good classification. Additionally, the 3-cluster model had an ample number of observations within each cluster and presented meaningful separation. Therefore, the 3-cluster model was adopted."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 14,
+      "chunk_id": "ef4abf05-9e27-48f4-acb1-a348ee950253",
+      "cited_text": "According to Supplement Table 2 , class 1 is designated as 'Baseline' due to its association with a low risk across most biomarkers. Class 2, termed 'Parasympathetic Dysregulation,' is distinguished by significantly lower values in HFHRV, LFHRV, RMSSD, and SDRR, suggesting potential impairments in parasympathetic system functioning. Class 3 is characterized by marked increases in fasting glucose, HbA1c, HOMA-IR, triglycerides, WHR, and BMI, coupled with a notable decrease in HDL concentrations. These characteristics are consistent with the physiological patterns commonly observed in metabolic dysregulation. Figure 2 shows the phenotypes of AL. 51.6% of the participants were classified as low AL risk group, 24.2% of participants were in the phenotype of parasympathetic dysregulation, and an additional 24.2% demonstrated signs of metabolic dysregulation."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 15,
+      "chunk_id": "d58e060c-4683-418b-b00c-3558ec2df111",
+      "cited_text": "Outcome: chronic pain CP interference and the number of CP sites from MIDUS 3 were utilized. Respondents were first asked “Do you have chronic pain, that is do you have pain that persists beyond the time of normal healing and has lasted from anywhere from a few months to many years?” An affirmative response indicated the presence of CP and the respondents were then asked about CP interference. A pain interference index was generated by calculating a mean score of how much pain interfered with respondents' activity, mood, relations, sleep, and enjoyment, ranging from 0 to 10 [ 25 , 26 ]. Then, the pain interference index was further categorized into no pain, low interference pain (≤ 4), and high interference pain (> 4) as categorical variable [ 25 ]. In addition, if respondents reported having CP, they were asked about the location of the pain, including head, neck, back, arms, legs, shoulders, hips, knees, and other sites. We summed up the pain sites into an index and then categorized it into no pain, 0–2 sites, or 3 or more sites as a categorical variable [ 26 , 27 ]."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 16,
+      "chunk_id": "91dd170e-54e8-46f5-932a-545d75efe2d0",
+      "cited_text": "Covariates Covariates were selected by current knowledge about the association between AL and CP [ 14 , 15 , 28 ]. Sociodemographic covariates were obtained from the MIDUS 2 main survey and were coded as categorical variables except for the age variable, which was treated as continuous. Sociodemographic covariates included gender (ref: males), age, ethnicity (ref: White), educational attainment (i.e., the highest educational certificate a respondent had obtained, ref: high school or less), marital status (ref: Married), and the income-to-needs ratio (INR, ref: Affluent) [ 29 ] which was computed by dividing total household income by Federal Poverty Threshold [ 30 ]. Additionally, behavior factors from the MIDUS 2 Biomarker Project were considered. They were alcohol intake status (ref: Moderate + drinker), smoking status (ref: Current smokers), and categories of the metabolic equivalent of task (MET, ref: Between 500 and 1000 min per week) minutes per week [ 26 , 31 ]. Also, the time gap between the two data collections was controlled for. Finally, adverse childhood experiences (ACEs) also possibly confound the relationship between AL and CP [ 32 , 33 ]. In this case, we considered emotional abuse and physical abuse from parents. The ACE data were retrospectively collected in the MIDUS 1 and were treated as ordinal variables."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 17,
+      "chunk_id": "296577aa-9a12-4f71-95b9-3be89e93cd11",
+      "cited_text": "Multimorbidity was also adjusted for [ 28 , 34 ]. The chronic condition index summed up a count of “Yes” responses to the chronic conditions-related questions [ 20 ]. Then, the index was coded as a binary variable (Ref: <2) and the index more than 2 was regarded as multimorbidity. Since mental health conditions were already incorporated in this variable, there were no extra adjustments for depression and anxiety. MIDUS 2 Biomarker Project enhanced medication reports by linking medication names and IDs to Generic Names and Lexi-Data database and asking respondents for their reasons for taking medications [ 20 ]. A binary variable was created to represent whether a participant had taken any medication from a selection of antihyperlipidemic agents, beta adrenergic blocking agents, antihypertensive combinations, anxiolytics sedatives and hypnotics, antidiabetic agents, sex hormones, thyroid hormones, antidepressants, and analgesics, including opioids and non-opioids."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 18,
+      "chunk_id": "6fdbf245-70d8-4ceb-bdcf-c7365fd0e011",
+      "cited_text": "Fig. 2. Open in a new tab Identified phenotypes of allostatic load Model results Table 3 presents regression results. In the fully adjusted binary logistic regression models, there was no statistically significant association between any AL dysregulation phenotype and CP status compared to the low AL risk phenotype. Table 3. Results from the logistic regression for the association between AL at MIDUS 2 Biomarker Project and CP status at MIDUS 3 † <cited_table>",
+      "cited_table": {
+        "num_columns": 2,
+        "rows": [
+          [
+            "",
+            "No CP vs. reporting CP in MIDUS 3"
+          ],
+          [
+            "AL phenotypes",
+            "Odds ratios (95% CI)"
+          ],
+          [
+            "Baseline",
+            "Ref"
+          ],
+          [
+            "Parasympathetic dysregulation",
+            ""
+          ],
+          [
+            "Main analysis",
+            "0.97 (0.64, 1.48)"
+          ],
+          [
+            "Sensitivity analysis",
+            ""
+          ],
+          [
+            "Multiple Imputation",
+            "1.04 (0.7, 1.55)"
+          ],
+          [
+            "Bootstrapping Method (5000 iterations)",
+            "0.85 (0.51, 1.43)"
+          ],
+          [
+            "Adjustment for CP at MIDUS 2 and individual medications",
+            "1.01 (0.64, 1.6)"
+          ],
+          [
+            "Metabolic dysregulation",
+            ""
+          ],
+          [
+            "Main analysis",
+            "1.18 (0.76, 1.81)"
+          ],
+          [
+            "Sensitivity analysis",
+            ""
+          ],
+          [
+            "Multiple Imputation",
+            "1.14 (0.77, 1.7)"
+          ],
+          [
+            "Bootstrapping Method (5000 iterations)",
+            "1.40 (0.8, 2.45)"
+          ],
+          [
+            "Adjustment for CP at MIDUS 2 and individual medications",
+            "1.18 (0.74, 1.89)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 19,
+      "chunk_id": "a7ebfc41-3142-4e0a-84db-0859f76d4ecb",
+      "cited_text": "In the multinomial logistic regression models (Table 4 ), the prospective association between the metabolic dysregulation phenotype and high-interference CP was significant (RRR = 2.00, 95% CI: 1.06, 3.79, P < 0.05), compared to the baseline phenotype. In the prospective association between the number of pain sites and biological dysregulation phenotypes, metabolic dysregulation was significantly associated with 3 or more CP sites (RRR = 2.03, 95% CI: 1.08, 3.83, P < 0.05). There were no other significant associations found. In the sensitivity analyses, the results remained similar. The similar results generated from the imputed datasets indicated that data missingness did not significantly biased the estimates. Also, the results generated from the bootstrapping samples were similar to the main analyses, indicating that the association was expected to persist even when accounting for potential uncertainties. Finally, after extra adjusting for medication intakes as separate factors and CP status at MIDUS 2, the results remained stable. Supplement Table 3 displays the full models for examining the relationship between AL phenotypes and CP status, CP interference, and the number of CP locations."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 20,
+      "chunk_id": "070528ae-9677-42d3-9709-221d6b5933e7",
+      "cited_text": "Table 4. Results from the multinomial logistic regression for the association between AL at MIDUS 2 Biomarker Project and CP interference and the number of CP sites at MIDUS 3 † <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "",
+            "No pain vs. low-interference pain",
+            "No pain vs. high-interference pain"
+          ],
+          [
+            "AL phenotypes",
+            "Relative risk ratios (95% CI)",
+            "Relative risk ratios (95% CI)"
+          ],
+          [
+            "Baseline",
+            "Ref",
+            "Ref"
+          ],
+          [
+            "Parasympathetic dysregulation",
+            "",
+            ""
+          ],
+          [
+            "Main analysis",
+            "0.87 (0.54, 1.39)",
+            "1.24 (0.65, 2.39)"
+          ],
+          [
+            "Sensitivity analysis",
+            "",
+            ""
+          ],
+          [
+            "Multiple Imputation",
+            "0.96 (0.61, 1.49)",
+            "1.22 (0.66, 2.26)"
+          ],
+          [
+            "Bootstrapping Method (5000 iterations)",
+            "0.82 (0.49, 1.38)",
+            "0.99 (0.41, 2.38)"
+          ],
+          [
+            "Adjustment for CP at MIDUS 2 and individual medications",
+            "0.93 (0.56, 1.53)",
+            "1.23 (0.60, 2.55)"
+          ],
+          [
+            "Metabolic dysregulation",
+            "",
+            ""
+          ],
+          [
+            "Main analysis",
+            "0.92 (0.56, 1.52)",
+            "2.00 (1.06, 3.79)"
+          ],
+          [
+            "Sensitivity analysis",
+            "",
+            ""
+          ],
+          [
+            "Multiple Imputation",
+            "0.92 (0.58, 1.46)",
+            "1.82 (1.01, 3.28)"
+          ],
+          [
+            "Bootstrapping Method (5000 iterations)",
+            "1.08 (0.58, 2.02)",
+            "2.46 (1.10, 5.47)"
+          ],
+          [
+            "Adjustment for CP at MIDUS 2 and individual medications",
+            "0.94 (0.55, 1.59)",
+            "2.03 (1.01, 4.11)"
+          ],
+          [
+            "",
+            "No pain vs. 0–2 pain locations",
+            "No pain vs. 3 + pain locations"
+          ],
+          [
+            "AL phenotypes",
+            "Relative risk ratios (95% CI)",
+            "Relative risk ratios (95% CI)"
+          ],
+          [
+            "Baseline",
+            "Ref",
+            "Ref"
+          ],
+          [
+            "Parasympathetic dysregulation",
+            "",
+            ""
+          ],
+          [
+            "Main analysis",
+            "0.84 (0.51, 1.36)",
+            "1.30 (0.69, 2.44)"
+          ],
+          [
+            "Sensitivity analysis",
+            "",
+            ""
+          ],
+          [
+            "Multiple Imputation",
+            "0.91 (0.58, 1.45)",
+            "1.33 (0.73, 2.39)"
+          ],
+          [
+            "Bootstrapping Method (5000 iterations)",
+            "0.85 (0.50, 1.46)",
+            "0.83 (0.27, 2.62)"
+          ],
+          [
+            "Adjustment for CP at MIDUS 2 and individual medications",
+            "0.90 (0.54, 1.51)",
+            "1.22 (0.61, 2.42)"
+          ],
+          [
+            "Metabolic dysregulation",
+            "",
+            ""
+          ],
+          [
+            "Main analysis",
+            "0.89 (0.54, 1.47)",
+            "2.03 (1.08, 3.83)"
+          ],
+          [
+            "Sensitivity analysis",
+            "",
+            ""
+          ],
+          [
+            "Multiple Imputation",
+            "0.91 (0.57, 1.44)",
+            "1.85 (1.03, 3.34)"
+          ],
+          [
+            "Bootstrapping Method (5000 iterations)",
+            "1.00 (0.55, 1.81)",
+            "2.57 (1.15, 5.76)"
+          ],
+          [
+            "Adjustment for CP at MIDUS 2 and individual medications",
+            "0.89 (0.52, 1.52)",
+            "2.09 (1.06, 4.11)"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 21,
+      "chunk_id": "66f0ec57-4e14-48f3-9e6e-1cc776469360",
+      "cited_text": "Results Three phenotypes of AL, low biological dysregulation, parasympathetic dysregulation and metabolic dysregulation, were identified. Compared to low biological dysregulation group, participants experiencing metabolic dysregulation phenotype of AL at MIDUS 2 had higher risks of having high-interference CP (RRR = 2.00, 95% CI: 1.06, 3.79, P < 0.05) and 3 or more CP sites (RRR = 2.03, 95% CI: 1.08, 3.83, P < 0.05) at MIDUS 3. Conclusion The findings indicate that focusing on mitigating the metabolic dysfunction phenotype of AL has the potential to be an efficacious strategy for alleviating future CP bodily widespreadness and high CP interference."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 22,
+      "chunk_id": "31dd61b8-c907-4cc5-8c78-42608a230546",
+      "cited_text": "Statistical significance markers: * p < 0.05; ** p < 0.01; *** p < 0.001 (no **, *** in the table indicates no such statistical significance was found); the bold values denote statistically significant results Predicted probabilities Table 5 presents the adjusted prevalence for CP outcomes grouped by AL phenotypes. Using the average adjusted predicted probabilities from the models, we calculated the probability of CP outcomes by AL phenotypes. The metabolic dysregulation phenotype was significantly associated with high-interference pain and 3 or more CP sites as shown in Table 4 . Respondents with the metabolic dysregulation phenotype were more likely to experience a higher degree of CP conditions than those with a low AL risk profile. Specifically, those with metabolic dysregulation driven AL had a 4.88% adjusted probability of reporting high pain interference and had a 4.58% adjusted probability of reporting more than 3 pain locations. In contrast, these probabilities were lower, at 2.48% and 2.29% respectively, among respondents with a baseline AL profile."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 23,
+      "chunk_id": "0867b889-3f07-430d-8ab0-ba87caf8dc18",
+      "cited_text": "Table 5. Adjusted prevalence for CP outcomes grouped by AL phenotypes <cited_table>",
+      "cited_table": {
+        "num_columns": 4,
+        "rows": [
+          [
+            "CP status",
+            "No pain",
+            "Reporting CP",
+            ""
+          ],
+          [
+            "AL phenotypes",
+            "Average adjusted predicted probabilities",
+            "",
+            ""
+          ],
+          [
+            "Baseline",
+            "89.02%",
+            "10.98%",
+            ""
+          ],
+          [
+            "Parasympathetic dysregulation",
+            "89.31%",
+            "10.69%",
+            ""
+          ],
+          [
+            "Metabolic dysregulation",
+            "87.34%",
+            "12.66%",
+            ""
+          ],
+          [
+            "CP interference",
+            "No pain",
+            "Low interference pain",
+            "High interference pain"
+          ],
+          [
+            "AL phenotypes",
+            "Average adjusted predicted probabilities",
+            "",
+            ""
+          ],
+          [
+            "Baseline",
+            "89.74%",
+            "7.77%",
+            "2.48%"
+          ],
+          [
+            "Parasympathetic dysregulation",
+            "90.14%",
+            "6.76%",
+            "3.10%"
+          ],
+          [
+            "Metabolic dysregulation",
+            "88.11%",
+            "7.02%",
+            "4.88%"
+          ],
+          [
+            "The number of CP locations",
+            "No pain",
+            "0–2",
+            "3+"
+          ],
+          [
+            "AL phenotypes",
+            "Average adjusted predicted probabilities",
+            "",
+            ""
+          ],
+          [
+            "Baseline",
+            "90.17%",
+            "7.54%",
+            "2.29%"
+          ],
+          [
+            "Parasympathetic dysregulation",
+            "90.66%",
+            "6.35%",
+            "3.00%"
+          ],
+          [
+            "Metabolic dysregulation",
+            "88.80%",
+            "6.62%",
+            "4.58%"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 24,
+      "chunk_id": "1c1dd0e9-b1ed-4614-9805-e1eb745c2bfd",
+      "cited_text": "Supplementary Information The online version contains supplementary material available at 10.1186/s12889-024-17888-1. Keywords: Chronic pain, Allostatic load, Biomarkers, Prospective association Introduction Chronic pain (CP) is pain that lasts or recurs for more than 3 months [ 1 ]. CP is becoming a major health issue worldwide. In the US, an estimated 20.5% of adults suffer from CP each year, causing significant burden to the healthcare system and costing over $296 billion in lost productivity [ 2 ]. The pathological progression of CP has been linked to chronic stress-related physiological dysregulation across multiple systems [ 3 – 5 ]. Such dysregulation has been well described by the framework of allostatic load (AL). AL is defined as the physiological 'wear and tear' resulting from repeated adaptations to chronic stressors [ 6 ]. Long-term response to chronic stress leads to prolonged activation of the hypothalamus-pituitary-adrenal (HPA) axis and sympathetic nervous system, resulting in elevated levels of glucocorticoids and catecholamines [ 7 , 8 ]. Over time, over-accumulation of these substances can have downstream consequences and contribute to subclinical conditions across cardiovascular, metabolic, and immune systems."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 25,
+      "chunk_id": "2a1a4cd4-1214-4018-8e40-23a0867f7eb0",
+      "cited_text": "In the past few decades, there has been substantial evidence indicating the association between AL and various chronic diseases and symptoms [ 9 ], however, the examination of the association between AL and CP is still in its preliminary stage. CP is closely associated with chronic stress and may involve abnormalities in several biological systems. Notably, CP patients commonly present dysregulations in the HPA axis, the autonomic nervous system, and the immune system [ 5 , 10 ]. Furthermore, CP patients often exhibit a range of maladaptive stress responses, including an inability to habituate to repeated similar stressors, a failure to turn off stress responses, and altered or inefficient responses to stress [ 3 , 7 ]. These dysregulations significantly align with the conditions of the AL. Therefore, some scholars suggest that CP may represent an AL disease [ 3 ]."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 26,
+      "chunk_id": "5626c8f3-79d2-4cc8-bc7e-57ac087fd3df",
+      "cited_text": "Mixed results regarding the association between AL and CP were found among clinical samples. Research indicates that pediatric patients with pain exhibit a greater risk of experiencing AL, and AL is associated with pain-related functional impairments [ 11 ]. A prospective association between AL and CP has been suggested. A one-year longitudinal study reported a mild correlation between the AL index and pain severity among chronic low back pain patients [ 12 ]. Specifically, a set of biomarkers encompassing norepinephrine, interleukin-6, triglycerides, waist-to-hip ratio, and resting pulse rate, that demonstrated significant predictive value for chronic low back pain. However, another 6-year longitudinal study reported no association between stress response systems and chronic widespread pain (CWP) improvement [ 13 ]. While the use of validated CP assessments helped to control measurement errors, the paradoxical results may be due to inconsistencies in operationalizing chronic stress response dysregulation and in measuring CP outcomes. Additionally, the clinical samples limits the applicability of these findings to the general population."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 27,
+      "chunk_id": "de914446-e479-4afc-ad53-6e562262fc13",
+      "cited_text": "Several population-based studies have consistently demonstrated a positive association between AL and CP in cross-sectional analyses. For example, higher levels of AL are correlated with an increased likelihood of reporting CP, especially widespread bodily pain, among adults in the U.S [ 14 ]. However, this study only computed AL based on metabolic, inflammatory, and cardiovascular biomarkers, disregarding primary mediators such as biomarkers in the HPA axis and in sympathetic nervous system [ 7 ]. Among a sample of adults over the age of 50 in England, severe CP has been associated with a high level of AL, which encompassed HPA axis biomarkers, after adjusting for sociodemographic factors, health behaviors, and chronic conditions [ 15 ]. However, the measurement of CP duration was vague, using the term 'often' without specific time frames. Furthermore, the cross-sectional nature limits the ability to establish causal direction between AL and CP or to account for baseline confounders that might influence CP. Additionally, the AL index in previous research primarily relied on a summative score. This computation lacks the ability to discern AL differences within each biological system or across systems [ 16 ]."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 28,
+      "chunk_id": "80849165-f71a-4412-a488-daf143059f13",
+      "cited_text": "Open in a new tab Findings in bold are statistically significant at p < 0.05 based on binary/multinomial logistic regression results Discussion The present study identified three phenotypes of AL through LCA, encompassing low levels of biological dysregulation, AL driven by parasympathetic dysregulation, and AL driven by metabolic dysregulation. Also, consistent with previous research [ 14 , 15 , 39 , 40 ], we found that AL driven by metabolic dysregulation is associated with more severe CP interference and a greater number of CP sites. For instance, a cross-sectional study based on a sample of population aged over 50 in the UK revealed that, after controlling for sociodemographic factors and comorbid conditions, high-risk biomarker, defined by the upper quartile and including HDL, HBA1c, and WHR, are related to increased severity of CP [ 15 ]. Similarly, in American adults, higher BMI and triglyceride levels are associated with a higher prevalence of widespread bodily pain [ 14 ]."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 29,
+      "chunk_id": "b5bbb9ea-9299-4d18-80a5-7a9c9a5cb319",
+      "cited_text": "While the underlying mechanism remains undetermined, several potential explanations could account for the prospective positive association between the metabolic dysregulation phenotype of allostatic load and both high-interference pain as well as an increased number of pain sites. The AL model proposes, when undergoing repeated stress adaptation, the prolonged secretion of stress hormones and inflammatory cytokines can disrupt the normal regulation of downstream physiological systems, such as the metabolic system [ 7 ]. Dyslipidemia and high BMI may be associated with upregulation of cytokines, leading to low-grade inflammation, a condition frequently observed in patients with fibromyalgia [ 42 ]. Additionally, a high waist-to-hip ratio may be related to structural changes in intervertebral discs and being consistently subjected to high biomechanical loads [ 43 ]. This highlights the significant role that metabolic dysregulation related to adiposity may play in low back pain. Meanwhile, elevated blood glucose is associated with peripheral neuropathy or synergistically interacts with high BMI and the sequential inflammation, thereby potentially increasing the likelihood of experiencing daily pain [ 44 ]. Also, metabolic dysregulation could potentially reduce the pain activation threshold via its interplay with inflammatory mechanisms. This interaction may intensify pain response by increasing synaptic strength and reducing inhibition, allowing even low-threshold stimuli to activate pain pathways [ 45 , 46 ]."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 30,
+      "chunk_id": "563c31d5-eae6-4e53-8b16-e1c42b03c961",
+      "cited_text": "Nevertheless, we did not find any prospective associations between AL driven by the parasympathetic nervous system and CP. Low parasympathetic nervous system activity may represent low capacity to respond to chronic stress. A meta-analysis, which thoughtfully sieved through 26 moderate-high-quality studies from a pool of 17,350 publications, uncovered that biomarkers relating to the parasympathetic nervous system (LFHRV, HFHRV, RMSSD, R-R interval, and SDRR) exhibited an association with CP [ 47 ]. However, the association appears to be predominantly influenced fibromyalgia and its significance may vary across CP conditions [ 5 ]. CP may also maladapt parasympathetic nervous system directly. Therefore, future research is encouraged to focus on exploring the potential links between the parasympathetic nervous system and different subtypes of CP to clarify these relationships."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 31,
+      "chunk_id": "3a950b82-0b64-4ae9-a9f1-501b907cbfcf",
+      "cited_text": "Furthermore, this study's strengths include its prospective design, community-dwelling sample, adjustments for early confounders, and the substantial avoidance of trivial and recent pain in measurement by adhering to the definition of CP in terms of pain duration. Thus far, this research may be the first community-dwelling study to examine the prospective association between AL and CP. However, this study also has limitations. Firstly, the measurement of pain is self-reported. Even when controlling for potential reporting biases from relevant sociodemographic factors, unobserved factors can still introduce biases in pain assessment. Furthermore, the variability in CP measures across various surveys partly limits the comparability of findings. For instance, the MIDUS survey assesses pain interference, which differs from the pain severity measurements used in other studies. While pain interference is associated with pain severity, the association is affected by patients' beliefs about pain, their tendency towards catastrophizing, and their pain coping strategies. These factors can alter the relationship between pain interference and pain severity [ 41 ]. Therefore, there is a need for further prospective research to explore the link between AL and CP severity in more depth."
+    },
+    {
+      "source_id": "86924dd7-3f4d-4790-ba37-06008c048c8c",
+      "citation_number": 32,
+      "chunk_id": "899aab4e-3f2d-451c-b855-574d85c1cc01",
+      "cited_text": "Additionally, the available data on AL was only collected in MIDUS 2 during our research, however, the upcoming biomarker data present opportunities for future research on the association between AL trajectories and the development of CP. Also, the sample composition is predominantly white people, and future studies focusing on ethnic minorities are encouraged. Moreover, our findings from the U.S. data may not generalize to other countries due to differences in health care systems, lifestyle choices, and the impact of sociocultural variables on the reporting and perception of pain. Lastly, this study only examined the prospective association in one direction and future research on the reverse association may be beneficial elucidate the causal direction."
+    }
+  ]
+}

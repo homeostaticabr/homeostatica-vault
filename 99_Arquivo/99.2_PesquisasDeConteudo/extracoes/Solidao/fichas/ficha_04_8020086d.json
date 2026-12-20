@@ -1,0 +1,387 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Wang L, Pan H, Cai Z, Li X, Luo L [1, 2].\n- **Exact Full Title:** Association of social isolation, loneliness and risk of cardiovascular diseases: Meta-analysis of cohort studies [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *BMC Public Health*, 2025 Sep 24;25([Not reported in source]):3082 [1]. DOI: 10.1186/s12889-025-24300-z [1]; PMCID: PMC12462301 [3]; PMID: 40993644 [3]; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC12462301/ [4].\n- **Study Design:** Systematic review and meta-analysis of human population-based cohort studies (registered in PROSPERO: CRD42024517774; conducted according to PRISMA 2020 guidelines) [3, 5-7].\n- **Population / Sample:** Six cohort studies published between 1996 and 2022, comprising a pooled total of 5,253,128 human participants free from cardiovascular or other diseases at baseline, with individual study sample sizes ranging from 32,624 to 3,700,915 and follow-up durations from 4 to 11.3 years [7-15]. Cohorts spanned North America (USA, Canada), Europe (Finland, UK), and Asia (China, Japan), with participant age ranges across studies spanning 40 to 99 years (42–77 in Kawachi et al., 40–69 in Li et al., Hakulinen et al., and Ikeda et al., 65–99 in Golaszewski et al., and 63–68 in Smith et al.) [10-14]. Aggregate sex distribution across the pooled sample is not reported, though included cohorts encompassed male-only (USA), older female-only (US/Canada), and mixed-sex populations [5, 10, 12, 13, 16-18].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Tools, & Analytical Protocol:**\n  - **Exposures:** Social isolation (assessed via the Berkman-Syme social networks index, existing social support scales, or UK Biobank scales) and loneliness (assessed via the 3-item UCLA Loneliness Scale, Revised UCLA Loneliness Scale, or self-report) [9-14]. Three studies examined social isolation alone, one focused on loneliness alone, and two examined both exposures [9].\n  - **Outcomes:** Incident cardiovascular diseases (CVD)—including overall CVD, coronary heart disease (CHD), stroke, and acute myocardial infarction (AMI)—diagnosed via International Classification of Diseases (ICD-9 or ICD-10) codes [9-14].\n  - **Quality & Statistical Methods:** Study quality was evaluated using the Newcastle-Ottawa Quality Assessment Scale (NOS), with all six studies rated as high quality (scores ≥ 7: two scored 9, two scored 8, and two scored 7) [8, 14, 19, 20]. Random-effects meta-analyses were conducted in Stata v18 to pool hazard ratios (HRs) with 95% confidence intervals (CIs), alongside chi-square and \\\\(I^2\\\\) heterogeneity tests, leave-one-out sensitivity analyses, subgroup analyses (exposure type, follow-up duration, CVD subtype, geographic area), funnel plots, and Egger's regression test [3, 20-23].\n- **Exact Direction of Significant vs. Non-Significant Effects:**\n  - **Overall Pooled Effect:** A history of social isolation or loneliness was significantly associated with an elevated risk of incident CVD (HR = 1.17, 95% CI 1.10–1.25, \\\\(I^2\\\\) = 85.1%, \\\\(P < 0.001\\\\)) [8, 20]. Leave-one-out sensitivity analysis confirmed that no individual study reversed the pooled effect size [20].\n  - **Subgroup by Exposure Type:** Both exposures showed statistically significant positive associations with CVD risk, with social isolation conferring a higher risk (HR = 1.39, 95% CI 1.15–1.68, \\\\(I^2\\\\) = 90.2%, \\\\(P = 0.001\\\\)) than loneliness (HR = 1.09, 95% CI 1.06–1.12, \\\\(P < 0.001\\\\)) [8, 22, 24].\n  - **Subgroup by Follow-Up Duration:** Significant positive associations were observed across all follow-up strata, with the highest risk in the 4–7 year interval (HR = 1.87, 95% CI 1.67–2.10, \\\\(I^2\\\\) = 0%, \\\\(P < 0.001\\\\)) compared to 7–9 years (HR = 1.06, 95% CI 1.04–1.09, \\\\(P < 0.001\\\\)) and 10–11 years (HR = 1.12, 95% CI 1.09–1.15, \\\\(P < 0.001\\\\)) [8, 22, 24].\n  - **Subgroup by CVD Subtype:** Significant risk elevations were found for overall CVD (HR = 1.08, 95% CI 1.04–1.13, \\\\(P < 0.001\\\\)) and **stroke** (HR = 1.23, 95% CI 1.07–1.43, \\\\(I^2\\\\) = 74.5%, \\\\(P = 0.004\\\\)) [8, 22, 24, 25]. **Non-significant (null) associations** were observed for **AMI** (HR = 1.06, 95% CI 0.97–1.16, \\\\(P = 0.207\\\\)) and **CHD** (HR = 1.44, 95% CI 0.87–1.43, \\\\(P = 0.153\\\\); reported as printed in Table 3) [24, 25].\n  - **Subgroup by Geographic Area:** Significant positive associations appeared across all regions, with Asian populations exhibiting a higher risk (HR = 1.46, 95% CI 1.12–1.91, \\\\(I^2\\\\) = 0%, \\\\(P = 0.005\\\\)) than European (HR = 1.19, 95% CI 1.09–1.30, \\\\(P < 0.001\\\\)) and North American populations (HR = 1.07, 95% CI 1.01–1.13, \\\\(P = 0.016\\\\)) [8, 22, 24].\n  - **Publication Bias:** Funnel plot inspection and Egger's regression test (\\\\(P = 0.058 > 0.05\\\\)) indicated no significant publication bias [23].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Construct Distinctions & Societal Trends:** Social isolation is framed as an objective lack of social contact or network integration, whereas loneliness is the subjective distress from perceived isolation (National Academies of Sciences, Engineering, and Medicine, 2020) [5, 17]. Increasing reliance on digital communication and declining face-to-face interactions are cited as drivers making loneliness an escalating global issue (Yanguas et al., 2018) [5, 17].\n- **Mortality, Mental Health, & Prior CVD Reviews:** Social isolation and loneliness are linked to elevated all-cause and CVD mortality (Holt-Lunstad et al., 2015; Wang et al., 2023) as well as depression, stress, cognitive decline, dementia, anxiety, and posttraumatic stress (Steptoe et al., 2013; Gabarrell-Pascuet et al., 2023; Wang et al., 2023) [5, 17, 18, 25-27]. Regarding CVD incidence, prior syntheses reported increased CHD and stroke risk (Valtorta et al., 2016), higher CVD risk in elderly US women (Golaszewski et al., 2022), no association in Australia/New Zealand cohorts (Freak-Poli et al., 2022), and impacts on CVD risk factors (Albasheer et al., 2024) [5, 17, 18, 28, 29].\n- **Behavioral, Neurobiological, & Systemic Mechanisms:**\n  - *Behavioral pathways:* Social isolation is linked to smoking, alcohol consumption, physical inactivity, irregular diet, insufficient sleep, and lack of social support or delayed healthcare access (Hemingway & Marmot, 1999; Wang et al. Discussion) [17, 26, 30].\n  - *Cardiovascular, inflammatory, & oxidative pathways:* Chronic loneliness is associated with elevated blood pressure and inflammatory markers (Yang et al., 2016) [5, 17], shared pathways with objective isolation (Cené et al., 2022) [5, 17], stress-induced cardiovascular burden (Steptoe & Kivimäki, 2012) [5, 17], and oxidative stress as a key molecular bridge between chronic psychosocial stress and CVD (Li & Xia, 2020) [27, 30].\n  - *Multi-organ vs. brain-heart axis:* Social isolation is described from a systems biology perspective as amplifying CVD risk via gut microbiome dysbiosis and endotoxin (LPS) translocation exacerbating systemic inflammation, alongside long-term isolation-induced muscle atrophy disrupting myocardial energy metabolism through abnormal myokine secretion (Dong et al., 2024) [27, 30]. In contrast, loneliness acts primarily via the \"brain-heart axis,\" where abnormal functional connectivity between the prefrontal cortex and limbic system may indirectly damage the cardiovascular system by increasing psychological stress load (Cacioppo et al., 2002) [27, 30].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** Loneliness is defined as the subjective distress caused by perceived isolation [5] and an emotional experience of feeling a lack of or dissatisfaction with social relationships, even when surrounded by others [7]. It is explicitly distinguished from social isolation, which refers to an objective lack of social connections, contact, or integration within family, friends, or social support networks [5, 7].\n- **7. Compensatory Behavioral Patterns:** The source notes that social isolation (rather than loneliness specifically) is associated with unhealthy behavioral changes—including smoking, alcohol consumption, physical inactivity, irregular diet, and insufficient sleep—as well as inadequate social support and reduced access to healthcare resources, leading to delayed intervention for health issues [26, 30].\n- **10. Main Triggers:** At the societal level, the increasing shift of social interaction toward digital communication accompanied by a decrease in face-to-face interactions is cited as a driver of rising loneliness globally [5].\n- **11. Possible Systemic Origins:** Regional cultural differences, variations in social support systems, lifestyle factors, and differences in social well-being are discussed as potential contributors to the stronger association between social isolation/loneliness and CVD risk observed in Asian populations compared to North American and European populations [25, 28]. Individual included cohorts also adjusted for socioeconomic and demographic factors such as the Townsend Deprivation index, educational level, household income, and occupation [11, 12, 14].\n- **12. Neurobiology (Circuits & Brain Regions):** Loneliness is described as operating primarily through the \"brain-heart axis,\" characterized by abnormal functional connectivity between the **prefrontal cortex** and the **limbic system**, which may indirectly impair the cardiovascular system by elevating psychological stress load [30].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** The source cites **oxidative stress** as a key molecular mechanism linking chronic psychosocial stress to CVD [30], alongside elevated **inflammatory markers** in chronic loneliness [5], **endotoxin (LPS) translocation** from gut microbiome dysbiosis exacerbating systemic inflammation [30], and **abnormal myokine secretion** secondary to isolation-induced muscle atrophy [30]. Classical neurotransmitters, cortisol, and neuropeptides are not detailed in this source.\n- **14. Systemic Physiological Responses:**\n  - *Cardiovascular:* Elevated blood pressure [5], increased cardiovascular burden [30], disrupted myocardial energy metabolism (via abnormal myokines from muscle atrophy in long-term isolation) [30], and heightened risk of incident CVD and stroke [8, 22, 24].\n  - *Immune / Inflammatory:* Elevated inflammatory markers [5] and systemic inflammation driven by gut dysbiosis and LPS translocation [30].\n  - *Musculoskeletal & Gastrointestinal:* Long-term isolation-induced muscle atrophy and gut microbiome dysbiosis [30].\n  - *Sleep:* Insufficient sleep noted among behavioral changes linked to social isolation [30].\n- **19. Protective & Regulation Strategies:** The authors emphasize prioritizing routine screening for social isolation and loneliness in clinical practice and nursing, implementing interventions to enhance social connectedness, and incorporating social isolation and loneliness management into CVD prevention and treatment guidelines [5, 25, 31]. Additionally, reducing oxidative stress is noted in the cited literature as a potential therapeutic strategy to mitigate the harmful health effects of chronic social stress [30].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:**\n  - *Primary Meta-Analytic Associations:* Social isolation or loneliness is associated with a 1.17-fold increased risk of incident CVD and a 1.23-fold increased risk of stroke, with non-significant associations for AMI and CHD [8, 23-25].\n  - *Secondary Literature Associations & Biomarkers:* Literature cited links social isolation and loneliness to all-cause and CVD mortality, depression, stress, cognitive decline, dementia, anxiety, and posttraumatic stress [5, 18, 25, 26]. Biomarkers referenced include blood pressure, inflammatory markers, oxidative stress, endotoxin (LPS), and myokines [5, 30].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Lack of standardized diagnostic criteria:** The absence of uniform diagnostic criteria for social isolation and loneliness across studies may have influenced the pooled meta-analysis results [15].\n2. **Inconsistent exposure measurement tools:** Wide variation in measurement instruments and difficulty categorizing them prevented subgroup analysis by measurement tool, limiting the ability to explore sources of heterogeneity [15].\n3. **High statistical heterogeneity:** Substantial heterogeneity was observed across studies (e.g., \\\\(I^2 = 85.1\\%\\\\) for overall CVD), which affects the reliability of the pooled estimates despite robust sensitivity analyses [8, 15].\n4. **Potential for missed studies:** Despite a comprehensive literature search and exclusion of conference abstracts to reduce methodological bias, the possibility of missed eligible studies remains [15].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 2, 3, 4, 5, 6, 8, 9, 15, 16, 17, 18, 20` [5, 7, 8, 24, 30, 32].",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Loneliness\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "c415a912-5e4c-4a92-b7bf-212264a969cd",
+  "sources_used": [
+    "8020086d-8dde-48aa-b4e6-d8b953526dca"
+  ],
+  "citations": {
+    "1": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "2": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "3": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "4": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "5": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "6": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "7": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "8": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "9": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "10": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "11": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "12": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "13": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "14": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "15": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "16": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "17": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "18": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "19": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "20": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "21": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "22": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "23": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "24": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "25": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "26": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "27": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "28": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "29": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "30": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "31": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+    "32": "8020086d-8dde-48aa-b4e6-d8b953526dca"
+  },
+  "references": [
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 1,
+      "chunk_id": "d9ddea90-2950-4ba7-ac94-a0840f70d5b4",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice BMC Public Health . 2025 Sep 24;25:3082. doi: 10.1186/s12889-025-24300-z Search in PMC Search in PubMed View in NLM Catalog Add to search Association of social isolation, loneliness and risk of cardiovascular diseases: Meta-analysis of cohort studies Liaoyao Wang Liaoyao Wang 1 Chinese Medicine Department, Hangzhou Wuyunshan Hospital (Hangzhou Institute for Health Promotion), Hangzhou, 310008 China Find articles by Liaoyao Wang 1 , Hejing Pan"
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 2,
+      "chunk_id": "9d34389e-d14e-4a57-8355-2a7331098425",
+      "cited_text": "Hejing Pan 2 School of Basic Medical Sciences, Zhejiang Chinese Medical University, Hangzhou, 310053 China Find articles by Hejing Pan 2 , Ziling Cai Ziling Cai 2 School of Basic Medical Sciences, Zhejiang Chinese Medical University, Hangzhou, 310053 China Find articles by Ziling Cai 2 , Xuanlin Li Xuanlin Li 2 School of Basic Medical Sciences, Zhejiang Chinese Medical University, Hangzhou, 310053 China Find articles by Xuanlin Li 2 , Le Luo Le Luo 1 Chinese Medicine Department, Hangzhou Wuyunshan Hospital (Hangzhou Institute for Health Promotion), Hangzhou, 310008 China"
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 3,
+      "chunk_id": "0ba5f038-f520-490a-a2dd-4dbaa86a02fe",
+      "cited_text": "PMC Copyright notice PMCID: PMC12462301 PMID: 40993644 Abstract Background The association between social isolation, loneliness and risk of cardiovascular diseases (CVD) is not fully understood. This meta-analysis aims to explore social isolation and loneliness whether increases the risk of CVD. Methods Data sources was PubMed and Embase from inception to 10 February 2025. The risk of bias was assessed using the Newcastle-Ottawa Quality Assessment Scale (NOS). Hazard ratios (HR) with 95% confidence intervals (CI) were pooled using a random-effect model, and publication bias was assessed with funnel plots and Egger's test."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 4,
+      "chunk_id": "af469818-7f0e-4bf1-a913-12212fc3623b",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC12462301/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 5,
+      "chunk_id": "0d361033-a841-4828-9747-12168c67644b",
+      "cited_text": "Social isolation refers to a lack of social contact or integration within a social network, while loneliness is the subjective distress caused by perceived isolation [ 6 ]. As social interaction increasingly shifts to digital communication, with a decrease in face-to-face interactions, loneliness has become an escalating global issue [ 7 ]. Social isolation has been linked to adverse health outcomes such as depression, stress, and cognitive decline [ 8 ]. Chronic loneliness may lead to cardiovascular risk factors, including elevated blood pressure and inflammatory markers [ 9 ]. Although social isolation and loneliness are distinct, they share common pathways in their negative impact on health and may contribute to the development of cardiovascular diseases [ 10 ]. Existing studies have confirmed an association between social isolation or loneliness and cardiovascular diseases, but current evidence primarily focuses on mortality risk, with limited research on incidence risk [ 11 , 12 ]. A meta-analysis has shown that social isolation and loneliness increase the risk of coronary heart disease and stroke [ 13 ], but the association with other types of cardiovascular diseases has not been reported. An 8-year cohort study found that elderly women with social isolation and loneliness had a higher risk of CVD. However, the limitations of the study sample also restricted the generalizability of the findings [ 14 ]. A 2022 systematic review based on populations in Australia and New Zealand reported no association between social isolation, loneliness, and the incidence of CVD [ 15 ]. Currently, there is no unified conclusion regarding the relationship between the two. This study will conduct a systematic review of existing population-based cohort studies to assess the impact of loneliness and social isolation on cardiovascular diseases. Through this meta-analysis, we aim to contribute to the evidence base regarding loneliness and social isolation as public health issues and advocate for including social isolation and loneliness management in cardiovascular disease prevention and intervention strategies."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 6,
+      "chunk_id": "4fef0858-6516-4ad9-8363-18e23290d93c",
+      "cited_text": "Methods This meta-analysis registered with PROSPERO (CRD42024517774), adheres to the Preferred Reporting Items for Systematic Review and Meta-Analysis (PRISMA 2020) [ 16 ] statement. Data sources PubMed and EMBASE were searched without any restrictions from inception to 10 February 2025. The subject terms (Emtree in Embase, MeSH in PubMed) and corresponding keywords were used. Search terms included those related to social isolation, loneliness, and cardiovascular diseases and its variants. The reference lists of retrieved studies and previous meta-analyses were also checked to identify other studies that might be eligible for inclusion. The full search strategy for these databases is provided in Supplementary Tables 1–2."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 7,
+      "chunk_id": "b5acbd4c-7bfc-4e65-aa0a-e97e100313fe",
+      "cited_text": "Studies were included if they meet following criteria: (a) Outcomes: patients with CVD; (b) Exposure: patients experiencing social isolation (Social isolation refers to the condition where an individual lacks social connections or interactions with others, often characterized by a lack of family, friends, or social support networks) or loneliness (Loneliness is an emotional experience of feeling a lack of or dissatisfaction with social relationships, even when surrounded by others); (c) Comparator: healthy people or non-social isolation/non-loneliness sufferers; (d) Effect size: hazard ratios (HRs) and relative risks (RRs); and (e) Study type: cohort study."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 8,
+      "chunk_id": "76e47627-d68b-4000-ae38-250c942e6c20",
+      "cited_text": "Results This meta-analysis included six cohort studies with a total of 5,253,128 participants, spanning a follow-up period of 4 to 11.3 years from publications between 1996 and 2022. All studies were of high quality (NOS score ≥ 7). The pooled analysis revealed a heightened risk of CVD among individuals experiencing social isolation or loneliness (HR = 1.17, 95% CI 1.10–1.25, I 2 = 85.1%, P < 0.001). Subgroup analysis indicated that patients with a history of social isolation had a slightly higher risk of CVD compared to those with loneliness [HR = 1.39, 95% CI 1.15–1.68, I 2 = 90.2%, P = 0.001]. Additionally, the risk of CVD was slightly elevated during the 4–7 year follow-up compared to 7–9 years and 10–11 years [HR = 1.87, 95% CI 1.67–2.10, I 2 = 0%, P < 0.001]. Those with a history of social isolation or loneliness had the highest risk of stroke [HR = 1.23, 95% CI 1.07–1.43, I 2 = 74.5%, P = 0.004]. Furthermore, Asian populations exhibited a slightly higher risk of CVD compared to North American and European populations [HR = 1.46, 95% CI 1.12–1.91, I 2 = 0%, P = 0.005]."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 9,
+      "chunk_id": "7b724f6d-aec8-4bf6-bd99-6b2c5c4b307d",
+      "cited_text": "Results Study selection Initially, 174 duplicate citations were removed. Following title and abstract screening, 27 full-text articles were evaluated, resulting in 6 eligible studies. The flow diagram in Fig. 1 outlines the literature screening process. Fig. 1. Open in a new tab PRISMA flow diagram of studies included in the cohort Study characteristics Table 1 summarizes the characteristics of the 6 included cohort studies [ 11 , 14 , 18 – 21 ], all published between 1996 and 2022. The sample sizes ranged from 32,624 to 3,700,915, with follow-up periods ranging from 4 to 11.3 years. CVD were primarily diagnosed according to the “International Classification of Diseases (ICD)” standard, while social isolation and loneliness were typically assessed using the Berkman-Syme social networks index and the 3-item University of California, Los Angeles (UCLA) Loneliness Scale, respectively. Three studies [ 11 , 18 , 20 ] examined the association between social isolation and cardiovascular event risk, one study [ 19 ] focused on loneliness, and two studies [ 14 , 21 ] explored both social isolation and loneliness in relation to CVD. Adjusted confounders varied slightly across studies, with age, sex, ethnicity, body mass index (BMI), smoking, alcohol consumption, and physical activity being the most commonly adjusted confounders."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 10,
+      "chunk_id": "31438b85-5ddc-4c85-bb1a-dcdc76af88d3",
+      "cited_text": "Table 1. Characteristics of studies included in the meta-analysis References Country Sample size No. of outcomes Follow-up years Diagnostic of exposure Diagnostic of outcomes Age Confounders adjusted Kawachi, et al. (1996) [ 20 ] American Total: 32,624 Social isolation: 15,823 Non-social isolation: 16,801 1087 4 years Berkman-Syme social networks index ICD-9 codes 42–77 Age, cigarette smoking, alcohol intake, body mass index, history of hypertension, diabetes mellitus, hyper cholesterolaemia, angina pectoris, family history of myocardial infarction before age 60, and physical activity."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 11,
+      "chunk_id": "c690f67c-52ef-483d-97c1-2d9bd9bfbe08",
+      "cited_text": "Li, et al. (2022) [ 19 ] China Total: 3,700,915 Loneliness: 620,816 non-loneliness: 3,080,099 4283 11.3 years Self-reported ICD-10 codes 40–69 Age, sex, ethnic, Townsend Deprivation index, educational level, body mass index, average total annual household income, physical activity, smoking, alcohol consumption, healthy diet score, total cholesterol, high-density li proprotein cholesterol, hypertension, diabetes, family history of heart diseases or stroke. Golaszewski, et al. (2022) [ 14 ] Canada Total: 57,825 Social isolation: 25,130"
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 12,
+      "chunk_id": "52cf02ec-3d2a-45ee-8ed0-7146aa64e6ac",
+      "cited_text": "Non-social isolation: 32,695 Loneliness: 20,062 non-loneliness: 37,763 1599 9 years The 3-item UCLA Loneliness Scale ICD-10 codes 65–99 Age, race and ethnicity, educational level, history of depression, health behaviors (smoking, alcohol consumption, and physical activity); and variables (history of diabetes, hypertension medication use, hyperlipidemia medication use, general health, and physical functioning). Hakulinen, et al. (2018) [ 21 ] Finland Total:479,054 Social isolation: 42,595 Non-social isolation: 427,709"
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 13,
+      "chunk_id": "589f4888-9fab-4f98-8e99-5cf1a7b29e13",
+      "cited_text": "Loneliness: 28,513 non-loneliness: 428,722 AMI:5731 Stroke:3471 7.1 years Scales that were used in a previous UK Biobank study/Revised UCLA Loneliness Scale ICD-10 codes 40–69 Age, sex and ethnicity Smith, et al. (2021) [ 11 ] UK Total:938,558 Social isolation: 559,527 Non-social isolation:379,031 CHD:42,402 Stroke:19,999 7 years Berkman-Syme social network index ICD-10 codes 63–68 Age, sex, region of recruitment, deprivation, smoking, alcohol intake, physical activity, body-mass index, and self-rated health Ikeda, et al. (2008) [ 18 ]"
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 14,
+      "chunk_id": "c390316f-965f-4b7a-91b7-9918d73eac04",
+      "cited_text": "Japan Total:44,152 Social isolation: 4249 Non-social isolation: 39,903 CHD:301 Stroke:1057 10.7 years Existing social support scales ICD-10 codes 40–69 Age, smoking status, ethanol intake, body mass index, leisure time sports activity, perceived stress and occupation. Open in a new tab Abbreviations: UK United Kingdom, CVD Cardiovascular disease, CHD Coronary heart disease, AMI Acute myocardial infarction Quality assessment All six cohort studies assessed quality using the NOS scale, with scores ≥ 7. Specifically, two studies [ 18 , 19 ] scored 9 points, two studies [ 11 , 14 ] scored 8 points, and two studies [ 20 , 21 ] scored 7 points, indicating high-quality studies for inclusion in this meta-analysis. Detail of quality assessment is provided in Table 2 ."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 15,
+      "chunk_id": "e66b0ae1-b6b3-47fc-a08f-a42f94079265",
+      "cited_text": "Strengths and limitations Our meta-analysis presents several strengths. It explores, for the first time, the association between social isolation or loneliness and CVD risk, utilizing a baseline of patients free from cardiovascular or other diseases to minimize confounding factors. Additionally, it was registered in PROSPERO and adhered to the updated PRISMA checklist, enhancing process transparency and result reliability. Additionally, the data we included were derived from cohort studies, which helps avoid the recall bias commonly found in retrospective studies, thanks to their clear documentation of the 'exposure-outcome' timeline. This assists in eliminating the interference of reverse causality and enhances our understanding of the relationship between cardiovascular diseases, loneliness, and social isolation. Cohort studies at baseline allow for the systematic evaluation of confounding factors and adjustments through multivariable models, which strengthens the robustness of the results, thereby providing more solid evidence for the prevention of cardiovascular diseases. However, potential limitations exist. The lack of standardized diagnostic criteria for social isolation and loneliness may have influenced the meta-analysis results. Due to the wide variety of inconsistent exposure measurement tools and the difficulty in categorizing them, subgroup analysis could not be performed, which limited the exploration of the sources of heterogeneity. Furthermore, statistical heterogeneity was observed, although sensitivity analyses yielded robust findings, impacting result reliability. Despite conducting a thorough literature search and excluding conference abstracts to mitigate biased methodological assessments, the possibility of missed studies remains a challenge."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 16,
+      "chunk_id": "30363fa0-7787-48b7-907c-4e1a93a3e245",
+      "cited_text": "The exclusion criteria were as follows: (a) conference abstracts, letters to editors or reviews; (b) duplicate publication; and (c) incomplete data or no interested outcome. Data extraction For each eligible study, two reviewers (Liaoyao Wang and Hejing Pan) independently extracted relevant data using Microsoft Excel software. Disagreements were resolved through discussion or adjudication by a third reviewer (Xuanlin Li). Data extracted included study characteristics (author, publication year, country), participant demographics (sample size, outcomes, age), follow-up duration, diagnostic criteria, adjusted confounders, and effect sizes of associations between social isolation, loneliness, and cardiovascular event risk."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 17,
+      "chunk_id": "19837420-5eb2-4862-86d3-6333992477ff",
+      "cited_text": "The authors declare no competing interests. Conflict of interest The authors declare no conflicts of interest. Footnotes Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations. References Mensah GA, Fuster V, Murray C, Roth GA. Global burden of cardiovascular diseases and risks, 1990–2022. J Am Coll Cardiol. 2023;82:2350–473. 10.1016/j.jacc.2023.11.007. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] World Health Organization (WHO). Fact sheets: Cardiovascular diseases (CVDs). 2020. www. who.int/en/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds [accessed 1/3 2025] Wang Z, Ma L, Liu M, Fan J, Hu S. Summary of the 2022 Report on cardiovascular health and diseases in China. Chin Med J (Engl). 2023;136:2899–908. 10.1097/CM9.0000000000002927. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hemingway H, Marmot M. Evidence based cardiology: psychosocial factors in the aetiology and prognosis of coronary heart disease. Systematic review of prospective cohort studies. BMJ. 1999;318:1460–67. 10.1136/bmj.318.7196.1460. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Holt-Lunstad J, Smith TB, Baker M, Harris T, Stephenson D. Loneliness and social isolation as risk factors for mortality: a meta-analytic review. Perspect Psychol Sci. 2015;10:227–37. 10.1177/1745691614568352. [ DOI ] [ PubMed ] [ Google Scholar ] National Academies of, Sciences EAM, Behavioral DO, Education ASSA, Division HAM, on, Behavioral B et al. CASS,. Social Isolation and Loneliness in Older Adults: Opportunities for the Health Care System. Washington (DC): National Academies Press (US); 2020. [ PubMed ] Yanguas J, Pinazo-Henandis S, Tarazona-Santabalbina FJ. The complexity of loneliness. Acta Biomed. 2018;89:302–14. 10.23750/abm.v89i2.7404. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Steptoe A, Shankar A, Demakakos P, Wardle J. Social isolation, loneliness, and all-cause mortality in older men and women. Proc Natl Acad Sci U S A. 2013;110:5797–801. 10.1073/pnas.1219686110. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Yang YC, Boen C, Gerken K, Li T, Schorpp K, Harris KM. Social relationships and physiological determinants of longevity across the human life span. Proc Natl Acad Sci U S A. 2016;113:578–83. 10.1073/pnas.1511085112. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Cené CW, Beckie TM, Sims M, Suglia SF, Aggarwal B, Moise N, et al. Effects of objective and perceived social isolation on cardiovascular and brain health: A scientific statement from the American heart association. J Am Heart Assoc. 2022;11:e026493. 10.1161/JAHA.122.026493. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Smith RW, Barnes I, Green J, Reeves GK, Beral V, Floud S. Social isolation and risk of heart disease and stroke: analysis of two large UK prospective studies. Lancet Public Health. 2021;6:e232–39. 10.1016/S2468-2667(20)30291-7. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Steptoe A, Kivimäki M. Stress and cardiovascular disease. Nat Rev Cardiol. 2012;9:360–70. 10.1038/nrcardio.2012.45. [ DOI ] [ PubMed ] [ Google Scholar ] Valtorta NK, Kanaan M, Gilbody S, Ronzi S, Hanratty B. Loneliness and social isolation as risk factors for coronary heart disease and stroke: systematic review and meta-analysis of longitudinal observational studies. Heart. 2016;102:1009–16. 10.1136/heartjnl-2015-308790. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Golaszewski NM, LaCroix AZ, Godino JG, Allison MA, Manson JE, King JJ, et al. Evaluation of social isolation, loneliness, and cardiovascular disease among older women in the US. JAMA Netw Open. 2022;5:e2146461. 10.1001/jamanetworkopen.2021.46461. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 18,
+      "chunk_id": "889e2df0-4641-4bab-9607-0d1ea5f0588e",
+      "cited_text": "Freak-Poli R, Phyo A, Hu J, Barker SF. Are social isolation, lack of social support or loneliness risk factors for cardiovascular disease in Australia and new zealand?? A systematic review and meta-analysis. Health Promot J Austr. 2022;33(Suppl 1):278–315. 10.1002/hpja.592. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ. 2021;372:n160. 10.1136/bmj.n160. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Stang A. Critical evaluation of the Newcastle-Ottawa scale for the assessment of the quality of nonrandomized studies in meta-analyses. Eur J Epidemiol. 2010;25:603–05. 10.1007/s10654-010-9491-z. [ DOI ] [ PubMed ] [ Google Scholar ] Ikeda A, Iso H, Kawachi I, Yamagishi K, Inoue M, Tsugane S. Social support and stroke and coronary heart disease: the JPHC study cohorts II. Stroke. 2008;39:768–75. 10.1161/STROKEAHA.107.496695. [ DOI ] [ PubMed ] [ Google Scholar ] Li H, Li S, Yang H, Zhang Y, Xu F, Cao Z, et al. Association of comprehensive mental health with incident cardiovascular disease: A prospective cohort study. J Affect Disord. 2022;298:388–95. 10.1016/j.jad.2021.11.008. [ DOI ] [ PubMed ] [ Google Scholar ] Kawachi I, Colditz GA, Ascherio A, Rimm EB, Giovannucci E, Stampfer MJ, et al. A prospective study of social networks in relation to total mortality and cardiovascular disease in men in the USA. J Epidemiol Community Health. 1996;50:245–51. 10.1136/jech.50.3.245. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hakulinen C, Pulkki-Råback L, Virtanen M, Jokela M, Kivimäki M, Elovainio M. Social isolation and loneliness as risk factors for myocardial infarction, stroke and mortality: UK biobank cohort study of 479 054 men and women. Heart. 2018;104:1536–42. 10.1136/heartjnl-2017-312663. [ DOI ] [ PubMed ] [ Google Scholar ] Albasheer O, Abdelwahab SI, Zaino MR, Altraifi A, Hakami N, El-Amin EI, et al. The impact of social isolation and loneliness on cardiovascular disease risk factors: a systematic review, meta-analysis, and bibliometric investigation. Sci Rep. 2024;14:12871. 10.1038/s41598-024-63528-4. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Nagao A, Inagaki Y, Nogami K, Yamasaki N, Iwasaki F, Liu Y, et al. Artificial intelligence-assisted ultrasound imaging in hemophilia: research, development, and evaluation of hemarthrosis and synovitis detection. Res Pract Thromb Haemost. 2024;8:102439. 10.1016/j.rpth.2024.102439. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Gabarrell-Pascuet A, García-Mieres H, Giné-Vázquez I, Moneta MV, Koyanagi A, Haro JM, et al. The association of social support and loneliness with symptoms of depression, anxiety, and posttraumatic stress during the COVID-19 pandemic: A Meta-Analysis. Int J Environ Res Public Health. 2023;20. 10.3390/ijerph20042765. [ DOI ] [ PMC free article ] [ PubMed ] Wang S, Molassiotis A, Guo C, Leung I, Leung A. Association between social integration and risk of dementia: A systematic review and meta-analysis of longitudinal studies. J Am Geriatr Soc. 2023;71:632–45. 10.1111/jgs.18094. [ DOI ] [ PubMed ] [ Google Scholar ] Roth GA, Nguyen G, Forouzanfar MH, Mokdad AH, Naghavi M, Murray CJ. Estimates of global and regional premature cardiovascular mortality in 2025. Circulation. 2015;132:1270–82. 10.1161/CIRCULATIONAHA.115.016021. [ DOI ] [ PubMed ] [ Google Scholar ] Yusuf S, Joseph P, Rangarajan S, Islam S, Mente A, Hystad P, et al. Modifiable risk factors, cardiovascular disease, and mortality in 155 722 individuals from 21 high-income, middle-income, and low-income countries (PURE): a prospective cohort study. Lancet. 2020;395:795–808. 10.1016/S0140-6736(19)32008-2. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 19,
+      "chunk_id": "5231243f-d649-4932-b9d9-12dd7498e66f",
+      "cited_text": "Study quality The Newcastle-Ottawa Quality Assessment Scale (NOS) [ 17 ] was employed to assess the quality of the included studies across three domains: selection, comparability, and outcomes. It incorporates criteria pertaining to participant selection (4 points), comparability between groups (2 points), and exposure factor measurement (3 points). Cohort study scores ranged from 0 to 9 stars, with higher scores indicating superior quality. Studies with NOS stars ≥ 7, 4–6, and 0–3 were classified as high, moderate, and low quality, respectively."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 20,
+      "chunk_id": "1d9de20a-ea94-4004-8619-0f2f21f0749b",
+      "cited_text": "Table 2. Quality of cohort studies Study Year Selection Comparability Outcome Overall quality score <cited_table> Open in a new tab Social isolation, loneliness and risk of CVD Six cohort studies [ 11 , 14 , 18 – 21 ] explored the association between a history of social isolation or loneliness and the risk of CVD. The pooling analysis shows that a history of social isolation or loneliness is associated with an increased risk of CVD [HR = 1.17, 95%CI 1.10–1.25, I 2 = 85.1%, P < 0.001, Fig. 2 ]. Sensitivity analysis showed that none of the individual studies reversed the pooled-effect size, which means that the results are robust (Supplementary Fig. 1).",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "Cohort studies (",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Kawachi, et al.",
+            "1996",
+            "***",
+            "**",
+            "**",
+            "7"
+          ],
+          [
+            "Li, et al.",
+            "2022",
+            "****",
+            "**",
+            "***",
+            "9"
+          ],
+          [
+            "Golaszewski, et al.",
+            "2022",
+            "****",
+            "**",
+            "**",
+            "8"
+          ],
+          [
+            "Hakulinen, et al.",
+            "2018",
+            "***",
+            "*",
+            "***",
+            "7"
+          ],
+          [
+            "Smith, et al.",
+            "2021",
+            "***",
+            "**",
+            "***",
+            "8"
+          ],
+          [
+            "Ikeda, et al.",
+            "2008",
+            "****",
+            "**",
+            "***",
+            "9"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 21,
+      "chunk_id": "252ffb3a-ee62-42f1-b06e-c5be29d8b8e2",
+      "cited_text": "Data analysis The Stata software (version 18) was used to conduct the data analysis. We assessed heterogeneity using the chi-square test and I 2 value, and P < 0.1 or I 2 > 50% indicated that heterogeneity was very high, and thus, the random-effects model was adopted. We performed sensitivity analysis to test the robustness of the meta-analysis results and used the one-by-one elimination method to explore the sources of heterogeneity. Subgroup analysis was conducted according to the type of exposure, follow-up time, area and the type of CVD. The publication bias was tested by using funnel plots, egger's regression tests."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 22,
+      "chunk_id": "addfcb7b-b94c-41ce-9787-d7da40b439c8",
+      "cited_text": "Fig. 2. Open in a new tab Forest plot for the risk of CVD in social isolation and loneliness groups. Abbreviations: HR, Hazard ratio; CI, Confidence interval; CVD, Cardiovascular disease; CHD, Coronary heart disease; AMI, Acute myocardial infarction Subgroup analysis Subgroup analyzes were conducted based on the type of exposure, follow-up time, the type of CVD and area. In the subgroup analysis, patients with a history of social isolation had a slightly higher risk of CVD than those with a history of loneliness [HR = 1.39, 95%CI 1.15–1.68, I 2 = 90.2%, P = 0.001], and the risk of CVD was slightly higher in follow-up years 4–7 than in years 7–9 and 10–11 [HR = 1.87, 95%CI 1.67–2.10, I 2 = 0%, P < 0.001], patients with a history of social isolation/loneliness had the highest risk of Stroke [HR = 1.23, 95%CI 1.07–1.43, I 2 = 74.5%, P = 0.004], and Asian populations had a slightly higher risk of CVD than North American States and Europe [HR = 1.46, 95%CI 1.12–1.91, I 2 = 0%, P = 0.005] (Table 3 )."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 23,
+      "chunk_id": "5f18b261-9ac7-45ed-9a11-52bc82e9cdfa",
+      "cited_text": "Publication bias A visual inspection of the funnel plot showed no evidence of a significant publication bias in the outcome of social isolation/loneliness and risk of CVD (Fig. 3 ). Egger's regression test ( P = 0.058 > 0.05) likewise indicated no publication bias in our meta-analysis. Fig. 3. Open in a new tab Funnel plot for risk of CVD in social isolation and loneliness groups Discussion Principal findings The meta-analysis included 6 cohort studies with a total of 5,253,128 individuals. The result indicated that the risk of CVD in patients experiencing social isolation or loneliness was 1.17-fold higher than in patients not experiencing social isolation or loneliness."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 24,
+      "chunk_id": "90bf9710-c881-46e6-a54e-d206bd591043",
+      "cited_text": "Table 3. Results of subgroup analysis <cited_table> Open in a new tab Abbreviations: HR Hazard ratio, CI Confidence interval, CVD Cardiovascular disease, CHD Coronary heart disease, AMI Acute myocardial infarction",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Measures",
+            "Pooled hazard ratio (95% CI)",
+            "P"
+          ],
+          [
+            "Exposure",
+            "",
+            ""
+          ],
+          [
+            "Social isolation",
+            "1.39 (1.15,1.68)",
+            "0.001"
+          ],
+          [
+            "Loneliness",
+            "1.09 (1.06,1.12)",
+            "< 0.001"
+          ],
+          [
+            "Follow-up years",
+            "",
+            ""
+          ],
+          [
+            "4–7, y",
+            "1.87 (1.67,2.10)",
+            "< 0.001"
+          ],
+          [
+            "7–9, y",
+            "1.06 (1.04,1.09)",
+            "< 0.001"
+          ],
+          [
+            "10–11, y",
+            "1.12 (1.09,1.15)",
+            "< 0.001"
+          ],
+          [
+            "CVD",
+            "",
+            ""
+          ],
+          [
+            "CVD",
+            "1.08 (1.04,1.13)",
+            "< 0.001"
+          ],
+          [
+            "AMI",
+            "1.06 (0.97,1.16)",
+            "0.207"
+          ],
+          [
+            "Stroke",
+            "1.23 (1.07,1.43)",
+            "0.004"
+          ],
+          [
+            "CHD",
+            "1.44 (0.87,1.43)",
+            "0.153"
+          ],
+          [
+            "Area",
+            "",
+            ""
+          ],
+          [
+            "North America",
+            "1.07 (1.01,1.13)",
+            "0.016"
+          ],
+          [
+            "Europe",
+            "1.19 (1.09,1.30)",
+            "< 0.001"
+          ],
+          [
+            "Asia",
+            "1.46 (1.12,1.91)",
+            "0.005"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 25,
+      "chunk_id": "f2245f2c-7621-406b-8f88-dc5f2ac5d008",
+      "cited_text": "Interpretation of findings To date, extensive research has been conducted on the role of social isolation or loneliness in the risk of other diseases [ 23 – 25 ]. However, the role of social isolation or loneliness in CVD risk remains debated. Prior research [ 26 – 28 ] has primarily addressed their impact on CVD mortality and overall mortality. For instance, a meta-analysis of 90 cohort studies revealed that social isolation and loneliness elevate the risk of death and all-cause mortality among cardiovascular patients [ 29 ]. However, our meta-analysis shifts the focus to the association between social isolation or loneliness and incident cardiovascular disease. Our findings indicate a heightened risk of CVD among individuals experiencing social isolation or loneliness compared to their counterparts. Furthermore, subgroup analyses, including exposure factors, follow-up duration, CVD, and geographic regions, revealed several key insights: (1) Social isolation poses a greater risk for CVD compared to loneliness; (2) Longer follow-up durations contribute to increased heterogeneity in results; (3) While social isolation or loneliness is linked to heightened risks of CVD and stroke, it shows no association with CHD and AMI, consistent with previous research; (4) The risk elevation associated with social isolation or loneliness is more pronounced among Asians compared to North American and European populations, possibly reflecting differences in social well-being. These findings offer valuable implications for clinicians and CVD patients: prioritizing routine screening for social isolation or loneliness and interventions to enhance social connectedness is crucial. Moreover, recognizing the role of poor social health in CVD underscores the need for guidelines addressing the health risks of social isolation and loneliness, thereby aiding in CVD prevention and treatment efforts."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 26,
+      "chunk_id": "3eb7b28a-54cd-46af-a689-2b904ee56bc1",
+      "cited_text": "Background Cardiovascular diseases (CVD) are among the most common chronic conditions worldwide, including coronary heart disease (CHD), stroke, heart failure (HF), and acute myocardial infarction (AMI). They have become a major global public health issue, with rising mortality rates and disease burden [ 1 ]. According to the World Health Organization, CVDs account for approximately 18 million deaths annually, remaining the leading cause of global mortality [ 2 ]. The 2022 Report on Cardiovascular Health and Disease in China indicated that modifiable risk factors such as smoking, unhealthy eating habits, physical inactivity, increased body mass index, and psychological factors impact cardiovascular health[ 3 ]. Therefore, in order to effectively reduce the burden and mortality of CVDs in individuals and populations, it is essential to explore the relationship between cardiovascular risk factors and disease progression. Despite significant advances in medical treatment and preventive strategies, psychosocial factors play a crucial role in cardiovascular health. Unhealthy lifestyles, such as smoking, alcohol consumption, and physical inactivity, may be associated with social isolation [ 4 ]. Research has shown that individuals with social isolation or a history of loneliness face higher mortality risks compared to those with strong social networks [ 5 ], This phenomenon has sparked increased attention to the impact of social isolation and loneliness on cardiovascular health."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 27,
+      "chunk_id": "f864ef7c-2706-445f-85b6-1b72a361c051",
+      "cited_text": "Magnussen C, Ojeda FM, Leong DP, Alegre-Diaz J, Amouyel P, Aviles-Santa L, et al. Global effect of modifiable risk factors on cardiovascular disease and mortality. N Engl J Med. 2023;389:1273–85. 10.1056/NEJMoa2206916. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Wang F, Gao Y, Han Z, Yu Y, Long Z, Jiang X, et al. A systematic review and meta-analysis of 90 cohort studies of social isolation, loneliness and mortality. Nat Hum Behav. 2023;7:1307–19. 10.1038/s41562-023-01617-6. [ DOI ] [ PubMed ] [ Google Scholar ] Li H, Xia N. The role of oxidative stress in cardiovascular disease caused by social isolation and loneliness. Redox Biol. 2020;37:101585. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Dong YC, He Y, Liu Q, Hu Yang, Cao YY, Wang YJ. To investigate the effect ofintestinal floraon ischemic cardiomyopathy from theperspective of treating andpreventing disease. Adv Clin Med. 2024;14(9):684–D691. 10.12677/acm.2024.1492516. [ Google Scholar ] Cacioppo JT, Hawkley LC, Crawford LE, Ernst JM, Burleson MH, Kowalewski RB, Malarkey WB, Van Cauter E, Berntson GG. Loneliness and health: potential mechanisms. Psychosom Med. 2002;64(3):407–17. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 28,
+      "chunk_id": "30874cab-a6f2-472a-a17c-c4711b41c428",
+      "cited_text": "Comparison with previous studies Freak et al. [ 15 ] conducted a systematic review and meta-analysis examining the relationship between social isolation, lack of social support, or loneliness and the risk of CVD. Although their findings indicated no association between social health and CVD incidence, our study revealed a significant association. This discrepancy may stem from multiple factors. First, Freak et al.'s study relied on self-reported CVD diagnoses, which could introduce diagnostic bias. In contrast, our study employed a more standardized approach by using ICD-10 codes to identify CVD, thereby reducing diagnostic bias and the impact of confounding factors. Additionally, Freak et al. did not conduct a detailed analysis of follow-up duration, whereas our study shows that follow-up time significantly influences the heterogeneity of the results. In our meta-analysis, longer follow-up durations revealed a stronger association between social isolation and loneliness with CVD risk, suggesting that differences in follow-up years may be an important factor contributing to the inconsistency in results. Second, Freak et al.'s study included a limited number of cohort studies and lacked comprehensive CVD outcome data, which restricted the generalizability of their conclusions. Our study focused on a broader set of cohort studies and included various CVD outcomes such as heart disease and stroke, enabling a more comprehensive evaluation of the relationship between social isolation and CVD. Furthermore, the geographic scope of Freak et al.'s study was relatively narrow, primarily focusing on populations in Australia and New Zealand, which may not capture the diverse cultural and lifestyle factors affecting cardiovascular health in other regions. In contrast, our study encompassed populations from North America, Europe, and Asia, which not only enhanced the generalizability of the results but also allowed for subgroup analyses that further revealed the impact of regional cultural differences on CVD risk. For instance, Asian populations exhibited a higher risk in the relationship between social isolation and CVD, likely influenced by regional culture, social support systems, and lifestyle factors."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 29,
+      "chunk_id": "43a7190f-36ce-4549-9f80-a761ed11eab1",
+      "cited_text": "Additionally, Albasheer et al. [ 22 ] published research focusing on the impact of social isolation and loneliness on cardiovascular disease risk factors. Although our study overlaps with some of their findings, we included a broader range of observational studies, covering cohort studies with various designs. This helped reduce heterogeneity and methodological bias, making our results more robust. In contrast, although Albasheer et al.'s study included data from multiple countries, the geographic distribution was not clearly specified, which may limit the generalizability of their findings. Our study performed subgroup analyses with explicit geographic region classifications, further revealing the higher risk among Asian populations and highlighting the important role of regional culture in cardiovascular disease. Finally, our study integrated mechanistic research and proposed targeted intervention strategies, providing more practical guidance for clinicians. By exploring how social isolation and loneliness increase CVD risk through physiological mechanisms such as stress and inflammation, we are able to offer more tailored intervention suggestions for different populations, an aspect that was not sufficiently explored in previous studies. In conclusion, while the studies by Freak et al. [ 15 ] and Albasheer et al. [ 22 ] offer valuable perspectives, our study presents different conclusions due to differences in sample sources, methodology, follow-up duration, and cultural background. Through more comprehensive cohort studies, longer follow-up periods, broader geographic distribution, and in-depth mechanistic research, our study provides more robust evidence for the relationship between social isolation, loneliness, and CVD risk, as well as useful guidance for the development of clinical intervention strategies."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 30,
+      "chunk_id": "fc1f4bef-48cf-4fe8-873a-e5ed0a63bfb9",
+      "cited_text": "Social isolation is often associated with unhealthy behavioral changes, such as physical inactivity, irregular diet, and insufficient sleep, all of which have been shown to be significantly linked to CVD. Additionally, individuals experiencing social isolation may lack adequate social support and access to healthcare resources, leading to delayed intervention for health issues. In contrast, loneliness is more closely related to psychological stress, which affects cardiovascular health through mechanisms such as the activation of the body's stress response, increased inflammation, and elevated cardiovascular burden. Evidence suggests that oxidative stress may be a key molecular mechanism linking chronic psychosocial stress to CVD. Therefore, reducing oxidative stress could serve as a therapeutic strategy to mitigate the harmful effects of social stress on health [ 30 ]. From a systems biology perspective, social isolation may amplify CVD risk through interactions among multiple organs. Research indicates that dysbiosis of the gut microbiome, leading to endotoxin (LPS) translocation, can exacerbate systemic inflammation, while long-term isolation-induced muscle atrophy may disrupt myocardial energy metabolism through abnormal secretion of myokines [ 31 ]. In contrast, the effects of loneliness are primarily focused on the “brain-heart axis,” with abnormal functional connectivity between the prefrontal cortex and limbic system potentially damaging the cardiovascular system indirectly by increasing psychological stress load [ 32 ]. Thus, it is evident that social isolation poses a greater risk than loneliness."
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 31,
+      "chunk_id": "40a5d282-d83a-4244-9d9f-2c065eb6a8ae",
+      "cited_text": "Conclusions The increased risk of CVD among social isolation or loneliness individuals underscore the importance of prioritizing their care in clinical practice and nursing. However, the high heterogeneity in meta-analysis suggests the need for further studies to validate and explore this association thoroughly. Supplementary Information The online version contains supplementary material available at 10.1186/s12889-025-24300-z. Keywords: Social isolation, Loneliness, Cardiovascular diseases, Meta-analysis, Cohort"
+    },
+    {
+      "source_id": "8020086d-8dde-48aa-b4e6-d8b953526dca",
+      "citation_number": 32,
+      "chunk_id": "6597674b-7c18-49f4-8e0c-674a4561d119",
+      "cited_text": "Association of social isolation, loneliness and risk of cardiovascular diseases: Meta-analysis of cohort studies - PMC Skip to main content An official website of the United States government Here's how you know Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites."
+    }
+  ]
+}

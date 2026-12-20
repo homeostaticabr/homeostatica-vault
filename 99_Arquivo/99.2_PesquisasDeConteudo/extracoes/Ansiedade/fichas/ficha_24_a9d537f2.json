@@ -1,0 +1,346 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Bekkevold OJ, Damås JK, Brumpton BM, Åsvold BO [1-3].\n- **Exact Full Title:** The causal role of C-reactive protein and interleukin-6 on anxiety and depression symptoms and life satisfaction: Mendelian randomisation analyses in the HUNT study [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Psychol Med*, 2023 May 23 (Issue date 2023 Dec); 53(16):7561–7568; doi: 10.1017/S0033291723001290; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10755231/ [1, 4, 5].\n- **Study Design:** Human population-based cross-sectional observational study, one-sample Mendelian randomisation (MR) analysis (for serum C-reactive protein [CRP]), and two-sample MR analysis (for serum interleukin-6 [IL-6]) [6, 7].\n- **Population / Sample:** Adults of European descent from the Norwegian Trøndelag Health Study (HUNT2, 1995–97, 69% participation rate; HUNT3, 2006–08, 54% participation rate) [8, 9]. From an initial pool of 78,962 participants (excluding 9,751 without genotype data and 442 missing CRP, HADS, or life satisfaction data), the MR population comprised *N* = 68,769 (47.0% males; median birthyear 1951, IQR 1937–1965; mean BMI 26.4 kg/m², s.d. 4.2), with sample sizes varying by phenotype due to missing data (missing CRP *n* = 17,423; HADS-A *n* = 5,394; HADS-D *n* = 4,716; total HADS *n* = 5,408; life satisfaction *n* = 417) [9, 10]. After excluding 29,935 participants lacking concurrent survey data on all variables and covariates, the cross-sectional observational population comprised *N* = 38,834 (45.3% males; median birthyear 1953, IQR 1942–1964; mean BMI 27.0 kg/m², s.d. 4.3) [9, 10].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Constructs & Psychometric Tools:**\n  - Anxiety and depression symptoms were assessed using the Hospital Anxiety and Depression Scale (HADS), including the HADS-anxiety subscale (HADS-A), HADS-depression subscale (HADS-D), and total HADS score (HADS-T) [6, 11]. Scores were analyzed as continuous outcomes (natural log-transformed after adding 1) and as binary clinical-threshold outcomes (HADS-A ≥ 8 and HADS-D ≥ 8) [10-13].\n  - Life satisfaction was assessed using a seven-level ordinal single-question questionnaire in which higher scores indicate lower life satisfaction (natural log-transformed) [6, 12, 14].\n- **Biomarkers, Genetic Instruments & Covariates:**\n  - Serum CRP (mg/L; log2-transformed after adding 0.1 so estimates reflect a doubling in serum CRP) and serum IL-6 (via two-sample MR using SNP–IL-6 associations from Ye et al., 2021) were evaluated [12, 15].\n  - Four genetic instruments were constructed: *CRP-conservative* (4 SNPs in the *CRP* gene; *F* > 214 for all SNPs; adjusted *R*² = 0.019; overall *F* = 989.9), *CRP-liberal* (4 conservative SNPs plus 18 genome-wide significant SNPs; *F* > 10 for 14 of 18 additional SNPs; adjusted *R*² = 0.038; overall *F* = 2025.2), *CRP-sensitivity* (24 SNPs from Ligthart et al., 2018 combined with *CRP-conservative*, totaling 26 SNPs; *F* < 10 for 5 SNPs; overall *F* = 723), and *IL-6* (3 SNPs within 55 kb of *IL6R*; *F* > 22 for all SNPs) [9, 16-20].\n  - Cross-sectional multivariable linear and logistic regressions adjusted for age, sex, BMI, alcohol use, cardiovascular disease (history of stroke or myocardial infarction), smoking status, and diabetes [10, 11, 13]. MR analyses used BOLT-LMM (v2.3.4) controlling for sex, birth year, genotyping batch, and the first four genetic principal components, followed by inverse variance weighted (IVW) MR accounting for linkage disequilibrium, plus MR-Egger, weighted median, weighted mode, Cochran *Q*-statistic, and Phenoscanner sensitivity checks [13, 15, 21, 22].\n- **Exact Direction of Significant vs. Non-Significant Effects:**\n  - *Cross-sectional observational analyses (per doubling in serum CRP, N = 38,834):* Serum CRP showed a statistically significant inverse association with HADS-A (−0.77% difference; 95% CI −1.24 to −0.29; *p* = 0.002) [11, 23]. Non-significant associations were observed for HADS-D (0.27% difference; 95% CI −0.20 to 0.75; *p* = 0.260), HADS-T (−0.14% difference; 95% CI −0.64 to 0.37; *p* = 0.599), life satisfaction score (−0.10% difference; 95% CI −0.41 to 0.21; *p* = 0.523), binary HADS-D ≥ 8 (OR = 1.03; 95% CI 0.996 to 1.06; *p* = 0.085), and binary HADS-A ≥ 8 (OR = 0.996; 95% CI 0.97 to 1.02; *p* = 0.701) [11].\n  - *One-sample MR of serum CRP (conservative instrument, per doubling in genetically predicted CRP):* Genetically predicted higher serum CRP was significantly associated with a 2.00% higher life satisfaction score (indicating lower life satisfaction; 95% CI 0.45 to 3.59; *p* = 0.011) [23, 24]. Non-significant positive trends were observed for HADS-T (2.63% higher; 95% CI −0.02 to 5.35; *p* = 0.051), HADS-D (2.43% higher; 95% CI −0.11 to 5.03; *p* = 0.061), HADS-A (1.94% higher; 95% CI −0.58 to 4.52; *p* = 0.132), binary HADS-D ≥ 8 (OR = 0.94; 95% CI 0.82 to 1.08; *p* = 0.392), and binary HADS-A ≥ 8 (OR = 1.03; 95% CI 0.92 to 1.15; *p* = 0.591) [24]. Estimates using the *CRP-liberal* instrument were in the same direction but weaker, and *CRP-sensitivity* estimates were consistent with the main results [20, 24]. MR-Egger, weighted median, and weighted mode MR were consistent with IVW without evidence of large directional pleiotropy, and *Q*-statistics showed no strong heterogeneity except for *CRP-liberal* on HADS-D (*Q* = 39.48, *p* = 0.009) [25].\n  - *Two-sample MR of serum IL-6:* Genetically predicted higher serum IL-6 showed point estimates in the opposite direction (slightly lower HADS-T, HADS-D, HADS-A, and life satisfaction scores, and an inverse sign for clinical depression only), but all estimates were imprecise and none reached conventional statistical significance (*Q*-statistics < 5, all *p* ≥ 0.120) [23, 25-27].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Population Burden & Observational Inflammation Links:** Clinical depression and anxiety disorders account for an estimated 8.8% of total years lived with disability globally (Global Burden of Disease Collaborative Network, 2019) [28]. Observational studies have reported elevated serum CRP in depression (Gimeno et al., 2009; Howren, Lamkin, & Suls, 2009; Miller & Raison, 2016; Osimo et al., 2019, noting elevated CRP in one-quarter of patients with depression) and in anxiety disorders (Michopoulos et al., 2017; Pitsavos et al., 2006; Vogelzangs et al., 2013, noting elevated CRP in subgroups of patients with anxiety disorders) [28, 29].\n- **Proposed Central Nervous System & Behavioral Pathways:** Although CRP does not cross the blood–brain barrier freely, cited literature proposes it may influence the central nervous system via passage through leaky regions, active uptake, activation of endothelial and immune cells, or binding to receptors on peripheral nerves (Felger et al., 2020) [29]. Inflammation is also hypothesized to increase sickness behaviour and fatigue, which may subsequently affect mental health (Miller & Raison, 2016) [29].\n- **Prior Mendelian Randomisation Studies:** Previous MR studies have yielded mixed findings: higher genetically predicted CRP and IL-6 increased lifetime major depression risk in UK Biobank (Khandaker et al., 2020), whereas other studies found no causal effect of CRP on depression (Kim Wium-Andersen et al., 2014; Kappelmann et al., 2021; Perry et al., 2021), though Perry et al. (2021) reported an effect of higher IL-6 on depression [8, 30]. In contrast, a UK Biobank MR study by Ye et al. (2021) suggested serum CRP may lower while serum IL-6 may increase anxiety and depression symptoms [6, 8, 30].\n- **Methodological & Psychometric Considerations:** UK Biobank's 5.5% participation rate makes it prone to collider/selection bias (Fry et al., 2017; Munafò et al., 2017; Gkatzionis & Burgess, 2019), whereas weak instruments in one-sample MR can bias estimates toward cross-sectional observational results (Davies, Holmes, & Davey Smith, 2018) [8, 17, 30]. Regarding symptom scales, PHQ-9 and GAD-7 assess DSM-IV criteria (Spitzer et al., 2006), whereas HADS excludes somatic symptoms (dizziness, headaches, insomnia, fatigue) and severe mental disorder symptoms (Bjelland et al., 2002), while retaining comparable psychometric properties (Esser et al., 2018; Hansson et al., 2009) [30].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **1. Operational Definition:** In this cohort, anxiety symptoms were operationalized via the HADS-A subscale both continuously and as a binary threshold (HADS-A ≥ 8) [6, 10, 11]. Unlike DSM-IV-based scales such as GAD-7, HADS-A specifically excludes somatic symptoms of anxiety and symptoms associated with serious mental disorders [30].\n- **2. Associated or Derived Emotions:** Anxiety symptoms (HADS-A) were evaluated alongside depression symptoms (HADS-D) and reduced life satisfaction as co-assessed mental health outcomes [6, 26, 31].\n- **12. Neurobiology (Circuits & Brain Regions):** Specific brain regions or circuits were not empirically measured; however, the authors cite secondary literature proposing that peripheral CRP—despite not crossing the blood–brain barrier freely—may affect the central nervous system via leaky regions, active uptake, endothelial and immune cell activation, or peripheral nerve receptor binding (Felger et al., 2020) [29].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** The study focuses on the inflammatory biomarkers CRP and the biologically linked cytokine IL-6, using genetic variants in the *CRP* gene and within 55 kb of the *IL6R* gene as instruments for systemic low-grade inflammation [16, 28].\n- **14. Systemic Physiological Responses:** The source examines systemic low-grade inflammation (circulating serum CRP and IL-6) and cites peripheral endothelial/immune cell activation and peripheral nerve receptor binding as potential pathways to CNS effects [28, 29]. No autonomic, respiratory, or endocrine stress responses were measured as anxiety outcomes [10, 13].\n- **16. Associated Functional Complaints:** The authors note that HADS excludes somatic complaints such as dizziness, headaches, insomnia, and fatigue, and cite the hypothesis that inflammation may induce sickness behaviour and fatigue that subsequently impact mental health (Miller & Raison, 2016) [29, 30].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Serum CRP (median 1.2 mg/L in both MR and observational samples) and genetically predicted IL-6 were investigated [10, 16]. Empirically, doubling serum CRP was inversely associated with HADS-A cross-sectionally (−0.77%, *p* = 0.002), whereas one-sample MR showed a significant modest association with lower life satisfaction (+2.00% score, *p* = 0.011) and non-significant positive trends for HADS-A, HADS-D, and HADS-T; two-sample MR for IL-6 was inconclusive [11, 23, 24, 32]. Phenoscanner checks also documented associations of liberal CRP SNPs with cardiovascular disease (CVD) and CVD risk factors, and *IL6R* SNPs with CVD, eczema, and rheumatoid arthritis [19].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Confounding and heterogeneity in the liberal CRP instrument:** Several additional SNPs in *CRP-liberal* were associated with potential confounders or pleiotropic traits (notably CVD and CVD risk factors), and heterogeneity was detected for *CRP-liberal* on HADS-D (*Q* = 39.48, *p* = 0.009), requiring cautious interpretation [14, 19, 25].\n2. **Weak instrument bias:** Four of 18 additional SNPs in *CRP-liberal* and 5 of 26 SNPs in *CRP-sensitivity* had *F*-statistics < 10 (with *CRP-sensitivity* also showing lower overall *F* and *R*² than *CRP-liberal*), which in a one-sample MR setting could bias causal estimates toward the cross-sectional observational estimate [14, 17, 20].\n3. **Statistical power and imprecision:** The one-sample MR had limited power to precisely estimate weak causal effects, and the two-sample MR for IL-6 suffered from large imprecision [14, 27, 32].\n4. **Single-item life satisfaction measure:** Life satisfaction was assessed with only a single question, making it difficult to determine which specific dimensions of life satisfaction were captured [14].\n5. **Scale differences (exclusion of somatic symptoms):** HADS does not measure somatic symptoms (dizziness, headaches, insomnia, fatigue) or symptoms of severe mental disorders, differing from DSM-IV-based tools such as PHQ-9 and GAD-7 [30].\n6. **Low ethnic diversity:** The cohort is drawn from Trøndelag County, Norway, with low ethnic diversity, though the authors note it is unlikely that CRP and IL-6 have majorly different effects across populations [32].\n\n---\n\n### E. Items Not Covered in This Source\n`0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 15, 17, 18, 19, 20`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Anxiety\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "0d26b904-7e9d-4b61-a4cf-1c9d613ddc29",
+  "sources_used": [
+    "a9d537f2-e62e-41c9-84de-d306af48813c"
+  ],
+  "citations": {
+    "1": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "2": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "3": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "4": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "5": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "6": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "7": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "8": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "9": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "10": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "11": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "12": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "13": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "14": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "15": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "16": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "17": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "18": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "19": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "20": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "21": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "22": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "23": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "24": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "25": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "26": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "27": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "28": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "29": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "30": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "31": "a9d537f2-e62e-41c9-84de-d306af48813c",
+    "32": "a9d537f2-e62e-41c9-84de-d306af48813c"
+  },
+  "references": [
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 1,
+      "chunk_id": "b2df204a-65c7-4852-a59a-764b474f4cf0",
+      "cited_text": "Learn more: PMC Disclaimer | PMC Copyright Notice Psychol Med . 2023 May 23;53(16):7561–7568. doi: 10.1017/S0033291723001290 Search in PMC Search in PubMed View in NLM Catalog Add to search The causal role of C-reactive protein and interleukin-6 on anxiety and depression symptoms and life satisfaction: Mendelian randomisation analyses in the HUNT study Ole-Jørgen Bekkevold Ole-Jørgen Bekkevold 1 K.G. Jebsen Center for Genetic Epidemiology, Department of Public Health and Nursing, NTNU, Norwegian University of Science and Technology, Trondheim, Norway"
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 2,
+      "chunk_id": "7089a3e1-1bf1-495c-a1ce-85baeeabf52f",
+      "cited_text": "Find articles by Ole-Jørgen Bekkevold 1, ✉ , Jan Kristian Damås Jan Kristian Damås 2 Department of Infectious Diseases, Clinic of Medicine, St. Olavs Hospital, Trondheim University Hospital, Trondheim, Norway 3 Department of Clinical and Molecular Medicine, Centre of Molecular Inflammation Research, NTNU, Norwegian University of Science and Technology, Trondheim, Norway Find articles by Jan Kristian Damås 2, 3 , Ben Michael Brumpton Ben Michael Brumpton 1 K.G. Jebsen Center for Genetic Epidemiology, Department of Public Health and Nursing, NTNU, Norwegian University of Science and Technology, Trondheim, Norway 4"
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 3,
+      "chunk_id": "3deed833-bdb6-4bf0-91eb-059d8bd535b9",
+      "cited_text": "HUNT Research Centre, Department of Public Health and Nursing, NTNU, Norwegian University of Science and Technology, Levanger, Norway 5 Clinic of Medicine, St. Olavs Hospital, Trondheim University Hospital, Trondheim, Norway Find articles by Ben Michael Brumpton 1, 4, 5 , Bjørn Olav Åsvold Bjørn Olav Åsvold 1 K.G. Jebsen Center for Genetic Epidemiology, Department of Public Health and Nursing, NTNU, Norwegian University of Science and Technology, Trondheim, Norway 4 HUNT Research Centre, Department of Public Health and Nursing, NTNU, Norwegian University of Science and Technology, Levanger, Norway 6"
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 4,
+      "chunk_id": "de0505f3-93bd-4e3c-91d7-c47d8397365c",
+      "cited_text": "Search Log in Dashboard Publications Account settings Log out Search… Search NCBI Primary site navigation Search Logged in as: Dashboard Publications Account settings Log in Search PMC Full-Text Archive Search in PMC Journal List User Guide View on publisher site Download PDF Add to Collections Cite Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC10755231/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 5,
+      "chunk_id": "f25dfcca-a936-4b60-a1d7-56fcc7a016c0",
+      "cited_text": "Corresponding author: Ole-Jørgen Bekkevold; Email: ole.j.bekkevold@ntnu.no; oleforkl@gmail.com Received 2022 Aug 23; Revised 2023 Feb 17; Accepted 2023 Apr 14; Issue date 2023 Dec. © The Author(s) 2023 This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence ( http://creativecommons.org/licenses/by/4.0/ ), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited. PMC Copyright notice PMCID: PMC10755231 PMID: 37217205"
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 6,
+      "chunk_id": "6715ab24-dd10-4e64-964e-0fb780b6e1c4",
+      "cited_text": "Abstract Background Serum levels of C-reactive protein (CRP) and interleukin-6 (IL-6) have been associated with anxiety and depression in cross-sectional and Mendelian randomisation studies, but results regarding the effect size and direction have been mixed. A recent Mendelian Randomisation (MR) study suggested that CRP may decrease and IL-6 may increase anxiety and depression symptoms. Methods Among 68 769 participants of the population-based Trøndelag Health Study (HUNT), we performed cross-sectional observational and one-sample MR analyses of serum CRP and two-sample MR analysis of serum IL-6. The main outcomes were symptoms of anxiety and depression assessed using the Hospital Anxiety and Depression Scale (HADS) and life satisfaction assessed using a seven-level ordinal questionnaire where higher scores indicate lower life satisfaction."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 7,
+      "chunk_id": "be10872f-b405-4d8d-b0e0-44e220d5b0e5",
+      "cited_text": "Method Study design and study population Using data from the HUNT Study, we estimated the cross-sectional associations of serum CRP with symptoms of depression and anxiety and life satisfaction and performed one-sample MR analyses to estimate the causal effects of serum CRP levels on these mental health outcomes. We used a two-sample MR approach to examine the corresponding causal effects of serum IL-6. For details about the HUNT study and its variables, see supplementary data, section '1. The HUNT study and variables'."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 8,
+      "chunk_id": "8da6cc98-21d7-40c8-884e-f08098d00f68",
+      "cited_text": "Mendelian Randomisation (MR) may resolve the causal nature of these associations, by using genetically determined variation in serum CRP and serum IL-6 levels as instrumental variables to inform about their causal effects, while avoiding confounding and reverse causation bias (Haycock et al., 2016 ). However, MR studies have yielded inconsistent evidence, suggesting that higher genetically predicted serum CRP levels may either increase (Khandaker et al., 2020 ) or have no effect (Kim Wium-Andersen, Dynnes Ørsted, & Grønne Nordestgaard, 2014 ) on the risk of depression. In apparent contrast to those results, a recent MR study in the UK Biobank population by Ye et al., yielded evidence that serum CRP may reduce, whereas serum IL-6 may increase anxiety and depression symptoms (Ye et al., 2021 ). However, UK Biobank has a participation rate of only 5.5% (Fry et al., 2017 ), and is therefore prone to collider bias (Munafò, Tilling, Taylor, Evans, & Davey Smith, 2017 ). We aimed to investigate the effects of serum CRP and serum IL-6 on anxiety and depression symptoms and life satisfaction by using MR analyses in a study population less prone to collider bias, the population-based Trøndelag Health Study (HUNT) in Norway with 54% (HUNT3, 2006–08) to 69% (HUNT2, 1995–97) participation rates (Krokstad et al., 2013 )."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 9,
+      "chunk_id": "71f212ec-597c-4319-9ba9-3ceebda50a3f",
+      "cited_text": "As part of the sensitivity analyses, we conducted one-sample MR with an alternative CRP-instrument (denoted as 'CRP-sensitivity'). This instrument has recently been used in several MR studies (Georgakis et al., 2020 ; Kappelmann et al., 2021 ; Ye et al., 2021 ) and contains 24 SNPs in the CRP region, based on a GWAS by Ligthart et al. (Ligthart et al. 2018 ). For more details about SNPs and genetic instruments, see supplementary data, section '2. Genetic instruments'. Among 78 962 participants in HUNT2 or HUNT3, we excluded 9751 participants without genotype information and 442 participants with no information on either serum CRP, Hospital Anxiety and Depression Scale (HADS) or life satisfaction, leaving 68 769 participants of European decent for the MR-analysis. However, since we calculated SNP-exposure and SNP-outcome associations separately the population size differs for each phenotype according to how many missing values there were for that particular phenotype, see the 'n exposure' and 'n outcome' column in online Supplementary Figs S3–S6. In the cross-sectional analysis, we required that all variables and covariates for each individual were collected at the same time point. Therefore we additionally excluded 29 935 participants that did not have data on serum CRP, HADS, life satisfaction, BMI, diabetes, alcohol use, cardiovascular disease and smoking status from the same survey (HUNT2 or HUNT3), leaving 38 834 participants for analysis."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 10,
+      "chunk_id": "5e86d131-ba75-4967-aa4d-d76105c958de",
+      "cited_text": "Results Descriptive data The characteristics of the study population are described in Table 1 . Table 1. Characteristics of study populations <cited_table>",
+      "cited_table": {
+        "num_columns": 3,
+        "rows": [
+          [
+            "Characteristics",
+            "MR population (",
+            "Observational population ("
+          ],
+          [
+            "Birthyear, median (IQR)",
+            "1951 (1937–1965)",
+            "1953 (1942–1964)"
+          ],
+          [
+            "Sex, % males",
+            "47.0",
+            "45.3"
+          ],
+          [
+            "BMI (kg/m^",
+            "26.4 (4.2)",
+            "27.0 (4.3)"
+          ],
+          [
+            "Diabetes, %",
+            "3.0",
+            "4.0"
+          ],
+          [
+            "History of stroke, %",
+            "1.8",
+            "2.3"
+          ],
+          [
+            "History of myocardial infarction, %",
+            "2.7",
+            "3.0"
+          ],
+          [
+            "Current smokers, %",
+            "29.0",
+            "24.4"
+          ],
+          [
+            "Total alcohol units per week, median (IQR)",
+            "1 (0–3)",
+            "2 (1–3)"
+          ],
+          [
+            "CRP, median (IQR) mg/L",
+            "1.2 (0.6–2.7)",
+            "1.2 (0.5–2.6)"
+          ],
+          [
+            "HADS-anxiety score ≥ 8, %",
+            "15.5",
+            "14.4"
+          ],
+          [
+            "HADS-anxiety score, median (IQR)",
+            "4 (2–6)",
+            "3 (2–6)"
+          ],
+          [
+            "HADS-depression score ≥ 8, %",
+            "10.4",
+            "9.4"
+          ],
+          [
+            "HADS-depression score, median (IQR)",
+            "3 (1–5)",
+            "3 (1–5)"
+          ],
+          [
+            "Total HADS score, median (IQR)",
+            "6.5 (3.2–10.8)",
+            "6 (3–10)"
+          ],
+          [
+            "Life satisfaction score, median (IQR)",
+            "3 (2–3)",
+            "2 (2–3)"
+          ],
+          [
+            "Missing information on CRP, n",
+            "17 423",
+            "0"
+          ],
+          [
+            "Missing information on HADS-A, n",
+            "5394",
+            "0"
+          ],
+          [
+            "Missing information on HADS-D, n",
+            "4716",
+            "0"
+          ],
+          [
+            "Missing information on total HADS, n",
+            "5408",
+            "0"
+          ],
+          [
+            "Missing information on life satisfaction, n",
+            "417",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 11,
+      "chunk_id": "b01f0317-0b4c-4646-b004-b79c3cd25eb6",
+      "cited_text": "Open in a new tab IQR, interquartile range; s.d., standard deviation; n, number. Cross-sectional analysis Adjusted for age, sex, BMI, alcohol use, cardiovascular disease, smoking status and diabetes, each doubling in serum CRP was associated with −0.14% difference in HADS-T (95% CI −0.64 to 0.37, p value: 0.599), 0.27% difference in HADS-D (95% CI −0.20 to 0.75; p value: 0.260) and −0.77% difference in HADS-A (95% CI −1.24 to −0.29; p value: 0.002) ( Fig. 1 ). For binary outcomes, each doubling in serum CRP was associated with an OR of 1.03 (95% CI 0.996 to 1.06; p value: 0.085) for HADS-D ≥ 8 and an OR of 0.996 (95% CI 0.97 to 1.02, p value: 0.701) for HADS-A ≥ 8 ( Fig. 2 ). There was a difference of −0.10% in life satisfaction score per doubling in CRP (95% CI −0.41 to 0.21; p value: 0.523) ( Fig. 1 )."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 12,
+      "chunk_id": "3d0596ca-59d5-45e1-ad67-69367784e26d",
+      "cited_text": "Statistical methods HADS and life satisfaction scores were natural log transformed due to skewed distributions, and serum CRP was log transformed with base 2 so that all outcomes are reported per doubling in CRP. We added 0.1 to all serum CRP values and 1 to all HADS values before transformation to avoid log(0) values. For participants with data from both HUNT2 and HUNT3 we used the earliest measurement, as these measurements were likely less influenced by confounding factors occurring more commonly in older age."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 13,
+      "chunk_id": "f9ca781e-8efb-494a-9b58-d344efa9ef38",
+      "cited_text": "To estimate the cross-sectional associations of the measured serum CRP levels with HADS and life satisfaction, we used multivariable linear regression to estimate the percentage difference in HADS and life satisfaction scores per doubling in serum CRP, and used logistic regression to estimate the odds ratio (OR) of elevated HADS-A or HADS-D per doubling in serum CRP. We adjusted for age, sex, BMI, alcohol use, cardiovascular disease, smoking status and diabetes. For the one-sample MR analysis we estimated the SNP-CRP and SNP-outcome associations using individual-level HUNT information on genotypes, serum CRP and HADS/life satisfaction. To account for relatedness in the HUNT population, we used a linear mixed effects model, with BOLT-LMM software (Loh et al., 2015 ), to control for sex, birth year, genotyping batch and the first 4 genetic principal components. The output from BOLT-LMM represents the linear relationship between dosage of the individual SNP and the phenotype. Since the outcome-scores were log transformed, we converted the beta estimate to percentage change by the following formula:"
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 14,
+      "chunk_id": "e5dfceec-351d-4d56-b59b-9c0ac9c046c3",
+      "cited_text": "Limitations Our sensitivity analyses indicate that the core MR assumptions are held for the conservative CRP instrument, whereas associations to possible confounders and signs of heterogeneity suggest that the estimates for the liberal CRP instrument should be interpreted with more caution. Applying a different set of SNPs from a recent GWAS (Ligthart et al., 2018 ), the CRP-sensitivity instrument revealed results consistent with the liberal CRP instrument. This instrument showed no signs of heterogeneity or pleiotropy, but had weaker F -statistics and R 2 than the CRP liberal instrument. Weak instrument bias could potentially bias the estimates for the CRP liberal and CRP sensitivity instruments towards the cross-sectional estimate (Davies et al., 2018 ). Future studies could use a two-sample design to avoid this, but also to gain more statistical power to precisely estimate weak causal estimates like those we observed. Another limitation of this study is that the measurement of life satisfaction only included a single question, making it difficult to evaluate what aspects of life satisfaction were captured."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 15,
+      "chunk_id": "1d84c7b1-78f3-4f9c-a16c-bfa0b03a62d7",
+      "cited_text": "For the two-sample MR analyses we used SNP-IL-6 associations as reported in Ye et al. (Ye et al. 2021 ), and SNP-outcome associations from the BOLT-LMM analysis using individual genotype and outcome information from HUNT. In the same manner as for the one-sample MR we combined the 'TwoSampleMR' package (Hemani et al., 2018 ) and the 'MendelianRandomisation' package (Olena Yavorska, 2021 ) to obtain IVW MR estimates accounting for linkage disequilibrium. Except for the mixed effect model analysis, all statistical analyses were performed in R (R Core Team, 2021 ) version 4.0.5. Mixed effect model analysis was performed with the BOLT-LMM software (Loh et al., 2015 ) (version 2.3.4)."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 16,
+      "chunk_id": "1fb95f22-d5c7-42c5-b09b-8d581e36a380",
+      "cited_text": "For our main analyses, we used similar genetic instruments for serum CRP as applied by Hartwig et al., in 2017 (Hartwig, Borges, Horta, Bowden, & Davey Smith, 2017 ). This included two instruments: 'CRP-conservative' contains single nucleotide polymorphisms (SNPs) in the CRP gene that showed strong associations with serum CRP levels in a meta-analysis of 194 418 individuals (Wensley et al., 2011 ). 'CRP-liberal' includes all other SNPs that were genome-wide significantly associated with serum CRP levels in a meta-analysis of 80 000 participants of European descent (Dehghan et al., 2011 ). We included the 'CRP-conservative' SNPs in our 'CRP-liberal' instrument. We put most emphasis on the results using the conservative instrument, as the restriction to the CRP gene makes horizontal pleiotropy less likely. The advantage of the liberal instrument is that the higher number of variants across the genome may increase statistical power, though at the cost of higher possibility of horizontal pleiotropy. As instruments for serum IL-6 levels we selected 3 SNPs within 55 kb of the IL6R gene that have been used in a recent MR study (Ye et al., 2021 ), originating from a 2012 genetic association study (Swerdlow et al., 2012 ) where HUNT was not a part of the meta-analysis."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 17,
+      "chunk_id": "9456e1b8-771e-4055-87e8-2df2956770bf",
+      "cited_text": "Figure 6. Open in a new tab Results from two-sample MR with binary outcomes. CRP, C-reactive protein; IL-6, interleukin-6; SNP, single nucleotide polymorphism; HADS, hospital anxiety and depression scale; HADS-A, HADS anxiety score; HADS-D, HADS depression score; 95% CI, 95% confidence interval; p -Qstat, p value for Q -statistic; n exposure, number of participants in SNP-exposure analysis; n outcome, number of participants in SNP-outcome analysis. Assessment of assumptions Relevance assumption F -statistics for the SNP-exposure associations were >214 for all SNPs included in the conservative CRP instrument, >10 for 14 of the 18 SNPs additionally included in the liberal CRP instrument, and >22 for all SNPs used in the IL-6 instrument (online Supplementary Tables S5–S7). This indicates that 4 of the SNPs in the liberal instrument were too weak, which in a one-sample setting would bias the MR estimate towards the cross-sectional estimate (Davies, Holmes, & Davey Smith, 2018 )."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 18,
+      "chunk_id": "4eb1f20d-1ec5-4114-98ff-1ac52becb3d8",
+      "cited_text": "To investigate this further, we ran linear regression with the allele count for the conservative and the liberal CRP-instrument. This yielded an adjusted R 2 of 0.019 for the conservative and 0.038 for the liberal instrument. The F -statistics were 989.9 and 2025.2 respectively (online Supplementary Table S8). This indicates that even if some SNPs may be too weak, the general strength of the liberal instrument is satisfactory and the risk for weak instrument bias is small. Exclusion restriction assumption and independence assumption"
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 19,
+      "chunk_id": "f87a3ced-e63e-4e5b-86c9-8322cd63394e",
+      "cited_text": "Using the R-package Phenoscanner (Kamat et al., 2019 ; Staley et al., 2016 ) to search through the NHGRI-EBI GWAS-catalog (Buniello et al., 2019 ), we found no genome-wide significant associations between the four SNPs in the conservative CRP instrument and other phenotypes than CRP (online Supplementary Table S9). However, many of the 18 additional SNPs in the liberal CRP instrument were associated with traits that could be potential confounders or pleiotropic factors, in particular CVD and CVD risk factors (online Supplementary Table S10). Among SNPs used in the instrument for IL-6, we found a few associations with potential confounders such as CVD, eczema and rheumatoid arthritis (online Supplementary Table S11). These associations may reflect that IL-6 may increase the risk of these diseases, which would not imply a violation of the independence assumption. Analyses within the HUNT study population showed no strong associations between the allele scores for the genetic instruments for CRP and the potential pleiotropic factors such as BMI, smoking status, or a history of myocardial infarction, heart failure or rheumatoid arthritis (online Supplementary Tables S12 and S13). For the IL-6 instrument there were no statistically significant associations between allele score and likely confounders or pleiotropic factors (online Supplementary Table S14)."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 20,
+      "chunk_id": "98bb23ee-8b4d-4421-a9dc-3aa2dc71cb54",
+      "cited_text": "Sensitivity analysis The results from IVW MR using the alternative genetic instrument from Ligthart et al. (Ligthart et al. 2018 ) combined with the CRP-conservative instrument were consistent with the main results (online Supplementary Figs S3 and S4). The Q -statistics for this instrument showed no strong signs of heterogeneity and MR-Egger did not indicate any problems with pleiotropy with all pleiotropy p values above 0.05 (online Supplementary Figs S5 and S6). However, with F -statistics below 10 for 5 of the 26 SNPs and an overall F -statistic for the entire instrument of 723, this instrument was weaker than the CRP liberal instrument in HUNT (online Supplementary Tables S15 and S16)."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 21,
+      "chunk_id": "9db78bcf-31c0-431c-aef5-0e865ca0e611",
+      "cited_text": "For the binary phenotypes we used the following formula from the BOLM-LMM User manual to approximate the log (OR): The standard errors for the log (OR) were approximated by the following formula: For the one-sample MR we used the SNP-exposure and SNP-outcome associations from the BOLT-LMM software and calculated inverse variance weighted (IVW) MR estimates using the 'TwoSampleMR' package (Hemani et al., 2018 ) version 0.5.6, combined with the 'MendelianRandomisation' package (Olena Yavorska, 2021 ) version 0.5.1, which allowed us to account for linkage disequilibrium between the SNPs."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 22,
+      "chunk_id": "29b4f74a-6139-461b-a92d-b42c86a7cb03",
+      "cited_text": "Assessment of MR assumptions and other sensitivity analyses MR builds on three main assumptions: (1) the relevance assumption that the genetic instrument is associated with the exposure; (2) the exclusion restriction assumption that there should be no other mechanism in which the SNP affects the outcome other than through the exposure (a violation of which would cause horizontal pleiotropy), and (3) the independence assumption that the SNP should be independent from any confounder of the exposure-outcome association. To evaluate the plausibility of these assumptions we used several different methods including calculation of F -statistics and R 2 , Phenoscanner, regression analyses between SNPs and possible confounders, Cochran Q -statistic, MR Egger, median weighted MR, weighted mode MR and MR with an alternative genetic instrument. For details on how this was conducted, see supplementary data, section '3. Method for assessment of MR assumptions and other sensitivity analyses'."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 23,
+      "chunk_id": "01954405-2759-4fcc-8204-7faa5d28d3da",
+      "cited_text": "Discussion Key results We observed weak cross-sectional associations where each doubling in serum CRP was associated with approximately 0.3% higher HADS-D score and −0.1% difference in life satisfaction score (where lower scores indicate higher life satisfaction), but −0.8% difference in HADS-A score. Only the association with HADS-A reached conventional criteria for statistical significance. MR analyses provided some evidence that serum CRP may modestly increase anxiety and depression symptoms and reduce life satisfaction, with ~2% higher scores per doubling in serum CRP, but only the association with life satisfaction reached conventional criteria for statistical significance. For IL-6, causal estimates were in the opposite direction, but imprecise and far from conventional criteria for statistical significance."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 24,
+      "chunk_id": "3f4e4adb-5ae1-44a2-b46a-4b779a8c4f44",
+      "cited_text": "One-sample MR analysis of CRP serum levels In one-sample MR analysis using the conservative genetic instrument for CRP, each doubling in genetically predicted serum CRP was associated with 2.63% (95% CI −0.02 to 5.35, p value: 0.051) higher HADS-T score, 2.43% (95% CI −0.11 to 5.03, p value: 0.061) higher HADS-D score, 1.94% (95% CI −0.58 to 4.52, p value: 0.132) higher HADS-A score, and 2.00% (95% CI 0.45–3.59, p value: 0.011) higher life satisfaction score. The associations were in the same direction, but weaker for the liberal instrument ( Fig. 3 ). A doubling in genetically predicted serum CRP gave an OR of 0.94 (95% CI 0.82–1.08, p value: 0.392) for HADS-D ≥ 8, and 1.03 (95% CI 0.92–1.15, p value: 0.591) for HADS-A ≥ 8 ( Fig. 4 )."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 25,
+      "chunk_id": "049d3172-97d2-4ee5-b191-adcebc5b425d",
+      "cited_text": "The MR-Egger, weighted median MR and weighted mode MR analyses were quite consistent with the IVW analysis in that they did not point to large effects of serum CRP on the outcomes (online Supplementary Figs S1 and S2). The MR Egger test (pleiotropy p value) did not indicate any large directional pleiotropy. The Q -statistics for the conservative and liberal CRP instruments (online Supplementary Figs S3 and S4) indicated no strong heterogeneity, except for the liberal CRP instrument with HADS-D as outcome, with a Q -statistic of 39.48 ( p value 0.009) suggesting a violation of the exclusion restriction assumption. Since there only were three SNPs in the IL-6 instrument, we did not run MR-Egger, weighted median or weighted mode MR for IL-6. The Q -statistics for the IL-6 SNPs were relatively small, all below 5 with p values ≥ 0.120, suggesting little heterogeneity ( Figs 5 and 6 )."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 26,
+      "chunk_id": "9d9c8e77-b7cc-46d5-b349-a21e63ad834b",
+      "cited_text": "Results In cross-sectional observational analyses, a doubling in serum CRP level was associated with 0.27% (95% CI −0.20 to 0.75) difference in HADS depression score (HADS-D), −0.77% (95% CI −1.24 to −0.29) difference in HADS anxiety score (HADS-A) and −0.10% (95% CI −0.41 to 0.21) difference in life satisfaction score. In one-sample MR analyses, a doubling in serum CRP was associated with 2.43% (95% CI −0.11 to 5.03) higher HADS-D, 1.94% (95% CI −0.58 to 4.52) higher HADS-A, and 2.00% (95% CI 0.45 to 3.59) higher life satisfaction score. For IL-6, causal point estimates were in the opposite direction, but imprecise and far from conventional criteria for statistical significance."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 27,
+      "chunk_id": "a09b1870-d476-45af-a0c6-90bfcb74dff1",
+      "cited_text": "Two-sample MR analysis of IL-6 serum levels Genetically predicted higher serum IL-6 were associated with slightly lower HADS-T, HADS-D, HADS-A and life satisfaction scores, but all estimates were hampered by large imprecision ( Fig. 5 ). For clinical depression and anxiety, signs of an inverse association were only seen for depression ( Fig. 6 ); however, no association with IL-6 reached conventional criteria for statistical significance. Figure 5. Open in a new tab Results from two-sample MR with continuous outcomes. CRP, C-reactive protein; IL-6, interleukin-6; SNP, single nucleotide polymorphism; HADS, hospital anxiety and depression scale; HADS-A, HADS-anxiety score; HADS-D, HADS-depression score; HADS-T, total HADS score; 95% CI, 95% confidence interval; p -Qstat, p value for Q -statistic; n exposure, number of participants in SNP-exposure analysis; n outcome, number of participants in SNP-outcome analysis."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 28,
+      "chunk_id": "b364b2d0-f659-442e-81db-7a40362f3845",
+      "cited_text": "Introduction Depression and anxiety are common contributors to population ill health. Clinical depression and anxiety disorders are responsible for an estimated 8.8% of the total years lived with disability globally (Global Burden of Disease Collaborative Network, 2019 ). Prevention of depression and anxiety requires sound knowledge about their aetiology. Elevated serum levels of C-reactive protein (CRP) and the biologically linked interleukin-6 (IL-6), as seen in low-grade inflammation, are among the many proposed causes, and observational studies have reported higher serum CRP levels among people with depression (Gimeno et al., 2009 ; Howren, Lamkin, & Suls, 2009 ; Miller & Raison, 2016 ; Osimo, Baxter, Lewis, Jones, & Khandaker, 2019 ) and anxiety (Michopoulos, Powers, Gillespie, Ressler, & Jovanovic, 2017 ; Pitsavos et al., 2006 ; Vogelzangs, Beekman, de Jonge, & Penninx, 2013 ). However, it is uncertain whether these associations reflect causal effects of serum CRP, causality in the reverse direction (i.e. depression and anxiety causing increased serum CRP levels), or confounding due to common causes of elevated serum CRP and anxiety and depression."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 29,
+      "chunk_id": "6417cff7-1f53-4f99-91cf-080f12e2ce09",
+      "cited_text": "Interpretations CRP has been suggested to influence mental health in previous studies. Even though CRP does not pass the blood brain barrier freely, CRP could affect the central nervous system via passage through leaky regions, active uptake, activation of endothelial cells and immunity cells or binding to receptors on peripheral nerves (Felger et al., 2020 ). Our findings, however, do not support a major causal role of serum CRP as a determinant of anxiety and depression symptoms and life satisfaction. Nonetheless, our MR analyses provide weak evidence that serum CRP may modestly increase anxiety and depression symptoms and lower life satisfaction, which would be in agreement with conventional observational studies showing serum CRP to be elevated in a quarter of patience with depression (Osimo et al., 2019 ) and serum CRP to be elevated in subgroups of patients with anxiety disorders (Vogelzangs et al., 2013 ). Also, such a causal effect would be in agreement with the hypothesis that inflammation may increase sickness behaviour and fatigue which again would affect mental health (Miller & Raison, 2016 )."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 30,
+      "chunk_id": "6ab801d8-5160-47ae-b3de-404cf1cedafa",
+      "cited_text": "Among MR studies, Khandaker et al. (Khandaker et al. 2020 ) found increased risk of lifetime major depression at higher genetically predicted levels of serum CRP and IL-6 in UK Biobank. In contrast, Kappelman et al. (Kappelmann et al. 2021 ) and Wium Andersen et al. (Kim Wium-Andersen et al. 2014 ) found no effect of serum CRP on depression, whereas Perry et al. (Perry et al. 2021 ) found no effect of serum CRP, but evidence of an effect of higher serum IL-6 on depression. In opposite direction of our findings, evidence from the recent UK Biobank MR study by Ye et al. (Ye et al. 2021 ) suggested that serum CRP may lower, while serum IL-6 may increase anxiety and depression symptoms. The reasons for the discrepancy between our results and those of Ye et al., are not known, but the low participation rate in UK Biobank could give rise to collider bias (Munafò et al., 2017 ). Ye et al., comprehensively evaluated the risk for potential collider bias with inverse probability weighting techniques and found no evidence of bias. However, the ability of such analyses to detect and correct for selection bias depends on how accurately the probability of selection can be modelled (Gkatzionis & Burgess, 2019 ). We also note that Ye et al., assessed symptoms using the Patient Health Questionnaire (PHQ-9) and the Generalised Anxiety Disorder (GAD-7) Questionnaire, whereas we used HADS-D and HADS-A. PHQ-9 assesses 9 symptoms from the Diagnostic and Statistical Manual of Mental Disorders (DSM-IV) criteria for depression, while GAD-7 asseses 7 symptoms related to general anxiety disorder based on the DSM-IV criteria (Spitzer, Kroenke, Williams, & Löwe, 2006 ). One important difference between these questionaires and HADS, is that HADS does not meassure somatic symptoms of depression and anxiety such as dizziness, headaches, insomnia and fatigue. HADS also excludes symptoms related to serious mental disorders (Bjelland, Dahl, Haug, & Neckelmann, 2002 ). However, studies show that HADS-D and HADS-A are comparable with PHQ-9 and GAD-7 in their psychometric properties (Esser et al., 2018 ; Hansson, Chotai, Nordstöm, & Bodlund, 2009 ). Hence, comparing our results from HADS with PHQ-9 and GAD-7 is sensible."
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 31,
+      "chunk_id": "ff4a2cd8-2219-40cd-b68a-67d07766cb27",
+      "cited_text": "Conclusions Our results do not support a major causal role of serum CRP on anxiety and depression symptoms and life satisfaction, but provides weak evidence that serum CRP may modestly increase anxiety and depression symptoms and reduce life satisfaction. Our findings do not support the recent suggestion that serum CRP may lower anxiety and depression symptoms. Keywords: Anxiety, C-reactive protein, depression, hospital anxiety and depression scale, interleukin-6, life satisfaction, Mendelian randomisation, the HUNT study"
+    },
+    {
+      "source_id": "a9d537f2-e62e-41c9-84de-d306af48813c",
+      "citation_number": 32,
+      "chunk_id": "ec143693-963a-4f36-9ad4-ff038359bf79",
+      "cited_text": "Generalisability Our study is based on a Norwegian population from Trøndelag County with low ethnic diversity. However, it seems unlikely that serum CRP and serum IL-6 should have major different effects on anxiety and depression symptoms in this group compared with other populations. Conclusion In conclusion our findings do not support a major causal role of serum CRP on anxiety and depression symptoms and life satisfaction, but provide weak evidence that serum CRP may modestly decrease life satisfaction and increase anxiety and depression symptoms. For IL-6, causal estimates were in the opposite direction, but impresise and therefore inconclusive. Our results do not support the recent suggestion that serum CRP may lower anxiety and depression symptoms."
+    }
+  ]
+}

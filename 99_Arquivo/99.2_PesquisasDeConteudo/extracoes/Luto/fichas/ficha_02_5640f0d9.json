@@ -1,0 +1,383 @@
+{
+  "answer": "*Note: This source does not investigate or mention grief, bereavement, or loss; it examines allostatic load and all-cause mortality in a general adult population [1-3].*\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** Bruun-Rasmussen NE, Napolitano G, Christiansen C, Bojesen SE, Ellervik C, Jepsen R, Rasmussen K, Lynge E [4].\n- **Exact Full Title:** Allostatic load as predictor of mortality: a cohort study from Lolland-Falster, Denmark [4].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *BMJ Open*, 2022;12:e057136; doi:10.1136/bmjopen-2021-057136; URL: http://dx.doi.org/10.1136/bmjopen-2021-057136 (traditional issue and page numbers `[Not reported in source]`) [4].\n- **Study Design:** Prospective, household-based population cohort study [1, 3].\n- **Population / Sample:** 13,725 adults aged 18+ years from the Lolland-Falster Health Study (LOFUS) in Denmark, after excluding 1,989 of 15,714 observations with missing values (12.6%); individuals under 18 years and pregnant women were excluded [1, 3, 5, 6]. The sample comprised 53% women (n = 7,270; median age 57.6 years, IQR 21.9) and 47% men (n = 6,455; median age 59.9 years, IQR 21.6), with an overall median age of 58.7 years (IQR 22.0) [6, 7]. Over a median follow-up of 2.6 years (IQR 1.5), 198 participants died (39% women, n = 78; 61% men, n = 120) [6-8].\n\n### A. Empirical Measurements & Own Findings\n- **Constructs, Biomarkers, and Physiological Parameters Measured:**\n  - **Cardiovascular system (CVS, score 0–3):** Systolic blood pressure (SBP) and diastolic blood pressure (DBP) (mean of the second and third of three consecutive digital upper-left-arm measurements) and pulse rate (PR) [9-11].\n  - **Metabolic system (MS, score 0–5):** Low-density lipoprotein cholesterol (LDL-c; calculated via Friedewald formula when triglycerides <4.5 mmol/L), high-density lipoprotein cholesterol (HDL-c), triglycerides, glycated haemoglobin A1c (HbA1c) from same-day non-fasting blood samples, and waist–hip ratio (WHR) [9-12].\n  - **Inflammatory system (IS, score 0–2):** C-reactive protein (CRP) and serum albumin from same-day non-fasting blood samples [9-12].\n  - **Allostatic Load (AL) Index:** Biomarkers were dichotomized using sex- and age-specific (<60 vs. ≥60 years) quartiles: highest quartile for PR, WHR, triglycerides, HbA1c, and CRP; lowest quartile for HDL-c and albumin; and both lowest and highest quartiles (two-tail) for U-shaped markers (LDL-c, SBP, DBP) [1, 13-15]. Equal-weighted scores were summed into system scores and a total AL index (0–10), divided into tertiles: low (0–2; 32.2%, n = 4,418), mid (3–4; 39.9%, n = 5,481), and high (5–10; 27.9%, n = 3,826) [11, 16, 17].\n  - **Covariates and Outcome:** Self-reported smoking status (never, former, current), chronic conditions (cardiovascular disease [27.9%], diabetes [5.1%], cancer [3.8%]), and body mass index (BMI) categories [10, 12, 18]. All-cause mortality was ascertained via linkage with the Danish Civil Registration System through 26 February 2021 [5].\n- **Direction of Significant vs. Non-Significant Effects (Cox Proportional Hazard Models; Model 1 adjusted for age and sex; Model 2 additionally adjusted for BMI, reported diseases, and smoking status) [15]:**\n  - **Individual biomarkers (Model 2, mutually adjusted):** Only low serum albumin (HR 1.54, 95% CI: 1.16 to 2.06) and high CRP (HR 1.41, 95% CI: 1.04 to 1.91) showed statistically significant associations with increased all-cause mortality [8, 19, 20]. Non-significant Model 2 HRs were observed for HDL-c (1.24, 95% CI: 0.89 to 1.73), LDL-c (1.13, 95% CI: 0.85 to 1.51), triglycerides (0.94, 95% CI: 0.67 to 1.33), HbA1c (1.24, 95% CI: 0.90 to 1.71), SBP (1.17, 95% CI: 0.88 to 1.57), DBP (1.28, 95% CI: 0.95 to 1.72), PR (1.23, 95% CI: 0.91 to 1.66), and WHR (1.08, 95% CI: 0.76 to 1.52) [8, 19, 20]. Natural cubic spline models revealed U-shaped mortality associations for LDL-c, SBP, and DBP [13-15].\n  - **System-specific AL scores (Model 2, mutually adjusted):** High IS score significantly predicted mortality (HR 2.38, 95% CI: 1.67 to 3.39), whereas mid IS was non-significant (HR 1.02, 95% CI: 0.73 to 1.42) [21, 22]. For MS, mid AL was non-significant (HR 1.18, 95% CI: 0.75 to 1.85) and high AL was borderline significant (HR 1.54, 95% CI: 1.00 to 2.38; Model 1 HR 1.54, 95% CI: 1.02 to 2.33) [21-23]. For CVS, both mid AL (HR 1.65, 95% CI: 1.02 to 2.65) and high AL (HR 1.89, 95% CI: 1.20 to 2.99) were significantly elevated [21, 22].\n  - **Total AL index:** All-cause mortality increased with higher AL [1, 21]. In Model 2, mid AL was non-significant (HR 1.33, 95% CI: 0.89 to 1.98), whereas high AL was significantly associated with more than double the mortality hazard (HR 2.37, 95% CI: 1.58 to 3.54) [1, 21, 24]. Each one-unit increase in continuous AL yielded HR 1.23 (95% CI: 1.14 to 1.32) in Model 1 and HR 1.22 (95% CI: 1.13 to 1.32) in Model 2 [21, 22].\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- **Allostasis and Allostatic Load Framework:** AL is conceptualized as the body's \"wear and tear\" resulting from repeated stimulation of stress responses through the hypothalamic–pituitary–adrenal (HPA) axis and the sympathetic-adrenal-medullary (SAM) system (McEwen & Gianaros; McEwen & Stellar; McEwen) [25-27]. Seeman et al. (1997) introduced the original 10-biomarker AL index, while Gruenewald et al. (2012) proposed a widely used 24-biomarker construct, and published studies have ranged from 6 to 24 biomarkers [25, 26, 28, 29]. Seplaki et al. proposed scoring both the upper (>75th percentile) and lower (<25th percentile) tails as high risk [30, 31].\n- **AL and Mortality in Prior Cohorts:** Multiple large-scale human cohort studies—including NHANES analyses (Borrell et al., Levine & Crimmins, Howard & Sparks), the UK National Child Development Study (Castagné et al.), and the Scottish Health Survey (Robertson et al.)—reported that composite AL scores predict all-cause mortality more strongly than individual biomarkers [24, 32-39].\n- **Individual Biomarker Mechanisms:** Dyslipidaemia (high triglycerides, high LDL-c, low HDL-c), low albumin, high CRP, and high HbA1c are cited as independent risk factors for all-cause mortality (Hulka; Naylor; Peto et al.; Liu et al.; Schupf et al.; Zhong et al.; Levitt & Levitt; Li et al.; Sakurai et al.; Ravnskov et al.; Doran et al.) [26, 40-43]. CRP is cited as a prototypical acute-phase response protein elevated during systemic inflammation (Marnell et al.), while albumin maintains oncotic pressure, acid–base function, microvascular permeability, and prevents platelet aggregation (Doweiko & Nompleggi; Soeters et al.) [39, 44, 45]. During inflammation, increased capillary permeability permits serum albumin escape, expanding the interstitial space and lowering serum albumin concentration [44].\n- **U-Shaped Risk Literature:** Conflicting findings on LDL-c and mortality across older and younger/general cohorts are cited (Mortensen & Nordestgaard; Kronmal et al.; Bathum et al.; Psaty et al.; Fried et al.; Sung et al.; Johannesen et al.), alongside studies linking low blood pressure in older adults to chronic disease (heart failure, ischaemic heart disease, cancer), frailty, poor functional status, and low quality of life (Franklin et al.; Kim & Crimmins; Dorresteijn et al.; Poortvliet et al.; Sabayan et al.) [30, 31, 45-49].\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** Although grief is not examined, the source outlines the general allostasis–allostatic load model [25, 50, 51]. Allostatic load represents cumulative physiological \"wear and tear\" driven by repeated activation of stress responses via the HPA axis and SAM system [25]. Neuroendocrine stress responses initiate primary physiological shifts—such as rapid increases in blood glucose and blood pressure to supply additional energy—which precede secondary outcomes across the metabolic, inflammatory, and cardiovascular systems [50, 51]. The composite AL index serves as a marker of this cumulative physiological burden on the body [52].\n- **14. Systemic Physiological Responses:** The source evaluates systemic physiological burden across three organ systems: cardiovascular (SBP, DBP, pulse rate), metabolic (LDL-c, HDL-c, triglycerides, HbA1c, waist–hip ratio), and inflammatory (CRP, serum albumin) [1, 10]. Mechanistically, systemic inflammation increases capillary permeability, leading to extravasation of serum albumin into an expanded interstitial space and consequent reductions in circulating serum albumin levels [44].\n- **15. Stress Axes Activation (HPA & SAM):** The source explicitly identifies repeated stimulation of stress responses via the HPA axis and the SAM system as the primary driver of allostatic load [25]. It notes that neuroendocrine stress-response pathways act upstream of metabolic, inflammatory, and cardiovascular changes by triggering rapid energy-mobilizing responses (elevated blood sugar and blood pressure), although these neuroendocrine axes were not directly measured in the cohort [50, 51].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** The study empirically evaluates 10 biomarkers (SBP, DBP, PR, WHR, LDL-c, HDL-c, triglycerides, HbA1c, CRP, serum albumin) and their composite system/total AL scores in relation to all-cause mortality, demonstrating that high total AL (HR 2.37) and inflammatory/cardiovascular system scores predict mortality more strongly than most individual markers [1, 8, 21, 32]. In the cited literature, these biomarkers and AL are descriptively associated with cardiovascular disease (atherosclerosis, cardiac failure, ischaemic heart disease), diabetes, cancer, frailty, poor functional status, and low quality of life [12, 30, 40, 46].\n\n### D. Author-Stated Methodological Limitations\n- **Single-time-point biomarker assessment:** Biomarkers were measured only once at baseline, preventing examination of dynamic longitudinal changes needed to capture the flexibility of stress-response mechanisms across the lifespan [50, 51, 53].\n- **Absence of neuroendocrine biomarkers:** Neuroendocrine markers—considered central to allostasis and initial stress responses—require repeated sampling over 1–2 days, which was not feasible in a single-visit population study [50, 53].\n- **Potential circularity in cut-off selection:** The authors used the empirical shape of each biomarker's association with all-cause mortality (the dependent variable) to define high-risk cut-offs (the independent variable); external validation in independent datasets is required before general research or clinical adoption [51].\n- **Cross-study heterogeneity:** Differences in how AL indices are constructed across studies may affect comparability of results [51].\n\n### E. Items Not Covered in This Source\n1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19, 20.",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Grief\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "de465c96-2d3b-4aa4-9e23-20750daf1323",
+  "sources_used": [
+    "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d"
+  ],
+  "citations": {
+    "1": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "2": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "3": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "4": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "5": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "6": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "7": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "8": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "9": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "10": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "11": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "12": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "13": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "14": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "15": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "16": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "17": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "18": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "19": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "20": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "21": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "22": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "23": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "24": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "25": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "26": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "27": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "28": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "29": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "30": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "31": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "32": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "33": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "34": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "35": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "36": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "37": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "38": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "39": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "40": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "41": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "42": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "43": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "44": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "45": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "46": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "47": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "48": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "49": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "50": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "51": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "52": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+    "53": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d"
+  },
+  "references": [
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 1,
+      "chunk_id": "7c133b04-98bd-4bcb-a2de-6f9d0b8524d9",
+      "cited_text": "Correspondence to Dr Neda Esmailzadeh Bruun- Rasmussen;   neebruun@ gmail. com © Author(s) (or their employer(s)) 2022. Re- use permitted under CC BY- NC. No commercial re- use. See rights and permissions. Published by BMJ. ABSTRACT Objectives The purposes of the present study were to determine the association between (1) 10 individual biomarkers and all- cause mortality; and between (2) allostatic load (AL), across three physiological systems (cardiovascular, inflammatory, metabolic) and all- cause mortality. Design Prospective cohort study. Setting We used data from the Lolland- Falster Health Study undertaken in Denmark in 2016–2020 and used data on systolic blood pressure (SBP) and diastolic blood pressure (DBP), pulse rate (PR), waist–hip ratio (WHR) and levels of low- density lipoprotein cholesterol (LDL- c), high- density lipoprotein cholesterol (HDL- c), triglycerides, glycated haemoglobin A1c (HbA1c), C- reactive protein (CRP) and serum albumin. All biomarkers were divided into quartiles with high- risk values defined as those in the highest (PR, WHR, triglycerides, HbA1c, CRP) or lowest (HDL- c, albumin) quartile, or a combination hereof (LDL- c, SBP, DBP). The 10 biomarkers were combined into a summary measure of AL index. Participants were followed- up for death for an average of 2.6 years. Participants We examined a total of 13 725 individuals aged 18+ years. Primary outcome measure Cox proportional hazard regression (HR) analysis were performed to examine the association between AL index and mortality in men and women. Results All- cause mortality increased with increasing AL index. With low AL index as reference, the HR was 1.33 (95% CI: 0.89 to 1.98) for mid AL, and HR 2.37 (95% CI: 1.58 to 3.54) for high AL. Conclusions Elevated physiological burden measured by mid and high AL index was associated with a steeper increase of mortality than individual biomarkers."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 2,
+      "chunk_id": "c3f9f6a8-51db-4929-a41c-43b2ac8fe039",
+      "cited_text": "This study provides data from the Lolland- Falster Health Study (LOFUS),20 a population- based survey undertaken in 2016–2020 in Lolland- Falster, a rural–provincial region in Denmark with a life expectancy much below the national average,21 and with health problems reported more frequently than in the rest of the country.22 Using the LOFUS data, the purposes of the present study were (1) to determine the association between 10 individual biomarkers and all- cause mortality; and (2) to examine the association between AL, across three physiological systems (cardiovascular, inflammatory, metabolic system) and all- cause mortality. The hypothesis is that AL can be used as an informative tool in predicting future risk of death in the general adult population."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 3,
+      "chunk_id": "cd6b1b04-4a80-40ed-bb28-1929af23437e",
+      "cited_text": "METHODS Study population We undertook a prospective cohort study of participants from LOFUS; a household- based population study with data collected between February 2016 and February 2020. Persons aged 18 years and above were randomly sampled from the Danish Civil Registration System and invited to participate together with the rest of their households. Participation required informed consent. A detailed description of the study protocol20 and information on the socioeconomic determinants of participation23 have been published previously. Persons below 18 years, and pregnant women were excluded from the present study."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 4,
+      "chunk_id": "289ec245-3e64-444c-855a-1058ea3a1a85",
+      "cited_text": "Allostatic load as predictor of mortality: a cohort study from Lolland- Falster, Denmark Neda Esmailzadeh Bruun- Rasmussen   ,1 George Napolitano,2 Christian Christiansen,3 Stig Egil Bojesen,4 Christina Ellervik   ,5,6 Randi Jepsen,1 Knud Rasmussen,5 Elsebeth Lynge1 To cite: Bruun- Rasmussen NE, Napolitano G, Christiansen C, et al.  Allostatic load as predictor of mortality: a cohort study from Lolland- Falster, Denmark. BMJ Open 2022;12:e057136. doi:10.1136/ bmjopen-2021-057136 ► Prepublication history and additional supplemental material for this paper are available online. To view these files, please visit the journal online (http://dx.doi.org/10.1136/ bmjopen-2021-057136)."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 5,
+      "chunk_id": "97d86937-4dfd-429c-b168-659035b515bc",
+      "cited_text": "All-cause mortality LOFUS participants were followed- up for death with data obtained from the Danish Civil Registration System on 26 February 2021. Data management and statistical analyses Observations with missing values in any of the vari-ables were excluded from the analyses (1989 out of 15 714, ie, 12.6%, see online supplemental table 2). Values below the lower limit of detection were replaced with random numbers sampled with replacement from the set { k × 10 ∧ ( −n ) , k = 1, .... , L }  , where n is the variable-"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 6,
+      "chunk_id": "272e7386-c4f5-4fb1-b27d-5f7a2f27a515",
+      "cited_text": "Data management, statistical analyses and plots were done in R V.4.0.3,32 with packages splines,32 survival,33 tidyverse,34 ggrepel35 and ggpubr.36 RESULTS The LOFUS database used for this study included 13 725 persons, of whom 53% were women and 47% men. The median follow- up time was 2.6 years (IQR 1.5) and the median age was 57.6 in women and 59.9 in men. One- fourth of the participants were obese, and one- fifth were current smokers. Presence of cardiovascular disease at the time of LOFUS participation was reported by 28%, diabetes by 5% and cancer by 4%. On the value of total AL index, participants were divided approximately into tertiles; 32% low, 40% mid and 38% high. During the"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 7,
+      "chunk_id": "c227405c-9509-4974-b8ce-450ef0c09ab9",
+      "cited_text": "Characteristics Females Males Total Female death Male death Total death Population 7270 (53) 6455 (47) 13 725 (100) 78 (39) 120 (61) 198 (100) Follow- up time, median (IQR) 2.6 (1.6) 2.7 (1.5) 2.6 (1.5) 2.0 (1.6) 1.9 (1.8) 1.9 (1.8) Median age (IQR) 57.6 (21.9) 59.9 (21.6) 58.7 (22.0) 70.5 (16.4) 74.0 (15.2) 72.8 (16.2) BMI, kg/m2 Underweight 134 (1.8) 42 (0.7) 176 (1.3) 5 (6.4) Not reported 6 (3.0) Normal weight 3038 (41.8) 1862 (28.8) 4900 (35.7) 29 (37.2) 40 (33.3) 69 (34.8) Overweight 2335 (32.1) 2940 (45.5) 5275 (38.4) 26 (33.3) 52 (43.3) 78 (39.4)"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 8,
+      "chunk_id": "be3405fe-5fab-4840-bca1-cab829fe9bd3",
+      "cited_text": "P ro tected  b y co p yrig h t, in clu d in g  fo r u ses related to  text an d  d ata m in in g , A I train in g , an d sim ilar tech n o lo g ies.  . b y g u est o n  M arch  16, 2026 h ttp ://b m jo p en .b m j.co m / D o w n lo ad ed fro m 27 M ay 2022. 10.1136/b m jo p en -2021-057136 o n B M J O p en : first p u b lish ed  as follow- up period, 198 participants died; of these 39% were women and 61% men (table 3). The multivariate Cox proportional hazard regression for individual biomarker and all- cause mortality, adjusted for sex and age and additionally for BMI, reported diseases and smoking, are listed in table 1. For all biomarkers, apart from triglycerides, a high- risk value was associated with an increased mortality level. However, only the HRs for low albumin and high CRP were statistically signifi-cantly elevated; HR 1.54 (95% CI: 1.16 to 2.06) and 1.41 (95% CI: 1.04 to 1.91), respectively."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 9,
+      "chunk_id": "026ddcfa-61b0-49ca-8315-b148f309d351",
+      "cited_text": "triglycerides, albumin, CRP and HbA1c. LDL- c was calcu-lated by using Friedewald formula24 when the plasma triglyceride concentration was below 4.5 mmol/L. Systolic (SBP) and diastolic (DBP) blood pressure were based on three consecutive digital measurements on the upper left arm (apparatus type Welch Allyn Connex proBPO 3400). The mean values of the second and third measurement were used in this study (only one measurement was used if the other was missing). Waist- hip ratio (WHR) was calculated by waist- circumference divided by hip circum-ference. Body mass index (BMI) was defined as weight in kilograms divided by height in metres squared (kg/m2)."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 10,
+      "chunk_id": "3e354ef8-e38a-4e56-8e80-84f4070c71b4",
+      "cited_text": "BMI was divided into underweight (BMI less than 18.5) normal (BMI 18.5–24.9), overweight (BMI 25.0–29.9) or obese (BMI 30.0 or greater); reported diseases into either present or not; and smoking status into never, former or current. Allostatic load scores The AL scores were computed using biomarkers from: the cardiovascular system (CVS) (SBP, DBP and pulse rate (PR)); the metabolic system (MS) (LDL- c, triglycerides, HDL- c, WHR, HbA1c); and the inflammatory system (IS) (CRP, serum albumin). P ro"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 11,
+      "chunk_id": "bcfd8c4d-8bc3-4381-841c-f088758125c5",
+      "cited_text": "tected  b y co p yrig h t, in clu d in g  fo r u ses related to  text an d  d ata m in in g , A I train in g , an d sim ilar tech n o lo g ies.  . b y g u est o n  M arch  16, 2026 h ttp ://b m jo p en .b m j.co m / D o w n lo ad ed fro m 27 M ay 2022. 10.1136/b m jo p en -2021-057136 o n B M J O p en : first p u b lish ed  as Each system- specific AL score was then defined as the number of biomarkers with a high- risk value, hence as an integer value between 0 and 3 for the CVS, 0 and 5 for the MS and 0 and 2 for IS. The AL index was defined as the sum of all scores and divided in three groups based on tertiles contrasting individuals with (AL: 0–2), mid (AL: 3–4) and high (AL: 5–10). Note that, all biomarkers were given equal weight in accordance with previous studies.16 18"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 12,
+      "chunk_id": "d6674a3f-a64f-42fa-ac0a-e8385764e306",
+      "cited_text": "Patient and public involvement Patients were not actively involved in any stage of the present study. Once the paper has been published in the international literature, the key results will be reported also in the local press. Self-reported data From questionnaires, we used data on smoking (never, former, current), and presence of chronic conditions (cardiovascular disease, diabetes, cancer) at the time of participation in LOFUS. Biomarkers Non- fasting blood samples were collected in vacutainer blood collection tubes (Becton, Dickinson and Company; Franklin Lakes, New Jersey, USA) and kept at room temperature until same day analysis at the Department of Clinical Biochemistry at Nykøbing Falster Hospital, accredited by the International Organization for Stan-dardization 15189. We used data on HDL- c, LDL- c,"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 13,
+      "chunk_id": "9414330a-1501-4cff-be2f-1508df177cd6",
+      "cited_text": "In the calculation of AL, biomarkers are most often dichotomised into low and high values based on either a percentile or a predetermined cut- off value.16 However, before doing so, we mapped for each biomarker the association between level of the marker and all- cause mortality, see Method below. For most biomarkers the association was monotonic (see online supplemental figure 1). These biomarkers were then dichotomised according to the sex- specific and age- specific quartiles. For age, we dichotomised at age 60. Some previous studies focused on AL in people aged 60 and above25 26 and we intuitively found it reasonable to distinguish in the same way between ‘young’ and ‘old’ people in our data; age 60 was furthermore the median age of our study population; and with this age- dichotomisation we avoided violations of the model assumption in the statis-tical analysis. We dichotomised biomarkers with high- risk values defined as those in the highest quartile of the sex- specific and age- specific distribution, except for HDL- c and albumin, where the lowest quartile was the high- risk value. For LDL- c, SBP and DBP the associations were U- shaped, and the high- risk values for these biomarkers were therefore defined as including both the lower and the upper quartiles (see online supplemental table 1). For biomarkers with U- shaped associations, we tested out also using octiles as cut- off points. However, this resulted in some violations of the model assumptions in the statis-tical analysis, and for SBP the upper octile cut- off was from a clinical point of view very high. On this basis we used the quartile cut- offs also for the biomarkers with the U- shaped association. For all biomarkers, the highest and lowest quartile of risk scores were either lower or similar to clinical cut- points.27–31"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 14,
+      "chunk_id": "8ee4cad7-2a04-4682-aecd-2d1838f130f0",
+      "cited_text": "specific number of decimals reported in the data and L × 10 ∧ ( −n )   the limit of detection (see online supple- mental table 3). Participants were followed- up from date of participa- tion in the LOFUS study until date of death or end of follow- up on 26 February 2021, whichever came first. In order to define the biomarkers’ high- risk values, we first studied the association between levels of each indi-vidual biomarker and mortality, allowing for possible non- linear relations. This analysis was carried out via Cox proportional- hazard models with biomarker levels as continuous covariates, modelled with natural cubic splines with 2 df (except for LDL- c, where 3 df were used), and further adjusting for sex and age. By graphical inspection, a U- shaped association was found for LDL- c,"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 15,
+      "chunk_id": "f4eff4fc-8ab5-41bb-bbd0-e21779613e1f",
+      "cited_text": "SBP and DBP (see online supplemental figure 1). There-fore, for these biomarkers both the sex and age- specific (ie, below or above age 60) lower and upper quartiles were defined as high risk, while only one quartile for the others (upper or lower, in accordance with the existing literature) (see online supplemental table 1). Associations between all- cause mortality and dichoto-mised biomarkers levels (low/high risk), system- specific AL scores and total AL index, were modelled with Cox proportional- hazard models. Here, we present two models: Model 1, where HRs are adjusted for sex and age; Model 2, where results are further adjusted for BMI, prev-alent diseases and smoking status. HRs for the individual biomarkers (table 1) and for system- specific AL scores (table 2) are mutually adjusted. Proportional hazards assumptions in the above models have been tested using Schoenfeld residuals. Numbers below 5 are not reported. In addition, we report HRs for a one- point increase in the AL index."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 16,
+      "chunk_id": "24fcd1a6-6544-4326-a361-11c4ab274757",
+      "cited_text": "Albumin Low risk 4953 (68.1) 4655 (72.1) 9608 (70.0) 49 (62.8) 54 (45.0) 103 (52.0) High risk 2317 (31.9) 1800 (27.9) 4117 (30.0) 29 (37.2) 66 (55.0) 95 (48.0) AL inflammation system score Low 4027 (55.4) 3692 (57.2) 7719 (56.2) 41 (52.6) 42 (35.0) 83 (41.9) Mid 2350 (32.3) 2108 (32.7) 4458 (32.5) 18 (23.1) 43 (35.8) 61 (30.8) High 893 (12.3) 655 (10.1) 1548 (11.3) 19 (24.4) 35 (29.2) 54 (27.3) Total AL index Low 2306 (31.7) 2112 (32.7) 4418 (32.2) 14 (17.9) 24 (20.0) 38 (19.2) Mid 2882 (39.6) 2599 (40.3) 5481 (39.9) 26 (33.3) 45 (37.5) 71 (35.9)"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 17,
+      "chunk_id": "23d4f0de-b982-4d00-ac13-4584704da473",
+      "cited_text": "High 2082 (28.6) 1744 (27.0) 3826 (27.9) 38 (48.7) 51 (42.5) 89 (44.9) AL, allostatic load; BMI, body mass index; CRP, C- reactive protein; HbA1c, glycated haemoglobin A1c; HDL- c, high- density lipoprotein cholesterol; LDL- c, low- density lipoprotein cholesterol. Table 3 Continued Figure 1 All- cause mortality by level of allostatic load index, as HR (95% CI). AL, allostatic load. P ro tected  b y co p yrig h t, in clu d in g  fo r u ses related to  text an d  d ata m in in g , A I train in g"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 18,
+      "chunk_id": "3c2a86a9-c15a-4075-97d9-a355aa4e8d68",
+      "cited_text": "Obese 1763 (24.3) 1611 (25.0) 3374 (24.6) 18 (23.1) 27 (22.5) 45 (22.7) Smoking Never 3586 (49.3) 2737 (42.4) 6323 (46.1) 21 (26.9) 24 (20.0) 45 (22.7) Former 2342 (32.2) 2425 (37.6) 4767 (34.7) 32 (41.0) 70 (58.3) 102 (51.5) Current 1342 (18.5) 1293 (20.0) 2635 (19.2) 25 (32.1) 26 (21.7) 51 (25.8) Chronic conditions Cardiovascular disease reported 1828 (25.1) 1999 (31.0) 3827 (27.9) 42 (53.8) 60 (50.0) 102 (51.5) Diabetes reported 264 (3.6) 440 (6.8) 704 (5.1) 9 (11.5) 15 (12.5) 24 (12.1)"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 19,
+      "chunk_id": "0d5425fe-2d9b-460b-b25c-66f38c2f78ae",
+      "cited_text": "Table 1 Multivariate Cox proportional hazard regression of all- cause mortality for Lolland- Falster Health Study participants by individual biomarkers Variable Non exposed Exposed HR (95% CI) Model 1* HR (95% CI) Model 2† HDL cholesterol, mmol/L High Low 1.22 (0.88 to 1.69) 1.24 (0.89 to 1.73) LDL cholesterol, mmol/L Mid High and low 1.22 (0.91 to 1.62) 1.13 (0.85 to 1.51) Triglycerides, mmol/L Low High 0.93 (0.66 to 1.32) 0.94 (0.67 to 1.33) Albumin, g/L High Low 1.55 (1.17 to 2.07) 1.54 (1.16 to 2.06)"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 20,
+      "chunk_id": "e1bac835-ece1-41f1-8480-c68d9fc187c1",
+      "cited_text": "CRP, mg/L Low High 1.42 (1.05 to 1.92) 1.41 (1.04 to 1.91) HbA1c, mmol/mol Low High 1.25 (0.93 to 1.68) 1.24 (0.90 to 1.71) Systolic blood pressure, mm Hg Mid High and low 1.20 (0.90 to 1.61) 1.17 (0.88 to 1.57) Diastolic blood pressure, mm Hg Mid High and low 1.31 (0.98 to 1.76) 1.28 (0.95 to 1.72) Pulse rate, PM High Low 1.34 (0.99 to 1.81) 1.23 (0.91 to 1.66) Waist–hip ratio Low High 1.02 (0.74 to 1.41) 1.08 (0.76 to 1.52) *Adjusted for age and sex. †Additionally adjusted for body mass index, reported diseases and smoking status. CRP, C- reactive protein; HbA1c, glycated haemoglobin A1c; HDL, high- density lipoprotein; LDL, low- density lipoprotein; PM, per minute."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 21,
+      "chunk_id": "83efc31e-9701-4cba-9808-aa82991b5628",
+      "cited_text": "The HR for all- cause mortality increased with increasing level of the AL from low as the reference over mid to high, table 2 and figure 1. For the IS AL score, the HR was 1.02 (95% CI: 0.73 to 1.42) for mid AL, and 2.38 (95% CI: 1.67 to 3.39) for high AL. For the MS AL score, the HRs were 1.18 (95% CI: 0.75 to 1.85) and 1.54 (95% CI: 1.00 to 2.38), respectively. For the CVS AL score, the HRs were 1.65 (95% CI: 1.02 to 2.65) and 1.89 (95% CI: 1.20 to 2.99), respectively. The gradient for the total AL index was a HR of 1.33 (95% CI: 0.89 to 1.98) for mid AL, and 2.37 (95% CI: 1.58 to 3.54) for high AL. HRs for one unit increase in AL (continuous AL) was 1.23 (1.14–1.32) when adjusted for age and sex, and 1.22 (1.13–1.32), when additionally adjusted for BMI, reported diseases and smoking status."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 22,
+      "chunk_id": "3cd9f1ad-1162-4173-93e0-63fb3e19e3d6",
+      "cited_text": "Continuous allostatic load measure     1.23 (1.14 to 1.32) 1.22 (1.13 to 1.32) Inflammatory system score Low Mid 1.03 (0.74 to 1.44) 1.02 (0.73 to 1.42) High 2.39 (1.69 to 3.38) 2.38 (1.67 to 3.39) Metabolic system score Low Mid 1.19 (0.76 to 1.86) 1.18 (0.75 to 1.85) High 1.54 (1.02 to 2.33) 1.54 (1.00 to 2.38) Cardiovascular system score Low Mid 1.73 (1.08 to 1.78) 1.65 (1.02 to 2.65) High 2.06 (1.31 to 3.24) 1.89 (1.20 to 2.99) *Adjusted for age and sex. †Additionally adjusted for body mass index, reported diseases and smoking status."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 23,
+      "chunk_id": "b0378914-113d-4490-9bb3-2f2f7c2bfaf2",
+      "cited_text": "DISCUSSION In this population- based study from a rural–provincial area of Denmark, we followed the adult population up for a median period of 2.6 years. High levels of indi-vidual biomarkers were overall associated with increased mortality, but most of them at a modest level of 20%–30%, and statistically significantly elevated for only CRP and albumin. High levels of physiological system- specific AL scores were associated with increased mortality at the level of 50%–140%; statistically significantly for the IS and CVS, and at borderline of significance for the MS."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 24,
+      "chunk_id": "cf5b8671-0be1-4ecf-9e38-63e6c27c0109",
+      "cited_text": "Howard and Sparks40 studied 11 733 participants from NHANES. Imputation was used to estimate missing values. Their AL measure was based on DBP, SBP, PR, total cholesterol, HDL- c, triglycerides, HbA1c, BMI, Table 2 Multivariate Cox proportional hazard regression of all- cause mortality for Lolland- Falster Health Study participants by allostatic load index Variable Reference Level HR (95% CI) Model 1* HR (95% CI) Model 2† Allostatic load index Low Mid 1.39 (0.94 to 2.06) 1.33 (0.89 to 1.98) High 2.45 (1.68 to 3.59) 2.37 (1.58 to 3.54)"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 25,
+      "chunk_id": "a75c059f-09a0-4f57-b518-169a4a111b02",
+      "cited_text": "The concept of allostatic load (AL) refers to the ‘wear and tear’ of the body resulting from repeated stimulation of stress responses via the hypothalamic–pituitary–adrenal axis and the sympathetic- adrenal- medullary system.12 As a latent variable, AL cannot be directly measured but it can be estimated using an AL index, which is composite of biomarkers from multiple organ systems integrated into a single score. The first AL developed by Seeman et al in 1997 included 10 biomarkers monitoring various physiological systems.13 However, the type and number of biomarkers used in published studies have ranged from 6 to 24.14 The most frequently used Al construct, origi- nally proposed by Gruenewald et al in 2012,15"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 26,
+      "chunk_id": "6e84dace-20ed-4272-94e9-c3aa778e2ffe",
+      "cited_text": "11 Doran B, Zhu W, Muennig P. Gender differences in cardiovascular mortality by C- reactive protein level in the United States: evidence from the National health and nutrition examination survey III. Am Heart J 2013;166:45–51. 12 McEwen BS, Gianaros PJ. Central role of the brain in stress and adaptation: links to socioeconomic status, health, and disease. Ann N Y Acad Sci 2010;1186:190–222. 13 Seeman TE, Singer BH, Rowe JW. Price of adaptation- allostatic load and its health consequences MacArthur studies of successful aging. Arch Intern Med 19991997;157:2259–68."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 27,
+      "chunk_id": "045949ee-d93b-4482-8e42-b6899528858e",
+      "cited_text": "58 Juster R- P, McEwen BS, Lupien SJ. Allostatic load biomarkers of chronic stress and impact on health and cognition. Neurosci Biobehav Rev 2010;35:2–16. 59 Li Y, Rosemberg M- AS, Dalton VK, et al. Exploring the optimal allostatic load scoring method in women of reproductive age. J Adv Nurs 2019;75:2548–58. 60 McEwen BS, Stellar E. Stress and the individual. mechanisms leading to disease. Arch Intern Med 1993;153:2093–101. 61 McEwen BS, Stress MBS. Stress, adaptation, and disease. allostasis and allostatic load. Ann N Y Acad Sci 1998;840:33–44."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 28,
+      "chunk_id": "398146fb-71ab-4d3f-aad2-1ad394187eee",
+      "cited_text": "h ttp ://b m jo p en .b m j.co m / D o w n lo ad ed fro m 27 M ay 2022. 10.1136/b m jo p en -2021-057136 o n B M J O p en : first p u b lish ed  as P ro tected  b y co p yrig h t, in clu d in g  fo r u ses related to  text an d  d ata m in in g , A I train in g , an d sim ilar tech n o lo g ies.  . b y g u est o n  M arch  16, 2026 h ttp ://b m jo p en .b m j.co m / D o w n lo ad ed fro m 27 M ay 2022. 10.1136/b m jo p en -2021-057136 o n B M J O p en : first p u b lish ed  as includes 24 biomarkers. It has been suggested that in the calculation of AL, the threshold of risk for each biomarker should be obtained by the quartiles or quintiles of the values of the biomarker.16 AL has been reported to be a better predictor of mortality than individual biomarkers, however, there are still gaps in the understanding of the associations.17 18 AL has been suggested also as a tool for allocation of nursing resources.19"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 29,
+      "chunk_id": "4f698030-4966-44f7-98ea-2a11e85ceb0f",
+      "cited_text": "14 Hastings WJ, Almeida DM, Shalev I. Conceptual and analytical overlap between allostatic load and systemic biological aging measures: analyses from the National survey of midlife development in the United States. J Gerontol A Biol Sci Med Sci 2021:glab187. 15 Gruenewald TL, Karlamangla AS, Hu P, et al. History of socioeconomic disadvantage and allostatic load in later life. Soc Sci Med 2012;74:75–83. 16 Duong MT, Bingham BA, Aldana PC, et al. Variation in the calculation of allostatic load score: 21 examples from NHANES. J Racial Ethn Health Disparities 2017;4:455–61."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 30,
+      "chunk_id": "a0923565-f615-4c05-a3a8-cc8e44974df5",
+      "cited_text": ", an d sim ilar tech n o lo g ies.  . b y g u est o n  M arch  16, 2026 h ttp ://b m jo p en .b m j.co m / D o w n lo ad ed fro m 27 M ay 2022. 10.1136/b m jo p en -2021-057136 o n B M J O p en : first p u b lish ed  as High level of CRP and low level of albumin have thus previously been linked with a variety of health outcomes including morbidity and mortality.7 8 43 We found a U- shaped association between LDL- c and mortality. Elevated LDL- c is a well- established risk factor of atherosclerosis and cardiovascular disease, and the general perception is that high level of LDL- c is associ-ated with an increased risk of morbidity and mortality.44 45 Nevertheless, studies on the association between LDL- c levels and mortality have provided conflicting results. Some studies found increasing level of LDL- c to be asso-ciated with lower mortality,546 and some studies found no association.45 47 48 However, most studies were conducted in elderly people often with an intake of lipid- lowering agents. A more recent study in young Koreans found an association between low level of LDL- c and an increased risk of cancer, cardiovascular and all- cause mortality.49 These findings were supported by a Chinese study of participants aged 40+ years.50 A recent Danish study among 108 243 individuals aged 20–100 years found the lowest all- cause mortality at an LDL- c concentration of 3.6 mmol/L (140 mg/dL), and higher mortality at both lower and higher levels.51 Our findings for LDL- c were thus in accordance with these recent observations. Seplaki et al suggested that both high and low ends of the risk continuum for the construct of AL could be more informative than simply using high- risk quartiles. They assigned a value of ‘1’ for values above the 75th percentile and below the 25th percentile of the distribution, and a value of ‘0’ for intermediate values.52"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 31,
+      "chunk_id": "f36616a2-4aa0-4c74-b5d8-56d5aa47e798",
+      "cited_text": "52 Seplaki CL, Goldman N, Glei D, et al. A comparative analysis of measurement approaches for physiological dysregulation in an older population. Exp Gerontol 2005;40:438–49. 53 Franklin SS, Gokhale SS, Chow VH, et al. Does low diastolic blood pressure contribute to the risk of recurrent hypertensive cardiovascular disease events? the Framingham heart study. Hypertension 2015;65:299–305. 54 Kim JK, Crimmins EM, Pressure B. Blood pressure and mortality: joint effect of blood pressure measures. J Clin Cardiol Cardiovasc Ther 2020;2:1009."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 32,
+      "chunk_id": "7d3c5e32-2757-44d9-a1c6-364368f07fdd",
+      "cited_text": "The composite measure of total AL index was a strong predictor of all- cause mortality. Persons with a high versus low total AL index had about 2.5 times the mortality. The total AL index was thus a better predictor of all- cause mortality than individual biomarkers and the MS and CVS AL scores, a pattern consistent with previous studies.16 18 37 The most comprehensive studies on AL and mortality all used data from the National Health and Nutrition Examination Survey (NHANES). Borrell et al38 examined 12- year mortality by using data from 13 715 adults aged 25+ years of whom 2491 had died. They calculated AL based on nine biomarkers; albumin, CRP, total choles-terol, HDL- c, HbA1c, WHR, SBP, DBP and PR. Using a clinical cut- off AL score, they found that, compared with persons with an AL score of ≤1, those with AL scores of 2 and 3+ had adjusted HRs of 1.40 (95% CI: 1.11 to 1.76) and 1.88 (95% CI: 1.56 to 2.26), respectively."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 33,
+      "chunk_id": "5efaaba0-a4e4-4055-aef8-db0f3723af02",
+      "cited_text": "Levine and Crimmins39 examined 10- year all- cause and disease- specific mortality. In total, 15 042 persons were eligible, but biomarker data were available for only 9942 adults aged 30+, of whom 1076 had died. They included data on albumin, CRP, WHR, total choles-terol, HDL- c, HbA1c, PR, SBP and DBP. For each of the nine biomarkers, a person was classified as high or low based on clinical cut- off points, and the AL score was the number of biomarkers classified as high. In addition, an expanded AL score included 5 additional biomarkers defined by quintiles; and a continuous AL score used a continuous z- score measure for all 14 biomarkers. For the first AL score, a HR of 2.75 (p<0.001) was found for all- cause mortality when persons with the highest quintile of AL were compared with those with the lowest. Somewhat stronger gradients were found for the expanded; 3.62 (p<0.0001) and continuous; 6.97 (p<0.0001), ALs."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 34,
+      "chunk_id": "88607685-70f3-4dc8-a9a2-0d1dad002b87",
+      "cited_text": "LDL- c Low risk 3459 (47.6) 2989 (46.3) 6448 (47.0) 31 (39.7) 51 (42.5) 82 (41.4) Continued P ro tected  b y co p yrig h t, in clu d in g  fo r u ses related to  text an d  d ata m in in g , A I train in g , an d sim ilar tech n o lo g ies.  . b y g u est o n  M arch  16, 2026 h ttp ://b m jo p en .b m j.co m / D o w n lo ad ed fro m 27 M ay 2022. 10.1136/b m jo p en -2021-057136 o n B M J O p en : first p u b lish ed  as albumin and CRP. They found that a one- unit increase in AL represented a 7% increase in risk of death when adjusted for age, sex, ethnicity, socioeconomic status and health behaviour."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 35,
+      "chunk_id": "9ff167ae-967b-494d-8839-3c56563afc95",
+      "cited_text": "The National Child Development Study was followed- up for deaths from birth in 1958 to 1 December 2013, that is, to the age of 55 years.18 AL based on 10 biomarkers was calculated and divided into three levels. All- cause mortality for persons with mid or high AL was compared with that of persons with low AL, and adjusted for early life, childhood, young and adulthood confounders. The HR of death was 1.71 (95% CI: 1.07 to 2.72) for persons with mid AL, and 2.57 (95% CI: 1.59 to 4.15) for those with high AL. The association between AL and all- cause mortality was stronger than the associations between of the individual 10 biomarkers and all- cause mortality."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 36,
+      "chunk_id": "1bda0e88-ce61-44b1-9cb8-d2f9584b5136",
+      "cited_text": "The NHANES studies vary in number of participants included in the studies, in length of follow- up for mortality, in biomarkers included, in the definition of AL and in methods used for AL calculation. Nevertheless, all the studies indicated that all- cause mortality increased with increasing AL. The study by Borell et al38 is the one meth- odologically most similar to our study and the gradient of 1.88 (95% CI: 1.56 to 2.26) is compatible with the 1 of 2.37 (95% CI: 1.58 to 3.54) found in our study, and so is the gradient of 2.57 (95% CI: 1.59 to 4.15) found in the National Child Development Study."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 37,
+      "chunk_id": "bf03b11d-3dfe-40bb-a1c0-c7deb0853f55",
+      "cited_text": "17 Mauss D, Li J, Schmidt B, et al. Measuring allostatic load in the workforce: a systematic review. Ind Health 2015;53:5–20. 18 Castagné R, Garès V, Karimi M, et al. Allostatic load and subsequent all- cause mortality: which biological markers drive the relationship? findings from a UK birth cohort. Eur J Epidemiol 2018;33:441–58. 19 Howard DC. Signal detection to measure allostatic load. J Nurs Scholarsh 2021;53:351–7. 20 Jepsen R, Egholm CL, Brodersen J, et al. Lolland- Falster health study: study protocol for a household- based prospective cohort study. Scand J Public Health 2020;48:382–90."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 38,
+      "chunk_id": "433c9f54-80f4-4fb7-a0df-f78bb36e8467",
+      "cited_text": "34 Wickham H, Averick M, Bryan J, et al. Welcome to the Tidyverse. J Open Source Softw 2019;4:1686. 35 Slowikowski K. ggrepel: Automatically Position Non- Overlapping Text Labels with 'ggplot2'. R package version 0.9.1, 2021. Available: https://CRAN.R-project.org/package=ggrepel 36 Kassambara A. ggpubr: 'ggplot2' Based Publication Ready Plots. R package version 0.4.0., 2020. Available: https://CRAN.R-project.org/ package=ggpubr 37 Robertson T, Beveridge G, Bromley C. Allostatic load as a predictor of all- cause and cause- specific mortality in the general population: evidence from the Scottish health survey. PLoS One 2017;12:e0183297."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 39,
+      "chunk_id": "06c1bebb-7805-4d06-9df2-60568a26531b",
+      "cited_text": "38 Borrell LN, Dallo FJ, Nguyen N. Racial/Ethnic disparities in all- cause mortality in U.S. adults: the effect of allostatic load. Public Health Rep 2010;125:810–6. 39 Levine ME, Crimmins EM. A comparison of methods for assessing mortality risk. Am J Hum Biol 2014;26:768–76. 40 Howard JT, Sparks PJ. The effects of allostatic load on racial/ethnic mortality differences in the United States. Popul Res Policy Rev 2016;35:421–43. 41 Marnell L, Mold C, Du Clos TW. C- Reactive protein: ligands, receptors and role in inflammation. Clin Immunol 2005;117:104–11."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 40,
+      "chunk_id": "891cfa5a-311c-44a2-afa1-e59066f169ff",
+      "cited_text": "INTRODUCTION Biological markers (biomarkers) were orig-inally defined as ‘cellular, biochemical or molecular alterations that are measurable in biological media such as cells, human tissues or fluids’.1 Later the definition was extended to include ‘indicators of normal biological processes, pathogenic processes and phar-macological responses to therapeutic inter-ventions’.2 In clinical settings, measurement of biomarkers in blood samples is used to detect and diagnose medical conditions. Biomarkers as independent predictors of all- cause mortality are therefore of considerable clinical and research interest;3 dyslipidaemia including high levels of triglycerides and low- density lipoprotein cholesterol (LDL- c), and low levels of high- density lipoprotein choles-terol (HDL- c), have been reported to be inde-pendent risk factors for all- cause mortality.4–6 Lower levels of albumin7 and higher levels of C- reactive protein (CRP),8 and glycated haemoglobin A1c (HbA1c)9 have likewise been linked to mortality. Also, there is some evidence that the relationship between some of these biomarkers and all- cause mortality varies across sex and age groups.10 11"
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 41,
+      "chunk_id": "45f25c25-c9b0-4d99-a6b2-7ad7644094eb",
+      "cited_text": "REFERENCES  1 Hulka BS. Overview of biological markers. In: Hulka BS, Griffith JD, Wilcosky TC, eds. Biological markers in epidemiology. New York: Oxford University Press, 1990: 3–15. 2 Naylor S. Biomarkers: current perspectives and future prospects. Expert Rev Mol Diagn 2003;3:525–9. 3 Peto MV, De la Guardia C, Winslow K, et al.  MortalityPredictors. org: a manually- curated database of published biomarkers of human all- cause mortality. Aging 2017;9:1916–25. 4 Liu J, Zeng FF, Liu ZM. Effects of blood triglycerides on cardiovascular and all- cause mortality: a systematic review and meta- analysis of 61 prospective studies. Lipids Health Dis;2013:159."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 42,
+      "chunk_id": "25b153b2-b909-4968-afba-8efa1be80738",
+      "cited_text": "5 Schupf N, Costa R, Luchsinger J, et al. Relationship between plasma lipids and all- cause mortality in nondemented elderly. J Am Geriatr Soc 2005;53:219–26. 6 Zhong G- C, Huang S- Q, Peng Y, et al. Hdl- C is associated with mortality from all causes, cardiovascular disease and cancer in a J- shaped dose- response fashion: a pooled analysis of 37 prospective cohort studies. Eur J Prev Cardiol 2020;27:1187–203. 7 Levitt D, Levitt M. Human serum albumin homeostasis: a new look at the roles of synthesis, catabolism, renal and gastrointestinal excretion, and the clinical value of serum albumin measurements. Int J Gen Med;9:229–55."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 43,
+      "chunk_id": "db6cac1b-0a33-4a63-bc4e-571fdca3f1bf",
+      "cited_text": "8 Li Y, Zhong X, Cheng G, et al. Hs- CRP and all- cause, cardiovascular, and cancer mortality risk: a meta- analysis. Atherosclerosis 2017;259:75–82. 9 Sakurai M, Saitoh S, Miura K, et al. Hba1C and the risks for all- cause and cardiovascular mortality in the general Japanese population: nippon DATA90. Diabetes Care 2013;36:3759–65. 10 Ravnskov U, Diamond DM, Hama R, et al. Lack of an association or an inverse association between low- density- lipoprotein cholesterol and mortality in the elderly: a systematic review. BMJ Open 2016;6:e010401."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 44,
+      "chunk_id": "e1910c69-d4db-4faf-ac9a-525e95a8b306",
+      "cited_text": "For individual biomarkers in our study, HRs were highest for CRP and albumin. CRP is the prototyp-ical acute- phase response protein that increases during systemic inflammation,41 while albumin is a major compo-nent of plasma protein, required for transportation and to maintain oncotic pressure, acid–base function, micro-vascular permeability and to prevent platelet aggrega-tion.42 Inflammation increases capillary permeability and thereby escape of serum albumin, leading to expansion of interstitial space and increasing the distribution volume of albumin causing lower serum albumin concentrations."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 45,
+      "chunk_id": "6d9775b8-b472-4ab9-9140-b27a3e2a724f",
+      "cited_text": "42 Doweiko JP, Nompleggi DJ. The role of albumin in human physiology and pathophysiology, part III: albumin and disease states. JPEN J Parenter Enteral Nutr 1991;15:476–83. 43 Soeters PB, Wolfe RR, Shenkin A. Hypoalbuminemia: pathogenesis and clinical significance. JPEN J Parenter Enteral Nutr 2019;43:181–93. 44 Mortensen MB, Nordestgaard BG. Elevated LDL cholesterol and increased risk of myocardial infarction and atherosclerotic cardiovascular disease in individuals aged 70- 100 years: a contemporary primary prevention cohort. Lancet 2020;396:1644–52."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 46,
+      "chunk_id": "044d5df7-1c70-4de4-bfb2-66d3c83a435f",
+      "cited_text": "We found both higher and lower levels of DBP to be associated with an increased mortality, and a similar tendency was indicated for SBP. The association between lower BP and mortality is still of discussion.53–55 Most studies have found this association among elderly people and linked it to chronic disease, for example, cardiovas-cular disease (cardiac failure or ischaemic heart disease), cancer, poor functional status or frailty. Low BP has also been associated with poor function and low quality of life,56 57 but in previous studies only the highest quartile or the clinical cut- off value have been used as predictor of all- cause mortality."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 47,
+      "chunk_id": "a87a7ea2-4503-4665-94bb-a46817883c55",
+      "cited_text": "45 Kronmal RA, Cain KC, Ye Z, et al. Total serum cholesterol levels and mortality risk as a function of age. A report based on the Framingham data. Arch Intern Med 1993;153:1065–73. 46 Bathum L, Depont Christensen R, Engers Pedersen L, et al. Association of lipoprotein levels with mortality in subjects aged 50 + without previous diabetes or cardiovascular disease: a population- based register study. Scand J Prim Health Care 2013;31:172–80. 47 Psaty BM, Anderson M, Kronmal RA, et al. The association between lipid levels and the risks of incident myocardial infarction, stroke, and total mortality: the cardiovascular health study. J Am Geriatr Soc 2004;52:1639–47."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 48,
+      "chunk_id": "4573240c-78c9-4e87-8ebe-2c5d0df2ccc4",
+      "cited_text": "48 Fried LP, Kronmal RA, Newman AB, et al. Risk factors for 5- year mortality in older adults: the cardiovascular health study. JAMA 1998;279:585–92. 49 Sung KC, Huh JH, Ryu S. Low levels of low- density lipoprotein cholesterol and mortality outcomes in Non- Statin users. J Clin Med;8:1571. 50 JM L, MY W, Yang ZM. Low LDL- C levels are associated with risk of mortality in a Chinese cohort study. Endocrine 2021. 51 Johannesen CDL, Langsted A, Mortensen MB. Association between low density lipoprotein and all cause and cause specific mortality in Denmark: prospective cohort study. BMJ 2021;372:n422."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 49,
+      "chunk_id": "17e97473-5a15-4e55-86aa-2914e282ebdc",
+      "cited_text": "55 Dorresteijn JAN, van der Graaf Y, Spiering W, et al. Relation between blood pressure and vascular events and mortality in patients with manifest vascular disease: J- curve revisited. Hypertension 2012;59:14–21. 56 Poortvliet RKE, de Ruijter W, de Craen AJM, et al. Blood pressure trends and mortality: the Leiden 85- plus study. J Hypertens 2013;31:63–70. 57 Sabayan B, Oleksik AM, Maier AB, et al. High blood pressure and resilience to physical and cognitive decline in the oldest old: the Leiden 85- plus study. J Am Geriatr Soc 2012;60:2014–9."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 50,
+      "chunk_id": "941c9fc9-6d9c-44a6-a515-21c0d9ab1bf3",
+      "cited_text": "Our study also had some limitations. First, the choice of biomarkers used to construct the AL index. The AL theory emphasises the importance of measuring dysreg-ulation across different physiological systems, including biomarkers from the neuroendocrine, CVS, MS and IS.13 The neuroendocrine system (stress response) is believed to play a key role in allostasis and subsequent AL, as a series of physiological changes takes place before initial stress responses occur (such as rapid increases in blood sugar and BP that supply the body with additional energy). However, biomarkers from the neuroendocrine system are difficult to measure, as repeated measurements over 1–2 days are recommended. These requirements cannot be fulfilled in population studies, where participants are examined only once, and biomarkers from the neuroen-docrine system were therefore not available for our study."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 51,
+      "chunk_id": "4eb8a443-84b4-4937-a4c9-d6dbb77c5456",
+      "cited_text": "Second, the initial stress responses are followed by secondary outcomes from the MS, IS and CVS, and these markers were all available in our data. Nevertheless, greater sensitivity could have been achieved by studying the dynamic changes over time in these markers to fully capture the flexibility of stress response mechanisms across the lifespan. Finally, differences across studies in construction of AL indices could influence the comparison of results. We used the shape of the association between level of a given biomarker and all- cause mortality as the basis for the cate-gorisation of the biomarker into low and high values. One can argue therefore that our analysis was circular in the way that we used outcome on the dependent variable to categorise levels of the independent variable. We believe that this was justifiable in the context here where the purpose was to optimise the predictive power of the AL index. However, validation in other data sets are needed before our approach can be recommended for research in general and for eventual clinical use."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 52,
+      "chunk_id": "1be0f757-79c5-4fa4-b33f-9539517a67eb",
+      "cited_text": "Conclusion Our findings demonstrated that an optimally constructed AL index was a strong predictor of all- cause mortality. This supported the conceptual validity of AL as an effec-tive marker of the cumulative physiological burden on the body. These findings can contribute to the evidence for the use of an AL index as a basis for targeted efforts P ro tected  b y co p yrig h t, in clu d in g  fo r u ses related to  text an d  d ata m in in g , A I train in g , an d sim ilar tech n o lo g ies.  ."
+    },
+    {
+      "source_id": "5640f0d9-4a2d-4d62-9dfd-8c0882bb6a6d",
+      "citation_number": 53,
+      "chunk_id": "a540de78-4bb4-42ed-b035-1a0fddb31c3b",
+      "cited_text": "STRENGTHS AND LIMITATIONS OF THIS STUDY ⇒ Analysis based on a large population- based health study. ⇒ Complete follow- up for death via linkage with Danish Civil Registration System. ⇒ Biomarkers from only one point in time. ⇒ No biomarker from neuroendocrine system available. P ro tected  b y co p yrig h t, in clu d in g  fo r u ses related to  text an d  d ata m in in g , A I train in g , an d sim ilar tech n o lo g ies.  . b y g u est o n  M arch  16, 2026 h ttp ://b m jo p en .b m j.co m"
+    }
+  ]
+}

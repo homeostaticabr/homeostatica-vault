@@ -1,0 +1,84 @@
+## Source (5) — Neural signatures of betrayal aversion: an fMRI study of trust - PMC
+
+- **UUID:** `acab8a03-2ab7-4907-94bd-6ec9f562c99e`
+- **URL:** https://pmc.ncbi.nlm.nih.gov/articles/PMC3973250/
+- **Char count:** `59106` | **Extracted:** 05/12/2026 16:47
+
+### 0. Vancouver Metadata & Study Profile
+- **Authors:** Aimone JA, Houser D, Weber B [1, 2].
+- **Exact Full Title:** Neural signatures of betrayal aversion: an fMRI study of trust [1].
+- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Proc Biol Sci* (*Proceedings of the Royal Society B: Biological Sciences*), 2014 May 7; 281(1782): 20132127; doi: 10.1098/rspb.2013.2127; PMCID: PMC3973250; PMID: 24648217; URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC3973250/ [1, 3-5].
+- **Study Design:** Experimental functional magnetic resonance imaging (fMRI) and behavioural economic study using a within- and between-subject design with one-shot binary trust games (human counterpart vs. computer-mediated random draw) [6-8].
+- **Population / Sample:** Sixty healthy adult human participants in total [9]. Thirty participants (15 males, 15 females) were recruited at the University of Bonn, Germany, and completed the investor role inside an fMRI scanner; ages ranged from 18 to 40 years (mean = 25.2 years, SD = 3.78 years), and all were right-handed (Edinburgh Handedness Scale) with no neurological or psychiatric diseases [7, 9]. Two fMRI participants were excluded from the neural analysis because they chose the same option on every trial [9]. The remaining 30 participants were recruited at George Mason University (Arlington, Virginia, USA) and completed the trustee role at a computer terminal [7, 9].
+
+---
+
+### A. Empirical Measurements & Own Findings
+- **Experimental Tasks & Protocol:**
+  - Participants in the fMRI scanner (investors) completed 82 trials of a one-shot binary trust game adapted from Aimone & Houser, choosing either to trust (tripling the endowment, with final payoff determined by the trustee's binary choice to reciprocate with an even split or betray with an uneven split) or not to trust (a safe option splitting the endowment evenly) [6, 7].
+  - Forty-one trials were standard human-counterpart trust games where betrayal aversion influences decisions, and 41 trials were computer-mediated trust games where a computer randomly drew (without replacement) from the session's pool of human trustee decisions [6, 7, 10]. Computer mediation kept altruism, inequity aversion, loss aversion, and subjective social/monetary risk expectations constant while shielding investors from knowing their own counterpart's betrayal decision [10].
+  - Forty-one endowment payoff amounts ranged from 3 EUR to 7 EUR in 0.10 EUR increments across both conditions [7]. Each trial consisted of an option-screen, a decision-screen (responses recorded via Nordic Neurolab grips), and a fixation-screen, preceded by two sample trials in the scanner [7]. Participants were paid according to one randomly selected trial plus a show-up fee (10 EUR in Bonn; 7 USD in Arlington) [7].
+- **Psychometric & Behavioural Measures:**
+  - Edinburgh Handedness Scale (screening), Machiavellianism IV scale (Mach-IV), and Consideration of Future Consequences (CFC) were administered prior to the task (results for Mach-IV and CFC are not reported) [9].
+  - Behavioural trust rates (percentage of trusting choices), binary classification into betrayal-averse (BA) vs. non-betrayal-averse (NBA) based on individual significance of the computer-minus-human trust rate difference, and a continuous betrayal aversion metric (difference in the number of safe options chosen between human and computer-mediated conditions) [11-13].
+- **Neuroimaging Parameters & Modelling:**
+  - Acquired on a 3.0 T Trio Scanner (Siemens) with an 8-channel head coil using axial AC–PC T2*-weighted EPI sequences covering the whole brain including the midbrain (TR = 2500 ms, TE = 45 ms, 3 mm slice thickness, 64 × 64 matrix, ~25 min, ~400 scans) [8].
+  - Preprocessed and analysed in SPM8 (realignment, slice-time correction, normalization to canonical EPI template, 8 mm Gaussian smoothing, 3 × 3 × 3 mm voxels) using a first-level GLM (factors: counterpart [human, computer] and options [Option 1, Option 2]), a second-level full factorial model, and anatomical identification via WFU Pickatlas [14, 15].
+- **Behavioural Findings:**
+  - **Overall trust rate:** Trust was significantly higher when betrayal aversion was removed via the computer mediator (62.76%) than in the human counterpart condition (49.43%; *p* < 0.01, two-tailed paired Wilcoxon) [11].
+  - **Gender differences:** The behavioural effect was driven primarily by males (n = 15), whose trust increased significantly from 51.38% (human condition) to 71.22% (computer condition; *p* < 0.01) [11]. Females showed no significant behavioural difference between conditions (47.48% human vs. 54.31% computer; *p* = 0.19) [11].
+  - **Individual differences:** Out of 30 investors, 8 were classified as significantly BA (7 at *p* < 0.05; 1 at *p* < 0.1) [12].
+- **fMRI Findings:**
+  - **Human > Computer counterpart:** Greater BOLD activation in the right anterior insular cortex [40/22/3], medial frontal cortex [0/22/41], and right dorsolateral prefrontal cortex [35/44/33] [16]. The opposite contrast (Computer > Human) yielded no significant activation [16].
+  - **Trust > Safe choice (regardless of counterpart):** Greater BOLD activity in the right anterior insular cortex [41/8/3] and mid-anterior cingulate [–5/16/40] [17].
+  - **Interaction (Trust choice × Human vs. Computer counterpart):** Significantly higher activation in the right anterior and posterior insular cortex [41/17/1; 33/–10/19] when choosing to trust a human counterpart compared with a computer mediator [17].
+  - **Safe choice (Human vs. Computer):** No significant neural difference between human and computer conditions when choosing the safe (non-trust) option [17].
+  - **BA vs. NBA & Parametric Analysis:** BA subjects exhibited greater insular activity than NBA subjects when choosing the risky (trust) option with a human counterpart [42/17/1], with no significant neural influence of gender [12]. Using the continuous betrayal aversion measure, higher betrayal aversion was positively associated with greater insular activity when choosing the risky option with a human counterpart compared with a computer mediator (*p* < 0.05, FWE) [49/11/–2] [13].
+
+---
+
+### B. Secondary Literature & Mechanisms Cited
+- **Trust vs. Risk & Betrayal Aversion:** Efficient economic interactions rely on trust (Fehr, 2009), and behavioural studies distinguish trust (strategic uncertainty) from risk (state uncertainty) (Bohnet & Zeckhauser, 2004; Bohnet et al., 2008; Houser et al., 2010; Aimone & Houser, 2011, 2012, 2013) [18, 19]. Betrayal aversion is empirically distinct from risk aversion and anxiety (Aimone, Ball, & King-Casas, 2014) [20, 21].
+- **Clinical & Applied Relevance:** Neuroimaging of trust environments has informed medicine (Riedl & Javor, 2012; Javor et al., 2013) and behavioural/psychological conditions such as borderline personality disorder (King-Casas et al., 2008) [18, 19, 21].
+- **Neural Differentiation of Strategic vs. Non-Social Uncertainty:** Decisions under non-social risk show relatively greater posterior parietal cortex activation, whereas strategic uncertainty/trust recruits the lateral prefrontal cortex (Huettel et al., 2006; Hsu et al., 2005; Bach et al., 2009) [19, 21, 22]. Differences in social vs. non-social risk sensitivity trace to amygdala activity (Lauharatanahirun et al., 2012; van Honk et al., 2013) [21, 22].
+- **Insula, Emotion Regulation, and Emotional Anticipation:** The medial frontal cortex and right dorsolateral prefrontal cortex are implicated in emotion regulation (Delgado et al., 2008) [16, 21]. The anterior insula is linked to heightened negative affective states and financial risk taking (Wu et al., 2012; Kuhnen & Knutson, 2005) [16, 19, 21], evaluating trustworthiness of unfamiliar faces as a marker of changing bodily states from negative emotions (Winston et al., 2002) [20, 21], social emotions (Lamm & Singer, 2010) [20, 21], and both evaluating acute bodily states and predicting/anticipating future emotional states in risky contexts (Singer & Lamm, 2009; Lamm & Singer, 2010; Rudorf et al., 2012) [19-21].
+- **Oxytocin, Amygdala/Insula Modulation, and Gender Differences:** Literature diverges on whether oxytocin increases trust by reducing betrayal aversion (Kosfeld et al., 2005; Baumgartner et al., 2008; DeDreu, 2012) or by modulating coping with betrayal aversion (Bartz, 2012) [19, 21, 23]. Oxytocin's effect on the insula is context-dependent: in a randomized controlled trial, intranasal oxytocin increased insula activity to infant crying (Riem et al., 2011) [21, 23], whereas during trust-game feedback it reduced insula and amygdala activity compared with placebo, potentially decreasing learning of betrayed trust (Baumgartner et al., 2008) [19, 23]. Cited explanations for gender differences include neural gender differences in online trust (Riedl et al., 2010) [21, 24], decreased insula volume in women with substance dependence compared with men (Tanabe et al., 2013) [21, 24], and differential gender effects of oxytocin and vasopressin (V1a) receptors in animals and humans (Francis et al., 2002; Barraza & Zak, 2009) [21, 24, 25].
+- **Institutional & Online Buffering:** Institutions that shield individuals from knowing they were betrayed reduce unpleasant arousal in social dilemmas (Isaac et al., 1985; Houser & Kurzban, 2002; Aimone & Houser, 2013) [19, 25, 26], and anonymous online communication may mitigate betrayal aversion while introducing other risks (Aimone & Houser, 2011; Dimoka, 2010; Riedl et al., 2011) [9, 19, 25].
+
+---
+
+### C. Deep Extraction by 7-Pillar Items
+- **1. Operational Definition:** Betrayal aversion is defined as a behavioural and affective motive underlying the gap between trusting decisions (strategic uncertainty regarding another person's actions) and risky decisions (state uncertainty) [4, 18]. It stems from a desire to avoid negative emotions arising from learning that one's trust was betrayed by another human [4, 13]. Experimentally, it is isolated by comparing a standard human-counterpart trust game against a computer-mediated trust game that preserves identical monetary/social risk, altruism, inequity aversion, and loss aversion while preventing the trustor from knowing whether their specific counterpart betrayed them [6, 10].
+- **2. Associated or Derived Emotions:** Betrayal aversion is driven by anticipated negative emotions / aversive affective states [4, 11, 16] and unpleasant arousal [26], and is cited as distinct from risk aversion and anxiety [20].
+- **3. Phenomenology & Subjective Pain:** The construct is framed around an aversive emotional signal warning the individual to avoid future negative emotions and unpleasant arousal that would result from experiencing betrayal of trust or unfair treatment [20, 26], linked via cited literature to the anterior insula's role in evaluating acute bodily states and anticipating future emotional states [20].
+- **7. Compensatory Behavioral Patterns:** Behaviourally, betrayal aversion manifests as avoidance of trusting choices (selecting the safe option more frequently: 49.43% trust in the human condition vs. 62.76% in the computer-mediated condition) and reduced willingness to engage in efficient social exchange [11, 13]. At an institutional level, individuals gravitate toward impersonal, institution-mediated exchange systems or anonymous communication that shield them from knowing they have been betrayed [9, 26].
+- **10. Main Triggers:** In the laboratory, betrayal aversion is triggered by one-shot binary trust games with a human counterpart where choosing to trust exposes the investor to the counterpart's decision to betray (uneven split) or reciprocate (even split) [6, 7]. Real-world triggers noted include social interactions involving strategic uncertainty, social dilemmas, economic exchanges, and interpersonal or online interactions [9, 18, 26].
+- **12. Neurobiology (Circuits & Brain Regions):**
+  - **Right anterior insular cortex** [40/22/3; 41/8/3; 41/17/1; 42/17/1; 49/11/–2]: Shows greater BOLD activation when playing with a human vs. computer counterpart, when choosing to trust vs. not trust, in the trust × human counterpart interaction, and scales positively with both categorical (BA > NBA) and continuous betrayal aversion [12, 13, 16, 17].
+  - **Right posterior insular cortex** [33/–10/19]: Activated in the interaction between trusting decisions and human vs. computer counterpart [17].
+  - **Medial frontal cortex** [0/22/41] and **right dorsolateral prefrontal cortex** [35/44/33]: Activated during human vs. computer counterpart decisions, reflecting recruitment of regions implicated in emotion regulation [13, 16].
+  - **Mid-anterior cingulate cortex** [–5/16/40]: Activated when choosing to trust compared with choosing the safe option regardless of counterpart [17].
+  - *Cited circuitry:* Lateral prefrontal cortex (strategic uncertainty) vs. posterior parietal cortex (non-social risk) [22], and amygdala (social vs. non-social risk sensitivity and post-feedback trust adaptation) [22, 23].
+- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Not directly measured in the authors' experiment; in the Discussion, **oxytocin** (and cited **vasopressin V1a receptors**) is discussed as a context-dependent neuromodulator of trust and betrayal aversion, with cited human RCT/fMRI evidence showing intranasal oxytocin can reduce insula and amygdala activity after trust-game feedback (potentially decreasing learning of betrayed trust) or increase insula activity in other aversive contexts such as infant crying [21, 23, 24].
+- **17. Typical Relational Consequences:** Reduced willingness to trust and cooperate in direct human exchanges (observed significantly in males in this sample) [11, 13], and a preference for impersonal, institution-mediated or anonymous exchange environments over direct interpersonal exposure to betrayal [9, 26].
+- **19. Protective & Regulation Strategies:**
+  - *Neural emotion regulation:* Activation of the medial frontal cortex and right dorsolateral prefrontal cortex during human trust decisions, which the authors suggest reflects emotion regulation underlying the behavioural gap between trusting and risky decisions [13, 16].
+  - *Environmental/institutional buffering:* Institution-mediated or anonymous communication systems that prevent individuals from knowing whether a specific partner betrayed them, reducing unpleasant arousal [9, 26].
+- **20. Integrative Psychophysiological Loop:** Facing potential betrayal by a human counterpart recruits the right anterior (and posterior) insula—generating an aversive signal reflecting heightened negative affective states and anticipating future emotional pain—alongside emotion-regulation regions (medial frontal cortex and right dlPFC) [13, 16, 17, 20]. This neural warning signal drives behavioural avoidance of trust (higher safe-option selection, particularly in BA individuals) and favours impersonal or mediated exchange systems that prevent learning of betrayal [11-13, 20, 26].
+- **21. Biomarkers & Associations with Physical/Mental Conditions:**
+  - *Investigated neural biomarker:* BOLD fMRI activity in the right anterior insula (alongside right posterior insula, medial frontal cortex, right dlPFC, and mid-ACC) [12, 13, 16, 17].
+  - *Descriptive literature associations:* Cited imaging research on trust environments has been applied to **borderline personality disorder** (King-Casas et al., 2008) [18] and sex-modulated insula/orbitofrontal morphology in **substance dependence** (Tanabe et al., 2013) [21, 24].
+
+---
+
+### D. Author-Stated Methodological Limitations
+The article does not contain a dedicated "Limitations" subsection; however, the authors explicitly note the following methodological constraints and open questions:
+- Two fMRI participants had to be excluded from the neural analysis because they chose the same option on every trial [9].
+- Only 8 of the 30 investor participants were classified as significantly betrayal-averse (7 at *p* < 0.05; 1 at *p* < 0.1) [12].
+- The underlying mechanisms for the observed behavioural gender difference (and absence of a significant neural gender effect) remain unresolved and require future investigation [12, 24].
+- Combining endocrinological, pharmacological, and imaging methods is needed in future research to clarify the interaction between oxytocin, betrayal aversion, and trust [23], as well as the economic costs and benefits of anonymous online interaction [9].
+
+---
+
+### E. Items Not Covered in This Source
+`0, 4, 5, 6, 8, 9, 11, 14, 15, 16, 18`

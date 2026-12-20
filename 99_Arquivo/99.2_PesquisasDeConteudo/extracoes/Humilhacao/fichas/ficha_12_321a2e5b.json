@@ -1,0 +1,724 @@
+{
+  "answer": "### 0. Vancouver Metadata & Study Profile\n- **Authors:** Wang S, Luo X, Zang X, Ma Y, Yang J [1-4].\n- **Exact Full Title:** Impact of social reward on stress circuit function and regulation: Path differences between value affirmation and emotional support [1].\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** *Int J Clin Health Psychol* (International Journal of Clinical and Health Psychology), 2024 (Issue date 2024 Jul–Sep; Epub 2024 Sep 10), 24(3):100499, doi: 10.1016/j.ijchp.2024.100499, URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11414685/ (PMCID: PMC11414685; PMID: 39308781) [1, 4-6].\n- **Study Design:** Randomized three-arm between-subjects experimental fMRI study (value affirmation, emotional support, non-reward) using an adapted ScanSTRESS-compact (ScanSTRESS-C) acute stress paradigm, combined with psychophysiological interaction (PPI) functional connectivity, mediation modeling, and salivary cortisol analysis [5, 7-11].\n- **Population / Sample:** \\\\(N = 62\\\\) healthy Chinese university students (23 males, 39 females; \\\\(M_{\\text{age}} = 21.16\\\\), \\\\(SD = 1.66\\\\)) free of psychological disorders, serious physical illnesses, head injuries, or alcohol/drug abuse [7, 12]. Female participants were required to be in the luteal phase and not recently using hormonal contraceptives [7]. Participants were randomized to value affirmation (\\\\(n = 20\\\\), 8 males, \\\\(M_{\\text{age}} = 21.45\\\\), \\\\(SD = 1.43\\\\)), emotional support (\\\\(n = 22\\\\), 8 males, \\\\(M_{\\text{age}} = 21.17\\\\), \\\\(SD = 1.99\\\\)), or non-reward (\\\\(n = 20\\\\), 7 males, \\\\(M_{\\text{age}} = 20.84\\\\), \\\\(SD = 1.46\\\\)) [7].\n\n---\n\n### A. Empirical Measurements & Own Findings\n- **Note on Target Construct:** This source does not explicitly measure or name \"humiliation\"; rather, it investigates acute psychosocial stress responses—specifically **uncontrollability** and **social evaluation threat**—and their modulation by two forms of social reward [5, 13].\n- **Baseline / Confounding Psychometric Measures (all non-significant across conditions):**\n  - Perceived Social Support Scale (PSSS, \\\\(\\alpha = 0.90\\\\), \\\\(F = 0.37\\\\), \\\\(p = 0.70\\\\)), Core Self-Evaluations Scale (CSES, \\\\(\\alpha = 0.76\\\\), \\\\(F = 0.46\\\\), \\\\(p = 0.77\\\\)), Perceived Stress Scale (PSS, \\\\(\\alpha = 0.85\\\\), \\\\(F = 0.63\\\\), \\\\(p = 0.54\\\\)), Center for Epidemiological Studies Depression Scale (CES-D, \\\\(\\alpha = 0.95\\\\), \\\\(F = 0.98\\\\), \\\\(p = 0.38\\\\)), and Trait Anxiety Inventory (T-AI, \\\\(\\alpha = 0.91\\\\), \\\\(F = 0.18\\\\), \\\\(p = 0.82\\\\)) showed no significant baseline differences among the three groups [13, 14].\n- **Social Reward Manipulation & Manipulation Checks:**\n  - *Manipulation:* Value affirmation participants recalled and wrote \\\\(\\ge 200\\\\) words over 15 min about an achievement reflecting a personal ability/talent; emotional support participants recalled and wrote about a regularly supportive person; non-reward participants described a neutral object [15].\n  - *Manipulation checks:* One-way ANOVA showed significant condition main effects on the 3-item self-value evaluation (\\\\(F(2,59) = 3.58\\\\), \\\\(p < 0.05\\\\), \\\\(\\eta_p^2 = 0.11\\\\); value affirmation \\\\(M = 3.92, SD = 0.66\\\\) > emotional support \\\\(M = 3.46, SD = 0.64, p < 0.05\\\\) and non-reward \\\\(M = 3.44, SD = 0.62, p < 0.05\\\\); emotional support vs. non-reward \\\\(p = 0.90\\\\)) and on the 5-point differential emotion scale assessing feeling loving, compassionate, and connected (\\\\(F(2,59) = 13.86\\\\), \\\\(p < 0.001\\\\), \\\\(\\eta_p^2 = 0.32\\\\); emotional support \\\\(M = 3.71, SD = 0.97\\\\) > value affirmation \\\\(M = 2.49, SD = 0.57, p < 0.001\\\\) and non-reward \\\\(M = 2.86, SD = 0.74, p < 0.001\\\\); value affirmation vs. non-reward \\\\(p = 0.14\\\\)) [16, 17].\n- **Experimental Stress Task (ScanSTRESS-C):**\n  - Inside a 3T Siemens Trio MRI scanner, participants completed a control relaxation phase (six 40 s blocks of easy figure/number matching with abundant time, no negative feedback, and \"experts\" looking away) followed by a stressful performance phase (six 40 s blocks of adaptive time-limited mental rotation and serial subtraction of 13 resulting in frequent failure, insistent negative feedback ['work faster' or 'error'], and live video observation by a neutral-faced male and female \"expert\" panel in lab coats) [9, 16, 18].\n- **Subjective Stress Ratings (7-point Likert single items; repeated-measures ANOVA & \\\\(\\text{AUC}_I\\\\)):**\n  - *Uncontrollability:* The time \\\\(\\times\\\\) condition interaction was non-significant (\\\\(F(10, 112) = 1.37\\\\), \\\\(p = 0.21\\\\)), but the condition main effect on uncontrollability \\\\(\\text{AUC}_I\\\\) was significant (\\\\(F(2, 59) = 3.96\\\\), \\\\(p < 0.05\\\\), \\\\(\\eta_p^2 = 0.12\\\\)) [19, 20]. Both value affirmation (\\\\(M = 15.47, SD = 13.34\\\\), \\\\(p < 0.05\\\\), 95% CI \\\\([-81.30, -8.81]\\\\)) and emotional support (\\\\(M = 17.80, SD = 10.84\\\\), \\\\(p < 0.05\\\\), 95% CI \\\\([-77.80, -7.65]\\\\)) showed significantly lower uncontrollability \\\\(\\text{AUC}_I\\\\) than non-reward (\\\\(M = 60.52, SD = 13.41\\\\)), with no difference between value affirmation and emotional support (\\\\(p = 0.89\\\\)) [20].\n  - *Social evaluation threat:* The time \\\\(\\times\\\\) condition interaction was significant (\\\\(F(10, 112) = 2.02\\\\), \\\\(p < 0.05\\\\), \\\\(\\eta_p^2 = 0.15\\\\)) [19]. At the peak time point (\\\\(t = 68\\\\)), emotional support (\\\\(M = 2.96, SD = 0.30\\\\)) had significantly lower social evaluation threat than non-reward (\\\\(M = 4.16, SD = 0.33\\\\), \\\\(p < 0.05\\\\), 95% CI \\\\([-2.31, -0.09]\\\\)), whereas value affirmation (\\\\(M = 3.80, SD = 0.33\\\\)) did not differ from non-reward (\\\\(p = 0.99\\\\)) [19]. Condition main effect on social evaluation threat \\\\(\\text{AUC}_I\\\\) was significant (\\\\(F(2, 59) = 2.86\\\\), \\\\(p < 0.05\\\\), \\\\(\\eta_p^2 = 0.10\\\\)): emotional support (\\\\(M = 9.32, SD = 10.92\\\\)) was significantly lower than non-reward (\\\\(M = 55.29, SD = 14.39\\\\), \\\\(p < 0.05\\\\), 95% CI \\\\([-84.76, -7.16]\\\\)), whereas value affirmation (\\\\(M = 24.75, SD = 16.20\\\\)) did not significantly differ from non-reward (\\\\(p = 0.13\\\\)) [20].\n- **Salivary Cortisol (UPLC-MS/MS; natural-log transformed):**\n  - *Null findings:* Although value affirmation and emotional support tended toward lower cortisol responses than non-reward, neither the time \\\\(\\times\\\\) condition interaction (\\\\(F(4, 58) = 0.66\\\\), \\\\(p = 0.60\\\\), \\\\(\\eta_p^2 = 0.02\\\\)) nor the condition main effect on cortisol \\\\(\\text{AUC}_I\\\\) (\\\\(F(2, 58) = 0.66\\\\), \\\\(p = 0.52\\\\), \\\\(\\eta_p^2 = 0.01\\\\)) was statistically significant [11, 21, 22].\n- **Whole-Brain fMRI Stress Response (Performance vs. Relaxation, whole-brain FDR \\\\(p < 0.05\\\\)):**\n  - *Performance > Relaxation (activation):* Right amygdala (\\\\(T = 4.87\\\\)), left angular gyrus (\\\\(T = 7.17\\\\)), left posterior cingulum (\\\\(T = 3.88\\\\)), left inferior orbital frontal gyrus (\\\\(T = 4.36\\\\)), left superior frontal gyrus (\\\\(T = 3.66\\\\)), left medial superior frontal gyrus (\\\\(T = 4.23\\\\)), left hippocampus (\\\\(T = 3.74\\\\)), left middle occipital gyrus (\\\\(T = 4.81\\\\)), left parahippocampal gyrus (\\\\(T = 5.26\\\\)), left postcentral gyrus (\\\\(T = 5.74\\\\)), left precuneus (\\\\(T = 4.54\\\\)), left inferior temporal gyrus (\\\\(T = 8.16\\\\)), and left middle temporal pole (\\\\(T = 4.53\\\\)) [22, 23].\n  - *Relaxation > Performance (deactivation during stress):* Right angular gyrus (\\\\(T = -7.6\\\\)), right caudate (\\\\(T = -3.46\\\\)), right anterior cingulum (\\\\(T = -4.06\\\\)), left and right mid-cingulum (\\\\(T = -3.89\\\\) and \\\\(T = -4.89\\\\)), right inferior orbital frontal gyrus (\\\\(T = -4.78\\\\)), right superior frontal gyrus (\\\\(T = -5.62\\\\)), right medial superior frontal gyrus (\\\\(T = -5.35\\\\)), right orbital superior frontal gyrus (\\\\(T = -5.08\\\\)), right insula (\\\\(T = -5.24\\\\)), right inferior occipital gyrus (\\\\(T = -6.53\\\\)), left middle occipital gyrus (\\\\(T = -6.45\\\\)), right paracentral lobule (\\\\(T = -4.15\\\\)), right parahippocampal gyrus (\\\\(T = -4.05\\\\)), right postcentral gyrus (\\\\(T = -6.96\\\\)), right precuneus (\\\\(T = -5.5\\\\)), right putamen (\\\\(T = -5.63\\\\)), right inferior temporal gyrus (\\\\(T = -9.69\\\\)), right middle temporal pole (\\\\(T = -3.85\\\\)), right superior temporal pole (\\\\(T = -4.71\\\\)), and right superior temporal gyrus (\\\\(T = -6.75\\\\)) [22, 23].\n- **fMRI Social Reward \\\\(\\times\\\\) Stress Interactions (\\\\(2 \\times 2\\\\) ANOVA, cluster-level FWE \\\\(p < 0.05\\\\)):**\n  - *Value affirmation vs. non-reward:* Significant interaction (\\\\(F = 18.54\\\\), \\\\(p < 0.001\\\\)) in a cluster encompassing right putamen/accumbens/caudate (MNI \\\\(12, 9, -6\\\\); 156 voxels, including 97 putamen voxels and 16 nucleus accumbens [NACC] voxels), showing stronger activation during the performance phase and no whole-brain difference during the relaxation phase [24-26].\n  - *Emotional support vs. non-reward:* Significant interaction (\\\\(F = 23.85\\\\), \\\\(p < 0.001\\\\)) in a cluster encompassing right putamen/caudate/thalamus (MNI \\\\(9, 0, 6\\\\); 355 voxels, including 203 putamen voxels and 36 thalamus voxels), showing stronger activation during the performance phase and no whole-brain difference during the relaxation phase [25-27].\n- **Mediation Analyses (covarying for sex and age):**\n  - *Value affirmation \\\\(\\to\\\\) putamen \\\\(\\to\\\\) uncontrollability \\\\(\\text{AUC}_I\\\\):* Significant total effect (\\\\(c = -0.80\\\\), 95% CI \\\\([-89.27, -8.32]\\\\)), significant indirect effect via putamen activity (\\\\(ab = -0.12\\\\), 95% CI \\\\([-3.14, -1.68]\\\\)), and significant direct effect (\\\\(c' = -0.68\\\\), 95% CI \\\\([-89.08, -6.37]\\\\)) [11, 27].\n  - *Emotional support \\\\(\\to\\\\) putamen \\\\(\\to\\\\) social evaluation threat \\\\(\\text{AUC}_I\\\\):* Significant total effect (\\\\(c = -0.47\\\\), 95% CI \\\\([-59.36, -6.35]\\\\)), significant indirect effect via putamen activity (\\\\(ab = -0.09\\\\), 95% CI \\\\([-2.16, -1.77]\\\\)), and significant direct effect (\\\\(c' = -0.38\\\\), 95% CI \\\\([-39.12, -5.46]\\\\)) [11, 27].\n- **PPI Functional Connectivity (6 mm sphere around putamen seeds, cluster-level FDR \\\\(p < 0.05\\\\)):**\n  - *Value affirmation vs. non-reward (seed MNI \\\\(12, 9, -6\\\\)):* Stronger functional connectivity of the putamen with the left angular gyrus (MNI \\\\(-51, -51, 36\\\\), \\\\(t = 7.42\\\\)) and left hippocampus (MNI \\\\(-30, -15, -15\\\\), \\\\(t = 4.19\\\\)) [10, 28].\n  - *Emotional support vs. non-reward (seed MNI \\\\(9, 0, 6\\\\)):* Stronger functional connectivity of the putamen with the left ventrolateral prefrontal cortex (vlPFC; `Frontal_Inf_Orb_L`, MNI \\\\(-42, 36, -15\\\\), \\\\(t = 4.46\\\\)) and left middle temporal pole (MNI \\\\(-51, 9, -27\\\\), \\\\(t = 5.17\\\\)) [28].\n\n---\n\n### B. Secondary Literature & Mechanisms Cited\n- **Stress, Health, and Social Judgment Framework:** Prolonged exposure to daily stressors triggers negative emotions such as anxiety and depression and increases physical illness risk (Hammen, 2005; Morgan et al., 2001; Maria et al., 2004; Richter & Hoffmann, 2019; Steptoe & Kivimäki, 2012; O'Connor et al., 2021) [29]. Social rewards—positive interpersonal experiences such as praise, approval, caring, hugs, and smiles (Bhanji & Delgado, 2014)—buffer stress responses across physiological and psychological dimensions (Creswell et al., 2005; Phumdoung & Good, 2003; Ren et al., 2019; Sherman et al., 2009; Speer & Mauricio, 2017; Younger et al., 2010) [30]. Under the fundamental dimensions of social judgment (Abele & Wojciszke, 2007; Ybarra et al., 2008), value affirmation reflects the **agency** dimension (competence/skills; Cohen & Sherman, 2014), whereas emotional support reflects the **communion** dimension (social connection; Reblin & Uchino, 2008) [30].\n- **Physiological and Psychological Buffering of Stress:** Value affirmation buffers cortisol, sympathetic nervous system (SNS) activity, endothelial injury, and problem-solving under stress (Creswell et al., 2005, 2013; Dutcher et al., 2020; Sherman et al., 2009; Spicer et al., 2016) [31]. Emotional support buffers cortisol, blood pressure, heart rate, and perceived stress/pain (Ditzen et al., 2007; Edens et al., 1992; Heinrichs et al., 2003; Hofer et al., 2018; Jakubiak & Feeney, 2016; Kamarck et al., 1990; Kirschbaum et al., 1995; Lepore et al., 1993; Thorsteinsson et al., 1998) [31]. Heinrichs et al. (2003) specifically noted an interaction between social support and oxytocin in suppressing cortisol and subjective stress responses [32].\n- **Neurobiology of Acute Stress and Reward Buffering:** Stress modulates frontal, limbic, and basal nuclei (Ulrich-Lai & Herman, 2009) [33]. In the biphasic-reciprocal model, acute stress upregulates the salience network and limbic system to heighten threat detection while suppressing prefrontal executive control (Hermans et al., 2014); DLPFC supports attention/action regulation and VMPFC connects extensively with the amygdala and hypothalamus (Arnsten, 2009) [33]. Stress also alters regions governing self-processing, social information processing, and emotion regulation (van Oort et al., 2017) [34]. Activating reward circuitry reduces neural and physiological stress responses (Dutcher & Creswell, 2018; Eisenberger et al., 2011; Younger et al., 2010) [35]. Meta-analytic evidence indicates monetary rewards engage the right caudate whereas social reward outcomes engage the bilateral putamen (Bore et al., 2024); both value affirmation (Dutcher et al., 2016; Izuma, Saito & Sadato, 2008) and emotional support (Kraus et al., 2020) activate the putamen, and putamen activation during stress correlates positively with stress recovery rate (Hu et al., 2022) [35].\n- **Pathway-Specific Neural Mechanisms:**\n  - *Value affirmation:* Prior work showed value affirmation increases VMPFC activity, decreases left anterior insula (AI) activity, and strengthens VMPFC–AI connectivity during stress (Dutcher et al., 2020), while engaging self-processing regions including mPFC, PCC, and angular gyrus (AG) (Cascio et al., 2016; Dutcher et al., 2016; Andrews-Hanna et al., 2015; Cavanna & Trimble, 2006; Leech & Sharp, 2014) [31, 34, 36]. Furthermore, hippocampal stimulation exerts negative feedback inhibition on the HPA axis (Herman et al., 2005; Ulrich-Lai & Herman, 2014), and stronger putamen–hippocampus connectivity is associated with lower stress/cortisol responses (Rivera-Bonet et al., 2021) [36].\n  - *Emotional support:* Viewing intimate partner photographs enhances VMPFC connectivity with AI and dorsal anterior cingulate cortex (dACC) to reduce pain (Eisenberger et al., 2011; Younger et al., 2010) [31]. Emotional support engages social-processing and emotion-regulation regions, notably the temporal pole (Qin & Northoff, 2011; Yi et al., 2018; Olson et al., 2007) and vlPFC (Onoda et al., 2009; Buhle et al., 2014; Morawetz et al., 2017) [34, 37]. Stress impairs vlPFC-mediated cognitive reappraisal (Yuan et al., 2022), whereas stronger putamen–vlPFC connectivity facilitates emotion regulation and active coping (Tseng et al., 2021; Zahniser & Conley, 2018) [34, 37].\n  - *Subcortical & Appraisal Specificity:* NACC is involved in reward anticipation (Kirsch et al., 2003), whereas the thalamus is sensitive to subjective reward value (Komura et al., 2001) [26]. Uncontrollability reflects doubt about self-competence when effort cannot alter outcomes (Thompson, 1981) and is mitigated by agency/self-efficacy (Taylor et al., 2003), whereas social evaluation threat reflects insecurity triggered by negative feedback (Hughes & Beer, 2013) and is mitigated by communal belonging (Reblin & Uchino, 2008) [38].\n\n---\n\n### C. Deep Extraction by 7-Pillar Items\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** While the source does not use the terms allostasis or allostatic load, it frames acute stress as a dynamic shift toward salience/limbic activation and prefrontal executive suppression, and notes that prolonged exposure to daily stressors leads to anxiety, depression, and physical illness [29, 33]. Recovery from acute stress is linked in cited literature to putamen activation strength during stress [35].\n- **1. Operational Definition:** Although humiliation itself is not defined, the study operationalizes two acute social-stress dimensions: **uncontrollability** (doubt about self-competence when unable to change an outcome despite best efforts) and **social evaluation threat** (perception of threat and insecurity when confronted with negative feedback from others) [13, 38].\n- **2. Associated or Derived Emotions:** Secondary literature notes that prolonged stress triggers anxiety and depression, and social evaluation threat triggers feelings of insecurity [29, 38]. Conversely, emotional support elicits positive communal feelings of being loving, compassionate, and connected [16].\n- **3. Phenomenology & Subjective Pain:** Participants experienced heightened subjective uncontrollability and social evaluation threat during time-pressured cognitive failure under social scrutiny, both of which were attenuated by social reward manipulations [9, 19, 20]. Cited literature also notes that attachment-figure cues reduce subjective pain experience [31].\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** Appraisals of uncontrollability center on doubting one's self-competence when outcomes resist effort, whereas social evaluation threat centers on perceived threat and insecurity under negative evaluation [38]. Value affirmation counters this by activating positive self-processing and reinforcing perceptions of self-integrity, self-worth, and self-competence [34, 38].\n- **10. Main Triggers:**\n  - *Laboratory trigger:* The ScanSTRESS-C paradigm, combining cognitively challenging, time-adaptive mental rotation and serial subtraction (producing frequent failure), insistent negative on-screen feedback (\"work faster\", \"error\"), and continuous live video observation by a neutral-faced male and female \"expert\" panel in lab coats [9].\n  - *Real-world triggers (cited):* Important exams, interviews, overloaded work, and poor interpersonal relationships [29].\n- **12. Neurobiology (Circuits & Brain Regions):** Acute stress induction activated right amygdala, left angular gyrus, left hippocampus, left parahippocampal gyrus, left precuneus, left posterior cingulum, and frontal/temporal regions, while deactivating right putamen, right caudate, right insula, right anterior/mid cingulum, right angular gyrus, and right frontal/temporal regions [22, 23]. Both social rewards increased right putamen activation during stress (with a small NACC cluster for value affirmation and a small thalamus cluster for emotional support) [24-26]. Value affirmation selectively enhanced putamen–left angular gyrus (self-processing/default network) and putamen–left hippocampus connectivity, whereas emotional support selectively enhanced putamen–left vlPFC (cognitive reappraisal/emotion regulation) and putamen–left middle temporal pole (socio-emotional processing) connectivity [28, 36, 37].\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** Salivary cortisol was quantified via UPLC-MS/MS; social reward conditions showed non-significant trends toward lower cortisol compared with non-reward [21, 22]. Secondary literature cites hippocampal negative feedback inhibition of the HPA axis [36] and oxytocin–social support interactions suppressing cortisol [32].\n- **14. Systemic Physiological Responses:** Not directly measured in this experiment; secondary literature cites SNS and cardiovascular stress responses—including heart rate, blood pressure, galvanic skin response, and stress-provoked endothelial injury—as targets of social reward buffering [12, 31].\n- **15. Stress Axes Activation (HPA & SAM):** HPA axis reactivity (salivary cortisol) did not differ significantly across reward conditions (null time \\\\(\\times\\\\) condition interaction and null cortisol \\\\(\\text{AUC}_I\\\\) main effect), which the authors attribute to collecting only three saliva time points [12, 22]. SAM/SNS responses (heart rate, blood pressure, skin electrical levels) are discussed as unmeasured physiological axes in this study [12].\n- **19. Protective & Regulation Strategies:** Two distinct social reward strategies buffered acute stress through dissociable neural pathways: **value affirmation** (agency-based reflection on personal values/abilities, reducing uncontrollability via putamen activation and putamen–hippocampus/putamen–AG connectivity) and **emotional support** (communion-based recall of supportive relationships, reducing both uncontrollability and social evaluation threat via putamen activation and putamen–vlPFC/putamen–temporal pole connectivity) [15, 19, 20, 27, 28, 30].\n- **20. Integrative Psychophysiological Loop:** During acute social-evaluative stress, putamen activation partially mediates the reduction in subjective uncontrollability (under value affirmation) and subjective social evaluation threat (under emotional support) [27]. Simultaneously, putamen coupling with self-processing and HPA-inhibitory regions (AG, hippocampus) or emotion-regulation and socio-emotional regions (vlPFC, middle temporal pole) integrates reward signaling with stress-circuit regulation [28, 36, 37].\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** Salivary cortisol was investigated as an endocrine biomarker (non-significant across conditions) [22]. Secondary literature links prolonged stress to depression, anxiety, cardiovascular disease, immune dysregulation/cancer, and altered putamen–hippocampus or vlPFC function in depression and early-life stress [29, 34, 36, 37].\n\n---\n\n### D. Author-Stated Methodological Limitations\n1. **Insufficient cortisol sampling:** Only three salivary cortisol time points were collected, which failed to capture the full stress-response trajectory and peak cortisol response, likely explaining the null cortisol findings [12].\n2. **Absence of autonomic/SNS measures:** Only subjective reports and salivary cortisol (HPA axis) were measured; Sympathetic Nervous System (SNS) indicators such as heart rate, blood pressure, and galvanic skin response were not recorded [12].\n3. **Timing of reward manipulation relative to fMRI:** The social reward writing task was completed outside/before fMRI scanning, so BOLD signals directly elicited during the reward manipulation itself were not available [12].\n4. **Sample homogeneity (age/student status):** All participants were college students, requiring extreme caution when generalizing findings to other age groups [12].\n5. **Sex imbalance:** The sample included more female participants than male participants (23 males out of 62); although sex ratios were matched across conditions and sex was included as a covariate, equal male and female representation is needed to test sex differences in social reward stress buffering [7, 12].\n\n---\n\n### E. Items Not Covered in This Source\n`4, 6, 7, 8, 9, 11, 16, 17, 18`",
+  "question": "ROLE AND STRICT EXTRACTION CONTRACT (ZERO HALLUCINATION):\nYou are a rigorous scientific auditor and researcher in psychophysiology, neurobiology, and applied emotion regulation.\nTarget Emotion / Construct: Humiliation\n\n\nMANDATORY RULES:\n1. Rely EXCLUSIVELY on this single source; never extrapolate, guess, or import external knowledge.\n2. Write in clear, precise scientific English.\n3. Do NOT truncate covered topics: extract all relevant mechanisms, brain regions, neurotransmitters/hormones, biomarkers, sample sizes, statistical directions, and protocol details.\n4. Do NOT pad empty sections: omit unaddressed items (0–21) from Section C and list their numbers in Section E.\n5. EPISTEMIC SEPARATION: Strictly separate authors' own empirical findings (Section A) from secondary literature cited in Intro/Review/Discussion (Section B); never present cited claims as primary findings.\n6. SPECIES / DESIGN CLARITY: Distinguish human studies (meta-analyses, RCTs, cohorts, fMRI/EEG, lab paradigms) vs. animal/preclinical models vs. narrative reviews.\n7. WELLNESS BOUNDARY: Report mechanisms objectively without prescribing treatments or clinical diagnoses.\n\nOUTPUT FORMAT (FOLLOW EXACTLY):\n\n### 0. Vancouver Metadata & Study Profile\n- **Authors:** (Last name + initials, as printed in the source)\n- **Exact Full Title:**\n- **Journal / Source, Year, Volume(Issue):Pages, DOI/URL:** (Write `[Not reported in source]` for missing fields)\n- **Study Design:** (e.g., systematic review and meta-analysis, RCT, longitudinal cohort, cross-sectional, fMRI/iEEG experiment, narrative review, animal model)\n- **Population / Sample:** (exact N, age/sex, clinical vs. healthy, or animal species/strain)\n\n### A. Empirical Measurements & Own Findings (Skip if narrative review with no primary data)\n- List the exact constructs, psychometric tools, biomarkers, brain ROIs, physiological parameters, and experimental tasks measured by the authors.\n- Report exact direction of significant vs. non-significant effects (e.g., unidirectional vs. bidirectional paths, mediation, blunted vs. elevated cortisol, null findings).\n\n### B. Secondary Literature & Mechanisms Cited (Intro / Review / Discussion)\n- Summarize key physiological, neurobiological, or clinical mechanisms compiled or cited from other researchers (naming the primary authors cited in parentheses when mentioned in the text).\n\n### C. Deep Extraction by 7-Pillar Items (Expand ONLY items supported by this source)\nUse the item numbers below and provide full mechanistic depth, explaining biological pathways clearly:\n- **0. Homeostasis, Allostasis, Allostatic Load & Allostatic Failure Context:** adaptive role, transition from acute allostasis to chronic allostatic load/overload and allostatic failure (unterminated stress responses, impaired recovery, or blunted HPA/adaptive reactivity).\n- **1. Operational Definition:** adaptive/normative expression vs. chronic/dysregulated forms.\n- **2. Associated or Derived Emotions:** co-occurring, alternating, or secondary emotions.\n- **3. Phenomenology & Subjective Pain:** internal suffering, subjective perceptions, emotional/somatic overlap.\n- **4. Phases / Temporal Progression:** sensitization, acute trigger, consolidation, chronicity.\n- **5. Dominant Internal Narrative, Cognitive Biases & Core Beliefs:** appraisals, attentional biases, attributions, rumination.\n- **6. Verbatim Verbalizations / Top 10 Common Phrases:** (only if literal spontaneous internal dialogue or verbatim quotes are documented in the text).\n- **7. Compensatory Behavioral Patterns:** avoidance, withdrawal, aggression/retaliation, suppression, compulsions, approach/repair.\n- **8. Social Masks:** (only if explicitly studied/conceptualized in the text).\n- **9. Unconscious Secondary Gains:** (only if explicitly studied/conceptualized in the text).\n- **10. Main Triggers:** laboratory paradigms (e.g., Cyberball, TSST) and real-world triggers.\n- **11. Possible Systemic Origins:** attachment, early-life adversity, family climate, peer victimization, socioeconomic/cultural/occupational factors.\n- **12. Neurobiology (Circuits & Brain Regions):** specific regions, networks, and functional roles.\n- **13. Biochemistry, Neurotransmitters, Hormones & Neuromodulators:** catecholamines, cortisol/GR/MR, cytokines, neuropeptides, monoamines, and any non-pharmacological/experimental modulation pathways noted.\n- **14. Systemic Physiological Responses:** autonomic/HRV, cardiovascular, musculoskeletal, respiratory, sleep, gastrointestinal, immune/metabolic.\n- **15. Stress Axes Activation (HPA & SAM):** acute vs. chronic dynamics, hyper- vs. hyporeactivity/blunting.\n- **16. Associated Functional Complaints:** somatic symptoms, pain, sleep, fatigue, etc. (descriptive associations only).\n- **17. Typical Relational Consequences:** intimate partnerships, family, peers, workplace/teams, authority.\n- **18. Subtle or Latent Signs:** subclinical resting markers, hair hormones, silent behavioral cues.\n- **19. Protective & Regulation Strategies:** cognitive, psychological resources, social support, autonomic/breathing/mindfulness.\n- **20. Integrative Psychophysiological Loop:** how cognitive, behavioral, neural, and physiological layers reinforce each other.\n- **21. Biomarkers & Associations with Physical/Mental Conditions:** investigated biomarkers and descriptive literature associations (never deterministic).\n\n### D. Author-Stated Methodological Limitations\n- List the exact limitations declared by the authors (cross-sectional design, small/homogeneous sample, short PPG windows, lack of confound adjustment, etc.).\n\n### E. Items Not Covered in This Source\n- List the item numbers from `0..21` not addressed by this source (e.g., `6, 8, 9, 16`).",
+  "conversation_id": "69b990bb-9bd0-48af-9635-e8570b1ac19b",
+  "sources_used": [
+    "321a2e5b-e108-489d-b504-7f9cf19c7852"
+  ],
+  "citations": {
+    "1": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "2": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "3": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "4": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "5": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "6": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "7": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "8": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "9": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "10": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "11": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "12": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "13": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "14": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "15": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "16": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "17": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "18": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "19": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "20": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "21": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "22": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "23": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "24": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "25": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "26": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "27": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "28": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "29": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "30": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "31": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "32": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "33": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "34": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "35": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "36": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "37": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+    "38": "321a2e5b-e108-489d-b504-7f9cf19c7852"
+  },
+  "references": [
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 1,
+      "chunk_id": "85b6de83-186a-41aa-b5e8-89491465e5f9",
+      "cited_text": "PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC11414685/ Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Int J Clin Health Psychol . 2024 Sep 10;24(3):100499. doi: 10.1016/j.ijchp.2024.100499 Search in PMC Search in PubMed View in NLM Catalog Add to search Impact of social reward on stress circuit function and regulation: Path differences between value affirmation and emotional support Shuai Wang"
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 2,
+      "chunk_id": "e424f5e7-d7a2-4906-aa9d-55ed069cf3aa",
+      "cited_text": "Shuai Wang a Faculty of Psychology, Southwest University, Chongqing 400715, China b Key Laboratory of Cognition and Personality, Ministry of Education, Southwest University, Chongqing 400715, China Find articles by Shuai Wang a, b , Xiao Luo Xiao Luo a Faculty of Psychology, Southwest University, Chongqing 400715, China b Key Laboratory of Cognition and Personality, Ministry of Education, Southwest University, Chongqing 400715, China Find articles by Xiao Luo a, b , Xinlei Zang Xinlei Zang a Faculty of Psychology, Southwest University, Chongqing 400715, China b"
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 3,
+      "chunk_id": "2436b345-3c28-45d0-ae5c-416582086d2e",
+      "cited_text": "Key Laboratory of Cognition and Personality, Ministry of Education, Southwest University, Chongqing 400715, China Find articles by Xinlei Zang a, b , Yiqing Ma Yiqing Ma a Faculty of Psychology, Southwest University, Chongqing 400715, China b Key Laboratory of Cognition and Personality, Ministry of Education, Southwest University, Chongqing 400715, China Find articles by Yiqing Ma a, b , Juan Yang Juan Yang a Faculty of Psychology, Southwest University, Chongqing 400715, China b Key Laboratory of Cognition and Personality, Ministry of Education, Southwest University, Chongqing 400715, China"
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 4,
+      "chunk_id": "8449664f-b917-40f9-bbaa-add6ac9a0f86",
+      "cited_text": "Find articles by Juan Yang a, b, ⁎ Author information Article notes Copyright and License information a Faculty of Psychology, Southwest University, Chongqing 400715, China b Key Laboratory of Cognition and Personality, Ministry of Education, Southwest University, Chongqing 400715, China ⁎ Corresponding author: Faculty of Psychology, Southwest University, No. 2 Tiansheng Road, Beibei, Chongqing, China. valleyqq@swu.edu.cn Received 2024 Jun 17; Accepted 2024 Aug 19; Issue date 2024 Jul-Sep. © 2024 The Author(s)"
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 5,
+      "chunk_id": "e8cab10a-4847-42b3-8430-6ccfef614190",
+      "cited_text": "This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/). PMC Copyright notice PMCID: PMC11414685 PMID: 39308781 Abstract Background As two typical types of social rewards, both value affirmation and emotional support could alleviate acute stress response, but it is not clear whether they can impact stress circuit function and regulation through different neural pathways. Method Sixty-two participants were randomly assigned to the value affirmation, emotional support, and non-reward conditions, then administered an adapted version of the ScanSTRESS paradigm. Participants' subjective reports of uncontrollability and social evaluative threat were measured to explore the mitigation of stress by social rewards at the behavioral level. Meanwhile, their acute salivary cortisol response to stress was compared among different social reward conditions. Furthermore, we computed linear contrasts for performance (vs relaxation) and reward (vs non-reward) and used psychophysiological interaction (PPI) analysis to explore the impact of social reward on stress circuit function and regulation."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 6,
+      "chunk_id": "20ba0b21-8676-4e22-bc95-acce0d6a1101",
+      "cited_text": "Articles from International Journal of Clinical and Health Psychology : IJCHP are provided here courtesy of Asociacion Espanola de Psicologia Conductual ACTIONS View on publisher site icon View on publisher site Download PDF icon PDF (5.3 MB) Cite Collections Permalink PERMALINK https://pmc.ncbi.nlm.nih.gov/articles/PMC11414685/ Copy RESOURCES Similar articles Cited by other articles Links to NCBI Databases On this page Abstract Introduction Materials and methods Results Discussion Conclusions Declaration of competing interest Acknowledgments References"
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 7,
+      "chunk_id": "f6a21d36-948c-4ae3-a0d7-82adbc14c2b5",
+      "cited_text": "Materials and methods Participants Sixty-two participants from a local university in China were recruited via online advertisements (23 male, M age = 21.16, SD = 1.66). All participants were free of psychological disorders, serious physical illnesses, head injuries, or alcohol and drug abuse. Meanwhile, female participants need to be in the luteal phase and not recently taking hormonal contraceptives as these factors could affect the cortisol response during stress ( Allen et al., 2014 ). They were randomly assigned to one of three conditions, 20 (8 males, M age = 21.45, SD = 1.43) in the value affirmation condition, 22 (8 males, M age = 21.17, SD = 1.99) in the emotional support condition, and 20 (7 males, M age = 20.84, SD = 1.46) in the non-reward condition. This study was approved by the Research Ethical Committee of the corresponding author (IRB NO. H23009 )."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 8,
+      "chunk_id": "4c89b2b1-4082-48da-9705-766feea2bed6",
+      "cited_text": "Experimental procedure To avoid the effects of biological rhythms on cortisol, all participants were required to participate in the experiment between 1:30pm and 6:30pm and were not allowed to eat, exercise vigorously, drink alcohol, or coffee, or brush their teeth for one hour before the experiment. Participants completed the experiment, one participant at a time, in the above two-hour-long session. The whole experiment was divided into three parts: 1) Reward manipulation part. Participants were required to familiarize themselves with the experimental environment and were required to complete a recall writing task in the reward manipulation part; 2) Stress induction part. Participants finished an adapted version of the ScanSTRESS paradigm in the Scanner, including ScanSTRESS 'relaxation phase', Resting state 1, ScanSTRESS 'performance phase', Resting state 2, and T1 image; 3) Stress recovery part. Participants took a 30-minute break in the rest room. Subjective reports of uncontrollability and social evaluation threat and saliva were collected several times throughout the experiment, as shown in Fig. 1 . To avoid the influence of confounding factors on the stress process, participants were asked to complete the questionnaires for all demographic and independent variables online the day before they came to the laboratory. Each participant received 70 yuan (approximately US$ 10) after completing the whole experiment."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 9,
+      "chunk_id": "fbb46d25-f8bc-42f3-866e-be97a62c6a29",
+      "cited_text": "The compact ScanSTRESS paradigm The ScanSTRESS-compact (ScanSTRESS-C) paradigm adopted in this study proved to be valid in evoking a subjective, endocrine, physiological, and neural stress response ( Sandner et al., 2020 ). The paradigm included a stressful 'performance phase' with social evaluation and a control 'relaxation phase'. The performance phase consisted of two cognitively challenging tasks (mental rotation and subtraction, see Fig. 2 a and 2 b). During mental rotation task, a three-dimensional geometric figure was presented at the top of the screen. Participants had to correctly select a matching but rotated figure from three alternatives. During the subtraction task, a subtraction task in which 13 consecutively were subtracted needs to be completed. Every item had a time limit, which was adapted to the individual's performance resulting in frequent failure. If the participants could not answer the question in time or correctly, there would be negative feedback shown on the screen as 'work faster' or 'error' insistently. Furthermore, the performance of the participants throughout the task period was observed by a panel of “experts” consisting of one male and one female. They dressed in a lab coat and kept their facial expressions neutral all the time. A live video of the “experts” was visible on the screen inside the scanner alongside the task. The relaxation phase consisted of two similar but much easier tasks (figure matching and number matching, see Fig. 2 c and 2 d). Participants were only required to select the same number or figure from the options as the given item with abundant time. The negative feedback from the screen and the “experts” were removed. Furthermore, the “experts” were instructed to look away to remove the social evaluative threat. As Fig. 2 e shown, the ScanSTRESS-C consisted of an induction performance phase and relaxation phase, and both phases contained six blocks. All participants completed the relaxation phase first, followed by the performance phase."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 10,
+      "chunk_id": "1c735df0-86df-4c37-8acf-da80e883310d",
+      "cited_text": "Functional MRI data analysis The preprocessed data were analyzed using SPM12 software (Statistical Parametric Mapping Software, SPM). A first-level general linear model incorporating the two conditions (performance and relaxation) was built and convolved with the canonical hemodynamic response function and six movement parameters as covariates of non-interest. Then for the Second-level analyses, we first used random effects models to assess any stress effects (performance versus relaxation). The contrast image of the performance condition versus the relaxation condition was obtained using a one-sample t -test, and all activated brain regions were identified using masks from the automated anatomical labeling (AAL) template. Second, to assess social reward effects during the performance phase, a 2 (performance versus relaxation) × 2 (value affirmation or emotional support versus non-reward) analysis of variance (ANOVA) was conducted with the performance and relaxation block as within-subject variables. Last, psychophysiological interaction (PPI) analysis was performed using the CONN toolbox based on SPM12 ( http://www.nitrc.org/projects/conn ) to explore the impact of social reward on stress circuit function and regulation. Specifically, ROIs (two putamen seeds) were defined in terms of the coordinates of the peak points of the two reward-activated brain regions, and beta values were extracted using the REX toolbox in the space of a 6 mm radius sphere. Then an ROI-ROI functional connectivity analysis was conducted with the stress-activated brain regions."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 11,
+      "chunk_id": "1066af01-41bf-4a30-8780-8485dccbe05c",
+      "cited_text": "Statistical analysis All statistical analyses were performed using SPSS (version 26). A natural logarithm (ln) procedure was applied to correct for skewed raw score distributions in the cortisol data. First, to analyze whether there were differences in stress responses across reward conditions, we conducted a repeated measures ANOVA with conditions as a between-subjects variable and uncontrollability/social evaluative threat/cortisol at different time points as within-subjects variables. Additionally, we used the area under the curve with respect to increases from baseline (AUC I ) to analyze overall stress responses, including uncontrollability, social evaluative threat, and salivary cortisol response in the whole experiment, because it considers both time-related changes and overall intensity of the stress response ( Fekedulegn et al., 2007 ). Second, we used a mediation model using social reward (value affirmation vs non-reward or emotional support vs non-reward) as the independent variable, activation of the putamen during the performance phase as the mediation variable, and subjective reports of uncontrollability and social evaluation threat as the dependent variable. Sex and age were included as covariates in the analysis process."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 12,
+      "chunk_id": "c90f4529-432a-4a46-a1e2-8d91e6846330",
+      "cited_text": "Limitation and future direction There are a few limitations to the present work. First, the mitigating effect of social rewards on stress relief in the present study was shown only in subjective reports and not in cortisol. This may be because only three time points of saliva cortisol were collected in the current experiments, which did not respond to the entire course of the stress response, especially the point of peak cortisol response. Future studies need to increase the time points for cortisol measurements. Additionally, stress physiological responses include Sympathetic Nervous System responses, like heart rate ( Kudielka et al., 2004 ), blood pressure ( Tegenthoff et al., 2013 ), and skin electrical levels ( Villarejo et al., 2012 ), in addition to cortisol secreted by the HPA axis. Only subjective reports and cortisol were focused on in this study, and future studies could further incorporate autonomic responses such as psychological, blood pressure, and galvanic skin. Second, the reward manipulation task was completed before the fMRI scanning in the present study, and the neural responses triggered by reward manipulation were not directly available. Future studies may consider recorded BOLD signals in response to social reward and further investigate the mechanisms by which reward-initiated brain activity modulates neural responses to stress. Third, all participants in this study were a group of college students, and the findings need to be generalized to other age groups with extreme caution. Last but not least, this study included more female participants. Although we controlled for the same sex ratio in each condition and included sex as the covariate, which minimizes the effect of sex on experimental results, it is necessary to include the same number of male and female subjects in the future. This would allow for further analysis of whether there are sex differences in social reward buffering psychological stress."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 13,
+      "chunk_id": "c5bb14ae-403c-4f80-b33d-e4fb1dcc9628",
+      "cited_text": "Subjective reports of uncontrollability and social evaluation threat Participants were asked to indicate their sense of uncontrollability and social evaluation threat ( Dickerson & Kemeny, 2004 ) level with one item each, i.e. 'Please rate the level of uncontrollability/social evaluation threat you feel at this moment', during the stress task on a 7-point Likert scale: 1 (not at all) to 7 (totally). Confounding variables To verify the successful randomization of participants and to rule out the influence of some confounding variables on the social reward and stress manipulations, participants filled out several questionnaires online the day before they came to the laboratory, including Perceived Social Support Scale (PSSS, α = 0.90, Yan & Zheng, 2006), Core Self- Evaluations Scale (CSES, α = 0.76, Judge et al., 2003 ), Perceived Stress Scale (PSS, α = 0.85, Cohen et al. 1994), The Center for Epidemiological Studies Depression Scale, (CES-D, α = 0.95, Zhang et al., 2011), Trait Anxiety Inventory (T-AI, α = 0.91, Spielberger, 1971). All scales had good reliability and validity."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 14,
+      "chunk_id": "5b7497cf-2063-4297-8db5-6a55e8cbf155",
+      "cited_text": "Results Confounding variables analyses We compared reward and non-reward conditions on all confounding variables to verify the successful randomization of participants. As shown in Table 1 , there were no significant differences in all confounding variables among the three conditions. Table 1. Tests of confounding variables by conditions. <cited_table>",
+      "cited_table": {
+        "num_columns": 6,
+        "rows": [
+          [
+            "",
+            "Non-reward",
+            "Value affirmation",
+            "Emotional support",
+            "F",
+            "P"
+          ],
+          [
+            "Social support",
+            "5.29(0.21)",
+            "5.08(0.24)",
+            "5.05(0.21)",
+            "0.37",
+            "0.70"
+          ],
+          [
+            "Core self-evaluation",
+            "3.18(0.18)",
+            "3.31(0.18)",
+            "3.00(0.17)",
+            "0.46",
+            "0.77"
+          ],
+          [
+            "Perceived stress",
+            "2.82(0.12)",
+            "2.74(0.11)",
+            "2.93(0.13)",
+            "0.63",
+            "0.54"
+          ],
+          [
+            "Depression",
+            "1.64(0.13)",
+            "1.53(0.13)",
+            "1.77(0.12)",
+            "0.98",
+            "0.38"
+          ],
+          [
+            "Anxiety",
+            "2.21(0.12)",
+            "2.15(0.11)",
+            "2.24(0.11)",
+            "0.18",
+            "0.82"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 15,
+      "chunk_id": "ca93131b-995a-4f62-83d5-d9bbd2504034",
+      "cited_text": "Fig. 1. Open in a new tab Experimental Procedure. Social reward manipulation Participants in the value affirmation condition were required to write a word that best reflected their ability or talent (e.g., capable, confident, motivated, efficient, intelligent, hardworking). Then, they need to spend 3–5 min carefully recalling the experience of getting achievements due to this value. Finally, participants were required to write down the recalled experiences on a piece of paper requiring at least 200 words for 15 min. Similarly, participants in the emotional support condition were required to write the name of a person (including family, friends, classmates, teachers, etc.) who regularly helps or supports them in their lives, and completed recall and writing tasks. Participants in the non-reward condition were required to describe a neutral item (e.g., pencils, computers, glue, scissors, notepads, backpacks, etc.) and wrote down its appearance features and use scenarios. After completing the reward task, all participants were required to complete the reward manipulation check."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 16,
+      "chunk_id": "b5ec9770-0901-4c89-b447-c8f644b0c2bd",
+      "cited_text": "Fig.. 2. Open in a new tab ScanSTRESS-C paradigm. (a) Subtraction task during the performance phase (b) Mental rotation task during the performance phase (c) Number matching task during the relaxation phase (d) Figure matching task during the relaxation phase (e) Both the performance phase and relaxation phase consisted of six 40-second block tasks with a 20-second rest period between each block. Data acquisition Reward manipulation check To check value affirmation, the 3-item self-value evaluation measure asked participants to rate how much they agreed with the statements on a 5-point scale (1 = not at all, 5 = very much), for example, “I feel confident about my abilities.” ( Johnson & Stapel, 2007 ). Meanwhile, to check emotional support, they were asked to assess the extent to which they feel emotionally cared for on a 5-point differential emotion scale ( Burson et al., 2012 ), including feeling loving, compassionate, and connected."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 17,
+      "chunk_id": "83dd043e-e92c-4138-bad8-61041d9e3b6d",
+      "cited_text": "Open in a new tab Reward manipulation check A one-way ANOVA with the condition as the independent variable and each of the reward manipulation check variables as the dependent variable showed that the condition's main effects were significant on self-value evaluation ( F (2,59) = 3.58, p < 0.05, η p 2 = 0.11) and differential emotion scores ( F (2,59) = 13.86, p < 0.001, η p 2 = 0.32). Specifically, the Post hoc LSD tests revealed the value affirmation condition ( M = 3.92, SD = 0.66) was significantly higher than the emotional support condition ( M = 3.46, SD = 0.64, p < 0.05) and the non-reward condition ( M = 3.44, SD = 0.62, p < 0.05) in the self-value evaluation scores, whereas the emotional support condition was not significantly different from the non-reward condition ( p = 0.90); On the differential emotion score, the emotional support condition ( M = 3.71, SD = 0.97) was significantly higher than the value- affirmation condition ( M = 2.49, SD = 0.57, p < 0.001) and the non-reward condition ( M = 2.86, SD = 0.74, p < 0.001), whereas the value affirmation condition was not significantly different from the non-reward condition ( p = 0.14). It suggested that the manipulation of the present study was successful for the value affirmation and emotional support reward."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 18,
+      "chunk_id": "6d48529d-3be5-4344-87e5-606779534718",
+      "cited_text": "fMRI data acquisition and preprocessing All fMRI images were acquired using a 3T Siemens Trio MRI scanner (Munich, Germany). A total of 420 vol functional images were acquired from each participant using a T2-weighted gradient echo-planar imaging sequence during the task (repetition time (TR) = 2 s; echo time (TE) = 30 ms; flip angle (FA) = 90°; slices number = 72; slice thickness = 2 mm; voxel size = 2 × 2 × 2 mm 3 ; field of view (FOV), 224 × 224 mm 2 ). High-resolution T1-weighted three-dimensional (3D) fast-field echo sequences were obtained for anatomical reference (TR = 2.53 s; TE = 2.98 ms; FA = 7°; slices number =192; slice thickness = 1 mm; voxel size = 0.5 × 0.5 × 1 mm 3 ; field of view (FOV), 224 × 224 mm 2 )."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 19,
+      "chunk_id": "50ef2d24-53cc-4f88-8fe3-13cb1d8b0c56",
+      "cited_text": "Subjective and endocrine responses to stress Uncontrollability/Social Evaluation Threat Compared with non-reward condition, both value affirmation and emotional support reduced uncontrollability during stress, while only emotional support rather than value affirmation reduced social evaluation threat. Specifically, the interaction between uncontrollability time points and conditions ( F (10, 112) = 1.37, p = 0.21) was not significant (see Fig. 3a ), but the interaction between social evaluation threat time points and conditions ( F (10, 112) = 2.02, p < 0.05, η p 2 = 0.15) was significant (see Fig. 3c ). Further simple effects analyses revealed that at the peak point ( t = 68), the emotional support condition ( M = 2.96, SD = 0.30) had significantly lower social evaluation threat than the non-reward condition ( M = 4.16, SD = 0.33, p < 0.05, 95 % CI [−2.31, −0.09]), whereas there was no significant difference between the value affirmation condition ( M = 3.80, SD = 0.33) and the non-reward condition ( p = 0.99, 95 % CI [−1.51, 0.79])."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 20,
+      "chunk_id": "cba08ceb-a65a-4bf9-9e2b-b7563d47d7e5",
+      "cited_text": "Fig. 3. Open in a new tab Subjective reports of uncontrollability (a) and social evaluative threat (c) and endocrine cortisol responses (e) in different conditions. AUC I comparisons of responses in different conditions are included: b. Uncontrollability; d. Social evaluation threat; f. Cortisol. Additionally, the results showed significant conditions main effect on the uncontrollability AUC I ( F (2, 59) = 3.96, p < 0.05, η p 2 = 0.12), and social evaluation threat AUC I ( F (2, 59) = 2.86, p < 0.05, η p 2 = 0.10). Furthermore, post hoc tests showed that both value affirmation condition ( M = 15.47, SD = 13.34, p < 0.05, 95 % CI [−81.30, −8.81]) and emotional support condition ( M = 17.80, SD = 10.84, p < 0.05, 95 % CI [−77.80, −7.65]) had a significantly lower uncontrollability AUC I than the non-reward condition ( M = 60.52, SD = 13.41). However, there was no significant difference between the value affirmation condition and the emotional support condition ( p = 0.89, 95 % CI [−36.92, 32.26]) (see Fig 2 b). In terms of social evaluation of threat, the emotional support condition ( M = 9.32, SD = 10.92) had a significantly lower social evaluation of threat AUC I than the non-reward condition ( M = 55.29, SD = 14.39, p < 0.05, 95 % CI [−84.76, −7.16]), whereas there was no significant difference between the value affirmation condition ( M = 24.75, SD = 16.20) and the non-reward condition ( p = 0.13, 95 % CI [−70.63, 9.56) (see Fig 3d )."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 21,
+      "chunk_id": "6d5a743b-8816-4c86-8ac3-03a6134995f3",
+      "cited_text": "Salivary cortisol data acquisition and analyses Saliva samples were collected using a sampling device (Salivette, Sarstedt, Germany), and all saliva samples were stored at −20 °C until analysis. We used ultra-performance liquid chromatography-tandem mass spectrometry (UPLC-MS/MS) to detect cortisol in saliva samples. Specifically, 300 ul each of saliva and methanol were mixed 1:1 in a test tube and were mixed for 10 s on a multivortex mixer first. Second, the mixed solution was extracted into a syringe and filtered through a filter membrane into a liquid phase bottle, which needs to be checked for clarity and absence of impurities. Third, the solution was transferred to a numbered location on a 96-well plate and injected into the UPLC–MS/MS system for analysis."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 22,
+      "chunk_id": "579b430d-4594-47a6-82b7-46bbf14c2f0e",
+      "cited_text": "Cortisol Although the value affirmation and emotional support conditions tended to have lower cortisol responses than the non-reward condition, the interaction effect of cortisol time point ( F (4, 58) = 0.66, p = 0.60, η p 2 = 0.02) and condition and the main effect of cortisol AUC I ( F (2, 58) = 0.66, p = 0.52, η p 2 = 0.01) were not significant (see Fig. 3e & F ). fMRI results Neural response to stress induction in the ScanSTRESS paradigm At the neural level, compared with the relaxation phase, performance phase induced extensive activation, including the Amygdala, Frontal gyrus, Hippocampus, Precuneus, etc. Deactivation was detected in the Caudate, Cingulum, Putamen, temporal pole, etc. (all p values < 0.05, false-discovery rate (FDR)) corrected for the whole brain. For contiguous clusters that spread across multiple regions, the automated labeling atlas (AAL) ( Tzourio-Mazoyer et al., 2002 ) was used to divide clusters to differentiate between structures ( Table 2 and Fig. 4 )."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 23,
+      "chunk_id": "6790ca06-97db-4a2a-98aa-4b79a1b42b12",
+      "cited_text": "Table 2. Whole brain analysis of performance versus relaxation. <cited_table>",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "",
+            "Peak MNI coordinate",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Brain regions",
+            "X",
+            "Y",
+            "z",
+            "T-score",
+            "No. of voxel"
+          ],
+          [
+            "Performance",
+            "Amygdala_R",
+            "24",
+            "0",
+            "−12",
+            "4.87",
+            "41"
+          ],
+          [
+            "",
+            "Angular_L",
+            "−51",
+            "−51",
+            "36",
+            "7.17",
+            "314"
+          ],
+          [
+            "",
+            "Cingulum_Post_L",
+            "−9",
+            "−48",
+            "27",
+            "3.88",
+            "68"
+          ],
+          [
+            "",
+            "Frontal_Inf_Orb_L",
+            "−42",
+            "36",
+            "−15",
+            "4.36",
+            "183"
+          ],
+          [
+            "",
+            "Frontal_Sup_L",
+            "−18",
+            "18",
+            "48",
+            "3.66",
+            "385"
+          ],
+          [
+            "",
+            "Frontal_Sup_Medial_L",
+            "−9",
+            "33",
+            "45",
+            "4.23",
+            "163"
+          ],
+          [
+            "",
+            "Hippocampus_L",
+            "−30",
+            "−15",
+            "−15",
+            "3.74",
+            "47"
+          ],
+          [
+            "",
+            "Occipital_Mid_L",
+            "−42",
+            "−66",
+            "24",
+            "4.81",
+            "165"
+          ],
+          [
+            "",
+            "ParaHippocampal_L",
+            "−18",
+            "−39",
+            "−3",
+            "5.26",
+            "52"
+          ],
+          [
+            "",
+            "Postcentral_L",
+            "−51",
+            "−18",
+            "48",
+            "5.74",
+            "443"
+          ],
+          [
+            "",
+            "Precuneus_L",
+            "−15",
+            "−39",
+            "3",
+            "4.54",
+            "97"
+          ],
+          [
+            "",
+            "Temporal_Inf_L",
+            "−48",
+            "−39",
+            "−12",
+            "8.16",
+            "652"
+          ],
+          [
+            "",
+            "Temporal_Pole_Mid_L",
+            "−51",
+            "9",
+            "−27",
+            "4.53",
+            "91"
+          ],
+          [
+            "Relaxation",
+            "Angular_R",
+            "42",
+            "−45",
+            "36",
+            "−7.6",
+            "402"
+          ],
+          [
+            "",
+            "Caudate_R",
+            "21",
+            "3",
+            "24",
+            "−3.46",
+            "21"
+          ],
+          [
+            "",
+            "Cingulum_Ant_R",
+            "6",
+            "36",
+            "30",
+            "−4.06",
+            "51"
+          ],
+          [
+            "",
+            "Cingulum_Mid_L",
+            "−9",
+            "−42",
+            "33",
+            "−3.89",
+            "33"
+          ],
+          [
+            "",
+            "Cingulum_Mid_R",
+            "12",
+            "−21",
+            "33",
+            "−4.89",
+            "135"
+          ],
+          [
+            "",
+            "Frontal_Inf_Orb_R",
+            "45",
+            "48",
+            "−3",
+            "−4.78",
+            "249"
+          ],
+          [
+            "",
+            "Frontal_Sup_R",
+            "21",
+            "9",
+            "63",
+            "−5.62",
+            "579"
+          ],
+          [
+            "",
+            "Frontal_Sup_Medial_R",
+            "6",
+            "30",
+            "42",
+            "−5.35",
+            "84"
+          ],
+          [
+            "",
+            "Frontal_Sup_Orb_R",
+            "33",
+            "63",
+            "−6",
+            "−5.08",
+            "96"
+          ],
+          [
+            "",
+            "Insula_R",
+            "48",
+            "−3",
+            "3",
+            "−5.24",
+            "493"
+          ],
+          [
+            "",
+            "Occipital_Inf_R",
+            "36",
+            "−63",
+            "−6",
+            "−6.53",
+            "174"
+          ],
+          [
+            "",
+            "Occipital_Mid_L",
+            "−39",
+            "−72",
+            "0",
+            "−6.45",
+            "459"
+          ],
+          [
+            "",
+            "Paracentral_Lobule_R",
+            "12",
+            "−27",
+            "60",
+            "−4.15",
+            "63"
+          ],
+          [
+            "",
+            "ParaHippocampal_R",
+            "33",
+            "−18",
+            "−18",
+            "−4.05",
+            "53"
+          ],
+          [
+            "",
+            "Postcentral_R",
+            "33",
+            "−33",
+            "45",
+            "−6.96",
+            "761"
+          ],
+          [
+            "",
+            "Precuneus_R",
+            "21",
+            "−57",
+            "30",
+            "−5.5",
+            "500"
+          ],
+          [
+            "",
+            "Putamen_R",
+            "30",
+            "−18",
+            "3",
+            "−5.63",
+            "218"
+          ],
+          [
+            "",
+            "Temporal_Inf_R",
+            "51",
+            "−42",
+            "−15",
+            "−9.69",
+            "711"
+          ],
+          [
+            "",
+            "Temporal_Pole_Mid_R",
+            "39",
+            "6",
+            "−30",
+            "−3.85",
+            "37"
+          ],
+          [
+            "",
+            "Temporal_Pole_Sup_R",
+            "57",
+            "3",
+            "3",
+            "−4.71",
+            "119"
+          ],
+          [
+            "",
+            "Temporal_Sup_R",
+            "54",
+            "−36",
+            "24",
+            "−6.75",
+            "785"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 24,
+      "chunk_id": "403fcbb5-f20d-4e83-9280-5697b9050a31",
+      "cited_text": "Open in a new tab Fig. 4. Open in a new tab Neural response to stress induction in the ScanSTRESS paradigm. Neural response to social reward manipulation A 2 (performance versus relaxation) × 2 (value affirmation vs non-reward) ANOVA revealed a significant interaction effect ( F = 18.54, p < 0.001). Simple effects analyses showed that value affirmation induced a stronger activation of putamen (MNI 12 9 − 6) relative to non-reward in the performance phase ( Table 3 and Fig. 5a ), but value affirmation did not significantly differ from non-reward whole-brain activation in the relaxation phase."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 25,
+      "chunk_id": "e847b2f4-e0e0-46f1-9688-922b6aa08e42",
+      "cited_text": "Table 3. Activation of value affirmation VS non-reward during stress. <cited_table> Open in a new tab p < 0.005 (uncorrected), corrected by Cluster-level FWE ( p < 0.05). Fig. 5. Open in a new tab (a) The activated brain clusters by value affirmation during stress; (b) The activated brain clusters by emotional support during stress. Similarly, the interaction effect of 2 (performance versus relaxation) × 2 (emotional support vs non-reward) ANOVA was significant ( F = 23.85, p < 0.001). Simple effects analyses showed that emotional support induced a stronger activation of the putamen (MNI 9 0 6) relative to non-reward in the performance phase ( Table 4 and Fig. 5b ), but emotional support did not significantly differ from non-reward whole-brain activation in the relaxation phase.",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "",
+            "Peak MNI coordinate",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Brain regions",
+            "side",
+            "X",
+            "Y",
+            "z",
+            "F-score",
+            "No. of voxel"
+          ],
+          [
+            "Putamen/ Accumbens/ Caudate",
+            "R",
+            "12",
+            "9",
+            "−6",
+            "18.54",
+            "156"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 26,
+      "chunk_id": "c6c795e1-da51-428b-b153-67c1c4819873",
+      "cited_text": "Additionally, it is worth noting that while most of the brain regions activated in both conditions belonged to the putamen (value affirmation: 97 voxels; emotional support: 203 voxels), the difference was that the brain regions in the value affirmation condition contained a small portion of the nucleus accumbens (NACC, 16 voxels), whereas emotional support contained a small portion of the thalamus (36 voxels). The NACC and the thalamus play different roles in reward processing. For example, previous studies have shown that the NACC played an important role in the reward anticipation phase ( Kirsch et al., 2003 ), whereas the thalamus was more sensitive to the subjective value of rewards ( Komura et al., 2001 ). A question worthy of future attention is to explore whether there are differences in the neural basis of different social rewards, especially value affirmation and emotional support."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 27,
+      "chunk_id": "e0e7f34f-42e4-470d-a832-b1a858202765",
+      "cited_text": "Table 4. Activation of emotional support VS non-reward during stress. <cited_table> Open in a new tab p < 0.005 (uncorrected), corrected by Cluster-level FWE ( p < 0.05). The mediation role of the putamen in the influence of social rewards on stress responses Mediation analyses found both value affirmation and emotional support reduced the subjective stress response by activating putamen. Specifically, examination of the total effect revealed that value affirmation (vs non-reward) significantly predicted uncontrollability AUC I ( c = −0.80; 95 % CI [−89.27, −8.32]). The indirect effect of value affirmation on uncontrollability AUC I through putamen activity was significant (ab = −0.12; 95 % CI [−3.14, −1.68]). The direct effect of value affirmation on uncontrollability AUC I after accounting for putamen activity remained significant (c' = −0.68; 95 % CI [−89.08, −6.37]) ( Fig. 6a ). Similarly, emotional support (vs non-reward) significantly predicted social evaluation threat AUC I ( c = −0.47; 95 % CI [−59.36, −6.35]). The indirect effect of emotional support on social evaluation threat AUC I through putamen activity was significant (ab = −0.09; 95 % CI [−2.16, −1.77]). The direct effect of value affirmation on uncontrollability AUC I after accounting for putamen activity remained significant (c' = −0.38; 95 % CI [−39.12, −5.46]) ( Fig. 6b ).",
+      "cited_table": {
+        "num_columns": 7,
+        "rows": [
+          [
+            "",
+            "",
+            "Peak MNI coordinate",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Brain regions",
+            "side",
+            "X",
+            "Y",
+            "z",
+            "F-score",
+            "No. of voxel"
+          ],
+          [
+            "Putamen/Caudate/ Thalamus",
+            "R",
+            "9",
+            "0",
+            "6",
+            "23.85",
+            "355"
+          ]
+        ]
+      }
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 28,
+      "chunk_id": "963aebac-a219-4465-8456-b183a61cabf9",
+      "cited_text": "Fig. 6. Open in a new tab The mediation role of the putamen in the influence of social rewards on stress. (a) the mediation model of value affirmation influencing stress response; (b) the mediation model of emotional support influencing stress response. Note Total (path c), direct (path c′), and indirect (ab) with its components (paths a and b). The functional connectivity between putamen and stress brain area during acute stress To examine differences in functional connectivity between value affirmation and emotional support, we also conducted two PPI analyses. Specifically, during the performance phase, we used the putamen activated in the two social reward conditions (value affirmation: MNI 12 9 −6; emotional support: MNI 9 0 6) compared to the non-reward condition as seed region to conduct ROI-ROI functional connectivity with all brain regions in the performance-relaxation condition. The results showed that compared to non-reward, value affirmation induced stronger functional connectivity of putamen with the left Angular gyrus (MNI-51 −51 36, t = 7.42) as well as the left hippocampus (MNI −30 −15–15, t = 4.19, see Fig. 7a ). Additionally, compared to non-reward, emotional support induced stronger functional connectivity of putamen with the left vlPFC (Frontal_Inf Orb_L, MNI −42 36 −15, t = 4.46) as well as the left temporal pole mid (MNI −51 9 −27, t = 5.17, see Fig. 7b ). All results' p value < 0.001 (uncorrected), corrected by Cluster-level FDR ( p < 0.05)."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 29,
+      "chunk_id": "1b7b99bc-3ff6-4f57-b392-36ddff0d6a30",
+      "cited_text": "Conclusion Value affirmation and emotional support alleviated acute stress response in different neural pathways. These findings suggested a precise categorization of social reward in intervention of a range of adverse psychological and physiological responses caused by stress. Keywords: Social reward, Value affirmation, Emotional support, Stress circuit, Putamen Introduction People are facing more and more stressful events in their daily lives, such as important exams and interviews, overloaded work, and poor interpersonal relationships. Prolonged exposure to these stressful scenarios can trigger negative emotions such as anxiety and depression, which can further affect people's mental health ( Hammen, 2005 ; Morgan et al., 2001 ) and may even increase the risk of physical illnesses ( Maria et al., 2004 ; Richter & Hoffmann, 2019 ; Steptoe & Kivimäki, 2012 ). Given the negative consequences of stress on people's mental and physical health, how to buffer the stress response has become one of the most important issues ( O'Connor et al., 2021 )."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 30,
+      "chunk_id": "716cbea5-8c43-41cc-ac8e-e23c12283a61",
+      "cited_text": "Social rewards are positive experiences gained during social interactions such as praise, approval, caring, hugs, and smiles ( Bhanji & Delgado, 2014 ), which can buffer a range of adverse psychological and physiological responses caused by stress ( Creswell et al., 2005 ; Phumdoung & Good, 2003 ; Ren et al., 2019 ; Sherman et al., 2009 ; Speer & Mauricio, 2017 ; Younger et al., 2010 ). The theory of fundamental dimensions of social judgment suggests that there are two basic content dimensions underlying social interactions, namely agency versus communion ( Abele & Wojciszke, 2007 ). Agency is about showing skills and competitiveness to gain opportunities, whereas communion is related to making social connections with others, both of which are essential for survival ( Ybarra et al., 2008 ). According to this theory, social rewards can be categorized into two typical types including value affirmation and emotional support. Value affirmation is the process of reflecting on important personal values ( Cohen & Sherman, 2014 ) and belongs to the agency dimension, such as praise, approval, etc. Emotional support is emotionally cared for by others ( Reblin & Uchino, 2008 ) and belongs to the communion dimension, such as caring, hugs, smiles, etc."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 31,
+      "chunk_id": "b2aa591a-5b3c-4f54-8753-ad4bde68ca38",
+      "cited_text": "Previous research found that both value affirmation ( Creswell et al., 2005 , 2013 ; Dutcher et al., 2020 ; Sherman et al., 2009 ; Spicer et al., 2016 ) and emotional support ( Ditzen et al., 2007 ; Edens et al., 1992 ; Heinrichs et al., 2003 ; Hofer et al., 2018 ; Jakubiak & Feeney, 2016 ; Kamarck et al., 1990 ; Kirschbaum et al., 1995 ; Lepore et al., 1993 ; Thorsteinsson et al., 1998 ) had a buffering effect of the stress response, which was reflected in both the physiological (cortisol, blood pressure, heart rate etc.) and psychological (perceived stress, emotions etc.) dimensions. However, there have been no studies comparing whether there is a difference between value affirmation and emotional support on stress-buffering effects. Further to the study of neural mechanisms, for value affirmation, only one study showed that value affirmation led to greater ventromedial prefrontal cortex (VMPFC) activity, and subsequently less left anterior insula (AI) activity during stress. Furthermore, PPI analyses revealed greater connectivity between the VMPFC and AI during self-affirmation compared to control ( Dutcher et al., 2020 ). For emotional support, it has been shown that emotional support triggered by presenting participants with photographs of their intimate relationships alleviated pain by enhanced functional connectivity of VMPFC with AI and dorsal anterior cingulate cortex (dACC) ( Eisenberger et al., 2011 ; Younger et al., 2010 ). Unfortunately, few studies have explored the difference between the two types of social rewards in modulating stress neural circuits under the same stress experiment paradigm. Solving this problem can articulate the neural circuits involved in social reward effects during exposure to stressors, and more broadly specify neural reward-based responses to stressful situations."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 32,
+      "chunk_id": "b0149e21-4792-4489-9394-28ddcd67cbb8",
+      "cited_text": "Dutcher J.M., Creswell J.D. The role of brain reward pathways in stress resilience and health. Neuroscience and Biobehavioral Reviews. 2018;95(August):559–567. doi: 10.1016/j.neubiorev.2018.10.014. [ DOI ] [ PubMed ] [ Google Scholar ] Dutcher J.M., Creswell J.D., Pacilio L.E., Harris P.R., Klein W.M.P., Levine J.M., Bower J.E., Muscatell K.A., Eisenberger N.I. Self-Affirmation activates the ventral striatum: A possible reward-related mechanism for self-affirmation. Psychological Science. 2016;27(4):455–466. doi: 10.1177/0956797615625989. [ DOI ] [ PubMed ] [ Google Scholar ] Dutcher J.M., Eisenberger N.I., Woo H., Klein W.M.P., Harris P.R., Levine J.M., Creswell J.D. Neural mechanisms of self-affirmation's stress buffering effects. Social Cognitive and Affective Neuroscience. 2020;15(10):1086–1096. doi: 10.1093/scan/nsaa042. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Edens J.L., Larkin K.T., Abel J.L. The effect of social support and physical touch on cardiovascular reactions to mental stress. Journal of Psychosomatic Research. 1992;36(4):371–381. doi: 10.1016/0022-3999(92)90073-B. [ DOI ] [ PubMed ] [ Google Scholar ] Eisenberger N.I., Master S.L., Inagaki T.K., Taylor S.E., Shirinyan D., Lieberman M.D., Naliboff B.D. Attachment figures activate a safety signal-related neural region and reduce pain experience. Proceedings of the National Academy of Sciences of the United States of America. 2011;108(28):11721–11726. doi: 10.1073/pnas.1108239108. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Fekedulegn D.B., Andrew M.E., Burchfiel C.M., Violanti J.M., Hartley T.A., Charles L.E., Miller D.B. Area under the curve and other summary indicators of repeated waking cortisol measurements. Psychosomatic Medicine. 2007;69:651–659. doi: 10.1097/PSY.0b013e31814c405c. [ DOI ] [ PubMed ] [ Google Scholar ] Hammen C. Stress and depression. Annual Review of Clinical Psychology. 2005;1:293–319. doi: 10.1146/annurev.clinpsy.1.102803.143938. [ DOI ] [ PubMed ] [ Google Scholar ] Heinrichs M., Baumgartner T., Kirschbaum C., Ehlert U. Social support and oxytocin interact to suppress cortisol and subjective responses to psychosocial stress. Biological Psychiatry. 2003;54(12):1389–1398. doi: 10.1016/S0006-3223(03)00465-7. [ DOI ] [ PubMed ] [ Google Scholar ] Herman J.P., Ostrander M.M., Mueller N.K., Figueiredo H. Limbic system mechanisms of stress regulation : Hypothalamo-pituitary-adrenocortical axis. Progress in Neuro Psychopharmacology & Biological Psychiatry. 2005;29:1201–1213. doi: 10.1016/j.pnpbp.2005.08.006. [ DOI ] [ PubMed ] [ Google Scholar ] Hermans E.J., Henckens M.J.A.G., Joëls M., Fernández G. Dynamic adaptation of large-scale brain networks in response to acute stressors. Trends in Neurosciences. 2014;37(6):304–314. doi: 10.1016/j.tins.2014.03.006. [ DOI ] [ PubMed ] [ Google Scholar ] Hofer M.K., Collins H.K., Whillans A.V., Chen F.S. Olfactory cues from romantic partners and strangers influence women' responses to stress. Journal of Personality and Social Psychology. 2018;114(1):1–9. doi: 10.1037/pspa0000110.supp. [ DOI ] [ PubMed ] [ Google Scholar ] Hu W., Zhao X., Liu Y., Ren Y., Wei Z., Tang Z. Neurobiology of Stress Reward sensitivity modulates the brain reward pathway in stress resilience via the inherent neuroendocrine system. Neurobiology of Stress. 2022;20(1) doi: 10.1016/j.ynstr.2022.100485. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] Hughes B.L., Beer J.S. Protecting the self : The effect of social-evaluative threat on neural representations of self. Journal of Cognitive Neuroscience. 2013;25(4):613–622. doi: 10.1162/jocn_a_00343. [ DOI ] [ PubMed ] [ Google Scholar ] Izuma K., Saito D.N., Sadato N. Processing of social and monetary rewards in the human striatum. Neuron. 2008;58(2):284–294. doi: 10.1016/j.neuron.2008.03.020. [ DOI ] [ PubMed ] [ Google Scholar ]"
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 33,
+      "chunk_id": "4735f44d-165b-43e9-8148-8cb922909c7a",
+      "cited_text": "Stress can influence a wide range of brain regions including the frontal, limbic systems, and basal nucleus, which elicited a series of stressful physiological and psychological responses ( Ulrich-Lai & Herman, 2009 ). The biphasic-reciprocal model ( Hermans et al., 2014 ) suggested that stress increased salience network activation, including the limbic system, which enhanced the body's ability to be alert to and recognize the stressor, and induced a relevant stress response. However, it also suppressed prefrontal-centered executive control network activity, which impaired cognitive function in stressful situations. Arnsten (2009) further illustrated the function of these brain regions in the stress response. For example, dorsolateral PFC (DLPFC) is responsible for attention regulation and action, and ventromedial PFC (VMPFC) has extensive connections with the amygdala and the hypothalamus that generate emotional responses."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 34,
+      "chunk_id": "cf092250-4f0f-4410-bbdd-32ea247d3702",
+      "cited_text": "Besides the similarity, value affirmation and emotional support belong to two basic content dimensions underlying social interactions. According to previous research, value affirmation is a behavior that affirms self-worth and can be a way for people to positively process their selves and enhance perceptions of self-integrity or self-competence ( Cohen & Sherman, 2014 ). Related studies have shown that value affirmation was strongly associated with brain regions related to self-processing, including mPFC, PCC, and AG ( Cascio et al., 2016 ; Dutcher et al., 2016 ). Emotional support usually created a feeling of being closely connected to others and boosted positive emotions, which had strong brain connections to social information processing and emotion regulation, mainly including the temporal pole ( Qin & Northoff, 2011 ; Yi et al., 2018 ) and vlPFC ( Onoda et al., 2009 ). Importantly, a review of stress brain responses suggested that stress simultaneously affected relevant brain regions responsible for self-processing, social information processing, and emotion regulation ( van Oort et al., 2017 ). Previous studies have found stronger putamen -vlPFC connectivity was correlated with emotion regulation ( Tseng et al., 2021 ), which can further increase active stress coping ( Zahniser & Conley, 2018 ). In addition, during the stressful process of presenting negative picture stimuli to subjects, the functional connectivity between the hippocampus and putamen was associated with depression severity. These findings suggested that the functional connectivity between putamen and stress-related brain regions may facilitate the alleviation of stress by reward. Therefore, we hypothesized that different social rewards would have a modulatory effect on the relevant brain regions affected during stress by increasing the activation of reward brain regions. Specifically, during stress, value affirmation enhances the functional connectivity of putamen to brain regions related to self-processing (e.g., mPFC, PCC, AG), while emotional support enhances the functional connectivity of putamen to brain regions related to social information processing and emotion regulation (e.g., temporal pole, vlPFC)."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 35,
+      "chunk_id": "b96cde88-9b89-4c00-8964-5fe00076d9c7",
+      "cited_text": "Across human and animal studies, reward system activation can reduce stress response, including changes in behavior and physiology (for a review: Dutcher & Creswell, 2018 ). For example, it has been found that activating the striatum to reward stimuli led to corresponding functional decreases in stress neural responses in human neuroimaging studies ( Eisenberger et al., 2011 ; Younger et al., 2010 ). Different regions of the striatum (e.g., caudate and putamen) may correspond to different types of rewards. A neuroimaging meta-analysis confirmed that the money reward activity was located in the right caudate while the social reward outcome was more related to the dorsal regions of the striatum, i.e., the bilateral putamen ( Bore et al., 2024 ). It has been shown that either value affirmation ( Dutcher et al., 2016 ; Izuma, Saito & Sadato, 2008 ) or emotional support ( Kraus et al., 2020 ) can lead to stronger activation of putamen. Furthermore, a previous study indicated that the strength of activation of putamen during stress was not only closely related to reward but also positively correlated with the rate of recovery from the stress response ( Hu et al., 2022 ). Therefore, we hypothesized that both value affirmation and emotional support could further reduce the stress response by activating reward brain regions, especially putamen."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 36,
+      "chunk_id": "75132432-aee3-4ba5-a000-ddb3b15229fe",
+      "cited_text": "Furthermore, value affirmation led to stronger functional connectivity of putamen-hippocampus and putamen-angular gyrus in the current study. First, the hippocampus played an important role in negative feedback inhibition of the hypothalamic-pituitary-adrenal (HPA) axis in response to stressors, by which the stimulation of the hippocampus decreaseed HPA axis activity ( Herman et al., 2005 ; Ulrich-lai & Herman, 2014 ). Furthermore, the stronger functional connectivity of the putamen-hippocampus was related to less stress response, especially the cortisol response ( Rivera-Bonet et al., 2021 ). Although significant results that social rewards can reduce cortisol response were not obtained in this study, trends can be seen. This may be due to deficiencies in the selection of time points for cortisol measurements, which would be discussed in limitations. Meanwhile, several studies have shown that the angular gyrus was an important component of the default network and that a strong link existed with self-processing ( Andrews-Hanna et al., 2015 ; Cavanna & Trimble, 2006 ; Leech & Sharp, 2014 ). Before the stress task, we triggered positive self-processing, i.e., initiated value affirmation, by having subjects recall and write about their good qualities. This was neurologically manifested as enhanced functional connectivity between the putamen and the angular gyrus, further alleviating the stress response."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 37,
+      "chunk_id": "69e04087-b61a-4e1e-819e-5b9d8eeada5b",
+      "cited_text": "Additionally, emotional support led to stronger functional connectivity of putamen-vlPFC and putamen-temporal pole mid in the current study. First, a meta-analysis suggested that vlPFC activation promotes cognitive reappraisal and plays an important role in successful emotion regulation ( Buhle et al., 2014 ; Morawetz et al., 2017 ). This function of vlPFC was damaged during stress exposure ( Yuan et al., 2022 ). It has also been studied that stronger functional connectivity of the putamen to the vlPFC can facilitate emotion regulation ( Tseng et al., 2021 ). Therefore, in the present study, functional connectivity of the reward brain region putamen to vlPFC was enhanced by asking subjects to recall people and events that were emotionally supportive to them in their lives, which may have enhanced emotion regulation and reduced stress responses. Second, the previous study revealed the temporal pole's putative role in social and emotional processing both in non-human primates and humans ( Olson et al., 2007 ). Emotional support, as a social reward, is a typical socio-emotional message that activates the putamen's activity and further strengthens the functional connection with the temporal pole mid. Ultimately, the stress response was relieved."
+    },
+    {
+      "source_id": "321a2e5b-e108-489d-b504-7f9cf19c7852",
+      "citation_number": 38,
+      "chunk_id": "1b5ce8d3-87c3-4d36-9fd7-1dd153340b93",
+      "cited_text": "Previous studies suggested that the reward system activation could reduce stress response, including changes in behavior and physiology (for a review: Dutcher & Creswell, 2018 ). In the present study, although both types of reward alleviated the stress response by activating the reward brain region, the putamen, it was interesting to note that the mitigating effects of value affirmation and emotional support on the stress response were manifested in different ways. A sense of uncontrollability is the doubt about one's self-competence that arises when an individual is unable to change the outcome of an event despite his or her best efforts ( Thompson, 1981 ). According to the fundamental dimensions of social judgment, value affirmation belongs to the agency dimension, which can increase individuals' self-efficacy and competence ( Taylor et al., 2003 ), thus effectively reducing the sense of uncontrollability during stress. However, the social evaluation threat refers to the perception of threat that arises when people are confronted with negative feedback from others, often triggering feelings of insecurity ( Hughes & Beer, 2013 ). Emotional support, belonging to the communal dimension, is emotionally cared for by others, which can reduce insecurity by increasing people's sense of belonging ( Reblin & Uchino, 2008 ), thus effectively reducing the social evaluation threat in stress."
+    }
+  ]
+}

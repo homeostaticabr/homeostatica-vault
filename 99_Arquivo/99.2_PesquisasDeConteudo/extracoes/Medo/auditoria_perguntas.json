@@ -1,0 +1,34 @@
+[
+  {
+    "ref": "12",
+    "autor": "Michopoulos et al. (2017)",
+    "uuid": "43255fad-3e39-4c9b-9099-0e2ac31a4068",
+    "categoria_risco": "lastro_epistemico",
+    "afirmacao_relatorio": "O relatório afirma na Seção 1.2 (citando ref. 13 do texto EN = 12 no índice canônico) que 'anxiety/fear—rather than anger—prospectively drives acute post-stress inflammatory cytokine elevations' e na Seção 5.1 que 'Elevated CRP specifically impairs safety-signal inhibition of FPS in trauma cohorts'.",
+    "pergunta": "O relatório afirma que (1) ansiedade/medo — e não raiva — impulsiona prospectivamente elevações agudas de citocinas inflamatórias pós-estresse e (2) PCR (CRP) elevada prejudica especificamente a inibição do sobressalto potencializado pelo medo (FPS) por sinais de segurança em coortes de trauma. Essas duas informações constam no artigo como achados empíricos próprios, são citações secundárias de outros estudos revisados pelos autores ou não constam na fonte? Há evidência de causalidade prospectiva ou apenas associação?"
+  },
+  {
+    "ref": "8",
+    "autor": "Xu et al. (2026)",
+    "uuid": "abb83b64-67a6-41f3-a6ad-a7a781e301dc",
+    "categoria_risco": "causalidade_simples",
+    "afirmacao_relatorio": "O relatório afirma na Seção 5.1 e Seção 7.2 (ref. 9 do texto EN = 8 no índice canônico) que a carga alostática em adultos 'drives 4.73% neutrophil-mediated incident CVD risk (N = 205,504)' e 'predicts dose-gradient incident CVD partially mediated by neutrophils'.",
+    "pergunta": "O relatório afirma que a carga alostática impulsiona ('drives') risco incidente de DCV com mediação de 4,73% por neutrófilos em N = 205.504 participantes. Os números exatos (N = 205.504 e proporção mediada de 4,73% por neutrófilos) constam como achado empírico próprio do artigo? Além disso, o desenho do estudo sustenta inferência causal ('drives') ou trata-se de análise de mediação estatística em coorte observacional prospectiva com limitações causais?"
+  },
+  {
+    "ref": "10",
+    "autor": "Ullmann et al. (2019)",
+    "uuid": "e43431d0-c0c4-42bd-8d2a-68590865a77d",
+    "categoria_risco": "translacao_preclinica",
+    "afirmacao_relatorio": "O relatório cita (ref. 11 do texto EN = 10 no índice canônico) dados em ratos sob estresse de odor de predador (N = 28; AOR vs PDR: freezing 2.2 vs 5.16; Glu+Gln 13.41 vs 17.68; lactato 5.81 vs 2.32; CORT 12.49 vs 49.2 ng/ml) e, na Seção 6.2, afirma que 'overprotective parenting in multi-generation trauma cohorts correlates with altered offspring HPA tone and hair steroids'.",
+    "pergunta": "Verifique dois pontos neste artigo: (1) Os valores atribuídos ao experimento em ratos (N = 28; freezing 2,2 vs. 5,16; Glu+Gln amigdalar 13,41 vs. 17,68; lactato 5,81 vs. 2,32; corticosterona 12,49 vs. 49,2 ng/ml entre AOR e PDR) constam exatamente assim como achados empíricos próprios em modelo animal? (2) A afirmação de que parentalidade superprotetora em coortes de trauma multigeracional se correlaciona com alteração de tônus do eixo HPA e esteroides capilares na prole é achado empírico próprio em humanos deste estudo ou citação secundária?"
+  },
+  {
+    "ref": "19",
+    "autor": "Mac Giollabhui et al. (2025)",
+    "uuid": "50473b29-84ce-4acf-8096-d445f3364894",
+    "categoria_risco": "causalidade_simples",
+    "afirmacao_relatorio": "O relatório classifica na Seção 7.2 como 'Strong evidence' (ref. 21 do texto EN = 19 no índice canônico) que 'large UK/Dutch Lifelines genetic triangulation (N = 55,098–58,713) linking CRP/GlycA GRS to negative affect/anxiety and sIL-6R GRS to episodic memory', enquanto na mesma tabela cita 'Mendelian randomization trend (p = 0.054) for genetically proxied CRP on anxiety disorders'.",
+    "pergunta": "O relatório classifica como evidência forte ('Strong evidence') a triangulação genética no estudo Lifelines (N = 55.098–58.713) ligando escores de risco genético (GRS) de CRP/GlycA a afeto negativo/ansiedade e sIL-6R GRS à memória episódica, ao mesmo tempo em que cita tendência de randomização mendeliana (p = 0,054) para CRP em transtornos de ansiedade. Esses resultados e números (N = 55.098–58.713, p = 0,054) constam como achados empíricos próprios? O artigo realmente sustenta evidência causal/robusta entre GRS de CRP/GlycA/sIL-6R e esses desfechos, ou os achados genéticos são nulos/inconclusivos após correções e limitações?"
+  }
+]
