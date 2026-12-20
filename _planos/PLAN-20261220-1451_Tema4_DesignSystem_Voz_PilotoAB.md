@@ -40,6 +40,13 @@ O escopo desta rodada protege a cota de tokens e a qualidade editorial ao delega
 - Exclusivamente engenharia visual: composição de layout, ritmo espacial, hierarquia tipográfica, aplicação de superfícies dentro dos tokens oficiais, micro-interações, responsividade, estados extremos e geração de **Preview HTML Isolado** ou branch Git própria (`feat/ui-...` / `exp/...`).
 - **Proibição expressa nos briefs paralelos:** nenhum agente executor pode reescrever copy travada (`verbatim`), inventar cores ou fontes fora do Brand Book, alterar preços ou criar claims clínicos.
 
+### Estratégia de tier de modelo para o Piloto A/B (`4B`) vs. escala (`4C`)
+
+- **Etapa `4B` (Piloto A/B — definição da identidade visual-mãe):** utiliza **agentes de alto raciocínio** para estabelecer a identidade visual sistêmica de **todo o ecossistema** (~26 rotas públicas e logadas, nunca isolada a 2 páginas soltas), testando **2 cenários estéticos** dentro do Brand Book e da copy travada:
+  - *Cenário 1:* Evolução & Polishing da estrutura atual existente.
+  - *Cenário 2:* Proposta visual reimaginada do zero.
+- **Etapa `4C` (Ondas 0 a 4 — aplicação tela a tela):** após aprovação da identidade visual-mãe, a execução das demais telas escala em agentes isolados mais econômicos.
+
 ### Cuidados técnicos obrigatórios das 2 skills confirmadas
 
 - **`design-web-e-produto`:** consome `design-tokens.css` e `brand-book.md` (mais Swipe File local opcional), e respeita dois portões obrigatórios: Portão 1 (plano visual em 4 a 6 eixos) e Portão 2 (**Preview HTML Isolado** aprovado no navegador antes de editar código de produção).
@@ -89,6 +96,8 @@ Auditoria direta comparando `02_Tatico/02.03_DesignSystem.md`, `02_Tatico/02.09_
 ---
 
 ## 5. Spec preliminar de ícones únicos em SVG
+
+O inventário completo (~75+ ícones, emblemas, PDFs de resultados, práticas bônus, 5 badges de nível e 16 etapas de conquista), organizado em **3 ondas de execução** (Onda Piloto com ~15 ativos, Onda Ícones 1 com 22 ativos e Onda Ícones 2 com ~47 ativos) e conciliado com os hexes oficiais do Brand Book, está centralizado em `_planos/BACKLOG-IconesAutorais_Homeostatica.md`.
 
 Linguagem vetorial única derivada das curvas orgânicas e simetria da Flor de Lótus (`stroke-width: 1.5`, `stroke-linecap: round`, `stroke-linejoin: round`, `currentColor`, grid `24×24` para UI e `48×48` para emblemas, sem PNGs em `mix-blend-multiply` e sem branco ou preto puro):
 
@@ -142,5 +151,6 @@ Linguagem vetorial única derivada das curvas orgânicas e simetria da Flor de L
 
 ## Histórico de alterações
 
+- 20/12/2026: Atualização da estratégia do Piloto A/B (`4B` com agentes de alto raciocínio em 2 cenários estéticos e visão sistêmica de ~26 rotas; `4C` em agentes isolados econômicos) e vínculo ao backlog completo de ícones autorais (`_planos/BACKLOG-IconesAutorais_Homeostatica.md`).
 - 20/12/2026: Gate 4A aprovado pelo fundador (Q4A.1=Sim, Q4A.2=A, Q4A.3=Sim, Q4A.4=Sem Swipe File), tarefa 4A.2 concluída no Vault e abertura do Laboratório de Copy (COPYLAB-Tema4_Pilotos_Home_Dashboard.md).
 - 20/12/2026: Criação do plano mestre do Tema 4 após conclusão e arquivamento do Tema 3, consolidando a auditoria real Brand Book vs. código (`DS-01` a `DS-12`), o espectro de voz em 3 registros, a pendência de LPs de tráfego pago e o protocolo do Duelo A/B (`design-web-e-produto` vs. `impeccable`).

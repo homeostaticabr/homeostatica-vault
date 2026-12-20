@@ -1,7 +1,7 @@
 ---
 tipo: plano
 bloco: Planos
-status: rascunho_revisao_fundador
+status: rodada2_validacao_final
 resumo: "Laboratório interativo de copy (rodada 1) dos 2 pilotos do Duelo A/B do Tema 4: Home Institucional B2H (Registro A: Verdade Sóbria) e Dashboard Logada (Registro C: Guia Delicado)."
 revisado: 20/12/2026
 tags:
@@ -32,20 +32,11 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 
 ## PILOTO 1: Home Institucional B2H (`/`) — Registro A (Verdade Sóbria e Guia Lúcido)
 
-### Bloco 1: Hero (2 opções para calibrar o termômetro de verdade)
-
-#### Opção A (Incisiva e direta, na linha do texto canônico B2H em `02.04`)
+### Bloco 1: Hero (aprovado pelo fundador)
 
 - **Eyebrow:** `Para profissionais de saúde`
-- **H1:** `Você passou anos estudando o corpo humano. E continua engolindo o que sente entre um atendimento e outro.`
-- **Subtítulo:** `O Algoritmo Emocional® é o programa de regulação emocional da homeostatica, entregue em plataforma digital. Práticas objetivas de 10 minutos para identificar seus padrões emocionais, aliviar a sobrecarga no corpo e recuperar sua homeostase sem agendamentos e sem precisar se expor.`
-- **CTAs:** `Fazer Mapeamento Inicial gratuito` (`/mapeamento_inicial`) | `Conhecer o programa` (`#algoritmo`)
-
-#### Opção B (Sóbria e editorial, impacto silencioso)
-
-- **Eyebrow:** `Para profissionais de saúde`
-- **H1:** `Quem cuida de todo mundo também precisa de um lugar para desligar o alerta.`
-- **Subtítulo:** `Domine o seu mapa emocional, alivie o peso no corpo e regule as suas emoções com práticas objetivas de 10 minutos. O programa de regulação emocional da homeostatica, no seu tempo, sem agendamentos e em privacidade absoluta.`
+- **H1:** `O algoritmo é as suas emoções`
+- **Subtítulo:** `Domine o seu mapa emocional, alivie o peso no corpo e regule as suas emoções com práticas objetivas de 10 minutos, no seu tempo, sem agendamentos e em privacidade absoluta.`
 - **CTAs:** `Fazer Mapeamento Inicial gratuito` (`/mapeamento_inicial`) | `Conhecer o programa` (`#algoritmo`)
 
 ---
@@ -69,9 +60,9 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 - **Lead:** `O Algoritmo Emocional® é o programa de regulação emocional da homeostatica, entregue em sua plataforma digital. Ele reúne curadoria científica sobre a relação entre sobrecarga emocional e fisiologia, traduzida em um caminho prático de 10 minutos por dia.`
 - **4 Bases de Conhecimento (com 4 ícones SVG autorais):**
   1. `Neurociência cognitiva`
-  2. `Fisiologia do estresse e alostase`
-  3. `Regulação do sistema nervoso autônomo`
-  4. `Psicologia evolutiva e comportamental`
+  2. `Regulação Emocional` *(substituir asset legado `polyvagal.png` e `alt="Polyvagal"` por ícone SVG autoral limpo)*
+  3. `Fisiologia`
+  4. `Psicologia evolucionista`
 - **6 Diferenciais:**
   - **01. Clareza sobre o que pesa:** Em vez de tentar adivinhar por que o cansaço não passa, você mapeia quais emoções concentram sua carga atual e recebe uma ordem prática de prioridades.
   - **02. Dez minutos entre atendimentos:** Práticas guiadas curtas, desenhadas para caber no intervalo real do seu dia e ajudar o sistema nervoso a sair do estado de alerta contínuo.
@@ -120,12 +111,13 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 
 ---
 
-### Bloco 7: Como funciona na prática (4 passos fiéis ao produto)
+### Bloco 7: Como funciona na prática (5 etapas do Framework MAPRI, sem sigla interna na copy pública)
 
-- **01. Mapeie:** Responda ao Mapeamento Inicial gratuito em 3 minutos (ou ao Mapeamento Completo na plataforma) para enxergar onde o peso está concentrado.
-- **02. Assista e pratique:** Conclua a videoaula técnica da emoção prioritária e faça sua primeira prática guiada de 10 minutos para liberar o áudio correspondente.
-- **03. Regule no momento real:** Acesse a Farmácia Emocional sempre que a sobrecarga aparecer entre atendimentos, em decisões difíceis ou antes de dormir.
-- **04. Sustente a constância:** Registre percepções no Diário Emocional e acompanhe sua evolução nos Relatórios Mensais no seu ritmo.
+- **01. Mapear:** Identifique pelo Mapeamento Completo (140 perguntas) quais emoções concentram sua maior carga atual e receba uma Trilha Personalizada em ordem de prioridade.
+- **02. Aprender:** Assista à videoaula técnica da emoção escolhida para compreender as associações fisiológicas e comportamentais e aprofunde-se no Dossiê Científico correspondente.
+- **03. Praticar:** Conclua a prática guiada ao final da aula para liberar o áudio na Farmácia Emocional e aplique práticas de 10 minutos entre atendimentos ou no fim do dia.
+- **04. Refletir:** Registre percepções e sonhos no Diário Emocional privado e acompanhe sua evolução ao longo das semanas nos Relatórios Mensais.
+- **05. Interagir:** Compartilhe aprendizados na Comunidade B2H entre pares e acompanhe sua constância, níveis e conquistas na aba Jornada.
 
 ---
 
@@ -142,7 +134,8 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 - **Workshop Avulso de Estresse Clínico (B2H):** `R$ 89,00` à vista (ou `12× R$ 8,90`)
   1 videoaula técnica sobre Burnout, Estresse Clínico, Estresse Traumático Secundário, Trauma Vicário e Fadiga da Compaixão, prática guiada de 10 minutos, áudio na Farmácia Emocional e acesso por 12 meses.
 - **Plano Completo (Profissionais de Saúde B2H)** *(Recomendado)*: `R$ 890,00` à vista (ou `12× R$ 89,00`)
-  Mapeamento Completo (140 perguntas), Trilha Personalizada, 14 videoaulas técnicas com práticas guiadas, Farmácia Emocional, Diário Emocional privado, Comunidade B2H, Relatórios Mensais e 14 Dossiês Científicos em PDF (acervo editorial vitalício + 12 meses de plataforma).
+  Mapeamento Completo (140 perguntas), Trilha Personalizada, 14 videoaulas técnicas com práticas guiadas, Farmácia Emocional, Diário Emocional privado, Comunidade B2H e Relatórios Mensais (12 meses de plataforma).
+  - **Bônus incluso (acervo editorial vitalício):** `14 Dossiês Científicos em PDF com curadoria de literatura e referências rastreáveis sobre as bases fisiológicas e comportamentais de cada emoção, seus para consultar para sempre.`
 - **Equipes e Instituições de Saúde (B2H Corporativo):** `Sob consulta`
   Licenciamento anual para 100% da equipe, 14 Dossiês Científicos, Comunidade B2H, painel de indicadores agregados por área com anonimato preservado e apoio complementar à NR-1.
 - **Aviso educativo obrigatório visível abaixo dos cards:**
@@ -152,7 +145,7 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 
 ### Bloco 10: Relatos
 
-`[Slot: Substituir depoimentos fictícios (pravatar.cc) por relatos reais autorizados ou trechos anonimizados do Livro de Cases antes de ir ao ar. No Preview HTML do Duelo A/B, exibir explicitamente o marcador de slot editorial.]`
+Foco 100% visual nesta rodada (conforme decisão do fundador: manter layout limpo e estruturado para o Duelo A/B, sem gastar energia com copy definitiva de depoimentos ou artigos de blog agora).
 
 ---
 
@@ -179,7 +172,7 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 
 ### Bloco 12: Uma carta do futuro (elemento-assinatura elevado)
 
-- **Direção visual:** Selo de cera estampado com a **Flor de Lótus oficial** (`logo-simbolo.svg`) no lugar do `"H"`. Tipografia editorial em `Cormorant Garamond` / `Public Sans` (sem `font-mono`).
+- **Direção visual e técnica:** O comportamento atual do protótipo foi inspirado em `https://www.supershrimp.io/`, mas ficou mal replicado. No Duelo A/B, reengenheirar a interação do envelope e da abertura da carta com acabamento tátil limpo (zero texturas externas de `transparenttextures.com`), trocar o `"H"` do selo de cera pela **Flor de Lótus oficial** (`logo-simbolo.svg`) e adotar tipografia editorial (`Cormorant Garamond` / `Public Sans`) no lugar de `font-mono`.
 - **Texto revisado:**
 
 > Oi. Eu sou você, 15 anos mais velho.
@@ -206,10 +199,7 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
   - Título: `Recupere sua homeostase sem precisar parar o mundo.`
   - Subtítulo: `Comece pelo Mapeamento Inicial gratuito em 3 minutos e descubra onde a sobrecarga está concentrada hoje.`
   - Botões: `Fazer Mapeamento Inicial gratuito` (`/mapeamento_inicial`) e `Conhecer o Plano Completo` (`/dashboard/vendas`).
-- **3 cards de artigos de exemplo (removendo `"desde a infância"`):**
-  1. *Emoções e Fisiologia:* `Carga alostática: quando o descanso deixa de reparar o desgaste diário`
-  2. *Profissionais de Saúde:* `Por que o caso continua no travesseiro depois do último atendimento`
-  3. *Práticas de Regulação Emocional:* `Por que emoções diferentes pedem respostas práticas diferentes em 10 minutos`
+- **Prévia do Blog:** Foco 100% visual nesta rodada (conforme decisão do fundador: manter layout limpo e estruturado para o Duelo A/B, sem gastar energia com copy definitiva de depoimentos ou artigos de blog agora).
 
 ---
 
@@ -260,4 +250,5 @@ Todos os trechos abaixo respeitam as diretrizes de [[02.04_DiretrizDeComunicacao
 
 ## Histórico de alterações
 
+- 20/12/2026 (Rodada 2): Hero travado conforme escolha do fundador, 4 pilares atualizados (`Regulação Emocional` e `Psicologia evolucionista`), bloco "Como funciona na prática" expandido para as 5 etapas do Framework MAPRI (sem sigla interna na copy pública), destaque explícito de bônus para os 14 Dossiês Científicos no Plano Completo B2H, referência técnica `supershrimp.io` na Carta do Futuro e foco 100% visual nos blocos de Relatos e Prévia do Blog.
 - 20/12/2026: Criação da Rodada 1 do Laboratório de Copy dos pilotos Home (`/`) e Dashboard (`/dashboard`) com base no Gate 4A aprovado.
